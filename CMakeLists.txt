@@ -124,6 +124,12 @@ if(BUILD_TESTING)
         target_compile_options(RealtimeNeutralityTests PRIVATE /utf-8)
     endif()
     add_test(NAME RealtimeNeutrality COMMAND RealtimeNeutralityTests)
+    add_executable(StichTests Tests/StichTests.cpp)
+    target_include_directories(StichTests PRIVATE Source)
+    if(MSVC)
+        target_compile_options(StichTests PRIVATE /utf-8)
+    endif()
+    add_test(NAME Stich COMMAND StichTests)
     add_executable(SequenceTests Tests/SequenceTests.cpp)
     target_include_directories(SequenceTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
     if(MSVC)
@@ -605,6 +611,13 @@ if(BUILD_TESTING)
     add_test(NAME ProcessorDarkSynth COMMAND ProcessorTests --dark-synth)
     add_test(NAME ProcessorHerrmannArQuiet COMMAND ProcessorTests --herrmann-ar-quiet)
     add_test(NAME ProcessorWilliamsMotifs COMMAND ProcessorTests --williams-motifs)
+    add_test(NAME ProcessorStichModes COMMAND ProcessorTests --stich-modes)
+    # These processes export SMFs through the same temporary filename namespace.
+    # Keep complete export/read/delete transactions apart when ctest uses -j.
+    set_tests_properties(Processor ProcessorProfileSwitch ProcessorPedals ProcessorMorricone
+        ProcessorCarpenter ProcessorHerrmann ProcessorHerrmannActivity ProcessorCcOutput
+        ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes
+        PROPERTIES RESOURCE_LOCK stromscore_midi_export)
 endif()
 
 # Screenshot-Werkzeug fuer README und Homepage (nicht Teil des Standard-Builds): cmake --build build --target StromscoreScreenshot

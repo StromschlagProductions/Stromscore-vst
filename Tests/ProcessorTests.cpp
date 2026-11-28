@@ -190,10 +190,13 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "CcOutputProcessorTests.h"
 #include "HerrmannArQuietProcessorTests.h"
 #include "DarkSynthProcessorTests.h"
+#include "StichProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--stich-modes")return testStichProcessor(argc>2?argv[2]:nullptr);
+    if(argc==3&&std::string(argv[1])=="--stich-trace")return testStichProcessor(argv[2],true);
     if(argc>=2&&std::string(argv[1])=="--dark-synth")return testDarkSynthProcessor(argc>2?argv[2]:nullptr);
     if(argc>=2&&std::string(argv[1])=="--herrmann-ar-quiet")return testHerrmannArQuietProcessor(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--cc-output")return testCcOutputProcessor();

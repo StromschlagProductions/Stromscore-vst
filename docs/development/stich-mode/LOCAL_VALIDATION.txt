@@ -1,0 +1,45 @@
+Local validation for the Stich fix; reference 866166c.
+Initial parallel processor run: 10/11 passed; ProcessorHerrmann live/export mismatch.
+Full serial final run below passed; shared CTest export resource lock added and registry verified.
+
+core-tests.log
+65/69 Test #34: HarmonyCatalog ...................   Passed    0.01 sec
+      Start 37: RhythmPlan
+66/69 Test #17: MotifConsistency .................   Passed    0.01 sec
+      Start 49: WendungIds
+67/69 Test #37: RhythmPlan .......................   Passed    0.01 sec
+      Start 10: Stich
+68/69 Test #49: WendungIds .......................   Passed    0.01 sec
+69/69 Test #10: Stich ............................   Passed    3.34 sec
+
+100% tests passed out of 69
+
+Total Test time (real) = 1639.60 sec
+
+processor-serial-tests.log
+      Start 78: ProcessorDarkSynth
+ 9/12 Test #78: ProcessorDarkSynth ...............   Passed   13.01 sec
+      Start 79: ProcessorHerrmannArQuiet
+10/12 Test #79: ProcessorHerrmannArQuiet .........   Passed   48.59 sec
+      Start 80: ProcessorWilliamsMotifs
+11/12 Test #80: ProcessorWilliamsMotifs ..........   Passed   14.18 sec
+      Start 81: ProcessorStichModes
+12/12 Test #81: ProcessorStichModes ..............   Passed   32.90 sec
+
+100% tests passed out of 12
+
+Total Test time (real) = 253.27 sec
+
+asan-tests.log
+ 9/13 Test  #9: RealtimeNeutrality ...............   Passed    0.39 sec
+      Start 42: CompositionCore
+10/13 Test #42: CompositionCore ..................   Passed    1.30 sec
+      Start 16: ScoreRealization
+11/13 Test #16: ScoreRealization .................   Passed    0.09 sec
+      Start 10: Stich
+12/13 Test #14: IndependentPedals ................   Passed   28.19 sec
+13/13 Test #10: Stich ............................   Passed   59.50 sec
+
+100% tests passed out of 13
+
+Total Test time (real) = 344.68 sec

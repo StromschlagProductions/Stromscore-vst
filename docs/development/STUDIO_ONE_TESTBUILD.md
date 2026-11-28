@@ -1,3 +1,18 @@
+# Aktueller DEV-Test – Stich Fest/Akkord
+
+Basis ist `866166c`. Der tonale Stich ist bei Dark Synth wieder freigegeben; die bisherigen Performance-Optimierungen bleiben enthalten. Details: `STICH_KORREKTUR.md` und `stich-mode/` im Paket. Die folgenden älteren Abschnitte dokumentieren ihre jeweiligen Referenzstände.
+
+Studio One schließen, bisherigen VST3-Ordner sichern und durch die Fassung aus dem inneren DEV-VST3-ZIP ersetzen. Gleiche Plugin-ID: beide Versionen nicht parallel installieren. Danach bei Bedarf neu scannen.
+
+Dark Synth, 4/4, D, 100 BPM, XYZ **0,45/0,90/0,80**, Variation 3, Aufbau/Fahrt AUS, unbegrenzte Wiedergabe, Akzente aktiv und nicht durch Solo ausgeschlossen. ST auf Kanal 7 an einen tonal spielbaren Synthesizer routen. Pro Modus mindestens 16 Takte beziehungsweise etwa 40 Sekunden hören.
+
+1. **Fest:** eine passende feste Taste wählen, z. B. 37. Oktave und ST-Tonumfang dürfen die Taste nicht verändern. Für einen Impact-/Percussion-Vergleich einen passenden Patch verwenden.
+2. **Akkord:** auf einen tonalen Patch wechseln. Es sollen nun die bisherigen sparsamen Akzente harmonisch geführt erklingen. Die vorhandene Spielweise ist monophon, kein automatisch ergänzter Flächenakkord. Ohne Oktavverschiebung liegt der Ausgangston üblicherweise bei MIDI 50–61; Benutzeroktave und ein sinnvoller ST-Tonumfang können das Register an den Patch anpassen.
+3. Bei laufender Wiedergabe mehrfach umschalten: Die neue Tonadressierung gilt ab den nächsten regulären Einsätzen; der Schalter löst keinen künstlichen Zusatzanschlag aus. Danach Stop/Neustart, Seek und Loop prüfen.
+4. Neutral, Barry, Herrmann, Williams, Morricone und POP/ROCK in beiden Modi gegenhören. Bei sehr engen Registern darf ein nicht spielbarer tonaler Akzent ausfallen. Bewusste Pausen und geringe Aktivität bei ruhigem XYZ bleiben zulässig.
+
+---
+
 # Aktueller DEV-Test – Echtzeit-Performance
 
 Musikalische Referenz bleibt **b969932**. Dieser Build verändert weder das Dark-Synth-Vokabular noch die übrigen musikalischen Profile. Die Dark-Synth-Hörabnahme bleibt offen. Details und vollständige Messdaten stehen in `PERFORMANCE.md` und `realtime-performance/` im Paket.

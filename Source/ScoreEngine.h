@@ -2400,17 +2400,22 @@ private:
     void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
     {
         if(cur&&layerOwns(o,*cur)&&!layerEmission)return;
-        if(cur&&sequenceStrategy(*cur)&&((o==OutTupfer&&!sequenceEmission)||(o==OutStich&&!cur->stichFixed)))return;
+        // Sequencers own TU, not the independently scheduled accent role. The
+        // Stich mode chooses its pitch addressing, never whether a hit exists.
+        if(cur&&sequenceStrategy(*cur)&&o==OutTupfer&&!sequenceEmission)return;
         if(chasingPatterns&&!execution::sounding(nowTime,endTime,currentTiming,cur?cur->swing:0.f,currentPerformanceQuarter))return;
         if(cur&&sequenceStrategy(*cur)&&o==OutCounter&&!sequenceEmission)return;
         if(cur&&sequenceStrategy(*cur)&&o==OutMelody&&!sequenceEmission&&leadEvent.ready&&nowTime>=leadEvent.begin&&nowTime<leadEvent.end())return;
         const int layer = kOutputLayer[o];
         if (cur != nullptr && ! forceOn && ! on[layer]) return;
         const int channel = cur != nullptr ? cur->channel[o] : o + 1;
-        if(protectedColoration()&&cur!=nullptr&&!(o==OutStich&&cur->stichFixed))
+        if(cur!=nullptr&&!(o==OutStich&&cur->stichFixed)&&(protectedColoration()||o==OutStich))
         {
             const int physical=fitRange(o,note+12*octaveOf(o));
             if(physical<0||physical>127||(rangeOn(o)&&(physical<cur->rangeLo[kOutputRange[o]]||physical>cur->rangeHi[kOutputRange[o]])))return;
+            // A narrow tonal patch may offer another valid chord tone, but an
+            // arbitrary clamped key must not replace an unavailable accent.
+            if(o==OutStich&&!(composition::pitchBit(physical)&(composition::pitchBit(note)|chordMask)))return;
         }
         note = (o == OutStich && cur != nullptr && cur->stichFixed) ? std::clamp (note, 0, 127) : sounding (o, note);
         if (! forceOn) velocity = (int) std::lround ((float) velocity * (cur != nullptr && cur->dynamics && cur->ccExpression > 0 ? 1.0f : (0.6f + 0.4f * gain[layer]))) + boost[layer];
