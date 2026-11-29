@@ -1,0 +1,392 @@
+{
+  "run": 46296885901,
+  "source": "a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a",
+  "total": 72,
+  "passed": 70,
+  "shards": [
+    {
+      "shard": 1,
+      "job": 141455483210,
+      "tests": [
+        {
+          "number": 5,
+          "name": "PlanningTime",
+          "result": "Passed"
+        },
+        {
+          "number": 9,
+          "name": "DarkSynth",
+          "result": "Passed"
+        },
+        {
+          "number": 13,
+          "name": "Drums",
+          "result": "Passed"
+        },
+        {
+          "number": 17,
+          "name": "IndependentPedals",
+          "result": "Passed"
+        },
+        {
+          "number": 21,
+          "name": "Octatonic",
+          "result": "Passed"
+        },
+        {
+          "number": 25,
+          "name": "MotifReprise",
+          "result": "Passed"
+        },
+        {
+          "number": 29,
+          "name": "PopRoles",
+          "result": "Passed"
+        },
+        {
+          "number": 33,
+          "name": "RoleRegressionValidation",
+          "result": "Passed"
+        },
+        {
+          "number": 37,
+          "name": "HarmonyCatalog",
+          "result": "Passed"
+        },
+        {
+          "number": 41,
+          "name": "BassPhrases",
+          "result": "Passed"
+        },
+        {
+          "number": 45,
+          "name": "CompositionCore",
+          "result": "Passed"
+        },
+        {
+          "number": 49,
+          "name": "BarryVocabulary",
+          "result": "Passed"
+        },
+        {
+          "number": 53,
+          "name": "WendungInventory",
+          "result": "Passed"
+        },
+        {
+          "number": 1,
+          "name": "HarmonyColoration",
+          "result": "Passed"
+        },
+        {
+          "number": 57,
+          "name": "PopMemoryRegression",
+          "result": "Passed"
+        },
+        {
+          "number": 65,
+          "name": "TransitionComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 69,
+          "name": "PhraseComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 61,
+          "name": "RhythmComparison",
+          "result": "Passed"
+        }
+      ]
+    },
+    {
+      "shard": 2,
+      "job": 141455483231,
+      "tests": [
+        {
+          "number": 6,
+          "name": "MorriconeTransitions",
+          "result": "Passed"
+        },
+        {
+          "number": 10,
+          "name": "DarkSynthData",
+          "result": "Passed"
+        },
+        {
+          "number": 14,
+          "name": "IndependentSequences",
+          "result": "Passed"
+        },
+        {
+          "number": 18,
+          "name": "Execution",
+          "result": "Passed"
+        },
+        {
+          "number": 22,
+          "name": "WilliamsMotifs",
+          "result": "Passed"
+        },
+        {
+          "number": 26,
+          "name": "MotifWindowRegression",
+          "result": "Passed"
+        },
+        {
+          "number": 2,
+          "name": "ChordDefinitionRegression",
+          "result": "Passed"
+        },
+        {
+          "number": 30,
+          "name": "PopRoleCatalog",
+          "result": "Passed"
+        },
+        {
+          "number": 38,
+          "name": "HarmonyDataValidation",
+          "result": "Passed"
+        },
+        {
+          "number": 42,
+          "name": "ModalPassing",
+          "result": "Passed"
+        },
+        {
+          "number": 46,
+          "name": "Barry",
+          "result": "Passed"
+        },
+        {
+          "number": 50,
+          "name": "BarryVocabularyData",
+          "result": "Passed"
+        },
+        {
+          "number": 54,
+          "name": "Policy",
+          "result": "Passed"
+        },
+        {
+          "number": 58,
+          "name": "HookDevelopmentComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 62,
+          "name": "ChordDispositionComparison",
+          "result": "***Failed"
+        },
+        {
+          "number": 66,
+          "name": "MotifDevelopment",
+          "result": "Passed"
+        },
+        {
+          "number": 70,
+          "name": "DensityComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 34,
+          "name": "MusicalExecutionRegression",
+          "result": "Passed"
+        }
+      ]
+    },
+    {
+      "shard": 3,
+      "job": 141455483200,
+      "tests": [
+        {
+          "number": 3,
+          "name": "MusicalTime",
+          "result": "Passed"
+        },
+        {
+          "number": 11,
+          "name": "RealtimeNeutrality",
+          "result": "Passed"
+        },
+        {
+          "number": 7,
+          "name": "Goldsmith",
+          "result": "Passed"
+        },
+        {
+          "number": 19,
+          "name": "ScoreRealization",
+          "result": "Passed"
+        },
+        {
+          "number": 23,
+          "name": "WilliamsMotifData",
+          "result": "Passed"
+        },
+        {
+          "number": 27,
+          "name": "ScoreRealizationActivity",
+          "result": "Passed"
+        },
+        {
+          "number": 15,
+          "name": "HarmonicLayers",
+          "result": "Passed"
+        },
+        {
+          "number": 35,
+          "name": "ChordDefinitions",
+          "result": "Passed"
+        },
+        {
+          "number": 39,
+          "name": "ChordDisposition",
+          "result": "Passed"
+        },
+        {
+          "number": 43,
+          "name": "HookDevelopment",
+          "result": "Passed"
+        },
+        {
+          "number": 47,
+          "name": "BarryAccompaniment",
+          "result": "Passed"
+        },
+        {
+          "number": 51,
+          "name": "HarmonicProfiles",
+          "result": "Passed"
+        },
+        {
+          "number": 31,
+          "name": "PopRoleActivity",
+          "result": "Passed"
+        },
+        {
+          "number": 55,
+          "name": "Engine",
+          "result": "Passed"
+        },
+        {
+          "number": 59,
+          "name": "ModalComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 67,
+          "name": "MotifDevelopmentComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 71,
+          "name": "AccompanimentComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 63,
+          "name": "HarmonyDataRegression",
+          "result": "***Failed"
+        }
+      ]
+    },
+    {
+      "shard": 4,
+      "job": 141455483223,
+      "tests": [
+        {
+          "number": 8,
+          "name": "GoldsmithData",
+          "result": "Passed"
+        },
+        {
+          "number": 4,
+          "name": "MotifTime",
+          "result": "Passed"
+        },
+        {
+          "number": 16,
+          "name": "HerrmannData",
+          "result": "Passed"
+        },
+        {
+          "number": 20,
+          "name": "MotifConsistency",
+          "result": "Passed"
+        },
+        {
+          "number": 12,
+          "name": "Stich",
+          "result": "Passed"
+        },
+        {
+          "number": 24,
+          "name": "Williams",
+          "result": "Passed"
+        },
+        {
+          "number": 28,
+          "name": "ScoreRealizationRegression",
+          "result": "Passed"
+        },
+        {
+          "number": 36,
+          "name": "HarmonyImport",
+          "result": "Passed"
+        },
+        {
+          "number": 40,
+          "name": "RhythmPlan",
+          "result": "Passed"
+        },
+        {
+          "number": 44,
+          "name": "PopMemory",
+          "result": "Passed"
+        },
+        {
+          "number": 32,
+          "name": "RoleCoordination",
+          "result": "Passed"
+        },
+        {
+          "number": 52,
+          "name": "WendungIds",
+          "result": "Passed"
+        },
+        {
+          "number": 56,
+          "name": "VoiceLeading",
+          "result": "Passed"
+        },
+        {
+          "number": 48,
+          "name": "ProfileSwitch",
+          "result": "Passed"
+        },
+        {
+          "number": 64,
+          "name": "WendungTransitions",
+          "result": "Passed"
+        },
+        {
+          "number": 60,
+          "name": "BassPhraseComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 68,
+          "name": "RecurrenceComparison",
+          "result": "Passed"
+        },
+        {
+          "number": 72,
+          "name": "HarmonyImportAnalysis",
+          "result": "Passed"
+        }
+      ]
+    }
+  ]
+}

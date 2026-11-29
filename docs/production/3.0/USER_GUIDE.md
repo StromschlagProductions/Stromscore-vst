@@ -1,6 +1,6 @@
-# STROMSCORE 3.0 RC – Bedienungs- und Installationsübersicht
+# STROMSCORE 3.0 – Bedienungs- und Installationsübersicht
 
-Release Candidate zur abschließenden Studio-One-Abnahme, noch kein offizielles Release. Die musikalische Referenz 5ed30a1 wurde positiv abgenommen. Technischer Prüfstatus und konkrete Grenzen: TECHNICAL_REVIEW.md. Forschungsoriginale und historische Entwicklungsberichte bleiben im Repository erhalten.
+Installationssatz Version 3.0 zur abschließenden Studio-One-Kontrolle; noch kein offizielles GitHub-Release. Die musikalische Referenz 5ed30a1 wurde positiv abgenommen. Technischer Prüfstatus und konkrete Grenzen: TECHNICAL_REVIEW.md. Forschungsoriginale und historische Entwicklungsberichte bleiben im Repository erhalten.
 
 ## Installation und Routing
 
@@ -51,7 +51,7 @@ Unbegrenzte Wiedergabe ohne Aufbau/Fahrt ist ausdrücklich unterstützt. Optiona
 
 MIDI-Datei per Drag & Drop in die DAW ziehen: neue Szene mit aktuellen Einstellungen und gewählter Länge, inklusive aktivierter Drums und CC. Das ist kein Mitschnitt vergangener Keyboardeingaben oder zukünftiger Hostautomation. Eine Live-Automationsfahrt in der DAW als MIDI aufnehmen. Gleichheitstests von Live und Export beziehen sich auf identische Startbedingungen und identische konstante Einstellungen.
 
-Parameter, Kanal-/Oktav-/Range-Einstellungen, CC-Konfiguration, Drum-Pattern/Abhörzustände, Look und Fenstergröße werden im Projekt gespeichert. Im RC bestehende Projekte und Presets zusätzlich praktisch prüfen. Beide Looks und Größen von 50–300 % bleiben vorhanden.
+Parameter, Kanal-/Oktav-/Range-Einstellungen, CC-Konfiguration, Drum-Pattern/Abhörzustände, Look und Fenstergröße werden im Projekt gespeichert. Bestehende Projekte und Presets zusätzlich praktisch prüfen. Beide Looks und Größen von 50–300 % bleiben vorhanden.
 
 Kaltes Seek kennt keine tatsächlich zuvor gespielte musikalische Vorgeschichte. Es erfindet diese nicht; Übergangslagen und Motivhistorie können daher von einem vollständigen Durchlauf abweichen. Beim Entfernen/Deaktivieren eines Plugins ohne weiteren MIDI-Verarbeitungsschritt ist auch die Notenfreigabe des Hosts relevant. Bypass und reguläre Stop-/Reset-/Kanalwechsel werden separat geprüft. Externe Instrumente und deren Ausklänge sind vom MIDI-Notenstatus zu unterscheiden.
 
@@ -61,4 +61,4 @@ Kaltes Seek kennt keine tatsächlich zuvor gespielte musikalische Vorgeschichte.
 2. Ohne Fahrt/Aufbau mehrere Minuten je Stil spielen, XYZ statisch halten und bewegen. Anschließend SCORE/POP-ROCK, Varianten und Stile während laufender Wiedergabe wechseln. Die musikalisch abgenommene Begleitung muss wiedererkennbar bleiben.
 3. M/S, Drum-M/S und feste/tonale Stich-Ausgabe prüfen. CC mit kleinen gespeicherten Bereichen einschalten, ausschalten und den einmaligen 127-Reset am MIDI-Monitor beobachten; gespeicherte Bereiche dürfen nicht wechseln.
 4. Umfangs- und CC-Fenster öffnen, Editor schließen und erneut öffnen. Beide LOOKs, Skalierung und Drumansicht testen. Ein Projekt mit bewusst verschiedenen aktivierten Tonumfängen, Kanälen, Oktaven und Drumsteps speichern; Studio One vollständig schließen, neu starten und das Projekt vergleichen.
-5. Stop/Start, Seek, Loop und Bypass mit gehaltenen Klängen prüfen. Bei einer erneuten Fehlermeldung unmittelbar Diagnosebericht und Crash-Dump sichern; siehe SUPPORT_DIAGNOSTICS.md. Der RC bleibt bis zur ausdrücklichen Anwenderfreigabe ohne offiziellen Versionstag und GitHub-Release.
+5. Stop/Start, Seek, Loop und Bypass mit gehaltenen Klängen prüfen. Bei einer erneuten Fehlermeldung unmittelbar Diagnosebericht und Crash-Dump sichern; siehe SUPPORT_DIAGNOSTICS.md. Die Bereitstellung des Installationssatzes erzeugt noch keinen offiziellen Versionstag und kein GitHub-Release.
