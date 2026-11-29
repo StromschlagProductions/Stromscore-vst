@@ -1,6 +1,6 @@
 # STROMSCORE 3.0 – technischer Abschlussbericht
 
-Musikalische Referenz: **5ed30a1**, bisherige Dokumentation **ce7ffeb**. Die positive Studio-One-Abnahme aller sieben Stile ist in [ACCEPTED_REFERENCE.md](ACCEPTED_REFERENCE.md) festgehalten. Die kreative Entwicklung ist eingefroren. Der Produktquellstand ist eingefroren. Der abschließende Prüfnachweis wird unten mit explizitem Status ausgewiesen; ein noch laufender Vergleich ist keine Produktionsfreigabe.
+Musikalische Referenz: **5ed30a1**, bisherige Dokumentation **ce7ffeb**. Die positive Studio-One-Abnahme aller sieben Stile ist in [ACCEPTED_REFERENCE.md](ACCEPTED_REFERENCE.md) festgehalten. Die kreative Entwicklung ist eingefroren. Der Produktquellstand ist eingefroren. Die nachfolgend ausgewiesenen technischen Abschlussprüfungen sind bestanden. Der geprüfte Windows-Installationssatz trägt Version 3.0; ein offizielles GitHub-Release und ein endgültiger Tag wurden nicht angelegt.
 
 ## Nachgewiesene Fehler und begrenzte Korrekturen
 
@@ -72,7 +72,7 @@ Unveränderter Produktquellstand: **a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a**. 
 | Tatsächlicher Prozessor gegen 5ed30a1 | 240/240 Ereignisstrom-Prüfsummen gleich |
 | Windows-x64, Lauf 46296888577 | 74/74 Tests bestanden; pluginval Strictness 8 SUCCESS; sieben Paketprüfungen und konkrete ZIP-/Versions-/Identitätsprüfung erfolgreich |
 | Aktuelle Linux-Prozessorprüfungen, Lauf 46296885901 | Release 22/22 und ASan/UBSan 22/22 bestanden |
-| Instrumentierte Kernprüfungen, Lauf 46296885901 | 70/72 bestanden; zwei historische Vergleichstests mit unterschiedlicher O1/O2-Optimierung fehlgeschlagen; vollständiger korrigierter Nachlauf 46300999613 noch ausstehend |
+| Instrumentierte Kernprüfungen, Lauf 46296885901 | 72/72 insgesamt bestanden: 70 aus Lauf 46296885901 plus beide vollständig wiederholten Vergleiche aus Lauf 46300999613; keine Prüfung ausgelassen |
 | ThreadSanitizer-Belastungsnachweis | Drei bestandene Zyklen ohne Warnung im gesicherten Log; endlicher Test, keine universelle Race-Freiheitsgarantie |
 | Isolierte Performance-Matrix | 1.328 reguläre Läufe, 1.424 Instanzdatensätze; zusätzliche 15 unverfälschte und 15 getrennt instrumentierte Nachläufe; vollständig unter PERFORMANCE.md |
 
@@ -80,7 +80,7 @@ Die früheren Windows-68/68- und Linux-88/88-Nachweise bleiben historische Vorpr
 
 Der instrumentierte Profilwechseltest scheiterte zunächst an seinem alten globalen 60-Sekunden-Wächter unter paralleler Last, nicht an einem Sanitizer-Befund. Dasselbe alte Programm durchlief isoliert alle acht Fälle / 56 Zustände in 23,916 Sekunden. Der Wächter erkennt nun zwei Minuten ohne Prüffortschritt; die funktionalen Assertions bleiben unverändert. Die aktuellen Release- und ASan-Prozessorläufe bestehen diesen Test.
 
-Die zwei historischen MIDI-Vergleiche kompilierten ihre alten Referenzen fest mit O2, die aktuellen CI-Prüfprogramme dagegen mit O1. GCC-15.2-Kontrollbuilds zeigen für beide betroffenen Eingaben identische alte/neue Daten bei gleicher Optimierung, mit und ohne ASan/UBSan. Nur diese zwei Prüfprogramme erhalten jetzt O2 passend zur Referenz, bei weiterhin aktiven Sanitizern und unveränderten vollständigen MIDI-Assertions. Die Unterschiede zwischen Optimierungsstufen bestehen bereits im historischen Code; sie sind keine neue Änderung der musikalischen Engine. Die vollständigen Nachläufe müssen dennoch bestehen, bevor der Kernnachweis abgeschlossen wird.
+Die zwei historischen MIDI-Vergleiche kompilierten ihre alten Referenzen fest mit O2, die aktuellen CI-Prüfprogramme dagegen mit O1. GCC-15.2-Kontrollbuilds zeigen für beide betroffenen Eingaben identische alte/neue Daten bei gleicher Optimierung, mit und ohne ASan/UBSan. Nur diese zwei Prüfprogramme erhalten jetzt O2 passend zur Referenz, bei weiterhin aktiven Sanitizern und unveränderten vollständigen MIDI-Assertions. Die Unterschiede zwischen Optimierungsstufen bestehen bereits im historischen Code; sie sind keine neue Änderung der musikalischen Engine. Der vollständige Nachlauf 46300999613 besteht: Akkordbesetzung 243 A/B-Kontexte über je 128 Takte, weitere Blockgrößen und 72 transponierte Adapterfälle; Harmoniepfad 1.008/1.008 bytegleiche 64-Takt-Vergleiche plus 2.016 alternative Blockgrößenvergleiche. Tatsächliche Kommandos bestätigen finales O2 bei weiterhin aktiven ASan/UBSan-Flags. Die zulässigen 198 historischen Besetzungsänderungen vergleichen die ursprüngliche Einführung offener/reduzierter Lagen mit deren damaligem Vorgänger; sie sind keine neuen Änderungen dieses Abschlusses gegenüber 5ed30a1. Vollständige JSON-Ergebnisse und Protokolle sind unter `validation/` gesichert.
 
 Die Prozessor-Sanitizer prüfen Speichergrenzen, Lebensdauer und undefiniertes Verhalten. Für den tatsächlichen JUCE-GUI-Prozess ist Leak-Erkennung wegen globaler Font-/Display-Caches deaktiviert; die Kernjobs haben Leak-Erkennung aktiviert. Das ist keine unbeschränkte Leak-Freiheitszusage für sämtliche externen GUI-Bibliotheken. Die C-/C++-Heap-Wächter prüfen zusätzlich tatsächliche Audiocallbacks.
 
@@ -92,3 +92,9 @@ Für die praktische Abnahme zunächst 1024 Samples verwenden; 512 Samples gegebe
 
 Der heruntergeladene Windows-Installationssatz wurde erneut auf ZIP-CRC, sichere Pfade, Windows AMD64, Version 3.0 und beide unveränderten VST3-Class-IDs geprüft. SHA-256: `a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f`. Protokoll: `validation/WINDOWS_ARTIFACT_VERIFICATION.json`. Der Installationssatz enthält keine neuen musikalischen Strategien gegenüber der abgenommenen Referenz.
 
+
+## Abschluss und Bereitstellung
+
+Maschinenlesbare Zusammenführung: [QUALIFICATION.json](QUALIFICATION.json). Die 72 eindeutigen Kernprüfungen sind über Originalprotokolle und den vollständigen Nachlauf lückenlos zugeordnet. Die Teilprüfungen gehören zum selben unveränderten Produktquellbaum; Dokumentations- und Prüfhilfenänderungen begründen keinen erneuten Windows-/Plugin-Build.
+
+[Geprüftes Windows-Artefakt](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46296888577/artifacts/15324134430), darin `Stromscore-v3.0-Windows-VST3.zip`. GitHub-Anmeldung erforderlich; Artefaktaufbewahrung bis 29.12.2026. Installation und konkrete Studio-One-Kontrolle: [USER_GUIDE.md](USER_GUIDE.md). Keine kreative Weiterentwicklung und keine zusätzlichen Runtime-Optimierungen vorgenommen. Die technischen Arbeiten sind mit den ausdrücklich dokumentierten Grenzen abgeschlossen. Historische Anwenderfälle ohne Reproduktion oder Hostprotokoll bleiben als solche offen; es liegt daraus kein weiterer nachgewiesener, unkorrigierter Produktfehler vor.

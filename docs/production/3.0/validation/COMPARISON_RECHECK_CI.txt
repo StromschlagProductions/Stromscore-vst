@@ -1,0 +1,35 @@
+Start testing: Nov 29 19:28 UTC
+----------------------------------------------------------
+62/72 Testing: ChordDispositionComparison
+62/72 Test: ChordDispositionComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_disposition.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ChordDispositionProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/chord-disposition"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ChordDispositionComparison" start time: Nov 29 19:28 UTC
+Output:
+----------------------------------------------------------
+243 128-bar A/B cases; 486 block comparisons; 72 transposed adapter renderings; 198 changed cases; 44781 open realizations; 21834 realizations with omissions
+<end of output>
+Test time = 624.53 sec
+----------------------------------------------------------
+Test Passed.
+"ChordDispositionComparison" end time: Nov 29 19:39 UTC
+"ChordDispositionComparison" time elapsed: 00:10:24
+----------------------------------------------------------
+
+63/72 Testing: HarmonyDataRegression
+63/72 Test: HarmonyDataRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py" "--baseline" "1a58273" "--with-passing" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonyDataProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/harmony-data-regression"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HarmonyDataRegression" start time: Nov 29 19:28 UTC
+Output:
+----------------------------------------------------------
+1008 complete 64-bar MIDI regressions; 2016 alternate-block comparisons; full catalog facts equal
+<end of output>
+Test time = 1309.50 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonyDataRegression" end time: Nov 29 19:50 UTC
+"HarmonyDataRegression" time elapsed: 00:21:49
+----------------------------------------------------------
+
+End testing: Nov 29 19:50 UTC

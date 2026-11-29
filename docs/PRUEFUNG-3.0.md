@@ -47,6 +47,6 @@ SHA-256 von `Stromscore-v3.0-Windows-VST3.zip`:
 
 Die folgenden Nachweise ersetzen für den konsolidierten Produktquellstand a854833 die frühere Windows-Datei. Die zwei geretteten Produktkorrekturen betreffen gemeinsame MIDI-Notenansprüche und die Lebensdauer geöffneter Einstellungsfenster. Vollständige Methodik, Ergebnisse, historische Fehler und verbleibende Grenzen: [TECHNICAL_REVIEW](production/3.0/TECHNICAL_REVIEW.md) und [PERFORMANCE](production/3.0/PERFORMANCE.md).
 
-Windows 46296888577: 74/74 Tests, pluginval Strictness 8 und Paketprüfungen bestanden. Linux 46296885901: tatsächlicher Prozessor Release 22/22 und ASan/UBSan 22/22 bestanden; Kern 70/72. Die zwei verbleibenden historischen Vergleiche werden nach nachgewiesener O1/O2-Prüfkonfigurationskorrektur vollständig in Lauf 46300999613 wiederholt. Bis zu dessen Abschluss bleibt die vollständige Kernfreigabe offen.
+Windows 46296888577: 74/74 Tests, pluginval Strictness 8 und Paketprüfungen bestanden. Linux 46296885901: tatsächlicher Prozessor Release 22/22 und ASan/UBSan 22/22 bestanden; Kern zunächst 70/72. Die zwei historischen Vergleiche bestehen nach nachgewiesener O1/O2-Prüfkonfigurationskorrektur vollständig in Lauf 46300999613. Damit 72/72 eindeutige instrumentierte Kernprüfungen bestanden, ohne ausgelassene Fälle. Zusammenführung, genaue Produktquellen und verbleibende Grenzen: [QUALIFICATION.json](production/3.0/QUALIFICATION.json).
 
 Aktuelles Windows-Paket SHA-256: `a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f`.

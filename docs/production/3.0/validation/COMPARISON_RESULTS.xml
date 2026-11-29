@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="2"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="runnervm3lb7s"
+	time="1309"
+	timestamp="2026-11-29T19:28:45"
+	>
+	<testcase name="ChordDispositionComparison" classname="ChordDispositionComparison" time="624.531" status="run">
+		<properties/>
+		<system-out>243 128-bar A/B cases; 486 block comparisons; 72 transposed adapter renderings; 198 changed cases; 44781 open realizations; 21834 realizations with omissions
+</system-out>
+	</testcase>
+	<testcase name="HarmonyDataRegression" classname="HarmonyDataRegression" time="1309.5" status="run">
+		<properties/>
+		<system-out>1008 complete 64-bar MIDI regressions; 2016 alternate-block comparisons; full catalog facts equal
+</system-out>
+	</testcase>
+</testsuite>

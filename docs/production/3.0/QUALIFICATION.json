@@ -1,0 +1,53 @@
+{
+  "version": "3.0",
+  "musically_accepted_reference": "5ed30a1ef206faa4f10632e27e569b9280e0bb37",
+  "product_source_commit": "a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a",
+  "source_tree": "ea4a607eb8ab6a6a962b0b934f1561121c000181",
+  "data_tree": "2255c35eeb3c2ab58533a3e8509579e42af429fd",
+  "product_sources_unchanged_during_final_comparison_correction": true,
+  "core_sanitizer": {
+    "total_unique_passed": 72,
+    "original_run": 46296885901,
+    "original_passed": 70,
+    "complete_recheck_run": 46300999613,
+    "rechecked_passed": [
+      "ChordDispositionComparison",
+      "HarmonyDataRegression"
+    ],
+    "comparison_configuration_commit": "8f4ea35fcffa9570d86e69ab2199cb3cde50c1bc",
+    "asan": true,
+    "ubsan": true,
+    "leak_detection": true,
+    "no_test_omitted": true
+  },
+  "processor": {
+    "run": 46296885901,
+    "release_passed": 22,
+    "asan_ubsan_passed": 22,
+    "gui_process_leak_detection": false
+  },
+  "windows": {
+    "run": 46296888577,
+    "passed": 74,
+    "pluginval_strictness": 8,
+    "pluginval_success": true,
+    "artifact_id": 15324134430,
+    "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46296888577/artifacts/15324134430",
+    "package_sha256": "a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f",
+    "version": "3.0",
+    "architecture": "x64",
+    "class_ids_unchanged": true
+  },
+  "accepted_reference_regression": {
+    "exact_generator_comparisons": 1831,
+    "processor_stream_hash_comparisons": 240
+  },
+  "limits": [
+    "Rare CPU spikes not fully causally assigned; start practical host validation at 1024 samples.",
+    "Historical Studio One crash/range/patch observations not causally resolved without original host data.",
+    "Cold seek lacks actual musical prehistory.",
+    "No universal guarantee across hosts, external instruments or small buffer deadlines."
+  ],
+  "official_release_created": false,
+  "tag_created": false
+}

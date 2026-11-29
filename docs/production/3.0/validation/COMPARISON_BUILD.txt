@@ -1,0 +1,52 @@
+Change Dir: '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+
+Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile -j2 HarmonyDataProbe ChordDispositionProbe
+/usr/local/bin/cmake -P /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles/VerifyGlobs.cmake
+/usr/local/bin/cmake -S/home/runner/work/Stromscore-vst/Stromscore-vst -B/home/runner/work/Stromscore-vst/Stromscore-vst/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/bin/gmake  -f CMakeFiles/Makefile2 HarmonyDataProbe
+gmake[1]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/local/bin/cmake -P /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles/VerifyGlobs.cmake
+/usr/local/bin/cmake -S/home/runner/work/Stromscore-vst/Stromscore-vst -B/home/runner/work/Stromscore-vst/Stromscore-vst/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/local/bin/cmake -E cmake_progress_start /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles 2
+/usr/bin/gmake  -f CMakeFiles/Makefile2 CMakeFiles/HarmonyDataProbe.dir/all
+gmake[2]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/bin/gmake  -f CMakeFiles/HarmonyDataProbe.dir/build.make CMakeFiles/HarmonyDataProbe.dir/depend
+gmake[3]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+cd /home/runner/work/Stromscore-vst/Stromscore-vst/build && /usr/local/bin/cmake -E cmake_depends "Unix Makefiles" /home/runner/work/Stromscore-vst/Stromscore-vst /home/runner/work/Stromscore-vst/Stromscore-vst /home/runner/work/Stromscore-vst/Stromscore-vst/build /home/runner/work/Stromscore-vst/Stromscore-vst/build /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles/HarmonyDataProbe.dir/DependInfo.cmake "--color=" HarmonyDataProbe
+gmake[3]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/bin/gmake  -f CMakeFiles/HarmonyDataProbe.dir/build.make CMakeFiles/HarmonyDataProbe.dir/build
+gmake[3]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+[ 50%] Building CXX object CMakeFiles/HarmonyDataProbe.dir/tools/harmony_catalog_probe.cpp.o
+/usr/bin/c++  -I/home/runner/work/Stromscore-vst/Stromscore-vst/build/harmony-import-headers/historical -I/home/runner/work/Stromscore-vst/Stromscore-vst/Source -fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer -O1 -g1 -DNDEBUG -std=gnu++17 -O2 -MD -MT CMakeFiles/HarmonyDataProbe.dir/tools/harmony_catalog_probe.cpp.o -MF CMakeFiles/HarmonyDataProbe.dir/tools/harmony_catalog_probe.cpp.o.d -o CMakeFiles/HarmonyDataProbe.dir/tools/harmony_catalog_probe.cpp.o -c /home/runner/work/Stromscore-vst/Stromscore-vst/tools/harmony_catalog_probe.cpp
+[100%] Linking CXX executable HarmonyDataProbe
+/usr/local/bin/cmake -E cmake_link_script CMakeFiles/HarmonyDataProbe.dir/link.txt --verbose=1
+/usr/bin/c++ -fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer -O1 -g1 -DNDEBUG -Wl,--dependency-file=CMakeFiles/HarmonyDataProbe.dir/link.d CMakeFiles/HarmonyDataProbe.dir/tools/harmony_catalog_probe.cpp.o -o HarmonyDataProbe
+gmake[3]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+[100%] Built target HarmonyDataProbe
+gmake[2]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/local/bin/cmake -E cmake_progress_start /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles 0
+gmake[1]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/bin/gmake  -f CMakeFiles/Makefile2 ChordDispositionProbe
+gmake[1]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/local/bin/cmake -P /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles/VerifyGlobs.cmake
+/usr/local/bin/cmake -S/home/runner/work/Stromscore-vst/Stromscore-vst -B/home/runner/work/Stromscore-vst/Stromscore-vst/build --check-build-system CMakeFiles/Makefile.cmake 0
+/usr/local/bin/cmake -E cmake_progress_start /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles 2
+/usr/bin/gmake  -f CMakeFiles/Makefile2 CMakeFiles/ChordDispositionProbe.dir/all
+gmake[2]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/bin/gmake  -f CMakeFiles/ChordDispositionProbe.dir/build.make CMakeFiles/ChordDispositionProbe.dir/depend
+gmake[3]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+cd /home/runner/work/Stromscore-vst/Stromscore-vst/build && /usr/local/bin/cmake -E cmake_depends "Unix Makefiles" /home/runner/work/Stromscore-vst/Stromscore-vst /home/runner/work/Stromscore-vst/Stromscore-vst /home/runner/work/Stromscore-vst/Stromscore-vst/build /home/runner/work/Stromscore-vst/Stromscore-vst/build /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles/ChordDispositionProbe.dir/DependInfo.cmake "--color=" ChordDispositionProbe
+gmake[3]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/bin/gmake  -f CMakeFiles/ChordDispositionProbe.dir/build.make CMakeFiles/ChordDispositionProbe.dir/build
+gmake[3]: Entering directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+[ 50%] Building CXX object CMakeFiles/ChordDispositionProbe.dir/tools/chord_disposition_probe.cpp.o
+/usr/bin/c++ -DDISPOSITION_DIAGNOSTICS=1 -I/home/runner/work/Stromscore-vst/Stromscore-vst/build/harmony-import-headers/historical -I/home/runner/work/Stromscore-vst/Stromscore-vst/Source -fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer -O1 -g1 -DNDEBUG -std=gnu++17 -O2 -MD -MT CMakeFiles/ChordDispositionProbe.dir/tools/chord_disposition_probe.cpp.o -MF CMakeFiles/ChordDispositionProbe.dir/tools/chord_disposition_probe.cpp.o.d -o CMakeFiles/ChordDispositionProbe.dir/tools/chord_disposition_probe.cpp.o -c /home/runner/work/Stromscore-vst/Stromscore-vst/tools/chord_disposition_probe.cpp
+[100%] Linking CXX executable ChordDispositionProbe
+/usr/local/bin/cmake -E cmake_link_script CMakeFiles/ChordDispositionProbe.dir/link.txt --verbose=1
+/usr/bin/c++ -fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer -O1 -g1 -DNDEBUG -Wl,--dependency-file=CMakeFiles/ChordDispositionProbe.dir/link.d CMakeFiles/ChordDispositionProbe.dir/tools/chord_disposition_probe.cpp.o -o ChordDispositionProbe
+gmake[3]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+[100%] Built target ChordDispositionProbe
+gmake[2]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+/usr/local/bin/cmake -E cmake_progress_start /home/runner/work/Stromscore-vst/Stromscore-vst/build/CMakeFiles 0
+gmake[1]: Leaving directory '/home/runner/work/Stromscore-vst/Stromscore-vst/build'
+
