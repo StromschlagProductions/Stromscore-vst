@@ -53,14 +53,14 @@ void DrumEditor::setPalette(juce::Colour bg,juce::Colour panel,juce::Colour line
 void DrumEditor::resized(){
  enabled.setBounds(18,44,130,28);channel.setBounds(212,44,82,28);length.setBounds(368,44,180,28);presets.setBounds(680,44,240,28);clear.setBounds(getWidth()-142,44,124,28);
  grid.setBounds(436,108,getWidth()-448,408);
- for(int i=0;i<12;++i){const int y=132+i*32;auto& r=rows[i];r.name.setBounds(18,y+3,126,25);r.note.setBounds(152,y+3,94,25);r.velocity.setBounds(254,y+3,108,25);r.mute.setBounds(370,y+3,24,25);r.clear.setBounds(400,y+3,24,25);}
+ for(int i=0;i<12;++i){const int y=132+i*32;auto& r=rows[i];r.name.setBounds(18,y+3,126,25);r.note.setBounds(152,y+3,118,25);r.velocity.setBounds(278,y+3,84,25);r.mute.setBounds(370,y+3,24,25);r.clear.setBounds(400,y+3,24,25);}
  discard.setBounds(getWidth()-274,getHeight()-42,120,28);confirm.setBounds(getWidth()-146,getHeight()-42,128,28);
 }
 void DrumEditor::paint(juce::Graphics& g){
  g.fillAll(background);g.setColour(textColour);g.setFont(juce::FontOptions(18.f,juce::Font::bold));g.drawText("DRUM SEQUENCER",18,8,400,28,juce::Justification::centredLeft);
  g.setColour(dimColour);g.setFont(juce::FontOptions(11.f));g.drawText(juce::String(juce::CharPointer_UTF8("MIDI · 12 SPUREN · FESTES SECHZEHNTELRASTER")),436,12,650,20,juce::Justification::centredRight);
  g.drawText("KANAL",160,46,50,24,juce::Justification::centredLeft);g.drawText("LAENGE",310,46,56,24,juce::Justification::centredLeft);
- g.drawText("INSTRUMENT",18,108,126,20,juce::Justification::centredLeft);g.drawText("MIDI-NOTE",152,108,94,20,juce::Justification::centredLeft);g.drawText("VELOCITY",254,108,108,20,juce::Justification::centredLeft);
+ g.drawText("INSTRUMENT",18,108,126,20,juce::Justification::centredLeft);g.drawText("MIDI-NOTE",152,108,118,20,juce::Justification::centredLeft);g.drawText("VELOCITY",278,108,84,20,juce::Justification::centredLeft);
  for(int i=0;i<12;++i){g.setColour(i%2?panelColour:background);g.fillRect(12,132+i*32,getWidth()-24,32);g.setColour(lineColour.withAlpha(.45f));g.drawHorizontalLine(163+i*32,12.f,static_cast<float>(getWidth()-12));}
  g.setColour(dimColour);g.setFont(juce::FontOptions(11.f));
  if(pending){g.setColour(accentColour);g.drawText(question,18,getHeight()-44,getWidth()-310,30,juce::Justification::centredLeft);}

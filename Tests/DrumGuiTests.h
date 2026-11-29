@@ -6,7 +6,7 @@ class DrumGuiCheck final:private juce::Timer {
  juce::TextButton& button(const char* id){auto* b=dynamic_cast<juce::TextButton*>(&find(id));CHECK(b);return *b;}
  juce::ComboBox& combo(const char* id){auto* c=dynamic_cast<juce::ComboBox*>(&find(id));CHECK(c);return *c;}
  void click(const char* id){waitingForClick=true;button(id).triggerClick();juce::MessageManager::callAsync([this]{waitingForClick=false;});}
- void shot(const char* name){if(directory.isEmpty())return;juce::File folder(directory);folder.createDirectory();auto stream=folder.getChildFile(name).createOutputStream();CHECK(stream);juce::PNGImageFormat png;CHECK(png.writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*stream));}
+ void shot(const char* name){if(directory.isEmpty())return;juce::File folder(directory);folder.createDirectory();auto stream=folder.getChildFile(name).createOutputStream();CHECK(stream);CHECK(stream->setPosition(0)&&stream->truncate().wasOk());juce::PNGImageFormat png;CHECK(png.writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*stream));}
  void gridClick(int row,int col,bool right=false){auto& grid=find("drum-grid");const int length=processor.drums.document().settings.length;
   const juce::Point<float> pos((col+.5f)*grid.getWidth()/length,24+row*32+15.f);const auto time=juce::Time::getCurrentTime();
   juce::MouseEvent e(juce::Desktop::getInstance().getMainMouseSource(),pos,juce::ModifierKeys(right?juce::ModifierKeys::rightButtonModifier:juce::ModifierKeys::leftButtonModifier),1,0,0,0,0,&grid,&grid,time,pos,time,1,false);grid.mouseDown(e);}
