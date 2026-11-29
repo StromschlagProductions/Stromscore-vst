@@ -94,14 +94,14 @@ ist der Teil ab 80 % rot.
 Schlag (Vorgabe), am nächsten Takt, alle 2 oder alle 4 Takte. Gehaltene Töne der alten Stimmung enden genau dort, der Arp läuft im Takt
 weiter. Kleine Bewegungen lösen keinen Wechsel aus, solange die laufende Wendung noch passt.
 
-**Vorrat:** 48 Wendungen, von Lauern, Trauer, Unruhigem Schlaf und Grusel über Verfolgung, Sog, Achse, Ermittlung, Geheimnis,
+**Neutraler Score-Grundvorrat:** 48 Wendungen, von Lauern, Trauer, Unruhigem Schlaf und Grusel über Verfolgung, Sog, Achse, Ermittlung, Geheimnis,
 Wurmloch, Fremde Orte, Synth-Nächte und Funk bis zu Schneelinien, Gleiten, Offenen Quinten, Sehnsucht, Romantik, Terrassen,
 Erhabenem, Heiterkeit, Western, Abenteuer, Erhebung, Fanfare und Triumph. Welche Wendungen an der aktuellen Stelle in Frage kommen,
 zeigt die Akkord-Anzeige unter „Hier“. Fährst du mit der Maus über das Feld, erscheinen klein die Wendungen, die dort am nächsten
 liegen; rechts oben in der Akkord-Anzeige stehen der nächste Akkord und eine Leiste bis zum Wechsel.
 
 **Genre:** Zwei Knöpfe neben STIMMUNG wählen das Vokabular. **Score** enthält die Wendungen für Filmmusik. **80er Pop-Rock**
-enthält 36 eigene Wendungen mit Powerchord-Riffs, Hi-NRG- und Galopp-Bass, SID-Arpeggios, gehackten Flächen, dunklen Synth-Nächten und
+enthält 39 eigene Wendungen mit Powerchord-Riffs, Hi-NRG- und Galopp-Bass, SID-Arpeggios, gehackten Flächen, dunklen Synth-Nächten und
 Hymnen, dazu Disco-Funk und Fernsehmusik um 1980: Septakkorde über Oktav-Bass, Quintfall-Sequenzen in Moll wie bei einem Teufelsgeiger,
 sehnsüchtige Balladen und eine italienische Serenade. Die neun neuen Studien ergänzen Wang Chungs Album-Pop (auch Dance Hall Days, Everybody Have Fun Tonight, Hypnotize Me und Let’s Go als stilistische Bezüge), Billy Idol/Steve Stevens, Frankie Goes to Hollywood/Trevor Horn sowie Men at Work/Colin Hay. Sie bringen eigene Zweitakt-Hooks mit Pausen und unterschiedlichen Konturen mit. Alle anderen Funktionen bleiben gleich, auch die
 eigene Folge, die dann den Pop-Rock-Stil leiht.
@@ -112,7 +112,7 @@ CC-Knopf lässt sich die Zuordnung ändern oder abschalten.
 
 ## Wendungsinfo und volle Akkordfarben
 
-**Wendungsinfo** neben der Akkordanzeige erklärt alle 48 Score- und 36 Pop-Rock-Wendungen: die tatsächliche Akkordfolge in deiner Tonart, bevorzugte Muster, Instrumentierung und stilistische Bezüge. Im Fenster kannst du den ganzen Vorrat durchsehen. Die Zuordnungen sind eigene Deutungen des gelieferten Katalogs, keine Transkriptionen oder behaupteten Original-Akkordfolgen der genannten Künstler. Ausführlich: [Wendungsübersicht](docs/WENDUNGEN.md).
+**Wendungsinfo** neben der Akkordanzeige erklärt die Wendungen und ihre Akkordfolgen: die tatsächliche Akkordfolge in deiner Tonart, bevorzugte Muster, Instrumentierung und stilistische Bezüge. Im Fenster kannst du den ganzen Vorrat durchsehen. Die Zuordnungen sind eigene Deutungen des gelieferten Katalogs, keine Transkriptionen oder behaupteten Original-Akkordfolgen der genannten Künstler. Der aktuelle Vorrat steht in der Wendungsinfo im Plugin. Die [Wendungsübersicht](docs/WENDUNGEN.md) dokumentiert den ursprünglichen Grundvorrat; die zusätzlichen Stilprofile sind im [3.0-Abschnitt](#stil-30) beschrieben.
 
 ![Wendungsinfo](docs/oberflaeche-wendungsinfo.png)
 
