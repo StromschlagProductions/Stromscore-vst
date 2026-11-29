@@ -15,8 +15,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Konfigurieren
-        run: cmake -B build -A x64
+        run: cmake -B build -A x64 -DBUILD_TESTING=OFF
       - name: Screenshot-Werkzeug bauen
         run: cmake --build build --config Release --target StromscoreScreenshot --parallel
       - name: Aufnehmen
