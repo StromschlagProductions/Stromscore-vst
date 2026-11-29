@@ -868,7 +868,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         content.addAndMakeVisible (l);
     };
     label (padLabel, u8 ("STIMMUNG"), juce::Justification::centredLeft);
-    label (profileLabel, "KOMPONIST", juce::Justification::centredLeft);
+    label (profileLabel, "STIL", juce::Justification::centredLeft);
     label (keyLabel, "TONART", juce::Justification::centredLeft);
     label (meterLabel, "TAKT", juce::Justification::centredLeft);
     label (variationLabel, "VARIATION", juce::Justification::centredLeft);
@@ -949,7 +949,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     // Menu order is presentation only. Item IDs retain the parameter's stable identities.
     const auto profileNames=StromscoreProcessor::profileNames();
     for(int id:{0,3,1,6,2,4,5})profileBox.addItem(profileNames[id],id+1);
-    profileBox.setName("Komponist");profileBox.setComponentID("komponist");
+    profileBox.setName("Stil");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
     profileBox.setTooltip(u8("Neutral: freie Komposition. John Barry: eigenes Score-Vokabular. John Williams: charakteristische Harmonik und koordinierte Bass-/Kurzflächenfiguren. Herrmann: bisherige Harmoniepräferenzen. Profilwechsel beginnt eine neue musikalische Planung. Manuelle Spielweisen und eigene Akkorde bleiben erhalten. Pop-Rock bleibt unverändert."));
     content.addAndMakeVisible(profileBox);

@@ -1,6 +1,6 @@
 # STROMSCORE – Audio Drama Underscore Inspirator
 
-**Version 2.1:** Fahrtrouten mit vier Wegpunkten und Kurvengriffen, frei eingebbare Taktzahlen, automatisierbarer Szenenabschluss und vorbereitendes Neuwürfeln. [Bedienung und Grenzen](docs/releases/2.1.md).
+**Version 3.0:** Abgeschlossene Produktionsversion mit gemeinsamem Kompositionskern, Stilprofilen und optionalem Drum-Sequencer. [Release-Hinweise und Installation](docs/releases/3.0.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dunkel.png">
@@ -25,7 +25,7 @@ klassischer Hörspiele. Daraus ist ein Vorrat an Wendungen entstanden: Akkordfol
 Melodien bekannter Stücke werden nicht nachgebaut. Das Ziel: Szenen so zu untermalen, wie ich es selbst tun würde, und das einfacher
 zu machen.
 
-**Stand:** Forschungsphase. Bedienung und Klang werden mit jeder Version weiter verfeinert.
+**Stand:** Entwicklung abgeschlossen. Der musikalische Funktionsumfang ist abgenommen.
 
 **⬇ Download (Windows · VST3):** https://github.com/StromschlagProductions/Stromscore-vst/releases/latest
 

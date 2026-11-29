@@ -198,7 +198,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
         layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "weg"+String(i)+axis, 1 }, "Wegpunkt "+String(i+1)+axis, NormalisableRange<float>(0,1), .5f));
     for (int i=0;i<5;++i) for (auto axis : { "X", "Y" })
         layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "bogen"+String(i)+axis, 1 }, "Bogen "+String(i+1)+axis, NormalisableRange<float>(-1,1), 0));
-    layout.add(std::make_unique<AudioParameterChoice>(ParameterID{"komponist",1},"Komponist",profileNames(),0));
+    layout.add(std::make_unique<AudioParameterChoice>(ParameterID{"komponist",1},"Stil",profileNames(),0));
     return layout;
 }
 

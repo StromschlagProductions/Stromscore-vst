@@ -194,10 +194,12 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "DrumProcessorTests.h"
 #include "GoldsmithProcessorTests.h"
 #include "DrumGuiTests.h"
+#include "ProductionReadinessTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==2&&std::string(argv[1])=="--production-readiness")return testProductionReadiness();
     if(argc>=2&&std::string(argv[1])=="--drums-gui")return testDrumGui(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--drums")return testDrumProcessor();
     if(argc>=2&&std::string(argv[1])=="--stich-modes")return testStichProcessor(argc>2?argv[2]:nullptr);

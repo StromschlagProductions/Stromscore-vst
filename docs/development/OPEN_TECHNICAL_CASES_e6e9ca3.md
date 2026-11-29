@@ -35,3 +35,7 @@ Keine spekulativen Reparaturen und keine ungezielten Architekturänderungen. Zun
 Nach vollständigem Studio-One-Neustart sind die zuvor mehrfach beobachteten Plugin-Fehlermeldungen bislang nicht erneut aufgetreten. Die frühere kanalabhängige Bass-Stille könnte nach Anwenderprüfung zumindest teilweise durch eine versehentlich auf +2 statt −2 gesetzte Oktavverschiebung erklärt werden. Beides ist **kein abschließender Ursachennachweis**; die Fälle werden nicht als gelöst geschlossen. Die unerwartet deaktivierten Tonumfangsschalter bleiben ebenfalls ungeklärt.
 
 Der bei Goldsmith P1 nachgewiesene und korrigierte negative Arpeggio-Arrayindex bleibt ein möglicher Zusammenhang für die spätere Stabilitätsuntersuchung. Ohne passende Reproduktion, Hostprotokoll oder vergleichbaren Stacktrace wird er nicht als Ursache der Studio-One-Fehlermeldungen deklariert. Die gezielte Goldsmith-Bass-/Tupferkorrektur beginnt keine allgemeine Stabilitäts- oder Performance-Refaktorierung. Automatische orchestrale CC-Phrasierung ist nicht Bestandteil dieses Pakets.
+
+## Abschlussauftrag 3.0
+
+Der musikalische Funktionsumfang ist durch den Auftraggeber abgenommen und abgeschlossen. Die gezielte technische Abschlussprüfung und ihre Grenzen stehen in [PRUEFUNG-3.0](../PRUEFUNG-3.0.md). Die zusätzlichen automatisierten Kanal-/Range-Regressionen ersetzen weder den historischen Ursachenvergleich noch einen Studio-One-Host-Trace; die ursprünglichen Beobachtungen werden nicht als kausal gelöst umetikettiert.
