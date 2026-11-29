@@ -169,7 +169,7 @@ jobs:
           mkdir build
           tar -xzf sanitizer-runtime.tar.gz -C build
       - name: Isolate only the two failing inputs and compiler controls
-        run: python3 scripts/diagnose_historical_comparisons.py
+        run: python3 scripts/diagnose_historical_comparisons.py --passing-only
       - name: Preserve diagnosis
         if: always()
         uses: actions/upload-artifact@v4

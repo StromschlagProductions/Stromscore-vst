@@ -1,0 +1,155 @@
+[
+  {
+    "case": "harmony",
+    "variant": "existing-current-O1-asan",
+    "reference_revision": "1a58273",
+    "sha256": "cf5dd6ec388e327c5b2634a0bdae50627e83cb114fc78e62298a36df37dd5995",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony",
+    "variant": "reference-O2",
+    "reference_revision": "1a58273",
+    "sha256": "cf5dd6ec388e327c5b2634a0bdae50627e83cb114fc78e62298a36df37dd5995",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony",
+    "variant": "reference-O1-asan",
+    "reference_revision": "1a58273",
+    "sha256": "cf5dd6ec388e327c5b2634a0bdae50627e83cb114fc78e62298a36df37dd5995",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony",
+    "variant": "current-O1",
+    "reference_revision": "1a58273",
+    "sha256": "cf5dd6ec388e327c5b2634a0bdae50627e83cb114fc78e62298a36df37dd5995",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony",
+    "variant": "current-O2",
+    "reference_revision": "1a58273",
+    "sha256": "cf5dd6ec388e327c5b2634a0bdae50627e83cb114fc78e62298a36df37dd5995",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony",
+    "variant": "current-O2-asan",
+    "reference_revision": "1a58273",
+    "sha256": "cf5dd6ec388e327c5b2634a0bdae50627e83cb114fc78e62298a36df37dd5995",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "disposition",
+    "variant": "existing-current-O1-asan",
+    "reference_revision": "2a7e55d",
+    "sha256": "6cdf1dbaff0c0b6ccdac054f30b2225a76a5258cc5f1e04f1795542f6d400197",
+    "equal_reference": false,
+    "same_non_temporal_event_multiset": false,
+    "removed_count": 2,
+    "added_count": 0,
+    "removed": [
+      "13680000,7,58,102,0,6",
+      "13688000,7,58,0,0,6"
+    ],
+    "added": []
+  },
+  {
+    "case": "disposition",
+    "variant": "reference-O2",
+    "reference_revision": "2a7e55d",
+    "sha256": "f54c45d18bfe219d2f8064467798ad1bc09718049e4594002546d834f8a95a8a",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "disposition",
+    "variant": "reference-O1-asan",
+    "reference_revision": "2a7e55d",
+    "sha256": "6cdf1dbaff0c0b6ccdac054f30b2225a76a5258cc5f1e04f1795542f6d400197",
+    "equal_reference": false,
+    "same_non_temporal_event_multiset": false,
+    "removed_count": 2,
+    "added_count": 0,
+    "removed": [
+      "13680000,7,58,102,0,6",
+      "13688000,7,58,0,0,6"
+    ],
+    "added": []
+  },
+  {
+    "case": "disposition",
+    "variant": "current-O1",
+    "reference_revision": "2a7e55d",
+    "sha256": "6cdf1dbaff0c0b6ccdac054f30b2225a76a5258cc5f1e04f1795542f6d400197",
+    "equal_reference": false,
+    "same_non_temporal_event_multiset": false,
+    "removed_count": 2,
+    "added_count": 0,
+    "removed": [
+      "13680000,7,58,102,0,6",
+      "13688000,7,58,0,0,6"
+    ],
+    "added": []
+  },
+  {
+    "case": "disposition",
+    "variant": "current-O2",
+    "reference_revision": "2a7e55d",
+    "sha256": "f54c45d18bfe219d2f8064467798ad1bc09718049e4594002546d834f8a95a8a",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "disposition",
+    "variant": "current-O2-asan",
+    "reference_revision": "2a7e55d",
+    "sha256": "f54c45d18bfe219d2f8064467798ad1bc09718049e4594002546d834f8a95a8a",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  }
+]

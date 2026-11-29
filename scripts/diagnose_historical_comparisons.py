@@ -5,9 +5,10 @@ controls against pinned historical headers. Product sources are never changed.
 from pathlib import Path
 import subprocess,json,collections,hashlib,argparse,os
 from reference_headers import header_snapshot
-p=argparse.ArgumentParser();p.add_argument('--build',default='build');p.add_argument('--output',default='comparison-diagnosis');a=p.parse_args();root=Path(__file__).resolve().parents[1];out=Path(a.output).resolve();out.mkdir(parents=True,exist_ok=True);build=Path(a.build).resolve();records=[]
+p=argparse.ArgumentParser();p.add_argument('--build',default='build');p.add_argument('--output',default='comparison-diagnosis');p.add_argument('--passing-only',action='store_true');a=p.parse_args();root=Path(__file__).resolve().parents[1];out=Path(a.output).resolve();out.mkdir(parents=True,exist_ok=True);build=Path(a.build).resolve();records=[]
 sanitizers=['-fsanitize=address,undefined','-fno-sanitize-recover=undefined','-fno-omit-frame-pointer']
 cases=[('harmony','1a58273','harmony_catalog_probe.cpp','HarmonyDataProbe',['0','47','0','512','0','0']),('disposition','2a7e55d','chord_disposition_probe.cpp','ChordDispositionProbe',['8','512','90','0','0'])]
+if a.passing_only:cases=[('harmony-passing','1a58273','harmony_catalog_probe.cpp','HarmonyDataProbe',['0','47','0','512','0','1'])]
 for name,revision,source,existing,args in cases:
  old=out/(name+'-headers');old.mkdir(exist_ok=True)
  for path,data in header_snapshot(root,revision).items():(old/path).write_bytes(data)
