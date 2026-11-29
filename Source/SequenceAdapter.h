@@ -2,12 +2,14 @@ void prepareLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventL
 {
  using namespace composition;
  if(leadEvent.ready&&(time>=leadEvent.end()||!on[kMelodie]||!s.melodyMotif||!sequenceRoute(OutMelody,s))){releaseSequence(OutMelody,offset,out);leadEvent.ready=false;}
+ if(leadEvent.ready&&leadEvent.figure.contexts&&!sequenceFits(leadEvent.use(),leadEvent.begin,s,OutMelody)){releaseSequence(OutMelody,offset,out);leadEvent.ready=false;}
  if(!sequenceStrategy(s)||!s.policy.sequences.leads||!s.melodyMotif||!on[kMelodie]||!sequenceRoute(OutMelody,s))return;
  const auto slot=std::max<int64_t>(0,(time-sceneTime)/s.policy.sequences.eventSpacing);
  if(slot==leadEventSlot)return;leadEventSlot=slot;
  const auto& memory=voice(OutTupfer).motif;const auto& material=memory.material(motifCatalog);
  if(slot%4!=2)return;
- const auto begin=sceneTime+slot*s.policy.sequences.eventSpacing+4*musicaltime::quarter;
+ auto begin=sceneTime+slot*s.policy.sequences.eventSpacing+4*musicaltime::quarter;
+ if(s.policy.sequences.leadCount&&s.policy.sequences.leads[0].contexts){const auto p=locate(time);begin=p.chordStartTime>=time?p.chordStartTime:p.chordEndTime;}
  if(time>begin)return;
  int exposition=0;for(int i=0;i<s.policy.sequences.eventCount;++i)if(static_cast<unsigned>(s.policy.sequences.events[i].id)==material.vocabularyId)exposition=s.policy.sequences.events[i].exposition;
  const auto chord=chordFor(locate(begin),kMelodie,s);float best=-1;FigureEventPlan chosen;
@@ -27,6 +29,7 @@ void prepareLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventL
 void renderLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
 {
  if(!leadEvent.ready||!on[kMelodie]||!s.melodyMotif||time>=leadEvent.end())return;
+ if(leadEvent.figure.contexts&&time==leadEvent.begin&&outputSounding(OutCounter)){leadEvent.ready=false;return;}
  const auto use=leadEvent.use();const int i=use.index(time);if(i<0)return;
  if(!sequenceFits(use,leadEvent.begin,s,OutMelody)){leadEvent.ready=false;releaseSequence(OutMelody,offset,out);return;}
  const auto& hit=leadEvent.figure.attacks[i];const auto duration=composition::articulatedLength(hit.duration,hit.duration,s.melodyLegato);
@@ -90,7 +93,7 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
       limits[n]=std::min(source.attacks[n].duration,pos.chordEndTime-(begin+source.attacks[n].at));
       for(int pc=0;pc<12;++pc){auto trial=source;trial.pitches[n]=(pc-anchor-oct+120)%12;
        if((source.functions[n]=='F'||source.functions[n]=='U')&&composition::pitchBit(pc)!=composition::pitchBit(anchor+source.pitches[n]+oct))continue;
-       if(sequencePitch(trial,n,c,s,anchor))masks[n]|=composition::pitchBit(pc);}
+       if(sequencePitch(trial,n,c,s,anchor,begin+source.attacks[n].at))masks[n]|=composition::pitchBit(pc);}
       compatible&=masks[n]!=0;
      }
      if(!compatible)continue;
@@ -107,7 +110,7 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
   }
  }
  // A real echo is an explicit request, never an accidental catalog lookup.
- if(ordinal%4==3&&figureHistory.count&&time-figureHistory.tones[figureHistory.count-1].at<4*musicaltime::quarter){
+ if(s.policy.sequences.echo&&ordinal%4==3&&figureHistory.count&&time-figureHistory.tones[figureHistory.count-1].at<4*musicaltime::quarter){
   const int operation=static_cast<int>((ordinal/4+s.variation)%4),wanted=operation==1?1:operation==2?3:2;
   if(figureHistory.count>=wanted){const int first=figureHistory.count-wanted;const auto& initial=figureHistory.tones[first];
    SequenceSource echo=s.policy.sequences.events[0];echo.id=4301+operation;echo.reference="DS-TO echo";echo.count=echo.tones=wanted;echo.contextMask=initial.context;echo.major=initial.major;echo.sourceIntents=true;
@@ -161,9 +164,11 @@ void renderFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Event
 bool sequenceEligible(int output,const Settings& s)const
 {
  if(!sequenceStrategy(s))return false;
+ if(layerOwns(output,s))return false;
  if(output==OutBassShort)return s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0;
  if(output==OutArp)return s.arpFigure==ArpAuto&&s.arpRate==RateAuto&&s.follow[kArp];
- if(output==OutCounter||output==OutTupfer)return true;
+ if(output==OutCounter)return s.policy.sequences.dialogFigures;
+ if(output==OutTupfer)return true;
  if(output==OutPadShort)return s.padPattern==PadAuto;
  return false;
 }
@@ -202,7 +207,7 @@ void prepareSequencePedal(musicaltime::Tick time,const Settings& s,int offset,Ev
  using namespace composition;
  PedalPlan plan;plan.begin=sceneTime;plan.end=time+64*musicaltime::sixteenth*meter.len;plan.pitchClass=s.key;
  plan.relation=BassRelation::independentPedal;
- bool eligible=!sequenceBassless(s)&&on[kBass]&&s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0&&!bassRest&&!sceneEnded;
+ bool eligible=!layerOwns(OutBassLong,s)&&!sequenceBassless(s)&&on[kBass]&&s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0&&!bassRest&&!sceneEnded;
  for(int i=0;i<W().n;++i){const auto& c=W().ch[i];unsigned tones=0;for(int n=0;n<kShapes[c.type].n;++n)tones|=pitchBit(s.key+c.root+kShapes[c.type].iv[n]);
   const int bass=c.bass<0?-1:(s.key+c.bass)%12;
   // Only an explicitly authored tonic pedal authorizes a dissonance here.
@@ -234,8 +239,19 @@ void prepareSequencePedal(musicaltime::Tick time,const Settings& s,int offset,Ev
 }
 // A is tested against the sounding chord; T against the declared harmonic context.
 // U/F is permission attached to this exact source and matching reference chord only.
-bool sequencePitch(const composition::SequenceSource& source,int tone,const Chord& c,const Settings& s,int base)const
+bool sequencePitch(const composition::SequenceSource& source,int tone,const Chord& c,const Settings& s,int base,musicaltime::Tick at)const
 {
+ if(source.contexts){
+  if((base-s.key)%12!=0)return false; // only whole-figure octaves of the source
+  const int slot=locate(at).chordIdx,harmony=static_cast<int>(W().id);
+  int lo=0,hi=source.contextCount;
+  while(lo<hi){const int mid=lo+(hi-lo)/2;const auto& p=source.contexts[mid];
+   if(p.harmony<harmony||(p.harmony==harmony&&p.slot<slot))lo=mid+1;else hi=mid;}
+  if(lo==source.contextCount)return false;
+  const auto& permission=source.contexts[lo];
+  return permission.harmony==harmony&&permission.slot==slot
+   &&(permission.tones[tone]&composition::pitchBit(base+source.pitches[tone]-s.key))!=0;
+ }
  // Chord-bound degrees retain their reference root. An independent cell may
  // reinterpret a shared tone's function; a root-bass recipe must not do so.
  if(source.chordBound&&(base%12+12)%12!=(s.key+c.root)%12)return false;
@@ -260,6 +276,7 @@ bool sequencePitch(const composition::SequenceSource& source,int tone,const Chor
 bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,const Settings& s,int output)const
 {
  using namespace composition;const auto& source=*use.source;auto track=outputDescription(s,output).track;
+ if(source.outputs&&!(source.outputs&(1u<<output)))return false;
  RoleNeed need;need.role=output==OutMelody?MusicalRole::lead:MusicalRole::accompaniment;need.style=track.style;
  int lo=127,hi=0;auto min=source.attacks[0].duration,max=min;
  for(int n=0;n<source.tones;++n){const int pitch=use.base+source.pitch(n,begin,use.origin)+12*octaveOf(output);lo=std::min(lo,pitch);hi=std::max(hi,pitch);}
@@ -272,11 +289,11 @@ bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,co
   if(source.functions[tone]=='V'){
    const auto next=use.next(at+musicaltime::Tick{1});const int index=use.index(next);if(index<0)return false;
    const int target=use.tone(next,index);if(std::abs(source.pitch(target,next,use.origin)-realized.pitches[tone])>2||source.functions[target]!='A')return false;
-   if(!sequencePitch(source,target,chordFor(locate(next),kOutputLayer[output],s),s,use.base))return false;
+   if(!sequencePitch(source,target,chordFor(locate(next),kOutputLayer[output],s),s,use.base,next))return false;
   }
   auto cursor=at;
   while(cursor<until){const auto p=locate(cursor);const auto c=chordFor(p,kOutputLayer[output],s);
-   if(!sequencePitch(realized,tone,c,s,use.base))return false;
+   if(!sequencePitch(realized,tone,c,s,use.base,cursor))return false;
    if(output==OutBassShort&&c.bass>=0&&!independentPedal.contains(at)&&(use.base+source.pitches[tone]+120)%12!=(s.key+c.bass)%12)return false;
    cursor=std::min(until,p.chordEndTime);if(cursor<=p.time)return false;
   }
@@ -304,7 +321,7 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
   // Admission is checked on whole source cycles. XYZ never truncates an eligible cell.
   float best=-1;SequenceUse chosen;
   for(int material=0;material<s.policy.sequences.count;++material){const auto& source=s.policy.sequences.sources[material];
-   if(source.bass!=(slot==0))continue;
+   if(source.bass!=(slot==0)||(source.outputs&&!(source.outputs&(1u<<output))))continue;
    const float coords[]={s.x,layerY(s,kOutputLayer[output]),s.z};bool domain=true;
    float distance=0;
    for(int d=0;d<3;++d){if(coords[d]<source.domains[d][0]||coords[d]>source.domains[d][1])domain=false;
@@ -342,6 +359,17 @@ void renderSequences(musicaltime::Tick time,const Settings& s,int offset,EventLi
  const bool saved=sequenceEmission;sequenceEmission=true;
  for(int slot=0;slot<3;++slot){auto& use=sequences[slot];if(!use.source)continue;const int i=use.index(time);if(i<0)continue;
   const auto cycle=use.source->cycle();
+  if(use.source->contexts&&outputs[slot]==OutArp){
+   const auto start=use.origin+cycle*((time-use.origin)/cycle),end=start+cycle;
+   bool reserved=leadEvent.ready&&start<leadEvent.end()&&end>leadEvent.begin;
+   const auto position=locate(start);
+   for(int output:{OutMelody,OutCounter}){
+    if(output==OutCounter&&!dialogueMayLead(position,s))continue;
+    const auto window=motifVoiceWindow(position,s,output,true,true);
+    reserved|=window.owner.value>=0&&start<window.end&&end>window.begin;
+   }
+   if(reserved)continue; // Reserve a complete cell, never randomly chop its notes.
+  }
   if(!LayerCycle::active(slot,time,use.origin,cycle,layerY(s,kOutputLayer[outputs[slot]]),s.z,static_cast<uint32_t>(s.variation+17*slot)))continue;
   if(figureEvent.replyTo==outputs[slot]&&time>=figureEvent.replyBegin&&time<figureEvent.replyEnd)continue;
   auto hit=use.source->attack(i,time,use.origin);const int note=use.base+use.source->pitch(use.tone(time,i),time,use.origin);

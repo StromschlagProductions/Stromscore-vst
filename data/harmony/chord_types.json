@@ -456,6 +456,321 @@
         3,
         5
       ]
+    },
+    {
+      "id": "JGSet0_4_5_7",
+      "value": 38,
+      "suffix": "{0,4,5,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_1_4_7",
+      "value": 39,
+      "suffix": "{0,1,4,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_2_3_7",
+      "value": 40,
+      "suffix": "{0,2,3,7}",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_4_6_7_11",
+      "value": 41,
+      "suffix": "{0,4,6,7,11}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_7",
+      "value": 42,
+      "suffix": "{0,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_8",
+      "value": 43,
+      "suffix": "{0,8}",
+      "minor": false,
+      "intervals": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": "JGSet0_9",
+      "value": 44,
+      "suffix": "{0,9}",
+      "minor": false,
+      "intervals": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "JGSet0_2",
+      "value": 45,
+      "suffix": "{0,2}",
+      "minor": false,
+      "intervals": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "JGSet0_2_4_7",
+      "value": 46,
+      "suffix": "{0,2,4,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_2_3_7_10",
+      "value": 47,
+      "suffix": "{0,2,3,7,10}",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "JGSet0_2_4_7_11",
+      "value": 48,
+      "suffix": "{0,2,4,7,11}",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_6_7",
+      "value": 49,
+      "suffix": "{0,6,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_5_10",
+      "value": 50,
+      "suffix": "{0,5,10}",
+      "minor": false,
+      "intervals": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "id": "JGSet0_4_7_8",
+      "value": 51,
+      "suffix": "{0,4,7,8}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "JGSet0_3_11",
+      "value": 52,
+      "suffix": "{0,3,11}",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_3_4",
+      "value": 53,
+      "suffix": "{0,3,4}",
+      "minor": false,
+      "intervals": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "JGSet0_7_8",
+      "value": 54,
+      "suffix": "{0,7,8}",
+      "minor": false,
+      "intervals": [
+        0,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "JGSet0_2_3_11",
+      "value": 55,
+      "suffix": "{0,2,3,11}",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_1_3_4",
+      "value": 56,
+      "suffix": "{0,1,3,4}",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "JGSet0_5",
+      "value": 57,
+      "suffix": "{0,5}",
+      "minor": false,
+      "intervals": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "JGSet0_3",
+      "value": 58,
+      "suffix": "{0,3}",
+      "minor": true,
+      "intervals": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "JGSet0_4_8_10",
+      "value": 59,
+      "suffix": "{0,4,8,10}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "JGSet0",
+      "value": 60,
+      "suffix": "{0}",
+      "minor": false,
+      "intervals": [
+        0
+      ]
+    },
+    {
+      "id": "JGSet0_1",
+      "value": 61,
+      "suffix": "{0,1}",
+      "minor": false,
+      "intervals": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "JGSet0_1_3",
+      "value": 62,
+      "suffix": "{0,1,3}",
+      "minor": true,
+      "intervals": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "JGSet0_1_3_5",
+      "value": 63,
+      "suffix": "{0,1,3,5}",
+      "minor": true,
+      "intervals": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "JGSet0_1_2",
+      "value": 64,
+      "suffix": "{0,1,2}",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "JGSet0_9_10_11",
+      "value": 65,
+      "suffix": "{0,9,10,11}",
+      "minor": false,
+      "intervals": [
+        0,
+        9,
+        10,
+        11
+      ]
     }
   ],
   "custom_choice_order": [

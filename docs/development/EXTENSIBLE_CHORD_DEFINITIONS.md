@@ -73,3 +73,7 @@ Der echte Processor-/SMF-Test mit temporären synthetischen Vorlagen verwendet d
 ASan/UBSan für `ChordDefinitionTests` und bestehende `EngineTests` ohne Befund; 7/7 Paketprüf-Fixtures bestanden. Keine neuen produktiven Wendungen oder GUI-Auswahleinträge. Weitere Ergebnisse des abschließenden Produktionsbuilds sind unten festgehalten.
 
 Abschließender Produktionsstand: Linux-VST3 erfolgreich gebaut, Bundle-/ELF-/Versionsmetadaten geprüft. Der unveränderte produktive 87er-Katalog besteht den tatsächlichen Processor-Gesamttest einschließlich der bestehenden 54 Import-Live-/SMF-Fälle. Kein Windows-/pluginval-Lauf, kein Push und kein Release in diesem Auftrag.
+
+## Goldsmith P1: explizite Einzelton-Klangobjekte
+
+Der validierte Datenpfad akzeptiert jetzt **eine bis fünf** unterschiedliche Intervalle. Die Einzeltonform wird für die ausdrücklich notierten additiven Goldsmith-Felder benötigt; eine Quinte oder Terz wird dafür nicht erfunden. Der bisherige stabile Akkordbestand und die manuelle Akkordauswahl bleiben unverändert. Sechs- bis zwölftönige Objekte sind weiterhin keine stillschweigend auf fünf Töne reduzierten Akkorde. Details, Grenzen und Quellen: `docs/research/jerry-goldsmith/P1.md`.

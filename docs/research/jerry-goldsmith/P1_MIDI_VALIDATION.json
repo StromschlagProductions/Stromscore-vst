@@ -1,0 +1,210 @@
+{
+  "ppq": 960,
+  "bpm": 100,
+  "zip_files": 24,
+  "files": [
+    {
+      "file": "Additive_Felder_Goldsmith.mid",
+      "notes": 78,
+      "controllers": 6148,
+      "peak_physical_notes_by_channel": {
+        "1": 4
+      }
+    },
+    {
+      "file": "Additive_Felder_Neutral.mid",
+      "notes": 377,
+      "controllers": 6148,
+      "peak_physical_notes_by_channel": {
+        "1": 4,
+        "3": 1
+      }
+    },
+    {
+      "file": "Asymmetrische_Bewegung_Goldsmith.mid",
+      "notes": 2954,
+      "controllers": 17913,
+      "peak_physical_notes_by_channel": {
+        "1": 5,
+        "3": 1,
+        "4": 1,
+        "7": 1,
+        "9": 1,
+        "5": 1,
+        "8": 2
+      }
+    },
+    {
+      "file": "Asymmetrische_Bewegung_Neutral.mid",
+      "notes": 6789,
+      "controllers": 17673,
+      "peak_physical_notes_by_channel": {
+        "4": 1,
+        "7": 1,
+        "9": 1,
+        "2": 8,
+        "6": 2,
+        "5": 1,
+        "8": 2
+      }
+    },
+    {
+      "file": "Dunkle_Ruhe_Goldsmith.mid",
+      "notes": 2,
+      "controllers": 5124,
+      "peak_physical_notes_by_channel": {
+        "1": 2
+      }
+    },
+    {
+      "file": "Dunkle_Ruhe_Neutral.mid",
+      "notes": 19,
+      "controllers": 5124,
+      "peak_physical_notes_by_channel": {
+        "1": 3,
+        "3": 1
+      }
+    },
+    {
+      "file": "Halbton_Superposition_Goldsmith.mid",
+      "notes": 3698,
+      "controllers": 14727,
+      "peak_physical_notes_by_channel": {
+        "1": 4,
+        "3": 1,
+        "5": 1,
+        "7": 1,
+        "2": 4
+      }
+    },
+    {
+      "file": "Halbton_Superposition_Neutral.mid",
+      "notes": 6527,
+      "controllers": 13831,
+      "peak_physical_notes_by_channel": {
+        "2": 5,
+        "4": 1,
+        "5": 1,
+        "7": 1,
+        "6": 2
+      }
+    },
+    {
+      "file": "Konstante_Entwicklung_Goldsmith.mid",
+      "notes": 4593,
+      "controllers": 17673,
+      "peak_physical_notes_by_channel": {
+        "1": 4,
+        "7": 1,
+        "9": 1,
+        "2": 4,
+        "5": 1,
+        "3": 1,
+        "8": 2,
+        "6": 1
+      }
+    },
+    {
+      "file": "Konstante_Entwicklung_Neutral.mid",
+      "notes": 2644,
+      "controllers": 17673,
+      "peak_physical_notes_by_channel": {
+        "2": 4,
+        "3": 2,
+        "7": 1,
+        "9": 1,
+        "6": 2,
+        "5": 1,
+        "1": 4,
+        "8": 2,
+        "4": 1
+      }
+    },
+    {
+      "file": "Lyrische_Melancholie_Goldsmith.mid",
+      "notes": 1132,
+      "controllers": 13833,
+      "peak_physical_notes_by_channel": {
+        "1": 5,
+        "3": 1,
+        "9": 1,
+        "5": 1,
+        "8": 2,
+        "4": 1
+      }
+    },
+    {
+      "file": "Lyrische_Melancholie_Neutral.mid",
+      "notes": 1339,
+      "controllers": 13833,
+      "peak_physical_notes_by_channel": {
+        "1": 4,
+        "3": 1,
+        "9": 1,
+        "6": 1,
+        "5": 1,
+        "8": 2
+      }
+    },
+    {
+      "file": "Science_Fiction_Bedrohung_Goldsmith.mid",
+      "notes": 3521,
+      "controllers": 17511,
+      "peak_physical_notes_by_channel": {
+        "1": 5,
+        "3": 1,
+        "4": 1,
+        "9": 1,
+        "2": 5,
+        "5": 1,
+        "8": 2
+      }
+    },
+    {
+      "file": "Science_Fiction_Bedrohung_Neutral.mid",
+      "notes": 3197,
+      "controllers": 17289,
+      "peak_physical_notes_by_channel": {
+        "4": 1,
+        "9": 1,
+        "2": 6,
+        "6": 3,
+        "5": 1,
+        "8": 2,
+        "1": 5,
+        "3": 1
+      }
+    },
+    {
+      "file": "XYZ_Fahrt_Goldsmith.mid",
+      "notes": 3266,
+      "controllers": 16758,
+      "peak_physical_notes_by_channel": {
+        "1": 5,
+        "3": 1,
+        "4": 1,
+        "7": 1,
+        "9": 1,
+        "2": 5,
+        "5": 1,
+        "8": 2
+      }
+    },
+    {
+      "file": "XYZ_Fahrt_Neutral.mid",
+      "notes": 3553,
+      "controllers": 16830,
+      "peak_physical_notes_by_channel": {
+        "2": 6,
+        "4": 2,
+        "7": 1,
+        "9": 1,
+        "6": 3,
+        "5": 1,
+        "8": 2,
+        "1": 5,
+        "3": 2
+      }
+    }
+  ]
+}

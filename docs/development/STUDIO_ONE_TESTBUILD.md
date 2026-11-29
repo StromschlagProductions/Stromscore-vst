@@ -1,3 +1,7 @@
+# Aktueller Hörschritt: Jerry Goldsmith P1
+
+Das neue Profil ist im bestehenden Komponistenselektor verfügbar. Die detaillierten XYZ-Empfehlungen stehen im Paket in `GOLDSMITH_HOERTEST.md`, Umfang und Grenzen in `GOLDSMITH_P1.md`. Die zusätzlichen Anwenderfälle zu Basskanälen, Range-Schaltern und einer Studio-One-Fehlermeldung sind noch offen; siehe `OFFENE_TECHNISCHE_FAELLE.md`. Keine uneingeschränkte Stabilitätsfreigabe.
+
 # Aktueller DEV-Test – Drum-Mute, Solo und MIDI-Aktivität
 
 Drum Sequencer V1 (`f57c62a`) ist vom Anwender positiv abgenommen. Die Ergänzung sitzt ausschließlich am rechten Ende der bestehenden Fahrt-Zeile: **DRUMS | M | S | MIDI-Lampe**. Bericht: `DRUM_MONITORING_V1.md`.

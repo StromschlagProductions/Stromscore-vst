@@ -14,6 +14,7 @@ const composition::HarmonicLayerBinding* layerBinding(const Settings& s)const
 bool layerOwns(int output,const Settings& s)const
 {
  if(!layerBinding(s))return false;
+ if(s.policy.layers.outputs&&!(s.policy.layers.outputs&(1u<<output)))return false;
  if(output==OutPadLong||output==OutPadShort)return s.padPattern==PadAuto&&s.follow[kFlaeche];
  if(output==OutBassLong||output==OutBassShort)return s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0;
  if(output==OutArp)return s.arpFigure==ArpAuto&&s.arpRate==RateAuto&&s.follow[kArp];
@@ -36,7 +37,7 @@ int layerPitch(const composition::LayerAttack& hit,const Chord& c,const Settings
  if(hit.reference==R::fixed)return hit.pitch+s.key;
  int root=(output==OutBassLong||output==OutBassShort?36:output==OutTupfer?72:60)+s.key+c.root;
  if(output==OutBassLong||output==OutBassShort)if(const auto* b=layerBinding(s)){const auto pos=locate(at);const int wanted=b->bassNotes[pos.chordIdx]+s.key;while(root-wanted>6)root-=12;while(root-wanted< -6)root+=12;}
- if(hit.reference==R::bass){if(const auto* b=layerBinding(s);b&&(output==OutBassLong||output==OutBassShort))return b->bassNotes[locate(at).chordIdx]+s.key;return 60+s.key+bassRoot(c);}
+ if(hit.reference==R::bass){if(const auto* b=layerBinding(s);b&&(output==OutBassLong||output==OutBassShort))return b->bassNotes[locate(at).chordIdx]+s.key+hit.pitch;return 60+s.key+bassRoot(c)+hit.pitch;}
  if(hit.reference==R::fifth)return root+7;
  if(hit.reference==R::octave)return root+(hit.pitch<0?-12:12);
  if(hit.reference==R::brokenChord)return 60+s.key+c.root+shape.iv[hit.pitch%shape.n]+12*(hit.pitch/shape.n);
@@ -110,7 +111,7 @@ bool layerFits(const composition::LayerFigure& source,musicaltime::Tick begin,co
    unsigned authorized=0;for(unsigned context:source.context)if(context&&transposePitchMask(context,s.key)==layerChordMask(c,s))authorized|=pitchBit(note);
    bool target=false;if(hit.intent.function=='V')for(int j=i+1;j<source.count;++j)if(source.attacks[j].pitch==hit.intent.resolution){const auto targetChord=chordFor(locate(begin+source.attacks[j].at),kOutputLayer[output],s);target=(layerChordMask(targetChord,s,true)&pitchBit(hit.intent.resolution+s.key))!=0;break;}
    if((output==OutBassLong||output==OutBassShort)&&c.bass>=0&&(note%12+12)%12!=(s.key+c.bass)%12){
-    bool explicitVariant=false;for(int id:source.harmonicReferences)explicitVariant|=id==static_cast<int>(W().id);if(!explicitVariant)return false;
+    bool explicitVariant=source.bassDegrees;for(int id:source.harmonicReferences)explicitVariant|=id==static_cast<int>(W().id);if(!explicitVariant)return false;
    }
    if(!permittedTone(hit.intent,note,mask,modal.mask,authorized,target))return false;
    if(pos.chordEndTime<=cursor)return false;cursor=std::min(until,pos.chordEndTime);
@@ -159,11 +160,11 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
  }
  if(layerGroup&&time<layerGroupEnd)group=layerGroup;
  else{layerGroup=group;for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].group==group){auto period=s.policy.layers.figures[i].period;layerGroupEnd=sceneTime+period*((time-sceneTime)/period+1);break;}}
- for(int output=0;output<kNumOutputs;++output){auto& use=layerUses[output];if((output==OutBassLong&&(binding->pedal>=0||binding->bassMode!=0))||(output==OutBassShort&&binding->bassMode!=0)){use={};continue;}if(!layerOwns(output,s)||!on[kOutputLayer[output]]||!layerRoute(output,s)||still||sceneEnded){use={};continue;}
+ for(int output=0;output<kNumOutputs;++output){auto& use=layerUses[output];if(binding->sustainedOnly&&(output==OutPadLong||output==OutPadShort)){use={};continue;}if((output==OutBassLong&&(binding->pedal>=0||binding->bassMode!=0))||(output==OutBassShort&&binding->bassMode!=0)){use={};continue;}if(!layerOwns(output,s)||!on[kOutputLayer[output]]||!layerRoute(output,s)||still||sceneEnded){use={};continue;}
   if(use.source){const auto begin=use.origin+use.source->period*std::max<int64_t>(0,(time-use.origin)/use.source->period);
    int placement=0;
    if(layerGroupAllows(*use.source,group,output,s)&&layerFits(*use.source,begin,s,output,&placement)&&placement==use.placement&&s.x>=use.source->xLow&&s.x<=use.source->xHigh){if((time-use.origin)%use.source->period!=musicaltime::Tick{}||hashInt(1901+output,(time-sceneTime)/use.source->period)%4!=0)continue;}}
-  float best=-1;composition::LayerUse chosen;
+  float best=s.policy.layers.minimumAffinity;composition::LayerUse chosen;
   for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];if(static_cast<int>(source.part)!=output||!layerGroupAllows(source,group,output,s)||s.x<source.xLow||s.x>source.xHigh)continue;
    const auto begin=sceneTime+source.period*std::max<int64_t>(0,(time-sceneTime)/source.period);
    int placement=0;if(!layerFits(source,begin,s,output,&placement))continue;
@@ -192,6 +193,17 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
 }
 int layerPlacedBass(int output,int pitch,const Settings& s)const
 {if((output==OutBassLong||output==OutBassShort)&&s.rangeOn[kOutputRange[output]])return fitRange(output,pitch+12*octaveOf(output))-12*octaveOf(output);return pitch;}
+std::optional<voiceleading::ChordVoicing> layerBoundVoicing(const Pos& p,const Settings& s,int output)const
+{
+ const auto* h=findHarmonyTemplate(W().id);if(!h||!h->voicings[0].count)return std::nullopt;
+ const auto cap=outputDescription(s,output).track.instrument;const int octave=12*octaveOf(output);
+ for(int shift:composition::figureOctaves){bool fits=true;
+  for(int slot=0;slot<h->count;++slot){const auto& v=h->voicings[slot];fits&=v.count<=cap.polyphony;
+   for(int n=0;n<v.count;++n){const int physical=60+s.key+shift+v.notes[n]+octave;fits&=physical>=0&&physical<=127&&physical>=cap.range.low&&physical<=cap.range.high;}}
+  if(fits){voiceleading::ChordVoicing v;const auto& source=h->voicings[p.chordIdx];v.n=source.count;
+   for(int n=0;n<v.n;++n)v.notes[n]=60+s.key+shift+source.notes[n];return v;}
+ }return std::nullopt;
+}
 void layerEmit(int output,int pitch,int velocity,musicaltime::Tick end,int offset,const Settings& s,EventList& out,bool tie=false)
 {
  if(sceneEndTime)end=std::min(end,*sceneEndTime);
@@ -204,14 +216,24 @@ void renderLayerHarmony(musicaltime::Tick time,const Pos& p,const Settings& s,in
 {
  const auto* b=layerBinding(s);if(!b||sceneEnded)return;
  if(layerOwns(OutPadLong,s)&&on[kFlaeche]){
-  auto v=padVoicing(p,s,OutPadLong);
+  voiceleading::ChordVoicing v;
+  if(s.policy.layers.protectVoicingHolds){const auto bound=layerBoundVoicing(p,s,OutPadLong);v=bound?*bound:voiceleading::ChordVoicing{};}
+  else v=padVoicing(p,s,OutPadLong);
   if(layerUses[OutPadLong].source){auto required=v;required.n=0;
-   if(const auto* h=findHarmonyTemplate(W().id)){const auto& authored=h->voicings[p.chordIdx];for(int i=0;i<v.n;++i)for(int n=0;n<authored.heldCount;++n)
-    if((v.notes[i]%12+12)%12==(s.key+authored.held[n]+120)%12)required.notes[required.n++]=v.notes[i];}
+   if(const auto* h=findHarmonyTemplate(W().id)){const auto& authored=h->voicings[p.chordIdx];
+    const auto& next=h->voicings[(p.chordIdx+1)%h->count];
+    if(!s.policy.layers.protectVoicingHolds){for(int i=0;i<v.n;++i)for(int n=0;n<authored.heldCount;++n)
+     if((v.notes[i]%12+12)%12==(s.key+authored.held[n]+120)%12)required.notes[required.n++]=v.notes[i];}
+    else for(int i=0;i<v.n;++i){bool keep=false;const int shift=v.notes[0]-(60+s.key+authored.notes[0]);
+     for(int n=0;n<authored.heldCount;++n)keep|=v.notes[i]==60+s.key+shift+authored.held[n];
+     for(int n=0;n<next.heldCount;++n)keep|=v.notes[i]==60+s.key+shift+next.held[n];
+     if(keep)required.notes[required.n++]=v.notes[i];}}
    v=required;}
 if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,s);
   if(b->highPedal>=0&&v.n<6)v.notes[v.n++]=b->highPedal+s.key;
-  bool fits=true;for(int i=0;i<v.n;++i)fits&=layerPlayable(OutPadLong,v.notes[i],p.chordEndTime-time,s);
+  bool fits=true;for(int i=0;i<v.n;++i){auto duration=p.chordEndTime-time;
+   if(s.policy.layers.protectVoicingHolds)for(int a=0;a<numActive;++a)if(active[a].layerOwner&&active[a].out==OutPadLong&&active[a].note==v.notes[i]+12*octaveOf(OutPadLong))duration=std::max(duration,outputDescription(s,OutPadLong).track.instrument.minDuration);
+   fits&=layerPlayable(OutPadLong,v.notes[i],duration,s);}
   if(fits){for(int i=0;i<numActive;){auto& a=active[i];bool wanted=false;for(int n=0;n<v.n;++n)wanted|=a.note==v.notes[n]+12*octaveOf(OutPadLong);
     if(a.layerOwner&&a.out==OutPadLong&&!wanted&&(!layerUses[OutPadLong].source||a.layerAnchor))removeActive(i,offset,out);else ++i;}
    for(int i=0;i<v.n;++i)layerEmit(OutPadLong,v.notes[i],static_cast<int>(40+45*layerY(s,kFlaeche)),p.chordEndTime,offset,s,out,true);}
@@ -250,7 +272,8 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
   if(output==OutArp&&motifWindow(p,s).contains(time))continue;
   for(int i=0;i<source.count;++i){const auto& hit=source.attacks[i];if(hit.at!=rel)continue;const auto c=chordFor(p,kOutputLayer[output],s);
    const auto end=source.heldCycle?time+source.period+32*musicaltime::quarter:time+hit.duration;
-   if(hit.reference==composition::PitchReference::chord){auto v=padVoicing(p,s,output);
+   if(hit.reference==composition::PitchReference::chord){voiceleading::ChordVoicing v;
+    if(s.policy.layers.protectVoicingHolds){const auto bound=layerBoundVoicing(p,s,output);if(!bound)continue;v=*bound;}else v=padVoicing(p,s,output);
     for(int a=0;a<numActive;)if(active[a].layerOwner&&!active[a].layerAnchor&&active[a].out==output&&active[a].endTime<=time)removeActive(a,offset,out);else ++a;
     for(int n=0;n<v.n;++n)layerEmit(output,v.notes[n],hit.velocity,end,offset,s,out);}
    else layerEmit(output,layerPitch(hit,c,s,output,time)+use.placement,hit.velocity,end,offset,s,out,source.heldCycle);

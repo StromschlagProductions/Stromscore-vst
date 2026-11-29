@@ -192,6 +192,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "DarkSynthProcessorTests.h"
 #include "StichProcessorTests.h"
 #include "DrumProcessorTests.h"
+#include "GoldsmithProcessorTests.h"
 #include "DrumGuiTests.h"
 
 int main(int argc,char** argv)
@@ -201,6 +202,7 @@ int main(int argc,char** argv)
     if(argc==2&&std::string(argv[1])=="--drums")return testDrumProcessor();
     if(argc>=2&&std::string(argv[1])=="--stich-modes")return testStichProcessor(argc>2?argv[2]:nullptr);
     if(argc==3&&std::string(argv[1])=="--stich-trace")return testStichProcessor(argv[2],true);
+    if(argc>=2&&std::string(argv[1])=="--goldsmith")return testGoldsmithProcessor(argc>2?argv[2]:nullptr);
     if(argc>=2&&std::string(argv[1])=="--dark-synth")return testDarkSynthProcessor(argc>2?argv[2]:nullptr);
     if(argc>=2&&std::string(argv[1])=="--herrmann-ar-quiet")return testHerrmannArQuietProcessor(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--cc-output")return testCcOutputProcessor();
@@ -1180,7 +1182,7 @@ int main(int argc,char** argv)
             for(auto* child:c.getChildren())find(*child);
         };find(*editor);
         CHECK(profile&&mood&&label&&score&&pop);
-        CHECK(profile->getNumItems()==6&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
+        CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
         CHECK(label->getText()=="KOMPONIST"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
         CHECK(score->getBounds()==juce::Rectangle<int>(118,80,52,20)&&pop->getBounds()==juce::Rectangle<int>(172,80,60,20));

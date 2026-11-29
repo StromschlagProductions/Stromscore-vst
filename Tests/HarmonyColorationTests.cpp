@@ -103,7 +103,7 @@ int main(int argc,char** argv)
   auto g=std::make_unique<Generator>();Transport t;t.playing=true;EventList es;int passes=0,resolutions=0;uint64_t identity=0;long long targetAt=-1;int target=-1;
   for(int tick=0;tick<128*16;++tick)
   {
-   t.ppq=tick*.25;es.clear();g->process(t,a,6000,es);CHECK(wendungAt(a.genre,g->wendung()).id==static_cast<WendungId>(3100));
+   t.ppq=tick*.25;es.clear();g->process(t,a,6000,es);CHECK(wendungAt(a.genre,g->wendung()).id==static_cast<WendungId>(39000));
    auto m=g->rememberedMotif();if(m.complete){if(!identity)identity=m.identity;CHECK(identity==m.identity);}
    auto occurrence=g->inspectMotifOccurrence(tick,a);const int index=occurrence.figure.passingIndex;
    for(int i=0;i<es.size;++i){auto e=es.events[i];if(e.type||!e.velocity||e.out!=OutCounter)continue;

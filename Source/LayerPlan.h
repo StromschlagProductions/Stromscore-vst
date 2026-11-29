@@ -12,6 +12,7 @@ struct LayerFigure {
  float y=.4f,z=.4f,xLow=0,xHigh=1;bool sparse=false;
  // F/U are valid only in one of these authored harmonic objects, not globally.
  unsigned context[2]{};int group=0;bool heldCycle=false;std::array<int,4> harmonicReferences{};
+ bool bassDegrees=false; // explicit source degrees relative to the authored inversion bass
 };
 inline bool valid(const LayerFigure& s) {
  if(!s.reference||s.id<=0||s.count<1||s.count>64||s.period<Tick{1}||s.xLow<0||s.xHigh>1||s.xLow>s.xHigh)return false;
@@ -30,6 +31,7 @@ struct HarmonicLayerBinding {
  int upperRoot=-1,upperType=0;std::array<int,3> upperNotes{};
  bool fused=false;
  struct Stage { Tick at{};int shift=0;bool fused=false; };int stages=0;std::array<Stage,3> evolution{};int bassRegister=36;std::array<int,8> bassNotes{};int bassMode=0; // 0 held/figures, 1 absent, 2 entry impulse
+ bool sustainedOnly=false; // binding additions must retain physical held voices
 };
 inline bool permittedTone(const ToneIntent& intent,int pitch,unsigned chord,unsigned collection,unsigned authored,bool targetChord=false) {
  const unsigned bit=1u<<((pitch%12+12)%12);
@@ -50,5 +52,8 @@ struct LayerUse {
 struct LayerPolicy {
  bool enabled=false;const LayerFigure* figures=nullptr;int count=0;
  const HarmonicLayerBinding* harmonies=nullptr;int harmonyCount=0;
+ unsigned outputs=0; // zero preserves the existing complete layer contract
+ float minimumAffinity=0.f; // source selection may prefer no optional figure
+ bool protectVoicingHolds=false;
 };
 }

@@ -27,4 +27,4 @@ for i,a in enumerate(cases):
  assert old.stdout==new.stdout,('musical regression',a)
  records.append(dict(args=a,events=len(old.stdout.splitlines()),sha256=hashlib.sha256(old.stdout).hexdigest()))
  if i%100==0:print(i,len(cases),flush=True)
-out.write_text(json.dumps(dict(reference='b969932',passed=len(records),not_selectable_by_native_picker=unselectable,cases=records),indent=2)+'\n');print('Exact complete MIDI comparisons:',len(records),'native unselectable:',len(unselectable),flush=True)
+out.write_text(json.dumps(dict(reference=(sys.argv[4]if len(sys.argv)>4 else 'b969932'),passed=len(records),not_selectable_by_native_picker=unselectable,cases=records),indent=2)+'\n');print('Exact complete MIDI comparisons:',len(records),'native unselectable:',len(unselectable),flush=True)

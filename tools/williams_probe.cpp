@@ -39,7 +39,12 @@ namespace stromscore {struct ExecutionTestAccess {
    const auto note=g.planMotifNote(i,local,s,output,m.complete?&m:nullptr,plan.varied,&plan);
    if(note.valid&&note.pitch+12*g.octaveOf(output)==pitch&&std::abs(std::llround(execution::quarters(local.phraseStartTime+note.at,execution::Timing::groove,s.swing)*28800.)-sample)<=1)planned=true;
   }
-  std::cerr<<"M,"<<sample<<','<<output<<','<<m.vocabularyId<<','<<m.identity<<','<<m.complete<<','<<m.count<<','<<plan.introduction<<','<<static_cast<int>(plan.figure.variation)<<','<<plan.begin.value<<','<<plan.end.value<<','<<plan.figure.count<<','<<pitch<<','<<allowed<<','<<planned<<'\n';
+  auto sourceId=m.vocabularyId;
+#ifdef GOLDSMITH_DIAGNOSTICS
+  // Capture provenance is attached only after the source note was physically emitted.
+  if(!sourceId)sourceId=g.voice(output).motif.draft.vocabularyId;
+#endif
+  std::cerr<<"M,"<<sample<<','<<output<<','<<sourceId<<','<<m.identity<<','<<m.complete<<','<<m.count<<','<<plan.introduction<<','<<static_cast<int>(plan.figure.variation)<<','<<plan.begin.value<<','<<plan.end.value<<','<<plan.figure.count<<','<<pitch<<','<<allowed<<','<<planned<<'\n';
  }
 };}
 #endif
@@ -139,6 +144,9 @@ int main(int argc,char** argv){
 
 #ifdef DARK_SYNTH_DIAGNOSTICS
   if(at%static_cast<long long>(4*samplesPerQuarter)==0){
+#ifdef GOLDSMITH_DIAGNOSTICS
+   for(const auto& use:g.inspectLayers())if(use.source)std::cerr<<"J,"<<at<<",0,"<<use.source->reference<<'\n';
+#endif
    for(const auto& use:g.inspectSequences())if(use.source)std::cerr<<"J,"<<at<<",0,"<<use.source->reference<<'\n';
    for(int output:{OutTupfer,OutMelody}){const auto& plan=g.inspectFigureEvent(output);if(plan.ready)std::cerr<<"J,"<<at<<','<<output<<','<<plan.figure.id<<'\n';}
   }

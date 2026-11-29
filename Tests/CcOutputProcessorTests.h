@@ -2,7 +2,7 @@ static int testCcOutputProcessor()
 {
  using namespace stromscore;int cases=0;
  auto controls=[](const juce::MidiBuffer& midi){std::map<std::pair<int,int>,int> result;for(auto e:midi){const auto m=e.getMessage();if(m.isController()&&!m.isAllNotesOff()){CHECK(!result.count({m.getChannel(),m.getControllerNumber()}));result[{m.getChannel(),m.getControllerNumber()}]=m.getControllerValue();}}return result;};
- for(int profile=0;profile<6;++profile)for(int genre=0;genre<2;++genre)for(bool playing:{false,true}){
+ for(int profile=0;profile<static_cast<int>(composition::compositionProfiles.size());++profile)for(int genre=0;genre<2;++genre)for(bool playing:{false,true}){
   StromscoreProcessor q,independent;FakeHost host;host.playing=playing;q.setPlayHead(&host);q.prepareToPlay(48000,128);independent.prepareToPlay(48000,128);
   setParam(q,"aufbau",0);setParam(q,"intensitaet",.8f);setParam(q,"komponist",static_cast<float>(profile));setParam(q,"genre",static_cast<float>(genre));
   // Three destinations, shared by the nine outputs; mute does not remove a

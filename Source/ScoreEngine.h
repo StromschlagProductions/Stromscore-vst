@@ -178,7 +178,7 @@ inline composition::OutputDescription outputDescription(const Settings& s,int o,
         auto& c=track.instrument;c.pitch=PitchBehaviour::pitched;
         c.articulations=1u<<static_cast<unsigned>(standard.style);
         c.polyphony=standard.voices;c.maxDuration=standard.maxDuration;
-        if(sequenceStrategy(s)&&(o==OutArp||o==OutCounter||o==OutBassShort))
+        if(sequenceStrategy(s)&&(o==OutArp||(o==OutCounter&&s.policy.sequences.dialogFigures)||o==OutBassShort))
         { track.style=PlayingStyle::detached;track.roles=accompaniment;c.articulations=2;c.polyphony=1;
           c.minDuration=musicaltime::Tick{48};c.maxDuration=4*musicaltime::quarter; }
         if(sequenceStrategy(s)&&s.policy.sequences.development&&o==OutArp)c.maxDuration=36*musicaltime::quarter;
@@ -1758,6 +1758,8 @@ private:
         if(s.genre!=GenreScore||!on[kOutputLayer[output]])return {};
         const auto catalog=outputCatalog(s);
         if(output==OutMelody&&!composition::planForeground(s.melody,catalog[output].track).foreground)return {};
+        if(output==OutMelody&&leadEvent.ready&&leadEvent.figure.contexts&&s.melodyMotif)
+            return {catalog[output].track.id,leadEvent.begin,leadEvent.end()};
         const bool requested=output==OutMelody?s.melodyMotif:s.motif;
         auto memory=performanceMaterial(output,s);
         const auto span=std::min(2*musicaltime::sixteenth*meter.len,p.phraseEndTime-p.phraseStartTime);
@@ -2371,7 +2373,7 @@ private:
         // Stich mode chooses its pitch addressing, never whether a hit exists.
         if(cur&&sequenceStrategy(*cur)&&o==OutTupfer&&!sequenceEmission)return;
         if(chasingPatterns&&!execution::sounding(nowTime,endTime,currentTiming,cur?cur->swing:0.f,currentPerformanceQuarter))return;
-        if(cur&&sequenceStrategy(*cur)&&o==OutCounter&&!sequenceEmission)return;
+        if(cur&&sequenceEligible(OutCounter,*cur)&&o==OutCounter&&!sequenceEmission)return;
         if(cur&&sequenceStrategy(*cur)&&o==OutMelody&&!sequenceEmission&&leadEvent.ready&&nowTime>=leadEvent.begin&&nowTime<leadEvent.end())return;
         const int layer = kOutputLayer[o];
         if (cur != nullptr && ! forceOn && ! on[layer]) return;
@@ -2416,6 +2418,7 @@ private:
             out.add (offset, channel, note, velocity, o);
 #ifdef STROMSCORE_DIAGNOSTIC_EVENTS
             if(out.size>physicalIndex){auto& e=out.events[static_cast<size_t>(physicalIndex)];e.diagnosticHarmony=static_cast<int>(W().id);
+                if(layerEmission&&!layerAnchor&&layerUses[o].source)e.diagnosticSource=layerUses[o].source->id;
                 if(sequenceEmission){
                     if(o==OutBassShort||o==OutArp||o==OutCounter){const auto& use=sequences[o==OutBassShort?0:o==OutArp?1:2];if(use.source)e.diagnosticSource=use.source->id;}
                     if(o==OutTupfer&&figureEvent.ready)e.diagnosticSource=figureEvent.figure.id;
@@ -3498,6 +3501,10 @@ private:
         const auto sourceTime=onset?musicaltime::sixteenth*(p.bar*meter.len)+onset->source:time;
         const auto sourceStep=floorDiv(sourceTime.value,musicaltime::sixteenth.value);
         const auto sourceRel=sourceTime-anchor;
+        // A bounded chase may look behind the currently known harmonic entry.
+        // That prefix has no valid figure ordinal in this context; do not index
+        // a new chord's pitch array using a negative invented-history position.
+        if(sourceRel<musicaltime::Tick{})return;
         if (rhythm.active?onset!=nullptr:rel%period==musicaltime::Tick{})
         {
             const Chord c = chordFor (p, kArp, s);
@@ -3524,7 +3531,7 @@ private:
                 {
                     static constexpr int cell[4] = { 0, 1, 0, 2 };
                     const int q = cell[c0 % 4];
-                    note = (q == 1 && z >= 0.5f) ? base + 1 : tones[q];   // bei Unruhe: Halbton-Nachbar statt Terz
+                    note = (q == 1 && z >= 0.5f) ? base + 1 : tones[q % count];   // bei Unruhe: Halbton-Nachbar statt Terz
                     break;
                 }
                 case ArpRiff:
@@ -3775,7 +3782,7 @@ private:
             playArpeggio(time,offset,p,phrase,s,out);
 
         if(accompanimentOnly)return;
-        if(sequenceStrategy(s)){if(on[kMelodie])counterLine(time,p,s,offset,chordStart||enterNow[kMelodie],out,OutMelody);return;}
+        if(sequenceStrategy(s)){if(on[kMelodie])counterLine(time,p,s,offset,chordStart||enterNow[kMelodie],out,OutMelody);if(!sequenceEligible(OutCounter,s)&&on[kGegenstimme])counterLine(time,p,s,offset,chordStart||enterNow[kGegenstimme],out,OutCounter);return;}
 
         if(popMelodicRoles(s))
         {

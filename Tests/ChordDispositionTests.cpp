@@ -29,7 +29,10 @@ int main()
     if(type==Fifth)CHECK(mask==r.chordMask&&!(mask&(1u<<((key+3)%12)))&&!(mask&(1u<<((key+4)%12))));
    }
    r.bass=-1;auto noBass=realizeChord(r,policy);CHECK(dispositionMask(noBass.notes)&(1u<<key));
-   r.low=60;r.high=60;r.previous={};auto impossible=realizeChord(r,policy);CHECK(!impossible.applied);
+   r.low=60;r.high=60;r.previous={};auto impossible=realizeChord(r,policy);
+   if(dispositionCount(r.chordMask)>1)CHECK(!impossible.applied);
+   else if(impossible.applied){CHECK(impossible.notes.n==1&&impossible.notes.notes[0]==60);CHECK(dispositionMask(impossible.notes)==r.chordMask);}
+   r.low=61;r.high=60;CHECK(!realizeChord(r,policy).applied);
   }
  }
  CHECK(opens>0&&reductions>0&&expanded>0);

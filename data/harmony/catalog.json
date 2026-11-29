@@ -610,6 +610,11 @@
       "id": "dark_synth_p2",
       "text": "docs/research/dark-synth/STROMSCORE_Dark_Synth_Vokabular_Erweiterung.md; DS source constructions, not soundtrack transcriptions",
       "verification": "canonical_constructions_with_runtime_errata"
+    },
+    {
+      "id": "goldsmith_p1",
+      "text": "docs/research/jerry-goldsmith/JG_Vokabular.json; constructed canonical sources, not film transcriptions",
+      "verification": "canonical_research_constructions"
     }
   ],
   "templates": [
@@ -21997,6 +22002,4604 @@
         }
       ],
       "period_bars": 12
+    },
+    {
+      "id": 90001,
+      "symbol": "goldsmithH001",
+      "name": "JG-H-001 – Moll-Terzpaar-Pendel, Gemeinsamton oben",
+      "xyz": [
+        0.225,
+        0.3,
+        0.35
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 6,
+          "type": "Min",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            5,
+            9,
+            14
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -18,
+            6,
+            9,
+            13
+          ],
+          "held": [
+            9
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90002,
+      "symbol": "goldsmithH002",
+      "name": "JG-H-002 – Moll-Terzpaar über liegendem Grundton (Pedal-Lesart)",
+      "xyz": [
+        0.375,
+        0.25,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 6,
+          "type": "DSShape10_3",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -22,
+            -10,
+            5,
+            9,
+            14
+          ],
+          "held": [],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            -10,
+            6,
+            9,
+            13
+          ],
+          "held": [
+            -22,
+            -10,
+            9
+          ],
+          "bass": -22
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90003,
+      "symbol": "goldsmithH003",
+      "name": "JG-H-003 – Moll-Terzpaar, steigende Oberstimme",
+      "xyz": [
+        0.5,
+        0.25,
+        0.4
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 6,
+          "type": "Min",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            2,
+            9,
+            17
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -18,
+            1,
+            9,
+            18
+          ],
+          "held": [
+            9
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90004,
+      "symbol": "goldsmithH004",
+      "name": "JG-H-004 – Hexatonischer Pol (kein Gemeinsamton)",
+      "xyz": [
+        0.3,
+        0.5,
+        0.55
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            0,
+            3,
+            7
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            8
+          ],
+          "held": [],
+          "bass": -20
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90006,
+      "symbol": "goldsmithH006",
+      "name": "JG-H-006 – Großterzzyklus Moll (Dm–F♯m–B♭m)",
+      "xyz": [
+        0.2,
+        0.44999999999999996,
+        0.44999999999999996
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 6,
+          "type": "Min",
+          "bars": 2,
+          "bass": 6
+        },
+        {
+          "root": 10,
+          "type": "Min",
+          "bars": 2,
+          "bass": 10
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            -3,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -18,
+            -3,
+            1,
+            6
+          ],
+          "held": [
+            -3
+          ],
+          "bass": -18
+        },
+        {
+          "notes": [
+            -14,
+            -2,
+            1,
+            5
+          ],
+          "held": [
+            1
+          ],
+          "bass": -14
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90007,
+      "symbol": "goldsmithH007",
+      "name": "JG-H-007 – Moll-Terzpaar mit Sexte im Rahmen",
+      "xyz": [
+        0.4,
+        0.25,
+        0.35
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min6",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 6,
+          "type": "Min",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            -1,
+            5,
+            9
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -18,
+            1,
+            6,
+            9
+          ],
+          "held": [
+            9
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90008,
+      "symbol": "goldsmithH008",
+      "name": "JG-H-008 – Dominantsept-Tritonuspaar, zwei Haltetöne",
+      "xyz": [
+        0.4,
+        0.65,
+        0.75
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Dom7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "Dom7",
+          "bars": 1,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -2,
+            4,
+            7,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -18,
+            -2,
+            4,
+            6,
+            13
+          ],
+          "held": [
+            -2,
+            4
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 2
+    },
+    {
+      "id": 90009,
+      "symbol": "goldsmithH009",
+      "name": "JG-H-009 – Halbvermindertes Tritonuspaar",
+      "xyz": [
+        0.2,
+        0.3,
+        0.65
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "HalfDim",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "HalfDim",
+          "bars": 1,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -6,
+            -2,
+            3,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -18,
+            -6,
+            -3,
+            4,
+            12
+          ],
+          "held": [
+            -6,
+            12
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 2
+    },
+    {
+      "id": 90010,
+      "symbol": "goldsmithH010",
+      "name": "JG-H-010 – Gemischtes Tritonuspaar Dominant/halbvermindert",
+      "xyz": [
+        0.3,
+        0.44999999999999996,
+        0.65
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Dom7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "HalfDim",
+          "bars": 1,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -24,
+            -8,
+            -2,
+            0,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -18,
+            -8,
+            -3,
+            0,
+            6
+          ],
+          "held": [
+            -8,
+            0
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 2
+    },
+    {
+      "id": 90011,
+      "symbol": "goldsmithH011",
+      "name": "JG-H-011 – Moll-Septakkorde im Tritonus (kein Gemeinsamton)",
+      "xyz": [
+        0.2,
+        0.55,
+        0.8
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "Min7",
+          "bars": 1,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            3,
+            7,
+            10,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -18,
+            4,
+            6,
+            9,
+            13
+          ],
+          "held": [],
+          "bass": -18
+        }
+      ],
+      "period_bars": 2
+    },
+    {
+      "id": 90012,
+      "symbol": "goldsmithH012",
+      "name": "JG-H-012 – Verminderter Septakkord mit Tritonus-Bassdeutung",
+      "xyz": [
+        0.15,
+        0.25,
+        0.5
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Dim7",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "Dim7",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            3,
+            6,
+            9,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -18,
+            3,
+            6,
+            9,
+            12
+          ],
+          "held": [
+            3,
+            6,
+            9,
+            12
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90013,
+      "symbol": "goldsmithH013",
+      "name": "JG-H-013 – Kleinterzkette Dur/Moll abwärts (sammlungsintern)",
+      "xyz": [
+        0.4,
+        0.44999999999999996,
+        0.5
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 1
+        },
+        {
+          "root": 10,
+          "type": "Min",
+          "bars": 2,
+          "bass": 10
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 7
+        },
+        {
+          "root": 4,
+          "type": "Min",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            5
+          ],
+          "held": [],
+          "bass": -11
+        },
+        {
+          "notes": [
+            -14,
+            -2,
+            1,
+            5
+          ],
+          "held": [
+            1,
+            5
+          ],
+          "bass": -14
+        },
+        {
+          "notes": [
+            -17,
+            -1,
+            2,
+            7
+          ],
+          "held": [],
+          "bass": -17
+        },
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            7
+          ],
+          "held": [
+            -1,
+            7
+          ],
+          "bass": -20
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90016,
+      "symbol": "goldsmithH016",
+      "name": "JG-H-016 – Sammlungswechsel durch Halbtonrückung",
+      "xyz": [
+        0.2,
+        0.55,
+        0.7
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 9,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 1,
+          "type": "Min",
+          "bars": 2,
+          "bass": 1
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 10
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -15,
+            -3,
+            1,
+            4
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            4
+          ],
+          "held": [
+            1,
+            4
+          ],
+          "bass": -11
+        },
+        {
+          "notes": [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -14
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90018,
+      "symbol": "goldsmithH018",
+      "name": "JG-H-018 – Tritonus-Dreiklangspaar Dur↔Dur",
+      "xyz": [
+        0.65,
+        0.75,
+        0.75
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -18,
+            -6,
+            1,
+            6,
+            10
+          ],
+          "held": [],
+          "bass": -18
+        }
+      ],
+      "period_bars": 2
+    },
+    {
+      "id": 90019,
+      "symbol": "goldsmithH019",
+      "name": "JG-H-019 – Großterz-Mediante abwärts mit gehaltener Oberstimme",
+      "xyz": [
+        0.7,
+        0.35,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 8
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            4,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -16,
+            -4,
+            3,
+            12
+          ],
+          "held": [
+            12
+          ],
+          "bass": -16
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90020,
+      "symbol": "goldsmithH020",
+      "name": "JG-H-020 – Großterz-Mediante aufwärts (Aufschluss)",
+      "xyz": [
+        0.8,
+        0.55,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -20,
+            -4,
+            -1,
+            4
+          ],
+          "held": [
+            4
+          ],
+          "bass": -20
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90021,
+      "symbol": "goldsmithH021",
+      "name": "JG-H-021 – Kleinterz-Mediante abwärts (gleichgeschlechtlich)",
+      "xyz": [
+        0.8,
+        0.3,
+        0.3
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 9,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            0,
+            4,
+            7
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -15,
+            1,
+            4,
+            9
+          ],
+          "held": [
+            4
+          ],
+          "bass": -15
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90022,
+      "symbol": "goldsmithH022",
+      "name": "JG-H-022 – Kleinterz-Mediante aufwärts",
+      "xyz": [
+        0.55,
+        0.3,
+        0.3
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 3,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 3
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            4,
+            7,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -9,
+            3,
+            7,
+            10
+          ],
+          "held": [
+            7
+          ],
+          "bass": -9
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90023,
+      "symbol": "goldsmithH023",
+      "name": "JG-H-023 – Doppelt chromatische Mediante (Fremdklang)",
+      "xyz": [
+        0.5,
+        0.3,
+        0.5
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Min",
+          "bars": 2,
+          "bass": 8
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -16,
+            -4,
+            -1,
+            3
+          ],
+          "held": [],
+          "bass": -16
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90024,
+      "symbol": "goldsmithH024",
+      "name": "JG-H-024 – Großterzkreis Dur abwärts (übermäßiger Zyklus)",
+      "xyz": [
+        0.8,
+        0.65,
+        0.3
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 10
+        },
+        {
+          "root": 6,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            -3,
+            2,
+            6
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          "held": [
+            2
+          ],
+          "bass": -14
+        },
+        {
+          "notes": [
+            -18,
+            -2,
+            1,
+            6
+          ],
+          "held": [
+            -2
+          ],
+          "bass": -18
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90025,
+      "symbol": "goldsmithH025",
+      "name": "JG-H-025 – Lydische Weite über Tonikabass",
+      "xyz": [
+        0.85,
+        0.4,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 2,
+          "type": "Dom7",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -24,
+            -6,
+            -3,
+            2
+          ],
+          "held": [
+            -24
+          ],
+          "bass": -24
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90026,
+      "symbol": "goldsmithH026",
+      "name": "JG-H-026 – Typ 1: Bass-Orgelpunkt mit wechselnder Oberharmonik (Moll)",
+      "xyz": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 7,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 9,
+          "type": "JGSet0_4_5_7",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -22,
+            -3,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            -2,
+            2,
+            5
+          ],
+          "held": [
+            -22,
+            2,
+            5
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            -2,
+            2,
+            7
+          ],
+          "held": [
+            -22,
+            -2,
+            2
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            -3,
+            1,
+            4
+          ],
+          "held": [
+            -22
+          ],
+          "bass": -22
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90027,
+      "symbol": "goldsmithH027",
+      "name": "JG-H-027 – Typ 1: Halbton-Nachbarklänge über Orgelpunkt",
+      "xyz": [
+        0.3,
+        0.3,
+        0.5
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "Maj7",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 11,
+          "type": "JGSet0_1_4_7",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -24,
+            -4,
+            1,
+            5
+          ],
+          "held": [
+            -24
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            4
+          ],
+          "held": [
+            -24
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -24,
+            -6,
+            -1,
+            3
+          ],
+          "held": [
+            -24
+          ],
+          "bass": -24
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90028,
+      "symbol": "goldsmithH028",
+      "name": "JG-H-028 – Typ 2: hoher Liegeton über wechselnder Harmonie (konsonant gedeutet)",
+      "xyz": [
+        0.7,
+        0.25,
+        0.25
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 11,
+          "type": "Min",
+          "bars": 2,
+          "bass": 11
+        },
+        {
+          "root": 7,
+          "type": "Maj7",
+          "bars": 2,
+          "bass": 7
+        },
+        {
+          "root": 4,
+          "type": "JGSet0_2_3_7",
+          "bars": 2,
+          "bass": 4
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_4_6_7_11",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 2,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -13,
+            2,
+            11,
+            18
+          ],
+          "held": [],
+          "bass": -13
+        },
+        {
+          "notes": [
+            -17,
+            2,
+            11,
+            18
+          ],
+          "held": [
+            2,
+            11,
+            18
+          ],
+          "bass": -17
+        },
+        {
+          "notes": [
+            -20,
+            -5,
+            11,
+            18
+          ],
+          "held": [
+            11,
+            18
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -24,
+            -8,
+            -5,
+            -1,
+            18
+          ],
+          "held": [
+            -5,
+            18
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -22,
+            -3,
+            6,
+            18
+          ],
+          "held": [
+            18
+          ],
+          "bass": -22
+        }
+      ],
+      "period_bars": 10
+    },
+    {
+      "id": 90031,
+      "symbol": "goldsmithH031",
+      "name": "JG-H-031 – Typ 3 über tiefem Orgelpunkt (wandernde Mittelstimme)",
+      "xyz": [
+        0.2,
+        0.25,
+        0.4
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "JGSet0_7",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_8",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_9",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_2",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -22,
+            -3
+          ],
+          "held": [],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            -2
+          ],
+          "held": [
+            -22
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            -1
+          ],
+          "held": [
+            -22
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -22,
+            0
+          ],
+          "held": [
+            -22
+          ],
+          "bass": -22
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90032,
+      "symbol": "goldsmithH032",
+      "name": "JG-H-032 – Typ 4: Liegeton plus lyrische Linie mit übermäßiger Quinte",
+      "xyz": [
+        0.44999999999999996,
+        0.25,
+        0.35
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 9,
+          "type": "MinMaj7",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 0,
+          "type": "Aug",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -15,
+            0,
+            4,
+            8
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -12,
+            -8,
+            0,
+            8
+          ],
+          "held": [
+            0,
+            8
+          ],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            8
+          ],
+          "held": [
+            8
+          ],
+          "bass": -20
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90033,
+      "symbol": "goldsmithH033",
+      "name": "JG-H-033 – Tonika-Pedal-Prolongation (zwei Ideen über einem Bass)",
+      "xyz": [
+        0.8,
+        0.39999999999999997,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 7
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 7
+        },
+        {
+          "root": 9,
+          "type": "Min7",
+          "bars": 2,
+          "bass": 7
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 7
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -17,
+            2,
+            7,
+            11
+          ],
+          "held": [],
+          "bass": -17
+        },
+        {
+          "notes": [
+            -17,
+            4,
+            7,
+            12
+          ],
+          "held": [
+            -17,
+            7
+          ],
+          "bass": -17
+        },
+        {
+          "notes": [
+            -17,
+            4,
+            9,
+            12
+          ],
+          "held": [
+            -17,
+            4,
+            12
+          ],
+          "bass": -17
+        },
+        {
+          "notes": [
+            -17,
+            2,
+            7,
+            11
+          ],
+          "held": [
+            -17
+          ],
+          "bass": -17
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90034,
+      "symbol": "goldsmithH034",
+      "name": "JG-H-034 – Halbton-Superposition: Moll-Septakkord über Dur",
+      "xyz": [
+        0.2,
+        0.6,
+        0.65
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 3,
+          "type": "Maj",
+          "bars": 4,
+          "bass": 3
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -21,
+            -2,
+            3,
+            7
+          ],
+          "held": [],
+          "bass": -21
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90039,
+      "symbol": "goldsmithH039",
+      "name": "JG-H-039 – Wiegenlied-Harmonik mit Halbton-Fremdton oben",
+      "xyz": [
+        0.6000000000000001,
+        0.2,
+        0.4
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_4_5_7",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            9
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -19,
+            -2,
+            2,
+            5
+          ],
+          "held": [
+            -19,
+            5
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -19,
+            -5,
+            0,
+            4
+          ],
+          "held": [
+            -19
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            9
+          ],
+          "held": [
+            -19,
+            0
+          ],
+          "bass": -19
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90040,
+      "symbol": "goldsmithH040",
+      "name": "JG-H-040 – Ganzton-Mollpendel in Grundstellung (Mixtur)",
+      "xyz": [
+        0.3,
+        0.35,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 3,
+          "type": "Min",
+          "bars": 2,
+          "bass": 3
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            -7,
+            -4,
+            0
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -21,
+            -9,
+            -6,
+            -2
+          ],
+          "held": [],
+          "bass": -21
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90041,
+      "symbol": "goldsmithH041",
+      "name": "JG-H-041 – Ganzton-Mollpendel mit Gegenbewegung im Bass",
+      "xyz": [
+        0.3,
+        0.3,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 3,
+          "type": "Min",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            8
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -18,
+            -2,
+            3,
+            6
+          ],
+          "held": [],
+          "bass": -18
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90042,
+      "symbol": "goldsmithH042",
+      "name": "JG-H-042 – Ganzton-Mollpendel mit add9 und gemeinsamem F",
+      "xyz": [
+        0.4,
+        0.25,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "JGSet0_2_3_7",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 3,
+          "type": "JGSet0_2_3_7",
+          "bars": 2,
+          "bass": 3
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            0,
+            7,
+            8,
+            17
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -21,
+            -2,
+            5,
+            6,
+            17
+          ],
+          "held": [
+            17
+          ],
+          "bass": -21
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90043,
+      "symbol": "goldsmithH043",
+      "name": "JG-H-043 – Mixolydisches Ganztonpendel über Pedal (hell)",
+      "xyz": [
+        0.8,
+        0.3,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 10,
+          "type": "JGSet0_2_4_7",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -24,
+            -7,
+            2,
+            5,
+            10
+          ],
+          "held": [
+            -24
+          ],
+          "bass": -24
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90044,
+      "symbol": "goldsmithH044",
+      "name": "JG-H-044 – Halbtonrückung Moll → Dur (Aufschluss)",
+      "xyz": [
+        0.55,
+        0.5,
+        0.35
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 6,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 6
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            8
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -18,
+            1,
+            6,
+            10
+          ],
+          "held": [],
+          "bass": -18
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90045,
+      "symbol": "goldsmithH045",
+      "name": "JG-H-045 – Halbtonrückung Dur → Moll abwärts (Verdunklung)",
+      "xyz": [
+        0.25,
+        0.3,
+        0.4
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 4
+        },
+        {
+          "root": 3,
+          "type": "Min",
+          "bars": 2,
+          "bass": 3
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            8
+          ],
+          "held": [],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -21,
+            -2,
+            3,
+            6
+          ],
+          "held": [],
+          "bass": -21
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90047,
+      "symbol": "goldsmithH047",
+      "name": "JG-H-047 – Additiver Diatonik-Cluster (weich, fragil)",
+      "xyz": [
+        0.5,
+        0.2,
+        0.3
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 4,
+          "type": "JGSet0",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 4,
+          "type": "JGSet0_1",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 4,
+          "type": "JGSet0_1_3",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 4,
+          "type": "JGSet0_1_3_5",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            4
+          ],
+          "held": [],
+          "bass": 4
+        },
+        {
+          "notes": [
+            4,
+            5
+          ],
+          "held": [
+            4
+          ],
+          "bass": 4
+        },
+        {
+          "notes": [
+            4,
+            5,
+            7
+          ],
+          "held": [
+            4,
+            5
+          ],
+          "bass": 4
+        },
+        {
+          "notes": [
+            4,
+            5,
+            7,
+            9
+          ],
+          "held": [
+            4,
+            5,
+            7
+          ],
+          "bass": 4
+        }
+      ],
+      "period_bars": 5
+    },
+    {
+      "id": 90048,
+      "symbol": "goldsmithH048",
+      "name": "JG-H-048 – Additiver Halbtoncluster tief (Bedrohung)",
+      "xyz": [
+        0.1,
+        0.5,
+        0.65
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 9,
+          "type": "JGSet0",
+          "bars": 1,
+          "bass": 9
+        },
+        {
+          "root": 9,
+          "type": "JGSet0_1",
+          "bars": 1,
+          "bass": 9
+        },
+        {
+          "root": 9,
+          "type": "JGSet0_1_2",
+          "bars": 1,
+          "bass": 9
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_9_10_11",
+          "bars": 2,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -15
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -14
+          ],
+          "held": [
+            -15
+          ],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -14,
+            -13
+          ],
+          "held": [
+            -15,
+            -14
+          ],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -14,
+            -13,
+            -12
+          ],
+          "held": [
+            -15,
+            -14,
+            -13
+          ],
+          "bass": -15
+        }
+      ],
+      "period_bars": 5
+    },
+    {
+      "id": 90049,
+      "symbol": "goldsmithH049",
+      "name": "JG-H-049 – Mystery-Topos i → ♭VI6",
+      "xyz": [
+        0.44999999999999996,
+        0.25,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -15,
+            -3,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            -15,
+            -3,
+            0
+          ],
+          "bass": -15
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90050,
+      "symbol": "goldsmithH050",
+      "name": "JG-H-050 – Mystery-Pedal i → ♭VI6 → iv6/4 → i",
+      "xyz": [
+        0.44999999999999996,
+        0.25,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 2,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -15,
+            -3,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            -15,
+            -3,
+            0
+          ],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -3,
+            2,
+            5
+          ],
+          "held": [
+            -15,
+            -3,
+            5
+          ],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -3,
+            0,
+            4
+          ],
+          "held": [
+            -15,
+            -3
+          ],
+          "bass": -15
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90051,
+      "symbol": "goldsmithH051",
+      "name": "JG-H-051 – Heartstring: I – iv6 – I mit ♭6-Färbung",
+      "xyz": [
+        0.7,
+        0.25,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min6",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            4,
+            12
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -12,
+            -4,
+            5,
+            14
+          ],
+          "held": [
+            -12
+          ],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            4,
+            12
+          ],
+          "held": [
+            -12
+          ],
+          "bass": -12
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90052,
+      "symbol": "goldsmithH052",
+      "name": "JG-H-052 – Heartstring: IV – iv – I (absteigende Mittelstimme)",
+      "xyz": [
+        0.7,
+        0.35,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            9,
+            12
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            8,
+            12
+          ],
+          "held": [
+            -19,
+            0,
+            5,
+            12
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -12,
+            0,
+            4,
+            7,
+            12
+          ],
+          "held": [
+            0,
+            12
+          ],
+          "bass": -12
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90053,
+      "symbol": "goldsmithH053",
+      "name": "JG-H-053 – Downstep-Modulation (eigene Definition)",
+      "xyz": [
+        0.65,
+        0.44999999999999996,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "Min7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Dom7",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 10
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            -2,
+            3
+          ],
+          "held": [
+            -12,
+            -5
+          ],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -19,
+            -3,
+            0,
+            3
+          ],
+          "held": [
+            3
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -14
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90054,
+      "symbol": "goldsmithH054",
+      "name": "JG-H-054 – Moll-Linienklischee mit chromatischer Innenstimme",
+      "xyz": [
+        0.4,
+        0.25,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 9,
+          "type": "MinMaj7",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 9,
+          "type": "Min7",
+          "bars": 2,
+          "bass": 9
+        },
+        {
+          "root": 9,
+          "type": "Min6",
+          "bars": 2,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -15,
+            -8,
+            -3,
+            0
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -8,
+            -4,
+            0
+          ],
+          "held": [
+            -15,
+            -8,
+            0
+          ],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -8,
+            -5,
+            0
+          ],
+          "held": [
+            -15,
+            -8,
+            0
+          ],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -15,
+            -8,
+            -6,
+            0
+          ],
+          "held": [
+            -15,
+            -8,
+            0
+          ],
+          "bass": -15
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90055,
+      "symbol": "goldsmithH055",
+      "name": "JG-H-055 – Nostalgisches Jazzpendel m9 ↔ maj7♯11",
+      "xyz": [
+        0.55,
+        0.25,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "JGSet0_2_3_7_10",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 10,
+          "type": "JGSet0_4_6_7_11",
+          "bars": 2,
+          "bass": 10
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            0,
+            5,
+            9,
+            16
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -14,
+            2,
+            5,
+            9,
+            16
+          ],
+          "held": [
+            5,
+            9,
+            16
+          ],
+          "bass": -14
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90057,
+      "symbol": "goldsmithH057",
+      "name": "JG-H-057 – Einsamkeit: leere Quinte mit Sekundfärbung",
+      "xyz": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "JGSet0_7",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 2,
+          "type": "Sus2",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_7",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            -3
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -10,
+            -3,
+            4
+          ],
+          "held": [
+            -10,
+            -3
+          ],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -10,
+            -3
+          ],
+          "held": [
+            -10,
+            -3
+          ],
+          "bass": -10
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90058,
+      "symbol": "goldsmithH058",
+      "name": "JG-H-058 – Lyrische Dur-maj9-Parallelführung (Hoffnung)",
+      "xyz": [
+        0.85,
+        0.5,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_2_4_7_11",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_2_4_7_11",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_2_4_7_11",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -1,
+            2,
+            4,
+            7
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -10,
+            1,
+            4,
+            6,
+            9
+          ],
+          "held": [
+            4
+          ],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -12,
+            -1,
+            2,
+            4,
+            7
+          ],
+          "held": [
+            4
+          ],
+          "bass": -12
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90060,
+      "symbol": "goldsmithH060",
+      "name": "JG-H-060 – Wiegenlied mit fremder Mediante (unheimlich-schön)",
+      "xyz": [
+        0.6000000000000001,
+        0.2,
+        0.3
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            9
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -19,
+            1,
+            5,
+            8
+          ],
+          "held": [
+            -19,
+            5
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            9
+          ],
+          "held": [
+            -19,
+            5
+          ],
+          "bass": -19
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90061,
+      "symbol": "goldsmithH061",
+      "name": "JG-H-061 – Tragische Monumentalität i – ♭VI – ♭II6 – V",
+      "xyz": [
+        0.2,
+        0.8,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 8
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 7
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            3
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -16,
+            -4,
+            0,
+            3
+          ],
+          "held": [
+            0,
+            3
+          ],
+          "bass": -16
+        },
+        {
+          "notes": [
+            -19,
+            -4,
+            1,
+            5
+          ],
+          "held": [
+            -4
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -17,
+            -5,
+            -1,
+            2
+          ],
+          "held": [],
+          "bass": -17
+        }
+      ],
+      "period_bars": 8
+    },
+    {
+      "id": 90062,
+      "symbol": "goldsmithH062",
+      "name": "JG-H-062 – Gleichnamige Umfärbung Dur → Moll → Dur",
+      "xyz": [
+        0.5,
+        0.3,
+        0.4
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 4
+        },
+        {
+          "root": 4,
+          "type": "Min",
+          "bars": 2,
+          "bass": 4
+        },
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -20,
+            -4,
+            4,
+            11
+          ],
+          "held": [],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -20,
+            -5,
+            4,
+            11
+          ],
+          "held": [
+            -20,
+            4,
+            11
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -20,
+            -4,
+            4,
+            11
+          ],
+          "held": [
+            -20,
+            4,
+            11
+          ],
+          "bass": -20
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90063,
+      "symbol": "goldsmithH063",
+      "name": "JG-H-063 – Ritual: leere Quinte über Tritonus-Bass",
+      "xyz": [
+        0.15,
+        0.7,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "JGSet0_7",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_6_7",
+          "bars": 2,
+          "bass": 8
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -22,
+            -10,
+            -3,
+            2
+          ],
+          "held": [],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -28,
+            -10,
+            -3,
+            2
+          ],
+          "held": [
+            -10,
+            -3,
+            2
+          ],
+          "bass": -28
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90064,
+      "symbol": "goldsmithH064",
+      "name": "JG-H-064 – Phrygisches Ritual i – ♭II/i",
+      "xyz": [
+        0.2,
+        0.55,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 4,
+          "type": "Min",
+          "bars": 2,
+          "bass": 4
+        },
+        {
+          "root": 5,
+          "type": "Maj7",
+          "bars": 2,
+          "bass": 4
+        },
+        {
+          "root": 4,
+          "type": "Min",
+          "bars": 2,
+          "bass": 4
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            7
+          ],
+          "held": [],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -20,
+            0,
+            5,
+            9
+          ],
+          "held": [
+            -20
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            7
+          ],
+          "held": [
+            -20
+          ],
+          "bass": -20
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90065,
+      "symbol": "goldsmithH065",
+      "name": "JG-H-065 – Modaler Moll-Choral ohne Leitton",
+      "xyz": [
+        0.25,
+        0.7,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 1,
+          "bass": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            -7,
+            -3,
+            2
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -14,
+            -2,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -14
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -10,
+            -7,
+            -3,
+            2
+          ],
+          "held": [],
+          "bass": -10
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90066,
+      "symbol": "goldsmithH066",
+      "name": "JG-H-066 – Quartenschichtung, parallel verschoben (archaisch)",
+      "xyz": [
+        0.2,
+        0.35,
+        0.3
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "JGSet0_5_10",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 3,
+          "type": "JGSet0_5_10",
+          "bars": 2,
+          "bass": 3
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_5_10",
+          "bars": 2,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -10,
+            -5,
+            0
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            1
+          ],
+          "held": [],
+          "bass": -9
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            0
+          ],
+          "held": [],
+          "bass": -10
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90067,
+      "symbol": "goldsmithH067",
+      "name": "JG-H-067 – Bordun-Feld für monodische Linie",
+      "xyz": [
+        0.15,
+        0.4,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 2,
+          "type": "JGSet0_7",
+          "bars": 4,
+          "bass": 2
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -22,
+            -15
+          ],
+          "held": [],
+          "bass": -22
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90068,
+      "symbol": "goldsmithH068",
+      "name": "JG-H-068 – Quintschichtung parallel (kosmische Weite)",
+      "xyz": [
+        0.8,
+        0.4,
+        0.15
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Sus2",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 10,
+          "type": "Sus2",
+          "bars": 2,
+          "bass": 10
+        },
+        {
+          "root": 0,
+          "type": "Sus2",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            2
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -14,
+            -7,
+            0
+          ],
+          "held": [],
+          "bass": -14
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            2
+          ],
+          "held": [],
+          "bass": -12
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90069,
+      "symbol": "goldsmithH069",
+      "name": "JG-H-069 – Übermäßiger Großsept-Schimmer über Tonika",
+      "xyz": [
+        0.85,
+        0.3,
+        0.35
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_2_4_7",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 4,
+          "type": "JGSet0_4_7_8",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_2_4_7",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            2,
+            4
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -12,
+            -4,
+            -1,
+            4
+          ],
+          "held": [
+            -12,
+            4
+          ],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            2,
+            4
+          ],
+          "held": [
+            -12,
+            4
+          ],
+          "bass": -12
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90070,
+      "symbol": "goldsmithH070",
+      "name": "JG-H-070 – Reihe A, vertikal in Trichorde segmentiert",
+      "xyz": [
+        0.2,
+        0.3,
+        0.55
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_3_11",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_3_4",
+          "bars": 1,
+          "bass": 2
+        },
+        {
+          "root": 1,
+          "type": "JGSet0_7_8",
+          "bars": 1,
+          "bass": 9
+        },
+        {
+          "root": 4,
+          "type": "DiminishedTriad",
+          "bars": 1,
+          "bass": 7
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -1,
+            3
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -10,
+            -7,
+            6
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            -15,
+            -4,
+            1
+          ],
+          "held": [],
+          "bass": -15
+        },
+        {
+          "notes": [
+            -17,
+            -8,
+            -2
+          ],
+          "held": [],
+          "bass": -17
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90071,
+      "symbol": "goldsmithH071",
+      "name": "JG-H-071 – Reihe A, vertikal in Tetrachorde segmentiert",
+      "xyz": [
+        0.2,
+        0.44999999999999996,
+        0.55
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_2_3_11",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "JGSet0_1_3_4",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 1,
+          "type": "Dim7",
+          "bars": 2,
+          "bass": 1
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            2,
+            3,
+            11
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -19,
+            -6,
+            -4,
+            9
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -11,
+            -5,
+            4,
+            10
+          ],
+          "held": [],
+          "bass": -11
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90072,
+      "symbol": "goldsmithH072",
+      "name": "JG-H-072 – Reihe B als Dyadenfeld",
+      "xyz": [
+        0.25,
+        0.2,
+        0.44999999999999996
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "JGSet0_5",
+          "bars": 1,
+          "bass": 1
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_9",
+          "bars": 1,
+          "bass": 2
+        },
+        {
+          "root": 3,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 3
+        },
+        {
+          "root": 5,
+          "type": "JGSet0_3",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 4,
+          "type": "JGSet0_5",
+          "bars": 1,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            1,
+            6
+          ],
+          "held": [],
+          "bass": 1
+        },
+        {
+          "notes": [
+            -10,
+            -1
+          ],
+          "held": [],
+          "bass": -10
+        },
+        {
+          "notes": [
+            3,
+            10
+          ],
+          "held": [],
+          "bass": 3
+        },
+        {
+          "notes": [
+            -7,
+            -4
+          ],
+          "held": [],
+          "bass": -7
+        },
+        {
+          "notes": [
+            -3,
+            4
+          ],
+          "held": [],
+          "bass": -3
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90073,
+      "symbol": "goldsmithH073",
+      "name": "JG-H-073 – Pantriadisches Dreiklangsgleiten",
+      "xyz": [
+        0.4,
+        0.8,
+        0.75
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 4,
+          "type": "Min",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 6,
+          "type": "Min",
+          "bars": 1,
+          "bass": 6
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -20,
+            -1,
+            4,
+            7
+          ],
+          "held": [],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -19,
+            0,
+            5,
+            9
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -18,
+            1,
+            6,
+            9
+          ],
+          "held": [
+            9
+          ],
+          "bass": -18
+        },
+        {
+          "notes": [
+            -17,
+            2,
+            7,
+            11
+          ],
+          "held": [],
+          "bass": -17
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90074,
+      "symbol": "goldsmithH074",
+      "name": "JG-H-074 – Halbverminderte Parallelkette abwärts",
+      "xyz": [
+        0.2,
+        0.44999999999999996,
+        0.7
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 11,
+          "type": "HalfDim",
+          "bars": 1,
+          "bass": 11
+        },
+        {
+          "root": 10,
+          "type": "HalfDim",
+          "bars": 1,
+          "bass": 10
+        },
+        {
+          "root": 9,
+          "type": "HalfDim",
+          "bars": 2,
+          "bass": 9
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -13,
+            -3,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -13
+        },
+        {
+          "notes": [
+            -14,
+            -4,
+            1,
+            4
+          ],
+          "held": [],
+          "bass": -14
+        },
+        {
+          "notes": [
+            -15,
+            -5,
+            0,
+            3
+          ],
+          "held": [],
+          "bass": -15
+        }
+      ],
+      "period_bars": 4
+    },
+    {
+      "id": 90075,
+      "symbol": "goldsmithH075",
+      "name": "JG-H-075 – Moll-Mediante i – ♭vi – i (dunkle Monumentalität)",
+      "xyz": [
+        0.15,
+        0.75,
+        0.2
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Min",
+          "bars": 2,
+          "bass": 8
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            3
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -28,
+            -4,
+            -1,
+            3
+          ],
+          "held": [
+            3
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -24,
+            -5,
+            0,
+            3
+          ],
+          "held": [
+            3
+          ],
+          "bass": -24
+        }
+      ],
+      "period_bars": 6
+    },
+    {
+      "id": 90077,
+      "symbol": "goldsmithH077",
+      "name": "JG-H-077 – Ganzton-Schimmer: übermäßige Dreiklänge über liegendem C",
+      "xyz": [
+        0.7749999999999999,
+        0.3,
+        0.75
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "goldsmith_p1",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Aug",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 2,
+          "type": "JGSet0_4_8_10",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "coloration": "protected",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            0,
+            4,
+            8
+          ],
+          "held": [],
+          "bass": -12
+        },
+        {
+          "notes": [
+            -12,
+            2,
+            6,
+            10
+          ],
+          "held": [
+            -12
+          ],
+          "bass": -12
+        }
+      ],
+      "period_bars": 2
     }
   ],
   "pools": {

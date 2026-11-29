@@ -101,3 +101,15 @@ Der [gemeinsame Fähigkeitsbericht](SHARED_MUSICAL_CAPABILITIES.md) priorisiert
 frühe gebundene harmonische Übergänge neben den gemeinsamen Spannungsverfahren.
 Engine-Ausgang `4c43bd2` einschließlich unabhängigem Pedal berücksichtigt;
 Morricone ist nicht aktiviert. Keine musikalische Veränderung der laufenden Hörabnahme.
+
+## Jerry Goldsmith – kanonisches Archiv und P1
+
+Die [sechs unveränderten Originale](jerry-goldsmith/README.md) sind mit SHA-256
+abgesichert. Die kanonische JSON-Bibliothek enthält 285 eindeutige IDs; die 36 MIDI-
+Studien entsprechen unabhängig geprüft 9.252 CSV-Noten. CSV und MIDI sind zwei
+Darstellungen desselben Materials und werden nicht doppelt gezählt.
+[Inventar](jerry-goldsmith/TECHNICAL_INVENTORY.md),
+[Errata](jerry-goldsmith/ERRATA.md) und [P1-Bericht](jerry-goldsmith/P1.md) trennen
+Forschungsgrundlage, tatsächlich registrierte Quellen, normale Produktionsnachweise
+und begründet zurückgestellte Verfahren. Der [Hörtest](jerry-goldsmith/HOERTEST.md)
+bleibt die musikalische Abnahme; die technische Prüfung ersetzt ihn nicht.

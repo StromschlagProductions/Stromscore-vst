@@ -38,7 +38,7 @@ def _validate(data):
  for i,t in enumerate(shapes['types']):
   p=f'types[{i}]';obj(t,['id','value','suffix','minor','intervals'],p);identifier(t['id'],p+'.id');require(t['id'] not in definitions and t['id']!='kNumChordTypes',p,'duplicate/reserved chord identity');require(type(t['value'])is int and t['value']==i,p,'contiguous stable chord value required')
   if i<len(ENGINE_TYPES):require(t['id']==ENGINE_TYPES[i],p,'existing chord identities must remain stable')
-  text(t['suffix'],p+'.suffix',True);require(type(t['minor'])is bool,p,'minor must be boolean');ns=t['intervals'];sequence(ns,p);require(2<=len(ns)<=5,p,'2..5 intervals supported')
+  text(t['suffix'],p+'.suffix',True);require(type(t['minor'])is bool,p,'minor must be boolean');ns=t['intervals'];sequence(ns,p);require(1<=len(ns)<=5,p,'1..5 intervals supported')
   for n in ns:integer(n,0,23,p+'.interval')
   require(ns[0]==0 and ns==sorted(set(ns)),p,'root 0 and strictly increasing intervals required');definitions[t['id']]=t
  require(hashlib.sha256(json.dumps([{k:t[k] for k in ['id','value','intervals','minor']} for t in shapes['types'][:len(ENGINE_TYPES)]],sort_keys=True).encode()).hexdigest()==ENGINE_VOCABULARY_SIGNATURE,'types','unsupported musical redefinition of existing engine chord vocabulary')

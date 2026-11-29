@@ -25,7 +25,7 @@ static StichRun renderStichProcessor(int profile,int genre,int key,bool fixed,in
  for(int at=0;at<total;at+=block){audio.setSize(2,std::min(block,total-at));host.ppq=at/28800.;
   if(moving){const double u=(at/230400)*8.;setParam(q,"faerbung",.5f+.45f*std::sin(u*.41));setParam(q,"unruhe",.5f+.45f*std::cos(u*.61));}
   if(switching){const int phase=at/460800;setParam(q,"stichModus",phase%2?0.f:1.f);
-   setParam(q,"komponist",static_cast<float>(phase==2?(profile+1)%6:profile));
+   setParam(q,"komponist",static_cast<float>(phase==2?(profile+1)%static_cast<int>(composition::compositionProfiles.size()):profile));
    if(phase==2)host.ppq-=8.125; // Seek/loop reconstruction while changing mode.
    if(phase==3)host.ppq=std::fmod(host.ppq,16.);}
   midi.clear();{NoAllocations cpp;NoCHeap heap;q.processBlock(audio,midi);}collect(midi,ledger);
@@ -58,7 +58,8 @@ static StichRun renderStichProcessor(int profile,int genre,int key,bool fixed,in
 static int testStichProcessor(const char* trace=nullptr,bool recordOnly=false)
 {
  std::ofstream log;if(trace)log.open(trace);int cases=0;
- for(int context=0;context<7;++context)for(int key=0;key<12;++key){const int profile=context==6?0:context,genre=context==6?1:0;
+ const int profileCount=static_cast<int>(stromscore::composition::compositionProfiles.size());
+ for(int context=0;context<=profileCount;++context)for(int key=0;key<12;++key){const int profile=context==profileCount?0:context,genre=context==profileCount?1:0;
   const int octave=key%3-1,range=key%2;std::vector<std::tuple<long long,int,int>> fixedTimes;
   for(bool fixed:{true,false}){
    const auto run=renderStichProcessor(profile,genre,key,fixed,octave,range,512,true);
@@ -70,7 +71,7 @@ static int testStichProcessor(const char* trace=nullptr,bool recordOnly=false)
    ++cases;
   }
  }
- if(!recordOnly)for(int context=0;context<7;++context){const int profile=context==6?0:context,genre=context==6?1:0;
+ if(!recordOnly)for(int context=0;context<=profileCount;++context){const int profile=context==profileCount?0:context,genre=context==profileCount?1:0;
   const auto a=renderStichProcessor(profile,genre,2,false,0,0,64,false,true,true);
   const auto b=renderStichProcessor(profile,genre,2,false,0,0,1024,false,true,true);CHECK(a.notes==b.notes);
   renderStichProcessor(profile,genre,2,false,1,2,128,false);

@@ -1,0 +1,4725 @@
+{
+  "reference": "e6e9ca3",
+  "records": [
+    {
+      "id": "JG-H-001",
+      "category": "harmony",
+      "name": "Moll-Terzpaar-Pendel, Gemeinsamton oben",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90001
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (Voicing), LB (Bass)",
+        "continuations": [
+          "JG-H-002",
+          "JG-H-007",
+          "JG-H-026"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-002",
+      "category": "harmony",
+      "name": "Moll-Terzpaar über liegendem Grundton (Pedal-Lesart)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90002
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-001",
+          "JG-H-028"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-003",
+      "category": "harmony",
+      "name": "Moll-Terzpaar, steigende Oberstimme",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90003
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-001"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-004",
+      "category": "harmony",
+      "name": "Hexatonischer Pol (kein Gemeinsamton)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90004
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF (als Blockakkord)",
+        "continuations": [
+          "JG-H-005"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-005",
+      "category": "harmony",
+      "name": "Hexatonischer Zyklus (PL-Kette)",
+      "status": "extension_required",
+      "reason": "Six-quarter chord slots are not representable by the current integer-bar harmony data.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-020"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-006",
+      "category": "harmony",
+      "name": "Großterzzyklus Moll (Dm–F♯m–B♭m)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90006
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-001"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-007",
+      "category": "harmony",
+      "name": "Moll-Terzpaar mit Sexte im Rahmen",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90007
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-001"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-008",
+      "category": "harmony",
+      "name": "Dominantsept-Tritonuspaar, zwei Haltetöne",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90008
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF, LB",
+        "continuations": [
+          "JG-H-015",
+          "JG-H-010"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-009",
+      "category": "harmony",
+      "name": "Halbvermindertes Tritonuspaar",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90009
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-012"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-010",
+      "category": "harmony",
+      "name": "Gemischtes Tritonuspaar Dominant/halbvermindert",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90010
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-008"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-011",
+      "category": "harmony",
+      "name": "Moll-Septakkorde im Tritonus (kein Gemeinsamton)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90011
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF",
+        "continuations": [
+          "JG-H-016"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-012",
+      "category": "harmony",
+      "name": "Verminderter Septakkord mit Tritonus-Bassdeutung",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90012
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (liegend), LB",
+        "continuations": [
+          "JG-H-013",
+          "JG-H-015"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-013",
+      "category": "harmony",
+      "name": "Kleinterzkette Dur/Moll abwärts (sammlungsintern)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90013
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-014",
+          "JG-H-016"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-014",
+      "category": "harmony",
+      "name": "Kleinterzkette Moll aufwärts",
+      "status": "extension_required",
+      "reason": "Noncyclic continuation requires an explicit continuation planner; not silently looped.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-015"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-015",
+      "category": "harmony",
+      "name": "Dominantseptakkord-Kleinterzkette",
+      "status": "clarification_required",
+      "reason": "Declared F#7 pitch C# is absent from the binding reference voicing.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF, LB",
+        "continuations": [
+          "JG-H-008"
+        ]
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-016",
+      "category": "harmony",
+      "name": "Sammlungswechsel durch Halbtonrückung",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90016
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-013"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-017",
+      "category": "harmony",
+      "name": "Oktatonisches Doppelfeld C|F♯ (Polychord)",
+      "status": "extension_required",
+      "reason": "Independent polyphonic foreign component needs an appropriate role contract; no union substituted for two components.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (untere Schicht F♯, obere C)",
+        "continuations": [
+          "JG-H-018"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-018",
+      "category": "harmony",
+      "name": "Tritonus-Dreiklangspaar Dur↔Dur",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90018
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KF, LF",
+        "continuations": [
+          "JG-H-017"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-019",
+      "category": "harmony",
+      "name": "Großterz-Mediante abwärts mit gehaltener Oberstimme",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90019
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-020",
+          "JG-H-025"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-020",
+      "category": "harmony",
+      "name": "Großterz-Mediante aufwärts (Aufschluss)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90020
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-024"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-021",
+      "category": "harmony",
+      "name": "Kleinterz-Mediante abwärts (gleichgeschlechtlich)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90021
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-022"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-022",
+      "category": "harmony",
+      "name": "Kleinterz-Mediante aufwärts",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90022
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-021"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-023",
+      "category": "harmony",
+      "name": "Doppelt chromatische Mediante (Fremdklang)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90023
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-019"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-024",
+      "category": "harmony",
+      "name": "Großterzkreis Dur abwärts (übermäßiger Zyklus)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90024
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-020"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-025",
+      "category": "harmony",
+      "name": "Lydische Weite über Tonikabass",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90025
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-068"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-026",
+      "category": "harmony",
+      "name": "Typ 1: Bass-Orgelpunkt mit wechselnder Oberharmonik (Moll)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90026
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB (Pedal), LF",
+        "continuations": [
+          "JG-H-001"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-027",
+      "category": "harmony",
+      "name": "Typ 1: Halbton-Nachbarklänge über Orgelpunkt",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90027
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB (Pedal), LF",
+        "continuations": [
+          "JG-H-036"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-028",
+      "category": "harmony",
+      "name": "Typ 2: hoher Liegeton über wechselnder Harmonie (konsonant gedeutet)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90028
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (Oberstimme gehalten), LB",
+        "continuations": [
+          "JG-H-029"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-029",
+      "category": "harmony",
+      "name": "Typ 2: hoher Liegeton wird Fremdton, dann Akkordton",
+      "status": "extension_required",
+      "reason": "Noncyclic foreign-held-tone continuation not silently looped.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, GS (Liegeton)",
+        "continuations": [
+          "JG-H-040"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-030",
+      "category": "harmony",
+      "name": "Typ 3: Mittellagen-Liegeton mit Halbtonhebung (ohne Harmonie)",
+      "status": "extension_required",
+      "reason": "A limited rare raising operation is not equivalent to repeatedly cycling this rising three-note field.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (einstimmig) oder GS",
+        "continuations": [
+          "JG-H-031"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-031",
+      "category": "harmony",
+      "name": "Typ 3 über tiefem Orgelpunkt (wandernde Mittelstimme)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90031
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB (Pedal) + LF (Liegeton)",
+        "continuations": [
+          "JG-H-026"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-032",
+      "category": "harmony",
+      "name": "Typ 4: Liegeton plus lyrische Linie mit übermäßiger Quinte",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90032
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (Liegeton), GS (Linie)",
+        "continuations": [
+          "JG-H-054"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-033",
+      "category": "harmony",
+      "name": "Tonika-Pedal-Prolongation (zwei Ideen über einem Bass)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90033
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB (Pedal), LF",
+        "continuations": [
+          "JG-H-059"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-034",
+      "category": "harmony",
+      "name": "Halbton-Superposition: Moll-Septakkord über Dur",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90034
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF/LB (Basis E♭), AR oder KF (Fremdschicht Em7)",
+        "continuations": [
+          "JG-H-035"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-035",
+      "category": "harmony",
+      "name": "Feste Fremdschicht über wandernder Basis",
+      "status": "extension_required",
+      "reason": "Independent polyphonic foreign component needs an appropriate role contract; no union substituted for two components.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF/LB (Basis), KF (Fremdschicht)",
+        "continuations": [
+          "JG-H-034"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-036",
+      "category": "harmony",
+      "name": "Großterz-Superposition über Sextakkord-Orgelpunkt",
+      "status": "extension_required",
+      "reason": "Independent polyphonic foreign component needs an appropriate role contract; no union substituted for two components.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB (Orgelpunkt), LF (C6), KF/TU (A♭)",
+        "continuations": [
+          "JG-H-027"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-037",
+      "category": "harmony",
+      "name": "Moll-Fremdschicht einen Halbton tiefer (kalte Kontamination)",
+      "status": "clarification_required",
+      "reason": "Contradiction: described lower foreign layer is voiced ABOVE the base. Register decision pending.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB/LF (E), KF (E♭m)",
+        "continuations": [
+          "JG-H-034"
+        ]
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-038",
+      "category": "harmony",
+      "name": "Reduzierte Superposition: Fremdquinte über Dur",
+      "status": "extension_required",
+      "reason": "Independent polyphonic foreign component needs an appropriate role contract; no union substituted for two components.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (C), TU/GS (D♭–A♭)",
+        "continuations": [
+          "JG-H-034"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-039",
+      "category": "harmony",
+      "name": "Wiegenlied-Harmonik mit Halbton-Fremdton oben",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90039
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, GS/LF-Oberstimme (F♯)",
+        "continuations": [
+          "JG-H-059"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-040",
+      "category": "harmony",
+      "name": "Ganzton-Mollpendel in Grundstellung (Mixtur)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90040
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-041"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-041",
+      "category": "harmony",
+      "name": "Ganzton-Mollpendel mit Gegenbewegung im Bass",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90041
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-040",
+          "JG-H-042"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-042",
+      "category": "harmony",
+      "name": "Ganzton-Mollpendel mit add9 und gemeinsamem F",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90042
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (Oberstimme gehalten), LB",
+        "continuations": [
+          "JG-H-055"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-043",
+      "category": "harmony",
+      "name": "Mixolydisches Ganztonpendel über Pedal (hell)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90043
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-033"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-044",
+      "category": "harmony",
+      "name": "Halbtonrückung Moll → Dur (Aufschluss)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90044
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-020"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-045",
+      "category": "harmony",
+      "name": "Halbtonrückung Dur → Moll abwärts (Verdunklung)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90045
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-040"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-046",
+      "category": "harmony",
+      "name": "Additiver Ganzton-Paarcluster über eine None",
+      "status": "extension_required",
+      "reason": "Nine physical held voices exceed six-voice LF; no authorized reduction or suitable polyphonic second-role contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (gestaffelte Einsätze)",
+        "continuations": [
+          "JG-H-047"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-047",
+      "category": "harmony",
+      "name": "Additiver Diatonik-Cluster (weich, fragil)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90047
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-030"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-048",
+      "category": "harmony",
+      "name": "Additiver Halbtoncluster tief (Bedrohung)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90048
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB/LF (tief)",
+        "continuations": [
+          "JG-H-012"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-049",
+      "category": "harmony",
+      "name": "Mystery-Topos i → ♭VI6",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90049
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-050"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-050",
+      "category": "harmony",
+      "name": "Mystery-Pedal i → ♭VI6 → iv6/4 → i",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90050
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-049"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-051",
+      "category": "harmony",
+      "name": "Heartstring: I – iv6 – I mit ♭6-Färbung",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90051
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-052"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-052",
+      "category": "harmony",
+      "name": "Heartstring: IV – iv – I (absteigende Mittelstimme)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90052
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-051"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-053",
+      "category": "harmony",
+      "name": "Downstep-Modulation (eigene Definition)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90053
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-043"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-054",
+      "category": "harmony",
+      "name": "Moll-Linienklischee mit chromatischer Innenstimme",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90054
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-032"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-055",
+      "category": "harmony",
+      "name": "Nostalgisches Jazzpendel m9 ↔ maj7♯11",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90055
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-042"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-056",
+      "category": "harmony",
+      "name": "Halbverminderte Moll-Kadenz, offen endend",
+      "status": "clarification_required",
+      "reason": "Declared E7 pitch B is absent from the binding reference voicing.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-054"
+        ]
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-057",
+      "category": "harmony",
+      "name": "Einsamkeit: leere Quinte mit Sekundfärbung",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90057
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF oder LB+LF",
+        "continuations": [
+          "JG-H-031"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-058",
+      "category": "harmony",
+      "name": "Lyrische Dur-maj9-Parallelführung (Hoffnung)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90058
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-025"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-059",
+      "category": "harmony",
+      "name": "Wiegenlied konsonant (I–vi–ii7–V7sus4)",
+      "status": "clarification_required",
+      "reason": "Declared C7sus4 pitch G is absent from the binding reference voicing.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-039",
+          "JG-H-060"
+        ]
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-060",
+      "category": "harmony",
+      "name": "Wiegenlied mit fremder Mediante (unheimlich-schön)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90060
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-059"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-061",
+      "category": "harmony",
+      "name": "Tragische Monumentalität i – ♭VI – ♭II6 – V",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90061
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB, KF",
+        "continuations": [
+          "JG-H-075"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-062",
+      "category": "harmony",
+      "name": "Gleichnamige Umfärbung Dur → Moll → Dur",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90062
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-045"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-063",
+      "category": "harmony",
+      "name": "Ritual: leere Quinte über Tritonus-Bass",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90063
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (Quinte gehalten), LB",
+        "continuations": [
+          "JG-H-064"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-064",
+      "category": "harmony",
+      "name": "Phrygisches Ritual i – ♭II/i",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90064
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-065"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-065",
+      "category": "harmony",
+      "name": "Modaler Moll-Choral ohne Leitton",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90065
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF (Choral), LB",
+        "continuations": [
+          "JG-H-066"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-066",
+      "category": "harmony",
+      "name": "Quartenschichtung, parallel verschoben (archaisch)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90066
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-063"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-067",
+      "category": "harmony",
+      "name": "Bordun-Feld für monodische Linie",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90067
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB (Bordun), HM/GS (Linie)",
+        "continuations": [
+          "JG-H-064"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-068",
+      "category": "harmony",
+      "name": "Quintschichtung parallel (kosmische Weite)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90068
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-025"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-069",
+      "category": "harmony",
+      "name": "Übermäßiger Großsept-Schimmer über Tonika",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90069
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-020"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-070",
+      "category": "harmony",
+      "name": "Reihe A, vertikal in Trichorde segmentiert",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90070
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF",
+        "continuations": [
+          "JG-H-071"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-071",
+      "category": "harmony",
+      "name": "Reihe A, vertikal in Tetrachorde segmentiert",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90071
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF",
+        "continuations": [
+          "JG-H-070"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-072",
+      "category": "harmony",
+      "name": "Reihe B als Dyadenfeld",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90072
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, TU",
+        "continuations": [
+          "JG-H-070"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-073",
+      "category": "harmony",
+      "name": "Pantriadisches Dreiklangsgleiten",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90073
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KF, LF",
+        "continuations": [
+          "JG-H-018"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-074",
+      "category": "harmony",
+      "name": "Halbverminderte Parallelkette abwärts",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90074
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF",
+        "continuations": [
+          "JG-H-009"
+        ]
+      },
+      "capability_assessment": "direct",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-075",
+      "category": "harmony",
+      "name": "Moll-Mediante i – ♭vi – i (dunkle Monumentalität)",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90075
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB",
+        "continuations": [
+          "JG-H-061"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-H-076",
+      "category": "harmony",
+      "name": "Helle Großterzkette im Wechselrhythmus (6-Viertel-Periode)",
+      "status": "extension_required",
+      "reason": "Two-quarter slots and six-quarter total period require a separate harmonic duration extension.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, KF, LB",
+        "continuations": [
+          "JG-H-020",
+          "JG-H-024"
+        ]
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-H-077",
+      "category": "harmony",
+      "name": "Ganzton-Schimmer: übermäßige Dreiklänge über liegendem C",
+      "status": "integrated",
+      "reason": "Exact protected pitches, physical voicing/bass and required holds in shared harmony/layer path; integer-bar period retained.",
+      "runtime": [
+        90077
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB (Pedal)",
+        "continuations": [
+          "JG-H-069"
+        ]
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-001",
+      "category": "rhythm",
+      "name": "3+3+2 Achtel, gehaltene Gruppen",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91011,
+        91013
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, KF, LB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-002",
+      "category": "rhythm",
+      "name": "3+3+2 Achtel, durchlaufend mit Akzentmaske",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91023
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-003",
+      "category": "rhythm",
+      "name": "2+3+3 Achtel",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91031,
+        91033
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-004",
+      "category": "rhythm",
+      "name": "3+2+3 Achtel (symmetrisch-asymmetrisch)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91041,
+        91043
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-005",
+      "category": "rhythm",
+      "name": "3+3+3+3+4 Sechzehntel",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-006",
+      "category": "rhythm",
+      "name": "7-Achtel-Zyklus 2+2+3",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91063
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-007",
+      "category": "rhythm",
+      "name": "7-Achtel-Zyklus 3+2+2 durchlaufend",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-008",
+      "category": "rhythm",
+      "name": "5-Achtel-Zyklus 3+2",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91081,
+        91083
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-009",
+      "category": "rhythm",
+      "name": "11-Achtel-Zyklus 3+3+2+3",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91093
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-010",
+      "category": "rhythm",
+      "name": "13-Sechzehntel-Zyklus 3+3+3+4",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-011",
+      "category": "rhythm",
+      "name": "9-Sechzehntel-Zyklus 2+2+2+3",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-012",
+      "category": "rhythm",
+      "name": "Viertel-Gruppierung 3+3+2 über zwei Takte",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91120,
+        91121,
+        91122
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, KF, LF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-013",
+      "category": "rhythm",
+      "name": "Punktierte Halbe gegen 4/4",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91130,
+        91131,
+        91132
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, LF, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-014",
+      "category": "rhythm",
+      "name": "Vertauschter Backbeat (Akzente auf 2+ und 4+)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91143
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-015",
+      "category": "rhythm",
+      "name": "Wandernder Akzent alle 3 Achtel im Achtelpuls",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-016",
+      "category": "rhythm",
+      "name": "Akzent alle 5 Sechzehntel im Sechzehntelpuls",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-017",
+      "category": "rhythm",
+      "name": "Triolen-Echo (Ereignis und zwei verklingende Kopien)",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "TU, GS, AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-018",
+      "category": "rhythm",
+      "name": "Halbe-Triolen gegen Viertel (3:2)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91180,
+        91181
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KF, LF, GS"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-019",
+      "category": "rhythm",
+      "name": "Ganztakt-Triolen (3 über 2 Takte)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91190,
+        91191,
+        91192
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, LF, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-020",
+      "category": "rhythm",
+      "name": "Ritual 2+3 in Vierteln (fünf Schläge, dann Pause)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91201
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, KF, TU, HM"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-021",
+      "category": "rhythm",
+      "name": "Ritual 2+3 komprimiert auf einen Takt (Achtel)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91213
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, TU, HM"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-022",
+      "category": "rhythm",
+      "name": "Pulsloses Ereignisfeld A (4 Takte, 3 Ereignisse)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91220
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "TU, LF, ST"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-023",
+      "category": "rhythm",
+      "name": "Pulsloses Ereignisfeld B (8 Takte, 4 Ereignisse, eines lang)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91230
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "TU, GS, LF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-024",
+      "category": "rhythm",
+      "name": "Atmender Liegeklang (6 Takte an, 2 Takte Lücke)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91240,
+        91242
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, LB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-025",
+      "category": "rhythm",
+      "name": "Unterteilungskontraktion: Triolen → Sechzehntel",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, TU"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-026",
+      "category": "rhythm",
+      "name": "Extension: Gruppe wächst 3 → 4 → 5 Achtel",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91261,
+        91263
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-027",
+      "category": "rhythm",
+      "name": "Kontraktion: Gruppe schrumpft 5 → 4 → 3 Achtel",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91271,
+        91273
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-028",
+      "category": "rhythm",
+      "name": "Tick-Tack mit Auslassung (7er-Periode)",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-029",
+      "category": "rhythm",
+      "name": "Antizipierter Stoß (Akzent auf 4+), Periode 2 Takte",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91291,
+        91293
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KF, KB, ST"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-030",
+      "category": "rhythm",
+      "name": "Blockwechsel Puls/Stopp (2 Takte Puls, 2 Takte Stille)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91303
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-031",
+      "category": "rhythm",
+      "name": "Schreitend punktiert (punktierte Viertel + Achtel)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91313
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, KB, HM"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-032",
+      "category": "rhythm",
+      "name": "Komplementärschicht zu JG-R-001",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91321
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KF, TU"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-033",
+      "category": "rhythm",
+      "name": "Komplementärschicht zu JG-R-014 (Viertel 1 und 3)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91333
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, LB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-034",
+      "category": "rhythm",
+      "name": "Unregelmäßige Wiederholung einer Zweischlag-Zelle",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91343
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "TU, KB, GS"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-R-035",
+      "category": "rhythm",
+      "name": "Echo mit wechselndem Abstand (Achtel, punktierte Achtel, Viertel)",
+      "status": "extension_required",
+      "reason": "No eligible harmony/bass consumer for this rhythm in P1; pitched AR data is imported separately from Q sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "TU, GS"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-R-036",
+      "category": "rhythm",
+      "name": "Ganztaktiges Gewicht (ein Schlag pro Takt)",
+      "status": "partially_integrated",
+      "reason": "Exact rhythm, duration and accent mask on the declared eligible harmony/bass articulations; other roles not implicitly duplicated.",
+      "runtime": [
+        91360,
+        91361,
+        91362
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, LF, KF"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-001",
+      "category": "bass",
+      "name": "Liegendes Pedal (Drone)",
+      "status": "available_shared_not_activated",
+      "reason": "Independent held pedal is available and used by explicit harmonic bindings; the separate four-bar optional-reattack B001 source is not automatically scheduled.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "Pedalton bleibt unabhängig von Harmoniewechseln",
+        "harm": "Pedal autorisiert Dissonanzen in LF/KF (F)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-002",
+      "category": "bass",
+      "name": "Pedal mit seltener Halbtonhebung",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "P, nach langer Dauer P+1",
+        "harm": "Nur, wenn LF-Harmonie P+1 autorisiert oder pausiert"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-003",
+      "category": "bass",
+      "name": "Ritualbass halbe Noten",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92003
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB, KB",
+        "rule": "R R R –",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-004",
+      "category": "bass",
+      "name": "Kleinterz-Pendelbass",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R ↔ R−3",
+        "harm": "R−3 muss im Tonvorrat liegen (oktatonisch erfüllt)"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-005",
+      "category": "bass",
+      "name": "Tritonus-Bass-Pendel",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R ↔ R+6",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-006",
+      "category": "bass",
+      "name": "Chromatischer Bassabstieg unter stehender Fläche",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R, R−1, R−2, R−3",
+        "harm": "Fläche muss Bassreibungen autorisieren (U) oder chromatisch deklariert sein"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-007",
+      "category": "bass",
+      "name": "Bass folgt der Umkehrung (Basston des Voicings)",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92007
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "Basston laut Harmonievorlage",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-008",
+      "category": "bass",
+      "name": "Isolierte fallende Oktave auf unbetonter Zählzeit",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92008
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, TU",
+        "rule": "O → R, danach Stille",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-009",
+      "category": "bass",
+      "name": "KB-Ostinato 3+3+2",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92009
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R R O",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-010",
+      "category": "bass",
+      "name": "KB-Ostinato 2+3+3 mit Quinte",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92010
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R 5 R",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-011",
+      "category": "bass",
+      "name": "KB 7-Achtel-Zyklus",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92011
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R R O 5 (2+2+1+2)",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-012",
+      "category": "bass",
+      "name": "KB 5-Achtel-Zyklus",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92012
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R(3) R(2)",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-013",
+      "category": "bass",
+      "name": "KB 11-Achtel-Zyklus, stampfend",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92013
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R R 5 R (3+3+2+3)",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-014",
+      "category": "bass",
+      "name": "KB 13-Sechzehntel-Zyklus",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R R O R−1",
+        "harm": "R−1 nur, wenn Tonvorrat chromatisch/oktatonisch oder als V zu R"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-015",
+      "category": "bass",
+      "name": "Stampfender Achtelbass mit 3+3+2-Akzent",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92015
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R ×8, Akzente 1/4/7",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-016",
+      "category": "bass",
+      "name": "Antwortbass (Dialog)",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92016
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "schweigt, antwortet spät mit R → O",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-017",
+      "category": "bass",
+      "name": "Melodisches phrygisches Bassostinato",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, LB",
+        "rule": "R ♭2 R | ♭3 ♭2 R",
+        "harm": "Tonvorrat phrygisch (oder oktatonisch für ♭2/♭3)"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-018",
+      "category": "bass",
+      "name": "Doppelpedal Grundton + Quinte",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "P + Quinte",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-019",
+      "category": "bass",
+      "name": "Großterzwanderung des Basses (hexatonisch)",
+      "status": "extension_required",
+      "reason": "Moving non-root bass needs its exact source/local tonal authorization; not blanket-authorized by a chromatic label.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R, R−4, R−8",
+        "harm": "Mit G1-/G4-Zyklen"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-020",
+      "category": "bass",
+      "name": "Synkopischer Zweiton-Bass lang–kurz",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92020
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R (lang) … O (Antizipation)",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-021",
+      "category": "bass",
+      "name": "Schrittbass diatonisch abwärts (Choralbass)",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92021
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "folgt den Choral-Grundtönen schrittweise",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-022",
+      "category": "bass",
+      "name": "Puls-Bass mit vertauschtem Backbeat",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92022
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "R-Achtel, Akzente 2+/4+",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-023",
+      "category": "bass",
+      "name": "Hemiolen-Bass (punktierte Halbe)",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92023
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R alle 3 Viertel",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-024",
+      "category": "bass",
+      "name": "Langer Bass mit Wiederaufnahme",
+      "status": "integrated",
+      "reason": "Complete source rhythm and root/inversion-bass degrees in existing shared layer consumer; no chord-change phase reset.",
+      "runtime": [
+        92024
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R 2 Takte, 2 Takte Pause",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-B-025",
+      "category": "bass",
+      "name": "Tiefe Oktav-Gewichtsschicht 3+3+2 Viertel",
+      "status": "instrument_deferred",
+      "reason": "Simultaneous bass voices exceed monophonic bass articulation.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LB",
+        "rule": "R+O auf 3+3+2 Viertel",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-B-026",
+      "category": "bass",
+      "name": "Kontrahierende Bassfigur 7 → 6 → 5 Achtel",
+      "status": "extension_required",
+      "reason": "Contraction/extension trigger and return operation are unspecified; no forced periodic operation.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB",
+        "rule": "3+2+2 | 3+3 | 3+2",
+        "harm": "folgt der Harmonie (R = Basston des aktuellen Klangs)"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-001",
+      "category": "ostinato",
+      "name": "Moll-Septakkord-Arpeggio in Triolen, aufwärts",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93001
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, GS, HM"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-002",
+      "category": "ostinato",
+      "name": "Moll-Septakkord-Arpeggio, Krebs",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93002
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, GS"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-003",
+      "category": "ostinato",
+      "name": "Reihen-Ostinato A in Sechzehnteln (Periode 3 Viertel)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-004",
+      "category": "ostinato",
+      "name": "Reihen-Ostinato A in Achteln mit Atempause",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, TU"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-005",
+      "category": "ostinato",
+      "name": "Reihe B als Dyaden-Ostinato (zweistimmig)",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KF"
+      },
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-006",
+      "category": "ostinato",
+      "name": "Oktatonische Skala aufwärts in Sechzehnteln (8 Töne)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-007",
+      "category": "ostinato",
+      "name": "Oktatonische Zelle (0 1 3) in 5er-Gruppen",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93007
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-008",
+      "category": "ostinato",
+      "name": "Hexatonische Zelle (0 1 4) im 7-Achtel-Zyklus",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93008
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, GS"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-009",
+      "category": "ostinato",
+      "name": "Akkordton-Ostinato 3+3+2 (R–5–O)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93009
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-010",
+      "category": "ostinato",
+      "name": "Tick-Tack Halbtonwechsel mit verschobenem Akzent",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93010
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-011",
+      "category": "ostinato",
+      "name": "Flüsterpuls: Tonwiederholung mit Akzentmaske 3+3+3+3+4",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93011
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-012",
+      "category": "ostinato",
+      "name": "Ausgeschriebenes Echo-Ostinato (Zelle + 2 Kopien)",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, GS, TU"
+      },
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-013",
+      "category": "ostinato",
+      "name": "Ganzton-Fragment (vier Töne) in Sechsergruppen",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93013
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-014",
+      "category": "ostinato",
+      "name": "Vermindertes Triolen-Arpeggio (mechanisch)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93014
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-015",
+      "category": "ostinato",
+      "name": "Quartenkette (9-Sechzehntel-Periode)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, TU"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-016",
+      "category": "ostinato",
+      "name": "Dreier-Akzent im Sechzehntelpuls (3 gegen 4)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93016
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-017",
+      "category": "ostinato",
+      "name": "Wachsendes Ostinato (4 → 5 → 6 Töne)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-018",
+      "category": "ostinato",
+      "name": "Schrumpfendes Ostinato (6 → 5 → 4 Töne)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-019",
+      "category": "ostinato",
+      "name": "Weites lyrisches Arpeggio (maj9), Periode 6 Achtel",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-020",
+      "category": "ostinato",
+      "name": "Pendel-Arpeggio um den Gemeinsamton (G1)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93020
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-Q-021",
+      "category": "ostinato",
+      "name": "Hybrid-Sequencer-Bassmotiv (9 Sechzehntel)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, AR"
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-Q-022",
+      "category": "ostinato",
+      "name": "Superpositions-Arpeggio (Fremdschicht über Basis)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        93022
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KF, GS"
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-001",
+      "category": "tupfer",
+      "name": "Isolierter hoher Einzelton",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94001
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-002",
+      "category": "tupfer",
+      "name": "Fallende Oktave auf unbetonter Zählzeit",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-TU-003",
+      "category": "tupfer",
+      "name": "Halbton-Zweitonzelle aufwärts (kurz–lang)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94003
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-004",
+      "category": "tupfer",
+      "name": "Ganzton-Seufzer abwärts",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94004
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-005",
+      "category": "tupfer",
+      "name": "Tritonus-Zelle (Sprung)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94005
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-006",
+      "category": "tupfer",
+      "name": "Ritual-Tonwiederholung 2+3",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94006
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-007",
+      "category": "tupfer",
+      "name": "Echo-Paar im Triolenabstand",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94007
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-008",
+      "category": "tupfer",
+      "name": "Dreiton-Frage (offen endend)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94008
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-009",
+      "category": "tupfer",
+      "name": "Dreiton-Antwort (schließend)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94009
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-010",
+      "category": "tupfer",
+      "name": "Großterz-Echo in Diminution",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-TU-011",
+      "category": "tupfer",
+      "name": "Tiefer Quintentupfer",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-TU-012",
+      "category": "tupfer",
+      "name": "Additiver Clusterton",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-TU-013",
+      "category": "tupfer",
+      "name": "Kleinterz-Pendeltupfer",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94013
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-014",
+      "category": "tupfer",
+      "name": "Hohe Sekundreibung (Dyade)",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-TU-015",
+      "category": "tupfer",
+      "name": "Registersprung tief–hoch",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94015
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-016",
+      "category": "tupfer",
+      "name": "Erinnerungsfragment (Kopf eines bekannten Motivs)",
+      "status": "clarification_required",
+      "reason": "This semantic recall/echo must derive from actually played material; fixed reference notes are not imported as a false live response.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-TU-017",
+      "category": "tupfer",
+      "name": "Fallende Glockenquarte",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94017
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-018",
+      "category": "tupfer",
+      "name": "Heartstring-Ton ♭6 → 5",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94018
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-019",
+      "category": "tupfer",
+      "name": "Ritual-Zelle verdichtet (fünf Sechzehntel)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94019
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-020",
+      "category": "tupfer",
+      "name": "Spiegel der Halbtonzelle (abwärts)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94020
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-021",
+      "category": "tupfer",
+      "name": "Unaufgelöster Einzelton gegen Liegeton",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Shared sequencer/Tupfer memory path.",
+      "runtime": [
+        94021
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-TU-022",
+      "category": "tupfer",
+      "name": "Oktav-Unisono in Registerextremen",
+      "status": "instrument_deferred",
+      "reason": "Polyphony, overlapping note or duration exceeds monophonic finite period.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "instrument_dependent_or_deferred",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-001",
+      "category": "melody",
+      "name": "Melancholischer Bogen über Ganzton-Mollpendel",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95001
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-041",
+        "func": "Lange, gesangliche Linie mit expressivem Septimsprung; endet offen auf der None."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-002",
+      "category": "melody",
+      "name": "Schlichtes Wiegenlied (konsonant)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-059",
+        "func": "Stufenweise, kinderliedhafte Linie; bedrohlich erst durch Kombination mit Fremdschichten (JG-P-006)."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-003",
+      "category": "melody",
+      "name": "Fragende Linie, endet auf der lydischen Quarte",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95003
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, GS",
+        "harm": "JG-H-025",
+        "func": "Kurze Phrase, die auf F♯ (♯4 über C) stehen bleibt: Frage ohne Antwort."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-004",
+      "category": "melody",
+      "name": "Seufzerpaar (Halbton und Ganzton)",
+      "status": "integrated",
+      "reason": "Exact short GS source through common authored motif memory, recurrence and foreground coordination.",
+      "runtime": [
+        95004
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS, TU",
+        "harm": null,
+        "func": "Zwei Vorhaltsseufzer mit Pausen; unter Dialog nahezu unauffällig."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-005",
+      "category": "melody",
+      "name": "Gegenstimme zum Moll-Linienklischee",
+      "status": "extension_required",
+      "reason": "GS-only figure exceeds shared short authored-motif time/cardinality contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": "JG-H-054",
+        "func": "Steigende Gegenbewegung zur fallenden chromatischen Innenstimme von JG-H-054."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-006",
+      "category": "melody",
+      "name": "Keimzelle mit additiver Enthüllung",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95006
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, TU",
+        "harm": null,
+        "func": "Halbtonzelle G–A♭ wird schrittweise erweitert (2 → 3 → 4 → 5 Töne): additive Motiventhüllung."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-007",
+      "category": "melody",
+      "name": "Echo-Empfänger: Oktavkopie mit Verzögerung",
+      "status": "clarification_required",
+      "reason": "This semantic recall/echo must derive from actually played material; fixed reference notes are not imported as a false live response.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": null,
+        "func": "Ausgeschriebenes Echo des dritten Abschnitts von JG-M-006, eine Oktave tiefer, um drei Achtel verzögert, leiser."
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-008",
+      "category": "melody",
+      "name": "Weite Science-Fiction-Linie über Großterzkreis",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95008
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-024",
+        "func": "Große Intervalle, nur Akkordtöne und maj7: Erhabenheit ohne Fanfare."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-009",
+      "category": "melody",
+      "name": "Monodische Ritual-Linie über Bordun",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95009
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-067",
+        "func": "Tonwiederholung, Quartsprung, phrygischer Abstieg: einstimmig, ohne Chor, ohne Text."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-010",
+      "category": "melody",
+      "name": "Liegeton mit seltener Halbtonhebung (Gegenstimme)",
+      "status": "extension_required",
+      "reason": "GS-only figure exceeds shared short authored-motif time/cardinality contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": null,
+        "func": "GS als liegende Oberstimme: E5 → F5 → F♯5, je vier Takte. F♯ ist als Liegeton-Hebung autorisiert."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-011",
+      "category": "melody",
+      "name": "Heartstring-Melodie",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95011
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-051",
+        "func": "Dur-Linie, deren Mittelteil über der ♭6-Färbung ins Bittersüße kippt."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-012",
+      "category": "melody",
+      "name": "Jazzig-melancholische Linie (ohne Swing)",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95012
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-055",
+        "func": "Gerade Achtel, erweiterte Akkordtöne als Zieltöne (♯11, None), nostalgische Ruhe."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-013",
+      "category": "melody",
+      "name": "Kontrapunkt in Gegenbewegung zu JG-M-012",
+      "status": "extension_required",
+      "reason": "GS-only figure exceeds shared short authored-motif time/cardinality contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": "JG-H-055",
+        "func": "Langsamer, tieferer Gegenpart; bewegt sich, wenn die Hauptstimme liegt."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-014",
+      "category": "melody",
+      "name": "Wiegenlied-Fragment mit autorisiertem Fremdton",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95014
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-039",
+        "func": "Konsonante Phrase, deren Höhepunkt der liegende Fremdton F♯ ist: Schönheit und Bedrohung in einer Linie."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-015",
+      "category": "melody",
+      "name": "Pendelmelodie um den Gemeinsamton A",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95015
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, GS",
+        "harm": "JG-H-001",
+        "func": "Die Linie kehrt immer wieder zu A zurück, während die Harmonie zwischen Dm und F♯m pendelt."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-016",
+      "category": "melody",
+      "name": "Antwort in Diminution mit Großterz-Transposition",
+      "status": "clarification_required",
+      "reason": "This semantic recall/echo must derive from actually played material; fixed reference notes are not imported as a false live response.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS, TU",
+        "harm": null,
+        "func": "Zelle C–D–E♭ in Vierteln; Antwort halbiert und eine große Terz höher (E–F♯–G), dann nochmals (G♯–A♯–B), leiser werdend."
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-017",
+      "category": "melody",
+      "name": "Tiefe Linie „Kraft ohne Hektik“",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95017
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, GS",
+        "harm": "JG-H-065",
+        "func": "Lange Töne in tiefer Lage, große Intervalle, schreitend über dem Moll-Choral."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-018",
+      "category": "melody",
+      "name": "Ostinate Gegenstimme mit Periode 5 Viertel",
+      "status": "integrated",
+      "reason": "Exact short GS source through common authored motif memory, recurrence and foreground coordination.",
+      "runtime": [
+        95018
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": null,
+        "func": "Dreitonfigur (A–G–E), Periode 5 Viertel: läuft frei gegen den Takt und gegen die Harmoniewechsel."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-019",
+      "category": "melody",
+      "name": "Lyrische Reihenmelodie (Reihe A geordnet)",
+      "status": "extension_required",
+      "reason": "No exact supported harmonic reference/authorized context in the P1 harmonic pool.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": null,
+        "func": "Reihe A in Originalordnung, gedehnt und mit Oktavlagen gesanglich gemacht."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-020",
+      "category": "melody",
+      "name": "Choral-Tenorlinie",
+      "status": "extension_required",
+      "reason": "GS-only figure exceeds shared short authored-motif time/cardinality contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": "JG-H-065",
+        "func": "Innenstimme des Moll-Chorals: schrittweise, ruhig, als Gegenstimme unter einer Hauptlinie."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-021",
+      "category": "melody",
+      "name": "Ambivalente Linie mit Dur-Moll-Terzwechsel",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95021
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-062",
+        "func": "G♯ und G stehen sich in derselben Phrase gegenüber; die Melodie entscheidet sich nicht."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-022",
+      "category": "melody",
+      "name": "Unvollständiges Fragment (endet auf der Dominante)",
+      "status": "clarification_required",
+      "reason": "This semantic recall/echo must derive from actually played material; fixed reference notes are not imported as a false live response.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, GS, TU",
+        "harm": null,
+        "func": "Zwei Takte, endet auf B über E-Dur: musikalische Frage."
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-023",
+      "category": "melody",
+      "name": "Antwort auf JG-M-022 (auflösend)",
+      "status": "clarification_required",
+      "reason": "This semantic recall/echo must derive from actually played material; fixed reference notes are not imported as a false live response.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": null,
+        "func": "Leitton G♯ → A: Frage-Antwort-Logik; darf auch bewusst ausbleiben."
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-024",
+      "category": "melody",
+      "name": "Einsamkeit: weite Sprünge, viel Pause",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95024
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, TU",
+        "harm": "JG-H-057",
+        "func": "Hohes Register, Sprünge über eine None, lange Pausen; über leerer Quinte."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-025",
+      "category": "melody",
+      "name": "Hoher Liegeton als Gegenstimme (Typ 2)",
+      "status": "extension_required",
+      "reason": "GS-only figure exceeds shared short authored-motif time/cardinality contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": "JG-H-028",
+        "func": "GS hält F♯5 über die gesamte Folge von JG-H-028; die Harmonie deutet ihn um."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-026",
+      "category": "melody",
+      "name": "Lange Melodie über asymmetrischem Puls",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95026
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-013",
+        "func": "Ruhige, lange Töne über einer schnellen Ostinato-Schicht: Bewegung ohne melodische Hektik."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-027",
+      "category": "melody",
+      "name": "Rhythmisches Gegenmotiv 3+3+2",
+      "status": "integrated",
+      "reason": "Exact short GS source through common authored motif memory, recurrence and foreground coordination.",
+      "runtime": [
+        95027
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": null,
+        "func": "Antwortfigur im Gruppierungsrhythmus 3+3+2 Sechzehntel×2; zweiter Takt mit Vorhalt."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-028",
+      "category": "melody",
+      "name": "Mediant-Aufschluss mit gehaltener Spitze",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95028
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-020",
+        "func": "Die Spitze E5 wird über den Wechsel C → E gehalten und erst danach weitergeführt."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-029",
+      "category": "melody",
+      "name": "Triolen-Echolinie",
+      "status": "clarification_required",
+      "reason": "This semantic recall/echo must derive from actually played material; fixed reference notes are not imported as a false live response.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS, TU",
+        "harm": null,
+        "func": "Dreitonfigur in Triolen und ihre Oktavkopie zwei Viertel später, leiser."
+      },
+      "capability_assessment": "specification_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-030",
+      "category": "melody",
+      "name": "Downstep-Melodie",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95030
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM",
+        "harm": "JG-H-053",
+        "func": "Die Linie gleitet mit der Modulation einen Ganzton tiefer; E♭ markiert die Mollverfärbung."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-M-031",
+      "category": "melody",
+      "name": "Cello-artige Phrase, endet auf der übermäßigen Quinte",
+      "status": "extension_required",
+      "reason": "GS-only figure exceeds shared short authored-motif time/cardinality contract.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS",
+        "harm": "JG-H-032",
+        "func": "Linie unter dem Liegeton G♯4 (JG-H-032); Schlusston G♯3 = ♯5 über C."
+      },
+      "capability_assessment": "shared_extension_required",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-M-032",
+      "category": "melody",
+      "name": "Ritual-Zelle mit Quarttransposition und Öffnung",
+      "status": "integrated",
+      "reason": "Unchanged ordered source figure; whole-figure octave placement; per-source/per-harmony-slot authorization. Finite main-lead plan (not a new long-motif memory engine).",
+      "runtime": [
+        95032
+      ],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, TU",
+        "harm": null,
+        "func": "2+3 Tonwiederholung auf D, dann eine Quarte höher auf G, dann komprimiert und melodisch geöffnet (A–B♭–A–G–F)."
+      },
+      "capability_assessment": "existing_shared_capabilities",
+      "stage": "registered_projection"
+    },
+    {
+      "id": "JG-P-001",
+      "category": "layers",
+      "name": "Patton-Kombinator (drei unabhängige Ideen)",
+      "status": "reference_operation",
+      "reason": "Independent harmony/bass/AR consumers coexist where individually valid; no mandatory three-idea rotation or full Patton combination-memory plan.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "Erweiterung: Schichtrotation + Superpositionsregel",
+        "func": "Drei musikalisch eigenständige Ideen, die einzeln, paarweise oder gleichzeitig erklingen können, ohne einander anzupassen.",
+        "rules": [
+          "Jede Idee besitzt eigenen Tonvorrat-Bezug, eigene Rolle, eigene Periode.",
+          "Gleichzeitigkeit ist zulässig, wenn die Register getrennt sind ODER eine Idee als autorisierte Fremdschicht (G8) deklariert wird.",
+          "Idee A darf über Idee B einen Halbton versetzt erklingen (G8); Idee C folgt dem Bass von Idee B.",
+          "Gewichtung rotiert über Velocity und Aktivität (JG-E-012), nicht über feste Quoten.",
+          "Mindestens eine Idee darf jederzeit schweigen; alle drei gleichzeitig ist der seltenere Zustand."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-002",
+      "category": "layers",
+      "name": "Halbton-Superposition",
+      "status": "reference_operation",
+      "reason": "H034 plus exact Q022 uses separate scoped permissions; H037 register contradiction and the prescribed TU live echo remain deferred.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "Erweiterung: Superpositionsregel im Harmoniekontext",
+        "func": "Konsonante Basisschicht plus autorisierte Fremdschicht im Halbtonabstand: Paranoia, kalte Bedrohung.",
+        "rules": [
+          "Basis bleibt intern konsonant (geschützte Konsonanz).",
+          "Fremdschicht hält festen Abstand (±1 Halbton oder Großterz) zur Basis und wird als U deklariert.",
+          "Fremdschicht darf ein- und ausgeblendet werden (JG-E-015); die Basis bleibt.",
+          "Keine weiteren Fremdtöne außerhalb der beiden Schichten."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-003",
+      "category": "layers",
+      "name": "Liegeton und Ereignisfeld",
+      "status": "reference_operation",
+      "reason": "Held harmony and sparse TU exist; H030 limited raising and nonmetric event-field scheduling are not newly activated.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden (Ereignisfeld, Pedal)",
+        "func": "Ein einzelner Liegeton trägt; seltene Einzelereignisse in Registerextremen; keine Pulsschicht.",
+        "rules": [
+          "Ereignisse nicht auf Zählzeiten; Abstände unregelmäßig.",
+          "TU darf über viele Takte vollständig schweigen.",
+          "ST nie periodisch."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-004",
+      "category": "layers",
+      "name": "Pedal und Terzpaar-Pendel",
+      "status": "reference_operation",
+      "reason": "H002 uses an independent physical pedal and bound common tones; GS remains optional. No obligatory model orchestration.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Unabhängiger Orgelpunkt mit G1-Pendel darüber; Seufzer als optionale Gegenstimme.",
+        "rules": [
+          "Pedallebensdauer unabhängig vom Pendelwechsel.",
+          "Gemeinsamton A als physisch gehaltene Stimme.",
+          "GS optional."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-005",
+      "category": "layers",
+      "name": "Reihen-Ostinato unter Liegeklängen",
+      "status": "reference_operation",
+      "reason": "Independent periods exist; complete row authorization and pause-triggered long-term transposition drift remain missing.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "neu: Reihenordnung + Langzeit-Transposition",
+        "func": "Geordnete Reihe als Ostinato mit eigener Periode; darüber oder darunter wenige Liegeklänge; sehr langsame Transpositionswanderung.",
+        "rules": [
+          "Reihenordnung ist Identität: nie permutieren, nur transponieren oder umkehren.",
+          "Transposition nur nach Pause oder Ausdünnung (JG-E-003).",
+          "Liegeklänge aus Segmenten derselben Reihe."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-006",
+      "category": "layers",
+      "name": "Wiegenlied-Kontamination",
+      "status": "reference_operation",
+      "reason": "H039 preserves the separate F# pedal and base; H059 voicing conflict and globally exclusive one-foreign-element plan remain deferred.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden (geschützte Konsonanz) + Erweiterung (Fremdelement-Regel)",
+        "func": "Konsonante Wiegenlied-Harmonik mit einem einzigen autorisierten Fremdelement (Liegeton, Fremdquinte oder Einzelton).",
+        "rules": [
+          "Fremdelement immer genau eines zur Zeit.",
+          "Das Wiegenlied selbst wird nicht verändert (geschützte Konsonanz)."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-007",
+      "category": "layers",
+      "name": "Echo-Kette zwischen Rollen",
+      "status": "reference_operation",
+      "reason": "Common played-note history exists; source-scoped cross-role octave/diminution/third echo chain is not activated from fixed study notes.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "Erweiterung: Echo mit Transformationswahl",
+        "func": "Eine Phrase wandert als ausgeschriebenes Echo durch mehrere Rollen: verzögert, leiser, oktaviert, diminuiert oder großterz-transponiert.",
+        "rules": [
+          "Verzögerung variabel (Achtel bis zwei Takte).",
+          "Harmonische Gültigkeit: Kopie wird auf gültige Töne projiziert oder als Großterz-Fremdtransposition (U) deklariert.",
+          "Antwort darf fragmentiert sein oder ganz ausbleiben.",
+          "Keine Echo-Akkumulation als Pflicht."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-008",
+      "category": "layers",
+      "name": "Asymmetrische Action-Schichten",
+      "status": "reference_operation",
+      "reason": "Registered bass/rhythm cells keep their periods; H015 conflict and a guaranteed complete five-role action combination remain deferred.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden (unabhängige Perioden) + Erweiterung (Akzentmasken)",
+        "func": "Mehrere Ostinati mit verschiedenen Periodenlängen über einer langsamen Kleinterzkette; lange Melodie optional.",
+        "rules": [
+          "Perioden laufen ohne Neustart bei Akkordwechseln weiter.",
+          "Ostinato-Töne folgen der jeweils gültigen Harmonie.",
+          "Mindestens eine Schicht in einer anderen Periode als die übrigen."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-009",
+      "category": "layers",
+      "name": "Ritual",
+      "status": "reference_operation",
+      "reason": "Ritual harmony and compatible slow bass/monophonic sources are available; no mandatory bass or imitation choir is introduced.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Schwerer, langsamer Bass, modale Fläche, monodische Linie oder Tonwiederholungszelle; seltene Stiche.",
+        "rules": [
+          "Ritualtempo: Harmoniewechsel selten.",
+          "Linie einstimmig; keine Chorimitation durch MIDI."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-010",
+      "category": "layers",
+      "name": "Lyrische Melancholie ohne Hauptmelodie",
+      "status": "reference_operation",
+      "reason": "H042/H054/H055 preserve explicit upper holds and can play without HM; listed GS/bass sources still require independent suitability.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden (gehaltene Oberstimme)",
+        "func": "Pendelharmonik mit gehaltener Oberstimme, Bass, optional Seufzer: emotionale Musik nur aus Harmonik und Stimmführung.",
+        "rules": [
+          "HM bleibt aus.",
+          "Gehaltene Oberstimme als „Melodie im Stillstand“."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-011",
+      "category": "layers",
+      "name": "Kosmische Weite",
+      "status": "reference_operation",
+      "reason": "H024/H068 and compatible Q019 are available; H005 fractional duration and the optional full layer combination are not forced.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Mediantische oder quintgeschichtete Flächen, weites Arpeggio, optional weite Melodie über Pedal.",
+        "rules": [
+          "AR-Periode (6 Achtel) gegen 4/4 für sanfte Hemiole.",
+          "Kein Schlagwerkersatz."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-012",
+      "category": "layers",
+      "name": "Kontrastblock Puls ↔ pulslos",
+      "status": "reference_operation",
+      "reason": "H047/H048 additive fields exist; remembered freely timed pulse/nonpulse state-block alternation is not implemented.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "Erweiterung: Blockwechsel als Zustand",
+        "func": "Pulsierender Block und pulsloser Seufzer- oder Clusterblock wechseln; kein Übergang nötig.",
+        "rules": [
+          "Blocklänge frei (keine feste Periode).",
+          "Rückkehr zu einem früheren Block ist eine Möglichkeit (JG-E-013)."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-013",
+      "category": "layers",
+      "name": "Leise mechanische Unruhe",
+      "status": "reference_operation",
+      "reason": "Quiet sequence and sparse harmonic sources can coexist; no compulsory pulse or new universal low-intensity timing rule.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden + Akzentmaske",
+        "func": "Flüster- oder Tick-Tack-Puls über statischem Klang; Unruhe ohne Intensität.",
+        "rules": [
+          "Velocity niedrig; Akzentmaske trägt die Unruhe."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-014",
+      "category": "layers",
+      "name": "Hybrid elektronisch-orchestral",
+      "status": "reference_operation",
+      "reason": "Independent layer and Q periods reuse shared consumers; the full electronic/lyrical combination is not a fixed scene script.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Mechanische Pulsschicht mit eigener Akzentlogik gegen orchestral gedachte lyrische Harmonik.",
+        "rules": [
+          "Pulsschicht läuft unabhängig weiter; Lyrik wechselt langsam.",
+          "Klangfarben extern; keine Sounddesign-Vorgaben im MIDI."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-015",
+      "category": "layers",
+      "name": "Psychologische Spannung minimal",
+      "status": "reference_operation",
+      "reason": "H031 physical middle hold and explicit independent pedal exist; source-specific TU remains optional and must pass its own context.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Pedal mit wandernder Mittelstimme und ein unaufgelöster Einzelton – zwei Rollen genügen.",
+        "rules": [
+          "Nur wenige Ereignisse; Stille gleichwertig."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-016",
+      "category": "layers",
+      "name": "Kraft ohne Hektik",
+      "status": "reference_operation",
+      "reason": "Slow weighted bass/rhythm and choral harmonic sources exist; no rule globally equates intensity with density or imposes the full model.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Tiefe Gewichtsschicht in langsamer Asymmetrie, Choral, tiefe Linie, langsame Polyrhythmik.",
+        "rules": [
+          "Keine schnellen Unterteilungen.",
+          "Intensität über Register und Klangfülle, nicht über Dichte."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-017",
+      "category": "layers",
+      "name": "Additive Cluster-Enthüllung",
+      "status": "reference_operation",
+      "reason": "H047/H048 add voices without reattacking held tones; H046 nine-voice polyphony and guaranteed model-wide pedal/event distribution remain deferred.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "neu: additive Einsatzstaffelung",
+        "func": "Ein Cluster wächst Ton für Ton über einem Orgelpunkt; seltene Einzelereignisse.",
+        "rules": [
+          "Bereits erklungene Clustertöne bleiben physisch liegen.",
+          "Keine Triller-Imitation."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-P-018",
+      "category": "layers",
+      "name": "Liegeton Typ 4 mit lyrischer Linie",
+      "status": "reference_operation",
+      "reason": "H032 held upper voice exists; long GS-only M031 exceeds the current short GS motif contract and is not silently moved to HM.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "kern": "vorhanden",
+        "func": "Ein Liegeton bleibt, eine Linie darunter endet auf ihm oder auf einer autorisierten Dissonanz dazu.",
+        "rules": [
+          "Linie und Liegeton dürfen sich auf übermäßiger Quinte treffen."
+        ]
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-001",
+      "category": "development",
+      "name": "Motivwiederkehr nach langer Pause",
+      "status": "reference_operation",
+      "reason": "Shared TU/GS material memory and recurrence exist; arbitrary 16-64+ bar cross-role recall is not added.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "TU, GS, HM",
+        "kern": "vorhanden (Motivgedächtnis)",
+        "func": "Ein gespeichertes Motiv (oder dessen Kopf) kehrt nach längerer Abwesenheit in anderer Rolle oder Lage zurück.",
+        "params": "Abstand 16–64+ Takte (zufällig, nicht fest); Fragmentlänge 2 Töne bis vollständig; Zielrolle TU, GS oder HM",
+        "pre": "Motivgedächtnis enthält mindestens ein Motiv"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-002",
+      "category": "development",
+      "name": "Umfärbung (gleiches Motiv, neuer harmonischer Kontext)",
+      "status": "reference_operation",
+      "reason": "Shared harmonic motif adaptation exists; scoped foreign permissions stay attached to the source and do not authorize arbitrary reinterpretation.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, GS, TU, AR",
+        "kern": "vorhanden (Motivtransformation) + Erweiterung (Kontextprojektion)",
+        "func": "Intervallprofil und Rhythmus bleiben, der Kontext wechselt (anderer Grundton, Dur/Moll, Superposition).",
+        "params": "Kontextwahl aus kompatiblen JG-H-Vorlagen; Motivtöne werden NICHT angepasst, wenn sie im neuen Kontext autorisiert sind, sonst auf nächsten gültigen Ton projiziert",
+        "pre": "Motiv bekannt; neuer Kontext autorisiert die Motivtöne"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-003",
+      "category": "development",
+      "name": "Langzeit-Transpositionswanderung",
+      "status": "reference_operation",
+      "reason": "Pause-qualified bounded row transposition and retained drift state are not implemented; no mandatory ascending spiral.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB",
+        "kern": "neu (Langzeit-Transpositionsparameter)",
+        "func": "Ein Reihen- oder Zellostinato kehrt nach Pause oder Ausdünnung um einen kleinen Schritt transponiert zurück (z. B. P0 → P1).",
+        "params": "Schritt ±1 oder ±2 Halbtöne; Auslöser: vorherige Pause ≥ 4 Takte",
+        "pre": "Ostinato mit geordneter Tonfolge"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-004",
+      "category": "development",
+      "name": "Halbtonhebung eines Liegetons",
+      "status": "reference_operation",
+      "reason": "A finite capped raising/return state is missing; H030 is not substituted by an endlessly repeating rise.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "LF, GS, LB",
+        "kern": "neu (seltenes, nicht periodisches Ereignis)",
+        "func": "Ein Liegeton steigt nach langer Dauer um einen Halbton.",
+        "params": "Dauer vorher ≥ 8 Schläge; maximal 1–3 Hebungen pro Zustand; danach Rückkehr oder Stasis",
+        "pre": "Liegeton aktiv; neuer Ton im Kontext autorisiert (F)"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-005",
+      "category": "development",
+      "name": "Additive Enthüllung",
+      "status": "reference_operation",
+      "reason": "H047/H048 physical additive harmony exists; general phrase-by-phrase motif/role additive reveal is not a new P1 operation.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "alle",
+        "kern": "vorhanden (additive Motiventhüllung)",
+        "func": "Motiv wächst um je einen Ton, oder eine weitere Rolle tritt in Phrasenabständen hinzu.",
+        "params": "Schrittabstand 2–8 Takte (phrasengebunden); Endzustand optional",
+        "pre": "mindestens eine aktive Rolle"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-006",
+      "category": "development",
+      "name": "Kompression / Diminution",
+      "status": "reference_operation",
+      "reason": "Existing shared motif rhythm/fragment transformations remain; no new universal 1/2 or 2/3 diminution of all Goldsmith sources.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "HM, GS, TU",
+        "kern": "vorhanden (Motivverkürzung)",
+        "func": "Ein Motiv erscheint rhythmisch verdichtet (Werte halbiert) und ggf. melodisch geöffnet.",
+        "params": "Faktor 1/2 oder 2/3; Konturöffnung optional",
+        "pre": "Motiv bekannt"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-007",
+      "category": "development",
+      "name": "Kontraktion / Extension einer Ostinatoperiode",
+      "status": "reference_operation",
+      "reason": "Independent fixed periods exist; contraction/extension needs explicit valid source and target cycles and an event/return policy.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KB, AR",
+        "kern": "Erweiterung (variable Periodenlänge)",
+        "func": "Die Periode eines Ostinatos wächst oder schrumpft um eine Einheit (z. B. 7 → 6 → 5 Achtel).",
+        "params": "Einheit Achtel oder Sechzehntel; Auslöser zufällig, nicht in festen Intervallen",
+        "pre": "Ostinato aktiv"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-008",
+      "category": "development",
+      "name": "Reduktion und Wiederaufnahme",
+      "status": "reference_operation",
+      "reason": "Existing shared layer-cycle and motif pauses/reentry remain; no guaranteed global 2-16 bar role gap or forced transposition.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "alle",
+        "kern": "vorhanden",
+        "func": "Eine oder mehrere Rollen pausieren; nach der Lücke kehren sie (ggf. verändert, vgl. JG-E-003) zurück.",
+        "params": "Lückenlänge 2–16 Takte; während der Lücke dürfen sparsame Ereignisse (TU) erscheinen",
+        "pre": "—"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-009",
+      "category": "development",
+      "name": "Blockwechsel Puls ↔ pulslos",
+      "status": "reference_operation",
+      "reason": "Free pulse/nonpulse blocks require an explicit remembered state transition; not simulated by mandatory fixed alternation.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB, LF, TU",
+        "kern": "Erweiterung (Zustandsblöcke)",
+        "func": "Wechsel zwischen einem pulsierenden und einem pulslosen Zustand ohne Überleitung.",
+        "params": "Blocklängen frei; harter Schnitt an Taktgrenze oder mitten im Takt",
+        "pre": "zwei kompatible Zustände definiert"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-010",
+      "category": "development",
+      "name": "Verschmelzung getrennter Ideen",
+      "status": "reference_operation",
+      "reason": "Scoped layers can coexist; a remembered two-idea exposition/fusion operation with minimum historical interval is not implemented.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "alle",
+        "kern": "Erweiterung (Modulkombination)",
+        "func": "Zwei zuvor getrennt erklungene Ideen erscheinen gleichzeitig oder zu einer erweiterten Gestalt verbunden.",
+        "params": "Abstand der Erstauftritte ≥ 8 Takte",
+        "pre": "beide Ideen im Gedächtnis"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-011",
+      "category": "development",
+      "name": "Echo-Antwort mit Transformationswahl",
+      "status": "reference_operation",
+      "reason": "Shared played-note echo history exists; Goldsmith-specific authorized cross-role transformations remain deferred, never faked by reference pitches.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "GS, TU, AR",
+        "kern": "vorhanden (Echoantworten) + Erweiterung (Transformationen, Rollenwechsel)",
+        "func": "Auf eine Phrase folgt optional ein Echo in anderer Rolle; Transformation wird gewählt.",
+        "params": "Verzögerung Achtel–2 Takte; Transformation: Oktave, Diminution, +4 Halbtöne, Fragment, ausbleibend; Velocity −15 bis −35 %",
+        "pre": "Quellphrase vorhanden"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-012",
+      "category": "development",
+      "name": "Schichtrotation",
+      "status": "reference_operation",
+      "reason": "Existing independent layer-cycle admission is reused; no full remembered thematic-role rotation or fixed activity quota.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "alle",
+        "kern": "vorhanden (Schichtrotation)",
+        "func": "Die Gewichtung kombinierbarer Ideen wechselt (welche spielt, welche pausiert, welche führt).",
+        "params": "Wechsel an Phrasengrenzen; keine Quoten",
+        "pre": "mindestens zwei kombinierbare Ideen"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-013",
+      "category": "development",
+      "name": "Rückkehr zu früherem Zustand",
+      "status": "reference_operation",
+      "reason": "No full harmony/role/motif snapshot-return memory; stable XYZ still develops through existing harmony/figure/recurrence selection.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "alle",
+        "kern": "Erweiterung (Zustandsgedächtnis)",
+        "func": "Ein früherer Gesamtzustand (Rollen, Harmonie, Motiv) kehrt zurück – nicht notwendig identisch.",
+        "params": "Zustandsgedächtnis; Wahrscheinlichkeit wächst mit Abstand",
+        "pre": "mindestens ein gespeicherter Zustand"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-014",
+      "category": "development",
+      "name": "Atmosphärische Stasis",
+      "status": "reference_operation",
+      "reason": "Existing held harmonies and long independent pedals support stasis; no mandatory jitter/velocity perturbation or whole-state freeze added.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "alle",
+        "kern": "vorhanden (Freeze)",
+        "func": "Bewusst keine Veränderung außer minimaler Velocity- und Einsatzvariation.",
+        "params": "Dauer frei; erlaubt Mikrovariation ±5 Velocity, Einsatzversatz ≤ 1 Sechzehntel",
+        "pre": "—"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-015",
+      "category": "development",
+      "name": "Fremdschicht ein- und ausblenden",
+      "status": "reference_operation",
+      "reason": "H034/Q022 can enter/leave using existing complete-cycle admission; no general timed one-foreign-layer contamination state machine.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "KF, AR, GS, TU",
+        "kern": "Erweiterung (Superpositionsregel)",
+        "func": "Eine autorisierte Fremdschicht (G8, Fremdton, Fremdquinte) erscheint oder verschwindet über unveränderter Basis.",
+        "params": "Ein/Aus an Phrasengrenzen oder pulslos; nie mehr als eine Fremdschicht gleichzeitig",
+        "pre": "Basis konsonant"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-E-016",
+      "category": "development",
+      "name": "Phasendrift unabhängiger Perioden",
+      "status": "reference_operation",
+      "reason": "Registered compatible periods remain scene-relative across chords; no global reset to force phase convergence.",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {
+        "roles": "AR, KB, KF, GS",
+        "kern": "vorhanden (unabhängige Perioden)",
+        "func": "Schichten mit Periodenlängen 5, 7, 11, 13 usw. laufen gegeneinander und treffen sich selten.",
+        "params": "Periodenlängen teilerfremd; Rückkehr in Phase nach kgV zulässig, nicht erzwungen",
+        "pre": "zwei oder mehr periodische Schichten"
+      },
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-001",
+      "category": "studies",
+      "name": "Kalte Isolation (Liegeton mit Halbtonhebung)",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 7 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-E-004, JG-E-013, JG-H-030, JG-TU-001, JG-TU-007, JG-TU-015, JG-TU-022",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-002",
+      "category": "studies",
+      "name": "Hoher Liegeton über wandernder Harmonie, leere Mitte",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-008, JG-H-028, JG-TU-001, JG-TU-002",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-003",
+      "category": "studies",
+      "name": "Sakrale Ritualspannung",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-003, JG-H-064, JG-M-009, JG-TU-006",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-004",
+      "category": "studies",
+      "name": "Ritual-Zelle: Quarttransposition und Kompression",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 5 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-E-006, JG-H-067, JG-M-032, JG-R-020, JG-TU-019",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-005",
+      "category": "studies",
+      "name": "Fragiles Wiegenlied",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-E-008, JG-H-059, JG-M-002, JG-TU-004",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-006",
+      "category": "studies",
+      "name": "Wiegenlied-Kontamination",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 7 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-038, JG-H-039, JG-H-059, JG-M-002, JG-M-014, JG-P-006, JG-TU-021",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-007",
+      "category": "studies",
+      "name": "Psychologisch ambivalente Lyrik",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-062, JG-M-004, JG-M-021, JG-TU-008",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-008",
+      "category": "studies",
+      "name": "Asymmetrische Action-Ostinati",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 6 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-011, JG-E-009, JG-H-013, JG-M-026, JG-Q-006, JG-R-012",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-009",
+      "category": "studies",
+      "name": "Kraft ohne Hektik: tiefe Orchesterbewegung",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 5 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-025, JG-H-065, JG-M-017, JG-M-020, JG-R-019",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-010",
+      "category": "studies",
+      "name": "Einsame Melancholie über leerer Quinte",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-057, JG-M-024, JG-TU-001, JG-TU-017",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-011",
+      "category": "studies",
+      "name": "Lyrisches Ganzton-Mollpendel ohne Hauptmelodie",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 2 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-042, JG-TU-004",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-012",
+      "category": "studies",
+      "name": "Melancholischer Bogen mit Echo",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 3 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-E-011, JG-H-041, JG-M-001",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-013",
+      "category": "studies",
+      "name": "Kosmische Weite",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-007, JG-H-024, JG-M-008, JG-Q-019",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-014",
+      "category": "studies",
+      "name": "Hexatonischer Zyklus mit Großterz-Echo",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 2 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-005, JG-TU-010",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-015",
+      "category": "studies",
+      "name": "Patton-Kombinator: drei unabhängige Ideen",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-009, JG-E-012, JG-H-065, JG-Q-001",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-016",
+      "category": "studies",
+      "name": "Minimaltextur bei XYZ 0/0/0",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 3 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-001, JG-H-057, JG-TU-002",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-017",
+      "category": "studies",
+      "name": "Halbton-Superposition: Paranoia",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 5 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-E-015, JG-H-034, JG-Q-022, JG-TU-003, JG-TU-007",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-018",
+      "category": "studies",
+      "name": "Reihen-Ostinato mit Langzeit-Transpositionswanderung",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 8 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-024, JG-E-003, JG-H-070, JG-H-071, JG-Q-003, JG-Q-004, JG-TU-001, JG-TU-015",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-019",
+      "category": "studies",
+      "name": "Additiver Cluster über Orgelpunkt",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-001, JG-H-046, JG-P-017, JG-TU-012",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-020",
+      "category": "studies",
+      "name": "Leise mechanische Unruhe (Flüsterpuls)",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 3 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-012, JG-Q-011, JG-TU-013",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-021",
+      "category": "studies",
+      "name": "Hybrid: mechanischer Puls gegen nostalgische Harmonik",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 5 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-022, JG-H-055, JG-M-012, JG-M-013, JG-Q-010",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-022",
+      "category": "studies",
+      "name": "Echo zwischen Rollen über Orgelpunkt",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-026, JG-M-006, JG-P-007, JG-TU-007",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-023",
+      "category": "studies",
+      "name": "Langzeitstudie 128 Takte: dunkle psychologische Spannung",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 15 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-001, JG-E-010, JG-E-013, JG-E-014, JG-H-001, JG-H-002, JG-H-014, JG-H-031, JG-H-057, JG-M-015, JG-TU-002, JG-TU-007, JG-TU-016, JG-TU-020, JG-TU-021",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-024",
+      "category": "studies",
+      "name": "Langzeitstudie 64 Takte: Heartstring-Lyrik",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 6 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-043, JG-H-051, JG-H-052, JG-M-004, JG-M-011, JG-TU-018",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-025",
+      "category": "studies",
+      "name": "Langzeitstudie 128 Takte: mechanische Unruhe mit unabhängigen Perioden",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 12 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-011, JG-B-012, JG-B-013, JG-H-012, JG-H-013, JG-H-015, JG-Q-006, JG-Q-007, JG-Q-011, JG-Q-014, JG-R-029, JG-TU-005",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-026",
+      "category": "studies",
+      "name": "Mystery-Topos i → ♭VI6 mit Tupfern",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-050, JG-M-004, JG-TU-001, JG-TU-017",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-027",
+      "category": "studies",
+      "name": "Kleinterzkette mit 11-Achtel-Bass (Hypothese Capricorn-Typ)",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-013, JG-H-014, JG-R-001, JG-R-005",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-028",
+      "category": "studies",
+      "name": "Tritonus-Oszillation mit Triolen-Echos",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 5 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-020, JG-H-008, JG-H-010, JG-R-017, JG-TU-007",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-029",
+      "category": "studies",
+      "name": "Heartstring minimal: nur Fläche und Bass",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 2 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-051, JG-H-052",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-030",
+      "category": "studies",
+      "name": "Downstep-Lyrik",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-043, JG-H-053, JG-M-030, JG-TU-004",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-031",
+      "category": "studies",
+      "name": "Liegeton Typ 4 mit Cello-artiger Linie",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 3 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-032, JG-M-031, JG-TU-017",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-032",
+      "category": "studies",
+      "name": "Dunkle Monumentalität",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 3 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-061, JG-H-075, JG-R-012",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-033",
+      "category": "studies",
+      "name": "Eine einzige Rolle: Moll-Terzpaar-Pendel",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 1 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-001",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-034",
+      "category": "studies",
+      "name": "Kontrastblöcke: Puls ↔ pulsloser Cluster",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 8 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-011, JG-E-009, JG-H-015, JG-H-046, JG-H-047, JG-H-048, JG-Q-014, JG-TU-001",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-035",
+      "category": "studies",
+      "name": "Helle, unruhige Bewegung (Mediant-Aufschluss mit Puls)",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 4 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-B-010, JG-H-020, JG-M-028, JG-R-005",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    },
+    {
+      "id": "JG-S-036",
+      "category": "studies",
+      "name": "Helle, unruhige Mystery (Ganztonschimmer mit Großterz-Echo)",
+      "status": "reference_study",
+      "reason": "Canonical reference study with 5 linked sources; source contracts are assessed individually. The written study timeline is not imported as a compulsory live scene. References: JG-H-076, JG-H-077, JG-M-028, JG-Q-013, JG-TU-007",
+      "runtime": [],
+      "source_file": "JG_Vokabular.json",
+      "musical_requirements": {},
+      "capability_assessment": "reference_or_operation",
+      "stage": "not_activated"
+    }
+  ],
+  "counts": {
+    "integrated": 124,
+    "extension_required": 46,
+    "clarification_required": 10,
+    "partially_integrated": 26,
+    "available_shared_not_activated": 1,
+    "instrument_deferred": 8,
+    "reference_operation": 34,
+    "reference_study": 36
+  }
+}

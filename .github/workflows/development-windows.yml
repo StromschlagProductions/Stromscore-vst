@@ -40,6 +40,16 @@ jobs:
           Copy-Item docs/development/stich-mode package/stich-mode -Recurse
           Copy-Item docs/development/realtime-performance package/realtime-performance -Recurse
           Copy-Item docs/development/MUSICAL_TIME_BASE.md package/MUSICAL_TIME_BASE.md
+          Copy-Item docs/research/jerry-goldsmith/P1.md package/GOLDSMITH_P1.md
+          Copy-Item docs/research/jerry-goldsmith/HOERTEST.md package/GOLDSMITH_HOERTEST.md
+          Copy-Item docs/research/jerry-goldsmith/P1_MIDI_LISTENING.zip package/GOLDSMITH_P1_MIDI.zip
+          Copy-Item docs/research/jerry-goldsmith/TECHNICAL_INVENTORY.json package/GOLDSMITH_INVENTORY.json
+          Copy-Item docs/research/jerry-goldsmith/ERRATA.md package/GOLDSMITH_ERRATA.md
+          Copy-Item docs/research/jerry-goldsmith/P1_PRODUCTION_IDS.json package/GOLDSMITH_PRODUCTION_IDS.json
+          Copy-Item docs/research/jerry-goldsmith/P1_XYZ_COVERAGE.csv package/GOLDSMITH_XYZ_COVERAGE.csv
+          Copy-Item docs/research/jerry-goldsmith/P1_PERFORMANCE.jsonl package/GOLDSMITH_PERFORMANCE.jsonl
+          Copy-Item docs/research/jerry-goldsmith/P1_PERFORMANCE.md package/GOLDSMITH_PERFORMANCE.md
+          Copy-Item docs/development/OPEN_TECHNICAL_CASES_e6e9ca3.md package/OFFENE_TECHNISCHE_FAELLE.md
           Copy-Item docs/research/dark-synth/P2.md package/DARK_SYNTH_P2.md
           Copy-Item docs/research/dark-synth/P2_MIDI_LISTENING.zip package/DARK_SYNTH_P2_MIDI.zip
           Copy-Item docs/research/dark-synth/P2_*.md package/

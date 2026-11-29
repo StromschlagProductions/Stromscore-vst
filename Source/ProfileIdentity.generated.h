@@ -2,14 +2,15 @@
 #pragma once
 #include <array>
 namespace stromscore::composition {
-enum class ProfileId { neutral=0,johnBarry=1,bernardHerrmann=2,johnWilliams=3,ennioMorricone=4,johnCarpenter=5 };
+enum class ProfileId { neutral=0,johnBarry=1,bernardHerrmann=2,johnWilliams=3,ennioMorricone=4,johnCarpenter=5,jerryGoldsmith=6 };
 struct ProfileIdentity {ProfileId id;const char* name;bool harmonySelectionOnly;};
-inline constexpr std::array<ProfileIdentity,6> profileIdentities {{
+inline constexpr std::array<ProfileIdentity,7> profileIdentities {{
 {ProfileId::neutral,"Neutral",false},
 {ProfileId::johnBarry,"John Barry",false},
 {ProfileId::bernardHerrmann,"Bernard Herrmann",false},
 {ProfileId::johnWilliams,"John Williams",false},
 {ProfileId::ennioMorricone,"Ennio Morricone",false},
 {ProfileId::johnCarpenter,"Dark Synth",false},
+{ProfileId::jerryGoldsmith,"Jerry Goldsmith",false},
 }};
 }

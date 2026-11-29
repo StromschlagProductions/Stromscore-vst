@@ -55,7 +55,12 @@ execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/script
 if(NOT DARK_SYNTH_DATA_RESULT EQUAL 0)
     message(FATAL_ERROR "Dark Synth data/header drift")
 endif()
+execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/build_goldsmith.py --check RESULT_VARIABLE GOLDSMITH_DATA_RESULT)
+if(NOT GOLDSMITH_DATA_RESULT EQUAL 0)
+    message(FATAL_ERROR "Goldsmith data/header drift")
+endif()
 add_custom_target(ValidateHarmonyData ALL
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/build_goldsmith.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/build_dark_synth.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/build_herrmann_vocabulary.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/build_carpenter_vocabulary.py --check
@@ -110,6 +115,14 @@ if(BUILD_TESTING)
         target_link_options(MorriconeTests PRIVATE /STACK:8388608)
     endif()
     add_test(NAME MorriconeTransitions COMMAND MorriconeTests)
+    add_executable(GoldsmithTests Tests/GoldsmithTests.cpp)
+    target_include_directories(GoldsmithTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
+    if(MSVC)
+        target_compile_options(GoldsmithTests PRIVATE /utf-8)
+        target_link_options(GoldsmithTests PRIVATE /STACK:8388608)
+    endif()
+    add_test(NAME Goldsmith COMMAND GoldsmithTests)
+    add_test(NAME GoldsmithData COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Tests/GoldsmithDataTests.py)
     add_executable(DarkSynthTests Tests/DarkSynthTests.cpp)
     target_include_directories(DarkSynthTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
     if(MSVC)
@@ -615,6 +628,7 @@ if(BUILD_TESTING)
     add_test(NAME ProcessorHerrmann COMMAND ProcessorTests --herrmann)
     add_test(NAME ProcessorHerrmannActivity COMMAND ProcessorTests --herrmann-activity)
     add_test(NAME ProcessorCcOutput COMMAND ProcessorTests --cc-output)
+    add_test(NAME ProcessorGoldsmith COMMAND ProcessorTests --goldsmith)
     add_test(NAME ProcessorDarkSynth COMMAND ProcessorTests --dark-synth)
     add_test(NAME ProcessorHerrmannArQuiet COMMAND ProcessorTests --herrmann-ar-quiet)
     add_test(NAME ProcessorWilliamsMotifs COMMAND ProcessorTests --williams-motifs)
@@ -629,7 +643,7 @@ if(BUILD_TESTING)
     # Keep complete export/read/delete transactions apart when ctest uses -j.
     set_tests_properties(Processor ProcessorProfileSwitch ProcessorPedals ProcessorMorricone
         ProcessorCarpenter ProcessorHerrmann ProcessorHerrmannActivity ProcessorCcOutput
-        ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes ProcessorDrums ProcessorDrumGui
+        ProcessorGoldsmith ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes ProcessorDrums ProcessorDrumGui
         PROPERTIES RESOURCE_LOCK stromscore_midi_export)
 endif()
 
