@@ -1,0 +1,118 @@
+Sanitizer shard 3 of 4	Test every assigned case without omission	﻿2026-11-29T18:53:32.8898525Z ##[group]Run ctest --test-dir build -I '3,,4' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8899219Z [36;1mctest --test-dir build -I '3,,4' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml[0m
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8928671Z shell: /usr/bin/bash -e {0}
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8928873Z env:
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8929064Z   ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8929339Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8929583Z ##[endgroup]
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.8995444Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.9053902Z       Start  3: MusicalTime
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:32.9061180Z       Start  7: Goldsmith
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:33.4252422Z  1/18 Test  #3: MusicalTime ......................   Passed    0.52 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:33.4258041Z       Start 11: RealtimeNeutrality
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:33.5303444Z  2/18 Test #11: RealtimeNeutrality ...............   Passed    0.10 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:33.5304500Z       Start 15: HarmonicLayers
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:53.1870392Z  3/18 Test  #7: Goldsmith ........................   Passed   20.28 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:53.1871025Z       Start 19: ScoreRealization
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:53.2142785Z  4/18 Test #19: ScoreRealization .................   Passed    0.03 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:53.2143578Z       Start 23: WilliamsMotifData
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:53.7459510Z  5/18 Test #23: WilliamsMotifData ................   Passed    0.53 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:53:53.7463599Z       Start 27: ScoreRealizationActivity
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:25.8002388Z  6/18 Test #27: ScoreRealizationActivity .........   Passed   32.05 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:25.8002973Z       Start 31: PopRoleActivity
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:42.0100311Z  7/18 Test #15: HarmonicLayers ...................   Passed   68.48 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:42.0105423Z       Start 35: ChordDefinitions
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:42.2534762Z  8/18 Test #35: ChordDefinitions .................   Passed    0.24 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:42.2535406Z       Start 39: ChordDisposition
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:43.4512716Z  9/18 Test #39: ChordDisposition .................   Passed    1.20 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:43.4514807Z       Start 43: HookDevelopment
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:43.5950560Z 10/18 Test #43: HookDevelopment ..................   Passed    0.14 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:43.5951072Z       Start 47: BarryAccompaniment
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:45.8713266Z 11/18 Test #47: BarryAccompaniment ...............   Passed    2.28 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:45.8713809Z       Start 51: HarmonicProfiles
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:46.1847785Z 12/18 Test #51: HarmonicProfiles .................   Passed    0.31 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:46.1848483Z       Start 55: Engine
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:53.5252552Z 13/18 Test #31: PopRoleActivity ..................   Passed   27.72 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:54:53.5253172Z       Start 59: ModalComparison
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:55:09.7911855Z 14/18 Test #55: Engine ...........................   Passed   23.61 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:55:09.7912617Z       Start 63: HarmonyDataRegression
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:56:01.3645147Z 15/18 Test #59: ModalComparison ..................   Passed   67.84 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:56:01.3646613Z       Start 67: MotifDevelopmentComparison
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:57:22.6493000Z 16/18 Test #67: MotifDevelopmentComparison .......   Passed   81.28 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:57:22.6493775Z       Start 71: AccompanimentComparison
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T18:58:16.7038525Z 17/18 Test #71: AccompanimentComparison ..........   Passed   54.05 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7156553Z 18/18 Test #63: HarmonyDataRegression ............***Failed  969.92 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7157159Z Traceback (most recent call last):
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7157791Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py", line 21, in <module>
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7158544Z     else:assert before==after,(genre,index,profile,route,'MIDI changed')
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7158991Z                 ^^^^^^^^^^^^^
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7159346Z AssertionError: (0, 47, 0, 0, 'MIDI changed')
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7159516Z 
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7160558Z 
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7160693Z 94% tests passed, 1 tests failed out of 18
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7160931Z 
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7161042Z Total Test time (real) = 1066.82 sec
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7161258Z 
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7161374Z The following tests FAILED:
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7161681Z 	 63 - HarmonyDataRegression (Failed)
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7167376Z Errors while running CTest
+Sanitizer shard 3 of 4	Test every assigned case without omission	2026-11-29T19:11:19.7185725Z ##[error]Process completed with exit code 8.
+Sanitizer shard 2 of 4	Test every assigned case without omission	﻿2026-11-29T18:53:30.2114001Z ##[group]Run ctest --test-dir build -I '2,,4' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2114514Z [36;1mctest --test-dir build -I '2,,4' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml[0m
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2143195Z shell: /usr/bin/bash -e {0}
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2143380Z env:
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2143521Z   ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2143723Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2143910Z ##[endgroup]
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2202048Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2258012Z       Start  2: ChordDefinitionRegression
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:30.2264439Z       Start  6: MorriconeTransitions
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:35.8079907Z  1/18 Test  #6: MorriconeTransitions .............   Passed    5.58 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:35.8086516Z       Start 10: DarkSynthData
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:36.1070074Z  2/18 Test #10: DarkSynthData ....................   Passed    0.30 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:36.1071263Z       Start 14: IndependentSequences
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:40.3634345Z  3/18 Test #14: IndependentSequences .............   Passed    4.26 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:40.3635069Z       Start 18: Execution
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:59.8510883Z  4/18 Test #18: Execution ........................   Passed   19.49 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:53:59.8511601Z       Start 22: WilliamsMotifs
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:54:05.7651551Z  5/18 Test #22: WilliamsMotifs ...................   Passed    5.91 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:54:05.7652131Z       Start 26: MotifWindowRegression
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:54:31.2910978Z  6/18 Test #26: MotifWindowRegression ............   Passed   25.53 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:54:31.2911560Z       Start 30: PopRoleCatalog
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:14.4450991Z  7/18 Test  #2: ChordDefinitionRegression ........   Passed  104.22 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:14.4451779Z       Start 34: MusicalExecutionRegression
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:19.2021012Z  8/18 Test #30: PopRoleCatalog ...................   Passed   47.91 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:19.2021639Z       Start 38: HarmonyDataValidation
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:24.6501956Z  9/18 Test #38: HarmonyDataValidation ............   Passed    5.45 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:24.6502516Z       Start 42: ModalPassing
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:24.7458139Z 10/18 Test #42: ModalPassing .....................   Passed    0.10 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:24.7463514Z       Start 46: Barry
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:37.5088126Z 11/18 Test #46: Barry ............................   Passed   12.76 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:37.5094784Z       Start 50: BarryVocabularyData
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:37.5462653Z 12/18 Test #50: BarryVocabularyData ..............   Passed    0.04 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:37.5463256Z       Start 54: Policy
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:37.6661789Z 13/18 Test #54: Policy ...........................   Passed    0.12 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:55:37.6682706Z       Start 58: HookDevelopmentComparison
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:56:23.4727381Z 14/18 Test #58: HookDevelopmentComparison ........   Passed   45.81 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:56:23.4727990Z       Start 62: ChordDispositionComparison
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7580580Z 15/18 Test #62: ChordDispositionComparison .......***Failed   41.28 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7590746Z Traceback (most recent call last):
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7591358Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_disposition.py", line 57, in <module>
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7591985Z     assert control==br,('disabled regression',name,bpm);spans(b);spans(es)
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7592335Z            ^^^^^^^^^^^
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7592592Z AssertionError: ('disabled regression', '2009-auto', 90)
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7592796Z 
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.7592893Z       Start 66: MotifDevelopment
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.8270577Z 16/18 Test #66: MotifDevelopment .................   Passed    0.07 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:04.8271165Z       Start 70: DensityComparison
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T18:57:30.2879515Z 17/18 Test #70: DensityComparison ................   Passed   25.46 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8929713Z 18/18 Test #34: MusicalExecutionRegression .......   Passed  952.45 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8934123Z 
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8935834Z 94% tests passed, 1 tests failed out of 18
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8936061Z 
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8936148Z Total Test time (real) = 1056.67 sec
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8936303Z 
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8936384Z The following tests FAILED:
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8936628Z 	 62 - ChordDispositionComparison (Failed)
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8938312Z Errors while running CTest
+Sanitizer shard 2 of 4	Test every assigned case without omission	2026-11-29T19:11:06.8958530Z ##[error]Process completed with exit code 8.
