@@ -1,6 +1,6 @@
 # STROMSCORE 3.0 – technischer Abschlussbericht
 
-Musikalische Referenz: **5ed30a1**, bisherige Dokumentation **ce7ffeb**. Die positive Studio-One-Abnahme aller sieben Stile ist in [ACCEPTED_REFERENCE.md](ACCEPTED_REFERENCE.md) festgehalten. Die kreative Entwicklung ist eingefroren. Der Produktquellstand ist eingefroren. Die nachfolgend ausgewiesenen technischen Abschlussprüfungen sind bestanden. Der geprüfte Windows-Installationssatz trägt Version 3.0; ein offizielles GitHub-Release und ein endgültiger Tag wurden nicht angelegt.
+Musikalische Referenz: **5ed30a1**, bisherige Dokumentation **ce7ffeb**. Die positive Studio-One-Abnahme aller sieben Stile ist in [ACCEPTED_REFERENCE.md](ACCEPTED_REFERENCE.md) festgehalten. Die kreative Entwicklung ist eingefroren. Der Produktquellstand ist eingefroren. Die nachfolgend ausgewiesenen technischen Abschlussprüfungen sind bestanden. Der geprüfte Windows-Installationssatz trägt Version 3.0; die anschließend ausdrücklich freigegebene Veröffentlichung ist unter PUBLICATION.json dokumentiert.
 
 ## Nachgewiesene Fehler und begrenzte Korrekturen
 
@@ -98,3 +98,7 @@ Der heruntergeladene Windows-Installationssatz wurde erneut auf ZIP-CRC, sichere
 Maschinenlesbare Zusammenführung: [QUALIFICATION.json](QUALIFICATION.json). Die 72 eindeutigen Kernprüfungen sind über Originalprotokolle und den vollständigen Nachlauf lückenlos zugeordnet. Die Teilprüfungen gehören zum selben unveränderten Produktquellbaum; Dokumentations- und Prüfhilfenänderungen begründen keinen erneuten Windows-/Plugin-Build.
 
 [Geprüftes Windows-Artefakt](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46296888577/artifacts/15324134430), darin `Stromscore-v3.0-Windows-VST3.zip`. GitHub-Anmeldung erforderlich; Artefaktaufbewahrung bis 29.12.2026. Installation und konkrete Studio-One-Kontrolle: [USER_GUIDE.md](USER_GUIDE.md). Keine kreative Weiterentwicklung und keine zusätzlichen Runtime-Optimierungen vorgenommen. Die technischen Arbeiten sind mit den ausdrücklich dokumentierten Grenzen abgeschlossen. Historische Anwenderfälle ohne Reproduktion oder Hostprotokoll bleiben als solche offen; es liegt daraus kein weiterer nachgewiesener, unkorrigierter Produktfehler vor.
+
+## Öffentlicher Release-Download
+
+Die Veröffentlichung über den vorhandenen Workflow ist abgeschlossen: [Version 3.0](https://github.com/StromschlagProductions/Stromscore-vst/releases/tag/v3.0), Tag/Quellstand `fd8df90`. Windows 74/74, pluginval Strictness 8 und Linux-Bestätigung auf demselben main-Commit erfolgreich. Das frisch gebaute öffentliche Paket besitzt SHA-256 `2e40b308f19fabc18cf05fe935aa88bcc88b47b9ba430ac310074b87295fb368`; die oben genannten `a5e14d…`-Werte gehören zum früheren Qualifikationsartefakt. Maßgeblicher öffentlicher Nachweis: [PUBLICATION.json](PUBLICATION.json). Website und Gesamtbundle wurden nicht verändert.

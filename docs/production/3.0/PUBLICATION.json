@@ -1,0 +1,58 @@
+{
+  "version": "3.0",
+  "source_commit": "fd8df906618eaa4c7cf012ec0ef54eb842917160",
+  "windows_workflow_run": 46304668774,
+  "linux_workflow_run": 46304665552,
+  "windows_artifact_id": 15327204175,
+  "package_name": "Stromscore-v3.0-Windows-VST3.zip",
+  "package_sha256": "2e40b308f19fabc18cf05fe935aa88bcc88b47b9ba430ac310074b87295fb368",
+  "dll_sha256": "5c9e2f9782f861d14a3a46b3ac0e2aee30bbaf902ac86a6e8d9f81ae3e9a62cc",
+  "module_version": "3.0",
+  "class_ids": [
+    "ABCDEF011234ABCD5374726D53747363",
+    "ABCDEF019182FAEB5374726D53747363"
+  ],
+  "class_ids_unchanged": true,
+  "pluginval_strictness": 8,
+  "pluginval_success": true,
+  "published_at": "2026-11-29T20:25:08Z",
+  "release_id": 462641907,
+  "release_url": "https://github.com/StromschlagProductions/Stromscore-vst/releases/tag/v3.0",
+  "download_url": "https://github.com/StromschlagProductions/Stromscore-vst/releases/download/v3.0/Stromscore-v3.0-Windows-VST3.zip",
+  "package_asset_id": 809763842,
+  "public_download_verified": true,
+  "asset_digest_matches_download": true,
+  "stable_latest": true,
+  "tag_commit_verified": true,
+  "linux_complete_rechecks": [
+    {
+      "name": "ChordDispositionComparison",
+      "classname": "ChordDispositionComparison",
+      "time": "477.585",
+      "status": "run"
+    },
+    {
+      "name": "HarmonyDataRegression",
+      "classname": "HarmonyDataRegression",
+      "time": "992.771",
+      "status": "run"
+    }
+  ],
+  "linux_summary_hashes": {
+    "build/chord-disposition/summary.json": "52556b7850396fa61d4c0243dcfd49880918567a753b780d9110fc2988ad03c2",
+    "build/harmony-data-regression/summary.json": "a6ee247c59cb1f57f8c31b14430facc7752d0228687028e9d7f33e3f3a8af76b"
+  },
+  "windows_tests_passed": 74,
+  "site_and_bundle_policy": {
+    "repository": "StromschlagProductions/StromschlagProductions.github.io",
+    "head_before_publication": "f4fe9f4eb2f261d5511cb7c2b07d94c442792909",
+    "group": "versteckt",
+    "group_blob": "95a27e81cfaed3a078862ab2c2c6d47a3db1eb22",
+    "discovery_blob": "5efc34f032e6655befe65d4c66040ff48782500d",
+    "bundle_excluded": true,
+    "homepage_card_excluded": true,
+    "site_mutations_by_this_task": false,
+    "head_after_publication": "f4fe9f4eb2f261d5511cb7c2b07d94c442792909",
+    "site_head_unchanged": true
+  }
+}

@@ -1,0 +1,228 @@
+build	Regressionstests	﻿2026-11-29T20:16:27.3521012Z ##[group]Run ctest --test-dir build -C Release --output-on-failure
+build	Regressionstests	2026-11-29T20:16:27.3521542Z [36;1mctest --test-dir build -C Release --output-on-failure[0m
+build	Regressionstests	2026-11-29T20:16:27.3574502Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Regressionstests	2026-11-29T20:16:27.3574853Z env:
+build	Regressionstests	2026-11-29T20:16:27.3575052Z   RELEASE_COMMIT: 
+build	Regressionstests	2026-11-29T20:16:27.3575278Z   STROMSCORE_VERSION: 3.0
+build	Regressionstests	2026-11-29T20:16:27.3575554Z   ZIP_NAME: Stromscore-v3.0-Windows-VST3.zip
+build	Regressionstests	2026-11-29T20:16:27.3575838Z ##[endgroup]
+build	Regressionstests	2026-11-29T20:16:28.4848573Z Test project D:/a/Stromscore-vst/Stromscore-vst/build
+build	Regressionstests	2026-11-29T20:16:28.5178082Z       Start  1: HarmonyColoration
+build	Regressionstests	2026-11-29T20:16:53.4594383Z  1/74 Test  #1: HarmonyColoration ................   Passed   24.94 sec
+build	Regressionstests	2026-11-29T20:16:53.4689208Z       Start  2: MusicalTime
+build	Regressionstests	2026-11-29T20:16:53.4883661Z  2/74 Test  #2: MusicalTime ......................   Passed    0.02 sec
+build	Regressionstests	2026-11-29T20:16:53.4887543Z       Start  3: MotifTime
+build	Regressionstests	2026-11-29T20:16:53.5525351Z  3/74 Test  #3: MotifTime ........................   Passed    0.06 sec
+build	Regressionstests	2026-11-29T20:16:53.5530005Z       Start  4: PlanningTime
+build	Regressionstests	2026-11-29T20:16:53.7364811Z  4/74 Test  #4: PlanningTime .....................   Passed    0.18 sec
+build	Regressionstests	2026-11-29T20:16:53.7369490Z       Start  5: MorriconeTransitions
+build	Regressionstests	2026-11-29T20:16:54.7031649Z  5/74 Test  #5: MorriconeTransitions .............   Passed    0.97 sec
+build	Regressionstests	2026-11-29T20:16:54.7038286Z       Start  6: Goldsmith
+build	Regressionstests	2026-11-29T20:16:58.1171418Z  6/74 Test  #6: Goldsmith ........................   Passed    3.41 sec
+build	Regressionstests	2026-11-29T20:16:58.1176223Z       Start  7: GoldsmithData
+build	Regressionstests	2026-11-29T20:16:58.8427908Z  7/74 Test  #7: GoldsmithData ....................   Passed    0.72 sec
+build	Regressionstests	2026-11-29T20:16:58.8433159Z       Start  8: DarkSynth
+build	Regressionstests	2026-11-29T20:17:00.0745185Z  8/74 Test  #8: DarkSynth ........................   Passed    1.23 sec
+build	Regressionstests	2026-11-29T20:17:00.0749778Z       Start  9: DarkSynthData
+build	Regressionstests	2026-11-29T20:17:00.4556264Z  9/74 Test  #9: DarkSynthData ....................   Passed    0.38 sec
+build	Regressionstests	2026-11-29T20:17:00.4561156Z       Start 10: RealtimeNeutrality
+build	Regressionstests	2026-11-29T20:17:00.4997057Z 10/74 Test #10: RealtimeNeutrality ...............   Passed    0.04 sec
+build	Regressionstests	2026-11-29T20:17:00.5001787Z       Start 11: Stich
+build	Regressionstests	2026-11-29T20:17:03.2066084Z 11/74 Test #11: Stich ............................   Passed    2.71 sec
+build	Regressionstests	2026-11-29T20:17:03.2071148Z       Start 12: Drums
+build	Regressionstests	2026-11-29T20:17:03.2613276Z 12/74 Test #12: Drums ............................   Passed    0.05 sec
+build	Regressionstests	2026-11-29T20:17:03.2617318Z       Start 13: IndependentSequences
+build	Regressionstests	2026-11-29T20:17:04.0597184Z 13/74 Test #13: IndependentSequences .............   Passed    0.80 sec
+build	Regressionstests	2026-11-29T20:17:04.0601685Z       Start 14: HarmonicLayers
+build	Regressionstests	2026-11-29T20:17:16.9317446Z 14/74 Test #14: HarmonicLayers ...................   Passed   12.87 sec
+build	Regressionstests	2026-11-29T20:17:16.9322050Z       Start 15: HerrmannData
+build	Regressionstests	2026-11-29T20:17:17.2220019Z 15/74 Test #15: HerrmannData .....................   Passed    0.29 sec
+build	Regressionstests	2026-11-29T20:17:17.2224339Z       Start 16: IndependentPedals
+build	Regressionstests	2026-11-29T20:17:18.3063737Z 16/74 Test #16: IndependentPedals ................   Passed    1.08 sec
+build	Regressionstests	2026-11-29T20:17:18.3068880Z       Start 17: Execution
+build	Regressionstests	2026-11-29T20:17:21.7962016Z 17/74 Test #17: Execution ........................   Passed    3.49 sec
+build	Regressionstests	2026-11-29T20:17:21.7967046Z       Start 18: ScoreRealization
+build	Regressionstests	2026-11-29T20:17:21.8064999Z 18/74 Test #18: ScoreRealization .................   Passed    0.01 sec
+build	Regressionstests	2026-11-29T20:17:21.8068862Z       Start 19: MotifConsistency
+build	Regressionstests	2026-11-29T20:17:21.8153510Z 19/74 Test #19: MotifConsistency .................   Passed    0.01 sec
+build	Regressionstests	2026-11-29T20:17:21.8157443Z       Start 20: Octatonic
+build	Regressionstests	2026-11-29T20:17:22.7405790Z 20/74 Test #20: Octatonic ........................   Passed    0.92 sec
+build	Regressionstests	2026-11-29T20:17:22.7411178Z       Start 21: WilliamsMotifs
+build	Regressionstests	2026-11-29T20:17:24.4912028Z 21/74 Test #21: WilliamsMotifs ...................   Passed    1.75 sec
+build	Regressionstests	2026-11-29T20:17:24.4916729Z       Start 22: WilliamsMotifData
+build	Regressionstests	2026-11-29T20:17:25.6741918Z 22/74 Test #22: WilliamsMotifData ................   Passed    1.18 sec
+build	Regressionstests	2026-11-29T20:17:25.6747659Z       Start 23: Williams
+build	Regressionstests	2026-11-29T20:17:38.2406713Z 23/74 Test #23: Williams .........................   Passed   12.57 sec
+build	Regressionstests	2026-11-29T20:17:38.2411447Z       Start 24: MotifReprise
+build	Regressionstests	2026-11-29T20:17:38.2624462Z 24/74 Test #24: MotifReprise .....................   Passed    0.02 sec
+build	Regressionstests	2026-11-29T20:17:38.2628499Z       Start 25: PopRoles
+build	Regressionstests	2026-11-29T20:17:42.2551230Z 25/74 Test #25: PopRoles .........................   Passed    3.99 sec
+build	Regressionstests	2026-11-29T20:17:42.2557037Z       Start 26: RoleCoordination
+build	Regressionstests	2026-11-29T20:17:52.2718746Z 26/74 Test #26: RoleCoordination .................   Passed   10.02 sec
+build	Regressionstests	2026-11-29T20:17:52.2725587Z       Start 27: RoleRegressionValidation
+build	Regressionstests	2026-11-29T20:17:52.4470440Z 27/74 Test #27: RoleRegressionValidation .........   Passed    0.17 sec
+build	Regressionstests	2026-11-29T20:17:52.4475762Z       Start 28: ChordDefinitions
+build	Regressionstests	2026-11-29T20:17:52.4960980Z 28/74 Test #28: ChordDefinitions .................   Passed    0.05 sec
+build	Regressionstests	2026-11-29T20:17:52.4965415Z       Start 29: HarmonyImport
+build	Regressionstests	2026-11-29T20:17:52.6776236Z 29/74 Test #29: HarmonyImport ....................   Passed    0.18 sec
+build	Regressionstests	2026-11-29T20:17:52.6781161Z       Start 30: HarmonyCatalog
+build	Regressionstests	2026-11-29T20:17:52.6871912Z 30/74 Test #30: HarmonyCatalog ...................   Passed    0.01 sec
+build	Regressionstests	2026-11-29T20:17:52.6875567Z       Start 31: HarmonyDataValidation
+build	Regressionstests	2026-11-29T20:18:05.6814341Z 31/74 Test #31: HarmonyDataValidation ............   Passed   12.99 sec
+build	Regressionstests	2026-11-29T20:18:05.6819293Z       Start 32: ChordDisposition
+build	Regressionstests	2026-11-29T20:18:05.9098864Z 32/74 Test #32: ChordDisposition .................   Passed    0.23 sec
+build	Regressionstests	2026-11-29T20:18:05.9104076Z       Start 33: RhythmPlan
+build	Regressionstests	2026-11-29T20:18:05.9209308Z 33/74 Test #33: RhythmPlan .......................   Passed    0.01 sec
+build	Regressionstests	2026-11-29T20:18:05.9213164Z       Start 34: BassPhrases
+build	Regressionstests	2026-11-29T20:18:05.9438548Z 34/74 Test #34: BassPhrases ......................   Passed    0.02 sec
+build	Regressionstests	2026-11-29T20:18:05.9442429Z       Start 35: ModalPassing
+build	Regressionstests	2026-11-29T20:18:05.9710332Z 35/74 Test #35: ModalPassing .....................   Passed    0.03 sec
+build	Regressionstests	2026-11-29T20:18:05.9714297Z       Start 36: HookDevelopment
+build	Regressionstests	2026-11-29T20:18:06.0011726Z 36/74 Test #36: HookDevelopment ..................   Passed    0.03 sec
+build	Regressionstests	2026-11-29T20:18:06.0015549Z       Start 37: PopMemory
+build	Regressionstests	2026-11-29T20:18:07.6073984Z 37/74 Test #37: PopMemory ........................   Passed    1.61 sec
+build	Regressionstests	2026-11-29T20:18:07.6078780Z       Start 38: CompositionCore
+build	Regressionstests	2026-11-29T20:18:07.6539533Z 38/74 Test #38: CompositionCore ..................   Passed    0.05 sec
+build	Regressionstests	2026-11-29T20:18:07.6543875Z       Start 39: Barry
+build	Regressionstests	2026-11-29T20:18:10.6096944Z 39/74 Test #39: Barry ............................   Passed    2.95 sec
+build	Regressionstests	2026-11-29T20:18:10.6101728Z       Start 40: BarryAccompaniment
+build	Regressionstests	2026-11-29T20:18:10.9578683Z 40/74 Test #40: BarryAccompaniment ...............   Passed    0.35 sec
+build	Regressionstests	2026-11-29T20:18:10.9583178Z       Start 41: ProfileSwitch
+build	Regressionstests	2026-11-29T20:18:38.2600013Z 41/74 Test #41: ProfileSwitch ....................   Passed   27.30 sec
+build	Regressionstests	2026-11-29T20:18:38.2605620Z       Start 42: BarryVocabulary
+build	Regressionstests	2026-11-29T20:18:45.5084525Z 42/74 Test #42: BarryVocabulary ..................   Passed    7.25 sec
+build	Regressionstests	2026-11-29T20:18:45.5089321Z       Start 43: BarryVocabularyData
+build	Regressionstests	2026-11-29T20:18:45.5602582Z 43/74 Test #43: BarryVocabularyData ..............   Passed    0.05 sec
+build	Regressionstests	2026-11-29T20:18:45.5607202Z       Start 44: HarmonicProfiles
+build	Regressionstests	2026-11-29T20:18:45.6456177Z 44/74 Test #44: HarmonicProfiles .................   Passed    0.08 sec
+build	Regressionstests	2026-11-29T20:18:45.6460972Z       Start 45: WendungIds
+build	Regressionstests	2026-11-29T20:18:45.6542674Z 45/74 Test #45: WendungIds .......................   Passed    0.01 sec
+build	Regressionstests	2026-11-29T20:18:45.6547884Z       Start 46: WendungInventory
+build	Regressionstests	2026-11-29T20:18:45.7182886Z 46/74 Test #46: WendungInventory .................   Passed    0.06 sec
+build	Regressionstests	2026-11-29T20:18:45.7187276Z       Start 47: Policy
+build	Regressionstests	2026-11-29T20:18:45.7490658Z 47/74 Test #47: Policy ...........................   Passed    0.03 sec
+build	Regressionstests	2026-11-29T20:18:45.7494277Z       Start 48: Engine
+build	Regressionstests	2026-11-29T20:18:49.9220595Z 48/74 Test #48: Engine ...........................   Passed    4.17 sec
+build	Regressionstests	2026-11-29T20:18:49.9225155Z       Start 49: VoiceLeading
+build	Regressionstests	2026-11-29T20:18:52.5174989Z 49/74 Test #49: VoiceLeading .....................   Passed    2.59 sec
+build	Regressionstests	2026-11-29T20:18:52.5179450Z       Start 50: WendungTransitions
+build	Regressionstests	2026-11-29T20:18:52.6052280Z 50/74 Test #50: WendungTransitions ...............   Passed    0.09 sec
+build	Regressionstests	2026-11-29T20:18:52.6057092Z       Start 51: MotifDevelopment
+build	Regressionstests	2026-11-29T20:18:52.6220950Z 51/74 Test #51: MotifDevelopment .................   Passed    0.02 sec
+build	Regressionstests	2026-11-29T20:18:52.6224873Z       Start 52: MotifDevelopmentComparison
+build	Regressionstests	2026-11-29T20:19:06.2178480Z 52/74 Test #52: MotifDevelopmentComparison .......   Passed   13.59 sec
+build	Regressionstests	2026-11-29T20:19:06.2182831Z       Start 53: ProcessorOwnership
+build	Regressionstests	2026-11-29T20:19:06.3038870Z 53/74 Test #53: ProcessorOwnership ...............   Passed    0.09 sec
+build	Regressionstests	2026-11-29T20:19:06.3043542Z       Start 54: ProcessorChannels
+build	Regressionstests	2026-11-29T20:19:07.2516155Z 54/74 Test #54: ProcessorChannels ................   Passed    0.95 sec
+build	Regressionstests	2026-11-29T20:19:07.2521558Z       Start 55: ProcessorNativeRouting
+build	Regressionstests	2026-11-29T20:19:10.6686639Z 55/74 Test #55: ProcessorNativeRouting ...........   Passed    3.42 sec
+build	Regressionstests	2026-11-29T20:19:10.6691937Z       Start 56: ProcessorState
+build	Regressionstests	2026-11-29T20:19:12.7930311Z 56/74 Test #56: ProcessorState ...................   Passed    2.12 sec
+build	Regressionstests	2026-11-29T20:19:12.7935270Z       Start 57: ProcessorProductionReadiness
+build	Regressionstests	2026-11-29T20:19:16.7213732Z 57/74 Test #57: ProcessorProductionReadiness .....   Passed    3.93 sec
+build	Regressionstests	2026-11-29T20:19:16.7219172Z       Start 58: Processor
+build	Regressionstests	2026-11-29T20:19:27.3306881Z 58/74 Test #58: Processor ........................   Passed   10.61 sec
+build	Regressionstests	2026-11-29T20:19:27.3311974Z       Start 59: ProcessorProfileSwitch
+build	Regressionstests	2026-11-29T20:19:33.5043855Z 59/74 Test #59: ProcessorProfileSwitch ...........   Passed    6.17 sec
+build	Regressionstests	2026-11-29T20:19:33.5048810Z       Start 60: ProcessorPedals
+build	Regressionstests	2026-11-29T20:19:38.2223421Z 60/74 Test #60: ProcessorPedals ..................   Passed    4.72 sec
+build	Regressionstests	2026-11-29T20:19:38.2228345Z       Start 61: ProcessorMorricone
+build	Regressionstests	2026-11-29T20:19:40.5628680Z 61/74 Test #61: ProcessorMorricone ...............   Passed    2.34 sec
+build	Regressionstests	2026-11-29T20:19:40.5633367Z       Start 62: ProcessorCarpenter
+build	Regressionstests	2026-11-29T20:19:44.0161199Z 62/74 Test #62: ProcessorCarpenter ...............   Passed    3.45 sec
+build	Regressionstests	2026-11-29T20:19:44.0165500Z       Start 63: ProcessorHerrmann
+build	Regressionstests	2026-11-29T20:19:54.2042657Z 63/74 Test #63: ProcessorHerrmann ................   Passed   10.19 sec
+build	Regressionstests	2026-11-29T20:19:54.2048153Z       Start 64: ProcessorHerrmannActivity
+build	Regressionstests	2026-11-29T20:20:19.5687351Z 64/74 Test #64: ProcessorHerrmannActivity ........   Passed   25.36 sec
+build	Regressionstests	2026-11-29T20:20:19.5694621Z       Start 65: ProcessorCcOutput
+build	Regressionstests	2026-11-29T20:20:20.3391768Z 65/74 Test #65: ProcessorCcOutput ................   Passed    0.77 sec
+build	Regressionstests	2026-11-29T20:20:20.3396895Z       Start 66: ProcessorGoldsmith
+build	Regressionstests	2026-11-29T20:20:36.3390850Z 66/74 Test #66: ProcessorGoldsmith ...............   Passed   16.00 sec
+build	Regressionstests	2026-11-29T20:20:36.3395494Z       Start 67: ProcessorDarkSynth
+build	Regressionstests	2026-11-29T20:20:40.6437419Z 67/74 Test #67: ProcessorDarkSynth ...............   Passed    4.30 sec
+build	Regressionstests	2026-11-29T20:20:40.6442520Z       Start 68: ProcessorHerrmannArQuiet
+build	Regressionstests	2026-11-29T20:20:55.9854874Z 68/74 Test #68: ProcessorHerrmannArQuiet .........   Passed   15.34 sec
+build	Regressionstests	2026-11-29T20:20:55.9859820Z       Start 69: ProcessorWilliamsMotifs
+build	Regressionstests	2026-11-29T20:20:59.0829456Z 69/74 Test #69: ProcessorWilliamsMotifs ..........   Passed    3.10 sec
+build	Regressionstests	2026-11-29T20:20:59.0834091Z       Start 70: ProcessorStichModes
+build	Regressionstests	2026-11-29T20:21:09.2790418Z 70/74 Test #70: ProcessorStichModes ..............   Passed   10.20 sec
+build	Regressionstests	2026-11-29T20:21:09.2795318Z       Start 71: ProcessorDrums
+build	Regressionstests	2026-11-29T20:21:14.2362285Z 71/74 Test #71: ProcessorDrums ...................   Passed    4.96 sec
+build	Regressionstests	2026-11-29T20:21:14.2367135Z       Start 72: ProcessorDrumGui
+build	Regressionstests	2026-11-29T20:21:22.6978145Z 72/74 Test #72: ProcessorDrumGui .................   Passed    8.46 sec
+build	Regressionstests	2026-11-29T20:21:22.6983146Z       Start 73: ProcessorCallout
+build	Regressionstests	2026-11-29T20:21:23.3289728Z 73/74 Test #73: ProcessorCallout .................   Passed    0.63 sec
+build	Regressionstests	2026-11-29T20:21:23.3294419Z       Start 74: ProcessorProductionStress
+build	Regressionstests	2026-11-29T20:21:52.2291389Z 74/74 Test #74: ProcessorProductionStress ........   Passed   28.90 sec
+build	Regressionstests	2026-11-29T20:21:52.2302575Z 
+build	Regressionstests	2026-11-29T20:21:52.2302969Z 100% tests passed out of 74
+build	Regressionstests	2026-11-29T20:21:52.2303422Z 
+build	Regressionstests	2026-11-29T20:21:52.2303580Z Total Test time (real) = 323.74 sec
+build	Release-Pruefer testen	﻿2026-11-29T20:22:14.8365316Z ##[group]Run python Tests/ReleaseTests.py
+build	Release-Pruefer testen	2026-11-29T20:22:14.8365679Z [36;1mpython Tests/ReleaseTests.py[0m
+build	Release-Pruefer testen	2026-11-29T20:22:14.8419684Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Release-Pruefer testen	2026-11-29T20:22:14.8419969Z env:
+build	Release-Pruefer testen	2026-11-29T20:22:14.8420124Z   RELEASE_COMMIT: 
+build	Release-Pruefer testen	2026-11-29T20:22:14.8420300Z   STROMSCORE_VERSION: 3.0
+build	Release-Pruefer testen	2026-11-29T20:22:14.8420518Z   ZIP_NAME: Stromscore-v3.0-Windows-VST3.zip
+build	Release-Pruefer testen	2026-11-29T20:22:14.8420750Z ##[endgroup]
+build	Release-Pruefer testen	2026-11-29T20:22:16.4936274Z .......
+build	Release-Pruefer testen	2026-11-29T20:22:16.4936633Z ----------------------------------------------------------------------
+build	Release-Pruefer testen	2026-11-29T20:22:16.4936940Z Ran 7 tests in 0.037s
+build	Release-Pruefer testen	2026-11-29T20:22:16.4937061Z 
+build	Release-Pruefer testen	2026-11-29T20:22:16.4937137Z OK
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	﻿2026-11-29T20:22:17.4026179Z ##[group]Run python scripts/validate_release.py "Stromscore-v3.0-Windows-VST3.zip" "3.0"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4026763Z [36;1mpython scripts/validate_release.py "Stromscore-v3.0-Windows-VST3.zip" "3.0"[0m
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4079950Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4080241Z env:
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4080397Z   RELEASE_COMMIT: 
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4080575Z   STROMSCORE_VERSION: 3.0
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4080790Z   ZIP_NAME: Stromscore-v3.0-Windows-VST3.zip
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.4081020Z ##[endgroup]
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.7401138Z ZIP structure, CRC, Windows x64 identity and version verified.
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-11-29T20:22:17.7401949Z 2e40b308f19fabc18cf05fe935aa88bcc88b47b9ba430ac310074b87295fb368  Stromscore-v3.0-Windows-VST3.zip
+build	Linux-Abnahme desselben Commits abwarten	﻿2026-11-29T20:22:19.6893425Z ##[group]Run actions/github-script@v7
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6893740Z with:
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6895898Z   script: const deadline = Date.now() + 60 * 60 * 1000;
+build	Linux-Abnahme desselben Commits abwarten	while (Date.now() < deadline) {
+build	Linux-Abnahme desselben Commits abwarten	  const { data } = await github.rest.actions.listWorkflowRuns({
+build	Linux-Abnahme desselben Commits abwarten	    owner: context.repo.owner, repo: context.repo.repo,
+build	Linux-Abnahme desselben Commits abwarten	    workflow_id: 'tests.yml', branch: 'main', head_sha: context.sha, per_page: 100
+build	Linux-Abnahme desselben Commits abwarten	  });
+build	Linux-Abnahme desselben Commits abwarten	  const run = data.workflow_runs
+build	Linux-Abnahme desselben Commits abwarten	    .filter(r => r.head_sha === context.sha && r.event !== 'pull_request')
+build	Linux-Abnahme desselben Commits abwarten	    .sort((a, b) => b.id - a.id)[0];
+build	Linux-Abnahme desselben Commits abwarten	  if (run?.status === 'completed') {
+build	Linux-Abnahme desselben Commits abwarten	    if (run.conclusion !== 'success') {
+build	Linux-Abnahme desselben Commits abwarten	      core.setFailed(`Linux-Abnahme fehlgeschlagen: ${run.html_url} (${run.conclusion})`);
+build	Linux-Abnahme desselben Commits abwarten	    } else {
+build	Linux-Abnahme desselben Commits abwarten	      core.info(`Linux-Abnahme bestanden: ${run.html_url}`);
+build	Linux-Abnahme desselben Commits abwarten	    }
+build	Linux-Abnahme desselben Commits abwarten	    return;
+build	Linux-Abnahme desselben Commits abwarten	  }
+build	Linux-Abnahme desselben Commits abwarten	  core.info('Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.');
+build	Linux-Abnahme desselben Commits abwarten	  await new Promise(resolve => setTimeout(resolve, 20000));
+build	Linux-Abnahme desselben Commits abwarten	}
+build	Linux-Abnahme desselben Commits abwarten	core.setFailed('Keine erfolgreiche Linux-Abnahme innerhalb des Zeitlimits.');
+build	Linux-Abnahme desselben Commits abwarten	
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6900159Z   github-token: ***
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6900354Z   debug: false
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6900535Z   user-agent: actions/github-script
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6900758Z   result-encoding: json
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6900934Z   retries: 0
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6901124Z   retry-exempt-status-codes: 400,401,403,404,422
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6901355Z env:
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6901511Z   RELEASE_COMMIT: 
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6901688Z   STROMSCORE_VERSION: 3.0
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6901893Z   ZIP_NAME: Stromscore-v3.0-Windows-VST3.zip
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:19.6902293Z ##[endgroup]
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:20.1649774Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:22:40.5659324Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:23:00.9552651Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:23:21.3398429Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:23:41.7169032Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:24:02.1119201Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:24:22.4984077Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:24:42.8658561Z Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.
+build	Linux-Abnahme desselben Commits abwarten	2026-11-29T20:25:03.2448091Z Linux-Abnahme bestanden: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46304665552

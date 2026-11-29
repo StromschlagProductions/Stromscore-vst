@@ -49,4 +49,16 @@ Die folgenden Nachweise ersetzen für den konsolidierten Produktquellstand a8548
 
 Windows 46296888577: 74/74 Tests, pluginval Strictness 8 und Paketprüfungen bestanden. Linux 46296885901: tatsächlicher Prozessor Release 22/22 und ASan/UBSan 22/22 bestanden; Kern zunächst 70/72. Die zwei historischen Vergleiche bestehen nach nachgewiesener O1/O2-Prüfkonfigurationskorrektur vollständig in Lauf 46300999613. Damit 72/72 eindeutige instrumentierte Kernprüfungen bestanden, ohne ausgelassene Fälle. Zusammenführung, genaue Produktquellen und verbleibende Grenzen: [QUALIFICATION.json](production/3.0/QUALIFICATION.json).
 
-Aktuelles Windows-Paket SHA-256: `a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f`.
+Vor der Veröffentlichung geprüftes Windows-Paket SHA-256: `a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f`.
+
+## Öffentliche Veröffentlichung 3.0
+
+Releasequellstand und unveränderter Tag `v3.0`: `fd8df906618eaa4c7cf012ec0ef54eb842917160`. [Windows-Release-Lauf 46304668774](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46304668774): 74/74 Tests, pluginval Strictness 8 und Paketprüfung erfolgreich. [Linux-Bestätigung auf demselben main-Commit](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46304665552): beide vollständigen historischen Vergleiche bestanden. Die übrigen 70 Kern- und 22/22 Prozessor-/Sanitizerprüfungen bleiben für den identischen Produktquellbaum gültig. Keine Prüfung wurde ausgelassen.
+
+Das tatsächlich öffentliche ZIP wurde heruntergeladen und geprüft; sein SHA-256 stimmt mit dem hochgeladenen GitHub-Asset und der veröffentlichten SHA-Datei überein:
+
+```text
+2e40b308f19fabc18cf05fe935aa88bcc88b47b9ba430ac310074b87295fb368  Stromscore-v3.0-Windows-VST3.zip
+```
+
+Die oben dokumentierten früheren Paketprüfsummen gehören zu Vorprüfungen. Maßgeblich für das veröffentlichte Installationspaket ist diese Prüfsumme. [Download](https://github.com/StromschlagProductions/Stromscore-vst/releases/download/v3.0/Stromscore-v3.0-Windows-VST3.zip) · [Release](https://github.com/StromschlagProductions/Stromscore-vst/releases/tag/v3.0). Vollständiger Veröffentlichungsnachweis: `production/3.0/PUBLICATION.json`. Website-Repository unverändert; Stromscore bleibt ausdrücklich von Homepage und Gesamtbundle ausgeschlossen.

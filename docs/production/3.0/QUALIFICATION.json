@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "musically_accepted_reference": "5ed30a1ef206faa4f10632e27e569b9280e0bb37",
-  "product_source_commit": "a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a",
+  "product_source_commit": "fd8df906618eaa4c7cf012ec0ef54eb842917160",
   "source_tree": "ea4a607eb8ab6a6a962b0b934f1561121c000181",
   "data_tree": "2255c35eeb3c2ab58533a3e8509579e42af429fd",
   "product_sources_unchanged_during_final_comparison_correction": true,
@@ -18,7 +18,8 @@
     "asan": true,
     "ubsan": true,
     "leak_detection": true,
-    "no_test_omitted": true
+    "no_test_omitted": true,
+    "publication_recheck_run": 46304665552
   },
   "processor": {
     "run": 46296885901,
@@ -27,13 +28,13 @@
     "gui_process_leak_detection": false
   },
   "windows": {
-    "run": 46296888577,
+    "run": 46304668774,
     "passed": 74,
     "pluginval_strictness": 8,
     "pluginval_success": true,
-    "artifact_id": 15324134430,
-    "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46296888577/artifacts/15324134430",
-    "package_sha256": "a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f",
+    "artifact_id": 15327204175,
+    "download": "https://github.com/StromschlagProductions/Stromscore-vst/releases/download/v3.0/Stromscore-v3.0-Windows-VST3.zip",
+    "package_sha256": "2e40b308f19fabc18cf05fe935aa88bcc88b47b9ba430ac310074b87295fb368",
     "version": "3.0",
     "architecture": "x64",
     "class_ids_unchanged": true
@@ -48,6 +49,21 @@
     "Cold seek lacks actual musical prehistory.",
     "No universal guarantee across hosts, external instruments or small buffer deadlines."
   ],
-  "official_release_created": false,
-  "tag_created": false
+  "official_release_created": true,
+  "tag_created": true,
+  "initial_qualification_product_source_commit": "a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a",
+  "pre_publication_windows": {
+    "run": 46296888577,
+    "passed": 74,
+    "pluginval_strictness": 8,
+    "pluginval_success": true,
+    "artifact_id": 15324134430,
+    "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46296888577/artifacts/15324134430",
+    "package_sha256": "a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f",
+    "version": "3.0",
+    "architecture": "x64",
+    "class_ids_unchanged": true
+  },
+  "publication_manifest": "PUBLICATION.json",
+  "release_tag": "v3.0"
 }
