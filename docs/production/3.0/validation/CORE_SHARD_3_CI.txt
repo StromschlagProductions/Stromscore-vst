@@ -1,0 +1,481 @@
+Start testing: Nov 29 18:53 UTC
+----------------------------------------------------------
+3/72 Testing: MusicalTime
+3/72 Test: MusicalTime
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/MusicalTimeTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MusicalTime" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+Musical time units, all supported meters, 1M-step drift and allocation tests passed
+<end of output>
+Test time =   0.52 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalTime" end time: Nov 29 18:53 UTC
+"MusicalTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/72 Testing: RealtimeNeutrality
+11/72 Test: RealtimeNeutrality
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/RealtimeNeutralityTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"RealtimeNeutrality" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+100000 exact placement comparisons and 3456 output capability comparisons passed
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"RealtimeNeutrality" end time: Nov 29 18:53 UTC
+"RealtimeNeutrality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/72 Testing: Goldsmith
+7/72 Test: Goldsmith
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/GoldsmithTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Goldsmith" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+Goldsmith: automatic production, 12 keys, exact scoped foreign component, ranges, blocks, jumps, odd meters, manual settings, note balance and no allocations passed
+<end of output>
+Test time =  20.28 sec
+----------------------------------------------------------
+Test Passed.
+"Goldsmith" end time: Nov 29 18:53 UTC
+"Goldsmith" time elapsed: 00:00:20
+----------------------------------------------------------
+
+19/72 Testing: ScoreRealization
+19/72 Test: ScoreRealization
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ScoreRealizationTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ScoreRealization" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+Bounded Score motif realization: exact anchor, contour, timing, duration limits and immutable source passed
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ScoreRealization" end time: Nov 29 18:53 UTC
+"ScoreRealization" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/72 Testing: WilliamsMotifData
+23/72 Test: WilliamsMotifData
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/WilliamsMotifDataTests.py"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"WilliamsMotifData" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.438s
+
+OK
+<end of output>
+Test time =   0.53 sec
+----------------------------------------------------------
+Test Passed.
+"WilliamsMotifData" end time: Nov 29 18:53 UTC
+"WilliamsMotifData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/72 Testing: ScoreRealizationActivity
+27/72 Test: ScoreRealizationActivity
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_score_realization.py" "--quick" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/score-realization-activity"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ScoreRealizationActivity" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+c835747 g0-p3-m0 [20, 20] 76.0
+c835747 g0-p3-m4 [0, 20] 76.0
+c835747 g0-p3-m8 [20, 0] 76.0
+c835747 g0-p3-m14 [5, 20] 108.875
+c835747 g0-p4-m0 [8, 20] 169.5
+c835747 g0-p4-m4 [0, 8] 169.5
+c835747 g0-p4-m8 [8, 0] 169.5
+c835747 g0-p4-m14 [5, 20] 236.0
+c835747 g0-p13-m0 [5, 68] 28.0
+c835747 g0-p13-m4 [0, 5] 252.0
+c835747 g0-p13-m8 [5, 0] 252.0
+c835747 g0-p13-m14 [5, 68] 28.0
+c835747 g1-p3-m0 [0, 970] 0.875
+working g0-p3-m0 [50, 46] 22.0
+working g0-p3-m4 [0, 60] 28.0
+working g0-p3-m8 [60, 0] 28.0
+working g0-p3-m14 [5, 61] 54.0
+working g0-p4-m0 [22, 42] 47.0
+working g0-p4-m4 [0, 17] 108.0
+working g0-p4-m8 [32, 0] 76.0
+working g0-p4-m14 [5, 43] 61.75
+working g0-p13-m0 [57, 49] 14.875
+working g0-p13-m4 [0, 64] 28.5
+working g0-p13-m8 [64, 0] 28.5
+working g0-p13-m14 [7, 40] 30.875
+working g1-p3-m0 [0, 970] 0.875
+<end of output>
+Test time =  32.05 sec
+----------------------------------------------------------
+Test Passed.
+"ScoreRealizationActivity" end time: Nov 29 18:54 UTC
+"ScoreRealizationActivity" time elapsed: 00:00:32
+----------------------------------------------------------
+
+15/72 Testing: HarmonicLayers
+15/72 Test: HarmonicLayers
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/LayerTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HarmonicLayers" start time: Nov 29 18:53 UTC
+Output:
+----------------------------------------------------------
+CHECK SOURCE 1 KEY 0
+CHECK SOURCE 1 KEY 11
+CHECK SOURCE 2 KEY 0
+CHECK SOURCE 2 KEY 11
+CHECK SOURCE 3 KEY 0
+CHECK SOURCE 3 KEY 11
+CHECK SOURCE 5 KEY 0
+CHECK SOURCE 5 KEY 11
+CHECK SOURCE 6 KEY 0
+CHECK SOURCE 6 KEY 11
+CHECK SOURCE 7 KEY 0
+CHECK SOURCE 7 KEY 11
+CHECK SOURCE 8 KEY 0
+CHECK SOURCE 8 KEY 11
+CHECK SOURCE 9 KEY 0
+CHECK SOURCE 9 KEY 11
+CHECK SOURCE 10 KEY 0
+CHECK SOURCE 10 KEY 11
+CHECK SOURCE 11 KEY 0
+CHECK SOURCE 11 KEY 11
+CHECK SOURCE 13 KEY 0
+CHECK SOURCE 13 KEY 11
+CHECK SOURCE 14 KEY 0
+CHECK SOURCE 14 KEY 11
+CHECK SOURCE 15 KEY 0
+CHECK SOURCE 15 KEY 11
+CHECK SOURCE 16 KEY 0
+CHECK SOURCE 16 KEY 11
+CHECK SOURCE 17 KEY 0
+CHECK SOURCE 17 KEY 11
+CHECK SOURCE 18 KEY 0
+CHECK SOURCE 18 KEY 11
+CHECK SOURCE 19 KEY 0
+CHECK SOURCE 19 KEY 11
+CHECK SOURCE 20 KEY 0
+CHECK SOURCE 20 KEY 11
+CHECK SOURCE 21 KEY 0
+CHECK SOURCE 21 KEY 11
+CHECK SOURCE 22 KEY 0
+CHECK SOURCE 22 KEY 11
+CHECK SOURCE 23 KEY 0
+CHECK SOURCE 23 KEY 11
+CHECK SOURCE 24 KEY 0
+CHECK SOURCE 24 KEY 11
+CHECK SOURCE 25 KEY 0
+CHECK SOURCE 25 KEY 11
+CHECK SOURCE 28 KEY 0
+CHECK SOURCE 28 KEY 11
+CHECK SOURCE 30 KEY 0
+CHECK SOURCE 30 KEY 11
+CHECK SOURCE 32 KEY 0
+CHECK SOURCE 32 KEY 11
+CHECK SOURCE 33 KEY 0
+CHECK SOURCE 33 KEY 11
+CHECK SOURCE 35 KEY 0
+CHECK SOURCE 35 KEY 11
+CHECK SOURCE 36 KEY 0
+CHECK SOURCE 36 KEY 11
+CHECK SOURCE 37 KEY 0
+CHECK SOURCE 37 KEY 11
+CHECK SOURCE 38 KEY 0
+CHECK SOURCE 38 KEY 11
+CHECK SOURCE 39 KEY 0
+CHECK SOURCE 39 KEY 11
+CHECK SOURCE 40 KEY 0
+CHECK SOURCE 40 KEY 11
+CHECK SOURCE 41 KEY 0
+CHECK SOURCE 41 KEY 11
+CHECK SOURCE 42 KEY 0
+CHECK SOURCE 42 KEY 11
+CHECK SOURCE 43 KEY 0
+CHECK SOURCE 43 KEY 11
+CHECK SOURCE 45 KEY 0
+CHECK SOURCE 45 KEY 11
+CHECK SOURCE 46 KEY 0
+CHECK SOURCE 46 KEY 11
+CHECK SOURCE 48 KEY 0
+CHECK SOURCE 48 KEY 11
+CHECK SOURCE 66 KEY 0
+CHECK SOURCE 66 KEY 11
+CHECK SOURCE 67 KEY 0
+CHECK SOURCE 67 KEY 11
+CHECK SOURCE 76 KEY 0
+CHECK SOURCE 76 KEY 11
+CHECK SOURCE 78 KEY 0
+CHECK SOURCE 78 KEY 11
+CHECK SOURCE 82 KEY 0
+CHECK SOURCE 82 KEY 11
+CHECK SOURCE 85 KEY 0
+CHECK SOURCE 85 KEY 11
+CHECK SOURCE 93 KEY 0
+CHECK SOURCE 93 KEY 11
+CHECK SOURCE 96 KEY 0
+CHECK SOURCE 96 KEY 11
+CHECK SOURCE 51 KEY 0
+CHECK SOURCE 51 KEY 11
+CHECK SOURCE 53 KEY 0
+CHECK SOURCE 53 KEY 11
+CHECK SOURCE 57 KEY 0
+CHECK SOURCE 57 KEY 11
+CHECK SOURCE 58 KEY 0
+CHECK SOURCE 58 KEY 11
+CHECK SOURCE 60 KEY 0
+CHECK SOURCE 60 KEY 11
+CHECK SOURCE 64 KEY 0
+CHECK SOURCE 64 KEY 11
+CHECK SOURCE 68 KEY 0
+CHECK SOURCE 68 KEY 11
+Herrmann shared layers: sources, 12 keys, independent cycles, explicit functions, transport, ownership, manual/Follow and block sizes passed
+<end of output>
+Test time =  68.48 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonicLayers" end time: Nov 29 18:54 UTC
+"HarmonicLayers" time elapsed: 00:01:08
+----------------------------------------------------------
+
+35/72 Testing: ChordDefinitions
+35/72 Test: ChordDefinitions
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ChordDefinitionTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ChordDefinitions" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+New chord definitions: 2472 valid voice allocations, 2712 controlled insufficient-voice rejections
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"ChordDefinitions" end time: Nov 29 18:54 UTC
+"ChordDefinitions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/72 Testing: ChordDisposition
+39/72 Test: ChordDisposition
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ChordDispositionTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ChordDisposition" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+Chord disposition tests passed; 2532 open cases, 2340 reductions, 492 wider cases
+<end of output>
+Test time =   1.20 sec
+----------------------------------------------------------
+Test Passed.
+"ChordDisposition" end time: Nov 29 18:54 UTC
+"ChordDisposition" time elapsed: 00:00:01
+----------------------------------------------------------
+
+43/72 Testing: HookDevelopment
+43/72 Test: HookDevelopment
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HookDevelopmentTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HookDevelopment" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+Hook development tests passed
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"HookDevelopment" end time: Nov 29 18:54 UTC
+"HookDevelopment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/72 Testing: BarryAccompaniment
+47/72 Test: BarryAccompaniment
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/BarryAccompanimentTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"BarryAccompaniment" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+Barry accompaniment: long/short balance, energy/unrest, exact real-XYZ bass cells, patch transitions, transport, swing and block sizes passed
+<end of output>
+Test time =   2.28 sec
+----------------------------------------------------------
+Test Passed.
+"BarryAccompaniment" end time: Nov 29 18:54 UTC
+"BarryAccompaniment" time elapsed: 00:00:02
+----------------------------------------------------------
+
+51/72 Testing: HarmonicProfiles
+51/72 Test: HarmonicProfiles
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonicProfileTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HarmonicProfiles" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+Profiles: actual catalog selection, XYZ eligibility, shared material and unchanged Pop pools passed
+<end of output>
+Test time =   0.31 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonicProfiles" end time: Nov 29 18:54 UTC
+"HarmonicProfiles" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/72 Testing: PopRoleActivity
+31/72 Test: PopRoleActivity
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_pop_roles.py" "--quick" "--dynamics" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/pop-role-activity"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"PopRoleActivity" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+a6affa0 g1-p0-m0 [0, 976] 0.875
+a6affa0 g1-p0-m4 [0, 976] 0.875
+a6affa0 g1-p0-m8 [0, 0] 256.0
+a6affa0 g1-p3-m0 [0, 970] 0.875
+a6affa0 g1-p3-m4 [0, 970] 0.875
+a6affa0 g1-p3-m8 [0, 0] 256.0
+a6affa0 g1-p4-m0 [0, 908] 2.125
+a6affa0 g1-p4-m4 [0, 908] 2.125
+a6affa0 g1-p4-m8 [0, 0] 256.0
+a6affa0 g1-p14-m0 [0, 256] 28.0
+a6affa0 g1-p14-m4 [0, 256] 28.0
+a6affa0 g1-p14-m8 [0, 0] 256.0
+a6affa0 g1-p15-m0 [0, 960] 15.875
+a6affa0 g1-p15-m4 [0, 960] 15.875
+a6affa0 g1-p15-m8 [0, 0] 256.0
+a6affa0 g0-p3-m0 [49, 36] 20.0
+working g1-p0-m0 [58, 340] 6.25
+working g1-p0-m4 [0, 504] 4.875
+working g1-p0-m8 [53, 0] 29.5
+working g1-p3-m0 [41, 455] 5.625
+working g1-p3-m4 [0, 571] 4.75
+working g1-p3-m8 [58, 0] 32.5
+working g1-p4-m0 [47, 391] 12.0
+working g1-p4-m4 [0, 532] 12.0
+working g1-p4-m8 [44, 0] 44.0
+working g1-p14-m0 [29, 120] 13.125
+working g1-p14-m4 [0, 128] 28.0
+working g1-p14-m8 [35, 0] 29.125
+working g1-p15-m0 [58, 336] 12.0
+working g1-p15-m4 [0, 496] 20.0
+working g1-p15-m8 [63, 0] 28.0
+working g0-p3-m0 [50, 46] 22.0
+<end of output>
+Test time =  27.72 sec
+----------------------------------------------------------
+Test Passed.
+"PopRoleActivity" end time: Nov 29 18:54 UTC
+"PopRoleActivity" time elapsed: 00:00:27
+----------------------------------------------------------
+
+55/72 Testing: Engine
+55/72 Test: Engine
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/EngineTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Engine" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =  23.61 sec
+----------------------------------------------------------
+Test Passed.
+"Engine" end time: Nov 29 18:55 UTC
+"Engine" time elapsed: 00:00:23
+----------------------------------------------------------
+
+59/72 Testing: ModalComparison
+59/72 Test: ModalComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_modal.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ModalProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/modal-passing"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ModalComparison" start time: Nov 29 18:54 UTC
+Output:
+----------------------------------------------------------
+24 128-bar modal A/B cases, 48 block comparisons; 9 resolved passing tones
+<end of output>
+Test time =  67.84 sec
+----------------------------------------------------------
+Test Passed.
+"ModalComparison" end time: Nov 29 18:56 UTC
+"ModalComparison" time elapsed: 00:01:07
+----------------------------------------------------------
+
+67/72 Testing: MotifDevelopmentComparison
+67/72 Test: MotifDevelopmentComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_motif_development.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/VariationProbe" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/motif-development"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MotifDevelopmentComparison" start time: Nov 29 18:56 UTC
+Output:
+----------------------------------------------------------
+36 128-bar cases; 72 block comparisons; {0: 165, 1: 51, 2: 21, 3: 18, 4: 27}
+<end of output>
+Test time =  81.28 sec
+----------------------------------------------------------
+Test Passed.
+"MotifDevelopmentComparison" end time: Nov 29 18:57 UTC
+"MotifDevelopmentComparison" time elapsed: 00:01:21
+----------------------------------------------------------
+
+71/72 Testing: AccompanimentComparison
+71/72 Test: AccompanimentComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_accompaniment.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/AccompanimentProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/accompaniment-comparison"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"AccompanimentComparison" start time: Nov 29 18:57 UTC
+Output:
+----------------------------------------------------------
+77 baseline comparisons; 90 alternate-block comparisons passed. Evidence: /home/runner/work/Stromscore-vst/Stromscore-vst/build/accompaniment-comparison
+dialog 128 96 32 4
+melody 128 96 32 4
+pop-rock 128 128 0 64
+unplayable-melody 128 128 0 0
+melody-motif-off 128 128 0 16
+dialog-arp-answer 67 67 0 4
+melody-dialog-answer 128 128 0 4
+shared-channel 128 128 0 4
+muted-dialog 128 128 0 0
+solo-arp 128 128 0 0
+chord-changes 128 96 32 4
+three-four-swing 96 72 24 4
+catalog-harmony 128 96 32 4
+both-motifs-off 128 128 0 16
+auto-melody-dialog-answer 128 96 32 4
+dialog 128 96 32 4
+melody 128 96 32 4
+pop-rock 128 128 0 64
+unplayable-melody 128 128 0 0
+<end of output>
+Test time =  54.05 sec
+----------------------------------------------------------
+Test Passed.
+"AccompanimentComparison" end time: Nov 29 18:58 UTC
+"AccompanimentComparison" time elapsed: 00:00:54
+----------------------------------------------------------
+
+63/72 Testing: HarmonyDataRegression
+63/72 Test: HarmonyDataRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py" "--baseline" "1a58273" "--with-passing" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonyDataProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/harmony-data-regression"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HarmonyDataRegression" start time: Nov 29 18:55 UTC
+Output:
+----------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py", line 21, in <module>
+    else:assert before==after,(genre,index,profile,route,'MIDI changed')
+                ^^^^^^^^^^^^^
+AssertionError: (0, 47, 0, 0, 'MIDI changed')
+<end of output>
+Test time = 969.92 sec
+----------------------------------------------------------
+Test Failed.
+"HarmonyDataRegression" end time: Nov 29 19:11 UTC
+"HarmonyDataRegression" time elapsed: 00:16:09
+----------------------------------------------------------
+
+End testing: Nov 29 19:11 UTC
