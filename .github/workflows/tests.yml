@@ -13,6 +13,10 @@ on:
         description: "Only isolate the two archived comparison failures; never a release approval"
         type: boolean
         default: false
+      resume_comparisons:
+        description: "Re-run both complete corrected historical comparisons against archived sanitizer build"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -20,7 +24,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   sanitizer-build:
-    if: ${{ ! inputs.diagnose_only }}
+    if: ${{ ! inputs.diagnose_only && ! inputs.resume_comparisons }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -99,7 +103,7 @@ jobs:
           retention-days: 30
 
   processor:
-    if: ${{ ! inputs.diagnose_only }}
+    if: ${{ ! inputs.diagnose_only && ! inputs.resume_comparisons }}
     name: Processor ${{ matrix.mode }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -185,3 +189,46 @@ jobs:
         run: |
           echo "Diagnosis only: this run cannot qualify production publication."
           exit 1
+
+  comparison-resume:
+    if: inputs.resume_comparisons
+    name: Complete historical comparison recheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+      actions: read
+    env:
+      ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+      UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify unchanged product and test inputs
+        run: git diff --exit-code a854833 HEAD -- Source data tools Tests
+      - uses: actions/download-artifact@v4
+        with:
+          name: Sanitizer-runtime-a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a
+          run-id: 46296885901
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore and rebuild only the two optimization-aligned instrumented probes
+        run: |
+          mkdir build
+          tar -xzf sanitizer-runtime.tar.gz -C build
+          cmake -S . -B build -DENGINE_ONLY=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer" -DCMAKE_CXX_FLAGS_RELWITHDEBINFO="-O1 -g1 -DNDEBUG"
+          cmake --build build --target HarmonyDataProbe ChordDispositionProbe --parallel 2 --verbose > comparison-build.txt 2>&1
+      - name: Run both complete comparisons without omitting any case
+        run: ctest --test-dir build -R '^(ChordDispositionComparison|HarmonyDataRegression)$' --parallel 2 --timeout 5400 --output-on-failure --output-junit comparison-results.xml
+      - name: Preserve complete comparison evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Complete-historical-comparisons-${{ github.sha }}
+          path: |
+            comparison-build.txt
+            build/comparison-results.xml
+            build/Testing/Temporary/LastTest.log
+            build/chord-disposition/summary.json
+            build/harmony-data-regression/summary.json
+          retention-days: 30

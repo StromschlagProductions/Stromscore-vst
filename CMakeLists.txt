@@ -539,6 +539,14 @@ if(BUILD_TESTING)
     foreach(probe HarmonyDataProbe ChordDispositionProbe RhythmProbe BassPhraseProbe ModalProbe HookDevelopmentProbe PopMemoryProbe TransitionProbe VariationProbe RecurrenceProbe PhraseProbe DensityProbe AccompanimentProbe)
         target_include_directories(${probe} BEFORE PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/harmony-import-headers/historical)
     endforeach()
+    # These two byte-exact historical controls compile their pinned references
+    # with -O2. Match that optimization for the current probes as well; retain
+    # global ASan/UBSan flags. GCC 15 otherwise changes rare legacy accent
+    # decisions at O1 in both the historical and current generator.
+    if(NOT MSVC)
+        target_compile_options(HarmonyDataProbe PRIVATE -O2)
+        target_compile_options(ChordDispositionProbe PRIVATE -O2)
+    endif()
     if(GIT_FOUND AND NOT MSVC)
         add_test(NAME HarmonyImportAnalysis COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_harmony_import.py
             --probe $<TARGET_FILE:HarmonyImportProbe> --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/harmony-import-analysis)

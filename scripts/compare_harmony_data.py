@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory() as tmp:
       if route:
        spq=48000*60/(90 if index%3==0 else 120 if index%3==1 else 173);segment=int(64*spq)
        assert_chase_delta(before,after,(segment,segment*2,segment*3),samples_per_quarter=spq)
-      else:assert before==after,(genre,index,profile,route,'MIDI changed')
+      else:assert before==after,(genre,index,profile,route,passing,'MIDI changed')
       for block in (127,8192):
        raw=subprocess.check_output([a.probe]+list(map(str,[genre,index,profile,block,route,passing])));assert raw==after,(genre,index,profile,route,block,'block difference')
       results.append({'genre':genre,'index':index,'profile':profile,'seek_loop_restart':bool(route),'passing':bool(passing),'byte_identical':before==after,'before_sha256':hashlib.sha256(before).hexdigest(),'sha256':hashlib.sha256(after).hexdigest(),'bytes':len(after)})

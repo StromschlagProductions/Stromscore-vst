@@ -1,0 +1,83 @@
+[
+  {
+    "case": "harmony-passing",
+    "variant": "existing-current-O1-asan",
+    "reference_revision": "1a58273",
+    "sha256": "950ae115c8e37d05dd20b47738c1dec9cf08d38d1a5c808db12b6d6f1a7521bc",
+    "equal_reference": false,
+    "same_non_temporal_event_multiset": false,
+    "removed_count": 0,
+    "added_count": 2,
+    "removed": [],
+    "added": [
+      "3046473,7,52,104,0,6",
+      "3055629,7,52,0,0,6"
+    ]
+  },
+  {
+    "case": "harmony-passing",
+    "variant": "reference-O2",
+    "reference_revision": "1a58273",
+    "sha256": "86d84fabd472c71ee6ac5c245f3dca5cb9decc589a3715b23056288cb1b6b7ce",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony-passing",
+    "variant": "reference-O1-asan",
+    "reference_revision": "1a58273",
+    "sha256": "950ae115c8e37d05dd20b47738c1dec9cf08d38d1a5c808db12b6d6f1a7521bc",
+    "equal_reference": false,
+    "same_non_temporal_event_multiset": false,
+    "removed_count": 0,
+    "added_count": 2,
+    "removed": [],
+    "added": [
+      "3046473,7,52,104,0,6",
+      "3055629,7,52,0,0,6"
+    ]
+  },
+  {
+    "case": "harmony-passing",
+    "variant": "current-O1",
+    "reference_revision": "1a58273",
+    "sha256": "950ae115c8e37d05dd20b47738c1dec9cf08d38d1a5c808db12b6d6f1a7521bc",
+    "equal_reference": false,
+    "same_non_temporal_event_multiset": false,
+    "removed_count": 0,
+    "added_count": 2,
+    "removed": [],
+    "added": [
+      "3046473,7,52,104,0,6",
+      "3055629,7,52,0,0,6"
+    ]
+  },
+  {
+    "case": "harmony-passing",
+    "variant": "current-O2",
+    "reference_revision": "1a58273",
+    "sha256": "86d84fabd472c71ee6ac5c245f3dca5cb9decc589a3715b23056288cb1b6b7ce",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  },
+  {
+    "case": "harmony-passing",
+    "variant": "current-O2-asan",
+    "reference_revision": "1a58273",
+    "sha256": "86d84fabd472c71ee6ac5c245f3dca5cb9decc589a3715b23056288cb1b6b7ce",
+    "equal_reference": true,
+    "same_non_temporal_event_multiset": true,
+    "removed_count": 0,
+    "added_count": 0,
+    "removed": [],
+    "added": []
+  }
+]
