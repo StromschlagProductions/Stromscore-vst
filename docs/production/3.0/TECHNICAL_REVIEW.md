@@ -1,6 +1,6 @@
-# STROMSCORE 3.0 RC – technischer Abschlussbericht
+# STROMSCORE 3.0 – technischer Abschlussbericht
 
-Musikalische Referenz: **5ed30a1**, bisherige Dokumentation **ce7ffeb**. Die positive Studio-One-Abnahme aller sieben Stile ist in [ACCEPTED_REFERENCE.md](ACCEPTED_REFERENCE.md) festgehalten. Die kreative Entwicklung ist eingefroren. Dieser Bericht begleitet einen Release Candidate, keine endgültige Produktionsfreigabe.
+Musikalische Referenz: **5ed30a1**, bisherige Dokumentation **ce7ffeb**. Die positive Studio-One-Abnahme aller sieben Stile ist in [ACCEPTED_REFERENCE.md](ACCEPTED_REFERENCE.md) festgehalten. Die kreative Entwicklung ist eingefroren. Der Produktquellstand ist eingefroren. Der abschließende Prüfnachweis wird unten mit explizitem Status ausgewiesen; ein noch laufender Vergleich ist keine Produktionsfreigabe.
 
 ## Nachgewiesene Fehler und begrenzte Korrekturen
 
@@ -25,8 +25,8 @@ Umfangs-, CC- und Wendungsinfo-Fenster gehören jetzt ausdrücklich zum Editor. 
 ## Produktcode und Identität
 
 - `Source/PluginProcessor.{h,cpp}`: ausschließlich zusätzliche Notenansprüche, getrennte Keyboard-/Einzeltonpuffer und sichere gemeinsame Freigabe.
-- `Source/PluginEditor.{h,cpp}`: Fensterbesitz und sichtbare Überschrift **STIL**.
-- `VERSION`: 3.0; der Windows-Build ergänzt RC1 und Quellcommit.
+- `Source/PluginEditor.{h,cpp}`: Fensterbesitz, sichtbare Überschrift **STIL** und Korrektur der Stil-/POP-ROCK-Melodiedokumentation.
+- `VERSION`: 3.0; der geprüfte Windows-Build meldet 3.0 ohne DEV-/RC-Versionszusatz.
 - Parameter-ID `komponist`, Parameterreihenfolge, Profilwerte und Selektorreihenfolge bleiben erhalten. Hersteller-/Plugin-Code, Produktname und VST3-Identität bleiben erhalten.
 - Keine Änderungen an musikalischen Quelldaten, Kompositionsregeln, Schwellen, Motivgedächtnis, Bass-, Tupfer-, Stich-, Arpeggio- oder Drum-Strategien.
 
@@ -61,6 +61,34 @@ Die neuen Prozessorprüfungen verwenden reguläre Einstellungen und automatische
 
 Beschleunigt verarbeitete Samples sind keine ebenso lange reale DAW-Laufzeit. Aus bestandenen endlichen Tests folgt keine universelle Aussage über sämtliche Host-/Hardware-/Drittplugin-Kombinationen.
 
-## Noch einzutragende endgültige Mess- und Prüfergebnisse
+## Konsolidierter Prüfnachweis
 
-Die lokalen Gesamtergebnisse, exakten Referenzvergleiche, isolierten Performance-Messungen und der heruntergeladene Windows-RC werden vor Abschluss dieses Berichts ergänzt. Diese Arbeitsfassung meldet noch keine bestandene endgültige Produktionsprüfung.
+Unveränderter Produktquellstand: **a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a**. Spätere Änderungen betreffen ausschließlich Prüfhilfen, CI und Dokumentation. Die übernommenen Rettungskorrekturen werden nicht durch den früheren Release-Vorbereitungsstand ersetzt.
+
+| Nachweis | Ergebnis |
+|---|---|
+| Reguläre lokale Kernprüfungen | 72/72 bestanden; vollständiges Protokoll unter `validation/LINUX_CORE.txt` |
+| Geordnete Generator-MIDI-Regression gegen 5ed30a1 | 1.831/1.831 bytegleich; alle sieben Profilidentitäten, beide Genres, transponierte und metrische Kontexte |
+| Tatsächlicher Prozessor gegen 5ed30a1 | 240/240 Ereignisstrom-Prüfsummen gleich |
+| Windows-x64, Lauf 46296888577 | 74/74 Tests bestanden; pluginval Strictness 8 SUCCESS; sieben Paketprüfungen und konkrete ZIP-/Versions-/Identitätsprüfung erfolgreich |
+| Aktuelle Linux-Prozessorprüfungen, Lauf 46296885901 | Release 22/22 und ASan/UBSan 22/22 bestanden |
+| Instrumentierte Kernprüfungen, Lauf 46296885901 | 70/72 bestanden; zwei historische Vergleichstests mit unterschiedlicher O1/O2-Optimierung fehlgeschlagen; vollständiger korrigierter Nachlauf 46300999613 noch ausstehend |
+| ThreadSanitizer-Belastungsnachweis | Drei bestandene Zyklen ohne Warnung im gesicherten Log; endlicher Test, keine universelle Race-Freiheitsgarantie |
+| Isolierte Performance-Matrix | 1.328 reguläre Läufe, 1.424 Instanzdatensätze; zusätzliche 15 unverfälschte und 15 getrennt instrumentierte Nachläufe; vollständig unter PERFORMANCE.md |
+
+Die früheren Windows-68/68- und Linux-88/88-Nachweise bleiben historische Vorprüfungen. Der früher nach 61/72 abgebrochene Sanitizer-Lauf war keine vollständige Freigabe. Die aktuelle Aufteilung umfasst jede der 72 Kernprüfungen genau einmal in vier disjunkten Gruppen; keine Prüfung wurde entfernt.
+
+Der instrumentierte Profilwechseltest scheiterte zunächst an seinem alten globalen 60-Sekunden-Wächter unter paralleler Last, nicht an einem Sanitizer-Befund. Dasselbe alte Programm durchlief isoliert alle acht Fälle / 56 Zustände in 23,916 Sekunden. Der Wächter erkennt nun zwei Minuten ohne Prüffortschritt; die funktionalen Assertions bleiben unverändert. Die aktuellen Release- und ASan-Prozessorläufe bestehen diesen Test.
+
+Die zwei historischen MIDI-Vergleiche kompilierten ihre alten Referenzen fest mit O2, die aktuellen CI-Prüfprogramme dagegen mit O1. GCC-15.2-Kontrollbuilds zeigen für beide betroffenen Eingaben identische alte/neue Daten bei gleicher Optimierung, mit und ohne ASan/UBSan. Nur diese zwei Prüfprogramme erhalten jetzt O2 passend zur Referenz, bei weiterhin aktiven Sanitizern und unveränderten vollständigen MIDI-Assertions. Die Unterschiede zwischen Optimierungsstufen bestehen bereits im historischen Code; sie sind keine neue Änderung der musikalischen Engine. Die vollständigen Nachläufe müssen dennoch bestehen, bevor der Kernnachweis abgeschlossen wird.
+
+Die Prozessor-Sanitizer prüfen Speichergrenzen, Lebensdauer und undefiniertes Verhalten. Für den tatsächlichen JUCE-GUI-Prozess ist Leak-Erkennung wegen globaler Font-/Display-Caches deaktiviert; die Kernjobs haben Leak-Erkennung aktiviert. Das ist keine unbeschränkte Leak-Freiheitszusage für sämtliche externen GUI-Bibliotheken. Die C-/C++-Heap-Wächter prüfen zusätzlich tatsächliche Audiocallbacks.
+
+## Performance und verbleibende Grenzen
+
+Die isolierte Untersuchung und sämtliche Rohwerte stehen in [PERFORMANCE.md](PERFORMANCE.md). Sie deckt sieben SCORE-Stile und POP/ROCK, schnelle XYZ-Fahrten, CC, Drums, Transport, mehrere Instanzen und GUI-Betrieb ab. Seltene hohe CPU-Spitzen bleiben kausal nicht abschließend erklärt; ihre drei auffälligsten Kontexte wiederholten die ursprünglichen etwa 70 ms in je fünf unverfälschten Nachläufen nicht. Es wurde keine spekulative Runtime-Optimierung und keine musikalische Vereinfachung vorgenommen.
+
+Für die praktische Abnahme zunächst 1024 Samples verwenden; 512 Samples gegebenenfalls im echten Projekt erproben. 64/128 Samples sind nicht pauschal freigegeben. Externe Instrumente sind nicht Bestandteil des CPU-Benchmarks. Positive Einzelprofil-/Funktionsprüfungen schließen die dokumentierten historischen Hostfälle und kleine Pufferüberschreitungen nicht aus.
+
+Der heruntergeladene Windows-Installationssatz wurde erneut auf ZIP-CRC, sichere Pfade, Windows AMD64, Version 3.0 und beide unveränderten VST3-Class-IDs geprüft. SHA-256: `a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f`. Protokoll: `validation/WINDOWS_ARTIFACT_VERIFICATION.json`. Der Installationssatz enthält keine neuen musikalischen Strategien gegenüber der abgenommenen Referenz.
+

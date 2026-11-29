@@ -29,7 +29,7 @@ Historische Forschungspläne und P1/P2/P3-Erweiterungslisten bleiben als Entwick
 
 Windows-Vorprüfung 46287998116: 67/68 Tests bestanden, darunter die neue Produktionsmatrix mit 64 Kanal-/Zustandsfällen. Ein vorhandener GUI-Test erwartete noch die alte Beschriftung KOMPONIST; seine Erwartung ist auf STIL korrigiert. Die eigentliche Geometrie-, Profil-ID- und Skalierungsprüfung bleibt bestehen. Die finale Abnahme führt die gesamte Suite erneut aus.
 
-## Finaler Windows-Nachweis
+## Historischer Windows-Nachweis vor Übernahme der Rettungskorrekturen
 
 Geprüfter Quellstand: `24a9eb48c4420be9fb0c35babf3dab9865860a37`.
 
@@ -42,3 +42,11 @@ SHA-256 von `Stromscore-v3.0-Windows-VST3.zip`:
 ```text
 51daeb12e363aabfc765cac86c917bcb50bd691e327ce0eedabd1b842391dc17
 ```
+
+## Fortgesetzter technischer Abschluss
+
+Die folgenden Nachweise ersetzen für den konsolidierten Produktquellstand a854833 die frühere Windows-Datei. Die zwei geretteten Produktkorrekturen betreffen gemeinsame MIDI-Notenansprüche und die Lebensdauer geöffneter Einstellungsfenster. Vollständige Methodik, Ergebnisse, historische Fehler und verbleibende Grenzen: [TECHNICAL_REVIEW](production/3.0/TECHNICAL_REVIEW.md) und [PERFORMANCE](production/3.0/PERFORMANCE.md).
+
+Windows 46296888577: 74/74 Tests, pluginval Strictness 8 und Paketprüfungen bestanden. Linux 46296885901: tatsächlicher Prozessor Release 22/22 und ASan/UBSan 22/22 bestanden; Kern 70/72. Die zwei verbleibenden historischen Vergleiche werden nach nachgewiesener O1/O2-Prüfkonfigurationskorrektur vollständig in Lauf 46300999613 wiederholt. Bis zu dessen Abschluss bleibt die vollständige Kernfreigabe offen.
+
+Aktuelles Windows-Paket SHA-256: `a5e14d96d95784cd328b5d483843c1fc613cdd92106f2e804d5499fcc236c64f`.
