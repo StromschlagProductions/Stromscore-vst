@@ -1,0 +1,3 @@
+Temporary diagnostic only, not product code or performance measurement.
+Native main-thread samples in an additional diagnostic run showed JUCE software painting / XPutImage / Timer callbacks, not a blocked musical planner.
+The uninstrumented original production stress completed all 3 cycles, 1,460,082,048 accelerated samples, 296,306 note-ons, balanced, 243.73 s real under simultaneous build/test load.

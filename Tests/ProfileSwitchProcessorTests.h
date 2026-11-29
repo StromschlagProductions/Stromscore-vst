@@ -8,10 +8,11 @@ static int testProfileSwitchProcessor()
         std::unique_ptr<juce::AudioProcessorEditor> editor;ChordDisplay* display=nullptr;
         Counts ledger;int64_t sample=0;std::set<std::pair<int,int>> harmonies;
     };
-    std::atomic<bool> finished{false};int completed=0;
+    std::atomic<bool> finished{false},timedOut{false};std::atomic<int> progress{0};int completed=0;
     std::function<void(int,int,std::shared_ptr<State>)> run;
     run=[&](int index,int stage,std::shared_ptr<State> state)
     {
+        ++progress;
         const int genre=index/4,from=(index/2)%2;const bool stopped=(index%2)!=0;
         if(!state)
         {
@@ -68,7 +69,19 @@ static int testProfileSwitchProcessor()
             }
         });
     };
-    std::thread watchdog([&]{for(int i=0;i<600&&!finished;++i)std::this_thread::sleep_for(std::chrono::milliseconds(100));if(!finished)juce::MessageManager::getInstance()->stopDispatchLoop();});
-    juce::MessageManager::callAsync([&]{run(0,0,{});});juce::MessageManager::getInstance()->runDispatchLoop();finished=true;watchdog.join();CHECK(completed==8);
+    // A fixed 60-second total limit mistook slow sanitizer/GUI progress for a hang.
+    // Keep the hang guard, but measure inactivity between the 56 asserted stages.
+    std::thread watchdog([&]{
+        auto last=std::chrono::steady_clock::now();int seen=progress.load();
+        while(!finished){
+            std::this_thread::sleep_for(std::chrono::milliseconds(100));
+            const auto now=std::chrono::steady_clock::now();const int current=progress.load();
+            if(current!=seen){seen=current;last=now;}
+            if(!finished&&now-last>std::chrono::minutes(2)){
+                timedOut=true;juce::MessageManager::getInstance()->stopDispatchLoop();break;
+            }
+        }
+    });
+    juce::MessageManager::callAsync([&]{run(0,0,{});});juce::MessageManager::getInstance()->runDispatchLoop();finished=true;watchdog.join();if(timedOut)std::cerr<<"Profile switch stalled after stage "<<progress.load()<<", completed cases "<<completed<<"\n";CHECK(!timedOut);CHECK(completed==8);
     std::cout<<"Real processor/editor: 8 live/stopped profile scenarios, 56 GUI states, harmony progression, preview and transport passed\n";return 0;
 }

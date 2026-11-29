@@ -130,9 +130,12 @@ private:
     std::atomic<float> stopX { 0.5f }, stopY { 0.1f };
     static juce::AudioProcessorValueTreeState::ParameterLayout createLayout();
     void processSlice (juce::AudioBuffer<float>&, juce::MidiBuffer&, const stromscore::Transport&);
-    juce::MidiBuffer inputBuffer, sliceBuffer, thruBuffer;
+    juce::MidiBuffer inputBuffer, sliceBuffer, thruBuffer, auditionBuffer, additionalMerged;
+    stromscore::drums::MidiMerge keyboardClaims, auditionClaims;
+    bool additionalMixActive=false;
+    void finishAdditionalSlice(juce::MidiBuffer&);
     void handleControllers (const juce::MidiBuffer& incoming);
-    void flushAdditionalVoices (juce::MidiBuffer&);
+    void flushAdditionalVoices (juce::MidiBuffer& keyboard, juce::MidiBuffer& audition);
     void flushSounding (juce::MidiBuffer&, bool forceAllNotesOff);
     void emit (const stromscore::EventList&, juce::MidiBuffer&, juce::AudioBuffer<float>&, bool preview, bool toMidi = true);
     void publish (const stromscore::Generator&, bool playing);

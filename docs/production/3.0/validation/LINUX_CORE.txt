@@ -1,0 +1,149 @@
+Test project /workspace/work/stromscore-core-build
+      Start 34: MusicalExecutionRegression
+      Start 63: HarmonyDataRegression
+ 1/72 Test #63: HarmonyDataRegression ............   Passed  2295.36 sec
+      Start 62: ChordDispositionComparison
+ 2/72 Test #34: MusicalExecutionRegression .......   Passed  2930.19 sec
+      Start 61: RhythmComparison
+ 3/72 Test #62: ChordDispositionComparison .......   Passed  1093.79 sec
+      Start 30: PopRoleCatalog
+ 4/72 Test #61: RhythmComparison .................   Passed  513.40 sec
+      Start 28: ScoreRealizationRegression
+ 5/72 Test #30: PopRoleCatalog ...................   Passed  381.90 sec
+      Start 26: MotifWindowRegression
+ 6/72 Test #28: ScoreRealizationRegression .......   Passed  337.85 sec
+      Start 72: HarmonyImportAnalysis
+ 7/72 Test #26: MotifWindowRegression ............   Passed  189.84 sec
+      Start 27: ScoreRealizationActivity
+ 8/72 Test #72: HarmonyImportAnalysis ............   Passed  249.85 sec
+      Start 48: ProfileSwitch
+ 9/72 Test #48: ProfileSwitch ....................   Passed   98.33 sec
+      Start  2: ChordDefinitionRegression
+10/72 Test #27: ScoreRealizationActivity .........   Passed  176.06 sec
+      Start 31: PopRoleActivity
+11/72 Test  #2: ChordDefinitionRegression ........   Passed  154.68 sec
+      Start 60: BassPhraseComparison
+12/72 Test #31: PopRoleActivity ..................   Passed  151.60 sec
+      Start 15: HarmonicLayers
+13/72 Test #15: HarmonicLayers ...................   Passed   56.38 sec
+      Start 65: TransitionComparison
+14/72 Test #60: BassPhraseComparison .............   Passed  112.03 sec
+      Start  1: HarmonyColoration
+15/72 Test #65: TransitionComparison .............   Passed  108.90 sec
+      Start 24: Williams
+16/72 Test  #1: HarmonyColoration ................   Passed   96.59 sec
+      Start 68: RecurrenceComparison
+17/72 Test #24: Williams .........................   Passed   53.43 sec
+      Start 49: BarryVocabulary
+18/72 Test #49: BarryVocabulary ..................   Passed   41.76 sec
+      Start 59: ModalComparison
+19/72 Test #68: RecurrenceComparison .............   Passed  103.75 sec
+      Start 58: HookDevelopmentComparison
+20/72 Test #59: ModalComparison ..................   Passed  117.20 sec
+      Start 32: RoleCoordination
+21/72 Test #32: RoleCoordination .................   Passed   29.50 sec
+      Start 57: PopMemoryRegression
+22/72 Test #58: HookDevelopmentComparison ........   Passed  107.85 sec
+      Start 67: MotifDevelopmentComparison
+23/72 Test #57: PopMemoryRegression ..............   Passed   55.33 sec
+      Start 70: DensityComparison
+24/72 Test #67: MotifDevelopmentComparison .......   Passed   63.65 sec
+      Start 12: Stich
+25/72 Test #12: Stich ............................   Passed   15.64 sec
+      Start  7: Goldsmith
+26/72 Test  #7: Goldsmith ........................   Passed   13.10 sec
+      Start 38: HarmonyDataValidation
+27/72 Test #70: DensityComparison ................   Passed   73.01 sec
+      Start 71: AccompanimentComparison
+28/72 Test #38: HarmonyDataValidation ............   Passed   38.59 sec
+      Start 69: PhraseComparison
+29/72 Test #71: AccompanimentComparison ..........   Passed   48.05 sec
+      Start 29: PopRoles
+30/72 Test #69: PhraseComparison .................   Passed   37.81 sec
+      Start 46: Barry
+31/72 Test #46: Barry ............................   Passed   13.50 sec
+      Start 18: Execution
+32/72 Test #29: PopRoles .........................   Passed   18.73 sec
+      Start 22: WilliamsMotifs
+33/72 Test #22: WilliamsMotifs ...................   Passed    5.47 sec
+      Start  6: MorriconeTransitions
+34/72 Test  #6: MorriconeTransitions .............   Passed    4.71 sec
+      Start  9: DarkSynth
+35/72 Test  #9: DarkSynth ........................   Passed    4.40 sec
+      Start 17: IndependentPedals
+36/72 Test #17: IndependentPedals ................   Passed    3.23 sec
+      Start  8: GoldsmithData
+37/72 Test #18: Execution ........................   Passed   23.28 sec
+      Start 14: IndependentSequences
+38/72 Test  #8: GoldsmithData ....................   Passed    2.86 sec
+      Start 55: Engine
+39/72 Test #14: IndependentSequences .............   Passed    5.88 sec
+      Start 21: Octatonic
+40/72 Test #21: Octatonic ........................   Passed    4.05 sec
+      Start 23: WilliamsMotifData
+41/72 Test #23: WilliamsMotifData ................   Passed    4.11 sec
+      Start 10: DarkSynthData
+42/72 Test #10: DarkSynthData ....................   Passed    2.43 sec
+      Start 44: PopMemory
+43/72 Test #44: PopMemory ........................   Passed    5.72 sec
+      Start 47: BarryAccompaniment
+44/72 Test #47: BarryAccompaniment ...............   Passed    1.14 sec
+      Start 56: VoiceLeading
+45/72 Test #55: Engine ...........................   Passed   22.47 sec
+      Start 16: HerrmannData
+46/72 Test #16: HerrmannData .....................   Passed    0.89 sec
+      Start  5: PlanningTime
+47/72 Test  #5: PlanningTime .....................   Passed    1.20 sec
+      Start 33: RoleRegressionValidation
+48/72 Test #33: RoleRegressionValidation .........   Passed    0.55 sec
+      Start 13: Drums
+49/72 Test #13: Drums ............................   Passed    0.35 sec
+      Start 36: HarmonyImport
+50/72 Test #36: HarmonyImport ....................   Passed    1.14 sec
+      Start 11: RealtimeNeutrality
+51/72 Test #11: RealtimeNeutrality ...............   Passed    0.27 sec
+      Start  4: MotifTime
+52/72 Test  #4: MotifTime ........................   Passed    0.38 sec
+      Start 64: WendungTransitions
+53/72 Test #64: WendungTransitions ...............   Passed    0.63 sec
+      Start 50: BarryVocabularyData
+54/72 Test #50: BarryVocabularyData ..............   Passed    0.29 sec
+      Start 53: WendungInventory
+55/72 Test #53: WendungInventory .................   Passed    0.24 sec
+      Start 51: HarmonicProfiles
+56/72 Test #51: HarmonicProfiles .................   Passed    0.77 sec
+      Start 25: MotifReprise
+57/72 Test #25: MotifReprise .....................   Passed    0.09 sec
+      Start 43: HookDevelopment
+58/72 Test #43: HookDevelopment ..................   Passed    0.13 sec
+      Start 45: CompositionCore
+59/72 Test #45: CompositionCore ..................   Passed    0.28 sec
+      Start 41: BassPhrases
+60/72 Test #41: BassPhrases ......................   Passed    0.09 sec
+      Start 39: ChordDisposition
+61/72 Test #39: ChordDisposition .................   Passed    1.21 sec
+      Start  3: MusicalTime
+62/72 Test  #3: MusicalTime ......................   Passed    0.09 sec
+      Start 42: ModalPassing
+63/72 Test #42: ModalPassing .....................   Passed    0.12 sec
+      Start 66: MotifDevelopment
+64/72 Test #66: MotifDevelopment .................   Passed    0.09 sec
+      Start 20: MotifConsistency
+65/72 Test #20: MotifConsistency .................   Passed    0.08 sec
+      Start 40: RhythmPlan
+66/72 Test #40: RhythmPlan .......................   Passed    0.04 sec
+      Start 19: ScoreRealization
+67/72 Test #19: ScoreRealization .................   Passed    0.05 sec
+      Start 35: ChordDefinitions
+68/72 Test #35: ChordDefinitions .................   Passed    0.21 sec
+      Start 37: HarmonyCatalog
+69/72 Test #37: HarmonyCatalog ...................   Passed    0.03 sec
+      Start 52: WendungIds
+70/72 Test #52: WendungIds .......................   Passed    0.01 sec
+      Start 54: Policy
+71/72 Test #54: Policy ...........................   Passed    0.17 sec
+72/72 Test #56: VoiceLeading .....................   Passed   11.28 sec
+
+100% tests passed out of 72
+
+Total Test time (real) = 4944.80 sec

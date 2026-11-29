@@ -1,0 +1,81 @@
+Range panel after editor destruction: still alive
+=================================================================
+==234031==ERROR: AddressSanitizer: heap-use-after-free on address 0x7f7f56a3ddb0 at pc 0x55b1b445f3bd bp 0x7fffc2ded540 sp 0x7fffc2ded538
+WRITE of size 4 at 0x7f7f56a3ddb0 thread T0
+    #0 0x55b1b445f3bc in std::__atomic_base<int>::store(int, std::memory_order) /usr/include/c++/14/bits/atomic_base.h:477
+    #1 0x55b1b445f3bc in RangePanel::updateThru() /workspace/work/stromscore-3-rc/unsafe-reference/Source/PluginEditor.cpp:466
+    #2 0x55b1b446bc8e in RangePanel::timerCallback() /workspace/work/stromscore-3-rc/unsafe-reference/Source/PluginEditor.cpp:491
+    #3 0x55b1b5fa5097 in juce::Timer::TimerThread::callTimers() /workspace/work/JUCE/modules/juce_events/timers/juce_Timer.cpp:170
+    #4 0x55b1b5fabdae in juce::Timer::TimerThread::CallTimersMessage::messageCallback() /workspace/work/JUCE/modules/juce_events/timers/juce_Timer.cpp:271
+    #5 0x55b1b60003ef in juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}::operator()(int) const /workspace/work/JUCE/modules/juce_events/native/juce_Messaging_linux.cpp:54
+    #6 0x55b1b60003ef in void std::__invoke_impl<void, juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}&, int>(std::__invoke_other, juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}&, int&&) /usr/include/c++/14/bits/invoke.h:61
+    #7 0x55b1b60003ef in std::enable_if<is_invocable_r_v<void, juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}&, int>, void>::type std::__invoke_r<void, juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}&, int>(juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}&, int&&) /usr/include/c++/14/bits/invoke.h:111
+    #8 0x55b1b60003ef in std::_Function_handler<void (int), juce::InternalMessageQueue::InternalMessageQueue()::{lambda(int)#1}>::_M_invoke(std::_Any_data const&, int&&) /usr/include/c++/14/bits/std_function.h:290
+    #9 0x55b1b5ff31cd in std::function<void (int)>::operator()(int) const /usr/include/c++/14/bits/std_function.h:591
+    #10 0x55b1b5ff31cd in operator() /workspace/work/JUCE/modules/juce_events/native/juce_Messaging_linux.cpp:368
+    #11 0x55b1b5ff31cd in __invoke_impl<void, juce::LinuxEventLoop::registerFdCallback(int, std::function<void(int)>, short int)::<lambda()>&> /usr/include/c++/14/bits/invoke.h:61
+    #12 0x55b1b5ff31cd in __invoke_r<void, juce::LinuxEventLoop::registerFdCallback(int, std::function<void(int)>, short int)::<lambda()>&> /usr/include/c++/14/bits/invoke.h:111
+    #13 0x55b1b5ff31cd in _M_invoke /usr/include/c++/14/bits/std_function.h:290
+    #14 0x55b1b5fd76cc in std::function<void ()>::operator()() const /usr/include/c++/14/bits/std_function.h:591
+    #15 0x55b1b5fd76cc in juce::InternalRunLoop::dispatchPendingEvents() /workspace/work/JUCE/modules/juce_events/native/juce_Messaging_linux.cpp:190
+    #16 0x55b1b5fd76cc in juce::detail::dispatchNextMessageOnSystemQueue(bool) /workspace/work/JUCE/modules/juce_events/native/juce_Messaging_linux.cpp:350
+    #17 0x55b1b5fd76cc in juce::MessageManager::runDispatchLoop() /workspace/work/JUCE/modules/juce_events/messages/juce_MessageManager.cpp:124
+    #18 0x55b1b3f71f48 in testProductionCallout /workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProductionProcessorTests.h:70
+    #19 0x55b1b3dfd24b in main /workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProcessorTests.cpp:203
+    #20 0x7f7f597a4ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #21 0x7f7f597a4d64 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x29d64) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+    #22 0x55b1b3e5c0b0 in _start (/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/Release/ProcessorTests+0x36910b0) (BuildId: ea98f5552afaca510e22fe54858ffa31938c4ddf)
+
+0x7f7f56a3ddb0 is located 1456 bytes inside of 135784-byte region [0x7f7f56a3d800,0x7f7f56a5ea68)
+freed by thread T0 here:
+    #0 0x7f7f5a6398f8 in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+    #1 0x55b1b3f71e35 in operator delete(void*, unsigned long) /workspace/work/stromscore-3-rc/unsafe-reference/Tests/TestSupport.h:13
+    #2 0x55b1b3f71e35 in StromscoreProcessor::~StromscoreProcessor() /workspace/work/stromscore-3-rc/unsafe-reference/Source/PluginProcessor.cpp:751
+    #3 0x55b1b3f71e35 in std::default_delete<StromscoreProcessor>::operator()(StromscoreProcessor*) const /usr/include/c++/14/bits/unique_ptr.h:93
+    #4 0x55b1b3f71e35 in std::__uniq_ptr_impl<StromscoreProcessor, std::default_delete<StromscoreProcessor> >::reset(StromscoreProcessor*) /usr/include/c++/14/bits/unique_ptr.h:205
+    #5 0x55b1b3f71e35 in std::unique_ptr<StromscoreProcessor, std::default_delete<StromscoreProcessor> >::reset(StromscoreProcessor*) /usr/include/c++/14/bits/unique_ptr.h:504
+    #6 0x55b1b3f71e35 in testProductionCallout /workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProductionProcessorTests.h:70
+    #7 0x55b1b3dfd24b in main /workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProcessorTests.cpp:203
+    #8 0x7f7f597a4ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+
+previously allocated by thread T0 here:
+    #0 0x7f7f5a63ac57 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x55b1b3e956a1 in operator new(unsigned long) /workspace/work/stromscore-3-rc/unsafe-reference/Tests/TestSupport.h:9
+    #2 0x55b1b3feb203 in std::__detail::_MakeUniq<StromscoreProcessor>::__single_object std::make_unique<StromscoreProcessor>() /usr/include/c++/14/bits/unique_ptr.h:1077
+    #3 0x55b1b3f7144e in testProductionCallout /workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProductionProcessorTests.h:66
+    #4 0x55b1b3dfd24b in main /workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProcessorTests.cpp:203
+    #5 0x7f7f597a4ca7  (/lib/x86_64-linux-gnu/libc.so.6+0x29ca7) (BuildId: 5e5b51f4c39af9ac589408c1dc432ba390a273cc)
+
+SUMMARY: AddressSanitizer: heap-use-after-free /usr/include/c++/14/bits/atomic_base.h:477 in std::__atomic_base<int>::store(int, std::memory_order)
+Shadow bytes around the buggy address:
+  0x7f7f56a3db00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3db80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3dc00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3dc80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3dd00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+=>0x7f7f56a3dd80: fd fd fd fd fd fd[fd]fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3de00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3de80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3df00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3df80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7f7f56a3e000: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==234031==ABORTING

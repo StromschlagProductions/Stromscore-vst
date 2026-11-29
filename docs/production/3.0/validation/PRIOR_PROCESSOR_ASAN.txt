@@ -1,0 +1,53 @@
+Test project /workspace/work/stromscore-3-rc/unsafe-asan
+      Start 73: Processor
+ 1/21 Test #73: Processor ........................   Passed  273.09 sec
+      Start 74: ProcessorOwnership
+ 2/21 Test #74: ProcessorOwnership ...............   Passed    1.74 sec
+      Start 75: ProcessorChannels
+ 3/21 Test #75: ProcessorChannels ................   Passed   11.40 sec
+      Start 76: ProcessorNativeRouting
+ 4/21 Test #76: ProcessorNativeRouting ...........   Passed  128.65 sec
+      Start 77: ProcessorState
+ 5/21 Test #77: ProcessorState ...................   Passed   74.90 sec
+      Start 78: ProcessorProfileSwitch
+ 6/21 Test #78: ProcessorProfileSwitch ...........***Failed   66.50 sec
+/workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProfileSwitchProcessorTests.h:72: completed==8
+
+      Start 79: ProcessorPedals
+ 7/21 Test #79: ProcessorPedals ..................   Passed  161.48 sec
+      Start 80: ProcessorMorricone
+ 8/21 Test #80: ProcessorMorricone ...............   Passed   52.54 sec
+      Start 81: ProcessorCarpenter
+ 9/21 Test #81: ProcessorCarpenter ...............   Passed   93.71 sec
+      Start 82: ProcessorHerrmann
+10/21 Test #82: ProcessorHerrmann ................   Passed  198.81 sec
+      Start 83: ProcessorHerrmannActivity
+11/21 Test #83: ProcessorHerrmannActivity ........   Passed  279.29 sec
+      Start 84: ProcessorCcOutput
+12/21 Test #84: ProcessorCcOutput ................   Passed   11.57 sec
+      Start 85: ProcessorGoldsmith
+13/21 Test #85: ProcessorGoldsmith ...............   Passed  166.15 sec
+      Start 86: ProcessorDarkSynth
+14/21 Test #86: ProcessorDarkSynth ...............   Passed   44.18 sec
+      Start 87: ProcessorHerrmannArQuiet
+15/21 Test #87: ProcessorHerrmannArQuiet .........   Passed  123.28 sec
+      Start 88: ProcessorWilliamsMotifs
+16/21 Test #88: ProcessorWilliamsMotifs ..........   Passed   28.27 sec
+      Start 89: ProcessorStichModes
+17/21 Test #89: ProcessorStichModes ..............   Passed   86.88 sec
+      Start 90: ProcessorDrums
+18/21 Test #90: ProcessorDrums ...................   Passed   40.48 sec
+      Start 91: ProcessorDrumGui
+19/21 Test #91: ProcessorDrumGui .................   Passed   36.38 sec
+      Start 92: ProcessorCallout
+20/21 Test #92: ProcessorCallout .................   Passed    6.14 sec
+      Start 93: ProcessorProductionStress
+21/21 Test #93: ProcessorProductionStress ........   Passed  384.91 sec
+
+95% tests passed, 1 tests failed out of 21
+
+Total Test time (real) = 2270.44 sec
+
+The following tests FAILED:
+	 78 - ProcessorProfileSwitch (Failed)
+Errors while running CTest

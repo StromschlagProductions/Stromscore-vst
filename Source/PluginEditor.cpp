@@ -951,7 +951,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     for(int id:{0,3,1,6,2,4,5})profileBox.addItem(profileNames[id],id+1);
     profileBox.setName("Stil");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
-    profileBox.setTooltip(u8("Neutral: freie Komposition. John Barry: eigenes Score-Vokabular. John Williams: charakteristische Harmonik und koordinierte Bass-/Kurzflächenfiguren. Herrmann: bisherige Harmoniepräferenzen. Profilwechsel beginnt eine neue musikalische Planung. Manuelle Spielweisen und eigene Akkorde bleiben erhalten. Pop-Rock bleibt unverändert."));
+    profileBox.setTooltip(u8("SCORE: Neutral sowie eigene harmonische, rhythmische und motivische Strategien für Williams, Barry, Goldsmith, Herrmann, Morricone und Dark Synth. POP/ROCK verwendet die gemeinsame Pop-/Rock-Strategie, kein separates Künstlerprofil. Die optionale Hauptmelodie funktioniert in beiden Betriebsarten. Ein Stilwechsel beginnt eine neue Planung; manuelle Spielweisen und eigene Akkorde bleiben erhalten."));
     content.addAndMakeVisible(profileBox);
     profileAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("komponist"),
         [this](float value){profileBox.setSelectedId(juce::roundToInt(value)+1,juce::dontSendNotification);});
@@ -1338,7 +1338,19 @@ void StromscoreEditor::setDrumView(bool visible)
     if(visible){drumsView.refresh();drumsView.toFront(false);}
 }
 
-StromscoreEditor::~StromscoreEditor() { stopTimer(); setLookAndFeel (nullptr); }
+StromscoreEditor::~StromscoreEditor() { stopTimer(); closeOwnedCallout(); setLookAndFeel (nullptr); }
+
+void StromscoreEditor::closeOwnedCallout()
+{
+    calloutWindow.reset();calloutContent.reset();
+}
+
+void StromscoreEditor::showOwnedCallout(std::unique_ptr<juce::Component> panel,juce::Rectangle<int> area)
+{
+    closeOwnedCallout();calloutContent=std::move(panel);
+    calloutWindow=std::make_unique<juce::CallOutBox>(*calloutContent,area,&content);
+    calloutWindow->enterModalState(true,nullptr,false);
+}
 
 void StromscoreEditor::updateCcButton()
 {
@@ -1357,7 +1369,7 @@ void StromscoreEditor::showRangePanel (int r)
     auto panel = std::make_unique<RangePanel> (processor, r, theme.panel, theme.accent, theme.text, theme.dim);
     panel->setLookAndFeel (&look);
     auto& button = rangeButtonFor (r);
-    juce::CallOutBox::launchAsynchronously (std::move (panel), content.getLocalArea (&button, button.getLocalBounds()), &content);
+    showOwnedCallout(std::move(panel),content.getLocalArea(&button,button.getLocalBounds()));
 }
 
 void StromscoreEditor::updateRangeButtons()
@@ -1396,7 +1408,7 @@ void StromscoreEditor::showOutputCcRanges (int channel) { showCcRanges (channel,
 void StromscoreEditor::showCcRanges (int channel, juce::Component& anchor)
 {
     auto panel = std::make_unique<CcRangePanel> (processor, channel);
-    juce::CallOutBox::launchAsynchronously (std::move (panel), content.getLocalArea (&anchor, anchor.getLocalBounds()), &content);
+    showOwnedCallout(std::move(panel),content.getLocalArea(&anchor,anchor.getLocalBounds()));
 }
 
 void StromscoreEditor::showWendungInfo()
@@ -1407,7 +1419,7 @@ void StromscoreEditor::showWendungInfo()
     int index = processor.wendung.load();
     if (index < 0 || index >= stromscore::wendungCount (genre,profile)) index = stromscore::Generator::pick (settings, 0);
     auto panel = std::make_unique<WendungInfoPanel> (genre, index, settings.key,settings.profile);
-    juce::CallOutBox::launchAsynchronously (std::move (panel), infoButton.getBounds(), &content);
+    showOwnedCallout(std::move(panel),infoButton.getBounds());
 }
 
 void StromscoreEditor::showCcMenu()
@@ -1462,6 +1474,7 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    if(calloutWindow&&!calloutWindow->isCurrentlyModal())closeOwnedCallout();
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     const float drumPulse=processor.drumActivity.exchange(0.0f);
     drumLamp.activity=processor.drumOutputAudible()?std::max(drumPulse,drumLamp.activity*.88f):0.f;drumLamp.repaint();

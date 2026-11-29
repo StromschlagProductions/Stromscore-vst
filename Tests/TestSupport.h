@@ -12,6 +12,12 @@ void operator delete (void* p) noexcept { std::free (p); }
 void operator delete[] (void* p) noexcept { std::free (p); }
 void operator delete (void* p, std::size_t) noexcept { std::free (p); }
 void operator delete[] (void* p, std::size_t) noexcept { std::free (p); }
+// Pair nothrow allocation with the same tracked allocator. Otherwise ASan's
+// nothrow-new interceptor and our free-based delete disagree in GUI stable_sort.
+void* operator new (std::size_t n, const std::nothrow_t&) noexcept { try { return ::operator new (n); } catch (...) { return nullptr; } }
+void* operator new[] (std::size_t n, const std::nothrow_t& tag) noexcept { return ::operator new (n, tag); }
+void operator delete (void* p, const std::nothrow_t&) noexcept { ::operator delete (p); }
+void operator delete[] (void* p, const std::nothrow_t&) noexcept { ::operator delete[] (p); }
 #define CHECK(x) do { if (!(x)) { std::cerr << __FILE__ << ':' << __LINE__ << ": " << #x << '\n'; std::exit (1); } } while (false)
 struct NoAllocations {
     NoAllocations() { allocations = 0; checkingAllocation = true; }
