@@ -130,6 +130,12 @@ if(BUILD_TESTING)
         target_compile_options(StichTests PRIVATE /utf-8)
     endif()
     add_test(NAME Stich COMMAND StichTests)
+    add_executable(DrumTests Tests/DrumTests.cpp)
+    target_include_directories(DrumTests PRIVATE Source)
+    if(MSVC)
+        target_compile_options(DrumTests PRIVATE /utf-8)
+    endif()
+    add_test(NAME Drums COMMAND DrumTests)
     add_executable(SequenceTests Tests/SequenceTests.cpp)
     target_include_directories(SequenceTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
     if(MSVC)
@@ -562,7 +568,8 @@ juce_add_plugin(Stromscore
 add_dependencies(Stromscore ValidateHarmonyData)
 target_sources(Stromscore PRIVATE
     Source/PluginProcessor.cpp
-    Source/PluginEditor.cpp)
+    Source/PluginEditor.cpp
+    Source/DrumEditor.cpp)
 
 target_compile_definitions(Stromscore PUBLIC
     PLUGIN_VERSION_TEXT="${STROMSCORE_DISPLAY_VERSION}"
@@ -612,11 +619,17 @@ if(BUILD_TESTING)
     add_test(NAME ProcessorHerrmannArQuiet COMMAND ProcessorTests --herrmann-ar-quiet)
     add_test(NAME ProcessorWilliamsMotifs COMMAND ProcessorTests --williams-motifs)
     add_test(NAME ProcessorStichModes COMMAND ProcessorTests --stich-modes)
+    add_test(NAME ProcessorDrums COMMAND ProcessorTests --drums)
+    if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+        add_test(NAME ProcessorDrumGui COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/headless_realtime.py $<TARGET_FILE:ProcessorTests> --drums-gui ${CMAKE_CURRENT_BINARY_DIR}/drum-gui)
+    else()
+        add_test(NAME ProcessorDrumGui COMMAND ProcessorTests --drums-gui ${CMAKE_CURRENT_BINARY_DIR}/drum-gui)
+    endif()
     # These processes export SMFs through the same temporary filename namespace.
     # Keep complete export/read/delete transactions apart when ctest uses -j.
     set_tests_properties(Processor ProcessorProfileSwitch ProcessorPedals ProcessorMorricone
         ProcessorCarpenter ProcessorHerrmann ProcessorHerrmannActivity ProcessorCcOutput
-        ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes
+        ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes ProcessorDrums ProcessorDrumGui
         PROPERTIES RESOURCE_LOCK stromscore_midi_export)
 endif()
 

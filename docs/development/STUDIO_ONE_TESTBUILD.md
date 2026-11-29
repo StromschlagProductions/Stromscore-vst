@@ -1,3 +1,21 @@
+# Aktueller DEV-Test – Drum Sequencer V1
+
+Die bisherige musikalische Engine bleibt erhalten (Referenz `79149df`). Der neue Drum-Sequencer ist standardmäßig AUS. Er erzeugt ausschließlich MIDI, keine eigenen Klänge. Technischer Bericht: `DRUM_SEQUENCER_V1.md`.
+
+1. Studio One schließen, bisherigen `Stromscore.vst3`-Ordner sichern und die Fassung aus dem inneren Windows-VST3-ZIP nach `C:\Program Files\Common Files\VST3\` kopieren. Gleiche Plugin-ID: Fassungen nicht parallel installieren. Studio One starten und bei Bedarf neu scannen.
+2. Wie bisher STROMSCORE als MIDI-Quelle verwenden. Zusätzlich eine Instrumentenspur mit der LinnDrum-Simulation oder einem Percussion-Instrument anlegen, STROMSCORE als Eingang auswählen und **Kanal 10** zulassen. Monitoring einschalten. Die neun Musikziele weiterhin auf ihre bisherigen Instrumente leiten. Instrumentierung und Lautstärken werden in der DAW eingestellt.
+3. **DRUM SEQ** öffnen. Zunächst **Basic Beat** laden, Kanal 10, Länge 16, **DRUMS EIN**. Bei Host-Wiedergabe spielt das Pattern; das interne Vorhören ist dafür nicht zuständig. Falls nötig MIDI-Notennummern an die tatsächliche LinnDrum-Belegung anpassen. Die voreingestellten GM-Noten sind nur ein Ausgangspunkt.
+4. Linksklick auf einen Step = Ein/Aus, Rechtsklick = Akzent (+20, maximal 127). Spur-Velocity, Namen und Noten ausprobieren. Mute und X wirken je Spur; CLEAR auf alle. Das Ersetzen belegter Steps wird im Editor bestätigt.
+5. Auf 32 Steps wechseln, zweite Hälfte bearbeiten, zurück auf 16 und wieder auf 32: Daten müssen erhalten bleiben. Zwischen Drum- und normaler Ansicht wechseln: Wiedergabe und Einstellungen bleiben unverändert. Orange am Titelknopf bedeutet Drum-Ausgabe EIN; EDIT kennzeichnet die geöffnete Ansicht auch bei AUS.
+6. Profile, Tonart, XYZ, Variation und Swing verändern: die programmierten Drums bleiben unverändert, die Musik entwickelt sich wie bisher. Tempoänderungen in der DAW müssen die Drums synchron mitnehmen. Bei 3/8, 5/8 usw. bleibt die Drum-Länge vier bzw. acht Viertel; das Pattern wird nicht taktweise umgedeutet.
+7. Während laufender Wiedergabe Mute, Note, Kanal und EIN/AUS testen; dann Stop/Start, Seek und Loop. Für Kanalwechsel das externe Instrument entsprechend empfangsbereit machen. Keine hängenden MIDI-Noten. Release und One-shot-Nachklang des Patches sind davon zu unterscheiden.
+8. Beide LOOK-Varianten und Fenstergrößen prüfen. Projekt/Preset speichern, schließen und wieder laden: Aktivierung, Mapping, Namen, Mutes, Velocity und alle 32 Steps müssen wiederhergestellt werden. Zweite STROMSCORE-Instanz getrennt programmieren.
+9. Den bestehenden MIDI-Export auslösen: bei DRUMS EIN enthält er die Drum-Noten auf dem gewählten Kanal, bei AUS unveränderte musikalische Ausgabe. Zum Vergleich ab Projektanfang mit identischen Einstellungen starten. Aufgenommene Live-Parameterfahrten sind weiterhin keine Export-Automationsspur.
+
+Empfohlene erste Hörprobe: 4/4, 100 BPM, acht bis sechzehn Takte mit Retro Synth oder Basic Beat; zunächst nur das Drum-Instrument abhören, anschließend die musikalischen Rollen ergänzen. Kanal 10 von CC1/CC11-Musikzielen getrennt halten. Beide auf denselben Kanal geroutete Instrumente teilen kanalweite CCs; gleiche Kanal-/Notenadressen können keine klanglich unabhängigen Stimmen bilden.
+
+---
+
 # Aktueller DEV-Test – Stich Fest/Akkord
 
 Basis ist `866166c`. Der tonale Stich ist bei Dark Synth wieder freigegeben; die bisherigen Performance-Optimierungen bleiben enthalten. Details: `STICH_KORREKTUR.md` und `stich-mode/` im Paket. Die folgenden älteren Abschnitte dokumentieren ihre jeweiligen Referenzstände.

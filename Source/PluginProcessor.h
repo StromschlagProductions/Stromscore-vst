@@ -1,6 +1,8 @@
 #pragma once
 #include <juce_audio_utils/juce_audio_utils.h>
 #include "ScoreEngine.h"
+#include "DrumState.h"
+#include "DrumMidiMerge.h"
 #include <bitset>
 
 class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
@@ -70,6 +72,8 @@ public:
     static constexpr const char* kAxisIds[3] = { "faerbung", "intensitaet", "unruhe" };
 
     juce::AudioProcessorValueTreeState apvts;
+    DrumState drums;
+    std::atomic<int> drumPlayhead{-1};
     stromscore::Settings currentSettings() const;
     std::atomic<int> uiTheme { 0 }, uiWidth { kUiWidth };
     // MIDI-CC-Nummern fuer Faerbung, Intensitaet, Unruhe (0 = aus); Vorgabe: Nuances-Fader 11, 1, 74
@@ -130,6 +134,14 @@ private:
     void flushSounding (juce::MidiBuffer&, bool forceAllNotesOff);
     void emit (const stromscore::EventList&, juce::MidiBuffer&, juce::AudioBuffer<float>&, bool preview, bool toMidi = true);
     void publish (const stromscore::Generator&, bool playing);
+    void finishDrumSlice(const stromscore::Transport&,int samples,juce::MidiBuffer&,bool forceStop=false);
+    stromscore::drums::Sequencer drumSequencer;
+    stromscore::drums::Settings drumSettings;
+    uint32_t drumRevision=0;
+    bool drumMixActive=false;
+    stromscore::drums::MidiMerge drumMixer;
+    stromscore::EventList drumEvents;
+    juce::MidiBuffer drumMerged;
 
     void passThrough (const juce::MidiBuffer& incoming, juce::MidiBuffer& out, int numSamples);
 

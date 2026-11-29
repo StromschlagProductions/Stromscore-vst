@@ -849,7 +849,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
 
 // ---------------------------------------------------------------- Editor
 
-StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p)
+StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p), drumsView(p)
 {
     addAndMakeVisible (content);
     setResizable (true, true);
@@ -1277,7 +1277,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
     helpButton.setButtonText ("?");
     helpButton.setTooltip (u8 ("Hilfe: Einrichten und was machen die Regler?"));
-    helpButton.onClick = [this] { helpScroll.setVisible (! helpScroll.isVisible()); };
+    helpButton.onClick = [this] { setDrumView(false);helpScroll.setVisible (! helpScroll.isVisible()); };
     content.addAndMakeVisible (helpButton);
 
     helpScroll.setViewedComponent (&helpText, false);
@@ -1296,12 +1296,30 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     previewButton.setTooltip (u8 ("Einfacher Testklang im Plugin. Spielt auch ohne Wiedergabe mit eigener Uhr (nur der Testklang, kein MIDI)."));
     chordDisplay.setTooltip (u8 ("Der klingende Akkord, darunter die Wendung (acht Takte) oder deine eigene Folge und ihre Akkorde. Unten Färbung, Intensität und Unruhe: Die Balken lassen sich mit der Maus ziehen. Ab 80 % Unruhe, wo der Riss einsetzt, wird der Balken rot."));
 
+    // Reparent the existing body without changing any control's coordinates.
+    std::vector<juce::Component*> body;
+    for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
+    content.addAndMakeVisible(musicBody);musicBody.setComponentID("music-body");musicBody.toBack();
+    for(auto* c:body){const bool visible=c->isVisible();musicBody.addChildComponent(c);c->setVisible(visible);}
+    content.addChildComponent(drumsView);content.addAndMakeVisible(drumButton);drumButton.setComponentID("drum-view-button");
+    drumButton.onClick=[this]{setDrumView(!drumsView.isVisible());};
+    drumButton.setTooltip("Drum-Editor oeffnen/schliessen. Orange: Drum-Ausgabe aktiv. EDIT: Editor sichtbar.");
+    drumsView.onChange=[this]{drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);};
+    setDrumView(false);
     applyTheme();
     const int savedW = processor.uiWidth.load();
     const int restoredW = juce::jlimit (kBaseW / 2, kBaseW * 3, savedW);
     setSize (restoredW, juce::roundToInt ((float) restoredW * (float) kBaseH / (float) kBaseW));
     sizeReady = true;
     startTimerHz (30);
+}
+
+void StromscoreEditor::setDrumView(bool visible)
+{
+    musicBody.setVisible(!visible);drumsView.setVisible(visible);
+    drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
+    drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
+    if(visible){drumsView.refresh();drumsView.toFront(false);}
 }
 
 StromscoreEditor::~StromscoreEditor() { stopTimer(); setLookAndFeel (nullptr); }
@@ -1428,6 +1446,7 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     const bool ccEnabled = processor.apvts.getRawParameterValue ("dynamikCc")->load() >= .5f;
     if (ccButton.getToggleState() != ccEnabled) ccButton.setToggleState (ccEnabled, juce::dontSendNotification);
     const bool wantsDark = processor.uiTheme.load() != 1;
@@ -1640,6 +1659,7 @@ void StromscoreEditor::applyTheme()
     midiDrag.panel = theme.panel; midiDrag.line = theme.line; midiDrag.accent = theme.accent; midiDrag.text = theme.text; midiDrag.dim = theme.dim;
     slots.panel = theme.panel; slots.line = theme.line; slots.accent = theme.accent; slots.text = theme.text; slots.dim = theme.dim;
     for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; }
+    drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     themeButton.setButtonText (theme.dark ? "Look: Dunkel" : "Look: Hell");
     helpText.setAttributed (buildHelp (theme.text, theme.accent, theme.dim));
     helpScroll.fill = theme.panel;
@@ -1745,11 +1765,14 @@ void StromscoreEditor::resized()
     repaint();
 
     const int w = kBaseW;
+    musicBody.setBounds(0,0,kBaseW,kBaseH);
+    drumsView.setBounds(0,64,kBaseW,kBaseH-64);
     // Kopfzeile: CC-Knopf klein links neben dem Look-Schalter
     helpButton.setBounds (w - 44, 18, 30, 28);
     themeButton.setBounds (w - 150, 18, 100, 28);
     const int ccX = std::max (juce::roundToInt (subtitleEnd() + 12.0f + kSymbolW + 14.0f), w - 150 - 8 - 150);
     ccButton.setBounds (ccX, 18, w - 150 - 8 - ccX, 28);
+    drumButton.setBounds(ccX-134,18,126,28);
     helpScroll.setBounds (12, 76, w - 24, kBaseH - 88);
     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
 

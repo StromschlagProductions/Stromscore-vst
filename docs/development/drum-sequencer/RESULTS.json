@@ -1,0 +1,22 @@
+{
+  "reference": "79149dffdb95608f29f1b25a53d7793625d571ed",
+  "local": {
+    "engine_tests": 70,
+    "processor_tests": 14,
+    "asan_ubsan_tests": 14,
+    "package_tests": 7,
+    "exact_midi_cases": 939,
+    "additional_gui_repeats": 3,
+    "linux_vst3": true
+  },
+  "drum_clock": {
+    "ppq": 960,
+    "step_ticks": 240,
+    "gate_ticks": 120,
+    "long_run_seconds": 3600,
+    "drift_samples": 0
+  },
+  "snapshot": "Bounded lock-free atomic snapshot; independent per instance; names remain outside audio.",
+  "microbenchmark": "Offline sequencer only, Linux, 48 kHz, 100 BPM, empty/dense twelve-lane programs, 100000 blocks per case; clock overhead included. Not a full-plugin CPU guarantee. Three trials.",
+  "windows": "Development workflow runs full Windows regression, package validation and pluginval Strictness 8; see commit workflow for final results."
+}

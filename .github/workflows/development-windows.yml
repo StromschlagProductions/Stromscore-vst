@@ -33,6 +33,8 @@ jobs:
           @("STROMSCORE 2.2 DEVELOPMENT TEST BUILD", "Commit: $env:GITHUB_SHA", "Source: $env:GITHUB_SHA (see MUSICAL_TIME_BASE.md for migration review)", "Branch: $env:GITHUB_REF_NAME", "No release. Same plugin ID as stable: temporarily replace, do not install both.") | Set-Content package/BUILD.txt
           Copy-Item docs/development/STUDIO_ONE_TESTBUILD.md package/HOERTEST.md
           Copy-Item docs/development/REALTIME_PERFORMANCE.md package/PERFORMANCE.md
+          Copy-Item docs/development/DRUM_SEQUENCER_V1.md package/DRUM_SEQUENCER_V1.md
+          Copy-Item docs/development/drum-sequencer package/drum-sequencer -Recurse
           Copy-Item docs/development/STICH_CHORD_MODE_FIX.md package/STICH_KORREKTUR.md
           Copy-Item docs/development/stich-mode package/stich-mode -Recurse
           Copy-Item docs/development/realtime-performance package/realtime-performance -Recurse
@@ -88,6 +90,7 @@ jobs:
       - name: Windows-Paket pruefen
         shell: pwsh
         run: |
+          Copy-Item build/drum-gui package/drum-gui-Windows -Recurse
           $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
           Compress-Archive -Path $bundle -DestinationPath "package/$env:ZIP_NAME"
           python scripts/validate_release.py "package/$env:ZIP_NAME" 2.2

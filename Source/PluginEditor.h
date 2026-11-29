@@ -1,5 +1,6 @@
 #pragma once
 #include "PluginProcessor.h"
+#include "DrumEditor.h"
 
 // Onboard-Hilfe: formatierter Text, scrollbar in einem Viewport (wie bei den anderen Stromschlag-Plugins)
 class HelpView : public juce::Component
@@ -230,6 +231,7 @@ public:
     void paint (juce::Graphics& g) override;
     void resized() override;
 
+
 private:
     void timerCallback() override;
     void applyRange (int lo, int hi);
@@ -402,6 +404,7 @@ public:
     void showOutputCcRanges (int channel = 1);
     void paint (juce::Graphics&) override;
     void resized() override;
+    void setDrumView(bool visible);
 
 private:
     using APVTS = juce::AudioProcessorValueTreeState;
@@ -427,6 +430,9 @@ private:
     StromscoreProcessor& processor;
     StromLook look;
     juce::Component content;
+    juce::Component musicBody;
+    DrumEditor drumsView;
+    juce::TextButton drumButton;
     float uiScale = 1.0f;
     Theme theme;
     bool sizeReady = false;

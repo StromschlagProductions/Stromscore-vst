@@ -191,10 +191,14 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "HerrmannArQuietProcessorTests.h"
 #include "DarkSynthProcessorTests.h"
 #include "StichProcessorTests.h"
+#include "DrumProcessorTests.h"
+#include "DrumGuiTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--drums-gui")return testDrumGui(argc>2?argv[2]:nullptr);
+    if(argc==2&&std::string(argv[1])=="--drums")return testDrumProcessor();
     if(argc>=2&&std::string(argv[1])=="--stich-modes")return testStichProcessor(argc>2?argv[2]:nullptr);
     if(argc==3&&std::string(argv[1])=="--stich-trace")return testStichProcessor(argv[2],true);
     if(argc>=2&&std::string(argv[1])=="--dark-synth")return testDarkSynthProcessor(argc>2?argv[2]:nullptr);

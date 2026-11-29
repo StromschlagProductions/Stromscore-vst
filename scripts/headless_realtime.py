@@ -3,6 +3,7 @@ No window manager, audio/plugin modification or timing instrumentation.
 Usage: DISPLAY=:99 python scripts/headless_realtime.py COMMAND [ARGS ...]
 """
 import ctypes,ctypes.util,os,subprocess,sys
+os.environ.setdefault('DISPLAY',':99')
 x=ctypes.CDLL(ctypes.util.find_library('X11'));x.XOpenDisplay.argtypes=[ctypes.c_char_p];x.XOpenDisplay.restype=ctypes.c_void_p
 x.XInternAtom.argtypes=[ctypes.c_void_p,ctypes.c_char_p,ctypes.c_int];x.XInternAtom.restype=ctypes.c_ulong
 x.XSync.argtypes=[ctypes.c_void_p,ctypes.c_int];x.XCloseDisplay.argtypes=[ctypes.c_void_p]

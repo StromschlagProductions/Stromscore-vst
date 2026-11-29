@@ -19,6 +19,7 @@
 #include "WilliamsMotifs.generated.h"
 #include "RoleRhythm.h"
 #include "MusicalExecution.h"
+#include "MidiEvents.h"
 #include "BassPhrase.h"
 #include "PedalPlan.h"
 #include "FigureEvent.h"
@@ -202,40 +203,6 @@ inline std::array<composition::OutputDescription,kNumOutputs> outputCatalog(cons
     return result;
 }
 
-struct Transport
-{
-    bool playing = false;
-    double ppq = 0.0;           // Position am Blockanfang in Viertelnoten
-    double bpm = 120.0;
-    double sampleRate = 48000.0;
-};
-
-// velocity 0 = Note aus
-// type 0: Note (velocity 0 = aus), type 1: Controller (note = CC-Nummer, velocity = Wert)
-struct Event { int offset; uint8_t channel; uint8_t note; uint8_t velocity; uint8_t type = 0; uint8_t out = 0;
-#ifdef STROMSCORE_DIAGNOSTIC_EVENTS
-    int diagnosticSource=0,diagnosticHarmony=0; // Offline provenance; absent from the plugin ABI.
-#endif
-};
-
-struct EventList
-{
-    static constexpr int kCapacity = 2048;
-    std::array<Event, kCapacity> events {};
-    int size = 0;
-    bool overflow = false;
-    void clear() { size = 0; overflow = false; }
-    void add (int offset, int channel, int note, int velocity, int out = 0)
-    {
-        if (size >= kCapacity) { overflow = true; return; }
-        events[(size_t) size++] = { offset, (uint8_t) channel, (uint8_t) note, (uint8_t) velocity, 0, (uint8_t) out };
-    }
-    void addCc (int offset, int channel, int controller, int value, int out = 0)
-    {
-        if (size >= kCapacity) { overflow = true; return; }
-        events[(size_t) size++] = { offset, (uint8_t) channel, (uint8_t) controller, (uint8_t) std::clamp (value, 0, 127), 1, (uint8_t) out };
-    }
-};
 
 inline uint32_t hash3 (uint32_t a, uint32_t b, uint32_t c)
 {
