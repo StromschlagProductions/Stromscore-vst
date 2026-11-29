@@ -31,3 +31,7 @@ Der vollständige instrumentierte Engine-Build erfolgt einmal. Vier disjunkte CT
 - Finale Windows- und aufgeteilte Linux-/Sanitizer-Gates auf dem konsolidierten Quellstand.
 - Konkretes heruntergeladenes 3.0-Windows-ZIP mit Commit-/Versions-/Architektur-/Plugin-Identität, CRC, SHA-256 und Prüfprotokollen kontrollieren.
 - Abschließende deutsche Berichte und geprüfte Produktionsversion bereitstellen; keine weitere kreative Entwicklung.
+
+## Abgleich der Bedienhinweise
+
+`ScoreEngine.h` verwendet `popMelodicRoles`, `popLeadWindow`, `leadHook` und den gemeinsamen Motivpfad auch für die optionale Hauptmelodie in POP/ROCK. README, Stil-Tooltip und die betreffenden Hilfetexte beschreiben deshalb beide Betriebsarten. Die veraltete Reduktion von Herrmann auf Harmoniegewichte, feste Neutral-Katalogzahlen im Stil-Tooltip und pauschale Aussagen zu immer spielendem Bass/Fläche wurden aus diesen Bedienhinweisen entfernt. Kein musikalischer Algorithmus wurde dafür geändert.

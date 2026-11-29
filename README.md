@@ -309,10 +309,10 @@ Die Gruppe **MELODIE** ist standardmäßig aus. **Aktiv** schaltet in SCORE und 
 monophone Vordergrundstimme auf dem neunten Standardziel (Kanal 9) zu. Tonumfang, Oktave,
 Intensität, Mute/Solo und Kanal sind unabhängig einstellbar. Sie verwendet die gemeinsamen
 Motivfunktionen mit eigenem aufgezeichnetem Material, Zwischenphrasen, Wiederkehr und rhythmischer Variante.
-Während ihrer Vordergrundzuweisung pausiert die Gegenstimme; der bisherige
+Während tatsächlich geplanter melodischer Vordergrundfenster pausiert die Gegenstimme; der bisherige
 Gegenstimme–Arp-Dialog läuft nicht zusätzlich. Bass, Fläche und Arp bleiben Begleitung.
 Melodie aus erhält die jeweilige Begleit- und Gegenstimmenstrategie. In POP/ROCK sind rhythmische Hooks und phrasenbezogene melodische Einsätze möglich; Melodie und Gegenstimme werden koordiniert. Die Stilwahl erzeugt dort kein zusätzliches Künstlerprofil.
-Zum Ausprobieren der Wiederkehr mindestens 32 Takte ab der Einführung spielen lassen.
+Zum Ausprobieren der Wiederkehr mindestens 32 Takte ab der Einführung spielen lassen; der tatsächliche Abstand hängt von Harmonie, Motiv und Spielbarkeit ab.
 
 Die Melodie besitzt eigene Schalter **Legato** und **Motiv**, unabhängig von der Gegenstimme.
 Legato verbindet die Noten bis zum nächsten Einsatz, ohne die monophone Fähigkeit zu
