@@ -35,3 +35,9 @@ Der vollständige instrumentierte Engine-Build erfolgt einmal. Vier disjunkte CT
 ## Abgleich der Bedienhinweise
 
 `ScoreEngine.h` verwendet `popMelodicRoles`, `popLeadWindow`, `leadHook` und den gemeinsamen Motivpfad auch für die optionale Hauptmelodie in POP/ROCK. README, Stil-Tooltip und die betreffenden Hilfetexte beschreiben deshalb beide Betriebsarten. Die veraltete Reduktion von Herrmann auf Harmoniegewichte, feste Neutral-Katalogzahlen im Stil-Tooltip und pauschale Aussagen zu immer spielendem Bass/Fläche wurden aus diesen Bedienhinweisen entfernt. Kein musikalischer Algorithmus wurde dafür geändert.
+
+## Erster isolierter Performance-Durchlauf dauerhaft gesichert
+
+664 vollständige Prozessorläufe (712 Einzelinstanz-Datensätze einschließlich Vierinstanzfällen) sind im ersten Durchgang abgeschlossen; eine zweite Wiederholung in umgekehrter Reihenfolge läuft. Es liefen keine lokalen Compiler, Sanitizer oder Regressionstests parallel. Die gesonderte Messhülle über 100.000 Wiederholungen hat 0,185 µs CPU-Median und einen einzelnen CPU-Maximalwert von 589,680 µs. Daraus wird keine universelle Obergrenze abgeleitet.
+
+Messprogramm: vorhandener O3-/Release-/LTO-Prozessorprobe des geretteten und bereits validierten Runtime-Codes. Die konsolidierte Produktfassung unterscheidet sich danach ausschließlich in nichtmusikalischen Anzeige-/Hilfetexten; musikalische Quellen, `processBlock` und sämtliche Audiopfad-Verbraucher sind unverändert. Allokationswächter gehören zu den separaten funktionalen Prozessorprüfungen, nicht zur Taktmessung. Der Probe ergänzt sieben Profilidentitäten, 44,1/48 kHz, fünf Blockgrößen, CC/Drums, Mehrinstanzen, Transport und tatsächlichen GUI-Betrieb. Keine neuen Performance-Optimierungen wurden ohne Nachweis erzwungen.
