@@ -1,0 +1,796 @@
+{
+  "schema_version": 1,
+  "types": [
+    {
+      "id": "Maj",
+      "value": 0,
+      "suffix": "",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "Min",
+      "value": 1,
+      "suffix": "m",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Maj7",
+      "value": 2,
+      "suffix": "maj7",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "Min7",
+      "value": 3,
+      "suffix": "m7",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "Dom7",
+      "value": 4,
+      "suffix": "7",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "MinMaj7",
+      "value": 5,
+      "suffix": "m(maj7)",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "MinMaj9",
+      "value": 6,
+      "suffix": "m(maj9)",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "Dim7",
+      "value": 7,
+      "suffix": "dim7",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        6,
+        9
+      ]
+    },
+    {
+      "id": "HalfDim",
+      "value": 8,
+      "suffix": "m7b5",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        6,
+        10
+      ]
+    },
+    {
+      "id": "Sus4",
+      "value": 9,
+      "suffix": "sus4",
+      "minor": false,
+      "intervals": [
+        0,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "Quartal",
+      "value": 10,
+      "suffix": " Quarten",
+      "minor": false,
+      "intervals": [
+        0,
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "id": "Add9",
+      "value": 11,
+      "suffix": "add9",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        14
+      ]
+    },
+    {
+      "id": "Min9",
+      "value": 12,
+      "suffix": "m9",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "Aug",
+      "value": 13,
+      "suffix": "+",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "Min6",
+      "value": 14,
+      "suffix": "m6",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "Dom7b9",
+      "value": 15,
+      "suffix": "7b9",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        10,
+        13
+      ]
+    },
+    {
+      "id": "Sus2",
+      "value": 16,
+      "suffix": "sus2",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        7
+      ]
+    },
+    {
+      "id": "Fifth",
+      "value": 17,
+      "suffix": "5",
+      "minor": false,
+      "intervals": [
+        0,
+        7,
+        12
+      ]
+    },
+    {
+      "id": "Major6",
+      "value": 18,
+      "suffix": "6",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "MinorAdd9",
+      "value": 19,
+      "suffix": "m(add9)",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        14
+      ]
+    },
+    {
+      "id": "Major9",
+      "value": 20,
+      "suffix": "maj9",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        11,
+        14
+      ]
+    },
+    {
+      "id": "Dominant9",
+      "value": 21,
+      "suffix": "9",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "Dominant7Sus4",
+      "value": 22,
+      "suffix": "7sus4",
+      "minor": false,
+      "intervals": [
+        0,
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "DiminishedTriad",
+      "value": 23,
+      "suffix": "dim",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Major7Sharp5",
+      "value": 24,
+      "suffix": "maj7#5",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        8,
+        11
+      ]
+    },
+    {
+      "id": "Major7Sharp11",
+      "value": 25,
+      "suffix": "maj7#11",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        11,
+        18
+      ]
+    },
+    {
+      "id": "Major7Sus2",
+      "value": 26,
+      "suffix": "maj7sus2",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "DSShape7_2",
+      "value": 27,
+      "suffix": "[0,2,5,7,10]",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        5,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "DSShape7_5",
+      "value": 28,
+      "suffix": "[0,2,6,9,11]",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        6,
+        9,
+        11
+      ]
+    },
+    {
+      "id": "DSShape7_6",
+      "value": 29,
+      "suffix": "[0,2,5,9]",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        5,
+        9
+      ]
+    },
+    {
+      "id": "DSShape9_1",
+      "value": 30,
+      "suffix": "[0,4,9]",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        9
+      ]
+    },
+    {
+      "id": "DSShape9_2",
+      "value": 31,
+      "suffix": "[0,2,7,10]",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "DSShape10_2",
+      "value": 32,
+      "suffix": "[0,2,6,7,11]",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "DSShape10_3",
+      "value": 33,
+      "suffix": "[0,3,7,8]",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "DSShape11_1",
+      "value": 34,
+      "suffix": "[0,2,6,11]",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        6,
+        11
+      ]
+    },
+    {
+      "id": "DSShape11_3",
+      "value": 35,
+      "suffix": "[0,1,4,8]",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "DSShape12_2",
+      "value": 36,
+      "suffix": "[0,4,11]",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        11
+      ]
+    },
+    {
+      "id": "DSShape59_0",
+      "value": 37,
+      "suffix": "[0,2,3,5]",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "JGSet0_4_5_7",
+      "value": 38,
+      "suffix": "{0,4,5,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_1_4_7",
+      "value": 39,
+      "suffix": "{0,1,4,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_2_3_7",
+      "value": 40,
+      "suffix": "{0,2,3,7}",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_4_6_7_11",
+      "value": 41,
+      "suffix": "{0,4,6,7,11}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        6,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_7",
+      "value": 42,
+      "suffix": "{0,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_8",
+      "value": 43,
+      "suffix": "{0,8}",
+      "minor": false,
+      "intervals": [
+        0,
+        8
+      ]
+    },
+    {
+      "id": "JGSet0_9",
+      "value": 44,
+      "suffix": "{0,9}",
+      "minor": false,
+      "intervals": [
+        0,
+        9
+      ]
+    },
+    {
+      "id": "JGSet0_2",
+      "value": 45,
+      "suffix": "{0,2}",
+      "minor": false,
+      "intervals": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "JGSet0_2_4_7",
+      "value": 46,
+      "suffix": "{0,2,4,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_2_3_7_10",
+      "value": 47,
+      "suffix": "{0,2,3,7,10}",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        7,
+        10
+      ]
+    },
+    {
+      "id": "JGSet0_2_4_7_11",
+      "value": 48,
+      "suffix": "{0,2,4,7,11}",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        4,
+        7,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_6_7",
+      "value": 49,
+      "suffix": "{0,6,7}",
+      "minor": false,
+      "intervals": [
+        0,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "JGSet0_5_10",
+      "value": 50,
+      "suffix": "{0,5,10}",
+      "minor": false,
+      "intervals": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "id": "JGSet0_4_7_8",
+      "value": 51,
+      "suffix": "{0,4,7,8}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "JGSet0_3_11",
+      "value": 52,
+      "suffix": "{0,3,11}",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_3_4",
+      "value": 53,
+      "suffix": "{0,3,4}",
+      "minor": false,
+      "intervals": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "JGSet0_7_8",
+      "value": 54,
+      "suffix": "{0,7,8}",
+      "minor": false,
+      "intervals": [
+        0,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "JGSet0_2_3_11",
+      "value": 55,
+      "suffix": "{0,2,3,11}",
+      "minor": true,
+      "intervals": [
+        0,
+        2,
+        3,
+        11
+      ]
+    },
+    {
+      "id": "JGSet0_1_3_4",
+      "value": 56,
+      "suffix": "{0,1,3,4}",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "JGSet0_5",
+      "value": 57,
+      "suffix": "{0,5}",
+      "minor": false,
+      "intervals": [
+        0,
+        5
+      ]
+    },
+    {
+      "id": "JGSet0_3",
+      "value": 58,
+      "suffix": "{0,3}",
+      "minor": true,
+      "intervals": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "JGSet0_4_8_10",
+      "value": 59,
+      "suffix": "{0,4,8,10}",
+      "minor": false,
+      "intervals": [
+        0,
+        4,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "JGSet0",
+      "value": 60,
+      "suffix": "{0}",
+      "minor": false,
+      "intervals": [
+        0
+      ]
+    },
+    {
+      "id": "JGSet0_1",
+      "value": 61,
+      "suffix": "{0,1}",
+      "minor": false,
+      "intervals": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "JGSet0_1_3",
+      "value": 62,
+      "suffix": "{0,1,3}",
+      "minor": true,
+      "intervals": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "JGSet0_1_3_5",
+      "value": 63,
+      "suffix": "{0,1,3,5}",
+      "minor": true,
+      "intervals": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "JGSet0_1_2",
+      "value": 64,
+      "suffix": "{0,1,2}",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "JGSet0_9_10_11",
+      "value": 65,
+      "suffix": "{0,9,10,11}",
+      "minor": false,
+      "intervals": [
+        0,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "custom_choice_order": [
+    "Maj",
+    "Min",
+    "Maj7",
+    "Min7",
+    "Dom7",
+    "Sus4",
+    "Sus2",
+    "Add9",
+    "Min6",
+    "MinMaj7",
+    "HalfDim",
+    "Dim7",
+    "Aug",
+    "MinMaj9",
+    "Quartal",
+    "Min9",
+    "Dom7b9",
+    "Fifth"
+  ]
+}

@@ -1,6 +1,6 @@
 # STROMSCORE – Audio Drama Underscore Inspirator
 
-**Version 2.1:** Fahrtrouten mit vier Wegpunkten und Kurvengriffen, frei eingebbare Taktzahlen, automatisierbarer Szenenabschluss und vorbereitendes Neuwürfeln. [Bedienung und Grenzen](docs/releases/2.1.md).
+**Version 3.0:** Abgeschlossene Produktionsversion mit gemeinsamem Kompositionskern, Stilprofilen und optionalem Drum-Sequencer. [Release-Hinweise und Installation](docs/releases/3.0.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dunkel.png">
@@ -8,8 +8,8 @@
 </picture>
 
 VST3-Instrument für Hörspiel-Produktion. STROMSCORE ist als Inspiration gedacht: Es liefert einen Ausgangspunkt, den du auf deinen
-eigenen Instrumenten weiter bearbeitest und veredelst. Es erzeugt Musik zur Untermalung in fünf Ebenen und gibt sie als **MIDI** aus:
-Fläche, Bass, Arp, Akzent und Gegenstimme, auf bis zu acht frei wählbaren MIDI-Kanälen. Fläche und Bass trennen lange und kurze
+eigenen Instrumenten weiter bearbeitest und veredelst. Es erzeugt Musik zur Untermalung mit fünf bisherigen Ebenen und einer optionalen Melodiespur und gibt sie als **MIDI** aus:
+Fläche, Bass, Arp, Akzent und Gegenstimme sowie eine zuschaltbare Melodie, auf neun frei zuordenbaren MIDI-Ausgabegruppen. Fläche und Bass trennen lange und kurze
 Töne, damit Orchester-Libraries für jede Spielweise das passende Patch bekommen. Die Stimmung steuerst du über ein **Stimmungsfeld** mit drei Achsen: Färbung (dunkel bis hell),
 Intensität (ruhig bis aufgewühlt) und Unruhe (sauber bis kratzig). Alle drei lassen sich automatisieren oder mit einem Fader-Controller
 live fahren. So folgt die Musik der Szene, vom Lauern über die Panik bis zur Erlösung.
@@ -25,7 +25,7 @@ klassischer Hörspiele. Daraus ist ein Vorrat an Wendungen entstanden: Akkordfol
 Melodien bekannter Stücke werden nicht nachgebaut. Das Ziel: Szenen so zu untermalen, wie ich es selbst tun würde, und das einfacher
 zu machen.
 
-**Stand:** Forschungsphase. Bedienung und Klang werden mit jeder Version weiter verfeinert.
+**Stand:** Entwicklung abgeschlossen. Der musikalische Funktionsumfang ist abgenommen.
 
 **⬇ Download (Windows · VST3):** https://github.com/StromschlagProductions/Stromscore-vst/releases/latest
 
@@ -215,9 +215,9 @@ der Liste oder lernst sie mit einem Tastendruck an, **Hören** schlägt sie einm
 tiefer Mittellage, für Klavier, Synth-Stab oder Pizzicato-Bass, mit eigenem Tonumfang. Im Knopf steht, was gilt, etwa „Fest: C1“.
 
 **Gegenstimme:** die einzige lange Linie, in mittlerer Lage zwischen Tupfer und Stich. Mit **Legato** überlappen die Töne um eine Sechzehntelnote,
-damit Legato-Patches gebunden spielen; ohne setzen sie kurz vor dem nächsten Ton ab. Mit **Motiv** beginnt jede Phrase mit einer kurzen
-Figur aus drei bis fünf Tönen, die wiederkehrt und abgewandelt wird: wie zuvor, einen Akkordton höher, mit umgekehrter Richtung, mit
-höherem Schluss. Die Töne folgen der Harmonie, bei wenig Intensität fallen die letzten weg. Welche Figur, bestimmt der Wurf.
+damit Legato-Patches gebunden spielen; ohne setzen sie kurz vor dem nächsten Ton ab. Mit **Motiv** merkt sich der Score-Modus eine tatsächlich gespielte kurze Figur. Nach einer vollständigen Zwischenphrase ohne Gegenstimme kehrt sie aus dem Speicher zurück. Danach wechseln Pause und Wiederkehr. Rhythmus und Intervallziele bleiben erhalten; die Töne passen sich Harmonie und Umfang an. Bei jeder zweiten Wiederkehr wird die längste Note gezielt verkürzt; Einsatzzeiten und Tonfolge bleiben erhalten. Die andere Wiederkehr bleibt unverändert. Ein Szenenneustart leert das Gedächtnis. Im Pop-Rock bleibt die Hook-Linie erhalten.
+
+**Frage–Antwort (Score):** Mit Motiv, Arp-Figur **Zelle**, ausgeschaltetem Aufbau, beiden aktiven Ebenen und einer mindestens viertaktigen 4/4-Phrase stellt die Gegenstimme ihre Figur in den ersten zwei Takten vor. Der Arp pausiert und antwortet in den folgenden zwei Takten mit den ersten bis zu drei gespeicherten Tönen. Dabei pausiert die Gegenstimme. Außerhalb dieses Kontexts bleibt das bisherige Verhalten erhalten.
 
 **Tonumfang:** Orchesterinstrumente spielen nur einen bestimmten Bereich, ein Synth spielt alles. Über **Umfang** neben der Oktave
 (beim Akzent je eine eigene Zeile für Tupfer und Stich) begrenzt du jede Ebene auf den tiefsten und höchsten Ton deines Instruments. Vorlagen
@@ -300,3 +300,47 @@ MIDI-Routing hängt vom Host ab; andere Hosts sind nicht getestet. Bei Problemen
 MIDI-Export beginnt weiterhin eine neue Szene mit dem aktuellen Wurf und den aktuellen Routen-/Längeneinstellungen. Der Endschalter aus der Live-Wiedergabe wird für diesen Export zurückgesetzt; die zeitliche DAW-Automation wird nicht nachträglich rekonstruiert. Für einen automatisierten Live-Abschluss den MIDI-Ausgang in der DAW aufnehmen.
 
 Keine Homepage-Karte und keine Aufnahme ins Gesamtbundle. Das Repository und sein Release bleiben privat gemäß der Einstellung des Auftraggebers.
+
+## Entwicklung 2.2: optionale Melodie
+
+Die neue Gruppe **MELODIE** ist standardmäßig aus. **Aktiv** schaltet im Score-Modus eine
+monophone Vordergrundstimme auf dem neunten Standardziel (Kanal 9) zu. Tonumfang, Oktave,
+Intensität, Mute/Solo und Kanal sind unabhängig einstellbar. Sie verwendet die gemeinsamen
+Motivfunktionen mit eigenem aufgezeichnetem Material, Zwischenphrasen, Wiederkehr und rhythmischer Variante.
+Während ihrer Vordergrundzuweisung pausiert die Gegenstimme; der bisherige
+Gegenstimme–Arp-Dialog läuft nicht zusätzlich. Bass, Fläche und Arp bleiben Begleitung.
+Melodie aus erhält den bisherigen Underscoring-Modus. Pop/Rock bleibt unverändert.
+Zum Ausprobieren der Wiederkehr mindestens 32 Takte ab der Einführung spielen lassen.
+
+Die Melodie besitzt eigene Schalter **Legato** und **Motiv**, unabhängig von der Gegenstimme.
+Legato verbindet die Noten bis zum nächsten Einsatz, ohne die monophone Fähigkeit zu
+überschreiten; ausgeschaltet bleiben die Noten nach Möglichkeit eine Sechzehntel getrennt.
+Pausen und Harmoniegrenzen bleiben erhalten. Motiv aus erzeugt harmonische Linien ohne
+gezielte Motivwiederkehr. Aktiv aus erzeugt keine Melodienoten. Beide neuen Schalter sind
+standardmäßig an und werden mit dem Projekt gespeichert.
+
+
+Bei aktiver Melodie und eingeschaltetem **Motiv** in Melodie und Gegenstimme kann
+die Gegenstimme sparsam eine Schlussfigur übernehmen: zwei bis drei Töne nach einer
+Pause, höchstens in jeder vierten Zwischenphrase. Zunächst nur im Score-Modus, 4/4,
+ohne Aufbau und mit mindestens viertaktigen Phrasen. Die gesamte Antwort muss mit
+ihren Originalintervallen in eine Harmonie und den Gegenstimmenumfang passen; sonst
+bleibt sie aus. Die Melodie führt währenddessen nicht. Zum gezielten Ausprobieren:
+eigene Folge aus zweimal vier Takten Cmaj7, Intensität etwa 70 %, beide Motivschalter an,
+Melodie aktiv, Aufbau aus. Bei 120 BPM beginnt die erste mögliche Antwort nach 18 Sekunden.
+
+Im aktuellen Entwicklungsstand steht **KOMPONIST** über TONART: Neutral (Vorgabe),
+John Barry und Bernard Herrmann. Die Wahl wird mit dem Projekt gespeichert und steuert
+zunächst ausschließlich die vorhandenen harmonischen Auswahlpräferenzen im Score-Modus.
+Sie wirkt ab der nächsten automatischen Wendungsauswahl; für einen direkten A/B-Vergleich
+mit derselben Variation vom Szenenanfang starten. Pop/Rock bleibt unverändert. Eigene
+Akkorde werden nicht ersetzt, ihr automatischer Begleitstil kann sich jedoch ändern.
+
+Die verbindliche [musikalische Projektausrichtung](docs/MUSICAL_DIRECTION.md) priorisiert spannungsorientiertes Hörspiel-Underscoring bei erhaltener Gesamtbandbreite.
+
+Die verbindliche Stilarchitektur verwendet **einen gemeinsamen Kompositionskern
+mit individuellen Profilen**. SCORE, SYNTH und POP/ROCK können der Orientierung
+in der Oberfläche dienen; Instrumente bleiben frei wählbar. Das vollständige
+Pop/Rock-Mischvokabular bleibt erhalten. Carpenter P1 ist zunächst im bestehenden
+SCORE-Komponistenmenü auswählbar. Kein vollständiger Genre-Umbau und keine separate
+SYNTH-Engine. Details: [Projektausrichtung](docs/MUSICAL_DIRECTION.md).

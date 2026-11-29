@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "runtime_commit": "5ed30a1ef206faa4f10632e27e569b9280e0bb37",
+  "reference": "6e49982",
+  "branch": "develop/composition-core-prototype",
+  "local": {
+    "unique_core_tests_passed": 72,
+    "core_first_run_passed": 71,
+    "initial_timeout": "MusicalExecutionRegression (1500 seconds)",
+    "retry_passed": true,
+    "retry_seconds": 1137.25,
+    "retry_timeout_seconds": 6000,
+    "processor_tests_passed": 15,
+    "goldsmith_processor_cases": 96,
+    "sanitizer_areas_passed": 14,
+    "sanitizer_note": "13 suite areas plus rebuilt Goldsmith after correcting the test setup; final additional quiet-bass seek/block test also passed under ASan/UBSan. No sanitizer error reported.",
+    "package_tests_passed": 7,
+    "other_profile_byte_identical_renders": 939,
+    "goldsmith_paired_renders": 3540,
+    "unintended_other_role_or_cc_changes": 0,
+    "simultaneous_note_off_order_only_cases": 426,
+    "linux_vst3_built": true
+  },
+  "windows": {
+    "workflow_run": 46274660207,
+    "conclusion": "success",
+    "regression_tests_passed": 67,
+    "package_tests_passed": 7,
+    "pluginval_strictness": 8,
+    "pluginval": "SUCCESS",
+    "artifact_id": 15316740126,
+    "artifact_name": "Stromscore-2.2-DEV-5ed30a1-Windows-x64",
+    "artifact_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46274660207/artifacts/15316740126",
+    "artifact_sha256": "716c161574d6082f5d7e873c9019bca363cd99774b2a263b54b524c383b6395c",
+    "plugin_zip_sha256": "a9da3ebf5c47ccb2cb6bb3b48ebe6d5ae92998e97f4f5f74f4877e7e27e65b5a",
+    "downloaded_and_revalidated": true
+  },
+  "musical_acceptance": "Correction awaiting user hearing; reference 6e49982 positively accepted.",
+  "open_studio_one_cases": "Remain open; no conclusive cause inferred.",
+  "release": false,
+  "tag": false
+}

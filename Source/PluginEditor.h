@@ -1,5 +1,6 @@
 #pragma once
 #include "PluginProcessor.h"
+#include "DrumEditor.h"
 
 // Onboard-Hilfe: formatierter Text, scrollbar in einem Viewport (wie bei den anderen Stromschlag-Plugins)
 class HelpView : public juce::Component
@@ -208,6 +209,7 @@ public:
         combo2.setBounds (cx, row (1), cw, 24);         // Arp: Tempo
         legatoButton.setBounds (cx, row (1), cw / 2 - 2, 24);                 // Gegenstimme: Legato und Motiv
         motifButton.setBounds (cx + cw / 2 + 2, row (1), cw - cw / 2 - 2, 24);
+
         combo1.setBounds (cx, row (2), cw, 24);         // Muster
         followButton.setBounds (12, row (3), w - 24, 24);
         intensity.setBounds (12, getHeight() - 64, w - 24, 24);
@@ -228,6 +230,7 @@ public:
     ~RangePanel() override;
     void paint (juce::Graphics& g) override;
     void resized() override;
+
 
 private:
     void timerCallback() override;
@@ -401,6 +404,7 @@ public:
     void showOutputCcRanges (int channel = 1);
     void paint (juce::Graphics&) override;
     void resized() override;
+    void setDrumView(bool visible);
 
 private:
     using APVTS = juce::AudioProcessorValueTreeState;
@@ -426,6 +430,16 @@ private:
     StromscoreProcessor& processor;
     StromLook look;
     juce::Component content;
+    juce::Component musicBody;
+    DrumEditor drumsView;
+    juce::TextButton drumButton;
+    struct DrumLamp final:juce::Component {
+        float activity=0;juce::Colour line,accent;
+        void paint(juce::Graphics& g)override{auto r=getLocalBounds().toFloat().withSizeKeepingCentre(12,12);g.setColour(line);g.fillEllipse(r);if(activity>.02f){g.setColour(accent.withAlpha(juce::jlimit(0.f,1.f,activity)));g.fillEllipse(r);}}
+    } drumLamp;
+    juce::Label drumsLabel;
+    juce::TextButton drumMuteButton,drumSoloButton;
+    std::unique_ptr<APVTS::ButtonAttachment> drumMuteAttachment,drumSoloAttachment;
     float uiScale = 1.0f;
     Theme theme;
     bool sizeReady = false;
@@ -437,10 +451,11 @@ private:
     juce::Label varietyLabel;
     juce::Slider variety;
     std::unique_ptr<APVTS::SliderAttachment> varietyAttachment;
-    juce::Label padLabel, keyLabel, meterLabel, variationLabel, swingLabel, chordLabel, changeLabel, customLabel;
+    juce::Label padLabel, profileLabel, keyLabel, meterLabel, variationLabel, swingLabel, chordLabel, changeLabel, customLabel;
     juce::Slider variation, swing;
     std::unique_ptr<APVTS::SliderAttachment> variationAttachment, swingAttachment;
-    juce::ComboBox keyBox, meterBox, changeBox;
+    juce::ComboBox profileBox, keyBox, meterBox, changeBox;
+    std::unique_ptr<juce::ParameterAttachment> profileAttachment;
     std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;
     juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, passingButton, genreScore, genrePop;
     std::unique_ptr<juce::ParameterAttachment> genreAttachment;
@@ -451,6 +466,8 @@ private:
     ChordDisplay chordDisplay;
 
     LayerView layers[stromscore::kNumLayers];
+    juce::TextButton melodyEnabledButton;
+    std::unique_ptr<APVTS::ButtonAttachment> melodyAttachment, melodyLegatoAttachment, melodyMotifAttachment;
     std::unique_ptr<APVTS::ButtonAttachment> soloAttachment[stromscore::kNumLayers], muteAttachment[stromscore::kNumLayers];
     std::unique_ptr<APVTS::SliderAttachment> intensityAttachment[stromscore::kNumLayers];
     std::unique_ptr<APVTS::ButtonAttachment> followAttachment[3];

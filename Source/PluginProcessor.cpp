@@ -6,6 +6,22 @@ namespace
 thread_local const StromscoreProcessor* publishingMidiAxes = nullptr;
 juce::String u8 (const char* s) { return juce::String (juce::CharPointer_UTF8 (s)); }
 
+void mergeDrumEvents(stromscore::drums::MidiMerge& owners,const juce::MidiBuffer& music,
+                     const stromscore::EventList& drums,juce::MidiBuffer& result)
+{
+    result.clear();auto it=music.cbegin();int d=0;
+    auto emit=[&](int offset,int ch,int note,int velocity){result.addEvent(velocity>0?juce::MidiMessage::noteOn(ch,note,static_cast<juce::uint8>(velocity)):juce::MidiMessage::noteOff(ch,note),offset);};
+    // Existing musical ordering is retained; at equal samples music precedes drums.
+    while(it!=music.cend()||d<drums.size){
+        if(it!=music.cend()&&(d>=drums.size||(*it).samplePosition<=drums.events[d].offset)){
+            const auto e=*it++;const auto m=e.getMessage();
+            if(m.isNoteOnOrOff())owners.note(false,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0,e.samplePosition,emit);
+            else if((m.isAllNotesOff()||m.isAllSoundOff())&&!owners.panic(m.getChannel(),e.samplePosition,emit)){}
+            else result.addEvent(e.data,e.numBytes,e.samplePosition);
+        }else{const auto& e=drums.events[d++];owners.note(true,e.channel,e.note,e.velocity,e.offset,emit);}
+    }
+}
+
 juce::AudioParameterFloatAttributes percent()
 {
     return juce::AudioParameterFloatAttributes()
@@ -14,14 +30,21 @@ juce::AudioParameterFloatAttributes percent()
 }
 }
 
+juce::StringArray StromscoreProcessor::profileNames()
+{
+    juce::StringArray names;
+    for(const auto& profile:stromscore::composition::compositionProfiles)names.add(profile.name);
+    return names;
+}
+
 juce::StringArray StromscoreProcessor::keyNames()
 {
     return { "C", u8 ("C♯ / D♭"), "D", u8 ("D♯ / E♭"), "E", "F", u8 ("F♯ / G♭"), "G", u8 ("G♯ / A♭"), "A", u8 ("A♯ / B♭"), "B" };
 }
 juce::StringArray StromscoreProcessor::meterNames()  { return { "Vom Projekt", "4/4", "3/4", "6/8", "5/4", "7/8", "5/8", "12/8" }; }
-juce::StringArray StromscoreProcessor::layerNames()  { return { u8 ("Fläche"), "Bass", "Arp", "Akzent", "Gegenstimme" }; }
-juce::StringArray StromscoreProcessor::outputNames() { return { u8 ("Fläche lang"), u8 ("Fläche kurz"), "Bass lang", "Bass kurz", "Arp", "Akzent Tupfer", "Akzent Stich", "Gegenstimme" }; }
-juce::String StromscoreProcessor::rangeName (int r) { return r == 3 ? juce::String ("Akzent Tupfer") : r == 5 ? juce::String ("Akzent Stich") : layerNames()[juce::jlimit (0, 4, r)]; }
+juce::StringArray StromscoreProcessor::layerNames()  { return { u8 ("Fläche"), "Bass", "Arp", "Akzent", "Gegenstimme", "Melodie" }; }
+juce::StringArray StromscoreProcessor::outputNames() { return { u8 ("Fläche lang"), u8 ("Fläche kurz"), "Bass lang", "Bass kurz", "Arp", "Akzent Tupfer", "Akzent Stich", "Gegenstimme", "Melodie" }; }
+juce::String StromscoreProcessor::rangeName (int r) { return r == 6 ? juce::String("Melodie") : r == 3 ? juce::String ("Akzent Tupfer") : r == 5 ? juce::String ("Akzent Stich") : layerNames()[juce::jlimit (0, 4, r)]; }
 juce::StringArray StromscoreProcessor::channelNames() { juce::StringArray a; for (int i = 1; i <= 16; ++i) a.add ("Kanal " + juce::String (i)); return a; }
 juce::StringArray StromscoreProcessor::padPatternNames()  { return { "Auto", "Gehalten", u8 ("Schläge"), "Puls", "Staccato", "Gated" }; }
 juce::StringArray StromscoreProcessor::genreNames()       { return { "Score", "80er Pop-Rock" }; }
@@ -88,6 +111,8 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
     }
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "durchgaenge", 1 }, u8 ("Durchgänge"), false));
     layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "genre", 1 }, "Genre", genreNames(), 0));
+    layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumMute", 1 }, "Drums Mute", false));
+    layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumSolo", 1 }, "Drums Solo", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "dynamikCc", 1 }, "Dynamik per CC", false));
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "abwechslung", 1 }, "Abwechslung", NormalisableRange<float> (0.0f, 1.0f), 0.5f, percent()));
     for (int i = 0; i < 3; ++i)
@@ -119,9 +144,9 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
     for (int i = 0; i < stromscore::kNumRanges; ++i)
     {
         const String n (i + 1);
-        layout.add (std::make_unique<AudioParameterBool> (ParameterID { "umfang" + n, 1 }, rangeName (i) + " Tonumfang", false));
-        layout.add (std::make_unique<AudioParameterInt> (ParameterID { "tief" + n, 1 }, rangeName (i) + u8 (" tiefster Ton"), 0, 127, 0, noteAttr));
-        layout.add (std::make_unique<AudioParameterInt> (ParameterID { "hoch" + n, 1 }, rangeName (i) + u8 (" höchster Ton"), 0, 127, 127, noteAttr));
+        layout.add (std::make_unique<AudioParameterBool> (ParameterID { "umfang" + n, 1 }, rangeName (i) + " Tonumfang", i==6));
+        layout.add (std::make_unique<AudioParameterInt> (ParameterID { "tief" + n, 1 }, rangeName (i) + u8 (" tiefster Ton"), 0, 127, i==6?60:0, noteAttr));
+        layout.add (std::make_unique<AudioParameterInt> (ParameterID { "hoch" + n, 1 }, rangeName (i) + u8 (" höchster Ton"), 0, 127, i==6?84:127, noteAttr));
     }
     // Per-channel ranges: sharing a MIDI channel necessarily shares its controllers.
     for (int ch = 1; ch <= 16; ++ch)
@@ -146,6 +171,9 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "haerte", 1 }, u8 ("Härte"), NormalisableRange<float> (0.0f, 1.0f), 0.5f, percent()));
     layout.add (std::make_unique<AudioParameterInt> (ParameterID { "szenenLaenge", 1 }, u8("Szenenlänge"), 0, 4096, 0));
     layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "ende", 1 }, "Ende", endingNames(), 1));
+    layout.add(std::make_unique<AudioParameterBool>(ParameterID{"melodieLegato",1},"Melodie Legato",true));
+    layout.add(std::make_unique<AudioParameterBool>(ParameterID{"melodieMotiv",1},"Melodie Motiv",true));
+    layout.add(std::make_unique<AudioParameterBool>(ParameterID{"melodie",1},"Melodie aktiv",false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "motiv", 1 }, "Gegenstimme Motiv", true));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "fahrt", 1 }, "Fahrt", false));
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "fahrtX", 1 }, u8 ("Fahrt Ziel Färbung"), NormalisableRange<float> (0.0f, 1.0f), 0.8f, percent()));
@@ -170,6 +198,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
         layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "weg"+String(i)+axis, 1 }, "Wegpunkt "+String(i+1)+axis, NormalisableRange<float>(0,1), .5f));
     for (int i=0;i<5;++i) for (auto axis : { "X", "Y" })
         layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "bogen"+String(i)+axis, 1 }, "Bogen "+String(i+1)+axis, NormalisableRange<float>(-1,1), 0));
+    layout.add(std::make_unique<AudioParameterChoice>(ParameterID{"komponist",1},"Stil",profileNames(),0));
     return layout;
 }
 
@@ -183,6 +212,7 @@ StromscoreProcessor::StromscoreProcessor()
         for (int edge = 0; edge < 2; ++edge)
             for (int ch = 0; ch < 16; ++ch)
                 pCcRange[kind][edge][ch] = apvts.getRawParameterValue ("cc" + juce::String (kind) + (edge == 0 ? "Lo" : "Hi") + juce::String (ch + 1));
+    pProfile = apvts.getRawParameterValue ("komponist");
     pKey = apvts.getRawParameterValue ("key");
     for (int i = 0; i < 3; ++i)
     {
@@ -193,6 +223,7 @@ StromscoreProcessor::StromscoreProcessor()
     pSwing = apvts.getRawParameterValue ("swing");
     pVariation = apvts.getRawParameterValue ("variation");
     pPreview = apvts.getRawParameterValue ("preview");
+    pDrumMute=apvts.getRawParameterValue("drumMute");pDrumSolo=apvts.getRawParameterValue("drumSolo");
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
         const juce::String n (i + 1);
@@ -230,6 +261,8 @@ StromscoreProcessor::StromscoreProcessor()
     pSceneLen = apvts.getRawParameterValue ("szenenLaenge");
     pEnding = apvts.getRawParameterValue ("ende");
     pMotif = apvts.getRawParameterValue ("motiv");
+    pMelody=apvts.getRawParameterValue("melodie");
+    pMelodyLegato=apvts.getRawParameterValue("melodieLegato");pMelodyMotif=apvts.getRawParameterValue("melodieMotiv");
     pDrive = apvts.getRawParameterValue ("fahrt");
     pDriveX = apvts.getRawParameterValue ("fahrtX");
     pDriveY = apvts.getRawParameterValue ("fahrtY");
@@ -262,6 +295,7 @@ void StromscoreProcessor::prepareToPlay (double sampleRate, int)
 {
     currentRate = sampleRate;
     inputBuffer.ensureSize (65536); sliceBuffer.ensureSize (65536); thruBuffer.ensureSize (65536);
+    drumMerged.ensureSize (131072);
     flushPending = true;
     generator.reset();
     previewGenerator.reset(); previewRunning = false;
@@ -277,6 +311,8 @@ void StromscoreProcessor::reset()
 stromscore::Settings StromscoreProcessor::currentSettings() const
 {
     stromscore::Settings s;
+    const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,juce::roundToInt(pProfile->load()));
+    s.profile=stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id;
     s.key = juce::roundToInt (pKey->load());
     s.x = axisLive[0].load(); s.y = axisLive[1].load(); s.z = axisLive[2].load();
     static constexpr int nums[] = { 0, 4, 3, 6, 5, 7, 5, 12 };
@@ -318,6 +354,8 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
         s.octave[i] = juce::roundToInt (pOctave[i]->load()) - 2;
     for (int i = 0; i < stromscore::kNumOutputs; ++i)
         s.channel[i] = juce::jlimit (1, 16, juce::roundToInt (pChannel[i]->load()) + 1);
+    s.melody=pMelody->load()>=.5f;
+    s.melodyLegato=pMelodyLegato->load()>=.5f;s.melodyMotif=pMelodyMotif->load()>=.5f;
     s.legato = pLegato->load() >= 0.5f;
     for (int i = 0; i < stromscore::kNumRanges; ++i)
     {
@@ -353,7 +391,19 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     for(int i=0;i<5;++i) s.route.bends[(size_t)i]={pBend[2*i]->load(),pBend[2*i+1]->load()};
     s.stichFixed = juce::roundToInt (pStichMode->load()) == 0;
     s.stichNote = juce::jlimit (0, 127, juce::roundToInt (pStichNote->load()));
+    s.policy=stromscore::composition::policyForContext(s.profile,s.genre==stromscore::GenreScore);
+    // Listening mask only: never write the stored musical activation/mute parameters.
+    // Like an unavailable melody, a disabled drum module does not join the solo group.
+    if(drums.outputEnabled()&&pDrumSolo->load()>=.5f&&!stromscore::hasSolo(s))
+        for(auto& mute:s.mute)mute=true;
     return s;
+}
+
+bool StromscoreProcessor::drumOutputAudible() const
+{
+    if(!drums.outputEnabled())return false;
+    const bool solo=pDrumSolo->load()>=.5f;
+    return stromscore::hasSolo(currentSettings())||solo ? solo : pDrumMute->load()<.5f;
 }
 
 // Controller am MIDI-Eingang (z. B. Nuances-Fader) bewegen Faerbung, Intensitaet und Unruhe
@@ -510,6 +560,14 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     events.clear();
     if (wasBypassed) { generator.reset(); wasBypassed = false; }
     const bool shouldFlush = flushPending.exchange (false);
+    drums.tryRead(drumSettings,drumRevision);
+    drumEvents.clear();
+    if(!drumMixActive&&((drumSettings.enabled&&t.playing)||drumSequencer.active())){
+        drumMixer.prime([this](int ch){auto notes=sounding[ch]|thruSounding[ch];
+            if(auditionNote>=0&&(auditionMask&(1<<ch)))notes.set(static_cast<size_t>(auditionNote));return notes;});
+        drumMixActive=true;
+    }
+    if(shouldFlush&&drumMixActive)drumSequencer.stop(drumEvents);
     thruBuffer.clear();
     if (shouldFlush)
     {
@@ -522,6 +580,28 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if (shouldFlush) flushSounding (midi, false);
     hostPlaying.store (t.playing);
     const auto settings = currentSettings();
+    const bool drumSolo=pDrumSolo->load()>=.5f;
+    drumAudible=drumSettings.enabled&&((stromscore::hasSolo(settings)||drumSolo)?drumSolo:pDrumMute->load()<.5f);
+    if(!drumAudible)drumActivity.store(0.0f,std::memory_order_relaxed);
+    uint32_t configuredCcChannels = 0;
+    for (int channel : settings.channel) configuredCcChannels |= 1u << (channel - 1);
+    if (ccOutputWasEnabled && ! settings.dynamics)
+    {
+        // Restore only our two last active controller assignments. No CC121,
+        // range mapping, parameter writes or reset of unrelated controllers.
+        const auto destinations = configuredCcChannels | ccResetChannels;
+        for (int channel = 1; channel <= 16; ++channel) if (destinations & (1u << (channel - 1)))
+        {
+            if (ccResetDynamics > 0) midi.addEvent (juce::MidiMessage::controllerEvent (channel, ccResetDynamics, 127), 0);
+            if (ccResetExpression > 0 && ccResetExpression != ccResetDynamics) midi.addEvent (juce::MidiMessage::controllerEvent (channel, ccResetExpression, 127), 0);
+        }
+    }
+    ccOutputWasEnabled = settings.dynamics;
+    if (settings.dynamics)
+    {
+        ccResetDynamics = settings.ccDynamics; ccResetExpression = settings.ccExpression;
+        ccResetChannels = configuredCcChannels;
+    }
     meterNum.store (settings.meterNum); meterDen.store (settings.meterDen);
     generator.process (t, settings, audio.getNumSamples(), events);
     if (events.overflow)
@@ -572,6 +652,18 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         flushSounding (midi, wasPlaying);
     wasPlaying = t.playing;
     midi.addEvents (thruBuffer, 0, -1, 0);   // durchgeleitete Tasten und Vorhoeren nach dem Aufraeumen, damit sie nicht gleich enden
+    finishDrumSlice(t,audio.getNumSamples(),midi);
+}
+
+void StromscoreProcessor::finishDrumSlice(const stromscore::Transport& t,int samples,juce::MidiBuffer& midi,bool forceStop)
+{
+    if(!drumMixActive)return; // Disabled: preserve the complete existing MIDI bytes and ordering.
+    if(forceStop)drumSequencer.stop(drumEvents);else drumSequencer.process(t,drumSettings,samples,drumEvents,drumAudible);
+    if(forceStop)drumActivity.store(0.0f,std::memory_order_relaxed);
+    else for(int i=0;i<drumEvents.size;++i)if(drumEvents.events[i].velocity>0)drumActivity.store(1.0f,std::memory_order_relaxed);
+    mergeDrumEvents(drumMixer,midi,drumEvents,drumMerged);midi.swapWith(drumMerged);
+    drumPlayhead.store(drumSequencer.playhead,std::memory_order_relaxed);
+    if((!drumSettings.enabled||!t.playing)&&!drumSequencer.active())drumMixActive=false;
 }
 
 int StromscoreProcessor::channelMaskForRange (int r) const
@@ -769,13 +861,18 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
     {
         generator.reset();
         previewGenerator.reset(); previewRunning = false;
-        flushAdditionalVoices (midi);
-        flushSounding (midi, true);
+        auto& output = drumMixActive ? sliceBuffer : midi;
+        output.clear();
+        flushAdditionalVoices (output);
+        flushSounding (output, true);
         for (auto& b : thruSounding) b.reset();
         thruActiveMask = 0;
         preview.reset();
         wasPlaying = false;
         wasBypassed = true;
+        drumEvents.clear();stromscore::Transport stopped;
+        finishDrumSlice(stopped,audio.getNumSamples(),output,true);
+        if (&output != &midi) midi.addEvents(output,0,-1,0);
     }
 }
 
@@ -794,6 +891,13 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
     state.setProperty ("ccAusdruck", ccOut[1].load(), nullptr);
     state.setProperty ("exportTakte", exportBars.load(), nullptr);
     state.setProperty ("targetSet", targetSet.load(), nullptr);
+    auto oldDrums=state.getChildWithName("DRUMS");if(oldDrums.isValid())state.removeChild(oldDrums,nullptr);
+    const auto d=drums.document();juce::ValueTree drumTree("DRUMS");
+    drumTree.setProperty("enabled",d.settings.enabled,nullptr);drumTree.setProperty("channel",d.settings.channel,nullptr);drumTree.setProperty("length",d.settings.length,nullptr);
+    for(int i=0;i<stromscore::drums::tracks;++i){juce::ValueTree row("LANE");const auto& lane=d.settings.lanes[i];
+        row.setProperty("name",d.names[i],nullptr);row.setProperty("note",lane.note,nullptr);row.setProperty("velocity",lane.velocity,nullptr);row.setProperty("mute",lane.mute,nullptr);
+        row.setProperty("steps",juce::String::toHexString(static_cast<juce::int64>(lane.steps)),nullptr);drumTree.addChild(row,-1,nullptr);}
+    state.addChild(drumTree,-1,nullptr);
     if (auto xml = state.createXml())
         copyXmlToBinary (*xml, destData);
 }
@@ -805,6 +909,18 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
+            // A V1 project without the newly introduced listening switches starts unmuted.
+            for(const char* id:{"drumMute","drumSolo"})if(!state.getChildWithProperty("id",id).isValid()){
+                juce::ValueTree parameter("PARAM");parameter.setProperty("id",id,nullptr);parameter.setProperty("value",0.f,nullptr);state.addChild(parameter,-1,nullptr);
+            }
+            DrumState::Document d;const auto tree=state.getChildWithName("DRUMS");
+            if(tree.isValid()){
+                d.settings.enabled=static_cast<bool>(tree.getProperty("enabled",false));d.settings.channel=static_cast<int>(tree.getProperty("channel",10));d.settings.length=static_cast<int>(tree.getProperty("length",16));
+                for(int i=0;i<std::min(stromscore::drums::tracks,tree.getNumChildren());++i){const auto row=tree.getChild(i);auto& lane=d.settings.lanes[i];
+                    d.names[i]=row.getProperty("name",d.names[i]).toString();lane.note=static_cast<int>(row.getProperty("note",lane.note));lane.velocity=static_cast<int>(row.getProperty("velocity",100));
+                    lane.mute=static_cast<bool>(row.getProperty("mute",false));lane.steps=static_cast<uint64_t>(row.getProperty("steps","0").toString().getHexValue64());}
+            }
+            drums.replace(d);
             uiTheme.store ((int) state.getProperty ("theme", 0) == 1 ? 1 : 0);
             uiWidth.store (juce::jlimit (kUiWidth / 2, kUiWidth * 3, (int) state.getProperty ("uiW", kUiWidth)));
             ccNumber[0].store (juce::jlimit (0, 127, (int) state.getProperty ("ccFaerbung", 11)));
@@ -843,40 +959,56 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
         && settings.sceneBars <= bars;
     const double quarters = requestedQuarters + (finalHitIncluded ? stromscore::kStep * 4.0 : 0.0);
     const double samplesPerQuarter = sr * 60.0 / bpm;
-    constexpr int tpq = 960;
+    constexpr int tpq = stromscore::musicaltime::ticksPerQuarter;
 
     stromscore::Generator gen;
     gen.reset();
     auto events = std::make_unique<stromscore::EventList>();
+    const auto drumConfig=drums.document().settings;
+    const bool drumAudition=drumOutputAudible();
+    stromscore::drums::Sequencer drumGen;stromscore::drums::MidiMerge owners;
+    stromscore::EventList drumFileEvents;juce::MidiBuffer musicFileEvents,mergedFileEvents;
+    owners.prime([](int){return std::bitset<128>{};});
     juce::MidiMessageSequence tracks[16];   // je MIDI-Kanal
     stromscore::Transport t;
     t.playing = true; t.bpm = bpm; t.sampleRate = sr;
-    auto collect = [&] (double blockPpq)
+    auto collect = [&] (double blockPpq,int count,bool stopping=false)
     {
+        if(drumConfig.enabled){
+            musicFileEvents.clear();drumFileEvents.clear();
+            for(int i=0;i<events->size;++i){const auto& e=events->events[i];
+                musicFileEvents.addEvent(e.type?juce::MidiMessage::controllerEvent(e.channel,e.note,e.velocity):e.velocity?juce::MidiMessage::noteOn(e.channel,e.note,static_cast<juce::uint8>(e.velocity)):juce::MidiMessage::noteOff(e.channel,e.note),e.offset);}
+            auto dt=t;dt.ppq=blockPpq;dt.playing=!stopping;drumGen.process(dt,drumConfig,count,drumFileEvents,drumAudition);
+            mergeDrumEvents(owners,musicFileEvents,drumFileEvents,mergedFileEvents);
+            for(auto e:mergedFileEvents){auto m=e.getMessage();const auto at=stromscore::musicaltime::fromQuarters(std::min(quarters,blockPpq+e.samplePosition/samplesPerQuarter));
+                m.setTimeStamp(static_cast<double>(at.value));tracks[m.getChannel()-1].addEvent(m);}
+            return;
+        }
         for (int i = 0; i < events->size; ++i)
         {
             const auto& e = events->events[(size_t) i];
-            const double tick = std::min (quarters, blockPpq + (double) e.offset / samplesPerQuarter) * tpq;
+            const auto tick = stromscore::musicaltime::fromQuarters(std::min (quarters, blockPpq + (double) e.offset / samplesPerQuarter));
             const int ch = juce::jlimit (0, 15, (int) e.channel - 1);
             juce::MidiMessage m = e.type == 1 ? juce::MidiMessage::controllerEvent (e.channel, e.note, e.velocity)
                                 : e.velocity > 0 ? juce::MidiMessage::noteOn (e.channel, e.note, (juce::uint8) e.velocity)
                                                  : juce::MidiMessage::noteOff (e.channel, e.note);
-            m.setTimeStamp (std::round (tick));
+            m.setTimeStamp (static_cast<double>(tick.value));
             tracks[ch].addEvent (m);
         }
     };
-    for (double ppq = 0.0; ppq < quarters - 1e-9; ppq += block / samplesPerQuarter)
+    const auto totalSamples = static_cast<int64_t>(std::ceil(quarters * samplesPerQuarter));
+    for (int64_t at = 0; at < totalSamples; at += block)
     {
-        t.ppq = ppq;
-        const int n = (int) std::min ((double) block, std::ceil ((quarters - ppq) * samplesPerQuarter));
+        t.ppq = static_cast<double>(at) / samplesPerQuarter;
+        const int n = static_cast<int>(std::min<int64_t>(block,totalSamples-at));
         events->clear();
         gen.process (t, settings, std::max (1, n), *events);
-        collect (ppq);
+        collect (t.ppq,n);
     }
     stromscore::Transport stop;
     events->clear();
     gen.process (stop, settings, block, *events);   // alle Noten am Ende beenden
-    collect (quarters);
+    collect (quarters,block,true);
 
     juce::MidiFile file;
     file.setTicksPerQuarterNote (tpq);
@@ -889,7 +1021,8 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     {
         juce::StringArray names;
         for (int o = 0; o < stromscore::kNumOutputs; ++o)
-            if (settings.channel[o] == ch + 1) names.add (outputNames()[o]);
+            if (settings.channel[o] == ch + 1 && (o!=stromscore::OutMelody || stromscore::melodyAvailable(settings))) names.add (outputNames()[o]);
+        if(drumConfig.enabled&&drumConfig.channel==ch+1)names.add("Drums");
         if (names.isEmpty()) continue;
         juce::MidiMessageSequence seq;
         seq.addEvent (juce::MidiMessage::textMetaEvent (3, names.joinIntoString (" + ") + " (Kanal " + juce::String (ch + 1) + ")"));

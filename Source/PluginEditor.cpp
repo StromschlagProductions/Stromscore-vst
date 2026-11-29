@@ -5,13 +5,14 @@ namespace
 {
 juce::String u8 (const char* s) { return juce::String (juce::CharPointer_UTF8 (s)); }
 
-const char* kLayerTitle[stromscore::kNumLayers] = { "FLÄCHE", "BASS", "ARP", "AKZENTE", "GEGENSTIMME" };
+const char* kLayerTitle[stromscore::kNumLayers] = { "FLÄCHE", "BASS", "ARP", "AKZENTE", "GEGENSTIMME", "MELODIE" };
 const char* kLayerTip[stromscore::kNumLayers] = {
     "Fläche: Akkorde, gehalten oder als kurze Schläge, Puls, Staccato und Gated. Gehaltene Akkorde gehen auf den Kanal für lang, alle kurzen Muster auf den für kurz. Stellst du beide auf denselben Kanal, spielt alles auf einem Instrument.",
     "Bass: Grundton der Akkorde in verschiedenen Mustern. Gehalten, Halbe und Orgelpunkt gehen auf den Kanal für lang, alle anderen Muster auf den für kurz. Stellst du beide auf denselben Kanal, spielt alles auf einem Instrument.",
     "Arp: gebrochene Akkorde und Figuren, auch als Ostinato.",
     "Akzent: gelegentliche kurze Einwürfe, nie ein stehender Ton. Der Tupfer spielt einzelne hohe Töne auf Zwischenzeiten, etwa für Celesta, Glocken oder Pizzicato. Der Stich ist ein einzelner kurzer Schlag an Akkordwechseln und am Ende der Phrase: fest auf einer Taste, etwa für eine Pauke oder große Trommel, oder auf dem Grundton des Akkords, etwa für Klavier oder einen Synth-Stab. Bei wenig Intensität spielt nur der Tupfer, mit mehr kommt der Stich dazu und antwortet. Bei Unruhe kommt ein fremder, reibender Ton in der Mitte des Akkords hinzu.",
-    "Gegenstimme: die einzige lange Linie, in mittlerer Lage. Sie geht schrittweise von Akkord zu Akkord, bewegter mit mehr Intensität, bei Unruhe mit Vorhalten. Gedacht für Horn, Cello, Oboe oder ein Lead-Instrument." };
+    "Gegenstimme: eine begleitende melodische Linie, in mittlerer Lage. Sie geht schrittweise von Akkord zu Akkord, bewegter mit mehr Intensität, bei Unruhe mit Vorhalten. Gedacht für Horn, Cello, Oboe oder ein Lead-Instrument.",
+    "Optionale Vordergrundmelodie. Standardmaessig aus; Dialog pausiert beim Fuehren." };
 }
 
 // ---------------------------------------------------------------- Stimmungsfeld
@@ -668,16 +669,16 @@ private:
 class WendungInfoPanel final : public juce::Component
 {
 public:
-    WendungInfoPanel (int genre, int selected, int key) : tonic (key)
+    WendungInfoPanel (int genre, int selected, int key, stromscore::composition::ProfileId profile) : tonic (key), profile(profile)
     {
         setSize (650, 410); addAndMakeVisible (choices); addAndMakeVisible (details);
         details.setMultiLine (true); details.setReadOnly (true); details.setScrollbarsShown (true); details.setCaretVisible (false);
         details.setFont (juce::FontOptions (14.0f));
         for (int g = 0; g < 2; ++g)
-            for (int i = 0; i < stromscore::wendungCount (g); ++i)
-                choices.addItem (u8 (g == 0 ? "Score · " : "Pop-Rock · ") + u8 (stromscore::wendungAt (g, i).name), 1 + g * 100 + i);
+            for (int i = 0; i < stromscore::wendungCount (g,profile); ++i)
+                choices.addItem (u8 (g == 0 ? "Score · " : "Pop-Rock · ") + u8 (stromscore::wendungAt (g, i,profile).name), 1 + g * 100 + i);
         choices.onChange = [this] { update(); };
-        choices.setSelectedId (1 + genre * 100 + juce::jlimit (0, stromscore::wendungCount (genre) - 1, selected), juce::dontSendNotification);
+        choices.setSelectedId (1 + genre * 100 + juce::jlimit (0, stromscore::wendungCount (genre,profile) - 1, selected), juce::dontSendNotification);
         update();
     }
     void paint (juce::Graphics& g) override { g.fillAll (getLookAndFeel().findColour (juce::PopupMenu::backgroundColourId)); }
@@ -686,8 +687,8 @@ private:
     void update()
     {
         const int id = choices.getSelectedId() - 1, genre = id / 100, index = id % 100;
-        const auto& w = stromscore::wendungAt (genre, index);
-        const auto& info = genre == 0 ? kScoreInfo[index] : kPopInfo[index];
+        const auto& w = stromscore::wendungAt (genre, index,profile);
+        const auto& info = genre == 0 ? scoreProfileInfo(profile,index) : kPopInfo[index];
         juce::String t = u8 (w.name) + "\n\nHarmonik (aktuelle Tonart):\n";
         char chord[96];
         for (int c = 0; c < w.n; ++c)
@@ -706,6 +707,7 @@ private:
         details.setText (t, false);
     }
     int tonic;
+    stromscore::composition::ProfileId profile;
     juce::ComboBox choices;
     juce::TextEditor details;
 };
@@ -811,8 +813,8 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Im Menü des CC-Knopfs schaltest du unter „Ausgabe an die Spuren“ die Dynamik ein. Dann bekommt jeder benutzte Kanal CC 1 (Dynamik) und CC 11 (Ausdruck), wie es Orchester-Libraries erwarten; beide Nummern lassen sich dort ändern oder abschalten. Der Grundwert folgt der Intensität, darauf liegen atmende Bögen von einem bis vier Vierteln, im Score weiter und bei Unruhe mit einem Akzent beim Akkordwechsel, im Pop-Rock fast flach. Das ist getrennt von den Controllern am Eingang: Dein Controller bewegt das Stimmungsfeld, die Ausgabe geht an deine Instrumente. Für Synth-Klänge lässt du die Dynamik besser aus, weil CC 1 dort oft ein Vibrato steuert.");
 
     head ("Gegenstimme");
-    body ("Die fünfte Ebene ist die einzige lange Linie, gedacht für Horn, Cello, Oboe oder ein Lead-Instrument. Sie liegt in der Mitte, zwischen Tupfer und Stich, damit sich nichts überschneidet. Sie geht schrittweise auf Akkordtönen von Akkord zu Akkord und bevorzugt Terz und Septime. In dunkler Färbung neigt sie nach unten, in heller nach oben. Bei wenig Intensität wechselt sie nur mit den Akkorden, bei mehr alle zwei Takte, aufgewühlt in Halben. Bei Unruhe kommt sie mit einem Vorhalt von oben in den Akkord. Mit LEGATO überlappen die Töne um eine Sechzehntelnote, damit Legato-Instrumente sie gebunden spielen; ohne setzen sie kurz vor dem nächsten Ton ab. Sie ist keine fertige Melodie, sondern ein roter Faden für deine eigene.");
-    body ("Mit MOTIV spielt die Gegenstimme am Anfang jeder Phrase eine kurze Figur aus drei bis fünf Tönen, die ersten zwei Takte lang. Die Figur ist gewürfelt (NEU WÜRFELN bei SZENE) und kehrt wieder, im Wechsel der Phrasen abgewandelt: wie zuvor, einen Akkordton höher, mit umgekehrter Richtung, mit höherem Schluss. Die Töne sind Stufen auf den Akkordtönen, so passt sich die Figur jeder Harmonie an. Bei wenig Intensität fallen die letzten Töne weg. Danach geht die ruhige Linie weiter. Im Pop-Rock spielt statt des Motivs die Hook-Linie.");
+    body ("Die fünfte Ebene ist eine begleitende melodische Linie, gedacht für Horn, Cello, Oboe oder ein Lead-Instrument. Sie liegt in der Mitte, zwischen Tupfer und Stich, damit sich nichts überschneidet. Sie geht schrittweise auf Akkordtönen von Akkord zu Akkord und bevorzugt Terz und Septime. In dunkler Färbung neigt sie nach unten, in heller nach oben. Bei wenig Intensität wechselt sie nur mit den Akkorden, bei mehr alle zwei Takte, aufgewühlt in Halben. Bei Unruhe kommt sie mit einem Vorhalt von oben in den Akkord. Mit LEGATO überlappen die Töne um eine Sechzehntelnote, damit Legato-Instrumente sie gebunden spielen; ohne setzen sie kurz vor dem nächsten Ton ab. Sie ist keine fertige Melodie, sondern ein roter Faden für deine eigene.");
+    body ("Mit MOTIV merkt sich die Gegenstimme im Score-Modus eine tatsächlich gespielte kurze Figur. Nach einer ganzen Zwischenphrase ohne Gegenstimme kehrt diese Figur wieder; danach wechseln Pause und Wiederkehr. Rhythmus und Intervallkontur stammen aus dem gespeicherten Motiv, die Tonhöhen passen sich Akkord und Tonumfang an. Ein neuer Szenenstart leert das Gedächtnis. Ohne bekannte Vorgeschichte beginnt ein Positionssprung gegebenenfalls eine neue Einführung. Im Pop-Rock bleibt die Hook-Linie erhalten. Aus: die normale Gegenstimme.");
 
     head ("Durchgänge");
     body ("Mit DURCHGÄNGE erklingt bei viel Intensität (ab 60 %) auf dem letzten Schlag eines Akkords kurz die Dominante des nächsten Akkords. Das zieht in den Wechsel hinein. Es gilt für Wendungen und eigene Folge und lässt sich jederzeit abschalten.");
@@ -847,7 +849,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
 
 // ---------------------------------------------------------------- Editor
 
-StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p)
+StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p), drumsView(p)
 {
     addAndMakeVisible (content);
     setResizable (true, true);
@@ -866,6 +868,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         content.addAndMakeVisible (l);
     };
     label (padLabel, u8 ("STIMMUNG"), juce::Justification::centredLeft);
+    label (profileLabel, "STIL", juce::Justification::centredLeft);
     label (keyLabel, "TONART", juce::Justification::centredLeft);
     label (meterLabel, "TAKT", juce::Justification::centredLeft);
     label (variationLabel, "VARIATION", juce::Justification::centredLeft);
@@ -895,7 +898,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         pad.numHover = n;
         for (int i = 0; i < n; ++i)
         {
-            const auto& wd = stromscore::wendungAt (st.genre, c[i]);
+            const auto& wd = stromscore::wendungAt (st.genre, c[i],st.profile);
             pad.hover[i] = { juce::String (juce::CharPointer_UTF8 (wd.name)), wd.x, wd.y };
         }
         pad.repaint();
@@ -943,6 +946,17 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     content.addAndMakeVisible (swing);
     swingAttachment = std::make_unique<APVTS::SliderAttachment> (processor.apvts, "swing", swing);
 
+    // Menu order is presentation only. Item IDs retain the parameter's stable identities.
+    const auto profileNames=StromscoreProcessor::profileNames();
+    for(int id:{0,3,1,6,2,4,5})profileBox.addItem(profileNames[id],id+1);
+    profileBox.setName("Stil");profileBox.setComponentID("komponist");
+    profileLabel.setComponentID("komponistLabel");
+    profileBox.setTooltip(u8("Neutral: freie Komposition. John Barry: eigenes Score-Vokabular. John Williams: charakteristische Harmonik und koordinierte Bass-/Kurzflächenfiguren. Herrmann: bisherige Harmoniepräferenzen. Profilwechsel beginnt eine neue musikalische Planung. Manuelle Spielweisen und eigene Akkorde bleiben erhalten. Pop-Rock bleibt unverändert."));
+    content.addAndMakeVisible(profileBox);
+    profileAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("komponist"),
+        [this](float value){profileBox.setSelectedId(juce::roundToInt(value)+1,juce::dontSendNotification);});
+    profileBox.onChange=[this]{if(profileBox.getSelectedId()>0)profileAttachment->setValueAsCompleteGesture(static_cast<float>(profileBox.getSelectedId()-1));};
+    profileAttachment->sendInitialUpdate();
     keyBox.addItemList (StromscoreProcessor::keyNames(), 1);
     meterBox.addItemList (StromscoreProcessor::meterNames(), 1);
     content.addAndMakeVisible (keyBox);
@@ -1011,7 +1025,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     chordDisplay.onBarEnd = [this] (int axis) { axisAttachment[axis]->endGesture(); };
 
     // Ebenen
-    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter };
+    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody };
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
         auto& lv = layers[i];
@@ -1054,7 +1068,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         octaveAttachment[i] = std::make_unique<APVTS::ComboBoxAttachment> (processor.apvts, "oct" + n, lv.octBox);
 
         // Tonumfang: je Ebene, beim Akzent getrennt fuer Tupfer und Stich
-        const int r0 = i;
+        const int r0 = i==stromscore::kMelodie?6:i;
         lv.rangeButton.setVisible (true);
         lv.rangeButton.setName ("Umfang" + juce::String (r0 + 1));
         lv.rangeButton.onClick = [this, r0] { showRangePanel (r0); };
@@ -1112,8 +1126,20 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     layers[4].motifButton.setVisible (true);
     layers[4].motifButton.setClickingTogglesState (true);
     layers[4].motifButton.setButtonText ("Motiv");
-    layers[4].motifButton.setTooltip (u8 ("Motiv: am Anfang jeder Phrase spielt die Gegenstimme eine kurze Figur aus drei bis fünf Tönen, gewürfelt mit „Neu würfeln“. Sie kehrt wieder und wird abgewandelt: wie zuvor, einen Akkordton höher, umgekehrt, mit höherem Schluss. Die Töne folgen der Harmonie. Bei wenig Intensität fallen die letzten Töne weg. Aus: nur die ruhige Linie."));
+    layers[4].motifButton.setTooltip (u8 ("Score-Motiv: gespielte Figur merken, eine ganze Phrase pausieren und anschließend wieder aufnehmen. Rhythmus bleibt, Töne folgen Harmonie und Umfang. Neuer Szenenstart leert das Gedächtnis. Pop-Rock: Hook-Linie."));
     motifAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "motiv", layers[4].motifButton);
+    auto& melody=layers[stromscore::kMelodie];
+    melody.rowLabel[1]="Linie";
+    melody.legatoButton.setVisible(true);melody.legatoButton.setClickingTogglesState(true);melody.legatoButton.setButtonText("Legato");
+    melody.motifButton.setVisible(true);melody.motifButton.setClickingTogglesState(true);melody.motifButton.setButtonText("Motiv");
+    melody.legatoButton.setComponentID("melodieLegato");melody.motifButton.setComponentID("melodieMotiv");
+    melody.legatoButton.setTooltip(u8("Eigene Melodie-Phrasierung: gebundene Gates bei Legato, sonst kurze Abstaende. Monophones Ziel: keine zusaetzlichen Notenueberlappungen."));
+    melody.motifButton.setTooltip(u8("An: gespeichertes Motiv mit Wiederkehr und Variation. Aus: harmonische Linie ohne gezielte Motivwiederkehr."));
+    melodyEnabledButton.setComponentID("melodie");
+    melodyEnabledButton.setButtonText("Aktiv");melodyEnabledButton.setClickingTogglesState(true);melody.addAndMakeVisible(melodyEnabledButton);
+    melodyAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"melodie",melodyEnabledButton);
+    melodyLegatoAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"melodieLegato",melody.legatoButton);
+    melodyMotifAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"melodieMotiv",melody.motifButton);
 
     // Szene: Aufbau, Einstieg, Wurf, Haerte, Laenge, Ende
     auto small = [this] (juce::Label& l, const juce::String& t)
@@ -1256,7 +1282,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
     helpButton.setButtonText ("?");
     helpButton.setTooltip (u8 ("Hilfe: Einrichten und was machen die Regler?"));
-    helpButton.onClick = [this] { helpScroll.setVisible (! helpScroll.isVisible()); };
+    helpButton.onClick = [this] { setDrumView(false);helpScroll.setVisible (! helpScroll.isVisible()); };
     content.addAndMakeVisible (helpButton);
 
     helpScroll.setViewedComponent (&helpText, false);
@@ -1275,6 +1301,27 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     previewButton.setTooltip (u8 ("Einfacher Testklang im Plugin. Spielt auch ohne Wiedergabe mit eigener Uhr (nur der Testklang, kein MIDI)."));
     chordDisplay.setTooltip (u8 ("Der klingende Akkord, darunter die Wendung (acht Takte) oder deine eigene Folge und ihre Akkorde. Unten Färbung, Intensität und Unruhe: Die Balken lassen sich mit der Maus ziehen. Ab 80 % Unruhe, wo der Riss einsetzt, wird der Balken rot."));
 
+    for(auto* c:std::initializer_list<juce::Component*>{&drumsLabel,&drumMuteButton,&drumSoloButton,&drumLamp})content.addAndMakeVisible(c);
+    drumsLabel.setComponentID("drum-monitor-label");drumsLabel.setBorderSize(juce::BorderSize<int>(0));drumsLabel.setText("DRUMS",juce::dontSendNotification);drumsLabel.setFont(juce::FontOptions(12.f,juce::Font::bold));
+    drumMuteButton.setButtonText("M");drumSoloButton.setButtonText("S");
+    drumMuteButton.setClickingTogglesState(true);drumSoloButton.setClickingTogglesState(true);
+    drumMuteButton.setComponentID("drum-global-mute");drumSoloButton.setComponentID("drum-global-solo");drumLamp.setComponentID("drum-midi-activity");
+    sceneStatus.setComponentID("scene-status");curveBox.setComponentID("fahrtKurve");driveButton.setComponentID("fahrt-button");
+    drumMuteButton.setTooltip(u8("Drums vorübergehend stumm. Pattern und Host-Phase bleiben erhalten; Solo hat wie bisher Vorrang vor Gruppen-Mute."));
+    drumSoloButton.setTooltip(u8("Drums gemeinsam mit anderen Solo-Rollen abhören. Aktiviert kein ausgeschaltetes Drum-Modul. Einzelspur-Mutes bleiben erhalten."));
+    drumMuteAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumMute",drumMuteButton);
+    drumSoloAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumSolo",drumSoloButton);
+
+    // Reparent the existing body without changing any control's coordinates.
+    std::vector<juce::Component*> body;
+    for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
+    content.addAndMakeVisible(musicBody);musicBody.setComponentID("music-body");musicBody.toBack();
+    for(auto* c:body){const bool visible=c->isVisible();musicBody.addChildComponent(c);c->setVisible(visible);}
+    content.addChildComponent(drumsView);content.addAndMakeVisible(drumButton);drumButton.setComponentID("drum-view-button");
+    drumButton.onClick=[this]{setDrumView(!drumsView.isVisible());};
+    drumButton.setTooltip("Drum-Editor oeffnen/schliessen. Orange: Drum-Ausgabe aktiv. EDIT: Editor sichtbar.");
+    drumsView.onChange=[this]{drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);};
+    setDrumView(false);
     applyTheme();
     const int savedW = processor.uiWidth.load();
     const int restoredW = juce::jlimit (kBaseW / 2, kBaseW * 3, savedW);
@@ -1283,17 +1330,26 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     startTimerHz (30);
 }
 
+void StromscoreEditor::setDrumView(bool visible)
+{
+    musicBody.setVisible(!visible);drumsView.setVisible(visible);
+    drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
+    drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
+    if(visible){drumsView.refresh();drumsView.toFront(false);}
+}
+
 StromscoreEditor::~StromscoreEditor() { stopTimer(); setLookAndFeel (nullptr); }
 
 void StromscoreEditor::updateCcButton()
 {
+    ccButton.setToggleState (processor.apvts.getRawParameterValue ("dynamikCc")->load() >= .5f, juce::dontSendNotification);
     ccButton.setButtonText ("MIDI / CC");
     ccButton.setTooltip (u8 ("MIDI-Eingang: Färbung, Intensität, Unruhe. Ausgabe: Controller-Zuordnung und CC-Bereiche je Kanal."));
 }
 
 juce::TextButton& StromscoreEditor::rangeButtonFor (int r)
 {
-    return r == 5 ? layers[stromscore::kAkzent].rangeButton2 : layers[juce::jlimit (0, stromscore::kNumLayers - 1, r)].rangeButton;
+    return r == 5 ? layers[stromscore::kAkzent].rangeButton2 : layers[r==6?stromscore::kMelodie:juce::jlimit (0, stromscore::kNumLayers - 1, r)].rangeButton;
 }
 
 void StromscoreEditor::showRangePanel (int r)
@@ -1347,9 +1403,10 @@ void StromscoreEditor::showWendungInfo()
 {
     const auto settings = processor.currentSettings();
     int genre = settings.genre;
+    const auto profile=settings.profile;
     int index = processor.wendung.load();
-    if (index < 0 || index >= stromscore::wendungCount (genre)) index = stromscore::Generator::pick (settings, 0);
-    auto panel = std::make_unique<WendungInfoPanel> (genre, index, settings.key);
+    if (index < 0 || index >= stromscore::wendungCount (genre,profile)) index = stromscore::Generator::pick (settings, 0);
+    auto panel = std::make_unique<WendungInfoPanel> (genre, index, settings.key,settings.profile);
     juce::CallOutBox::launchAsynchronously (std::move (panel), infoButton.getBounds(), &content);
 }
 
@@ -1405,6 +1462,11 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
+    const float drumPulse=processor.drumActivity.exchange(0.0f);
+    drumLamp.activity=processor.drumOutputAudible()?std::max(drumPulse,drumLamp.activity*.88f):0.f;drumLamp.repaint();
+    const bool ccEnabled = processor.apvts.getRawParameterValue ("dynamikCc")->load() >= .5f;
+    if (ccButton.getToggleState() != ccEnabled) ccButton.setToggleState (ccEnabled, juce::dontSendNotification);
     const bool wantsDark = processor.uiTheme.load() != 1;
     if (theme.dark != wantsDark) { theme = wantsDark ? darkTheme() : lightTheme(); applyTheme(); }
     const int width = processor.uiWidth.load();
@@ -1413,10 +1475,10 @@ void StromscoreEditor::timerCallback()
     // Akkord-Anzeige
     const int w = processor.wendung.load();
     const int key = juce::roundToInt (processor.apvts.getRawParameterValue ("key")->load());
-    const int gen = processor.genreInUse.load();
-    chordDisplay.playing = w >= 0 && (w == stromscore::kCustomWendung || w < stromscore::wendungCount (gen));
-    chordDisplay.meter = u8 ("Takt ") + juce::String (processor.meterNum.load()) + "/" + juce::String (processor.meterDen.load());
     const auto settings = processor.currentSettings();
+    const int gen = processor.genreInUse.load();
+    chordDisplay.playing = w >= 0 && (w == stromscore::kCustomWendung || w < stromscore::wendungCount (gen,settings.profile));
+    chordDisplay.meter = u8 ("Takt ") + juce::String (processor.meterNum.load()) + "/" + juce::String (processor.meterDen.load());
     {
         int total = 0;
         for (const auto& c : settings.customChords) total += c.bars;
@@ -1427,23 +1489,29 @@ void StromscoreEditor::timerCallback()
     if (chordDisplay.playing)
     {
         const auto custom = stromscore::customWendung (settings);
-        const auto& wd = w == stromscore::kCustomWendung ? custom : stromscore::wendungAt (gen, w);
+        const auto& wd = w == stromscore::kCustomWendung ? custom : stromscore::wendungAt (gen, w,settings.profile);
+        auto withComponents=[&](juce::String primary){
+            if(gen==stromscore::GenreScore&&w!=stromscore::kCustomWendung&&settings.policy.layers.enabled)
+                for(int i=0;i<settings.policy.layers.harmonyCount;++i){const auto& b=settings.policy.layers.harmonies[i];
+                    if(b.harmonyId==static_cast<int>(wd.id)&&b.upperRoot>=0){char upper[32];stromscore::chordName(key,b.upperRoot,b.upperType,upper,32);return juce::String(juce::CharPointer_UTF8(upper))+" | "+primary;}}
+            return primary;
+        };
         char buf[32];
         stromscore::chordName (key, processor.chordRoot.load(), processor.chordType.load(), buf, (int) sizeof (buf));
-        chordDisplay.chord = juce::String (juce::CharPointer_UTF8 (buf));
+        chordDisplay.chord = withComponents(juce::String (juce::CharPointer_UTF8 (buf)));
         chordDisplay.wendung = juce::String (juce::CharPointer_UTF8 (wd.name));
         chordDisplay.custom = w == stromscore::kCustomWendung;
         const int st = processor.styleIndex.load();
-        if (chordDisplay.custom && st >= 0 && st < stromscore::wendungCount (gen))
-            chordDisplay.wendung << u8 (" · Stil: ") << juce::String (juce::CharPointer_UTF8 (stromscore::wendungAt (gen, st).name));
+        if (chordDisplay.custom && st >= 0 && st < stromscore::wendungCount (gen,settings.profile))
+            chordDisplay.wendung << u8 (" · Stil: ") << juce::String (juce::CharPointer_UTF8 (stromscore::wendungAt (gen, st,settings.profile).name));
         stromscore::chordName (key, processor.nextRoot.load(), processor.nextType.load(), buf, (int) sizeof (buf));
-        chordDisplay.nextChord = juce::String (juce::CharPointer_UTF8 (buf));
+        chordDisplay.nextChord = withComponents(juce::String (juce::CharPointer_UTF8 (buf)));
         chordDisplay.progress = processor.chordProgress.load();
         chordDisplay.numChips = wd.n;
         for (int i = 0; i < wd.n; ++i)
         {
             stromscore::chordName (key, wd.ch[i].root, wd.ch[i].type, buf, (int) sizeof (buf));
-            chordDisplay.chips[i] = juce::String (juce::CharPointer_UTF8 (buf));
+            chordDisplay.chips[i] = withComponents(juce::String (juce::CharPointer_UTF8 (buf)));
             if (wd.ch[i].bass >= 0)
             {
                 stromscore::chordName (key, wd.ch[i].bass, stromscore::Maj, buf, (int) sizeof (buf));
@@ -1478,14 +1546,14 @@ void StromscoreEditor::timerCallback()
         int c[6];
         const int n = stromscore::Generator::candidates (settings, c, 6);
         juce::String t;
-        for (int i = 0; i < n; ++i) t << (i > 0 ? u8 (" · ") : juce::String()) << juce::String (juce::CharPointer_UTF8 (stromscore::wendungAt (settings.genre, c[i]).name));
+        for (int i = 0; i < n; ++i) t << (i > 0 ? u8 (" · ") : juce::String()) << juce::String (juce::CharPointer_UTF8 (stromscore::wendungAt (settings.genre, c[i],settings.profile).name));
         chordDisplay.candidates = t;
     }
 
     // Ebenen
     updateRangeButtons();
     const auto& s = settings;
-    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter };
+    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody };
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
         auto& lv = layers[i];
@@ -1495,19 +1563,19 @@ void StromscoreEditor::timerCallback()
             lv.activity[c] = std::max (a, lv.activity[c] * 0.88f);
         }
         lv.active = stromscore::Generator::layerActive (s, i);
-        bool anySolo = false;
-        for (bool b : s.solo) anySolo = anySolo || b;
+        const bool anySolo=stromscore::hasSolo(s);
         juce::String entry;
-        if (anySolo ? ! s.solo[i] : s.mute[i]) entry = "stumm";
+        if(i==stromscore::kMelodie&&!s.melody)entry="aus";
+        else if (anySolo ? ! s.solo[i] : s.mute[i]) entry = "stumm";
         else
         {
-            const float t = stromscore::kLayerStart[i] - s.layerIntensity[i];
+            const float t = s.policy.texture.start(static_cast<stromscore::composition::TexturePart>(i)) - s.layerIntensity[i];
             auto pct = [] (float v) { return v <= 0.0f ? juce::String ("immer") : juce::String (juce::roundToInt (v * 100.0f)) + " %"; };
             entry = t <= 0.0f ? juce::String ("immer") : t > 1.0f ? (i == stromscore::kAkzent ? juce::String ("bei Unruhe") : juce::String ("nie"))
                                                                    : "ab " + pct (t);
             if (i == stromscore::kAkzent && t <= 1.0f)   // Akzent: Tupfer und Stich setzen getrennt ein
             {
-                const float ts = stromscore::kStichStart - s.layerIntensity[i];
+                const float ts = s.policy.texture.stichStart - s.layerIntensity[i];
                 entry = (t <= 0.0f ? juce::String ("immer") : "ab " + juce::String (juce::roundToInt (t * 100.0f)))
                       + " / " + (ts > 1.0f ? juce::String ("nie") : ts <= 0.0f ? juce::String ("immer") : juce::String (juce::roundToInt (ts * 100.0f)) + " %");
             }
@@ -1565,7 +1633,23 @@ void StromscoreEditor::updateSceneStatus()
         }
     }
     if(bar>=0 && s.seed!=processor.activeSceneSeed.load()) t << u8(" · neuer Wurf für nächsten Start");
-    if (sceneStatus.getText() != t) sceneStatus.setText (t, juce::dontSendNotification);
+    sceneStatus.setTooltip(t);
+    juce::String compact;
+    if(bar<0)compact="Start mit Wiedergabe";
+    else if(processor.sceneOver.load())compact="Szene beendet; Neustart";
+    else compact="T " + juce::String(bar+1);
+    if(s.sceneBars>0)compact<<u8(" · ")<<s.sceneBars<<" T, Rest "<<std::max(0,s.sceneBars-std::max(0,bar));
+    else compact<<u8(" · unbegrenzt");
+    if(bar>=0&&s.scene&&bar<s.buildBars)compact<<u8(" · Aufbau bis ")<<s.buildBars;
+    if(s.drive){const float progress=processor.driveProgress.load();if(bar<0)compact<<u8(" · Fahrt bereit");
+        else if(progress<0||processor.publishedDriveGeneration.load()!=processor.driveGeneration.load())compact<<u8(" · Fahrt ab T ")<<((processor.driveFromLive.load()>=0?processor.driveFromLive.load():s.driveFrom)+1);
+        else compact<<(s.driveCurve==stromscore::CurveWave&&progress>.5f?u8(" · nach A "):u8(" · nach B "))<<juce::roundToInt(100.f*juce::jlimit(0.f,1.f,progress))<<"%";}
+    else if(processor.driveOutcome.load()==1)compact<<u8(" · B erreicht");
+    else if(processor.driveOutcome.load()==2)compact<<u8(" · A erreicht");
+    else if(processor.driveOutcome.load()==3)compact<<u8(" · manuell");
+    else if(processor.driveOutcome.load()==4)compact<<u8(" · Fahrt halt");
+    else if(processor.targetSet.load())compact<<u8(" · B bereit");
+    if(sceneStatus.getText()!=compact)sceneStatus.setText(compact,juce::dontSendNotification);
     const bool drive = s.drive;
     for (auto* c : std::initializer_list<juce::Component*> { &startBox, &durBox, &curveBox, &startLabel, &durLabel, &curveLabel }) c->setEnabled (true);
     endBox.setEnabled (true); endLabel.setEnabled (true);
@@ -1598,10 +1682,11 @@ void StromscoreEditor::applyTheme()
     look.setColour (juce::TooltipWindow::textColourId, theme.text);
     look.setColour (juce::TooltipWindow::outlineColourId, theme.accent.withAlpha (0.6f));
 
-    for (auto* l : { &padLabel, &varietyLabel, &keyLabel, &meterLabel, &variationLabel, &swingLabel, &chordLabel, &changeLabel, &customLabel,
+    for (auto* l : { &padLabel, &varietyLabel, &profileLabel, &keyLabel, &meterLabel, &variationLabel, &swingLabel, &chordLabel, &changeLabel, &customLabel,
                      &sceneLabel, &driveLabel, &entryLabel, &lengthLabel, &endLabel, &startLabel, &durLabel, &curveLabel })
         l->setColour (juce::Label::textColourId, theme.dim);
     sceneStatus.setColour (juce::Label::textColourId, theme.text);
+    drumsLabel.setColour(juce::Label::textColourId,theme.dim);drumLamp.line=theme.line;drumLamp.accent=theme.accent;
     sceneLabel.setFont (juce::FontOptions (12.0f, juce::Font::bold)); driveLabel.setFont (juce::FontOptions (12.0f, juce::Font::bold));
     const auto inner = theme.dark ? theme.bg : theme.bg.brighter (0.05f);
     pad.panel = inner; pad.line = theme.line; pad.accent = theme.accent; pad.text = theme.text; pad.dim = theme.dim;
@@ -1609,6 +1694,7 @@ void StromscoreEditor::applyTheme()
     midiDrag.panel = theme.panel; midiDrag.line = theme.line; midiDrag.accent = theme.accent; midiDrag.text = theme.text; midiDrag.dim = theme.dim;
     slots.panel = theme.panel; slots.line = theme.line; slots.accent = theme.accent; slots.text = theme.text; slots.dim = theme.dim;
     for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; }
+    drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     themeButton.setButtonText (theme.dark ? "Look: Dunkel" : "Look: Hell");
     helpText.setAttributed (buildHelp (theme.text, theme.accent, theme.dim));
     helpScroll.fill = theme.panel;
@@ -1714,11 +1800,14 @@ void StromscoreEditor::resized()
     repaint();
 
     const int w = kBaseW;
+    musicBody.setBounds(0,0,kBaseW,kBaseH);
+    drumsView.setBounds(0,64,kBaseW,kBaseH-64);
     // Kopfzeile: CC-Knopf klein links neben dem Look-Schalter
     helpButton.setBounds (w - 44, 18, 30, 28);
     themeButton.setBounds (w - 150, 18, 100, 28);
     const int ccX = std::max (juce::roundToInt (subtitleEnd() + 12.0f + kSymbolW + 14.0f), w - 150 - 8 - 150);
     ccButton.setBounds (ccX, 18, w - 150 - 8 - ccX, 28);
+    drumButton.setBounds(ccX-134,18,126,28);
     helpScroll.setBounds (12, 76, w - 24, kBaseH - 88);
     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
 
@@ -1728,15 +1817,17 @@ void StromscoreEditor::resized()
     genrePop.setBounds (172, 80, 60, 20);
     pad.setBounds (24, 102, 208, 208);
 
-    // Tonart, Takt, Variation, Swing
-    keyLabel.setBounds (256, 82, 140, 18);
-    keyBox.setBounds (256, 102, 142, 26);
-    meterLabel.setBounds (256, 136, 140, 18);
-    meterBox.setBounds (256, 156, 142, 26);
-    variationLabel.setBounds (256, 190, 140, 18);
-    variation.setBounds (256, 210, 142, 26);
-    swingLabel.setBounds (256, 244, 140, 18);
-    swing.setBounds (252, 264, 150, 24);
+    // Compact five-row key column; the mood pad and genre buttons keep their exact bounds.
+    profileLabel.setBounds(256,82,142,18);
+    profileBox.setBounds(256,102,142,24);
+    keyLabel.setBounds(256,128,142,18);
+    keyBox.setBounds(256,148,142,24);
+    meterLabel.setBounds(256,174,142,18);
+    meterBox.setBounds(256,194,142,24);
+    variationLabel.setBounds(256,220,142,18);
+    variation.setBounds(256,240,142,24);
+    swingLabel.setBounds(256,266,142,18);
+    swing.setBounds(252,286,150,24);
 
     // Wechsel, eigene Folge, Vorhoeren
     changeLabel.setBounds (422, 82, 150, 18);
@@ -1765,20 +1856,21 @@ void StromscoreEditor::resized()
         diceButton.setBounds(372,y1,82,h);hardness.setBounds(462,y1,110,h);
         lengthLabel.setBounds(580,y1,36,h);lengthBox.setBounds(616,y1,98,h);
         finishButton.setBounds(720,y1,132,h);endLabel.setBounds(0,0,0,0);endBox.setBounds(858,y1,118,h);
-        driveLabel.setBounds (22, y2, 58, h);
-        driveButton.setBounds (80, y2, 70, h);
-        startLabel.setBounds (160, y2, 40, h);
-        startBox.setBounds (198, y2, 98, h);
-        durLabel.setBounds (306, y2, 42, h);
-        durBox.setBounds (346, y2, 90, h);
-        curveLabel.setBounds (446, y2, 42, h);
-        curveBox.setBounds (486, y2, 132, h);
-        sceneStatus.setBounds (630, y2, w - 24 - 630, h);
+        driveLabel.setBounds(22,y2,54,h);driveButton.setBounds(76,y2,60,h);
+        startLabel.setBounds(144,y2,36,h);startBox.setBounds(180,y2,68,h);
+        durLabel.setBounds(256,y2,40,h);durBox.setBounds(296,y2,68,h);
+        curveLabel.setBounds(372,y2,36,h);curveBox.setBounds(408,y2,116,h);
+        // Match title, M, S and the single lamp of the melody box below exactly.
+        const int melodyX=12+static_cast<int>(stromscore::kMelodie)*197;
+        sceneStatus.setBounds(536,y2,melodyX+4-536,h);
+        drumsLabel.setBounds(melodyX+12,y2,88,h);drumMuteButton.setBounds(melodyX+106,y2+2,22,20);
+        drumSoloButton.setBounds(melodyX+131,y2+2,22,20);drumLamp.setBounds(melodyX+159,y2,18,h);
     }
 
     // Ebenen
     for (int i = 0; i < stromscore::kNumLayers; ++i)
         layers[i].setBounds (12 + i * 197, 424, 188, kBaseH - 436);
+    melodyEnabledButton.setBounds(12,90,164,24);
     if (slots.isVisible()) slots.toFront (false);
     helpScroll.toFront (false);
 }

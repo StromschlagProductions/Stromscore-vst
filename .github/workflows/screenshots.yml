@@ -15,8 +15,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Konfigurieren
-        run: cmake -B build -A x64
+        run: cmake -B build -A x64 -DBUILD_TESTING=OFF
       - name: Screenshot-Werkzeug bauen
         run: cmake --build build --config Release --target StromscoreScreenshot --parallel
       - name: Aufnehmen
@@ -30,7 +32,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/oberflaeche-dunkel.png docs/oberflaeche-hell.png docs/oberflaeche-akkordfolge.png docs/oberflaeche-tonumfang.png docs/oberflaeche-stich.png docs/screenshots.json
+          git add docs/oberflaeche-*.png docs/screenshots.json
           git diff --cached --quiet
           if ($LASTEXITCODE -ne 0) {
             git commit -m "Screenshots fuer Version $((Get-Content VERSION -TotalCount 1).Trim()) aus der echten Oberflaeche erzeugt"

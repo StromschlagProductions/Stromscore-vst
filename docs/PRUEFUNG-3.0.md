@@ -1,0 +1,26 @@
+# STROMSCORE 3.0 – Abschlussprüfung
+
+## Umfang
+
+Ausgangspunkt: `ce7ffeb` auf `develop/composition-core-prototype`. Der musikalische Umfang ist durch den Auftraggeber abgenommen. Keine neuen musikalischen Regeln oder Funktionen. Abschlussänderungen: Menü-/Hostbeschriftung Stil, Version 3.0, Release-Dokumentation, aktuelle echte GUI-Screenshots und technische Regressionen. Die interne Parameter-ID `komponist` und Plugin-IDs bleiben erhalten.
+
+## Vorgesehene Freigabeprüfungen
+
+- Windows x64 Release: vollständiger Build und CTest, pluginval Strictness 8 mit abgewartetem Prozess und explizitem SUCCESS-Nachweis.
+- Linux: vollständige Engine-Suite mit ASan/UBSan; vollständiger JUCE-Prozessor-/Engine-Build mit CTest und vorhandenen C-/C++-Heap-Wächtern unter Xvfb.
+- Zusätzliche Produktionsmatrix: 64 Fälle (16 Kanäle × Drums ein/aus × CC ein/aus), jeweils 80 simulierte Takte mit wiederholtem Wechsel Dark Synth → Neutral → Barry → Herrmann → Goldsmith. Bass solo, alle Rollen auf demselben Zielkanal, keine doppelten/offenen Noten nach Stopp; alle sieben Range-Schalter und Grenzen während der Wechsel und nach State-Roundtrip, unabhängige Instanz.
+- Vorhandene Drum-Tests decken gemeinsame Note-Ownership, Mute/Solo, Abhörsteuerung, Kanalüberschneidungen und Live-/Exportgleichheit ab. Vorhandene CC-Tests prüfen Abschaltreset und Instanztrennung.
+- Sieben Python-Tests des Paketprüfers; anschließend konkrete Release-ZIP mit CRC, sicheren Pfaden, AMD64-Binärformat, VST3-Version und SHA-256.
+- Screenshots aus dem echten Editor mit Version 3.0; Hersteller Stromschlag Audio.
+
+Die konkreten Ergebnisse stehen in den zugehörigen GitHub-Actions-Läufen. Der Release-Workflow blockiert die Veröffentlichung technisch, bis Windows-Prüfungen und die Linux-Abnahme desselben Commits erfolgreich abgeschlossen sind. Ein gestarteter Lauf ist kein bestandener Test.
+
+Beim Abschlusscheck wurde das frühere 15-Minuten-Limit des Sanitizer-Jobs während des Builds erreicht (82 %). Dieser Abbruch ist kein bestandener Speichertest. Die Zeitlimits der gewachsenen Linux-Suite sind deshalb auf 60 Minuten erhöht; kein Test wird entfernt oder abgeschwächt.
+
+## Dokumentationsprüfung und Grenzen
+
+`OPEN_TECHNICAL_CASES_e6e9ca3.md` verlangt eine gezielte Untersuchung vor dem Produktionsstand. Die neue Matrix erweitert die vorhandenen Prozessorprüfungen um die berichteten Kanal-/Range-Symptome. Sie prüft den aktuellen Stand; die statische Gegenprüfung von 79149df/f57c62a/e6e9ca3/ce7ffeb ergab identische Parameterdefinitionen und Zuweisungen für Kanal-/Range-Status. Sie ist kein dynamischer historischer Ursachenvergleich und kein Studio-One-Langzeittest mit externen Libraries. Ein fehlender Host-Stacktrace lässt die frühere Pluginfehlermeldung ungeklärt. Die korrigierte negative Arpeggio-Indizierung wird nicht als bewiesene Hostfehlerursache ausgegeben.
+
+Die dokumentierten Range-Vorgaben sind für die ersten sechs Bereiche ausgeschaltet und für Melodie eingeschaltet; das ist kein nachträglicher Zustandsverlust. Explizit aktivierte Grenzen müssen den neuen Test bestehen. Eine versehentlich veränderte Bassoktave kann hörbare Stille erklären, ist aber kein Beweis für alle früheren Beobachtungen.
+
+Historische Forschungspläne und P1/P2/P3-Erweiterungslisten bleiben als Entwicklungsgeschichte erhalten und sind kein Auftrag für zusätzliche Funktionen. Die musikalische Abnahme gilt durch den aktuellen Abschlussauftrag. Die vorhandenen Performance-Messungen (`development/REALTIME_PERFORMANCE.md`, Goldsmith P1) bleiben mit ihren Grenzen gültig: keine garantierte maximale Callback-Dauer, insbesondere keine allgemeine Freigabe für 64/128 Samples. Keine spekulative Stabilitätsrefaktorierung.

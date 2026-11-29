@@ -2,10 +2,12 @@
 #include "PluginEditor.h"
 #include "TestSupport.h"
 #include <map>
+#include <set>
 #include <memory>
 #include <thread>
 #include <tuple>
 #include <vector>
+#include <fstream>
 
 namespace
 {
@@ -13,12 +15,14 @@ struct FakeHost final : juce::AudioPlayHead
 {
     bool playing = true;
     double ppq = 0.0, bpm = 120.0;
+    int numerator=0,denominator=8;
     juce::Optional<PositionInfo> getPosition() const override
     {
         PositionInfo info;
         info.setIsPlaying (playing);
         info.setPpqPosition (ppq);
         info.setBpm (bpm);
+        if(numerator>0)info.setTimeSignature(juce::AudioPlayHead::TimeSignature{numerator,denominator});
         return info;
     }
 };
@@ -77,9 +81,144 @@ Counts play (StromscoreProcessor& p, FakeHost& host, int bars, int blockSize)
 }
 }
 
-int main()
+// Run explicitly against an isolated synthetic all-protected catalog build.
+static int testProtectedCatalogExport()
+{
+    using namespace stromscore;
+    for(const auto& h:harmonyTemplates)CHECK(h.coloration==ChordColoration::protectedColor);
+    int cases=0;
+    for(int genre=0;genre<2;++genre)for(int profile=0;profile<4;++profile)
+    for(float unrest:{.1f,.6f,.95f})for(bool follow:{false,true})
+    {
+        StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
+        setParam(q,"genre",static_cast<float>(genre));setParam(q,"komponist",static_cast<float>(profile));
+        setParam(q,"faerbung",.65f);setParam(q,"intensitaet",.8f);setParam(q,"unruhe",unrest);setParam(q,"durchgaenge",1);
+        for(int i=1;i<=3;++i)setParam(q,("follow"+std::to_string(i)).c_str(),follow?1.f:0.f);
+        using Timed=std::tuple<long long,int,int,int,int>;
+        std::vector<Timed> live,exported;
+        auto add=[](std::vector<Timed>& target,const juce::MidiMessage& m,long long tick)
+        {if(m.isNoteOnOrOff())target.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);
+         else if(m.isController()&&!m.isAllNotesOff())target.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};
+        auto file=q.renderMidiFile(8);auto stream=file.createInputStream();juce::MidiFile midi;CHECK(stream&&midi.readFrom(*stream));
+        for(int tr=0;tr<midi.getNumTracks();++tr)for(int i=0;i<midi.getTrack(tr)->getNumEvents();++i)
+        {const auto& m=midi.getTrack(tr)->getEventPointer(i)->message;add(exported,m,std::llround(m.getTimeStamp()));}
+        juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer messages;messages.ensureSize(65536);Counts ledger;
+        for(int at=0;at<8*96000;at+=512)
+        {
+            host.ppq=at/24000.;messages.clear();{NoCHeap cHeap;NoAllocations cppHeap;q.processBlock(audio,messages);}
+            collect(messages,ledger);for(auto m:messages)add(live,m.getMessage(),std::llround((at+m.samplePosition)/25.));
+        }
+        host.playing=false;messages.clear();q.processBlock(audio,messages);collect(messages,ledger);
+        for(auto m:messages)add(live,m.getMessage(),8*3840);
+        std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());
+        CHECK(!live.empty()&&live==exported);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+        file.deleteFile();++cases;
+    }
+    std::cout<<"Protected actual processor live/export: "<<cases<<" cases passed\n";return 0;
+}
+
+// Real 39-entry plugin path: the exact new anchors select each imported template.
+static void testImportedCatalogExport(bool extended=false,int meter=0)
+{
+    using namespace stromscore;int cases=0;
+    for(unsigned id:extended?std::vector<unsigned>{2001,2002,2003,2004,2005,2006,2007,2008,2009}:std::vector<unsigned>{2037,2038,2039})for(int key:{0,5,11})for(bool follow:{false,true})for(int profile=0;profile<3;++profile)
+    {
+        const auto* h=findHarmonyTemplate(static_cast<WendungId>(id));CHECK(h);
+        if(extended)CHECK(h->chords[0].type==18+static_cast<int>(id)-2001);
+        StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
+        if(meter){host.numerator=meter;host.playing=false;juce::AudioBuffer<float> prime(2,512);juce::MidiBuffer midi;q.processBlock(prime,midi);host.playing=true;}
+        setParam(q,"genre",1);setParam(q,"komponist",static_cast<float>(profile));setParam(q,"key",static_cast<float>(key));
+        setParam(q,"faerbung",h->x);setParam(q,"intensitaet",h->y);setParam(q,"unruhe",h->z);setParam(q,"abwechslung",0);
+        setParam(q,"durchgaenge",1);for(int i=1;i<=3;++i)setParam(q,("follow"+std::to_string(i)).c_str(),follow?1.f:0.f);
+        using Timed=std::tuple<long long,int,int,int,int>;std::vector<Timed> live,exported;
+        auto add=[](std::vector<Timed>& target,const juce::MidiMessage& m,long long tick)
+        {if(m.isNoteOnOrOff())target.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);
+         else if(m.isController()&&!m.isAllNotesOff())target.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};
+        auto file=q.renderMidiFile(8);auto stream=file.createInputStream();juce::MidiFile midi;CHECK(stream&&midi.readFrom(*stream));
+        for(int tr=0;tr<midi.getNumTracks();++tr)for(int i=0;i<midi.getTrack(tr)->getNumEvents();++i)
+        {const auto& m=midi.getTrack(tr)->getEventPointer(i)->message;add(exported,m,std::llround(m.getTimeStamp()));}
+        juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer messages;messages.ensureSize(65536);Counts ledger;
+        const int total=8*(meter?12000*meter:96000);
+        for(int at=0;at<total;at+=512)
+        {
+            audio.setSize(2,std::min(512,total-at));host.ppq=at/24000.;messages.clear();{NoCHeap cHeap;NoAllocations cppHeap;q.processBlock(audio,messages);}collect(messages,ledger);
+            CHECK(q.wendung.load()==wendungIndex(GenrePopRock,static_cast<WendungId>(id)));
+            for(auto m:messages)add(live,m.getMessage(),std::llround((at+m.samplePosition)/25.));
+        }
+        host.playing=false;messages.clear();q.processBlock(audio,messages);collect(messages,ledger);for(auto m:messages)add(live,m.getMessage(),total/25);
+        std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());CHECK(!live.empty()&&live==exported);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+        file.deleteFile();++cases;
+    }
+    std::cout<<"Imported catalog real processor live/export: "<<cases<<" cases passed\n";
+}
+
+#include "ProfileSwitchProcessorTests.h"
+
+// P3: actual processor/SMF path, including both melodic channels and their real note ledger.
+static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool carpenter=false,bool herrmann=false)
+{
+ using namespace stromscore;int cases=0;
+ for(unsigned id:herrmann?std::vector<unsigned>{70003u,70023u,70051u,70053u,70057u,70064u,70068u}:carpenter?std::vector<unsigned>{60001u,60017u,60023u,60068u,60084u}:morricone?std::vector<unsigned>{50004u,50016u,50023u,50051u}:pedals?std::vector<unsigned>{40003u,40050u,40061u}:std::vector<unsigned>{40002u,40014u})for(int key:{0,11})for(float swing:{0.f,.3f}){
+  const auto* h=findHarmonyTemplate(static_cast<WendungId>(id));CHECK(h);
+  StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
+  setParam(q,"komponist",herrmann?2.f:carpenter?5.f:morricone?4.f:3.f);setParam(q,"genre",0);setParam(q,"key",static_cast<float>(key));setParam(q,"aufbau",0);
+  setParam(q,"faerbung",h->x);setParam(q,"intensitaet",h->y);setParam(q,"unruhe",h->z);setParam(q,"abwechslung",0);
+  setParam(q,"durchgaenge",1);setParam(q,"melodie",1);setParam(q,"motiv",1);setParam(q,"melodieMotiv",1);setParam(q,"swing",swing);
+  if(morricone&&key==0){setParam(q,"melodie",0);setParam(q,"mute5",1);setParam(q,"mute3",1);setParam(q,"mute4",1);}
+  if(pedals||morricone||carpenter||herrmann){auto settings=q.currentSettings();bool found=false;for(int v=1;v<=16;++v){settings.variation=v;if(static_cast<unsigned>(wendungAt(settings.genre,Generator::pick(settings,0),settings.profile).id)==id){setParam(q,"variation",static_cast<float>(v));found=true;break;}}CHECK(found);}
+  using Timed=std::tuple<long long,int,int,int,int>;std::vector<Timed> live,exported;
+  auto add=[](std::vector<Timed>& target,const juce::MidiMessage& m,long long tick){
+   if(m.isNoteOnOrOff())target.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);
+   else if(m.isController()&&!m.isAllNotesOff())target.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};
+  auto file=q.renderMidiFile(64);auto stream=file.createInputStream();juce::MidiFile midi;CHECK(stream&&midi.readFrom(*stream));
+  for(int tr=0;tr<midi.getNumTracks();++tr)for(int i=0;i<midi.getTrack(tr)->getNumEvents();++i){const auto& m=midi.getTrack(tr)->getEventPointer(i)->message;add(exported,m,std::llround(m.getTimeStamp()));}
+  juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer messages;messages.ensureSize(65536);Counts ledger;
+  const int total=64*96000;
+  for(int at=0;at<total;at+=512){audio.setSize(2,std::min(512,total-at));host.ppq=at/24000.;messages.clear();
+   {NoCHeap c;NoAllocations n;q.processBlock(audio,messages);}collect(messages,ledger);
+   for(auto m:messages)add(live,m.getMessage(),std::llround((at+m.samplePosition)/25.));}
+  host.playing=false;messages.clear();q.processBlock(audio,messages);collect(messages,ledger);for(auto m:messages)add(live,m.getMessage(),total/25);
+  std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());CHECK(live==exported&&!live.empty());CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+  int melodic=0;for(auto e:live)if(std::get<1>(e)==1&&(std::get<2>(e)==q.currentSettings().channel[OutMelody]||std::get<2>(e)==q.currentSettings().channel[OutCounter]))++melodic;if(!pedals&&!morricone&&!carpenter&&!herrmann)CHECK(melodic>10);
+  if(pedals){std::vector<long long> attacks;for(auto e:live)if(std::get<1>(e)==1&&std::get<2>(e)==q.currentSettings().channel[OutBassLong]){attacks.push_back(std::get<0>(e));CHECK(std::get<3>(e)%12==key);}CHECK(attacks.size()==4);for(size_t i=1;i<attacks.size();++i)CHECK(attacks[i]-attacks[i-1]==16*4*960);}
+  file.deleteFile();++cases;
+ }
+ std::cout<<(herrmann?"Herrmann P1 real processor live/export: ":carpenter?"Carpenter P1 real processor live/export: ":morricone?"Morricone P1 real processor live/export: ":pedals?"Williams pedals real processor live/export: ":"Williams P3 real processor live/export: ")<<cases<<" cases, no hanging notes or process allocations\n";return 0;
+}
+
+#include "HerrmannActivityProcessorTests.h"
+#include "CcOutputProcessorTests.h"
+#include "HerrmannArQuietProcessorTests.h"
+#include "DarkSynthProcessorTests.h"
+#include "StichProcessorTests.h"
+#include "DrumProcessorTests.h"
+#include "GoldsmithProcessorTests.h"
+#include "DrumGuiTests.h"
+#include "ProductionReadinessTests.h"
+
+int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==2&&std::string(argv[1])=="--production-readiness")return testProductionReadiness();
+    if(argc>=2&&std::string(argv[1])=="--drums-gui")return testDrumGui(argc>2?argv[2]:nullptr);
+    if(argc==2&&std::string(argv[1])=="--drums")return testDrumProcessor();
+    if(argc>=2&&std::string(argv[1])=="--stich-modes")return testStichProcessor(argc>2?argv[2]:nullptr);
+    if(argc==3&&std::string(argv[1])=="--stich-trace")return testStichProcessor(argv[2],true);
+    if(argc>=2&&std::string(argv[1])=="--goldsmith")return testGoldsmithProcessor(argc>2?argv[2]:nullptr);
+    if(argc>=2&&std::string(argv[1])=="--dark-synth")return testDarkSynthProcessor(argc>2?argv[2]:nullptr);
+    if(argc>=2&&std::string(argv[1])=="--herrmann-ar-quiet")return testHerrmannArQuietProcessor(argc>2?argv[2]:nullptr);
+    if(argc==2&&std::string(argv[1])=="--cc-output")return testCcOutputProcessor();
+    if(argc>=2&&std::string(argv[1])=="--herrmann-activity")return testHerrmannActivityProcessor(argc>2?argv[2]:nullptr);
+    if(argc==2&&std::string(argv[1])=="--herrmann")return testWilliamsMotifsExport(false,false,false,true);
+    if(argc==2&&std::string(argv[1])=="--carpenter")return testWilliamsMotifsExport(false,false,true);
+    if(argc==2&&std::string(argv[1])=="--morricone")return testWilliamsMotifsExport(false,true);
+    if(argc==2&&std::string(argv[1])=="--pedals")return testWilliamsMotifsExport(true);
+    if(argc==2&&std::string(argv[1])=="--williams-motifs")return testWilliamsMotifsExport();
+    if(argc==2&&std::string(argv[1])=="--profile-switch")return testProfileSwitchProcessor();
+    if(argc==2&&std::string(argv[1])=="--protected-catalog")return testProtectedCatalogExport();
+    if(argc==2&&std::string(argv[1])=="--extended-chords"){testImportedCatalogExport(true);return 0;}
+    testImportedCatalogExport();
+    for(int numerator:{3,5,7})testImportedCatalogExport(false,numerator);
     auto p = std::make_unique<StromscoreProcessor>();
     FakeHost host;
     p->setPlayHead (&host);
@@ -746,9 +885,12 @@ int main()
         CHECK (! c.broken && c.ons == c.offs); q.setPlayHead (nullptr);
     }
     // Voice-leading export equals live DAW playback, including channel CCs and held common notes.
+    for(float intensity : {.4f,.7f,.8f,.9f,1.f,.99f,.97f,.96f,.95f,.94f,.93f,.92f,.91f,.89f,.88f,.87f,.86f,.85f,.84f,.83f,.82f,.81f,.79f,.78f,.77f,.76f,.75f,.74f,.73f,.72f})
     {
         StromscoreProcessor q; FakeHost h; q.setPlayHead (&h); q.prepareToPlay (48000, 512);
-        setParam (q, "aufbau", 0); setParam (q, "key", 0); setParam (q, "intensitaet", 0.4f);
+        if(intensity==.89f||intensity==.88f||intensity==.87f||intensity==.86f||intensity==.85f||intensity==.84f||intensity==.83f)setParam(q,"genre",1);
+        setParam (q, "aufbau", 0); setParam (q, "key", 0); setParam (q, "intensitaet", intensity);
+        setParam(q,"durchgaenge",intensity>=.6f?1.f:0.f);
         setParam (q, "eigeneFolge", 1); setParam (q, "padPattern", stromscore::PadHeld); setParam (q, "dynamikCc", 1);
         setParam (q, "cc0Lo1", 100); setParam (q, "cc0Hi1", 127);
         const int roots[4] = { 0, 9, 2, 7 }, types[4] = { 2, 3, 15, 4 };
@@ -757,7 +899,102 @@ int main()
             setParam (q, ("slotRoot" + std::to_string (i + 1)).c_str(), (float) roots[i]);
             setParam (q, ("slotType" + std::to_string (i + 1)).c_str(), (float) types[i]);
         }
+        if(intensity==.88f)setParam(q,"eigeneFolge",0);
+        // Nonuniform harmonic durations must agree between live MIDI and file export.
+        const int durations[4]={1,3,2,2};
+        for(int i=0;i<4;++i)setParam(q,("slotBars"+std::to_string(i+1)).c_str(),static_cast<float>(durations[i]));
         for (int i = 2; i <= 5; ++i) setParam (q, ("mute" + std::to_string (i)).c_str(), 1);
+        if(intensity==.8f||intensity==.9f)
+        {setParam(q,"komponist",intensity==.8f?1.f:2.f);setParam(q,"eigeneFolge",0);}
+        const bool recurrence=intensity>.75f;
+        if(recurrence){setParam(q,"mute1",1);setParam(q,"mute5",0);setParam(q,"motiv",1);}
+        if(intensity>.85f){setParam(q,"mute3",0);setParam(q,"arpFigure",stromscore::ArpCell);}
+        if(intensity>.95f){setParam(q,"melodie",1);setParam(q,"mute6",0);}
+        if(intensity>.98f&&intensity<1.f){setParam(q,"melodieMotiv",0);setParam(q,"melodieLegato",0);}
+        // Exercise auto-arpeggio reservations for dialog and foreground melody, too.
+        if(intensity==.95f||intensity==.96f){setParam(q,"mute3",0);setParam(q,"arpFigure",stromscore::ArpAuto);}
+        if(intensity==.87f)
+        {setParam(q,"eigeneFolge",0);setParam(q,"faerbung",.70f);setParam(q,"intensitaet",.71f);setParam(q,"unruhe",.26f);setParam(q,"abwechslung",0);setParam(q,"durchgaenge",0);setParam(q,"arpFigure",stromscore::ArpAuto);}
+        if(intensity==.86f)
+        {setParam(q,"eigeneFolge",0);setParam(q,"faerbung",.88f);setParam(q,"intensitaet",.48f);setParam(q,"unruhe",.03f);setParam(q,"abwechslung",0);setParam(q,"durchgaenge",0);setParam(q,"arpFigure",stromscore::ArpAuto);}
+        // Automatic Pop/Rock bass phrases: actual plugin live/export path.
+        if(intensity==.85f)
+        {
+            setParam(q,"eigeneFolge",0);setParam(q,"faerbung",.48f);setParam(q,"intensitaet",.62f);
+            setParam(q,"unruhe",.2f);setParam(q,"abwechslung",0);setParam(q,"durchgaenge",0);
+            setParam(q,"bassPattern",stromscore::BassAuto);setParam(q,"mute2",0);setParam(q,"mute5",1);
+        }
+        // Real auto bass/arp interlock, including a shifted onset and its export timing.
+        if(intensity==.84f)
+        {
+            setParam(q,"eigeneFolge",0);setParam(q,"faerbung",.88f);setParam(q,"intensitaet",.48f);
+            setParam(q,"unruhe",.03f);setParam(q,"abwechslung",0);setParam(q,"durchgaenge",0);
+            setParam(q,"bassPattern",stromscore::BassAuto);setParam(q,"arpFigure",stromscore::ArpAuto);
+            setParam(q,"arpRate",stromscore::RateAuto);setParam(q,"mute2",0);setParam(q,"mute3",0);setParam(q,"mute5",1);
+            for(int v=1;v<=16;++v)if((stromscore::hash3(v,0,31)&1)==1&&(stromscore::hash3(v,0,47)&1)==0)
+                {setParam(q,"variation",static_cast<float>(v));break;}
+        }
+        // Automatic held pad disposition; lean Maj7 retains E/B with a stable C bass.
+        if(intensity==.83f)
+        {
+            setParam(q,"faerbung",.52f);setParam(q,"intensitaet",.38f);setParam(q,"unruhe",.12f);
+            setParam(q,"abwechslung",0);setParam(q,"durchgaenge",0);setParam(q,"padPattern",stromscore::PadAuto);
+            setParam(q,"bassPattern",stromscore::BassHeld);setParam(q,"arpFigure",stromscore::ArpAuto);
+            setParam(q,"mute1",0);setParam(q,"mute2",0);setParam(q,"mute3",0);setParam(q,"mute5",1);
+            const int chordRoots[]={0,5,0,7},chordTypes[]={stromscore::Maj7,stromscore::Min9,stromscore::Sus4,stromscore::Add9};
+            for(int i=0;i<4;++i)
+            {
+                setParam(q,("slotRoot"+std::to_string(i+1)).c_str(),static_cast<float>(chordRoots[i]));
+                setParam(q,("slotType"+std::to_string(i+1)).c_str(),static_cast<float>(chordTypes[i]));
+                setParam(q,("slotBars"+std::to_string(i+1)).c_str(),2);
+            }
+        }
+        const bool handoff=intensity>.96f&&intensity<.98f;
+        if(handoff)
+        {
+            setParam(q,"arpFigure",stromscore::ArpAuto);
+            setParam(q,"wurf",3);setParam(q,"durchgaenge",0);
+            for(int i=1;i<=stromscore::kMaxChords;++i)
+            {setParam(q,("slotRoot"+std::to_string(i)).c_str(),0);setParam(q,("slotType"+std::to_string(i)).c_str(),2);
+                setParam(q,("slotBars"+std::to_string(i)).c_str(),i<=2?4.f:0.f);}
+        }
+        if(intensity==.94f||intensity==.93f)
+        {
+            setParam(q,"mute1",0);setParam(q,"mute2",0);setParam(q,"mute3",0);setParam(q,"mute4",0);
+            setParam(q,"arpFigure",stromscore::ArpAuto);setParam(q,"szenenLaenge",16);
+            if(intensity==.94f){setParam(q,"aufbau",1);setParam(q,"einstieg",stromscore::EntryCounter);}
+        }
+        if(intensity==.92f||intensity==.91f)
+        {
+            setParam(q,"motiv",0);setParam(q,"melodie",0);setParam(q,"mute3",0);setParam(q,"arpFigure",stromscore::ArpAuto);
+            if(intensity==.91f){setParam(q,"aufbau",1);setParam(q,"einstieg",stromscore::EntryCounter);setParam(q,"szenenLaenge",16);}
+        }
+        const bool barryAccompaniment=intensity==.73f||intensity==.72f;
+        const bool barryLead=barryAccompaniment||intensity==.77f||intensity==.76f||intensity==.75f||intensity==.74f;
+        if(barryLead)
+        {
+            setParam(q,"komponist",1);setParam(q,"genre",0);setParam(q,"aufbau",0);setParam(q,"melodie",1);setParam(q,"mute6",0);
+            setParam(q,"faerbung",intensity==.77f||intensity==.75f?.2f:.8f);setParam(q,"unruhe",.3f);
+            setParam(q,"melodieMotiv",intensity==.75f||intensity==.74f?0.f:1.f);setParam(q,"motiv",intensity==.76f||intensity==.74f?0.f:1.f);
+            CHECK(q.currentSettings().policy.accompaniment.fieldAndOstinato);
+        }
+        if(barryAccompaniment)
+        {
+            setParam(q,"faerbung",.85f);setParam(q,"intensitaet",.95f);setParam(q,"unruhe",intensity==.73f?.85f:1.f);
+            setParam(q,"eigeneFolge",0);setParam(q,"padPattern",stromscore::PadAuto);setParam(q,"bassPattern",stromscore::BassAuto);
+            setParam(q,"arpFigure",stromscore::ArpAuto);setParam(q,"arpRate",stromscore::RateAuto);
+            for(int i=1;i<=6;++i)setParam(q,("mute"+std::to_string(i)).c_str(),0);
+        }
+        const bool popLead=intensity==.82f||intensity==.81f||intensity==.79f||intensity==.78f;
+        if(popLead)
+        {
+            setParam(q,"genre",1);setParam(q,"melodie",1);setParam(q,"mute6",0);setParam(q,"unruhe",.4f);
+            setParam(q,"melodieMotiv",intensity==.81f||intensity==.78f?0.f:1.f);
+            setParam(q,"motiv",intensity==.79f||intensity==.78f?0.f:1.f);
+            setParam(q,"melodieLegato",intensity==.78f?0.f:1.f);
+        }
+        // The existing plugin export is capped at 64 bars; the core comparison covers 128.
+        const int bars=(barryLead||popLead||intensity==.8f||intensity==.9f||intensity==.87f||intensity==.86f||intensity==.85f||intensity==.84f||intensity==.83f||handoff)?64:recurrence?40:8;
         using Timed = std::tuple<long long, int, int, int, int>;
         std::vector<Timed> live, exported;
         auto add = [] (std::vector<Timed>& target, const juce::MidiMessage& m, long long tick)
@@ -765,21 +1002,65 @@ int main()
             if (m.isNoteOnOrOff()) target.emplace_back (tick, m.isNoteOn() ? 1 : 0, m.getChannel(), m.getNoteNumber(), m.isNoteOn() ? m.getVelocity() : 0);
             else if (m.isController() && ! m.isAllNotesOff()) target.emplace_back (tick, 2, m.getChannel(), m.getControllerNumber(), m.getControllerValue());
         };
-        auto file = q.renderMidiFile (8); auto stream = file.createInputStream(); juce::MidiFile mf;
+        auto file = q.renderMidiFile (bars); auto stream = file.createInputStream(); juce::MidiFile mf;
         CHECK (stream != nullptr && mf.readFrom (*stream));
         for (int tr = 0; tr < mf.getNumTracks(); ++tr)
             for (int i = 0; i < mf.getTrack (tr)->getNumEvents(); ++i)
             { const auto& m = mf.getTrack (tr)->getEventPointer (i)->message; add (exported, m, (long long) std::llround (m.getTimeStamp())); }
         juce::AudioBuffer<float> a (2, 512); juce::MidiBuffer m; m.ensureSize (65536);
-        for (int at = 0; at < 768000; at += 512)
+        for (int at = 0; at < bars*96000; at += 512)
         {
             h.ppq = at / 24000.0; m.clear(); q.processBlock (a, m);
             for (const auto meta : m) add (live, meta.getMessage(), (long long) std::llround ((at + meta.samplePosition) / 25.0));
         }
         h.playing = false; m.clear(); q.processBlock (a, m);
-        for (const auto meta : m) add (live, meta.getMessage(), 30720);
+        for (const auto meta : m) add (live, meta.getMessage(), bars*3840);
         std::sort (live.begin(), live.end()); std::sort (exported.begin(), exported.end());
-        CHECK (! live.empty() && live == exported); q.setPlayHead (nullptr);
+        CHECK (! live.empty() && live == exported);
+        if(barryAccompaniment)
+            for(int output:{stromscore::OutPadShort,stromscore::OutBassShort,stromscore::OutArp})
+                CHECK(std::any_of(live.begin(),live.end(),[&](const Timed& n){return std::get<1>(n)==1&&std::get<2>(n)==q.currentSettings().channel[output];}));
+        if(popLead)
+        {
+            int melody=0,dialog=0,ons=0;long long previous=-1;
+            for(const auto& e:live){const auto at=std::get<0>(e);CHECK(!(melody&&dialog&&at>previous));previous=at;
+                if(std::get<1>(e)==2)continue;const auto delta=std::get<1>(e)==1?1:-1;
+                if(std::get<2>(e)==9){melody+=delta;ons+=delta>0;CHECK(melody>=0&&melody<=1);}
+                if(std::get<2>(e)==8){dialog+=delta;CHECK(dialog>=0&&dialog<=2);}}
+            CHECK(ons>0&&melody==0&&dialog==0);
+        }
+        if(intensity==.83f)
+        {
+            bool active[128] {};
+            for(const auto& e:live)if(std::get<0>(e)<=16*3840+1&&std::get<2>(e)==1&&std::get<1>(e)!=2)
+                active[std::get<3>(e)]=std::get<1>(e)==1;
+            unsigned mask=0;for(int n=0;n<128;++n)if(active[n])mask|=1u<<(n%12);
+            CHECK(mask==((1u<<4)|(1u<<11)));
+        }
+        if(intensity==.84f)
+        {
+            bool shifted=false,oldSlot=false;
+            for(const auto& e:live)if(std::get<1>(e)==1&&std::get<2>(e)==5)
+                {shifted|=std::get<0>(e)==23*240;oldSlot|=std::get<0>(e)==22*240;}
+            CHECK(shifted&&!oldSlot);
+        }
+        if(handoff)
+        {
+            std::vector<Timed> introduction,answers;long long end=0;
+            for(const auto& e:live)if(std::get<2>(e)==9&&std::get<0>(e)<=4*1920)
+            {if(std::get<1>(e)==1&&std::get<0>(e)<4*1920)introduction.push_back(e);else if(std::get<1>(e)==0)end=std::max(end,std::get<0>(e));}
+            CHECK(introduction.size()>=4);const auto source=introduction.size()-3;
+            const auto span=end-std::get<0>(introduction[source]);
+            for(const auto& e:live)if(std::get<1>(e)==1&&std::get<2>(e)==8)
+            {const auto at=std::get<0>(e);if((at>=34*1920&&at<34*1920+span)||(at>=98*1920&&at<98*1920+span))answers.push_back(e);}
+            CHECK(answers.size()==6);
+            for(int group=0;group<2;++group)for(int i=0;i<3;++i)
+            {
+                CHECK(std::get<0>(answers[group*3+i])-std::get<0>(answers[group*3])==std::get<0>(introduction[source+i])-std::get<0>(introduction[source]));
+                CHECK(std::get<3>(answers[group*3+i])-std::get<3>(answers[group*3])==std::get<3>(introduction[source+i])-std::get<3>(introduction[source]));
+            }
+        }
+        q.setPlayHead (nullptr);
     }
 
     p->setPlayHead (nullptr);
@@ -841,6 +1122,127 @@ int main()
         mouse({150,150},false);CHECK(pad.route.count==1);CHECK(pad.x==.1f&&pad.bx==.9f);
         mouse({150,150},false);mouse({100,120},true);CHECK(pad.route.points[0].x<.5f);
         pad.routeEditable=false;int count=pad.route.count;mouse({200,100},false);CHECK(pad.route.count==count);
+    }
+    // 2.2 free-mode -> shared harmony plan -> processor MIDI on a shared channel.
+    {
+        auto q=std::make_unique<StromscoreProcessor>();FakeHost h;q->setPlayHead(&h);
+        setParam(*q,"aufbau",0);setParam(*q,"intensitaet",.55f);setParam(*q,"eigeneFolge",1);
+        setParam(*q,"padPattern",stromscore::PadHeld);setParam(*q,"bassPattern",stromscore::BassHeld);
+        for(int i=3;i<=5;++i)setParam(*q,("mute"+std::to_string(i)).c_str(),1);
+        for(int i=1;i<=8;++i)setParam(*q,("kanal"+std::to_string(i)).c_str(),0);
+        setParam(*q,"umfang1",1);setParam(*q,"tief1",60);setParam(*q,"hoch1",83);
+        setParam(*q,"umfang2",1);setParam(*q,"tief2",36);setParam(*q,"hoch2",59);
+        q->prepareToPlay(48000,512);juce::AudioBuffer<float> a(2,512);juce::MidiBuffer m;m.ensureSize(65536);
+        Counts ledger;std::map<int,int> initial;
+        for(double ppq:{0.,4.,12.5,0.,12.5})
+        {
+            h.ppq=ppq;m.clear();{NoAllocations guard;q->processBlock(a,m);}collect(m,ledger);
+            CHECK(!ledger.broken);
+            std::map<int,int> now;
+            for(const auto& n:ledger.open)if(n.second){CHECK(n.first.first==1);now[n.first.second]=n.second;}
+            CHECK(!now.empty());
+            if(ppq<.01){if(initial.empty())initial=now;else CHECK(now==initial);}
+            for(const auto& n:now)CHECK((n.first>=36&&n.first<=59)||(n.first>=60&&n.first<=83));
+        }
+        h.playing=false;m.clear();q->processBlock(a,m);collect(m,ledger);
+        CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+        for(const auto& n:ledger.open)CHECK(n.second==0);
+        q->setPlayHead(nullptr);
+    }
+    {
+        auto q=std::make_unique<StromscoreProcessor>();CHECK(!q->currentSettings().melody);
+        setParam(*q,"melodie",1);setParam(*q,"melodieLegato",0);setParam(*q,"melodieMotiv",0);setParam(*q,"kanal9",14);setParam(*q,"tief7",65);setParam(*q,"hoch7",81);
+        juce::MemoryBlock state;q->getStateInformation(state);
+        auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),static_cast<int>(state.getSize()));
+        auto s=restored->currentSettings();CHECK(s.melody&&!s.melodyLegato&&!s.melodyMotif&&s.legato&&s.motif&&s.channel[stromscore::OutMelody]==15&&s.rangeLo[6]==65&&s.rangeHi[6]==81);
+        setParam(*restored,"aufbau",0);setParam(*restored,"intensitaet",.7f);setParam(*restored,"solo6",1);
+        FakeHost melodyHost;restored->setPlayHead(&melodyHost);
+        const auto notes=play(*restored,melodyHost,4,512);CHECK(notes.channels.count(15)&&!notes.broken&&notes.ons==notes.offs);
+        restored->setPlayHead(nullptr);
+        std::unique_ptr<juce::AudioProcessorEditor> editor(restored->createEditor());CHECK(editor!=nullptr);
+        int switches=0;std::function<void(juce::Component&)> find=[&](juce::Component& c)
+        {if(c.getComponentID()=="melodieLegato"||c.getComponentID()=="melodieMotiv")
+            {auto* b=dynamic_cast<juce::Button*>(&c);CHECK(b&&!b->getToggleState());++switches;}
+            for(auto* child:c.getChildren())find(*child);};find(*editor);CHECK(switches==2);
+
+    }
+    // All saved identities and host parameter values survive presentation reordering in both themes.
+    for(int theme=0;theme<2;++theme)for(int id=0;id<7;++id){
+        StromscoreProcessor original;setParam(original,"komponist",static_cast<float>(id));juce::MemoryBlock saved;original.getStateInformation(saved);
+        StromscoreProcessor restored;restored.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));restored.uiTheme=theme;
+        std::unique_ptr<juce::AudioProcessorEditor> editor(restored.createEditor());juce::ComboBox* choice=nullptr;
+        std::function<void(juce::Component&)> find=[&](juce::Component& c){if(c.getComponentID()=="komponist")choice=dynamic_cast<juce::ComboBox*>(&c);for(auto* child:c.getChildren())find(*child);};find(*editor);
+        CHECK(choice&&choice->getSelectedId()==id+1&&choice->getText()==StromscoreProcessor::profileNames()[id]);CHECK(static_cast<int>(restored.currentSettings().profile)==id);
+        auto* parameter=restored.apvts.getParameter("komponist");CHECK(parameter->getValue()==parameter->convertTo0to1(static_cast<float>(id)));
+    }
+    // Composer choice uses APVTS, persists, and leaves the square mood pad/genre controls untouched.
+    {
+        using stromscore::composition::ProfileId;
+        StromscoreProcessor q;CHECK(q.currentSettings().profile==ProfileId::neutral);
+        CHECK(q.apvts.getParameter("komponist")!=nullptr);
+        std::unique_ptr<juce::AudioProcessorEditor> editor(q.createEditor());
+        juce::ComboBox* profile=nullptr;MoodPad* mood=nullptr;juce::Label* label=nullptr;
+        juce::TextButton *score=nullptr,*pop=nullptr;
+        std::function<void(juce::Component&)> find=[&](juce::Component& c)
+        {
+            if(c.getComponentID()=="komponist")profile=dynamic_cast<juce::ComboBox*>(&c);
+            if(c.getComponentID()=="komponistLabel")label=dynamic_cast<juce::Label*>(&c);
+            if(auto* m=dynamic_cast<MoodPad*>(&c))mood=m;
+            if(auto* b=dynamic_cast<juce::TextButton*>(&c))
+            {if(b->getButtonText()=="Score")score=b;if(b->getButtonText()=="Pop-Rock")pop=b;}
+            for(auto* child:c.getChildren())find(*child);
+        };find(*editor);
+        CHECK(profile&&mood&&label&&score&&pop);
+        CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
+        const int visibleIds[]={0,3,1,6,2,4,5};
+        for(int i=0;i<7;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
+        for(int i=0;i<7;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
+        setParam(q,"komponist",0);
+        CHECK(label->getText()=="KOMPONIST"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
+        CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
+        CHECK(score->getBounds()==juce::Rectangle<int>(118,80,52,20)&&pop->getBounds()==juce::Rectangle<int>(172,80,60,20));
+        for(int width:{600,900,1200,1800})
+        {editor->setSize(width,width*656/1200);CHECK(mood->getBounds()==juce::Rectangle<int>(24,102,208,208));
+            const auto visible=editor->getLocalArea(mood,mood->getLocalBounds().toFloat());CHECK(std::abs(visible.getWidth()-visible.getHeight())<.0001f);}
+        editor->setSize(1200,656);
+        std::vector<juce::Rectangle<int>> column;
+        for(auto* c:profile->getParentComponent()->getChildren())
+            if(c->isVisible()&&c->getX()>=252&&c->getRight()<=404&&c->getY()>=82&&c->getBottom()<=310)
+                column.push_back(c->getBounds());
+        CHECK(column.size()==10);
+        for(size_t i=0;i<column.size();++i)for(size_t j=0;j<i;++j)CHECK(!column[i].intersects(column[j]));
+        setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
+        q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;
+        int phrase=0;
+        for(int item:{2,3,4,5,6,7,1})
+        {
+            profile->setSelectedId(item,juce::sendNotificationSync);
+            const auto settings=q.currentSettings();CHECK(static_cast<int>(settings.profile)==item-1);
+            CHECK(profile->getText()==StromscoreProcessor::profileNames()[item-1]);
+            host.ppq=phrase*32.;midi.clear();q.processBlock(audio,midi);
+            CHECK(q.wendung.load()==stromscore::Generator::pick(settings,phrase));++phrase;
+        }
+        setParam(q,"komponist",1);CHECK(q.currentSettings().policy.accompaniment.fieldAndOstinato);
+        setParam(q,"genre",1);CHECK(!q.currentSettings().policy.accompaniment.fieldAndOstinato);setParam(q,"genre",0);
+        setParam(q,"komponist",2);CHECK(profile->getSelectedId()==3&&q.currentSettings().profile==ProfileId::bernardHerrmann);
+        juce::MemoryBlock state;q.getStateInformation(state);editor.reset();
+        auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),static_cast<int>(state.getSize()));
+        CHECK(restored->currentSettings().profile==ProfileId::bernardHerrmann);
+        std::unique_ptr<juce::AudioProcessorEditor> reopened(restored->createEditor());profile=nullptr;find(*reopened);
+        CHECK(profile&&profile->getSelectedId()==3&&profile->getText()=="Bernard Herrmann");
+        if(const auto* path=std::getenv("STROMSCORE_GUI_SNAPSHOT"))
+        {
+            reopened->setVisible(true);
+            auto stream=juce::File(juce::String::fromUTF8(path)).createOutputStream();
+            CHECK(stream&&juce::PNGImageFormat().writeImageToStream(
+                reopened->createComponentSnapshot(reopened->getLocalBounds(),true,2.f),*stream));
+        }
+        setParam(*restored,"komponist",5);CHECK(profile->getSelectedId()==6&&profile->getText()=="Dark Synth");
+        CHECK(restored->currentSettings().policy.sequences.enabled);
+        juce::MemoryBlock carpenterState;restored->getStateInformation(carpenterState);
+        auto carpenterRestored=std::make_unique<StromscoreProcessor>();carpenterRestored->setStateInformation(carpenterState.getData(),static_cast<int>(carpenterState.getSize()));
+        CHECK(carpenterRestored->currentSettings().profile==ProfileId::johnCarpenter&&carpenterRestored->currentSettings().policy.sequences.enabled);
+        host.playing=false;midi.clear();q.processBlock(audio,midi);q.setPlayHead(nullptr);
     }
     return 0;
 }

@@ -38,3 +38,7 @@ Neben dem manuellen Workflow kann ein ausdrücklich freigegebener Push auf `main
 Der Linux-Prozessorlauf prüft zusätzlich zu `operator new` die C-Allokatoren `malloc`, `realloc` und `calloc` für vorbereitete MIDI-Durchleitung, Vorhör- und Controller-Blöcke. Die MIDI-Ausgabepuffer werden für diese Echtzeitprüfung vorab reserviert; Hosts bleiben für die Kapazität ihres eigenen MIDI-Puffers verantwortlich.
 
 Vor dem Release prüft `scripts/validate_release.py` die direkt installierbare ZIP-Struktur, unsichere/doppelte Pfade (ohne Beachtung der Groß-/Kleinschreibung), verschachtelte ZIPs, CRC, Windows-AMD64-Binärformat und VST3-Version. Die SHA-256-Datei wird gemeinsam mit Bildern und Dokumentation als Release-Anhang bereitgestellt. Ein fehlgeschlagener Prüfschritt veröffentlicht nichts; ältere Releases bleiben bestehen.
+
+## Abschlussabsicherung 3.0
+
+Die gewachsene Linux-Suite erhält bis zu 60 Minuten pro Job. Der Windows-Release-Lauf prüft vor dem Upload zusätzlich die erfolgreiche Linux-Abnahme exakt desselben main-Commits. Bei einer manuellen Veröffentlichung ohne passenden Linux-Lauf zunächst `DSP and memory safety` auf demselben main-Stand starten. Ein fehlgeschlagener oder abgebrochener Linux-Lauf blockiert das Release. Der frühere 2.2-DEV-Workflow ist mit dem Entwicklungsabschluss stillgelegt.

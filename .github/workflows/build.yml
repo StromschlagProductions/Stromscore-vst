@@ -26,11 +26,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   build:
     runs-on: windows-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     env:
       RELEASE_COMMIT: ${{ github.event.head_commit.message }}
     steps:
@@ -169,6 +170,35 @@ jobs:
             ${{ env.ZIP_NAME }}.sha256
           if-no-files-found: error
           retention-days: 30
+
+      - name: Linux-Abnahme desselben Commits abwarten
+        if: >-
+          ((github.event_name == 'workflow_dispatch' && inputs.publish) || (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'release: Stromscore '))) && github.ref == 'refs/heads/main'
+        timeout-minutes: 65
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const deadline = Date.now() + 60 * 60 * 1000;
+            while (Date.now() < deadline) {
+              const { data } = await github.rest.actions.listWorkflowRuns({
+                owner: context.repo.owner, repo: context.repo.repo,
+                workflow_id: 'tests.yml', branch: 'main', head_sha: context.sha, per_page: 100
+              });
+              const run = data.workflow_runs
+                .filter(r => r.head_sha === context.sha && r.event !== 'pull_request')
+                .sort((a, b) => b.id - a.id)[0];
+              if (run?.status === 'completed') {
+                if (run.conclusion !== 'success') {
+                  core.setFailed(`Linux-Abnahme fehlgeschlagen: ${run.html_url} (${run.conclusion})`);
+                } else {
+                  core.info(`Linux-Abnahme bestanden: ${run.html_url}`);
+                }
+                return;
+              }
+              core.info('Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.');
+              await new Promise(resolve => setTimeout(resolve, 20000));
+            }
+            core.setFailed('Keine erfolgreiche Linux-Abnahme innerhalb des Zeitlimits.');
 
       - name: Release mit ZIP erstellen
         if: >-

@@ -5,6 +5,7 @@
 #include <map>
 #include <set>
 #include <string>
+#include <tuple>
 
 using namespace stromscore;
 
@@ -476,6 +477,7 @@ int main()
         }
     {   // mehr Intensitaet = bewegter
         Settings a; a.y = 0.3f; a.solo[kGegenstimme] = true;
+        a.key=0;a.x=.2f;a.custom=true;a.customChords[0]={0,Maj7,8}; // Hold harmony fixed when testing movement.
         Settings b = a; b.y = 0.9f;
         CHECK (countOns (run (b, 512, 30.0), 5) > countOns (run (a, 512, 30.0), 5));
     }
@@ -829,7 +831,7 @@ int main()
             }
             const int lead = kEntryLayer[e];
             CHECK (firstOn[lead] >= 0 && firstOn[lead] < bar);
-            for (int i = 1; i < kNumLayers; ++i)
+            for (int i = 1; i < kMelodie; ++i)
             {
                 const int l = kEntryOrder[e][i];
                 const long long due = (long long) std::lround (i * 7.0 / 4.0) * bar;   // Platz i von 5, ueber 8 Takte verteilt
@@ -968,17 +970,19 @@ int main()
         }
     }
 
-    // 45) Szenenmotiv: gleicher Rhythmus in A und A', anderer Wurf, anderes Motiv
+    // 45) A configured sparse cadence preserves actual recorded material and seed variety.
     {
         auto onsets = [] (int seed, long long fromBar)
         {
             Settings s; s.motif = true; s.seed = seed; s.solo[kGegenstimme] = true; s.y = 0.6f; s.x = 0.3f;
+            s.key=0;s.custom=true;s.customChords[0]={0,Maj7,8};s.policy.motif.normalSteps={2,2,2};
             std::vector<std::pair<long long, int>> o;
             for (const auto& x : run (s, 512, 40.0))
                 if (x.velocity > 0 && x.sample >= fromBar * 96000 && x.sample < (fromBar + 2) * 96000) o.push_back ({ x.sample - fromBar * 96000, x.note });
             return o;
         };
-        const auto a = onsets (3, 0), a2 = onsets (3, 8);
+        const auto a = onsets (3, 0), a2 = onsets (3, 16);
+        CHECK(onsets(3,8).empty());
         CHECK (a.size() >= 3 && a.size() == a2.size());
         for (size_t i = 0; i < a.size(); ++i) CHECK (a[i].first == a2[i].first);
         bool differs = false;
@@ -1178,7 +1182,7 @@ int main()
         CHECK (updates > 0);
     }
     // Every new cue is reachable at its own anchor, has eight bars, and generates a balanced distinct hook.
-    CHECK (kNumWendungen == 48 && kNumPopWendungen == 36);
+    CHECK (kNumWendungen == 48 && kNumPopWendungen == 39);
     std::set<std::vector<long long>> signatures;
     for (int i = 27; i < 36; ++i)
     {
@@ -1274,6 +1278,470 @@ int main()
     {
         Generator g;Settings s;s.sceneBars=2;s.ending=EndFade;s.y=.7f;Transport t;t.playing=true;t.bpm=120;t.sampleRate=48000;EventList e;
         for(int tick=0;tick<=40;++tick){t.ppq=tick*.25;s.endRequested=tick==16;e.clear();g.process(t,s,6000,e);}CHECK(g.sceneOver());t.ppq=0;e.clear();g.process(t,s,6000,e);CHECK(g.sceneOver());
+    }
+    // 2.2: every catalog anchor enters the shared harmonic planner, then physical MIDI.
+    for (int genre : {GenreScore, GenrePopRock})
+        for (int index = 0; index < wendungCount(genre); ++index)
+        {
+            const auto& w = wendungAt(genre,index);
+            Settings s; s.genre=genre; s.x=w.x; s.y=w.y; s.z=w.z; s.variety=0;
+            s.padPattern=PadHeld; s.bassPattern=BassHeld;
+            Generator g; Transport t; t.playing=true; EventList e;
+            { NoAllocations guard; g.process(t,s,512,e); }
+            CHECK(!e.overflow && g.plannedHarmonySlots() == 2 * w.n);
+            const auto small=run(s,512,16.1), large=run(s,8192,16.1);
+            checkBalanced(small); checkBalanced(large); CHECK(small.size()==large.size());
+            for(size_t i=0;i<small.size();++i)
+            {
+                CHECK(small[i].sample==large[i].sample && small[i].midi==large[i].midi);
+                CHECK(small[i].note==large[i].note && small[i].velocity==large[i].velocity);
+            }
+        }
+    // Shared core plan invalidation, canonical seek/loop and scene restart; one MIDI channel.
+    for(bool passing:{false,true})
+    {
+        Settings s; s.custom=true; s.customChords[0]={0,Maj7,2};s.customChords[1]={5,Min9,2};
+        s.y=passing?.75f:.55f;s.passing=passing;s.padPattern=PadHeld;s.bassPattern=BassHeld;
+        s.mute[kArp]=s.mute[kAkzent]=s.mute[kGegenstimme]=true;
+        for(auto& ch:s.channel)ch=1;
+        s.rangeOn[0]=s.rangeOn[1]=true;s.rangeLo[0]=60;s.rangeHi[0]=83;s.rangeLo[1]=36;s.rangeHi[1]=59;
+        Generator g;EventList e;Transport t;t.playing=true;
+        std::set<int> sounding;
+        auto block=[&](double ppq)
+        {
+            t.ppq=ppq;e.clear();{NoAllocations guard;g.process(t,s,512,e);}CHECK(!e.overflow);
+            for(int i=0;i<e.size;++i)
+            {
+                const auto& n=e.events[(size_t)i];if(n.type!=0)continue;
+                CHECK(n.channel==1);
+                if(n.velocity){CHECK(sounding.insert(n.note).second);CHECK((n.note>=s.rangeLo[0]&&n.note<=s.rangeHi[0])||(n.note>=s.rangeLo[1]&&n.note<=s.rangeHi[1]));}
+                else CHECK(sounding.erase(n.note)==1);
+            }
+            return sounding;
+        };
+        const auto initial=block(0);CHECK(!initial.empty()&&g.plannedHarmonySlots()==4);
+        const auto seek=block(12.5);CHECK(!seek.empty());
+        CHECK(block(0)==initial);CHECK(block(12.5)==seek);
+        const auto approach=block(15.5);CHECK(block(0)==initial);CHECK(block(15.5)==approach);
+        // Changed harmonic/register inputs must not reuse the previous cached plan.
+        s.customChords[1]={2,Dom7b9,2};s.rangeLo[0]=72;s.rangeHi[0]=95;
+        block(0); // Re-enter through a real seek so held notes are reconstructed.
+        const auto changed=block(12.5);CHECK(changed!=seek);
+        for(int note:changed)CHECK(note<60||note>=72);
+        t.playing=false;block(12.5);CHECK(sounding.empty());
+        s.seed=93;t.playing=true;block(0);CHECK(g.activeSeed()==93);
+        t.playing=false;block(0);CHECK(sounding.empty());
+    }
+    // Actual MIDI attacks, stored identity and recall, not a seed-derived surrogate.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.motif=true;s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};
+        s.solo[kGegenstimme]=true;s.seed=3;
+        auto events=run(s,512,50.);checkBalanced(events);
+        const auto large=run(s,8192,50.);CHECK(events.size()==large.size());
+        for(size_t i=0;i<events.size();++i)CHECK(events[i].sample==large[i].sample&&events[i].note==large[i].note&&events[i].velocity==large[i].velocity);
+        std::vector<std::pair<long long,int>> first,reprise;
+        int gap=0;
+        for(auto e:events)if(e.velocity>0)
+        {
+            if(e.sample<2*96000)first.push_back({e.sample,e.note});
+            if(e.sample>=8*96000&&e.sample<16*96000)++gap;
+            if(e.sample>=16*96000&&e.sample<18*96000)reprise.push_back({e.sample-16*96000,e.note});
+        }
+        CHECK(first.size()>=2&&first==reprise&&gap==0);
+        Generator g;EventList e;Transport t;t.playing=true;
+        for(int tick=0;tick<140;++tick){t.ppq=tick*.25;e.clear();g.process(t,s,6000,e);}
+        const auto memory=g.rememberedMotif();CHECK(memory.complete&&memory.count==static_cast<int>(first.size()));
+        for(int i=0;i<memory.count;++i)CHECK(memory.origin+memory.notes[static_cast<size_t>(i)].interval==first[static_cast<size_t>(i)].second);
+        // Changing variation after capture cannot replace the remembered material.
+        s.variation=16;t.ppq=64;e.clear();g.process(t,s,6000,e);CHECK(g.rememberedMotif().identity==memory.identity);
+        t.ppq=0;e.clear();g.process(t,s,6000,e);CHECK(g.rememberedMotif().identity==memory.identity);
+        t.playing=false;e.clear();g.process(t,s,6000,e);t.playing=true;t.ppq=0;e.clear();g.process(t,s,6000,e);
+        CHECK(!g.rememberedMotif().complete);
+        s.customChords[0].bars=1;
+        std::vector<std::pair<long long,int>> shortA,shortReturn;int shortGap=0;
+        for(const auto& n:run(s,512,36.))if(n.velocity>0)
+        {
+            if(n.sample<96000)shortA.push_back({n.sample,n.note});
+            if(n.sample>=96000&&n.sample<192000)++shortGap;
+            if(n.sample>=1536000&&n.sample<1632000)shortReturn.push_back({n.sample-1536000,n.note});
+        }
+        CHECK(shortA.size()>=2&&shortA==shortReturn&&shortGap==0);
+    }
+    // Physical MIDI durations differ on the second return, while attacks/pitches agree.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.motif=true;s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};s.solo[kGegenstimme]=true;
+        const auto events=run(s,512,80.);checkBalanced(events);
+        std::map<int,long long> active;
+        std::vector<std::tuple<long long,int,long long>> plain,variant;
+        for(const auto& e:events)
+        {
+            if(e.velocity>0)active[e.note]=e.sample;
+            else
+            {
+                auto at=active.at(e.note);active.erase(e.note);
+                if(at>=16*96000&&at<18*96000)plain.emplace_back(at-16*96000,e.note,e.sample-at);
+                if(at>=32*96000&&at<34*96000)variant.emplace_back(at-32*96000,e.note,e.sample-at);
+            }
+        }
+        CHECK(plain.size()>=2&&plain.size()==variant.size());bool changed=false;
+        for(size_t i=0;i<plain.size();++i)
+        {
+            CHECK(std::get<0>(plain[i])==std::get<0>(variant[i])&&std::get<1>(plain[i])==std::get<1>(variant[i]));
+            changed|=std::get<2>(plain[i])!=std::get<2>(variant[i]);
+        }
+        CHECK(changed);
+    }
+    // Dialogue uses the actual first question, with disjoint role windows and shared MIDI.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.motif=true;s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};s.arpFigure=ArpCell;
+        s.solo[kArp]=s.solo[kGegenstimme]=true;
+        s.rangeOn[kArp]=s.rangeOn[kGegenstimme]=true;
+        s.rangeLo[kArp]=s.rangeLo[kGegenstimme]=60;s.rangeHi[kArp]=s.rangeHi[kGegenstimme]=83;
+        s.channel[OutArp]=s.channel[OutCounter]=1;
+        auto events=run(s,512,20.);checkBalanced(events);
+        auto muted=s;muted.melody=true;muted.mute[kMelodie]=true;const auto mutedEvents=run(muted,512,20.);
+        CHECK(events.size()==mutedEvents.size());
+        for(size_t i=0;i<events.size();++i)CHECK(events[i].sample==mutedEvents[i].sample&&events[i].note==mutedEvents[i].note&&events[i].velocity==mutedEvents[i].velocity);
+        std::vector<std::pair<long long,int>> question,answer;
+        for(auto e:events)if(e.velocity>0)
+        {
+            CHECK(e.note>=60&&e.note<=83);
+            if(e.sample<192000){CHECK(e.out==OutCounter);question.push_back({e.sample,e.note});}
+            if(e.sample>=192000&&e.sample<384000){CHECK(e.out==OutArp);answer.push_back({e.sample-192000,e.note});}
+        }
+        CHECK(question.size()>=3&&answer.size()==3);
+        for(size_t i=0;i<answer.size();++i)CHECK(answer[i]==question[i]);
+        Generator g;EventList list;Transport t;t.playing=true;
+        for(int step=0;step<32;++step){t.ppq=step*.25;list.clear();g.process(t,s,6000,list);}
+        auto answerAt=[&](double ppq){t.ppq=ppq;list.clear();g.process(t,s,6000,list);std::vector<int> pitches;
+            for(int i=0;i<list.size;++i)if(list.events[static_cast<size_t>(i)].velocity&&list.events[static_cast<size_t>(i)].out==OutArp)pitches.push_back(list.events[static_cast<size_t>(i)].note);return pitches;};
+        const auto firstAnswer=answerAt(8);CHECK(!firstAnswer.empty());
+        answerAt(0);CHECK(answerAt(8)==firstAnswer);
+        t.playing=false;answerAt(8);t.playing=true;answerAt(0);CHECK(!g.rememberedMotif().complete);
+
+        const auto large=run(s,8192,20.);CHECK(events.size()==large.size());
+        for(size_t i=0;i<events.size();++i)CHECK(events[i].sample==large[i].sample&&events[i].note==large[i].note&&events[i].velocity==large[i].velocity);
+    }
+    // Complete adapter catalog, independent articulation targets and fixed-key safety.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};auto catalog=outputCatalog(s);CHECK(composition::validOutputs(catalog.data(),kNumOutputs));
+        for(int i=0;i<kNumOutputs;++i){CHECK(catalog[static_cast<size_t>(i)].target.output==i);CHECK(!catalog[static_cast<size_t>(i)].externalPatchKnown);}
+        CHECK(catalog[OutPadLong].track.style!=catalog[OutPadShort].track.style);
+        CHECK(catalog[OutBassLong].track.style!=catalog[OutBassShort].track.style);
+        composition::RoleNeed held;held.role=composition::MusicalRole::accompaniment;held.maxDuration=musicaltime::fromGridStep(64);
+        CHECK(composition::suitable(catalog[OutPadLong].track,held));
+        CHECK(!composition::suitable(catalog[OutPadShort].track,held));
+        s.stichFixed=true;s.stichNote=41;s.octave[kAkzent]=2;s.rangeOn[5]=true;s.rangeLo[5]=80;s.rangeHi[5]=90;
+        catalog=outputCatalog(s);CHECK(composition::validOutputs(catalog.data(),kNumOutputs));
+        CHECK(catalog[OutStich].track.instrument.pitch==composition::PitchBehaviour::unknown);
+        CHECK(catalog[OutStich].track.addressing==composition::NoteAddressing::fixedTrigger);
+        for(int root=0;root<12;++root)CHECK(composition::addressedPitch(catalog[OutStich],root+72)==41);
+        composition::RoleNeed melody;CHECK(!composition::suitable(catalog[OutStich].track,melody));
+        auto invalid=catalog;invalid[1].target.output=0;CHECK(!composition::validOutputs(invalid.data(),kNumOutputs));
+        invalid=catalog;invalid[1].track.id=invalid[0].track.id;CHECK(!composition::validOutputs(invalid.data(),kNumOutputs));
+        s.mute[kAkzent]=true;catalog=outputCatalog(s);CHECK(!catalog[OutStich].track.available&&!catalog[OutTupfer].track.available);
+        s.mute[kAkzent]=false;s.solo[kBass]=true;catalog=outputCatalog(s);CHECK(catalog[OutBassLong].track.available&&!catalog[OutCounter].track.available);
+    }
+    // Opt-in foreground melody: actual ninth-channel MIDI, mono, recall and background safety.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.custom=true;s.customChords[0]={0,Maj7,8};s.y=.7f;
+        const auto background=run(s,512,16.);
+        for(auto e:background)CHECK(e.out!=OutMelody);
+        s.solo[kMelodie]=true;CHECK(run(s,512,16.).size()==background.size());s.solo[kMelodie]=false;
+        s.melody=true;
+        auto catalog=outputCatalog(s);CHECK(composition::validOutputs(catalog.data(),kNumOutputs));
+        CHECK(catalog[OutMelody].target.channel==9&&catalog[OutMelody].track.instrument.polyphony==1);
+        CHECK(composition::planForeground(true,catalog[OutMelody].track).foreground);
+        const auto events=run(s,512,80.);checkBalanced(events);
+        int active=0,dialogActive=0;std::vector<std::pair<long long,int>> intro,recall;int pause=0;
+        for(auto e:events)
+        {
+            if(e.out==OutCounter){dialogActive+=e.velocity>0?1:-1;CHECK(dialogActive>=0&&dialogActive<=2);CHECK(!(active&&dialogActive));continue;}
+            if(e.out!=OutMelody)continue;
+            CHECK(e.midi==9&&e.note>=60&&e.note<=84);
+            const int pc=(e.note-s.customChords[0].rootAbs+12)%12;CHECK(pc==0||pc==4||pc==7||pc==11);
+            active+=e.velocity>0?1:-1;CHECK(active>=0&&active<=1);CHECK(!(active&&dialogActive));
+            if(e.velocity>0){if(e.sample<192000)intro.push_back({e.sample,e.note});
+                if(e.sample>=16*96000&&e.sample<18*96000)recall.push_back({e.sample-16*96000,e.note});
+                if(e.sample>=8*96000&&e.sample<16*96000)++pause;}
+        }
+        CHECK(active==0&&intro.size()>=2&&intro==recall&&pause==0);
+        const auto large=run(s,8192,80.);CHECK(events.size()==large.size());
+        for(size_t i=0;i<events.size();++i)CHECK(events[i].sample==large[i].sample&&events[i].note==large[i].note&&events[i].velocity==large[i].velocity);
+        Generator g;EventList list;Transport t;t.playing=true;
+        for(int step=0;step<40;++step){t.ppq=step*.25;list.clear();g.process(t,s,6000,list);}
+        const auto identity=g.rememberedMotif(OutMelody).identity;CHECK(g.rememberedMotif(OutMelody).complete);
+        auto at=[&](double ppq){t.ppq=ppq;list.clear();g.process(t,s,6000,list);std::vector<int> pitches;
+            for(int i=0;i<list.size;++i)if(list.events[static_cast<size_t>(i)].out==OutMelody&&list.events[static_cast<size_t>(i)].velocity)pitches.push_back(list.events[static_cast<size_t>(i)].note);return pitches;};
+        const auto reprise=at(64);CHECK(!reprise.empty());at(0);CHECK(at(64)==reprise&&g.rememberedMotif(OutMelody).identity==identity);
+        t.playing=false;at(64);t.playing=true;at(0);CHECK(!g.rememberedMotif(OutMelody).complete);
+        s.genre=GenrePopRock;for(auto e:run(s,512,4.))CHECK(e.out!=OutMelody);
+    }
+    // Explicit sparse suffix response from actual melody attacks; no concurrent lead.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.melody=true;s.motif=true;s.y=.7f;s.seed=3;s.custom=true;s.customChords[0]={0,Maj7,8};
+        s.solo[kMelodie]=s.solo[kGegenstimme]=true;
+        const auto events=run(s,512,120.);checkBalanced(events);
+        std::vector<std::pair<long long,int>> intro,answer;int leadActive=0,answerActive=0;
+        long long sourceEnd=0;
+        for(const auto& e:events)if(e.out==OutMelody&&e.sample<=192000){if(e.velocity>0&&e.sample<192000)intro.push_back({e.sample,e.note});else if(!e.velocity)sourceEnd=std::max(sourceEnd,e.sample);}
+        const int suffixCount=std::min(3,static_cast<int>(intro.size())-1);CHECK(suffixCount>=2);
+        const auto answerSpan=sourceEnd-intro[intro.size()-suffixCount].first;
+        auto responseTime=[&](long long at){return (at>=18*48000&&at<18*48000+answerSpan)||(at>=82*48000&&at<82*48000+answerSpan);};
+        for(const auto& e:events)
+        {
+            if(e.out==OutMelody){leadActive+=e.velocity>0?1:-1;}
+            if(e.out==OutCounter)
+            {
+                answerActive+=e.velocity>0?1:-1;CHECK(answerActive>=0&&answerActive<=2);if(responseTime(e.sample))CHECK(answerActive<=1);
+                if(e.velocity>0&&responseTime(e.sample))answer.push_back({e.sample,e.note});
+                CHECK(e.note>=62&&e.note<=86);const int pc=e.note%12;CHECK(pc==0||pc==4||pc==7||pc==11);
+            }
+            CHECK(!(leadActive&&answerActive));
+        }
+        const int count=std::min(3,static_cast<int>(intro.size())-1);CHECK(count>=2);
+        CHECK(answer.size()==static_cast<size_t>(2*count)); // Sections 1 and 5 only in 120 seconds.
+        for(int group=0;group<2;++group)for(int i=0;i<count;++i)
+        {
+            const auto& n=answer[static_cast<size_t>(group*count+i)];
+            const auto& first=answer[static_cast<size_t>(group*count)];const auto source=static_cast<size_t>(intro.size()-count);
+            CHECK(n.first-first.first==intro[source+static_cast<size_t>(i)].first-intro[source].first);
+            CHECK(n.second-first.second==intro[source+static_cast<size_t>(i)].second-intro[source].second);
+        }
+        CHECK(answer.front().first==18*48000&&answer[static_cast<size_t>(count)].first==82*48000);
+        const auto large=run(s,8192,120.);CHECK(events.size()==large.size());
+        for(size_t i=0;i<events.size();++i)CHECK(events[i].sample==large[i].sample&&events[i].note==large[i].note&&events[i].velocity==large[i].velocity&&events[i].out==large[i].out);
+        Generator g;EventList list;Transport t;t.playing=true;
+        auto at=[&](double ppq){t.ppq=ppq;list.clear();g.process(t,s,6000,list);std::vector<int> pitches;
+            for(int i=0;i<list.size;++i){const auto& e=list.events[static_cast<size_t>(i)];if(e.out==OutCounter&&e.velocity>0)pitches.push_back(e.note);}return pitches;};
+        for(int tick=0;tick<40;++tick)at(tick*.25);
+        const auto identity=g.rememberedMotif(OutMelody).identity;const auto introduction=g.motifUse(OutMelody).introduction;
+        const auto response=at(36);CHECK(!response.empty());
+        CHECK(g.answerUse().reference.value==g.motifUse(OutMelody).reference.value);
+        CHECK(g.answerUse().introduction!=introduction&&g.rememberedMotif().count==0);
+        at(0);CHECK(at(36)==response&&g.rememberedMotif(OutMelody).identity==identity);
+        t.playing=false;at(36);t.playing=true;at(0);CHECK(g.answerUse().reference.value<0);
+        // Disabled motif switches suppress explicit handoff, not independent dialogue.
+        auto noHandoff=[&]{Generator probe;EventList pending;Transport host;host.playing=true;
+            for(int at=0;at<40*48000;at+=512){host.ppq=at/24000.;pending.clear();probe.process(host,s,512,pending);CHECK(probe.answerUse().reference.value<0);}};
+        s.melodyMotif=false;noHandoff();
+        s.melodyMotif=true;s.motif=false;noHandoff();
+        s.motif=true;s.rangeOn[kOutputRange[OutCounter]]=true;s.rangeLo[kOutputRange[OutCounter]]=61;s.rangeHi[kOutputRange[OutCounter]]=61;
+        noHandoff();for(const auto& e:run(s,512,40.))if(e.out==OutCounter)CHECK(e.note==61);
+    }
+    // Both contexts survive foreground changes without adopting or mutating each other's material.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.motif=true;s.custom=true;s.customChords[0]={0,Maj7,8};s.y=.7f;
+        Generator g;EventList events;Transport t;t.playing=true;
+        auto step=[&](int tick){t.ppq=tick*.25;events.clear();g.process(t,s,6000,events);};
+        for(int tick=0;tick<128;++tick)step(tick);
+        const auto dialog=g.rememberedMotif();const auto dialogUse=g.motifUse(OutCounter);
+        CHECK(dialog.complete&&!g.rememberedMotif(OutMelody).complete);
+        s.melody=true;s.melodyLegato=false;step(128);
+        CHECK(g.motifUse(OutMelody).introduction!=dialogUse.introduction);
+        CHECK(!g.rememberedMotif(OutMelody).complete); // A new performed introduction, not catalog adoption.
+        for(int tick=129;tick<168;++tick)step(tick);
+        const auto melody=g.rememberedMotif(OutMelody);const auto melodyUse=g.motifUse(OutMelody);
+        CHECK(melody.complete&&melody.identity!=dialog.identity);
+        CHECK(melodyUse.reference.value!=dialogUse.reference.value);
+        CHECK(g.rememberedMotif().identity==dialog.identity&&g.motifUse(OutCounter).introduction==dialogUse.introduction);
+        s.melodyMotif=false;
+        for(int tick=168;tick<192;++tick)step(tick);
+        CHECK(g.rememberedMotif().identity==dialog.identity&&g.rememberedMotif(OutMelody).identity==melody.identity);
+        s.melody=false;s.motif=false;
+        for(int tick=192;tick<224;++tick){step(tick);for(int i=0;i<events.size;++i)CHECK(events.events[static_cast<size_t>(i)].out!=OutMelody);}
+        CHECK(g.motifUse(OutMelody).reference.value==melodyUse.reference.value);
+        CHECK(g.motifUse(OutMelody).introduction==melodyUse.introduction);
+        s.motif=true;step(256);CHECK(g.rememberedMotif().identity==dialog.identity);
+        step(0);step(256);CHECK(g.rememberedMotif().identity==dialog.identity&&g.rememberedMotif(OutMelody).identity==melody.identity);
+        t.playing=false;step(256);t.playing=true;step(0);
+        CHECK(!g.rememberedMotif().complete&&g.rememberedMotif(OutMelody).count==0);
+    }
+    // A previously sounding dialog line must not choose the new melody's first line pitch.
+    {
+        auto melodyAfter=[&](bool silentDialog)
+        {
+            Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};
+            s.mute[kGegenstimme]=silentDialog;s.melodyMotif=false;
+            Generator g;Transport t;t.playing=true;EventList events;std::vector<std::pair<int,int>> result;
+            for(int tick=0;tick<160;++tick)
+            {
+                if(tick==128)s.melody=true;
+                t.ppq=tick*.25;events.clear();g.process(t,s,6000,events);
+                for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];
+                    if(e.out==OutMelody&&e.velocity>0)result.push_back({tick,e.note});}
+            }
+            return result;
+        };
+        const auto withDialog=melodyAfter(false);CHECK(!withDialog.empty()&&withDialog==melodyAfter(true));
+    }
+    // Melody switches are independent of counter controls; line mode never records a theme.
+    {
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.melody=true;s.solo[kMelodie]=true;s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};
+        for(bool motif:{false,true})
+        {
+            s.melodyMotif=motif;s.melodyLegato=true;
+            const auto bound=run(s,512,40.);checkBalanced(bound);
+            auto independent=s;independent.legato=false;independent.motif=!s.motif;
+            const auto same=run(independent,512,40.);CHECK(bound.size()==same.size());
+            for(size_t i=0;i<bound.size();++i)CHECK(bound[i].sample==same[i].sample&&bound[i].note==same[i].note&&bound[i].velocity==same[i].velocity);
+            s.melodyLegato=false;const auto detached=run(s,512,40.);checkBalanced(detached);
+            CHECK(bound.size()==detached.size());bool different=false;
+            for(size_t i=0;i<bound.size();++i)
+            {
+                CHECK(bound[i].note==detached[i].note&&bound[i].velocity==detached[i].velocity);
+                if(bound[i].velocity>0)CHECK(bound[i].sample==detached[i].sample);
+                else different|=bound[i].sample!=detached[i].sample;
+            }
+            CHECK(different);
+            const auto large=run(s,8192,40.);CHECK(large.size()==detached.size());
+            for(size_t i=0;i<large.size();++i)CHECK(large[i].sample==detached[i].sample&&large[i].note==detached[i].note&&large[i].velocity==detached[i].velocity);
+            Generator transportGenerator;EventList transportEvents;Transport transport;transport.playing=true;
+            auto at=[&](double ppq){transport.ppq=ppq;transportEvents.clear();transportGenerator.process(transport,s,6000,transportEvents);
+                std::vector<std::pair<int,int>> notes;for(int i=0;i<transportEvents.size;++i){const auto& e=transportEvents.events[static_cast<size_t>(i)];
+                    if(e.out==OutMelody&&e.velocity>0)notes.push_back({e.note,e.velocity});}return notes;};
+            const auto start=at(0);CHECK(!start.empty());const auto seek=at(64);CHECK(!seek.empty());
+            CHECK(at(0)==start&&at(64)==seek);
+            transport.playing=false;at(64);transport.playing=true;CHECK(at(0)==start);
+        }
+        s.melodyMotif=false;Generator g;EventList events;Transport t;t.playing=true;
+        int ons=0;
+        for(int step=0;step<1100;++step){t.ppq=step*.25;events.clear();g.process(t,s,6000,events);for(int i=0;i<events.size;++i)ons+=events.events[static_cast<size_t>(i)].velocity>0;}
+        CHECK(ons>10&&g.rememberedMotif(OutMelody).count==0);
+        s.melody=false;for(auto e:run(s,512,4.))CHECK(e.out!=OutMelody);
+    }
+    // Bounded motif/accompaniment coordination, independent of baseline Git availability.
+    {
+        using composition::reserveMotifWindow;using musicaltime::fromGridStep;
+        CHECK(!reserveMotifWindow({8},0,fromGridStep(0),fromGridStep(32)).contains(fromGridStep(0)));
+        const auto window=reserveMotifWindow({8},3,fromGridStep(16),fromGridStep(32));
+        CHECK(!window.contains(fromGridStep(15))&&window.contains(fromGridStep(16))&&window.contains(fromGridStep(31))&&!window.contains(fromGridStep(32)));
+        for(int profile=0;profile<3;++profile)for(bool melody:{false,true})
+        {
+            Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.profile=static_cast<composition::ProfileId>(profile);s.y=.7f;s.key=0;
+            s.motif=true;s.melody=melody;s.seed=3;s.custom=true;s.customChords[0]={0,Maj7,8};s.mute[kFlaeche]=true;
+            // Sharing with an UNUSED muted output disables coordination without changing any sounding routing.
+            auto bypass=s;bypass.channel[OutPadShort]=s.channel[OutArp];
+            const auto actual=run(s,512,96.),control=run(bypass,512,96.);
+            using Note=std::tuple<long long,int,int,int>;
+            std::vector<Note> actualOther,controlOther;std::set<Note> actualArp,controlArp;
+            for(const auto& e:actual)
+                if(e.out==OutArp){if(e.velocity>0)actualArp.emplace(e.sample,e.note,e.velocity,e.midi);}
+                else actualOther.emplace_back(e.sample,e.note,e.velocity,e.out);
+            for(const auto& e:control)
+                if(e.out==OutArp){if(e.velocity>0)controlArp.emplace(e.sample,e.note,e.velocity,e.midi);}
+                else controlOther.emplace_back(e.sample,e.note,e.velocity,e.out);
+            CHECK(actualOther==controlOther&&actualArp.size()<controlArp.size());checkBalanced(actual);
+            for(const auto& note:actualArp)CHECK(controlArp.count(note));
+            // Every attack in the intervening motif-free phrase survives exactly.
+            for(const auto& note:controlArp)
+                if(std::get<0>(note)>=(melody?24:16)*48000&&std::get<0>(note)<32*48000)CHECK(actualArp.count(note));
+            const auto large=run(s,8192,96.);CHECK(actual.size()==large.size());
+            for(size_t i=0;i<actual.size();++i)
+                CHECK(actual[i].sample==large[i].sample&&actual[i].out==large[i].out&&actual[i].note==large[i].note&&actual[i].velocity==large[i].velocity);
+        }
+        // A fresh seek after the final introduction onset reserves no invented past notes.
+        Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.melody=true;s.motif=true;s.seed=3;s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};
+        Generator g;EventList events;Transport t;t.playing=true;t.ppq=7.75;
+        g.process(t,s,6000,events);bool arp=false;
+        for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];arp|=e.out==OutArp&&e.velocity>0;}
+        CHECK(arp);
+    }
+    // Density and expression are independent, also without Git/reference tooling.
+    for(float intensity:{.3f,.9f})for(int profile=0;profile<3;++profile)
+    {
+        Settings thin;thin.y=intensity;thin.profile=static_cast<composition::ProfileId>(profile);
+        thin.custom=true;thin.customChords[0]={0,Maj7,8};thin.solo[kBass]=true;
+        thin.bassPattern=BassPulse;thin.scene=true;thin.entry=EntryPad;thin.buildBars=8;
+        auto full=thin;full.scene=false;
+        const auto sparse=run(thin,512,2.),dense=run(full,512,2.);
+        int sparseOns=0,denseOns=0;
+        for(const auto& e:dense)denseOns+=e.velocity>0;
+        for(const auto& e:sparse)
+        {
+            sparseOns+=e.velocity>0;bool found=false;
+            for(const auto& d:dense)found|=e.sample==d.sample&&e.out==d.out&&e.note==d.note&&e.velocity==d.velocity;
+            CHECK(found); // Exact surviving velocity, pitch and on/off timing at both energy levels.
+        }
+        CHECK(sparseOns==8&&denseOns==16);checkBalanced(sparse);
+    }
+    // Free score counterphrases reach their declared target and leave a real breath.
+    {
+        Settings s;s.key=0;s.x=.2f;s.y=.8f;s.custom=true;s.customChords[0]={0,Maj7,8};
+        s.motif=false;s.solo[kGegenstimme]=true;
+        Generator g;EventList events;Transport t;t.playing=true;g.process(t,s,6000,events);
+        const auto plan=g.inspectFreePhrase(0,s);CHECK(plan.valid&&plan.goal==72&&plan.breath==musicaltime::fromGridStep(124));
+        const auto performance=run(s,512,16.);checkBalanced(performance);
+        std::vector<int> pitches;int active=0;
+        for(const auto& e:performance)
+        {
+            active+=e.velocity>0?1:-1;CHECK(active>=0&&active<=2);
+            if(e.velocity>0)pitches.push_back(e.note);
+            if(e.sample>=plan.breath.value*25)CHECK(active==0);
+        }
+        CHECK(pitches.size()==static_cast<size_t>(plan.count)&&pitches.back()==plan.goal);
+        CHECK(pitches[pitches.size()-2]!=pitches.back());
+        // Within the same scene a seek chases the planned sounding note, not a new local decision.
+        t.ppq=4.;events.clear();g.process(t,s,6000,events);bool chased=false;
+        for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];chased|=e.out==OutCounter&&e.velocity>0&&e.note==plan.notes[0].pitch;}
+        CHECK(chased);
+        t.ppq=31.25;events.clear();g.process(t,s,6000,events);
+        for(int i=0;i<events.size;++i)CHECK(events.events[static_cast<size_t>(i)].velocity==0);
+        s.motif=true;g.process(t,s,6000,events);CHECK(!g.inspectFreePhrase(0,s).valid);
+        s.motif=false;s.genre=GenrePopRock;g.process(t,s,6000,events);CHECK(!g.inspectFreePhrase(0,s).valid);
+    }
+    // Default policy: actual recorded material, varying gaps and independent, allocation-free scheduling.
+    {
+        Settings s;s.key=0;s.motif=true;s.y=.7f;s.seed=3;s.custom=true;s.customChords[0]={0,Maj7,8};
+        s.solo[kGegenstimme]=true;
+        Generator g;EventList events;Transport t;t.playing=true;
+        std::set<long long> starts;uint64_t identity=0;
+        for(int tick=0;tick<128*16;++tick)
+        {
+            t.ppq=tick*.25;events.clear();{NoAllocations guard;g.process(t,s,6000,events);}
+            const auto& memory=g.rememberedMotif();
+            if(memory.complete){if(!identity)identity=memory.identity;CHECK(memory.identity==identity);}
+            const auto planned=g.inspectMotifOccurrence(tick,s);
+            for(int i=0;i<events.size;++i)
+            {
+                const auto& e=events.events[static_cast<size_t>(i)];if(e.velocity<=0||e.out!=OutCounter)continue;
+                CHECK(planned.active);starts.insert(musicaltime::toExactGridStep(planned.begin));
+                if(!planned.introduction)
+                {
+                    bool matched=false;
+                    for(int n=0;n<planned.figure.count;++n){const auto& note=planned.figure.notes[static_cast<size_t>(n)];matched|=musicaltime::fromGridStep(tick)==planned.begin+note.at&&e.note==planned.base+note.interval;}
+                    CHECK(matched);
+                }
+            }
+        }
+        CHECK(identity!=0&&starts.size()>8&&starts.size()<17);std::set<long long> gaps;
+        for(auto it=std::next(starts.begin());it!=starts.end();++it){auto previous=std::prev(it);CHECK(*it-*previous>=4*16);gaps.insert(*it-*previous);}
+        CHECK(gaps.size()>=3);
+        t.ppq=32.25;events.clear();g.process(t,s,6000,events);bool chased=false;
+        for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];chased|=e.out==OutCounter&&e.velocity>0;}
+        CHECK(chased&&g.rememberedMotif().identity==identity);
+        t.ppq=38.25;events.clear();g.process(t,s,6000,events);
+        bool tailReleased=false;
+        for(int tick=154;tick<=160;++tick)
+        {
+            t.ppq=tick*.25;events.clear();g.process(t,s,6000,events);
+            for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];if(e.out==OutCounter&&e.velocity==0){CHECK(tick==160);tailReleased=true;}}
+        }
+        CHECK(tailReleased);
+        s.solo[kArp]=true;s.arpFigure=ArpCell;t.ppq=0;events.clear();g.process(t,s,6000,events);
+        t.ppq=40.25;events.clear();g.process(t,s,6000,events);chased=false;
+        for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];chased|=e.out==OutArp&&e.velocity>0;}
+        CHECK(chased&&g.rememberedMotif().identity==identity);
+        Settings lead=s;lead.melody=true;lead.solo[kMelodie]=true;lead.arpFigure=ArpAuto;
+        Generator duet;Transport clock;clock.playing=true;
+        for(int tick=0;tick<40;++tick){clock.ppq=tick*.25;events.clear();duet.process(clock,lead,6000,events);}
+        const auto source=duet.rememberedMotif(OutMelody);CHECK(source.complete&&source.count>=3);
+        clock.ppq=68.25;events.clear();duet.process(clock,lead,6000,events);chased=false;
+        const int first=source.count-std::min(3,source.count-1);
+        for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];chased|=e.out==OutCounter&&e.velocity>0&&e.note==source.origin+source.notes[static_cast<size_t>(first)].interval;}
+        CHECK(chased&&duet.rememberedMotif(OutMelody).identity==source.identity);
+        CHECK(duet.answerUse().reference.value==duet.motifUse(OutMelody).reference.value);
+        CHECK(!duet.rememberedMotif(OutCounter).complete);
     }
     return 0;
 }

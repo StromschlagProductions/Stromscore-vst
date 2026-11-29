@@ -1,6 +1,8 @@
 #pragma once
 #include <juce_audio_utils/juce_audio_utils.h>
 #include "ScoreEngine.h"
+#include "DrumState.h"
+#include "DrumMidiMerge.h"
 #include <bitset>
 
 class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
@@ -35,12 +37,13 @@ public:
     void getStateInformation (juce::MemoryBlock& destData) override;
     void setStateInformation (const void* data, int sizeInBytes) override;
 
-    static constexpr int kUiWidth = 1000, kUiHeight = 656;
+    static constexpr int kUiWidth = 1200, kUiHeight = 656;
+    static juce::StringArray profileNames();
     static juce::StringArray keyNames();
     static juce::StringArray meterNames();
     static juce::StringArray layerNames();
     static juce::StringArray outputNames();   // die acht Ausgaenge (Flaeche lang / kurz, ...)
-    static juce::String rangeName (int rangeIndex);   // Tonumfang 0 ... 5 (3 = Akzent Tupfer, 5 = Akzent Stich)
+    static juce::String rangeName (int rangeIndex);   // Tonumfang 0 ... 6 (3 = Akzent Tupfer, 5 = Akzent Stich)
     static juce::StringArray channelNames();
     static juce::StringArray padPatternNames();
     static juce::StringArray bassPatternNames();
@@ -69,6 +72,10 @@ public:
     static constexpr const char* kAxisIds[3] = { "faerbung", "intensitaet", "unruhe" };
 
     juce::AudioProcessorValueTreeState apvts;
+    DrumState drums;
+    std::atomic<int> drumPlayhead{-1};
+    std::atomic<float> drumActivity{0.0f};
+    bool drumOutputAudible() const;
     stromscore::Settings currentSettings() const;
     std::atomic<int> uiTheme { 0 }, uiWidth { kUiWidth };
     // MIDI-CC-Nummern fuer Faerbung, Intensitaet, Unruhe (0 = aus); Vorgabe: Nuances-Fader 11, 1, 74
@@ -129,6 +136,16 @@ private:
     void flushSounding (juce::MidiBuffer&, bool forceAllNotesOff);
     void emit (const stromscore::EventList&, juce::MidiBuffer&, juce::AudioBuffer<float>&, bool preview, bool toMidi = true);
     void publish (const stromscore::Generator&, bool playing);
+    void finishDrumSlice(const stromscore::Transport&,int samples,juce::MidiBuffer&,bool forceStop=false);
+    stromscore::drums::Sequencer drumSequencer;
+    stromscore::drums::Settings drumSettings;
+    uint32_t drumRevision=0;
+    bool drumMixActive=false, drumAudible=false;
+    std::atomic<float>* pDrumMute=nullptr;
+    std::atomic<float>* pDrumSolo=nullptr;
+    stromscore::drums::MidiMerge drumMixer;
+    stromscore::EventList drumEvents;
+    juce::MidiBuffer drumMerged;
 
     void passThrough (const juce::MidiBuffer& incoming, juce::MidiBuffer& out, int numSamples);
 
@@ -152,9 +169,14 @@ private:
     std::bitset<128> sounding[16];   // je MIDI-Kanal
     std::atomic<bool> flushPending { false };
     bool wasPlaying = false;
+    // Last active output assignment, independent of transport/preview and preset flushes.
+    bool ccOutputWasEnabled = false;
+    int ccResetDynamics = 1, ccResetExpression = 11;
+    uint32_t ccResetChannels = 0;
 
     std::atomic<float> axisLive[3] { { 0.5f }, { 0.1f }, { 0.0f } };
     std::atomic<float> pendingMidiAxis[3] { { -1.0f }, { -1.0f }, { -1.0f } };
+    std::atomic<float>* pProfile = nullptr;
     std::atomic<float>* pKey = nullptr; std::atomic<float>* pAxis[3] {}; std::atomic<float>* pMeter = nullptr;
     std::atomic<float>* pSwing = nullptr; std::atomic<float>* pVariation = nullptr; std::atomic<float>* pPreview = nullptr;
     std::atomic<float>* pMute[stromscore::kNumLayers] {}; std::atomic<float>* pSolo[stromscore::kNumLayers] {};
@@ -164,7 +186,7 @@ private:
     std::atomic<float>* pRangeOn[stromscore::kNumRanges] {}; std::atomic<float>* pRangeLo[stromscore::kNumRanges] {}; std::atomic<float>* pRangeHi[stromscore::kNumRanges] {};
     std::atomic<float>* pChannel[stromscore::kNumOutputs] {}; std::atomic<float>* pLegato = nullptr; std::atomic<float>* pCustom = nullptr;
     std::atomic<float>* pScene = nullptr; std::atomic<float>* pEntry = nullptr; std::atomic<float>* pSeed = nullptr; std::atomic<float>* pBuild = nullptr;
-    std::atomic<float>* pHardness = nullptr; std::atomic<float>* pSceneLen = nullptr; std::atomic<float>* pEnding = nullptr; std::atomic<float>* pMotif = nullptr;
+    std::atomic<float>* pHardness = nullptr; std::atomic<float>* pSceneLen = nullptr; std::atomic<float>* pEnding = nullptr; std::atomic<float>* pMotif = nullptr; std::atomic<float>* pMelody = nullptr; std::atomic<float>* pMelodyLegato = nullptr; std::atomic<float>* pMelodyMotif = nullptr;
     std::atomic<float>* pDrive = nullptr; std::atomic<float>* pDriveX = nullptr; std::atomic<float>* pDriveY = nullptr; std::atomic<float>* pDriveFrom = nullptr;
     std::atomic<float>* pEndRequest=nullptr; std::atomic<float>* pRouteCount=nullptr;
     std::atomic<float>* pWay[8] {}; std::atomic<float>* pBend[10] {};

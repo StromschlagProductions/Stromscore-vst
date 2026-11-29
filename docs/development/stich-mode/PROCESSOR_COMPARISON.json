@@ -1,0 +1,55 @@
+{
+  "reference": "866166c",
+  "cases": 168,
+  "profiles": [
+    {
+      "profile": "Neutral SCORE",
+      "fixed_before": 228,
+      "fixed_after": 228,
+      "chord_before": 228,
+      "chord_after": 228
+    },
+    {
+      "profile": "John Barry",
+      "fixed_before": 132,
+      "fixed_after": 132,
+      "chord_before": 132,
+      "chord_after": 132
+    },
+    {
+      "profile": "Bernard Herrmann",
+      "fixed_before": 168,
+      "fixed_after": 168,
+      "chord_before": 168,
+      "chord_after": 168
+    },
+    {
+      "profile": "John Williams",
+      "fixed_before": 192,
+      "fixed_after": 192,
+      "chord_before": 192,
+      "chord_after": 192
+    },
+    {
+      "profile": "Ennio Morricone",
+      "fixed_before": 156,
+      "fixed_after": 156,
+      "chord_before": 156,
+      "chord_after": 156
+    },
+    {
+      "profile": "Dark Synth",
+      "fixed_before": 156,
+      "fixed_after": 156,
+      "chord_before": 0,
+      "chord_after": 156
+    },
+    {
+      "profile": "Neutral POP/ROCK",
+      "fixed_before": 228,
+      "fixed_after": 228,
+      "chord_before": 228,
+      "chord_after": 228
+    }
+  ]
+}

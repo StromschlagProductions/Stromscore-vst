@@ -1,0 +1,443 @@
+{
+  "reference": "f57c62a",
+  "scope": "Default monitoring: absolute sample, MIDI channel, note, velocity and output tag. Twelve individually programmed lanes; one lane muted; 8-bar traces.",
+  "byte_equal": true,
+  "cases": [
+    {
+      "case": 0,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 64,
+      "length": 16,
+      "events": 576,
+      "sha256": "d868bd64591b4cd6df1922e17f33c8cd98a0cb2af44aa85b7a82a04f0aebf6c4"
+    },
+    {
+      "case": 1,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 64,
+      "length": 32,
+      "events": 576,
+      "sha256": "44b3bcbc9776a3464b08e6d73203a183be4136ab655fb1b92a2a8ab1c74c662c"
+    },
+    {
+      "case": 2,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 128,
+      "length": 16,
+      "events": 576,
+      "sha256": "d868bd64591b4cd6df1922e17f33c8cd98a0cb2af44aa85b7a82a04f0aebf6c4"
+    },
+    {
+      "case": 3,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 128,
+      "length": 32,
+      "events": 576,
+      "sha256": "44b3bcbc9776a3464b08e6d73203a183be4136ab655fb1b92a2a8ab1c74c662c"
+    },
+    {
+      "case": 4,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 512,
+      "length": 16,
+      "events": 576,
+      "sha256": "d868bd64591b4cd6df1922e17f33c8cd98a0cb2af44aa85b7a82a04f0aebf6c4"
+    },
+    {
+      "case": 5,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 512,
+      "length": 32,
+      "events": 576,
+      "sha256": "44b3bcbc9776a3464b08e6d73203a183be4136ab655fb1b92a2a8ab1c74c662c"
+    },
+    {
+      "case": 6,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 1024,
+      "length": 16,
+      "events": 576,
+      "sha256": "d868bd64591b4cd6df1922e17f33c8cd98a0cb2af44aa85b7a82a04f0aebf6c4"
+    },
+    {
+      "case": 7,
+      "rate": 44100,
+      "bpm": 73,
+      "block": 1024,
+      "length": 32,
+      "events": 576,
+      "sha256": "44b3bcbc9776a3464b08e6d73203a183be4136ab655fb1b92a2a8ab1c74c662c"
+    },
+    {
+      "case": 8,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 64,
+      "length": 16,
+      "events": 576,
+      "sha256": "def4ccac34ee88b7555ae36cb7fd9b7385bb819742cb086159c9d8d870d429a1"
+    },
+    {
+      "case": 9,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 64,
+      "length": 32,
+      "events": 576,
+      "sha256": "bb63757c06b4c1a6102714b112cc3e2bb94ea0678648c2a90aa7d9eaa9a975a9"
+    },
+    {
+      "case": 10,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 128,
+      "length": 16,
+      "events": 576,
+      "sha256": "def4ccac34ee88b7555ae36cb7fd9b7385bb819742cb086159c9d8d870d429a1"
+    },
+    {
+      "case": 11,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 128,
+      "length": 32,
+      "events": 576,
+      "sha256": "bb63757c06b4c1a6102714b112cc3e2bb94ea0678648c2a90aa7d9eaa9a975a9"
+    },
+    {
+      "case": 12,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 512,
+      "length": 16,
+      "events": 576,
+      "sha256": "def4ccac34ee88b7555ae36cb7fd9b7385bb819742cb086159c9d8d870d429a1"
+    },
+    {
+      "case": 13,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 512,
+      "length": 32,
+      "events": 576,
+      "sha256": "bb63757c06b4c1a6102714b112cc3e2bb94ea0678648c2a90aa7d9eaa9a975a9"
+    },
+    {
+      "case": 14,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 1024,
+      "length": 16,
+      "events": 576,
+      "sha256": "def4ccac34ee88b7555ae36cb7fd9b7385bb819742cb086159c9d8d870d429a1"
+    },
+    {
+      "case": 15,
+      "rate": 44100,
+      "bpm": 100,
+      "block": 1024,
+      "length": 32,
+      "events": 576,
+      "sha256": "bb63757c06b4c1a6102714b112cc3e2bb94ea0678648c2a90aa7d9eaa9a975a9"
+    },
+    {
+      "case": 16,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 64,
+      "length": 16,
+      "events": 576,
+      "sha256": "b807607f3c0724d38649b0d0af5df1e25d85bb4f7030cfcfa6df1ab9de28b4cb"
+    },
+    {
+      "case": 17,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 64,
+      "length": 32,
+      "events": 576,
+      "sha256": "c458ec412664185823a99e700656cbb75c3e516335c3ebc8727d1955cd45f06a"
+    },
+    {
+      "case": 18,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 128,
+      "length": 16,
+      "events": 576,
+      "sha256": "b807607f3c0724d38649b0d0af5df1e25d85bb4f7030cfcfa6df1ab9de28b4cb"
+    },
+    {
+      "case": 19,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 128,
+      "length": 32,
+      "events": 576,
+      "sha256": "c458ec412664185823a99e700656cbb75c3e516335c3ebc8727d1955cd45f06a"
+    },
+    {
+      "case": 20,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 512,
+      "length": 16,
+      "events": 576,
+      "sha256": "b807607f3c0724d38649b0d0af5df1e25d85bb4f7030cfcfa6df1ab9de28b4cb"
+    },
+    {
+      "case": 21,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 512,
+      "length": 32,
+      "events": 576,
+      "sha256": "c458ec412664185823a99e700656cbb75c3e516335c3ebc8727d1955cd45f06a"
+    },
+    {
+      "case": 22,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 1024,
+      "length": 16,
+      "events": 576,
+      "sha256": "b807607f3c0724d38649b0d0af5df1e25d85bb4f7030cfcfa6df1ab9de28b4cb"
+    },
+    {
+      "case": 23,
+      "rate": 44100,
+      "bpm": 173,
+      "block": 1024,
+      "length": 32,
+      "events": 576,
+      "sha256": "c458ec412664185823a99e700656cbb75c3e516335c3ebc8727d1955cd45f06a"
+    },
+    {
+      "case": 24,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 64,
+      "length": 16,
+      "events": 576,
+      "sha256": "c82c0c6fd8fee252d07386943037801e6ca4e70931087d4960d56e28af8b3dfd"
+    },
+    {
+      "case": 25,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 64,
+      "length": 32,
+      "events": 576,
+      "sha256": "74728ff286ff4cddc75e81e1fe8026c987f5d426d931ff3af61f4cc9a59d6578"
+    },
+    {
+      "case": 26,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 128,
+      "length": 16,
+      "events": 576,
+      "sha256": "c82c0c6fd8fee252d07386943037801e6ca4e70931087d4960d56e28af8b3dfd"
+    },
+    {
+      "case": 27,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 128,
+      "length": 32,
+      "events": 576,
+      "sha256": "74728ff286ff4cddc75e81e1fe8026c987f5d426d931ff3af61f4cc9a59d6578"
+    },
+    {
+      "case": 28,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 512,
+      "length": 16,
+      "events": 576,
+      "sha256": "c82c0c6fd8fee252d07386943037801e6ca4e70931087d4960d56e28af8b3dfd"
+    },
+    {
+      "case": 29,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 512,
+      "length": 32,
+      "events": 576,
+      "sha256": "74728ff286ff4cddc75e81e1fe8026c987f5d426d931ff3af61f4cc9a59d6578"
+    },
+    {
+      "case": 30,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 1024,
+      "length": 16,
+      "events": 576,
+      "sha256": "c82c0c6fd8fee252d07386943037801e6ca4e70931087d4960d56e28af8b3dfd"
+    },
+    {
+      "case": 31,
+      "rate": 48000,
+      "bpm": 73,
+      "block": 1024,
+      "length": 32,
+      "events": 576,
+      "sha256": "74728ff286ff4cddc75e81e1fe8026c987f5d426d931ff3af61f4cc9a59d6578"
+    },
+    {
+      "case": 32,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 64,
+      "length": 16,
+      "events": 576,
+      "sha256": "6b32b5f137a54b58e40120bc64d8cde8582867e70764255cf35196e1854cb653"
+    },
+    {
+      "case": 33,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 64,
+      "length": 32,
+      "events": 576,
+      "sha256": "ed7b1e90d19ede273bf9e5bf1e986651cd1238051f47ec2af7e800bd313f5a29"
+    },
+    {
+      "case": 34,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 128,
+      "length": 16,
+      "events": 576,
+      "sha256": "6b32b5f137a54b58e40120bc64d8cde8582867e70764255cf35196e1854cb653"
+    },
+    {
+      "case": 35,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 128,
+      "length": 32,
+      "events": 576,
+      "sha256": "ed7b1e90d19ede273bf9e5bf1e986651cd1238051f47ec2af7e800bd313f5a29"
+    },
+    {
+      "case": 36,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 512,
+      "length": 16,
+      "events": 576,
+      "sha256": "6b32b5f137a54b58e40120bc64d8cde8582867e70764255cf35196e1854cb653"
+    },
+    {
+      "case": 37,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 512,
+      "length": 32,
+      "events": 576,
+      "sha256": "ed7b1e90d19ede273bf9e5bf1e986651cd1238051f47ec2af7e800bd313f5a29"
+    },
+    {
+      "case": 38,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 1024,
+      "length": 16,
+      "events": 576,
+      "sha256": "6b32b5f137a54b58e40120bc64d8cde8582867e70764255cf35196e1854cb653"
+    },
+    {
+      "case": 39,
+      "rate": 48000,
+      "bpm": 100,
+      "block": 1024,
+      "length": 32,
+      "events": 576,
+      "sha256": "ed7b1e90d19ede273bf9e5bf1e986651cd1238051f47ec2af7e800bd313f5a29"
+    },
+    {
+      "case": 40,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 64,
+      "length": 16,
+      "events": 576,
+      "sha256": "13f3663a3eb30a56f0aa7515247a929ae0deb27bc4758320f534891d98eadafe"
+    },
+    {
+      "case": 41,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 64,
+      "length": 32,
+      "events": 576,
+      "sha256": "f8a0047679b76294f42993f779481f0a89bbcd82a27231e972ab2ebcd5e10d6d"
+    },
+    {
+      "case": 42,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 128,
+      "length": 16,
+      "events": 576,
+      "sha256": "13f3663a3eb30a56f0aa7515247a929ae0deb27bc4758320f534891d98eadafe"
+    },
+    {
+      "case": 43,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 128,
+      "length": 32,
+      "events": 576,
+      "sha256": "f8a0047679b76294f42993f779481f0a89bbcd82a27231e972ab2ebcd5e10d6d"
+    },
+    {
+      "case": 44,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 512,
+      "length": 16,
+      "events": 576,
+      "sha256": "13f3663a3eb30a56f0aa7515247a929ae0deb27bc4758320f534891d98eadafe"
+    },
+    {
+      "case": 45,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 512,
+      "length": 32,
+      "events": 576,
+      "sha256": "f8a0047679b76294f42993f779481f0a89bbcd82a27231e972ab2ebcd5e10d6d"
+    },
+    {
+      "case": 46,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 1024,
+      "length": 16,
+      "events": 576,
+      "sha256": "13f3663a3eb30a56f0aa7515247a929ae0deb27bc4758320f534891d98eadafe"
+    },
+    {
+      "case": 47,
+      "rate": 48000,
+      "bpm": 173,
+      "block": 1024,
+      "length": 32,
+      "events": 576,
+      "sha256": "f8a0047679b76294f42993f779481f0a89bbcd82a27231e972ab2ebcd5e10d6d"
+    }
+  ],
+  "trace_sha256": "095d05002f871dbc6949ed51af7bc7ceb261d6920bac53b76ca02b37ab4cb686",
+  "composition_engine_unchanged": true,
+  "composition_engine_sha256": "3c6b9f4057408b04127e8108d174308cd37be8ded87ca8db598279c8ec611a5a",
+  "tool": "tools/drum_monitor_regression.cpp"
+}
