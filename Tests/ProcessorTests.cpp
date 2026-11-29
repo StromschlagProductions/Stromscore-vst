@@ -1198,7 +1198,7 @@ int main(int argc,char** argv)
         for(int i=0;i<7;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
         for(int i=0;i<7;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
         setParam(q,"komponist",0);
-        CHECK(label->getText()=="KOMPONIST"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
+        CHECK(label->getText()=="STIL"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
         CHECK(score->getBounds()==juce::Rectangle<int>(118,80,52,20)&&pop->getBounds()==juce::Rectangle<int>(172,80,60,20));
         for(int width:{600,900,1200,1800})

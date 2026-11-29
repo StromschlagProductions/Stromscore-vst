@@ -24,3 +24,7 @@ Beim Abschlusscheck wurde das frühere 15-Minuten-Limit des Sanitizer-Jobs währ
 Die dokumentierten Range-Vorgaben sind für die ersten sechs Bereiche ausgeschaltet und für Melodie eingeschaltet; das ist kein nachträglicher Zustandsverlust. Explizit aktivierte Grenzen müssen den neuen Test bestehen. Eine versehentlich veränderte Bassoktave kann hörbare Stille erklären, ist aber kein Beweis für alle früheren Beobachtungen.
 
 Historische Forschungspläne und P1/P2/P3-Erweiterungslisten bleiben als Entwicklungsgeschichte erhalten und sind kein Auftrag für zusätzliche Funktionen. Die musikalische Abnahme gilt durch den aktuellen Abschlussauftrag. Die vorhandenen Performance-Messungen (`development/REALTIME_PERFORMANCE.md`, Goldsmith P1) bleiben mit ihren Grenzen gültig: keine garantierte maximale Callback-Dauer, insbesondere keine allgemeine Freigabe für 64/128 Samples. Keine spekulative Stabilitätsrefaktorierung.
+
+## Vorprüfung
+
+Windows-Vorprüfung 46287998116: 67/68 Tests bestanden, darunter die neue Produktionsmatrix mit 64 Kanal-/Zustandsfällen. Ein vorhandener GUI-Test erwartete noch die alte Beschriftung KOMPONIST; seine Erwartung ist auf STIL korrigiert. Die eigentliche Geometrie-, Profil-ID- und Skalierungsprüfung bleibt bestehen. Die finale Abnahme führt die gesamte Suite erneut aus.
