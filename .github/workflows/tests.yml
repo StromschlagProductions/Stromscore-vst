@@ -8,6 +8,11 @@ on:
     branches: [main]
     paths: ['Source/**', 'Tests/**', 'tools/**', 'scripts/**', 'CMakeLists.txt', 'VERSION', '.github/workflows/tests.yml']
   workflow_dispatch:
+    inputs:
+      diagnose_only:
+        description: "Only isolate the two archived comparison failures; never a release approval"
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -15,6 +20,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   sanitizer-build:
+    if: ${{ ! inputs.diagnose_only }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
@@ -93,6 +99,7 @@ jobs:
           retention-days: 30
 
   processor:
+    if: ${{ ! inputs.diagnose_only }}
     name: Processor ${{ matrix.mode }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
@@ -134,3 +141,47 @@ jobs:
             build/drum-gui
           if-no-files-found: warn
           retention-days: 30
+
+  comparison-diagnosis:
+    if: inputs.diagnose_only
+    name: Diagnostic only - not release approval
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    env:
+      ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+      UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify unchanged musical sources and exact probe inputs
+        run: git diff --exit-code a854833 HEAD -- Source ':!Source/PluginProcessor.cpp' ':!Source/PluginProcessor.h' ':!Source/PluginEditor.cpp' ':!Source/PluginEditor.h' data tools/harmony_catalog_probe.cpp tools/chord_disposition_probe.cpp Tests/MotifExperiment.h
+      - uses: actions/download-artifact@v4
+        with:
+          name: Sanitizer-runtime-a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a
+          run-id: 46296885901
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore the exact failed CI executables
+        run: |
+          mkdir build
+          tar -xzf sanitizer-runtime.tar.gz -C build
+      - name: Isolate only the two failing inputs and compiler controls
+        run: python3 scripts/diagnose_historical_comparisons.py
+      - name: Preserve diagnosis
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Historical-comparison-diagnosis-${{ github.sha }}
+          path: |
+            comparison-diagnosis/*.json
+            comparison-diagnosis/*.csv
+            comparison-diagnosis/*.txt
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Diagnostic run is not a complete release gate
+        run: |
+          echo "Diagnosis only: this run cannot qualify production publication."
+          exit 1
