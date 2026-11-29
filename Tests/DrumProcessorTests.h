@@ -4,9 +4,12 @@ static void drumCollect(std::vector<DrumRow>& rows,const juce::MidiBuffer& midi,
   if(m.isNoteOnOrOff())rows.emplace_back(at,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);
   else if(m.isController()&&!m.isAllNotesOff())rows.emplace_back(at,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());}
 }
-static std::vector<DrumRow> drumRenderProcessor(int profile,int genre,bool enabled,int block,bool exportCheck=false,int channel=10,double bpm=120,int numerator=4,int denominator=4){
+static std::vector<DrumRow> drumRenderProcessor(int profile,int genre,bool enabled,int block,bool exportCheck=false,int channel=10,double bpm=120,int numerator=4,int denominator=4,bool monitorMute=false,bool monitorSolo=false,int musicSolos=0){
  StromscoreProcessor q;FakeHost host;host.bpm=bpm;host.numerator=numerator;host.denominator=denominator;q.setPlayHead(&host);q.prepareToPlay(48000,block);
  setParam(q,"komponist",static_cast<float>(profile));setParam(q,"genre",static_cast<float>(genre));setParam(q,"faerbung",.45f);setParam(q,"intensitaet",.8f);setParam(q,"unruhe",.8f);setParam(q,"aufbau",0);setParam(q,"szenenLaenge",0);setParam(q,"fahrt",0);
+ setParam(q,"drumMute",monitorMute?1.f:0.f);setParam(q,"drumSolo",monitorSolo?1.f:0.f);
+ for(int i=0;i<stromscore::kNumLayers;++i)setParam(q,("solo"+juce::String(i+1)).toRawUTF8(),(musicSolos&(1<<i))?1.f:0.f);
+ if(musicSolos&(1<<stromscore::kMelodie))setParam(q,"melodie",1);
  q.drums.edit([&](auto& d){d.settings.enabled=enabled;d.settings.channel=channel;d.settings.length=32;stromscore::drums::startingPattern(d.settings,5);});
  juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(262144);std::vector<DrumRow> live,fileNotes;Counts ledger;
  host.playing=false;q.processBlock(audio,midi);host.playing=true; // Cache the actual host tempo, including before export.
@@ -49,18 +52,64 @@ static void testDrumLiveChanges(){
   CHECK(run(16.+i*4)==2);for(auto e:midi){auto m=e.getMessage();if(m.getChannel()==10)CHECK(!m.isController());}}
  host.playing=false;run(48);CHECK(ledger.ons==ledger.offs&&!ledger.broken);
 }
-static void testDrumActualCollision(){
+static void testDrumActualCollision(bool monitor=false){
  StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,128);setParam(q,"aufbau",0);setParam(q,"padPattern",1);setParam(q,"intensitaet",.8f);
  for(int i=2;i<=6;++i)setParam(q,("mute"+juce::String(i)).toRawUTF8(),1);
  juce::AudioBuffer<float> audio(2,128);juce::MidiBuffer midi;midi.ensureSize(262144);q.processBlock(audio,midi);Counts ledger;collect(midi,ledger);int pitch=-1;
  for(auto e:midi)if(e.getMessage().isNoteOn()&&e.getMessage().getChannel()==1)pitch=e.getMessage().getNoteNumber();CHECK(pitch>=0);
  q.drums.edit([&](auto& d){d.settings.enabled=true;d.settings.channel=1;d.settings.lanes[0].note=pitch;d.settings.lanes[0].velocity=127;d.settings.lanes[0].setStep(1,1);});
- bool retrigger=false;for(int at=128;at<12000;at+=128){host.ppq=at/24000.;midi.clear();{NoAllocations guard;NoCHeap heap;q.processBlock(audio,midi);}collect(midi,ledger);CHECK(!ledger.broken);
+ bool retrigger=false;for(int at=128;at<12000;at+=128){if(monitor&&at==7040)setParam(q,"drumSolo",1);host.ppq=at/24000.;midi.clear();{NoAllocations guard;NoCHeap heap;q.processBlock(audio,midi);}collect(midi,ledger);CHECK(!ledger.broken);
   for(auto e:midi)if(e.getMessage().isNoteOn()&&e.getMessage().getNoteNumber()==pitch&&e.getMessage().getVelocity()==127){CHECK(at+e.samplePosition==6000);retrigger=true;}}
- CHECK(retrigger&&ledger.open[std::make_pair(1,pitch)]==1);host.playing=false;midi.clear();q.processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+ CHECK(retrigger&&ledger.open[std::make_pair(1,pitch)]==(monitor?0:1));host.playing=false;midi.clear();q.processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+}
+static void testDrumMonitoring(){
+ // Every musical solo group (nine targets) shares the existing selection with drums.
+ for(int context=0;context<7;++context){const int p=context==6?0:context,g=context==6?1:0;
+  const auto reference=drumRenderProcessor(p,g,false,128);
+  CHECK(drumRenderProcessor(p,g,true,128,true,10,120,4,4,true)==reference);
+  const auto drumsOnly=drumRenderProcessor(p,g,true,128,true,10,120,4,4,false,true);
+  CHECK(!drumsOnly.empty());for(auto row:drumsOnly)CHECK(std::get<2>(row)==10);
+  CHECK(drumRenderProcessor(p,g,false,128,true,10,120,4,4,false,true)==reference); // disabled solo ignored
+  for(int group=0;group<stromscore::kNumLayers;++group)for(bool join:{false,true}){
+   const int solos=1<<group;const auto events=drumRenderProcessor(p,g,true,128,true,10,120,4,4,false,join,solos);
+   int drumHits=0;for(auto row:events){const int ch=std::get<2>(row);if(ch==10){CHECK(join);drumHits+=std::get<1>(row)==1;}
+    else {bool allowed=false;for(int o=0;o<stromscore::kNumOutputs;++o)allowed|=stromscore::kOutputLayer[o]==group&&ch==o+1;CHECK(allowed);}}
+   CHECK((drumHits>0)==join);
+  }
+  const auto both=drumRenderProcessor(p,g,true,128,true,10,120,4,4,true,true,3);
+  for(auto row:both)CHECK(std::get<2>(row)==10||std::get<2>(row)<=4); // multi-solo, solo > global mute
+ }
+ // Live mute and solo release held notes, retain phase, never replay skipped hits.
+ StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,128);
+ for(int i=1;i<=6;++i)setParam(q,("mute"+juce::String(i)).toRawUTF8(),1);
+ q.drums.edit([](auto& d){d.settings.enabled=true;for(int i=0;i<16;++i)d.settings.lanes[0].setStep(i,1);d.settings.lanes[1].mute=true;d.settings.lanes[1].setStep(31,2);});
+ const auto material=q.drums.document();std::vector<int> attacks;Counts ledger;juce::AudioBuffer<float> audio(2,128);juce::MidiBuffer midi;midi.ensureSize(262144);
+ for(int at=0;at<48000;at+=128){
+  if(at==128)setParam(q,"drumMute",1);if(at==5120)setParam(q,"drumMute",0);
+  if(at==8192)setParam(q,"solo1",1);if(at==12288)setParam(q,"drumSolo",1);
+  if(at==16384)setParam(q,"drumMute",1);if(at==20480)setParam(q,"drumSolo",0);
+  if(at==24576)setParam(q,"solo1",0);if(at==28672)setParam(q,"drumMute",0);
+  if(at==32768){q.drums.edit([](auto& d){d.settings.enabled=false;});setParam(q,"drumSolo",1);}
+  if(at==36864)q.drums.edit([](auto& d){d.settings.enabled=true;});
+  host.ppq=at/24000.;midi.clear();{NoAllocations guard;NoCHeap heap;q.processBlock(audio,midi);}collect(midi,ledger);CHECK(!ledger.broken);
+  bool hit=false;for(auto e:midi)if(e.getMessage().isNoteOn()&&e.getMessage().getChannel()==10){attacks.push_back(at+e.samplePosition);hit=true;}
+  CHECK((q.drumActivity.exchange(0.f)>0)==hit);
+ }
+ CHECK(attacks==std::vector<int>({0,6000,18000,30000,42000}));host.playing=false;midi.clear();q.processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+ const auto after=q.drums.document();for(int i=0;i<12;++i){CHECK(after.settings.lanes[i].steps==material.settings.lanes[i].steps);CHECK(after.settings.lanes[i].mute==material.settings.lanes[i].mute);}
+ setParam(q,"drumMute",1);setParam(q,"drumSolo",1);juce::MemoryBlock state;q.getStateInformation(state);StromscoreProcessor other;other.setStateInformation(state.getData(),static_cast<int>(state.getSize()));
+ CHECK(other.apvts.getRawParameterValue("drumMute")->load()==1&&other.apvts.getRawParameterValue("drumSolo")->load()==1);
+ setParam(other,"drumMute",0);CHECK(q.apvts.getRawParameterValue("drumMute")->load()==1);
+ auto xml=juce::AudioProcessor::getXmlFromBinary(state.getData(),static_cast<int>(state.getSize()));CHECK(xml);auto v1=juce::ValueTree::fromXml(*xml);
+ for(const char* id:{"drumMute","drumSolo"})v1.removeChild(v1.getChildWithProperty("id",id),nullptr);
+ auto v1xml=v1.createXml();juce::MemoryBlock oldState;juce::AudioProcessor::copyXmlToBinary(*v1xml,oldState);other.setStateInformation(oldState.getData(),static_cast<int>(oldState.getSize()));
+ CHECK(other.apvts.getRawParameterValue("drumMute")->load()==0&&other.apvts.getRawParameterValue("drumSolo")->load()==0);CHECK(other.drums.document().settings.lanes[0].steps==material.settings.lanes[0].steps);
+ std::cout<<"Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed\n";
 }
 static int testDrumProcessor(){
+ testDrumMonitoring();
  testDrumActualCollision();
+ testDrumActualCollision(true);
  testDrumLiveChanges();
  for(int context=0;context<7;++context){const int p=context==6?0:context,g=context==6?1:0;
   const auto off=drumRenderProcessor(p,g,false,128),on=drumRenderProcessor(p,g,true,128,true);std::vector<DrumRow> music;int hits=0;

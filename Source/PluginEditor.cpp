@@ -1296,6 +1296,17 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     previewButton.setTooltip (u8 ("Einfacher Testklang im Plugin. Spielt auch ohne Wiedergabe mit eigener Uhr (nur der Testklang, kein MIDI)."));
     chordDisplay.setTooltip (u8 ("Der klingende Akkord, darunter die Wendung (acht Takte) oder deine eigene Folge und ihre Akkorde. Unten Färbung, Intensität und Unruhe: Die Balken lassen sich mit der Maus ziehen. Ab 80 % Unruhe, wo der Riss einsetzt, wird der Balken rot."));
 
+    for(auto* c:std::initializer_list<juce::Component*>{&drumsLabel,&drumMuteButton,&drumSoloButton,&drumLamp})content.addAndMakeVisible(c);
+    drumsLabel.setComponentID("drum-monitor-label");drumsLabel.setBorderSize(juce::BorderSize<int>(0));drumsLabel.setText("DRUMS",juce::dontSendNotification);drumsLabel.setFont(juce::FontOptions(12.f,juce::Font::bold));
+    drumMuteButton.setButtonText("M");drumSoloButton.setButtonText("S");
+    drumMuteButton.setClickingTogglesState(true);drumSoloButton.setClickingTogglesState(true);
+    drumMuteButton.setComponentID("drum-global-mute");drumSoloButton.setComponentID("drum-global-solo");drumLamp.setComponentID("drum-midi-activity");
+    sceneStatus.setComponentID("scene-status");curveBox.setComponentID("fahrtKurve");driveButton.setComponentID("fahrt-button");
+    drumMuteButton.setTooltip(u8("Drums vorübergehend stumm. Pattern und Host-Phase bleiben erhalten; Solo hat wie bisher Vorrang vor Gruppen-Mute."));
+    drumSoloButton.setTooltip(u8("Drums gemeinsam mit anderen Solo-Rollen abhören. Aktiviert kein ausgeschaltetes Drum-Modul. Einzelspur-Mutes bleiben erhalten."));
+    drumMuteAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumMute",drumMuteButton);
+    drumSoloAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumSolo",drumSoloButton);
+
     // Reparent the existing body without changing any control's coordinates.
     std::vector<juce::Component*> body;
     for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
@@ -1447,6 +1458,8 @@ void StromscoreEditor::showCcMenu()
 void StromscoreEditor::timerCallback()
 {
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
+    const float drumPulse=processor.drumActivity.exchange(0.0f);
+    drumLamp.activity=processor.drumOutputAudible()?std::max(drumPulse,drumLamp.activity*.88f):0.f;drumLamp.repaint();
     const bool ccEnabled = processor.apvts.getRawParameterValue ("dynamikCc")->load() >= .5f;
     if (ccButton.getToggleState() != ccEnabled) ccButton.setToggleState (ccEnabled, juce::dontSendNotification);
     const bool wantsDark = processor.uiTheme.load() != 1;
@@ -1615,7 +1628,23 @@ void StromscoreEditor::updateSceneStatus()
         }
     }
     if(bar>=0 && s.seed!=processor.activeSceneSeed.load()) t << u8(" · neuer Wurf für nächsten Start");
-    if (sceneStatus.getText() != t) sceneStatus.setText (t, juce::dontSendNotification);
+    sceneStatus.setTooltip(t);
+    juce::String compact;
+    if(bar<0)compact="Start mit Wiedergabe";
+    else if(processor.sceneOver.load())compact="Szene beendet; Neustart";
+    else compact="T " + juce::String(bar+1);
+    if(s.sceneBars>0)compact<<u8(" · ")<<s.sceneBars<<" T, Rest "<<std::max(0,s.sceneBars-std::max(0,bar));
+    else compact<<u8(" · unbegrenzt");
+    if(bar>=0&&s.scene&&bar<s.buildBars)compact<<u8(" · Aufbau bis ")<<s.buildBars;
+    if(s.drive){const float progress=processor.driveProgress.load();if(bar<0)compact<<u8(" · Fahrt bereit");
+        else if(progress<0||processor.publishedDriveGeneration.load()!=processor.driveGeneration.load())compact<<u8(" · Fahrt ab T ")<<((processor.driveFromLive.load()>=0?processor.driveFromLive.load():s.driveFrom)+1);
+        else compact<<(s.driveCurve==stromscore::CurveWave&&progress>.5f?u8(" · nach A "):u8(" · nach B "))<<juce::roundToInt(100.f*juce::jlimit(0.f,1.f,progress))<<"%";}
+    else if(processor.driveOutcome.load()==1)compact<<u8(" · B erreicht");
+    else if(processor.driveOutcome.load()==2)compact<<u8(" · A erreicht");
+    else if(processor.driveOutcome.load()==3)compact<<u8(" · manuell");
+    else if(processor.driveOutcome.load()==4)compact<<u8(" · Fahrt halt");
+    else if(processor.targetSet.load())compact<<u8(" · B bereit");
+    if(sceneStatus.getText()!=compact)sceneStatus.setText(compact,juce::dontSendNotification);
     const bool drive = s.drive;
     for (auto* c : std::initializer_list<juce::Component*> { &startBox, &durBox, &curveBox, &startLabel, &durLabel, &curveLabel }) c->setEnabled (true);
     endBox.setEnabled (true); endLabel.setEnabled (true);
@@ -1652,6 +1681,7 @@ void StromscoreEditor::applyTheme()
                      &sceneLabel, &driveLabel, &entryLabel, &lengthLabel, &endLabel, &startLabel, &durLabel, &curveLabel })
         l->setColour (juce::Label::textColourId, theme.dim);
     sceneStatus.setColour (juce::Label::textColourId, theme.text);
+    drumsLabel.setColour(juce::Label::textColourId,theme.dim);drumLamp.line=theme.line;drumLamp.accent=theme.accent;
     sceneLabel.setFont (juce::FontOptions (12.0f, juce::Font::bold)); driveLabel.setFont (juce::FontOptions (12.0f, juce::Font::bold));
     const auto inner = theme.dark ? theme.bg : theme.bg.brighter (0.05f);
     pad.panel = inner; pad.line = theme.line; pad.accent = theme.accent; pad.text = theme.text; pad.dim = theme.dim;
@@ -1821,15 +1851,15 @@ void StromscoreEditor::resized()
         diceButton.setBounds(372,y1,82,h);hardness.setBounds(462,y1,110,h);
         lengthLabel.setBounds(580,y1,36,h);lengthBox.setBounds(616,y1,98,h);
         finishButton.setBounds(720,y1,132,h);endLabel.setBounds(0,0,0,0);endBox.setBounds(858,y1,118,h);
-        driveLabel.setBounds (22, y2, 58, h);
-        driveButton.setBounds (80, y2, 70, h);
-        startLabel.setBounds (160, y2, 40, h);
-        startBox.setBounds (198, y2, 98, h);
-        durLabel.setBounds (306, y2, 42, h);
-        durBox.setBounds (346, y2, 90, h);
-        curveLabel.setBounds (446, y2, 42, h);
-        curveBox.setBounds (486, y2, 132, h);
-        sceneStatus.setBounds (630, y2, w - 24 - 630, h);
+        driveLabel.setBounds(22,y2,54,h);driveButton.setBounds(76,y2,60,h);
+        startLabel.setBounds(144,y2,36,h);startBox.setBounds(180,y2,68,h);
+        durLabel.setBounds(256,y2,40,h);durBox.setBounds(296,y2,68,h);
+        curveLabel.setBounds(372,y2,36,h);curveBox.setBounds(408,y2,116,h);
+        // Match title, M, S and the single lamp of the melody box below exactly.
+        const int melodyX=12+static_cast<int>(stromscore::kMelodie)*197;
+        sceneStatus.setBounds(536,y2,melodyX+4-536,h);
+        drumsLabel.setBounds(melodyX+12,y2,88,h);drumMuteButton.setBounds(melodyX+106,y2+2,22,20);
+        drumSoloButton.setBounds(melodyX+131,y2+2,22,20);drumLamp.setBounds(melodyX+159,y2,18,h);
     }
 
     // Ebenen

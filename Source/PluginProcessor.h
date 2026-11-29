@@ -74,6 +74,8 @@ public:
     juce::AudioProcessorValueTreeState apvts;
     DrumState drums;
     std::atomic<int> drumPlayhead{-1};
+    std::atomic<float> drumActivity{0.0f};
+    bool drumOutputAudible() const;
     stromscore::Settings currentSettings() const;
     std::atomic<int> uiTheme { 0 }, uiWidth { kUiWidth };
     // MIDI-CC-Nummern fuer Faerbung, Intensitaet, Unruhe (0 = aus); Vorgabe: Nuances-Fader 11, 1, 74
@@ -138,7 +140,9 @@ private:
     stromscore::drums::Sequencer drumSequencer;
     stromscore::drums::Settings drumSettings;
     uint32_t drumRevision=0;
-    bool drumMixActive=false;
+    bool drumMixActive=false, drumAudible=false;
+    std::atomic<float>* pDrumMute=nullptr;
+    std::atomic<float>* pDrumSolo=nullptr;
     stromscore::drums::MidiMerge drumMixer;
     stromscore::EventList drumEvents;
     juce::MidiBuffer drumMerged;

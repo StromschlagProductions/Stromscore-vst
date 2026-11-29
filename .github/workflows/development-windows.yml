@@ -34,6 +34,7 @@ jobs:
           Copy-Item docs/development/STUDIO_ONE_TESTBUILD.md package/HOERTEST.md
           Copy-Item docs/development/REALTIME_PERFORMANCE.md package/PERFORMANCE.md
           Copy-Item docs/development/DRUM_SEQUENCER_V1.md package/DRUM_SEQUENCER_V1.md
+          Copy-Item docs/development/DRUM_MONITORING_V1.md package/DRUM_MONITORING_V1.md
           Copy-Item docs/development/drum-sequencer package/drum-sequencer -Recurse
           Copy-Item docs/development/STICH_CHORD_MODE_FIX.md package/STICH_KORREKTUR.md
           Copy-Item docs/development/stich-mode package/stich-mode -Recurse

@@ -1,3 +1,16 @@
+# Aktueller DEV-Test – Drum-Mute, Solo und MIDI-Aktivität
+
+Drum Sequencer V1 (`f57c62a`) ist vom Anwender positiv abgenommen. Die Ergänzung sitzt ausschließlich am rechten Ende der bestehenden Fahrt-Zeile: **DRUMS | M | S | MIDI-Lampe**. Bericht: `DRUM_MONITORING_V1.md`.
+
+- **M** (Mute) unterbricht die Ausgabe, erhält aber Pattern und Host-Phase. Beim Aufheben folgt der nächste programmierte Schlag, ohne Neustart oder nachgeholte Schläge.
+- **S** (Solo) verwendet die gemeinsame Solo-Auswahl mit den musikalischen Rollen. Gruppen-Solo hat Vorrang vor Gruppen-Mute; individuelle Drum-Spur-Mutes bleiben gültig. Ein ausgeschaltetes Modul wird nicht durch Solo aktiviert und nimmt nicht an der Auswahl teil.
+- Die Lampe zeigt tatsächliche Drum-Note-ons. Der orange DRUM-SEQ-Titelknopf bleibt die Anzeige der grundlegenden Modulaktivierung, auch wenn die Drums vorübergehend stumm sind.
+- Projekt speichern/laden, gemeinsame Solos, Ansichtswechsel und vierstellige Fahrt-Eingaben in beiden Looks prüfen. MIDI-Export berücksichtigt die Abhörmischung. Die musikalische Engine und der bisherige Drum-Editor bleiben erhalten.
+
+Installations- und Routinganleitung folgen unten.
+
+---
+
 # Aktueller DEV-Test – Drum Sequencer V1
 
 Die bisherige musikalische Engine bleibt erhalten (Referenz `79149df`). Der neue Drum-Sequencer ist standardmäßig AUS. Er erzeugt ausschließlich MIDI, keine eigenen Klänge. Technischer Bericht: `DRUM_SEQUENCER_V1.md`.

@@ -2,6 +2,10 @@
 
 Musikalische Referenz: `79149df`, Entwicklungsbranch `develop/composition-core-prototype`. Eigenständiges optionales MIDI-Modul, keine Klangerzeugung und keine neue Kompositionsstrategie. Die praktische Hörabnahme erfolgt in Studio One durch den Anwender.
 
+## Anwenderabnahme
+
+V1 (`f57c62a`) wurde am 29. November 2026 vom Anwender in Studio One musikalisch und funktional positiv abgenommen, einschließlich externer Instrumentierung und Zusammenspiel mit Dark Synth. Die anschließenden globalen Abhörfunktionen sind in `DRUM_MONITORING_V1.md` dokumentiert.
+
 ## Bedienung
 
 **DRUM SEQ** links neben MIDI / CC wechselt ausschließlich die Ansicht. Der komplette bisherige Bedienbereich bleibt unverändert erhalten; der Editor nutzt denselben Platz und dieselbe Skalierung. `EDIT` im Titelknopf kennzeichnet die geöffnete Ansicht. Orange bedeutet unabhängig davon: Drum-Ausgabe eingeschaltet. Im Editor wird die Ausgabe mit **DRUMS EIN/AUS** aktiviert. Werkseinstellung: AUS, leer, Kanal 10.

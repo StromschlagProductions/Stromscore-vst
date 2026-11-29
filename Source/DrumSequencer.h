@@ -34,7 +34,7 @@ public:
  int playhead=-1;
  bool active()const{return running;}
  void stop(EventList& out,int offset=0){for(int i=0;i<tracks;++i)release(i,offset,out);running=false;playhead=-1;}
- void process(const Transport& t,const Settings& s,int samples,EventList& out){
+ void process(const Transport& t,const Settings& s,int samples,EventList& out,bool audible=true){
   if(!s.enabled||!t.playing||samples<=0||!std::isfinite(t.ppq)||!std::isfinite(t.bpm)||!std::isfinite(t.sampleRate)
      ||std::abs(t.ppq)>1e9||t.bpm<=0||t.sampleRate<=0){stop(out);return;}
   const double spq=t.sampleRate*60/t.bpm;
@@ -47,9 +47,9 @@ public:
   // Project Tick positions from a stable host/sample anchor. Rounding relative
   // to each block separately would move exact half-sample ties by one sample.
   if(jumped||spq!=anchorSpq){anchorPpq=t.ppq;anchorSpq=spq;elapsedSamples=0;}
-  for(int i=0;i<tracks;++i)if(claims[i].active&&(s.lanes[i].mute||claims[i].note!=s.lanes[i].note||claims[i].channel!=s.channel))release(i,0,out);
+  for(int i=0;i<tracks;++i)if(claims[i].active&&(!audible||s.lanes[i].mute||claims[i].note!=s.lanes[i].note||claims[i].channel!=s.channel))release(i,0,out);
   const int length=s.length==32?32:16;
-  bool programmed=false;for(const auto& l:s.lanes)programmed|=!l.mute&&(l.steps&(length==32?~uint64_t{}:uint64_t{0xffffffff}))!=0;
+  bool programmed=false;for(const auto& l:s.lanes)programmed|=audible&&!l.mute&&(l.steps&(length==32?~uint64_t{}:uint64_t{0xffffffff}))!=0;
   if(!programmed)next={static_cast<int64_t>(std::ceil((t.ppq+samples/spq)*4-1e-9))*stepLength.value};
   for(int iteration=0;iteration<2048;++iteration){
    auto at=next;for(const auto& c:claims)if(c.active&&c.end<at)at=c.end;
@@ -59,7 +59,7 @@ public:
    for(int i=0;i<tracks;++i)if(claims[i].active&&claims[i].end<=at)release(i,offset,out);
    if(at==next){
     const int step=static_cast<int>((next.value/stepLength.value%length+length)%length);int velocities[128]{};
-    for(int i=0;i<tracks;++i){const auto& lane=s.lanes[i];const int strength=lane.step(step);if(lane.mute||strength==0)continue;
+    for(int i=0;i<tracks;++i){const auto& lane=s.lanes[i];const int strength=lane.step(step);if(!audible||lane.mute||strength==0)continue;
      const int note=std::clamp(lane.note,0,127);velocities[note]=std::max(velocities[note],std::clamp(lane.velocity+(strength==2?accentBoost:0),1,127));
      claims[i]={true,s.channel,note,next+gateLength};}
     bool sent[128]{};for(int i=0;i<tracks;++i){const auto& c=claims[i];if(c.active&&velocities[c.note]&&!sent[c.note]){out.add(offset,s.channel,c.note,velocities[c.note],outputTag);sent[c.note]=true;}}

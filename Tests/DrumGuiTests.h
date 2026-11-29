@@ -28,7 +28,20 @@ private:
  void timerCallback()override{
   if(waitingForClick)return;
   switch(frame++){
-   case 0:CHECK(!processor.drums.outputEnabled()&&!find("drum-editor").isVisible());click("drum-view-button");break;
+   case 0:{
+    combo("fahrtStart").setText("4096",juce::sendNotificationSync);combo("fahrtTakte").setText("3072",juce::sendNotificationSync);combo("fahrtKurve").setSelectedId(4,juce::sendNotificationSync);
+    CHECK(processor.apvts.getRawParameterValue("fahrtStart")->load()==4096&&processor.apvts.getRawParameterValue("fahrtTakte")->load()==3072);
+    CHECK(processor.apvts.getParameter("fahrtStart")->getNormalisableRange().end==4096&&processor.apvts.getParameter("fahrtTakte")->getNormalisableRange().end==4096);
+    CHECK(find("drum-global-mute").getY()==383&&find("drum-global-solo").getHeight()==20);
+    CHECK(button("drum-global-mute").getButtonText()=="M"&&button("drum-global-solo").getButtonText()=="S");
+    CHECK(!find("drum-global-mute").getBounds().intersects(find("scene-status").getBounds()));
+    CHECK(combo("fahrtStart").getWidth()==68&&combo("fahrtTakte").getWidth()==68);
+    LayerView* melody=nullptr;auto& body=find("music-body");for(int i=0;i<body.getNumChildComponents();++i)if(auto* v=dynamic_cast<LayerView*>(body.getChildComponent(i)))if(v->index==stromscore::kMelodie)melody=v;CHECK(melody);
+    CHECK(find("drum-monitor-label").getX()==melody->getX()+12);
+    CHECK(find("drum-global-mute").getX()==melody->getX()+melody->muteButton.getX());
+    CHECK(find("drum-global-solo").getX()==melody->getX()+melody->soloButton.getX());
+    CHECK(find("drum-midi-activity").getBounds().getCentreX()==melody->getRight()-20);
+    CHECK(!processor.drums.outputEnabled()&&!find("drum-editor").isVisible());click("drum-view-button");break;}
    case 2:CHECK(find("drum-editor").isShowing()&&!find("music-body").isShowing());CHECK(!processor.drums.outputEnabled());combo("drum-presets").setSelectedId(5,juce::sendNotificationSync);break;
    case 4:CHECK(processor.drums.document().settings.lanes[2].steps!=0);click("drum-enable");break;
    case 6:CHECK(processor.drums.outputEnabled()&&button("drum-view-button").getToggleState());gridClick(0,1);break;
@@ -53,7 +66,20 @@ private:
    case 42:CHECK(!processor.drums.outputEnabled()&&!button("drum-view-button").getToggleState());CHECK(find("drum-editor").isShowing());shot("drums-light-disabled.png");break;
    case 43:processor.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));break;
    case 45:CHECK(processor.drums.outputEnabled()&&button("drum-view-button").getToggleState());CHECK(find("drum-editor").isShowing());click("drum-enable");break;
-   case 48:running=false;audio.join();CHECK(!ledger.broken&&ledger.ons==ledger.offs&&hits>0);passed=true;stopTimer();juce::MessageManager::getInstance()->stopDispatchLoop();break;
+   case 48:processor.uiTheme=0;setParam(processor,"szenenLaenge",64);processor.drums.edit([](auto& d){d.settings.enabled=true;});viewRevision=processor.drums.revision();click("drum-view-button");break;
+   case 50:CHECK(find("music-body").isShowing());click("drum-global-mute");break;
+   case 52:CHECK(dynamic_cast<juce::Label&>(find("scene-status")).getText().contains("64 T, Rest"));CHECK(button("drum-global-mute").getToggleState()&&!processor.drumOutputAudible());CHECK(button("drum-view-button").getToggleState());shot("drum-monitor-dark-muted.png");click("drum-global-solo");break;
+   case 54:CHECK(button("drum-global-solo").getToggleState()&&processor.drumOutputAudible());shot("drum-monitor-dark-solo.png");processor.uiTheme=1;processor.getStateInformation(saved);break;
+   case 56:click("drum-view-button");break;
+   case 58:CHECK(find("drum-editor").isShowing()&&button("drum-global-mute").getToggleState()&&button("drum-global-solo").getToggleState());click("drum-view-button");break;
+   case 60:CHECK(find("music-body").isShowing());shot("drum-monitor-light.png");editor->setSize(600,328);break;
+   case 62:shot("drum-monitor-light-50.png");editor->setSize(3600,1968);break;
+   case 64:shot("drum-monitor-light-300.png");editor->setSize(1200,656);click("drum-global-solo");break;
+   case 66:CHECK(!processor.drumOutputAudible()&&button("drum-global-mute").getToggleState());click("drum-global-mute");break;
+   case 68:CHECK(processor.drumOutputAudible());CHECK(processor.drums.revision()==viewRevision);processor.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));break;
+   case 70:CHECK(button("drum-global-mute").getToggleState()&&button("drum-global-solo").getToggleState()&&processor.drumOutputAudible());setParam(processor,"drumMute",0);setParam(processor,"drumSolo",0);break;
+   case 72:CHECK(!button("drum-global-mute").getToggleState()&&!button("drum-global-solo").getToggleState());shot("drum-monitor-light-resumed.png");break;
+   case 74:running=false;audio.join();CHECK(!ledger.broken&&ledger.ons==ledger.offs&&hits>0);passed=true;stopTimer();juce::MessageManager::getInstance()->stopDispatchLoop();break;
    default:break;
   }
   // Native snapshot rendering may take longer than a timer interval. Do not

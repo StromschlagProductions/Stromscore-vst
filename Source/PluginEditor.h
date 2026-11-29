@@ -433,6 +433,13 @@ private:
     juce::Component musicBody;
     DrumEditor drumsView;
     juce::TextButton drumButton;
+    struct DrumLamp final:juce::Component {
+        float activity=0;juce::Colour line,accent;
+        void paint(juce::Graphics& g)override{auto r=getLocalBounds().toFloat().withSizeKeepingCentre(12,12);g.setColour(line);g.fillEllipse(r);if(activity>.02f){g.setColour(accent.withAlpha(juce::jlimit(0.f,1.f,activity)));g.fillEllipse(r);}}
+    } drumLamp;
+    juce::Label drumsLabel;
+    juce::TextButton drumMuteButton,drumSoloButton;
+    std::unique_ptr<APVTS::ButtonAttachment> drumMuteAttachment,drumSoloAttachment;
     float uiScale = 1.0f;
     Theme theme;
     bool sizeReady = false;

@@ -45,6 +45,13 @@ int main(){
   clock.ppq=1000./24000;clock.bpm=60;out.clear();changing.process(clock,program,12000,out);
   bool onset=false,off=false;for(int i=0;i<out.size;++i){if(out.events[i].velocity){CHECK(out.events[i].offset==10000);onset=true;}else{CHECK(out.events[i].offset==4000);off=true;}}CHECK(onset&&off);out.clear();changing.stop(out);
  }
+ // Monitoring changes audibility without stopping the clock or changing the pattern.
+ {drums::Sequencer clock;drums::Settings program;program.enabled=true;for(int i=0;i<16;++i)program.lanes[0].setStep(i,1);
+  Transport host;host.playing=true;std::vector<int> attacks;int balance=0;
+  for(int at=0;at<24000;at+=128){host.ppq=at/24000.;out.clear();clock.process(host,program,std::min(128,24000-at),out,at==0||at>=5120);
+   CHECK(clock.active());for(int i=0;i<out.size;++i){const auto& e=out.events[i];if(e.velocity){++balance;attacks.push_back(at+e.offset);}else --balance;CHECK(balance>=0&&balance<=1);}}
+  CHECK(attacks==std::vector<int>({0,6000,12000,18000}));out.clear();clock.stop(out);for(int i=0;i<out.size;++i)if(!out.events[i].velocity)--balance;CHECK(balance==0);
+ }
  // Shared-channel ownership: retrigger, hold the other owner, then final release.
  drums::MidiMerge merge;merge.prime([](int){return std::bitset<128>{};});out.clear();auto emit=[&](int at,int ch,int n,int v){out.add(at,ch,n,v);};
  {NoAllocations guard;merge.note(false,1,36,90,0,emit);merge.note(true,1,36,110,1,emit);merge.note(false,1,36,0,2,emit);CHECK(out.size==3);merge.note(true,1,36,0,3,emit);}
