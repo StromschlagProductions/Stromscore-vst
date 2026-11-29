@@ -22,6 +22,22 @@ void mergeDrumEvents(stromscore::drums::MidiMerge& owners,const juce::MidiBuffer
     }
 }
 
+// Physical MIDI ownership at the processor boundary. Reuse the same claim
+// reconciliation as music/drums; keyboard and audition remain distinct owners.
+void mergeAdditionalEvents(stromscore::drums::MidiMerge& owners,const juce::MidiBuffer& music,
+                           const juce::MidiBuffer& extra,juce::MidiBuffer& result)
+{
+    result.clear();auto a=music.cbegin(),b=extra.cbegin();
+    auto emit=[&](int offset,int ch,int note,int velocity){result.addEvent(velocity>0?juce::MidiMessage::noteOn(ch,note,static_cast<juce::uint8>(velocity)):juce::MidiMessage::noteOff(ch,note),offset);};
+    while(a!=music.cend()||b!=extra.cend()){
+        const bool secondary=!(a!=music.cend()&&(b==extra.cend()||(*a).samplePosition<=(*b).samplePosition));
+        const auto e=secondary?*b++:*a++;const auto m=e.getMessage();
+        if(m.isNoteOnOrOff())owners.note(secondary,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0,e.samplePosition,emit);
+        else if((m.isAllNotesOff()||m.isAllSoundOff())&&!owners.panic(m.getChannel(),e.samplePosition,emit)){}
+        else result.addEvent(e.data,e.numBytes,e.samplePosition);
+    }
+}
+
 juce::AudioParameterFloatAttributes percent()
 {
     return juce::AudioParameterFloatAttributes()
@@ -296,6 +312,7 @@ void StromscoreProcessor::prepareToPlay (double sampleRate, int)
     currentRate = sampleRate;
     inputBuffer.ensureSize (65536); sliceBuffer.ensureSize (65536); thruBuffer.ensureSize (65536);
     drumMerged.ensureSize (131072);
+    auditionBuffer.ensureSize(65536);additionalMerged.ensureSize(131072);
     flushPending = true;
     generator.reset();
     previewGenerator.reset(); previewRunning = false;
@@ -437,15 +454,15 @@ void StromscoreProcessor::handleControllers (const juce::MidiBuffer& incoming)
 }
 
 // Keyboard/audition can use channels outside the generator routing. Reset/bypass must stop them too.
-void StromscoreProcessor::flushAdditionalVoices (juce::MidiBuffer& midi)
+void StromscoreProcessor::flushAdditionalVoices (juce::MidiBuffer& midi, juce::MidiBuffer& auditionMidi)
 {
     for (int ch = 0; ch < 16; ++ch)
     {
         for (int note = 0; note < 128; ++note)
-            if (thruSounding[ch].test ((size_t) note) && ! sounding[ch].test ((size_t) note))
+            if (thruSounding[ch].test ((size_t) note))
                 midi.addEvent (juce::MidiMessage::noteOff (ch + 1, note), 0);
-        if (auditionNote >= 0 && ((auditionMask >> ch) & 1) && ! thruSounding[ch].test ((size_t) auditionNote) && ! sounding[ch].test ((size_t) auditionNote))
-            midi.addEvent (juce::MidiMessage::noteOff (ch + 1, auditionNote), 0);
+        if (auditionNote >= 0 && ((auditionMask >> ch) & 1))
+            auditionMidi.addEvent (juce::MidiMessage::noteOff (ch + 1, auditionNote), 0);
         thruSounding[ch].reset();
     }
     thruActiveMask = 0; auditionNote = -1; auditionMask = 0; auditionLeft = 0;
@@ -568,14 +585,19 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         drumMixActive=true;
     }
     if(shouldFlush&&drumMixActive)drumSequencer.stop(drumEvents);
-    thruBuffer.clear();
+    thruBuffer.clear();auditionBuffer.clear();
     if (shouldFlush)
     {
-        flushAdditionalVoices (thruBuffer);
+        flushAdditionalVoices (thruBuffer,auditionBuffer);
         generator.reset(); previewGenerator.reset(); previewRunning = false; preview.reset();
     }
     handleControllers (midi);
     passThrough (midi, thruBuffer, audio.getNumSamples());
+    if(!additionalMixActive&&(!thruBuffer.isEmpty()||!auditionBuffer.isEmpty())){
+        keyboardClaims.prime([this](int ch){return sounding[ch];});
+        auditionClaims.prime([this](int ch){return sounding[ch];});
+        additionalMixActive=true;
+    }
     midi.clear();
     if (shouldFlush) flushSounding (midi, false);
     hostPlaying.store (t.playing);
@@ -651,8 +673,18 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if (! t.playing)
         flushSounding (midi, wasPlaying);
     wasPlaying = t.playing;
-    midi.addEvents (thruBuffer, 0, -1, 0);   // durchgeleitete Tasten und Vorhoeren nach dem Aufraeumen, damit sie nicht gleich enden
+    finishAdditionalSlice(midi);
     finishDrumSlice(t,audio.getNumSamples(),midi);
+}
+
+void StromscoreProcessor::finishAdditionalSlice(juce::MidiBuffer& midi)
+{
+    if(additionalMixActive){
+        mergeAdditionalEvents(keyboardClaims,midi,thruBuffer,additionalMerged);
+        mergeAdditionalEvents(auditionClaims,additionalMerged,auditionBuffer,midi);
+        bool held=auditionNote>=0;for(const auto& notes:thruSounding)held|=notes.any();
+        if(!held)additionalMixActive=false;
+    }else{midi.addEvents(thruBuffer,0,-1,0);midi.addEvents(auditionBuffer,0,-1,0);}
 }
 
 void StromscoreProcessor::finishDrumSlice(const stromscore::Transport& t,int samples,juce::MidiBuffer& midi,bool forceStop)
@@ -722,7 +754,7 @@ void StromscoreProcessor::passThrough (const juce::MidiBuffer& incoming, juce::M
     auto stopAudition = [this, &out] (int at)
     {
         for (int ch = 0; ch < 16; ++ch)
-            if ((auditionMask >> ch) & 1) out.addEvent (juce::MidiMessage::noteOff (ch + 1, auditionNote), at);
+            if ((auditionMask >> ch) & 1) auditionBuffer.addEvent (juce::MidiMessage::noteOff (ch + 1, auditionNote), at);
         auditionNote = -1; auditionMask = 0; auditionLeft = 0;
     };
     const int req = auditionNoteReq.exchange (-1);
@@ -733,7 +765,7 @@ void StromscoreProcessor::passThrough (const juce::MidiBuffer& incoming, juce::M
         auditionMask = auditionMaskReq.load() & 0xffff;
         auditionLeft = juce::roundToInt (0.4 * (currentRate > 0.0 ? currentRate : 48000.0));
         for (int ch = 0; ch < 16; ++ch)
-            if ((auditionMask >> ch) & 1) out.addEvent (juce::MidiMessage::noteOn (ch + 1, auditionNote, (juce::uint8) 100), 0);
+            if ((auditionMask >> ch) & 1) auditionBuffer.addEvent (juce::MidiMessage::noteOn (ch + 1, auditionNote, (juce::uint8) 100), 0);
     }
     if (auditionNote >= 0)
     {
@@ -863,13 +895,15 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
         previewGenerator.reset(); previewRunning = false;
         auto& output = drumMixActive ? sliceBuffer : midi;
         output.clear();
-        flushAdditionalVoices (output);
+        thruBuffer.clear();auditionBuffer.clear();
+        flushAdditionalVoices (thruBuffer,auditionBuffer);
         flushSounding (output, true);
         for (auto& b : thruSounding) b.reset();
         thruActiveMask = 0;
         preview.reset();
         wasPlaying = false;
         wasBypassed = true;
+        finishAdditionalSlice(output);
         drumEvents.clear();stromscore::Transport stopped;
         finishDrumSlice(stopped,audio.getNumSamples(),output,true);
         if (&output != &midi) midi.addEvents(output,0,-1,0);

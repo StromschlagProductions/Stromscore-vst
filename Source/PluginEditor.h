@@ -419,6 +419,8 @@ private:
     void showWendungInfo();
     void updateMidiLabel();
     void showRangePanel (int rangeIndex);
+    void showOwnedCallout(std::unique_ptr<juce::Component>,juce::Rectangle<int>);
+    void closeOwnedCallout();
     juce::TextButton& rangeButtonFor (int rangeIndex);
     void updateRangeButtons();
     void updateSceneStatus();
@@ -431,6 +433,9 @@ private:
     StromLook look;
     juce::Component content;
     juce::Component musicBody;
+    // Panels/attachments may reference processor and look; destroy synchronously before either.
+    std::unique_ptr<juce::Component> calloutContent;
+    std::unique_ptr<juce::CallOutBox> calloutWindow;
     DrumEditor drumsView;
     juce::TextButton drumButton;
     struct DrumLamp final:juce::Component {

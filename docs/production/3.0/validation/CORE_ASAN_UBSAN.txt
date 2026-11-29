@@ -1,0 +1,43 @@
+Test project /workspace/work/stromscore-core-asan
+      Start  7: Goldsmith
+      Start  1: HarmonyColoration
+ 1/19 Test  #7: Goldsmith ........................   Passed  167.08 sec
+      Start 15: HarmonicLayers
+ 2/19 Test #15: HarmonicLayers ...................   Passed  777.78 sec
+      Start 12: Stich
+ 3/19 Test  #1: HarmonyColoration ................   Passed  1110.56 sec
+      Start 18: Execution
+ 4/19 Test #12: Stich ............................   Passed  188.57 sec
+      Start 22: WilliamsMotifs
+ 5/19 Test #22: WilliamsMotifs ...................   Passed   97.52 sec
+      Start 14: IndependentSequences
+ 6/19 Test #14: IndependentSequences .............   Passed   58.20 sec
+      Start  9: DarkSynth
+ 7/19 Test  #9: DarkSynth ........................   Passed  103.59 sec
+      Start 17: IndependentPedals
+ 8/19 Test #18: Execution ........................   Passed  308.16 sec
+      Start 55: Engine
+ 9/19 Test #17: IndependentPedals ................   Passed   79.22 sec
+      Start  5: PlanningTime
+10/19 Test  #5: PlanningTime .....................   Passed   15.50 sec
+      Start 13: Drums
+11/19 Test #13: Drums ............................   Passed    3.46 sec
+      Start  4: MotifTime
+12/19 Test  #4: MotifTime ........................   Passed    4.12 sec
+      Start 11: RealtimeNeutrality
+13/19 Test #11: RealtimeNeutrality ...............   Passed    0.67 sec
+      Start  3: MusicalTime
+14/19 Test  #3: MusicalTime ......................   Passed    0.93 sec
+      Start 25: MotifReprise
+15/19 Test #25: MotifReprise .....................   Passed    1.21 sec
+      Start 37: HarmonyCatalog
+16/19 Test #37: HarmonyCatalog ...................   Passed    0.22 sec
+      Start 45: CompositionCore
+17/19 Test #45: CompositionCore ..................   Passed    4.24 sec
+      Start 19: ScoreRealization
+18/19 Test #19: ScoreRealization .................   Passed    0.71 sec
+19/19 Test #55: Engine ...........................   Passed  230.17 sec
+
+100% tests passed out of 19
+
+Total Test time (real) = 1648.92 sec

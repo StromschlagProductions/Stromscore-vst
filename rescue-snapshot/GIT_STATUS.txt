@@ -1,0 +1,21 @@
+## develop/composition-core-prototype
+ M .github/workflows/development-windows.yml
+ M CMakeLists.txt
+ M README.md
+ M Source/PluginEditor.cpp
+ M Source/PluginEditor.h
+ M Source/PluginProcessor.cpp
+ M Source/PluginProcessor.h
+ M Tests/ProcessorTests.cpp
+ M Tests/TestSupport.h
+ M VERSION
+ M docs/development/OPEN_TECHNICAL_CASES_e6e9ca3.md
+ M tools/realtime_processor.cpp
+?? Tests/ProductionProcessorTests.h
+?? docs/development/HISTORICAL_README_2_1_2_2.md
+?? docs/development/README.md
+?? docs/production/
+?? scripts/compare_production_midi.py
+?? scripts/compare_production_processor.py
+?? scripts/measure_production_realtime.py
+?? scripts/report_production_realtime.py

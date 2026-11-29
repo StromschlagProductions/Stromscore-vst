@@ -1,0 +1,350 @@
+Start testing: Nov 29 18:19 CET
+----------------------------------------------------------
+73/93 Testing: Processor
+73/93 Test: Processor
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"Processor" start time: Nov 29 18:19 CET
+Output:
+----------------------------------------------------------
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Large block: 845 on, 845 off, broken=0
+<end of output>
+Test time = 273.09 sec
+----------------------------------------------------------
+Test Passed.
+"Processor" end time: Nov 29 18:23 CET
+"Processor" time elapsed: 00:04:33
+----------------------------------------------------------
+
+74/93 Testing: ProcessorOwnership
+74/93 Test: ProcessorOwnership
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--production-ownership"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorOwnership" start time: Nov 29 18:23 CET
+Output:
+----------------------------------------------------------
+Production ownership: music/thru/audition on all 16 channels passed
+<end of output>
+Test time =   1.74 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorOwnership" end time: Nov 29 18:23 CET
+"ProcessorOwnership" time elapsed: 00:00:01
+----------------------------------------------------------
+
+75/93 Testing: ProcessorChannels
+75/93 Test: ProcessorChannels
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--production-channels"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorChannels" start time: Nov 29 18:23 CET
+Output:
+----------------------------------------------------------
+Production routing/CC: 224 native configurations, all 16 channels, rerouting and stopped custom CC reset passed
+<end of output>
+Test time =  11.40 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorChannels" end time: Nov 29 18:24 CET
+"ProcessorChannels" time elapsed: 00:00:11
+----------------------------------------------------------
+
+76/93 Testing: ProcessorNativeRouting
+76/93 Test: ProcessorNativeRouting
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--production-native-routing"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorNativeRouting" start time: Nov 29 18:24 CET
+Output:
+----------------------------------------------------------
+Native automatic routing: 224 complete event translations across all 16 channels, 7 styles and both genres passed
+<end of output>
+Test time = 128.65 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorNativeRouting" end time: Nov 29 18:26 CET
+"ProcessorNativeRouting" time elapsed: 00:02:08
+----------------------------------------------------------
+
+77/93 Testing: ProcessorState
+77/93 Test: ProcessorState
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--production-state"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorState" start time: Nov 29 18:26 CET
+Output:
+----------------------------------------------------------
+Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+<end of output>
+Test time =  74.90 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorState" end time: Nov 29 18:27 CET
+"ProcessorState" time elapsed: 00:01:14
+----------------------------------------------------------
+
+78/93 Testing: ProcessorProfileSwitch
+78/93 Test: ProcessorProfileSwitch
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--profile-switch"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorProfileSwitch" start time: Nov 29 18:27 CET
+Output:
+----------------------------------------------------------
+/workspace/work/stromscore-3-rc/unsafe-reference/Tests/ProfileSwitchProcessorTests.h:72: completed==8
+<end of output>
+Test time =  66.50 sec
+----------------------------------------------------------
+Test Failed.
+"ProcessorProfileSwitch" end time: Nov 29 18:28 CET
+"ProcessorProfileSwitch" time elapsed: 00:01:06
+----------------------------------------------------------
+
+79/93 Testing: ProcessorPedals
+79/93 Test: ProcessorPedals
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--pedals"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorPedals" start time: Nov 29 18:28 CET
+Output:
+----------------------------------------------------------
+Williams pedals real processor live/export: 12 cases, no hanging notes or process allocations
+<end of output>
+Test time = 161.48 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorPedals" end time: Nov 29 18:31 CET
+"ProcessorPedals" time elapsed: 00:02:41
+----------------------------------------------------------
+
+80/93 Testing: ProcessorMorricone
+80/93 Test: ProcessorMorricone
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--morricone"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorMorricone" start time: Nov 29 18:31 CET
+Output:
+----------------------------------------------------------
+Morricone P1 real processor live/export: 16 cases, no hanging notes or process allocations
+<end of output>
+Test time =  52.54 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMorricone" end time: Nov 29 18:32 CET
+"ProcessorMorricone" time elapsed: 00:00:52
+----------------------------------------------------------
+
+81/93 Testing: ProcessorCarpenter
+81/93 Test: ProcessorCarpenter
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--carpenter"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorCarpenter" start time: Nov 29 18:32 CET
+Output:
+----------------------------------------------------------
+Carpenter P1 real processor live/export: 20 cases, no hanging notes or process allocations
+<end of output>
+Test time =  93.71 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCarpenter" end time: Nov 29 18:33 CET
+"ProcessorCarpenter" time elapsed: 00:01:33
+----------------------------------------------------------
+
+82/93 Testing: ProcessorHerrmann
+82/93 Test: ProcessorHerrmann
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--herrmann"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorHerrmann" start time: Nov 29 18:33 CET
+Output:
+----------------------------------------------------------
+Herrmann P1 real processor live/export: 28 cases, no hanging notes or process allocations
+<end of output>
+Test time = 198.81 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmann" end time: Nov 29 18:37 CET
+"ProcessorHerrmann" time elapsed: 00:03:18
+----------------------------------------------------------
+
+83/93 Testing: ProcessorHerrmannActivity
+83/93 Test: ProcessorHerrmannActivity
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--herrmann-activity"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorHerrmannActivity" start time: Nov 29 18:37 CET
+Output:
+----------------------------------------------------------
+Herrmann normal processor activity/live-export: 60 cases passed
+<end of output>
+Test time = 279.29 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmannActivity" end time: Nov 29 18:41 CET
+"ProcessorHerrmannActivity" time elapsed: 00:04:39
+----------------------------------------------------------
+
+84/93 Testing: ProcessorCcOutput
+84/93 Test: ProcessorCcOutput
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--cc-output"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorCcOutput" start time: Nov 29 18:41 CET
+Output:
+----------------------------------------------------------
+CC output: 28 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+<end of output>
+Test time =  11.57 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCcOutput" end time: Nov 29 18:41 CET
+"ProcessorCcOutput" time elapsed: 00:00:11
+----------------------------------------------------------
+
+85/93 Testing: ProcessorGoldsmith
+85/93 Test: ProcessorGoldsmith
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--goldsmith"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorGoldsmith" start time: Nov 29 18:41 CET
+Output:
+----------------------------------------------------------
+Goldsmith P1 real processor: 96 automatic cases, balanced live/export; AR note-ons 26069
+<end of output>
+Test time = 166.15 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorGoldsmith" end time: Nov 29 18:44 CET
+"ProcessorGoldsmith" time elapsed: 00:02:46
+----------------------------------------------------------
+
+86/93 Testing: ProcessorDarkSynth
+86/93 Test: ProcessorDarkSynth
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--dark-synth"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorDarkSynth" start time: Nov 29 18:44 CET
+Output:
+----------------------------------------------------------
+Dark Synth P2 real processor: 38 automatic cases, balanced live/export; AR note-ons 12811
+<end of output>
+Test time =  44.18 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDarkSynth" end time: Nov 29 18:45 CET
+"ProcessorDarkSynth" time elapsed: 00:00:44
+----------------------------------------------------------
+
+87/93 Testing: ProcessorHerrmannArQuiet
+87/93 Test: ProcessorHerrmannArQuiet
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--herrmann-ar-quiet"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorHerrmannArQuiet" start time: Nov 29 18:45 CET
+Output:
+----------------------------------------------------------
+Herrmann AR/quiet real processor: 176 automatic cases, balanced live/export; AR note-ons 9941
+<end of output>
+Test time = 123.28 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmannArQuiet" end time: Nov 29 18:47 CET
+"ProcessorHerrmannArQuiet" time elapsed: 00:02:03
+----------------------------------------------------------
+
+88/93 Testing: ProcessorWilliamsMotifs
+88/93 Test: ProcessorWilliamsMotifs
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--williams-motifs"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorWilliamsMotifs" start time: Nov 29 18:47 CET
+Output:
+----------------------------------------------------------
+Williams P3 real processor live/export: 8 cases, no hanging notes or process allocations
+<end of output>
+Test time =  28.27 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorWilliamsMotifs" end time: Nov 29 18:47 CET
+"ProcessorWilliamsMotifs" time elapsed: 00:00:28
+----------------------------------------------------------
+
+89/93 Testing: ProcessorStichModes
+89/93 Test: ProcessorStichModes
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--stich-modes"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorStichModes" start time: Nov 29 18:47 CET
+Output:
+----------------------------------------------------------
+Stich real processor: 192 static cases, both modes, twelve keys, live/export and note ledger checked
+<end of output>
+Test time =  86.88 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStichModes" end time: Nov 29 18:49 CET
+"ProcessorStichModes" time elapsed: 00:01:26
+----------------------------------------------------------
+
+90/93 Testing: ProcessorDrums
+90/93 Test: ProcessorDrums
+Command: "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--drums"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorDrums" start time: Nov 29 18:49 CET
+Output:
+----------------------------------------------------------
+Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+<end of output>
+Test time =  40.48 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrums" end time: Nov 29 18:50 CET
+"ProcessorDrums" time elapsed: 00:00:40
+----------------------------------------------------------
+
+91/93 Testing: ProcessorDrumGui
+91/93 Test: ProcessorDrumGui
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-3-rc/unsafe-reference/scripts/headless_realtime.py" "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--drums-gui" "/workspace/work/stromscore-3-rc/unsafe-asan/drum-gui"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorDrumGui" start time: Nov 29 18:50 CET
+Output:
+----------------------------------------------------------
+Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+<end of output>
+Test time =  36.38 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrumGui" end time: Nov 29 18:50 CET
+"ProcessorDrumGui" time elapsed: 00:00:36
+----------------------------------------------------------
+
+92/93 Testing: ProcessorCallout
+92/93 Test: ProcessorCallout
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-3-rc/unsafe-reference/scripts/headless_realtime.py" "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--production-callout"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorCallout" start time: Nov 29 18:50 CET
+Output:
+----------------------------------------------------------
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Editor/callout/processor destruction ordering passed
+<end of output>
+Test time =   6.14 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCallout" end time: Nov 29 18:50 CET
+"ProcessorCallout" time elapsed: 00:00:06
+----------------------------------------------------------
+
+93/93 Testing: ProcessorProductionStress
+93/93 Test: ProcessorProductionStress
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-3-rc/unsafe-reference/scripts/headless_realtime.py" "/workspace/work/stromscore-3-rc/unsafe-asan/ProcessorTests_artefacts/RelWithDebInfo/ProcessorTests" "--production-stress"
+Directory: /workspace/work/stromscore-3-rc/unsafe-asan
+"ProcessorProductionStress" start time: Nov 29 18:50 CET
+Output:
+----------------------------------------------------------
+Production stress cycle 0: MIDI balanced
+Production stress cycle 1: MIDI balanced
+Production stress cycle 2: MIDI balanced
+Production GUI/audio/state stress: 1252471296 accelerated samples, 242623 physical note-ons, 9 processor lifetimes passed
+<end of output>
+Test time = 384.91 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorProductionStress" end time: Nov 29 18:57 CET
+"ProcessorProductionStress" time elapsed: 00:06:24
+----------------------------------------------------------
+
+End testing: Nov 29 18:57 CET

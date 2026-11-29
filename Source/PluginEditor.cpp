@@ -868,7 +868,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         content.addAndMakeVisible (l);
     };
     label (padLabel, u8 ("STIMMUNG"), juce::Justification::centredLeft);
-    label (profileLabel, "KOMPONIST", juce::Justification::centredLeft);
+    label (profileLabel, "STIL", juce::Justification::centredLeft);
     label (keyLabel, "TONART", juce::Justification::centredLeft);
     label (meterLabel, "TAKT", juce::Justification::centredLeft);
     label (variationLabel, "VARIATION", juce::Justification::centredLeft);
@@ -1338,7 +1338,19 @@ void StromscoreEditor::setDrumView(bool visible)
     if(visible){drumsView.refresh();drumsView.toFront(false);}
 }
 
-StromscoreEditor::~StromscoreEditor() { stopTimer(); setLookAndFeel (nullptr); }
+StromscoreEditor::~StromscoreEditor() { stopTimer(); closeOwnedCallout(); setLookAndFeel (nullptr); }
+
+void StromscoreEditor::closeOwnedCallout()
+{
+    calloutWindow.reset();calloutContent.reset();
+}
+
+void StromscoreEditor::showOwnedCallout(std::unique_ptr<juce::Component> panel,juce::Rectangle<int> area)
+{
+    closeOwnedCallout();calloutContent=std::move(panel);
+    calloutWindow=std::make_unique<juce::CallOutBox>(*calloutContent,area,&content);
+    calloutWindow->enterModalState(true,nullptr,false);
+}
 
 void StromscoreEditor::updateCcButton()
 {
@@ -1357,7 +1369,7 @@ void StromscoreEditor::showRangePanel (int r)
     auto panel = std::make_unique<RangePanel> (processor, r, theme.panel, theme.accent, theme.text, theme.dim);
     panel->setLookAndFeel (&look);
     auto& button = rangeButtonFor (r);
-    juce::CallOutBox::launchAsynchronously (std::move (panel), content.getLocalArea (&button, button.getLocalBounds()), &content);
+    showOwnedCallout(std::move(panel),content.getLocalArea(&button,button.getLocalBounds()));
 }
 
 void StromscoreEditor::updateRangeButtons()
@@ -1396,7 +1408,7 @@ void StromscoreEditor::showOutputCcRanges (int channel) { showCcRanges (channel,
 void StromscoreEditor::showCcRanges (int channel, juce::Component& anchor)
 {
     auto panel = std::make_unique<CcRangePanel> (processor, channel);
-    juce::CallOutBox::launchAsynchronously (std::move (panel), content.getLocalArea (&anchor, anchor.getLocalBounds()), &content);
+    showOwnedCallout(std::move(panel),content.getLocalArea(&anchor,anchor.getLocalBounds()));
 }
 
 void StromscoreEditor::showWendungInfo()
@@ -1407,7 +1419,7 @@ void StromscoreEditor::showWendungInfo()
     int index = processor.wendung.load();
     if (index < 0 || index >= stromscore::wendungCount (genre,profile)) index = stromscore::Generator::pick (settings, 0);
     auto panel = std::make_unique<WendungInfoPanel> (genre, index, settings.key,settings.profile);
-    juce::CallOutBox::launchAsynchronously (std::move (panel), infoButton.getBounds(), &content);
+    showOwnedCallout(std::move(panel),infoButton.getBounds());
 }
 
 void StromscoreEditor::showCcMenu()
@@ -1462,6 +1474,7 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    if(calloutWindow&&!calloutWindow->isCurrentlyModal())closeOwnedCallout();
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     const float drumPulse=processor.drumActivity.exchange(0.0f);
     drumLamp.activity=processor.drumOutputAudible()?std::max(drumPulse,drumLamp.activity*.88f):0.f;drumLamp.repaint();

@@ -621,6 +621,10 @@ if(BUILD_TESTING)
         target_link_options(ProcessorTests PRIVATE "-Wl,--wrap=malloc,--wrap=realloc,--wrap=calloc")
     endif()
     add_test(NAME Processor COMMAND ProcessorTests)
+    add_test(NAME ProcessorOwnership COMMAND ProcessorTests --production-ownership)
+    add_test(NAME ProcessorChannels COMMAND ProcessorTests --production-channels)
+    add_test(NAME ProcessorNativeRouting COMMAND ProcessorTests --production-native-routing)
+    add_test(NAME ProcessorState COMMAND ProcessorTests --production-state)
     add_test(NAME ProcessorProfileSwitch COMMAND ProcessorTests --profile-switch)
     add_test(NAME ProcessorPedals COMMAND ProcessorTests --pedals)
     add_test(NAME ProcessorMorricone COMMAND ProcessorTests --morricone)
@@ -639,11 +643,18 @@ if(BUILD_TESTING)
     else()
         add_test(NAME ProcessorDrumGui COMMAND ProcessorTests --drums-gui ${CMAKE_CURRENT_BINARY_DIR}/drum-gui)
     endif()
+    if(CMAKE_SYSTEM_NAME STREQUAL "Linux")
+        add_test(NAME ProcessorCallout COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/headless_realtime.py $<TARGET_FILE:ProcessorTests> --production-callout)
+        add_test(NAME ProcessorProductionStress COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/headless_realtime.py $<TARGET_FILE:ProcessorTests> --production-stress)
+    else()
+        add_test(NAME ProcessorCallout COMMAND ProcessorTests --production-callout)
+        add_test(NAME ProcessorProductionStress COMMAND ProcessorTests --production-stress)
+    endif()
     # These processes export SMFs through the same temporary filename namespace.
     # Keep complete export/read/delete transactions apart when ctest uses -j.
     set_tests_properties(Processor ProcessorProfileSwitch ProcessorPedals ProcessorMorricone
         ProcessorCarpenter ProcessorHerrmann ProcessorHerrmannActivity ProcessorCcOutput
-        ProcessorGoldsmith ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes ProcessorDrums ProcessorDrumGui
+        ProcessorGoldsmith ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes ProcessorDrums ProcessorDrumGui ProcessorOwnership ProcessorChannels ProcessorNativeRouting ProcessorState ProcessorCallout ProcessorProductionStress
         PROPERTIES RESOURCE_LOCK stromscore_midi_export)
 endif()
 

@@ -194,10 +194,17 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "DrumProcessorTests.h"
 #include "GoldsmithProcessorTests.h"
 #include "DrumGuiTests.h"
+#include "ProductionProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==2&&std::string(argv[1])=="--production-native-routing")return testProductionNativeRouting();
+    if(argc==2&&std::string(argv[1])=="--production-stress")return testProductionStress();
+    if(argc==2&&std::string(argv[1])=="--production-callout")return testProductionCallout();
+    if(argc==2&&std::string(argv[1])=="--production-channels")return testProductionChannels();
+    if(argc==2&&std::string(argv[1])=="--production-state")return testProductionState();
+    if(argc==2&&std::string(argv[1])=="--production-ownership")return testProductionOwnership();
     if(argc>=2&&std::string(argv[1])=="--drums-gui")return testDrumGui(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--drums")return testDrumProcessor();
     if(argc>=2&&std::string(argv[1])=="--stich-modes")return testStichProcessor(argc>2?argv[2]:nullptr);
@@ -1196,7 +1203,7 @@ int main(int argc,char** argv)
         for(int i=0;i<7;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
         for(int i=0;i<7;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
         setParam(q,"komponist",0);
-        CHECK(label->getText()=="KOMPONIST"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
+        CHECK(label->getText()=="STIL"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
         CHECK(score->getBounds()==juce::Rectangle<int>(118,80,52,20)&&pop->getBounds()==juce::Rectangle<int>(172,80,60,20));
         for(int width:{600,900,1200,1800})

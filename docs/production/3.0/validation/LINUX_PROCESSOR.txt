@@ -1,0 +1,47 @@
+Test project /workspace/work/stromscore-full-build
+      Start 85: ProcessorGoldsmith
+ 1/21 Test #85: ProcessorGoldsmith ...............   Passed   98.97 sec
+      Start 83: ProcessorHerrmannActivity
+ 2/21 Test #83: ProcessorHerrmannActivity ........   Passed  182.91 sec
+      Start 87: ProcessorHerrmannArQuiet
+ 3/21 Test #87: ProcessorHerrmannArQuiet .........   Passed   61.49 sec
+      Start 89: ProcessorStichModes
+ 4/21 Test #89: ProcessorStichModes ..............   Passed   44.09 sec
+      Start 82: ProcessorHerrmann
+ 5/21 Test #82: ProcessorHerrmann ................   Passed   68.41 sec
+      Start 91: ProcessorDrumGui
+ 6/21 Test #91: ProcessorDrumGui .................   Passed   41.51 sec
+      Start 90: ProcessorDrums
+ 7/21 Test #90: ProcessorDrums ...................   Passed   26.17 sec
+      Start 86: ProcessorDarkSynth
+ 8/21 Test #86: ProcessorDarkSynth ...............   Passed   37.52 sec
+      Start 79: ProcessorPedals
+ 9/21 Test #79: ProcessorPedals ..................   Passed   35.31 sec
+      Start 81: ProcessorCarpenter
+10/21 Test #81: ProcessorCarpenter ...............   Passed   20.58 sec
+      Start 88: ProcessorWilliamsMotifs
+11/21 Test #88: ProcessorWilliamsMotifs ..........   Passed   15.82 sec
+      Start 78: ProcessorProfileSwitch
+12/21 Test #78: ProcessorProfileSwitch ...........   Passed   12.87 sec
+      Start 80: ProcessorMorricone
+13/21 Test #80: ProcessorMorricone ...............   Passed   21.22 sec
+      Start 73: Processor
+14/21 Test #73: Processor ........................   Passed   43.67 sec
+      Start 84: ProcessorCcOutput
+15/21 Test #84: ProcessorCcOutput ................   Passed    3.59 sec
+      Start 74: ProcessorOwnership
+16/21 Test #74: ProcessorOwnership ...............   Passed    0.21 sec
+      Start 75: ProcessorChannels
+17/21 Test #75: ProcessorChannels ................   Passed    2.79 sec
+      Start 76: ProcessorNativeRouting
+18/21 Test #76: ProcessorNativeRouting ...........   Passed   19.92 sec
+      Start 77: ProcessorState
+19/21 Test #77: ProcessorState ...................   Passed   11.29 sec
+      Start 92: ProcessorCallout
+20/21 Test #92: ProcessorCallout .................   Passed    5.49 sec
+      Start 93: ProcessorProductionStress
+21/21 Test #93: ProcessorProductionStress ........   Passed  243.73 sec
+
+100% tests passed out of 21
+
+Total Test time (real) = 997.60 sec

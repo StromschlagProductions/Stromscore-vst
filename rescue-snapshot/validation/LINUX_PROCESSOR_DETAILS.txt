@@ -1,0 +1,350 @@
+Start testing: Nov 29 17:53 CET
+----------------------------------------------------------
+93/93 Testing: ProcessorProductionStress
+93/93 Test: ProcessorProductionStress
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore/scripts/headless_realtime.py" "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-stress"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorProductionStress" start time: Nov 29 17:53 CET
+Output:
+----------------------------------------------------------
+Production stress cycle 0: MIDI balanced
+Production stress cycle 1: MIDI balanced
+Production stress cycle 2: MIDI balanced
+Production GUI/audio/state stress: 1616423424 accelerated samples, 322032 physical note-ons, 9 processor lifetimes passed
+<end of output>
+Test time = 265.10 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorProductionStress" end time: Nov 29 17:58 CET
+"ProcessorProductionStress" time elapsed: 00:04:25
+----------------------------------------------------------
+
+85/93 Testing: ProcessorGoldsmith
+85/93 Test: ProcessorGoldsmith
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--goldsmith"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorGoldsmith" start time: Nov 29 17:58 CET
+Output:
+----------------------------------------------------------
+Goldsmith P1 real processor: 96 automatic cases, balanced live/export; AR note-ons 26069
+<end of output>
+Test time =  45.19 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorGoldsmith" end time: Nov 29 17:58 CET
+"ProcessorGoldsmith" time elapsed: 00:00:45
+----------------------------------------------------------
+
+83/93 Testing: ProcessorHerrmannActivity
+83/93 Test: ProcessorHerrmannActivity
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--herrmann-activity"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorHerrmannActivity" start time: Nov 29 17:58 CET
+Output:
+----------------------------------------------------------
+Herrmann normal processor activity/live-export: 60 cases passed
+<end of output>
+Test time = 126.39 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmannActivity" end time: Nov 29 18:01 CET
+"ProcessorHerrmannActivity" time elapsed: 00:02:06
+----------------------------------------------------------
+
+76/93 Testing: ProcessorNativeRouting
+76/93 Test: ProcessorNativeRouting
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-native-routing"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorNativeRouting" start time: Nov 29 18:01 CET
+Output:
+----------------------------------------------------------
+Native automatic routing: 224 complete event translations across all 16 channels, 7 styles and both genres passed
+<end of output>
+Test time =  19.55 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorNativeRouting" end time: Nov 29 18:01 CET
+"ProcessorNativeRouting" time elapsed: 00:00:19
+----------------------------------------------------------
+
+87/93 Testing: ProcessorHerrmannArQuiet
+87/93 Test: ProcessorHerrmannArQuiet
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--herrmann-ar-quiet"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorHerrmannArQuiet" start time: Nov 29 18:01 CET
+Output:
+----------------------------------------------------------
+Herrmann AR/quiet real processor: 176 automatic cases, balanced live/export; AR note-ons 9941
+<end of output>
+Test time =  82.41 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmannArQuiet" end time: Nov 29 18:02 CET
+"ProcessorHerrmannArQuiet" time elapsed: 00:01:22
+----------------------------------------------------------
+
+89/93 Testing: ProcessorStichModes
+89/93 Test: ProcessorStichModes
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--stich-modes"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorStichModes" start time: Nov 29 18:02 CET
+Output:
+----------------------------------------------------------
+Stich real processor: 192 static cases, both modes, twelve keys, live/export and note ledger checked
+<end of output>
+Test time =  50.13 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStichModes" end time: Nov 29 18:03 CET
+"ProcessorStichModes" time elapsed: 00:00:50
+----------------------------------------------------------
+
+77/93 Testing: ProcessorState
+77/93 Test: ProcessorState
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-state"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorState" start time: Nov 29 18:03 CET
+Output:
+----------------------------------------------------------
+Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+<end of output>
+Test time =   9.37 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorState" end time: Nov 29 18:03 CET
+"ProcessorState" time elapsed: 00:00:09
+----------------------------------------------------------
+
+82/93 Testing: ProcessorHerrmann
+82/93 Test: ProcessorHerrmann
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--herrmann"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorHerrmann" start time: Nov 29 18:03 CET
+Output:
+----------------------------------------------------------
+Herrmann P1 real processor live/export: 28 cases, no hanging notes or process allocations
+<end of output>
+Test time =  51.51 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmann" end time: Nov 29 18:04 CET
+"ProcessorHerrmann" time elapsed: 00:00:51
+----------------------------------------------------------
+
+91/93 Testing: ProcessorDrumGui
+91/93 Test: ProcessorDrumGui
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore/scripts/headless_realtime.py" "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--drums-gui" "/workspace/work/stromscore-full-build/drum-gui"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorDrumGui" start time: Nov 29 18:04 CET
+Output:
+----------------------------------------------------------
+Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+<end of output>
+Test time =  31.71 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrumGui" end time: Nov 29 18:05 CET
+"ProcessorDrumGui" time elapsed: 00:00:31
+----------------------------------------------------------
+
+86/93 Testing: ProcessorDarkSynth
+86/93 Test: ProcessorDarkSynth
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--dark-synth"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorDarkSynth" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Dark Synth P2 real processor: 38 automatic cases, balanced live/export; AR note-ons 12811
+<end of output>
+Test time =  11.12 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDarkSynth" end time: Nov 29 18:05 CET
+"ProcessorDarkSynth" time elapsed: 00:00:11
+----------------------------------------------------------
+
+90/93 Testing: ProcessorDrums
+90/93 Test: ProcessorDrums
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--drums"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorDrums" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+<end of output>
+Test time =  12.56 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrums" end time: Nov 29 18:05 CET
+"ProcessorDrums" time elapsed: 00:00:12
+----------------------------------------------------------
+
+92/93 Testing: ProcessorCallout
+92/93 Test: ProcessorCallout
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore/scripts/headless_realtime.py" "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-callout"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorCallout" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Editor/callout/processor destruction ordering passed
+<end of output>
+Test time =   3.00 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCallout" end time: Nov 29 18:05 CET
+"ProcessorCallout" time elapsed: 00:00:02
+----------------------------------------------------------
+
+79/93 Testing: ProcessorPedals
+79/93 Test: ProcessorPedals
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--pedals"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorPedals" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Williams pedals real processor live/export: 12 cases, no hanging notes or process allocations
+<end of output>
+Test time =  11.52 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorPedals" end time: Nov 29 18:05 CET
+"ProcessorPedals" time elapsed: 00:00:11
+----------------------------------------------------------
+
+81/93 Testing: ProcessorCarpenter
+81/93 Test: ProcessorCarpenter
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--carpenter"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorCarpenter" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Carpenter P1 real processor live/export: 20 cases, no hanging notes or process allocations
+<end of output>
+Test time =  12.26 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCarpenter" end time: Nov 29 18:05 CET
+"ProcessorCarpenter" time elapsed: 00:00:12
+----------------------------------------------------------
+
+75/93 Testing: ProcessorChannels
+75/93 Test: ProcessorChannels
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-channels"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorChannels" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Production routing/CC: 224 native configurations, all 16 channels, rerouting and stopped custom CC reset passed
+<end of output>
+Test time =   2.90 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorChannels" end time: Nov 29 18:05 CET
+"ProcessorChannels" time elapsed: 00:00:02
+----------------------------------------------------------
+
+88/93 Testing: ProcessorWilliamsMotifs
+88/93 Test: ProcessorWilliamsMotifs
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--williams-motifs"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorWilliamsMotifs" start time: Nov 29 18:05 CET
+Output:
+----------------------------------------------------------
+Williams P3 real processor live/export: 8 cases, no hanging notes or process allocations
+<end of output>
+Test time =   9.44 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorWilliamsMotifs" end time: Nov 29 18:06 CET
+"ProcessorWilliamsMotifs" time elapsed: 00:00:09
+----------------------------------------------------------
+
+80/93 Testing: ProcessorMorricone
+80/93 Test: ProcessorMorricone
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--morricone"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorMorricone" start time: Nov 29 18:06 CET
+Output:
+----------------------------------------------------------
+Morricone P1 real processor live/export: 16 cases, no hanging notes or process allocations
+<end of output>
+Test time =   7.30 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMorricone" end time: Nov 29 18:06 CET
+"ProcessorMorricone" time elapsed: 00:00:07
+----------------------------------------------------------
+
+78/93 Testing: ProcessorProfileSwitch
+78/93 Test: ProcessorProfileSwitch
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--profile-switch"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorProfileSwitch" start time: Nov 29 18:06 CET
+Output:
+----------------------------------------------------------
+Real processor/editor: 8 live/stopped profile scenarios, 56 GUI states, harmony progression, preview and transport passed
+<end of output>
+Test time =  14.35 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorProfileSwitch" end time: Nov 29 18:06 CET
+"ProcessorProfileSwitch" time elapsed: 00:00:14
+----------------------------------------------------------
+
+73/93 Testing: Processor
+73/93 Test: Processor
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests"
+Directory: /workspace/work/stromscore-full-build
+"Processor" start time: Nov 29 18:06 CET
+Output:
+----------------------------------------------------------
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Large block: 845 on, 845 off, broken=0
+<end of output>
+Test time =  32.92 sec
+----------------------------------------------------------
+Test Passed.
+"Processor" end time: Nov 29 18:07 CET
+"Processor" time elapsed: 00:00:32
+----------------------------------------------------------
+
+84/93 Testing: ProcessorCcOutput
+84/93 Test: ProcessorCcOutput
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--cc-output"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorCcOutput" start time: Nov 29 18:07 CET
+Output:
+----------------------------------------------------------
+CC output: 28 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+<end of output>
+Test time =   3.88 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCcOutput" end time: Nov 29 18:07 CET
+"ProcessorCcOutput" time elapsed: 00:00:03
+----------------------------------------------------------
+
+74/93 Testing: ProcessorOwnership
+74/93 Test: ProcessorOwnership
+Command: "/workspace/work/stromscore-full-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-ownership"
+Directory: /workspace/work/stromscore-full-build
+"ProcessorOwnership" start time: Nov 29 18:07 CET
+Output:
+----------------------------------------------------------
+Production ownership: music/thru/audition on all 16 channels passed
+<end of output>
+Test time =   0.15 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorOwnership" end time: Nov 29 18:07 CET
+"ProcessorOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 29 18:07 CET
