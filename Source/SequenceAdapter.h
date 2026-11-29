@@ -23,7 +23,7 @@ void prepareLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventL
  if(chosen.ready){releaseSequence(OutMelody,offset,out);leadEvent=chosen;
   if(chosen.figure.expansionOnly)voice(OutMelody).answer.adopt({memory.reference,slot,begin},motifCatalog);
   else voice(OutMelody).answer.clear(); // An independent chorale is not a derivative of an unrelated seed.
-  if(figureEvent.ready&&figureEvent.begin>=begin&&!figureEvent.record)figureEvent.ready=false;
+  if(!s.policy.sequences.contextualEvents&&figureEvent.ready&&figureEvent.begin>=begin&&!figureEvent.record)figureEvent.ready=false;
  }
 }
 void renderLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
@@ -54,8 +54,11 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
  if(figureEventSlot==ordinal)return;
  if(figureEvent.replyTo>=0&&time<figureEvent.replyEnd)return;
  if(figureEvent.ready&&time<figureEvent.end())return;
- figureEventSlot=ordinal;
- auto begin=sceneTime+window*ordinal+4*musicaltime::quarter;
+ const bool contextual=s.policy.sequences.contextualEvents;
+ const auto position=locate(time);
+ if(contextual&&time!=position.chordStartTime&&time!=sceneTime)return;
+ if(!contextual)figureEventSlot=ordinal;
+ auto begin=contextual?time:sceneTime+window*ordinal+4*musicaltime::quarter;
  if(time>begin)return; // A cold seek has no invented played prefix.
  const auto chord=chordFor(locate(begin),kAkzent,s);
  float best=-1;FigureEventPlan chosen;
@@ -129,14 +132,16 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
    }
   }
  }
- begin=sceneTime+window*ordinal+4*musicaltime::quarter;
+ begin=contextual?time:sceneTime+window*ordinal+4*musicaltime::quarter;
  if(best<0){
   for(int i=0;i<s.policy.sequences.eventCount;++i){const auto& source=s.policy.sequences.events[i];const float xyz[]={s.x,layerY(s,kAkzent),s.z};float distance=0;
    for(int d=0;d<3;++d){const float delta=xyz[d]-(source.domains[d][0]+source.domains[d][1])*.5f;distance+=delta*delta;}
    const float score=source.preference*(1.f+.65f*(hashInt(1601+static_cast<unsigned>(ordinal),source.id)%100)/100.f)/(.12f+distance);
+   // A contextual event may complement an incompatible stored seed without
+   // replacing its memory. Other strategies retain their isolated bell/question rule.
    // Once a seed exists, isolated bells/questions may complement it without
    // replacing or taking ownership of its immutable memory.
-   if(material.complete&&source.count>1)continue;
+   if(material.complete&&source.count>1&&!contextual)continue;
    admit(source,48+s.key,-1,!material.complete&&source.count>1,score);
    if(chord.root)admit(source,48+s.key+chord.root,-1,!material.complete&&source.count>1,score*.95f);
   }
@@ -156,8 +161,9 @@ void renderFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Event
  const bool replay=figureEvent.replyTo>=0||(memory.complete&&memory.vocabularyId==static_cast<unsigned>(figureEvent.figure.id));
  const bool savedForce=forceOn;if(replay)forceOn=true;
  const int before=out.size;noteOn(OutTupfer,pitch,hit.velocity,time+hit.duration,offset,out);forceOn=savedForce;
- if(figureEvent.record)for(int e=before;e<out.size;++e){const auto& n=out.events[e];if(!n.type&&n.out==OutTupfer&&n.velocity)
-  voice(OutTupfer).motif.observe(n.note,time-figureEvent.begin,hit.duration,figureEventSlot,n.velocity,figureEvent.begin);}
+ for(int e=before;e<out.size;++e){const auto& n=out.events[e];if(!n.type&&n.out==OutTupfer&&n.velocity){
+  if(s.policy.sequences.contextualEvents)figureEventSlot=std::max<int64_t>(0,(time-sceneTime)/s.policy.sequences.eventSpacing);
+  if(figureEvent.record)voice(OutTupfer).motif.observe(n.note,time-figureEvent.begin,hit.duration,figureEventSlot,n.velocity,figureEvent.begin);}}
 }
 // Generator adapter for shared ordered figures. Included inside Generator;
 // harmonic sources, figure data and the physical MIDI emitter remain separate.

@@ -1164,6 +1164,15 @@ int main(int argc,char** argv)
             for(auto* child:c.getChildren())find(*child);};find(*editor);CHECK(switches==2);
 
     }
+    // All saved identities and host parameter values survive presentation reordering in both themes.
+    for(int theme=0;theme<2;++theme)for(int id=0;id<7;++id){
+        StromscoreProcessor original;setParam(original,"komponist",static_cast<float>(id));juce::MemoryBlock saved;original.getStateInformation(saved);
+        StromscoreProcessor restored;restored.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));restored.uiTheme=theme;
+        std::unique_ptr<juce::AudioProcessorEditor> editor(restored.createEditor());juce::ComboBox* choice=nullptr;
+        std::function<void(juce::Component&)> find=[&](juce::Component& c){if(c.getComponentID()=="komponist")choice=dynamic_cast<juce::ComboBox*>(&c);for(auto* child:c.getChildren())find(*child);};find(*editor);
+        CHECK(choice&&choice->getSelectedId()==id+1&&choice->getText()==StromscoreProcessor::profileNames()[id]);CHECK(static_cast<int>(restored.currentSettings().profile)==id);
+        auto* parameter=restored.apvts.getParameter("komponist");CHECK(parameter->getValue()==parameter->convertTo0to1(static_cast<float>(id)));
+    }
     // Composer choice uses APVTS, persists, and leaves the square mood pad/genre controls untouched.
     {
         using stromscore::composition::ProfileId;
@@ -1183,6 +1192,10 @@ int main(int argc,char** argv)
         };find(*editor);
         CHECK(profile&&mood&&label&&score&&pop);
         CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
+        const int visibleIds[]={0,3,1,6,2,4,5};
+        for(int i=0;i<7;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
+        for(int i=0;i<7;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
+        setParam(q,"komponist",0);
         CHECK(label->getText()=="KOMPONIST"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
         CHECK(score->getBounds()==juce::Rectangle<int>(118,80,52,20)&&pop->getBounds()==juce::Rectangle<int>(172,80,60,20));
@@ -1199,7 +1212,7 @@ int main(int argc,char** argv)
         setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
         q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;
         int phrase=0;
-        for(int item:{2,3,4,5,1})
+        for(int item:{2,3,4,5,6,7,1})
         {
             profile->setSelectedId(item,juce::sendNotificationSync);
             const auto settings=q.currentSettings();CHECK(static_cast<int>(settings.profile)==item-1);

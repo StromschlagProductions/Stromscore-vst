@@ -29,3 +29,9 @@ Vergleichsstände **79149df**, **f57c62a**, **e6e9ca3**. Den Goldsmith-Abschluss
 9. Speicher-, Threading- und Lebensdauerprobleme anhand von reproduzierbaren Fällen, Sanitizern und vorhandenen Host-Fehlerprotokollen isolieren.
 
 Keine spekulativen Reparaturen und keine ungezielten Architekturänderungen. Zunächst reproduzieren, Ursache isolieren, erst danach gezielt korrigieren. Ein bestandener pluginval-Lauf ersetzt keine Reproduktion dieses längeren Studio-One-Ablaufs.
+
+## Anwendernachtrag nach Goldsmith-P1-Hörabnahme (29.11.2026)
+
+Nach vollständigem Studio-One-Neustart sind die zuvor mehrfach beobachteten Plugin-Fehlermeldungen bislang nicht erneut aufgetreten. Die frühere kanalabhängige Bass-Stille könnte nach Anwenderprüfung zumindest teilweise durch eine versehentlich auf +2 statt −2 gesetzte Oktavverschiebung erklärt werden. Beides ist **kein abschließender Ursachennachweis**; die Fälle werden nicht als gelöst geschlossen. Die unerwartet deaktivierten Tonumfangsschalter bleiben ebenfalls ungeklärt.
+
+Der bei Goldsmith P1 nachgewiesene und korrigierte negative Arpeggio-Arrayindex bleibt ein möglicher Zusammenhang für die spätere Stabilitätsuntersuchung. Ohne passende Reproduktion, Hostprotokoll oder vergleichbaren Stacktrace wird er nicht als Ursache der Studio-One-Fehlermeldungen deklariert. Die gezielte Goldsmith-Bass-/Tupferkorrektur beginnt keine allgemeine Stabilitäts- oder Performance-Refaktorierung. Automatische orchestrale CC-Phrasierung ist nicht Bestandteil dieses Pakets.

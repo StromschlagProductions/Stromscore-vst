@@ -41,6 +41,10 @@ jobs:
           Copy-Item docs/development/realtime-performance package/realtime-performance -Recurse
           Copy-Item docs/development/MUSICAL_TIME_BASE.md package/MUSICAL_TIME_BASE.md
           Copy-Item docs/research/jerry-goldsmith/P1.md package/GOLDSMITH_P1.md
+          Copy-Item docs/research/jerry-goldsmith/P1_CORRECTION.md package/GOLDSMITH_KORREKTUR.md
+          Copy-Item docs/research/jerry-goldsmith/P1_CORRECTION/HOERTEST.md package/GOLDSMITH_KORREKTUR_HOERTEST.md
+          Copy-Item docs/research/jerry-goldsmith/P1_CORRECTION/MIDI_LISTENING.zip package/GOLDSMITH_KORREKTUR_MIDI.zip
+          Copy-Item docs/research/jerry-goldsmith/P1_CORRECTION package/goldsmith-correction -Recurse
           Copy-Item docs/research/jerry-goldsmith/HOERTEST.md package/GOLDSMITH_HOERTEST.md
           Copy-Item docs/research/jerry-goldsmith/P1_MIDI_LISTENING.zip package/GOLDSMITH_P1_MIDI.zip
           Copy-Item docs/research/jerry-goldsmith/TECHNICAL_INVENTORY.json package/GOLDSMITH_INVENTORY.json
@@ -101,6 +105,8 @@ jobs:
       - name: Windows-Paket pruefen
         shell: pwsh
         run: |
+          Copy-Item build/Testing/Temporary/LastTest.log package/WINDOWS_TESTS.txt
+          Copy-Item pluginval-logs package/pluginval -Recurse
           Copy-Item build/drum-gui package/drum-gui-Windows -Recurse
           $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
           Compress-Archive -Path $bundle -DestinationPath "package/$env:ZIP_NAME"

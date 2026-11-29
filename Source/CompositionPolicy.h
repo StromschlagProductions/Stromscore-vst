@@ -86,6 +86,7 @@ struct SequencePolicy {
     const FigureHarmonyBinding* harmonies=nullptr;int harmonyCount=0;
     musicaltime::Tick eventSpacing=64*musicaltime::quarter;
     bool dialogFigures=true,echo=true;
+    bool contextualEvents=false; // Retry unsuitable event windows at real harmonic entries; preserve the existing window budget.
 };
 inline bool valid(const SequencePolicy& p)
 {
@@ -120,9 +121,9 @@ inline constexpr auto carpenterPolicy=[] {auto p=neutralFreePolicy;p.sequences.e
     p.sequences.harmonies=darkSynth::harmonies;p.sequences.harmonyCount=static_cast<int>(std::size(darkSynth::harmonies));
     p.pedal.enabled=true;p.texture.activityStart={{0.f,0.f,.2f,.15f,.25f,.25f}};return p;}();
 inline constexpr auto goldsmithPolicy=[] {auto p=neutralFreePolicy;
-    p.layers={true,goldsmith::figures,static_cast<int>(std::size(goldsmith::figures)),goldsmith::harmonies,static_cast<int>(std::size(goldsmith::harmonies)),15u,.35f,true};
+    p.layers={true,goldsmith::figures,static_cast<int>(std::size(goldsmith::figures)),goldsmith::harmonies,static_cast<int>(std::size(goldsmith::harmonies)),15u,.35f,true,true};
     p.authoredSources=goldsmith::motifs;p.authoredCount=static_cast<int>(std::size(goldsmith::motifs));
-    p.sequences.enabled=true;p.sequences.independentHarmony=true;p.sequences.dialogFigures=false;p.sequences.echo=false;
+    p.sequences.enabled=true;p.sequences.independentHarmony=true;p.sequences.dialogFigures=false;p.sequences.echo=false;p.sequences.contextualEvents=true;
     p.sequences.sources=goldsmith::sources;p.sequences.count=static_cast<int>(std::size(goldsmith::sources));
     p.sequences.events=goldsmith::events;p.sequences.eventCount=static_cast<int>(std::size(goldsmith::events));
     p.sequences.leads=goldsmith::leads;p.sequences.leadCount=static_cast<int>(std::size(goldsmith::leads));

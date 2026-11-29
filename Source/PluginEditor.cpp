@@ -946,12 +946,17 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     content.addAndMakeVisible (swing);
     swingAttachment = std::make_unique<APVTS::SliderAttachment> (processor.apvts, "swing", swing);
 
-    profileBox.addItemList(StromscoreProcessor::profileNames(),1);
+    // Menu order is presentation only. Item IDs retain the parameter's stable identities.
+    const auto profileNames=StromscoreProcessor::profileNames();
+    for(int id:{0,3,1,6,2,4,5})profileBox.addItem(profileNames[id],id+1);
     profileBox.setName("Komponist");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
     profileBox.setTooltip(u8("Neutral: freie Komposition. John Barry: eigenes Score-Vokabular. John Williams: charakteristische Harmonik und koordinierte Bass-/Kurzflächenfiguren. Herrmann: bisherige Harmoniepräferenzen. Profilwechsel beginnt eine neue musikalische Planung. Manuelle Spielweisen und eigene Akkorde bleiben erhalten. Pop-Rock bleibt unverändert."));
     content.addAndMakeVisible(profileBox);
-    profileAttachment=std::make_unique<APVTS::ComboBoxAttachment>(processor.apvts,"komponist",profileBox);
+    profileAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("komponist"),
+        [this](float value){profileBox.setSelectedId(juce::roundToInt(value)+1,juce::dontSendNotification);});
+    profileBox.onChange=[this]{if(profileBox.getSelectedId()>0)profileAttachment->setValueAsCompleteGesture(static_cast<float>(profileBox.getSelectedId()-1));};
+    profileAttachment->sendInitialUpdate();
     keyBox.addItemList (StromscoreProcessor::keyNames(), 1);
     meterBox.addItemList (StromscoreProcessor::meterNames(), 1);
     content.addAndMakeVisible (keyBox);

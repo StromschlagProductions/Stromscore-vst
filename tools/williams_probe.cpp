@@ -52,6 +52,7 @@ namespace stromscore {struct ExecutionTestAccess {
 namespace stromscore {struct ExecutionTestAccess {
  static void admission(Generator& g,const Settings& s,long long sample){
   const auto saved=g.cur;g.cur=&s;const auto pos=g.locate(g.nowTime);const auto* binding=g.layerBinding(s);
+#ifndef GOLDSMITH_CORRECTION_DIAGNOSTICS
   if(binding)for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];const int output=static_cast<int>(source.part);const char* reason="eligible";
    if(!g.on[kOutputLayer[output]])reason="inactive";
    else if(!g.layerOwns(output,s))reason="manual";
@@ -74,6 +75,22 @@ namespace stromscore {struct ExecutionTestAccess {
    const auto& use=g.layerUses[output];if(use.source==&source)reason="selected";
    std::cerr<<"D,"<<sample<<','<<output<<','<<source.reference<<','<<reason<<'\n';
   }
+#endif
+#ifdef GOLDSMITH_CORRECTION_DIAGNOSTICS
+  if(binding)std::cerr<<"B,"<<sample<<','<<g.still<<','<<g.on[kBass]<<','<<binding->harmonyId<<','<<binding->bassMode<<','<<binding->pedal<<'\n';
+  const auto window=s.policy.sequences.eventSpacing;
+  const auto ordinal=std::max<int64_t>(0,(g.nowTime-g.sceneTime)/window);
+  const auto fixed=g.sceneTime+window*ordinal+4*musicaltime::quarter;
+  for(int i=0;i<s.policy.sequences.eventCount;++i){const auto& source=s.policy.sequences.events[i];bool fixedFits=false,contextFits=false,range=false;
+   const auto cap=outputDescription(s,OutTupfer).track.instrument;
+   for(int shift:composition::figureOctaves){int lo=127,hi=0;for(int j=0;j<source.tones;++j){const int n=48+s.key+shift+source.pitches[j]+12*s.octave[kAkzent];lo=std::min(lo,n);hi=std::max(hi,n);}range|=lo>=std::max(0,cap.range.low)&&hi<=std::min(127,cap.range.high);
+    fixedFits|=g.sequenceFits({&source,fixed,48+s.key+shift},fixed,s,OutTupfer);
+    contextFits|=g.sequenceFits({&source,g.nowTime,48+s.key+shift},g.nowTime,s,OutTupfer);}
+   const auto& material=g.inspectMotif(OutTupfer);
+   std::cerr<<"T,"<<sample<<','<<source.id<<','<<g.on[kAkzent]<<','<<g.sequenceRoute(OutTupfer,s)<<','<<range<<','<<fixedFits<<','<<contextFits<<','<<material.complete<<','<<material.vocabularyId<<','<<source.count<<'\n';
+  }
+#endif
+#ifndef GOLDSMITH_CORRECTION_DIAGNOSTICS
   if(layerStrategyForAudit(s))for(int output:{OutCounter,OutMelody})for(int i=0;i<s.policy.authoredCount;++i){auto local=s;const auto& source=s.policy.authoredSources[i];local.policy.authoredSources=&source;local.policy.authoredCount=1;
    const auto& m=g.voice(output).motif.material(g.motifCatalog);const char* reason="harmonic_register_window_or_proximity";
    if(!g.on[kOutputLayer[output]])reason="inactive";
@@ -81,6 +98,7 @@ namespace stromscore {struct ExecutionTestAccess {
    else if(g.authoredMotif(pos,local,output).source)reason="eligible";
    std::cerr<<"D,"<<sample<<','<<output<<",HE-M"<<(source.id%100<10?"0":"")<<source.id%100<<','<<reason<<'\n';
   }
+  #endif
   g.cur=saved;
  }
  static void matched(const Generator& original,const Settings& s,long long sample,int output,int pitch){
@@ -126,6 +144,11 @@ int main(int argc,char** argv){
  if(argc>28){s.rangeOn[2]=std::atoi(argv[27])>=0;s.rangeLo[2]=std::atoi(argv[27]);s.rangeHi[2]=std::atoi(argv[28]);}
  if(argc>29)s.follow[kArp]=std::atoi(argv[29])!=0;
  if(argc>30)s.dynamics=std::atoi(argv[30])!=0;
+ if(argc>31)s.octave[kBass]=std::atoi(argv[31]);
+ if(argc>33){s.rangeOn[1]=std::atoi(argv[32])>=0;s.rangeLo[1]=std::atoi(argv[32]);s.rangeHi[1]=std::atoi(argv[33]);}
+ if(argc>34)s.octave[kAkzent]=std::atoi(argv[34]);
+ if(argc>36){s.rangeOn[3]=std::atoi(argv[35])>=0;s.rangeLo[3]=std::atoi(argv[35]);s.rangeHi[3]=std::atoi(argv[36]);}
+
  Generator g;Transport t;t.playing=true;t.bpm=argc>18?std::atof(argv[18]):100;
  const double samplesPerQuarter=48000.*60/t.bpm;EventList es;long long total=static_cast<long long>(bars*4.*s.meterNum/s.meterDen*samplesPerQuarter);int last=-2;
  for(long long at=0;at<total;){
@@ -139,7 +162,11 @@ int main(int argc,char** argv){
   }
   es.clear();g.process(t,s,n,es);if(es.overflow)return 3;
 #ifdef ACTIVITY_DIAGNOSTICS
+#ifdef GOLDSMITH_CORRECTION_DIAGNOSTICS
+  if(at%static_cast<long long>(16*samplesPerQuarter)==0)ExecutionTestAccess::admission(g,s,at);
+#else
   if(at%static_cast<long long>(16*4*samplesPerQuarter)==0)ExecutionTestAccess::admission(g,s,at);
+#endif
 #endif
 
 #ifdef DARK_SYNTH_DIAGNOSTICS

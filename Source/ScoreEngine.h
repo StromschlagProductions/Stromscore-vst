@@ -668,10 +668,10 @@ public:
 private:
     static bool sameSettings(const Settings& a,const Settings& b)
     {
-        if(a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
+        if(a.policy.layers.quietBoundBass!=b.policy.layers.quietBoundBass||a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
             ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount)return false;
-        if(a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
+        if(a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
             ||a.policy.sequences.count!=b.policy.sequences.count
             ||a.policy.sequences.independentHarmony!=b.policy.sequences.independentHarmony
             ||a.policy.sequences.events!=b.policy.sequences.events||a.policy.sequences.eventCount!=b.policy.sequences.eventCount

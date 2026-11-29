@@ -241,13 +241,13 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
  }
  if(layerOwns(OutPadLong,s)&&on[kFlaeche]&&b->highPedal>=0)
   layerEmit(OutPadLong,b->highPedal+s.key,56,time+32*musicaltime::quarter,offset,s,out,true);
- if(!still&&layerOwns(OutBassLong,s)&&on[kBass]&&b->bassMode==0&&!layerUses[OutBassLong].source
+ if((!still||s.policy.layers.quietBoundBass)&&layerOwns(OutBassLong,s)&&on[kBass]&&b->bassMode==0&&!layerUses[OutBassLong].source
    &&(s.channel[OutBassLong]!=s.channel[OutBassShort]||!layerUses[OutBassShort].source)){
   const auto placement=layerBoundBassShift(*b,s);
   if(!placement){for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;return;}
   const int pitch=(b->pedal>=0?b->bassRegister+b->pedal:b->bassNotes[p.chordIdx])+s.key+*placement;
   // Every independent pedal must be explicitly licensed by this source context.
-  const auto end=b->pedal>=0?time+32*musicaltime::quarter:p.chordEndTime;
+  const auto end=(b->pedal>=0||(still&&s.policy.layers.quietBoundBass))?time+32*musicaltime::quarter:p.chordEndTime;
   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong&&active[i].note!=pitch+12*octaveOf(OutBassLong))removeActive(i,offset,out);else ++i;
   layerEmit(OutBassLong,pitch,static_cast<int>(48+35*layerY(s,kBass)),sceneEndTime?std::min(end,*sceneEndTime):end,offset,s,out,true);
  }

@@ -1,3 +1,9 @@
+# Aktueller Hörschritt: Goldsmith-P1-Korrektur
+
+Die Referenz `6e49982` ist musikalisch positiv abgenommen. Dieser DEV-Stand korrigiert ausschließlich die Erreichbarkeit quellengebundener ruhiger Bässe und der vorhandenen Tupferzellen sowie die sichtbare Komponistenreihenfolge. Konkrete Einstellungen: `GOLDSMITH_KORREKTUR_HOERTEST.md`; Messwerte und Grenzen: `GOLDSMITH_KORREKTUR.md`; A/B-MIDI: `GOLDSMITH_KORREKTUR_MIDI.zip`. Die offenen Host-/Kanalfehler sind weiterhin keine abgeschlossenen Fälle.
+
+---
+
 # Aktueller Hörschritt: Jerry Goldsmith P1
 
 Das neue Profil ist im bestehenden Komponistenselektor verfügbar. Die detaillierten XYZ-Empfehlungen stehen im Paket in `GOLDSMITH_HOERTEST.md`, Umfang und Grenzen in `GOLDSMITH_P1.md`. Die zusätzlichen Anwenderfälle zu Basskanälen, Range-Schaltern und einer Studio-One-Fehlermeldung sind noch offen; siehe `OFFENE_TECHNISCHE_FAELLE.md`. Keine uneingeschränkte Stabilitätsfreigabe.

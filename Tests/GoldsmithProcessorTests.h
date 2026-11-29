@@ -7,6 +7,8 @@ static int testGoldsmithProcessor(const char* report)
  const float positions[][3]={{0,0,0},{.1f,.1f,.1f},{.15f,.25f,.8f},{.15f,.85f,.2f},{.15f,.85f,.85f},{.85f,.2f,.2f},{.85f,.25f,.8f},{.85f,.85f,.85f},{.5f,.5f,.5f}};
  for(const auto& xyz:positions)for(int reg:{0,1})for(int voices:{0,1})cases.push_back({xyz[0],xyz[1],xyz[2],reg,64,voices,voices?9:3,reg*.5f});
  cases.push_back({.85f,.4f,.15f,0,64,2,3,.5f});cases.push_back({.4f,.6f,.3f,1,64,2,9,.5f});
+ for(float y:{0.f,.05f,.1f,.15f,.2f,.25f,.3f})for(int reg:{0,1})for(int voices:{0,1})for(float x:{0.f,.2f})cases.push_back({x,y,x==0?0.f:.5f,reg,64,voices,3,.5f});
+ cases.push_back({.4f,.7f,.6f,0,64,0,3,.5f});cases.push_back({.4f,.7f,.6f,1,64,0,3,.5f});
  std::ofstream log;if(report)log.open(report);int id=0,totalArp=0;
  for(const auto& c:cases){StromscoreProcessor q;FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;q.setPlayHead(&host);q.prepareToPlay(48000,512);
   setParam(q,"komponist",6);setParam(q,"aufbau",0);setParam(q,"szenenLaenge",0);setParam(q,"fahrt",0);setParam(q,"key",2);
@@ -15,7 +17,8 @@ static int testGoldsmithProcessor(const char* report)
   setParam(q,"solo6",c.voices==2?1.f:0.f);setParam(q,"melodie",c.voices?1.f:0.f);setParam(q,"mute5",c.voices?0.f:1.f);
   const int channel=id%2?12:5;setParam(q,"kanal5",static_cast<float>(channel-1));
   if(c.reg){setParam(q,"umfang3",1);setParam(q,"tief3",60);setParam(q,"hoch3",86);setParam(q,"oct3",c.reg==2?1.f:2.f);
-   setParam(q,"oct2",0);setParam(q,"umfang2",1);setParam(q,"tief2",24);setParam(q,"hoch2",67);}
+   setParam(q,"oct2",0);setParam(q,"umfang2",1);setParam(q,"tief2",24);setParam(q,"hoch2",67);
+   setParam(q,"umfang4",1);setParam(q,"tief4",60);setParam(q,"hoch4",84);}
   if(c.reg==2){setParam(q,"oct1",1);setParam(q,"umfang1",1);setParam(q,"tief1",48);setParam(q,"hoch1",84);}
   using Row=std::tuple<long long,int,int,int,int>;std::vector<Row> live,exported;
   auto add=[](std::vector<Row>& rows,const juce::MidiMessage& m,long long tick){if(m.isNoteOnOrOff())rows.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);else if(m.isController()&&!m.isAllNotesOff())rows.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};
@@ -23,9 +26,11 @@ static int testGoldsmithProcessor(const char* report)
   for(int tr=0;tr<smf.getNumTracks();++tr)for(int i=0;i<smf.getTrack(tr)->getNumEvents();++i){const auto& m=smf.getTrack(tr)->getEventPointer(i)->message;add(exported,m,std::llround(m.getTimeStamp()));}
   juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(65536);Counts ledger;std::map<int,int> counts;const int end=c.bars*115200;
   for(int at=0;at<end;at+=512){host.ppq=at/28800.;midi.clear();{NoAllocations cpp;NoCHeap heap;q.processBlock(audio,midi);}collect(midi,ledger);
-   for(auto e:midi){const auto m=e.getMessage();if(m.isController())CHECK(m.getControllerNumber()<16||m.getControllerNumber()>19);add(live,m,std::llround((at+e.samplePosition)/30.));if(m.isNoteOn()){++counts[m.getChannel()];if(c.reg&&m.getChannel()==channel)CHECK(m.getNoteNumber()>=60&&m.getNoteNumber()<=86);}}}
+   for(auto e:midi){const auto m=e.getMessage();if(m.isController())CHECK(m.getControllerNumber()<16||m.getControllerNumber()>19);add(live,m,std::llround((at+e.samplePosition)/30.));if(m.isNoteOn()){++counts[m.getChannel()];if(c.reg&&m.getChannel()==channel)CHECK(m.getNoteNumber()>=60&&m.getNoteNumber()<=86);if(c.reg&&m.getChannel()==6)CHECK(m.getNoteNumber()>=60&&m.getNoteNumber()<=84);}}}
   host.playing=false;midi.clear();q.processBlock(audio,midi);collect(midi,ledger);for(auto e:midi)add(live,e.getMessage(),c.bars*3840);
   std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());CHECK(live==exported);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+  if(c.x==0.f&&c.y==0.f&&c.z==0.f&&c.voices!=2)CHECK(counts[3]>0);
+  if(c.x==.4f&&c.y==.7f&&c.z==.6f)CHECK(counts[6]>=4);
   totalArp+=counts[channel];if(log){log<<id<<','<<c.x<<','<<c.y<<','<<c.z<<','<<c.reg<<','<<c.bars<<','<<channel;for(int ch=1;ch<=16;++ch)log<<','<<counts[ch];log<<'\n';}file.deleteFile();++id;
  }
  // Real running-host transitions, including the user's register, descending

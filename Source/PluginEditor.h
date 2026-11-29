@@ -455,7 +455,8 @@ private:
     juce::Slider variation, swing;
     std::unique_ptr<APVTS::SliderAttachment> variationAttachment, swingAttachment;
     juce::ComboBox profileBox, keyBox, meterBox, changeBox;
-    std::unique_ptr<APVTS::ComboBoxAttachment> profileAttachment, keyAttachment, meterAttachment, changeAttachment;
+    std::unique_ptr<juce::ParameterAttachment> profileAttachment;
+    std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;
     juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, passingButton, genreScore, genrePop;
     std::unique_ptr<juce::ParameterAttachment> genreAttachment;
     MidiDragBox midiDrag;

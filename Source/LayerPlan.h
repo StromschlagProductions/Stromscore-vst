@@ -55,5 +55,6 @@ struct LayerPolicy {
  unsigned outputs=0; // zero preserves the existing complete layer contract
  float minimumAffinity=0.f; // source selection may prefer no optional figure
  bool protectVoicingHolds=false;
+ bool quietBoundBass=false; // Authored held bass remains available in harmonic stasis, never a rhythmic floor.
 };
 }
