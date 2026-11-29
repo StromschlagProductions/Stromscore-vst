@@ -243,6 +243,8 @@ Danach in der DAW die Plugins neu einlesen.
 
 ## Versionen
 
+- **3.0** – Abgeschlossene, musikalisch abgenommene Produktionsversion mit gemeinsamem Kompositionskern, sieben Stilprofilen, optionaler Melodie und Drum-Sequencer. Die Auswahl heißt **Stil**. [Release-Hinweise](docs/releases/3.0.md) · [Prüfung und Grenzen](docs/PRUEFUNG-3.0.md).
+
 - **2.1** – Wegpunkte, Kurvenbahnen, freie Takte, Endschalter und Wurf für nächsten Start. [Release-Hinweise](docs/releases/2.1.md).
 
 - **1.9** – Vollständige Akkordfarben auch leise und ohne CC, CC-Bereiche je Kanal, echte Legato-Überlappung, neun neue Pop-Rock-Wendungen und Wendungsinfo, MIDI-/Export-/Bedienungsfehler behoben. [Release-Hinweise](docs/releases/1.9.md) · [Prüfung und Grenzen](docs/PRUEFUNG-1.9.md).
@@ -299,11 +301,11 @@ MIDI-Routing hängt vom Host ab; andere Hosts sind nicht getestet. Bei Problemen
 
 MIDI-Export beginnt weiterhin eine neue Szene mit dem aktuellen Wurf und den aktuellen Routen-/Längeneinstellungen. Der Endschalter aus der Live-Wiedergabe wird für diesen Export zurückgesetzt; die zeitliche DAW-Automation wird nicht nachträglich rekonstruiert. Für einen automatisierten Live-Abschluss den MIDI-Ausgang in der DAW aufnehmen.
 
-Keine Homepage-Karte und keine Aufnahme ins Gesamtbundle. Das Repository und sein Release bleiben privat gemäß der Einstellung des Auftraggebers.
+Keine Homepage-Karte und keine Aufnahme ins Gesamtbundle. Download ausschließlich über die GitHub-Release-Seite.
 
-## Entwicklung 2.2: optionale Melodie
+## Optionale Melodie (3.0)
 
-Die neue Gruppe **MELODIE** ist standardmäßig aus. **Aktiv** schaltet im Score-Modus eine
+Die Gruppe **MELODIE** ist standardmäßig aus. **Aktiv** schaltet im Score-Modus eine
 monophone Vordergrundstimme auf dem neunten Standardziel (Kanal 9) zu. Tonumfang, Oktave,
 Intensität, Mute/Solo und Kanal sind unabhängig einstellbar. Sie verwendet die gemeinsamen
 Motivfunktionen mit eigenem aufgezeichnetem Material, Zwischenphrasen, Wiederkehr und rhythmischer Variante.
@@ -316,7 +318,7 @@ Die Melodie besitzt eigene Schalter **Legato** und **Motiv**, unabhängig von de
 Legato verbindet die Noten bis zum nächsten Einsatz, ohne die monophone Fähigkeit zu
 überschreiten; ausgeschaltet bleiben die Noten nach Möglichkeit eine Sechzehntel getrennt.
 Pausen und Harmoniegrenzen bleiben erhalten. Motiv aus erzeugt harmonische Linien ohne
-gezielte Motivwiederkehr. Aktiv aus erzeugt keine Melodienoten. Beide neuen Schalter sind
+gezielte Motivwiederkehr. Aktiv aus erzeugt keine Melodienoten. Beide Schalter sind
 standardmäßig an und werden mit dem Projekt gespeichert.
 
 
@@ -329,18 +331,22 @@ bleibt sie aus. Die Melodie führt währenddessen nicht. Zum gezielten Ausprobie
 eigene Folge aus zweimal vier Takten Cmaj7, Intensität etwa 70 %, beide Motivschalter an,
 Melodie aktiv, Aufbau aus. Bei 120 BPM beginnt die erste mögliche Antwort nach 18 Sekunden.
 
-Im aktuellen Entwicklungsstand steht **KOMPONIST** über TONART: Neutral (Vorgabe),
-John Barry und Bernard Herrmann. Die Wahl wird mit dem Projekt gespeichert und steuert
-zunächst ausschließlich die vorhandenen harmonischen Auswahlpräferenzen im Score-Modus.
-Sie wirkt ab der nächsten automatischen Wendungsauswahl; für einen direkten A/B-Vergleich
-mit derselben Variation vom Szenenanfang starten. Pop/Rock bleibt unverändert. Eigene
-Akkorde werden nicht ersetzt, ihr automatischer Begleitstil kann sich jedoch ändern.
+## Stil (3.0)
 
-Die verbindliche [musikalische Projektausrichtung](docs/MUSICAL_DIRECTION.md) priorisiert spannungsorientiertes Hörspiel-Underscoring bei erhaltener Gesamtbandbreite.
+Über **STIL** oberhalb von TONART wählst du **Neutral**, **John Williams**, **John Barry**, **Jerry Goldsmith**, **Bernard Herrmann**, **Ennio Morricone** oder **Dark Synth**. Die Profile verwenden einen gemeinsamen Kompositionskern mit eigenem Vokabular und aufeinander abgestimmten Rollen. Ein Profilwechsel beginnt eine neue musikalische Planung. Die Wahl wird mit dem Projekt gespeichert; vorhandene Automationen bleiben zugeordnet.
 
-Die verbindliche Stilarchitektur verwendet **einen gemeinsamen Kompositionskern
-mit individuellen Profilen**. SCORE, SYNTH und POP/ROCK können der Orientierung
-in der Oberfläche dienen; Instrumente bleiben frei wählbar. Das vollständige
-Pop/Rock-Mischvokabular bleibt erhalten. Carpenter P1 ist zunächst im bestehenden
-SCORE-Komponistenmenü auswählbar. Kein vollständiger Genre-Umbau und keine separate
-SYNTH-Engine. Details: [Projektausrichtung](docs/MUSICAL_DIRECTION.md).
+Die Stilprofile wirken im Genre **Score**. **Pop-Rock** behält sein eigenes Mischvokabular. Eigene Akkorde und manuell gewählte Spielweisen bleiben erhalten; die automatische Begleitung richtet sich nach dem gewählten Stil. Instrumente und MIDI-Ziele sind frei wählbar.
+
+## Optionaler Drum-Sequencer (3.0)
+
+**DRUM SEQ** oben öffnet den Drum-Editor; **DRUMS EIN/AUS** darin aktiviert die Ausgabe. Das Modul startet ausgeschaltet mit leerem Pattern und MIDI-Kanal 10. Ansicht und Aktivierung sind getrennt: Der orange Titelknopf zeigt eingeschaltete Drum-Ausgabe an.
+
+Zwölf Spuren haben eigene Namen, MIDI-Noten, Velocity und Mute. Linksklick schaltet einen Step, Rechtsklick setzt beziehungsweise entfernt dessen Akzent. 16 Steps umfassen vier Viertel, 32 Steps acht Viertel; beim Verkürzen bleibt die zweite Hälfte gespeichert. Die fünf Basispatterns sind editierbare Ausgangspunkte. Der Sequencer folgt der Host-Position. Für Drums eine eigene Instrumentenspur mit passendem MIDI-Eingang und Drum-Patch einrichten.
+
+In der Hauptansicht regeln **DRUMS M/S** die Abhörmischung. Musik-Solo unterdrückt Drums, Drum-Solo unterdrückt die Musik; gemeinsame Solos lassen die ausgewählten Gruppen zusammen erklingen. Die MIDI-Lampe zeigt tatsächliche Drum-Note-ons. Ein ausgeschaltetes Modul wird durch Solo nicht aktiviert. Pattern und Zuordnungen werden im Projekt gespeichert; der MIDI-Export berücksichtigt die Abhörmischung.
+
+Ausführliche Bedienung und Grenzen: [Drum-Sequencer](docs/development/DRUM_SEQUENCER_V1.md) und [Drum-Abhörsteuerung](docs/development/DRUM_MONITORING_V1.md). Die dortigen Entwicklungsstände bleiben als Historie erhalten; die musikalische Gesamtabnahme gilt für 3.0.
+
+## Abgeschlossener Entwicklungsstand
+
+STROMSCORE 3.0 enthält den abgenommenen Funktionsumfang. Es werden keine weiteren Funktionen oder Stilphasen ergänzt. Forschungsunterlagen und frühere Entwicklungspläne dokumentieren die Entstehung. Die [Projektausrichtung](docs/MUSICAL_DIRECTION.md) bleibt die Grundlage; aktuelle Installation, Prüfungen und bekannte technische Grenzen stehen in den [Release-Hinweisen 3.0](docs/releases/3.0.md) und im [Prüfbericht](docs/PRUEFUNG-3.0.md).

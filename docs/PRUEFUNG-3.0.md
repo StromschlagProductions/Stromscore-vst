@@ -28,3 +28,17 @@ Historische Forschungspläne und P1/P2/P3-Erweiterungslisten bleiben als Entwick
 ## Vorprüfung
 
 Windows-Vorprüfung 46287998116: 67/68 Tests bestanden, darunter die neue Produktionsmatrix mit 64 Kanal-/Zustandsfällen. Ein vorhandener GUI-Test erwartete noch die alte Beschriftung KOMPONIST; seine Erwartung ist auf STIL korrigiert. Die eigentliche Geometrie-, Profil-ID- und Skalierungsprüfung bleibt bestehen. Die finale Abnahme führt die gesamte Suite erneut aus.
+
+## Finaler Windows-Nachweis
+
+Geprüfter Quellstand: `24a9eb48c4420be9fb0c35babf3dab9865860a37`.
+
+[Windows-Release-Lauf 46289802989](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46289802989): Regressionstests, Herstelleridentität, Screenshot-Version, VST3-/Windows-Versionsmetadaten, pluginval Strictness 8, sieben Paketprüfer-Tests und konkrete Installations-ZIP-Prüfung erfolgreich. Das heruntergeladene pluginval-Protokoll enthält `Strictness level: 8` und `SUCCESS`.
+
+Das Windows-Testbuild-Artefakt wurde zusätzlich lokal nachkontrolliert: SHA-256 stimmt; ZIP-Struktur, CRC, Windows-AMD64-Identität und Version 3.0 sind gültig. Beide Oberflächenvarianten wurden visuell auf STIL und v3.0 geprüft.
+
+SHA-256 von `Stromscore-v3.0-Windows-VST3.zip`:
+
+```text
+51daeb12e363aabfc765cac86c917bcb50bd691e327ce0eedabd1b842391dc17
+```
