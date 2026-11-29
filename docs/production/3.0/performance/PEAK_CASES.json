@@ -1,0 +1,56 @@
+[
+  {
+    "args": [
+      3,
+      0,
+      256,
+      3,
+      32,
+      1,
+      0,
+      0,
+      44100,
+      1,
+      1
+    ],
+    "reference_digest": "5271531317191730372",
+    "original_max_cpu_us": 74477.3,
+    "original_sample": 2302720
+  },
+  {
+    "args": [
+      0,
+      0,
+      64,
+      3,
+      32,
+      1,
+      0,
+      0,
+      44100,
+      0,
+      0
+    ],
+    "reference_digest": "16155546684847301415",
+    "original_max_cpu_us": 72678.5,
+    "original_sample": 2228416
+  },
+  {
+    "args": [
+      0,
+      1,
+      128,
+      1,
+      32,
+      1,
+      0,
+      0,
+      48000,
+      0,
+      0
+    ],
+    "reference_digest": "1207888301426994527",
+    "original_max_cpu_us": 71788.5,
+    "original_sample": 1450624
+  }
+]

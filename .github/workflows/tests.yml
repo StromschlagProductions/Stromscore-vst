@@ -86,7 +86,7 @@ jobs:
         with:
           name: Sanitizer-results-${{ matrix.shard }}-${{ github.sha }}
           path: |
-            sanitizer-results.xml
+            build/sanitizer-results.xml
             shard-tests.json
             build/Testing/Temporary/LastTest.log
           if-no-files-found: warn
@@ -129,7 +129,7 @@ jobs:
         with:
           name: Processor-results-${{ matrix.mode }}-${{ github.sha }}
           path: |
-            processor-results.xml
+            build/processor-results.xml
             build/Testing/Temporary/LastTest.log
             build/drum-gui
           if-no-files-found: warn

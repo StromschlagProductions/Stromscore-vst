@@ -1,0 +1,40 @@
+{
+  "runs": 1328,
+  "instance_records": 1424,
+  "single_instance_records": 1280,
+  "single_instance_measured_blocks": 27409024,
+  "single_cpu_over_budget": 3136,
+  "single_wall_over_budget": 3327,
+  "simulated_instance_hours": 38.31466666666666,
+  "maximum_single_cpu_us": 74477.3,
+  "maximum_single_wall_us": 74569.5,
+  "128_sample_cpu_exceedances": 372,
+  "1024_sample_cpu_exceedances": 0,
+  "rechecks": [
+    {
+      "case": 0,
+      "original_cpu_us": 74477.3,
+      "min_cpu_us": 2961.82,
+      "median_cpu_us": 3092.49,
+      "max_cpu_us": 3872.25,
+      "midi_digests_identical": true
+    },
+    {
+      "case": 1,
+      "original_cpu_us": 72678.5,
+      "min_cpu_us": 1313.52,
+      "median_cpu_us": 2450.04,
+      "max_cpu_us": 3381.84,
+      "midi_digests_identical": true
+    },
+    {
+      "case": 2,
+      "original_cpu_us": 71788.5,
+      "min_cpu_us": 456.715,
+      "median_cpu_us": 910.399,
+      "max_cpu_us": 3136.8,
+      "midi_digests_identical": true
+    }
+  ],
+  "sampling_median_cpu_gap_us": 3998.8295
+}

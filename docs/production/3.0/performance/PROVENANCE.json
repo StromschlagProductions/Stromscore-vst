@@ -1,0 +1,28 @@
+{
+  "runtime_reference": "5ed30a1",
+  "rescue": "ee9e09a",
+  "consolidated_runtime_commit": "a8548333ee3f9f5bd6aa00d77a6ee4930d424b1a",
+  "audio_processor_equal_rescue_except_parameter_display_name": true,
+  "musical_source_and_catalog_delta_from_5ed30a1": false,
+  "probe_sha256": "5e37b0afaa0da5c7eaa7efb81e6eefa398f2ffa4578d002dbf2ea3ea8a3ec7e4",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "kernel": "6.18.57",
+  "cpu_quota": "200000 100000",
+  "sample_rates": [
+    44100,
+    48000
+  ],
+  "blocks": [
+    64,
+    128,
+    256,
+    512,
+    1024
+  ],
+  "tempo_bpm": 100,
+  "meter": "4/4",
+  "key": "D",
+  "local_builds_or_tests_concurrent": false,
+  "external_instruments_included": false,
+  "internal_preview_synth_enabled": false
+}
