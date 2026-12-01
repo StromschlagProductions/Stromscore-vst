@@ -1,0 +1,50 @@
+2026-12-01T10:47:31.4576221Z 3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955
+2026-12-01T10:47:31.7521969Z 3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955
+2026-12-01T10:47:31.7748718Z   name: Sanitizer-runtime-3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955
+2026-12-01T10:47:32.3058458Z - Sanitizer-runtime-3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955 (ID: 15479007441, Size: 85425981, Expected Digest: sha256:0ae392f6137deac110393aa944c07b93ecda2a758a1fedc693fbdffe396dd308)
+2026-12-01T10:47:36.5793034Z [36;1mprint('Exact disjoint test shard:',expected)[0m
+2026-12-01T10:47:39.1844581Z Exact disjoint test shard: ['MotifTime', 'GoldsmithData', 'Stich', 'MusicalState', 'Execution', 'WilliamsMotifs', 'MotifWindowRegression', 'PopRoleCatalog', 'MusicalExecutionRegression', 'HarmonyDataValidation', 'ModalPassing', 'Barry', 'BarryVocabularyData', 'Policy', 'HookDevelopmentComparison', 'ChordDispositionComparison', 'MotifDevelopment', 'DensityComparison', 'MusicalStateRegression']
+2026-12-01T10:47:39.1999931Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+2026-12-01T10:47:39.2412399Z       Start  4: MotifTime
+2026-12-01T10:47:39.2420972Z       Start  8: GoldsmithData
+2026-12-01T10:47:39.7345371Z  1/19 Test  #8: GoldsmithData ....................   Passed    0.49 sec
+2026-12-01T10:47:39.7346493Z       Start 12: Stich
+2026-12-01T10:47:39.7523551Z  2/19 Test  #4: MotifTime ........................   Passed    0.51 sec
+2026-12-01T10:47:39.7524352Z       Start 16: MusicalState
+2026-12-01T10:47:56.2826571Z  3/19 Test #12: Stich ............................   Passed   16.55 sec
+2026-12-01T10:47:56.2828288Z       Start 20: Execution
+2026-12-01T10:47:56.9473697Z  4/19 Test #16: MusicalState .....................   Passed   17.19 sec
+2026-12-01T10:47:56.9474369Z       Start 24: WilliamsMotifs
+2026-12-01T10:48:04.8064293Z  5/19 Test #24: WilliamsMotifs ...................   Passed    7.86 sec
+2026-12-01T10:48:04.8065417Z       Start 28: MotifWindowRegression
+2026-12-01T10:48:24.5056665Z  6/19 Test #20: Execution ........................   Passed   28.22 sec
+2026-12-01T10:48:24.5058353Z       Start 32: PopRoleCatalog
+2026-12-01T10:48:38.8266193Z  7/19 Test #28: MotifWindowRegression ............   Passed   34.02 sec
+2026-12-01T10:48:38.8266997Z       Start 36: MusicalExecutionRegression
+2026-12-01T10:49:22.3170995Z  8/19 Test #32: PopRoleCatalog ...................   Passed   57.81 sec
+2026-12-01T10:49:22.3171510Z       Start 40: HarmonyDataValidation
+2026-12-01T10:49:29.4733724Z  9/19 Test #40: HarmonyDataValidation ............   Passed    7.16 sec
+2026-12-01T10:49:29.4734353Z       Start 44: ModalPassing
+2026-12-01T10:49:29.5979847Z 10/19 Test #44: ModalPassing .....................   Passed    0.12 sec
+2026-12-01T10:49:29.5981963Z       Start 48: Barry
+2026-12-01T10:49:49.5053456Z 11/19 Test #48: Barry ............................   Passed   19.91 sec
+2026-12-01T10:49:49.5054067Z       Start 52: BarryVocabularyData
+2026-12-01T10:49:49.5560999Z 12/19 Test #52: BarryVocabularyData ..............   Passed    0.05 sec
+2026-12-01T10:49:49.5561481Z       Start 56: Policy
+2026-12-01T10:49:49.7659347Z 13/19 Test #56: Policy ...........................   Passed    0.21 sec
+2026-12-01T10:49:49.7660069Z       Start 60: HookDevelopmentComparison
+2026-12-01T10:50:57.4668963Z 14/19 Test #60: HookDevelopmentComparison ........   Passed   67.70 sec
+2026-12-01T10:50:57.4669720Z       Start 64: ChordDispositionComparison
+2026-12-01T11:01:06.4747600Z 15/19 Test #64: ChordDispositionComparison .......   Passed  609.01 sec
+2026-12-01T11:01:06.4748314Z       Start 68: MotifDevelopment
+2026-12-01T11:01:06.5703547Z 16/19 Test #68: MotifDevelopment .................   Passed    0.10 sec
+2026-12-01T11:01:06.5705920Z       Start 72: DensityComparison
+2026-12-01T11:01:38.4433232Z 17/19 Test #72: DensityComparison ................   Passed   31.87 sec
+2026-12-01T11:01:38.4435312Z       Start 76: MusicalStateRegression
+2026-12-01T11:04:57.2977598Z 18/19 Test #76: MusicalStateRegression ...........   Passed  198.85 sec
+2026-12-01T11:13:07.8875149Z 19/19 Test #36: MusicalExecutionRegression .......   Passed  1469.06 sec
+2026-12-01T11:13:07.8879896Z 100% tests passed out of 19
+2026-12-01T11:13:07.8880235Z Total Test time (real) = 1528.69 sec
+2026-12-01T11:13:07.8956403Z   name: Sanitizer-results-4-3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955
+2026-12-01T11:13:09.2104217Z Artifact Sanitizer-results-4-3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955.zip successfully finalized. Artifact ID 15481271982
+2026-12-01T11:13:09.2105636Z Artifact Sanitizer-results-4-3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955 has been successfully uploaded! Final size is 8461 bytes. Artifact ID is 15481271982

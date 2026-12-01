@@ -1,6 +1,6 @@
 # STROMSCORE 4.0 DEV – Auftrag 04: musikalische Identität und Realisierung
 
-Referenz: `4c63314`, Produktquellstand aus Auftrag 03 `2492ea7`. Neue Implementierung: `3c93d0a`, Branch `develop/stromscore-4.0`. [Vollständiger Auftrag](auftrag04/REQUEST.md). **Keine beabsichtigte musikalische Änderung; technische Gesamtqualifikation noch in Arbeit.**
+Referenz: `4c63314`, Produktquellstand aus Auftrag 03 `2492ea7`. Neue Implementierung: `3c93d0a`, Branch `develop/stromscore-4.0`. [Vollständiger Auftrag](auftrag04/REQUEST.md). **Technisch abgeschlossen. Die vollständigen geordneten MIDI-Ereignisströme bleiben unverändert.**
 
 ## Ergebnis und Beobachtungsgrenze
 
@@ -111,13 +111,17 @@ Herrmann, langsame Fahrt, Frame 0: **70057 / HE-H57**, Quellenbindung 57, untere
 | Prüfung | Stand |
 |---|---|
 | `MusicalState` | Bestanden: Inhalt statt Velocity/Transposition/Quellalias, unabhängige Stimmen bei gleichem Material, unerklungener/abgelöster Plan, geteilte/gehaltene Claims ohne Neuanschlag, acht Stile mit statischem/langsamem/schnellem XYZ, Snapshot ohne musikalische Nebenwirkung, Stop/Neustart/Seek/Loop-Epochen; C++-Allokationswächter |
-| Strikter Vergleich `MusicalStateRegression` zu `4c63314` | Lokal 736/736 vollständige geordnete MIDI-Ströme identisch; einschließlich Controller, gerader/ungerader Achteltaktarten, Swing, Varianten/Abwechslung, eigener Harmonie, Loop und Blockgrößen 127/512/1024. Keine Ausnahme für Dark Synth. Vollständiger CI-Nachlauf läuft. |
+| Strikter Vergleich `MusicalStateRegression` zu `4c63314` | Lokal 736/736 vollständige geordnete MIDI-Ströme identisch; einschließlich Controller, gerader/ungerader Achteltaktarten, Swing, Varianten/Abwechslung, eigener Harmonie, Loop und Blockgrößen 127/512/1024. Keine Ausnahme für Dark Synth. Auch in der vollständigen instrumentierten CI 736/736 identisch. |
 | Produktionsverläufe | 24/24 × 128 Takte vor/nach unverändert, alle acht Stile und statische/langsame/schnelle XYZ-Verläufe; gesamte geordnete Note-/Controllerdaten und Stop-Freigaben |
 | Lokale Prozessor-/Bass-/Zustandsprüfungen | 26/26 bestanden; darunter tatsächlicher Prozessor, Live-/Exportgleichheit und C-/C++-Heap-Prüfungen im bisherigen Produktionspfad |
 | Linux-VST3 | Gebaut |
-| Vollständiger CI-Lauf | [46628630951](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46628630951) auf genau `3c93d0a`: Prozessor Release 24/24 bestanden; instrumentierter Prozessor und sämtliche Kerngruppen noch in Arbeit |
+| Vollständiger CI-Lauf | [46628630951](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46628630951) auf genau `3c93d0a`: **vollständig erfolgreich**: Kern 76/76 ASan/UBSan, tatsächlicher Prozessor 24/24 Release und 24/24 ASan/UBSan |
 
 Reproduktion: `python3 scripts/analyze_musical_state.py`; `compare_styles_v4.py --probe …/StyleRegressionProbe --compiler c++ --reference 4c63314 --strict --output …`. Die automatischen Standardtests bleiben zusätzlich erhalten; ihr historischer 3.0-Vergleich wird nicht mit der strikt unveränderten 04-Regression verwechselt. [736-Fall-Nachweis](auftrag04/REGRESSION.json), [Protokolle](auftrag04/validation).
+
+Die heruntergeladenen JUnit-Ergebnisse aller vier Kerngruppen und beide Prozessorergebnisse wurden gegen das vollständige Inventar abgeglichen: 76 eindeutige Kernprüfungen, keine ausgelassene, doppelt gezählte oder übersprungene Kernprüfung. Die zwei optionalen Diagnose-/Wiederaufnahmejobs gehören nicht zur vollständigen Standardausführung. Nachweis: [QUALIFICATION.json](auftrag04/QUALIFICATION.json), [Inventarabgleich](auftrag04/validation/sanitizer-inventory-verification.json).
+
+Beim Kern ist auch die Lecksuche aktiv. Beim JUCE-/GUI-Prozessor ist sie wegen prozessglobaler Display-/Font-Caches entsprechend dem vorhandenen Workflow abgeschaltet; ASan-Grenz-/Lebensdauerprüfungen, UBSan und die bestehenden C-/C++-Heap-Wächter bleiben aktiv. Das ist keine neue Lockerung dieses Auftrags.
 
 Kein neuer Windows-Hörtestbuild erforderlich oder angefordert. Keine hörbare Produktänderung zu Auftrag 03 und keine neue musikalische Abnahmebehauptung. Dessen praktische Hörabnahme bleibt offen.
 

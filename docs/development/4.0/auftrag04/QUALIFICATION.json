@@ -1,5 +1,5 @@
 {
-  "status": "Local qualification passed; CI processors24/24 Release and24/24 ASan passed; core shards2/3 passed,1/4 still pending",
+  "status": "Technically completed; no audible change; no new listening build",
   "reference": "4c63314",
   "product_commit": "3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955",
   "source_tree": "6b3e57d11e61db65ece2d31e1d4f9e6cbc5325dd",
@@ -23,6 +23,47 @@
   "processor_asan_ubsan": {
     "job": 142576954271,
     "passed": 24,
-    "artifact": 15480495445
-  }
+    "artifact": 15480495445,
+    "leak_detection": false,
+    "note": "JUCE/display process-global caches excluded; ASan bounds/lifetime and UBSan active"
+  },
+  "completed_utc": "2026-12-01T11:15:52.704473+00:00",
+  "ci_conclusion": "success",
+  "core_asan_ubsan": {
+    "passed": 76,
+    "shards": [
+      {
+        "shard": 1,
+        "job": 142581942116,
+        "artifact": 15480882438,
+        "passed": 19
+      },
+      {
+        "shard": 2,
+        "job": 142581942132,
+        "artifact": 15478303872,
+        "passed": 19
+      },
+      {
+        "shard": 3,
+        "job": 142581942035,
+        "artifact": 15478163826,
+        "passed": 19
+      },
+      {
+        "shard": 4,
+        "job": 142581942196,
+        "artifact": 15481271982,
+        "passed": 19
+      }
+    ],
+    "complete_inventory": "validation/sanitizer-inventory-verification.json",
+    "leak_detection": true
+  },
+  "strict_regression_ci": {
+    "passed": 736,
+    "byte_identical": 736,
+    "musical_changes": 0
+  },
+  "musical_acceptance_auftrag03": "still pending; Auftrag04 has no musical behavior change"
 }
