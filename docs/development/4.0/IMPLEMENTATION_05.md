@@ -48,7 +48,9 @@ Der erste Windows-Lauf `46658626180` scheiterte beim Kompilieren des verschachte
 
 Ausführliche Callback-Messung mit 40 Profil-/Pufferkombinationen: [PERFORMANCE.md](auftrag05/PERFORMANCE.md). Kein Probe-Rendering im Audiothread, aber weiterhin einzelne Budgetüberschreitungen bei kleinen Puffern; keine harte Echtzeitgarantie. Keine allgemeinen Performance-Refactorings in diesem Auftrag.
 
-Die vollständigen CI-/ASan-/UBSan-/Windows-/pluginval-Ergebnisse und der Paketnachweis werden abschließend in `auftrag05/QUALIFICATION.json` eingetragen. Noch ausstehende Resultate nicht als bestanden behandeln. Kein Release oder Tag.
+Windows `46660072700`: **84/84 Tests, pluginval Strictness 8 SUCCESS und Paketprüfung bestanden**. ZIP unabhängig heruntergeladen und SHA-256, CRC, PE-x64 sowie 4.0-DEV-Kennzeichnung geprüft. [Windows-Download](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46660072700/artifacts/15496700840), 30 Tage verfügbar. Inneres ZIP `Stromscore-v4.0-Windows-VST3.zip`, SHA-256 `f62d6c2a4284346de0f88fb20a6b49fe79e719493824655f84b18ddef81885a5`. Das äußere GitHub-Artefakt enthält dieses Installations-ZIP und die Prüfsumme. Installations-ZIP entpacken und den gesamten Ordner `Stromscore.vst3` bei geschlossenem Studio One nach `C:\Program Files\Common Files\VST3` kopieren. Anschließend Studio One neu starten und Plugins bei Bedarf neu einlesen.
+
+Die noch laufende vollständige Linux-/ASan-/UBSan-Prüfung wird abschließend in `auftrag05/QUALIFICATION.json` eingetragen. Noch ausstehende Resultate nicht als bestanden behandeln. Kein Release oder Tag.
 
 ## Relevante Stellen
 

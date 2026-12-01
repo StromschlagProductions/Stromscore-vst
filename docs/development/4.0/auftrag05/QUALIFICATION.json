@@ -43,7 +43,26 @@
     },
     "windows": {
       "run": 46660072700,
-      "status": "pending"
+      "product_commit": "359f73c7bb81fc1b0d113b663085e68e13a149f0",
+      "artifact": 15496700840,
+      "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46660072700/artifacts/15496700840",
+      "expires": "2026-12-31T14:09:49Z",
+      "inner_zip": "Stromscore-v4.0-Windows-VST3.zip",
+      "sha256": "f62d6c2a4284346de0f88fb20a6b49fe79e719493824655f84b18ddef81885a5",
+      "native_sha256": "7d52b2b07f17891bf8287308198ebb2e7ab8aadc562bba16dddc9233f582e79e",
+      "archive_crc": "outer and inner passed",
+      "pe": "AMD64",
+      "display": "4.0 DEV found in native binary",
+      "metadata_version": "4.0",
+      "tests_passed": 84,
+      "pluginval_strictness": 8,
+      "pluginval": "SUCCESS",
+      "files": [
+        "Stromscore.vst3/Contents/",
+        "Stromscore.vst3/Contents/Resources/moduleinfo.json",
+        "Stromscore.vst3/Contents/x86_64-win/Stromscore.vst3"
+      ],
+      "status": "success"
     }
   },
   "retired_run": {
