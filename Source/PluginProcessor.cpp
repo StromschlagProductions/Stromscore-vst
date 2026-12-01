@@ -1020,6 +1020,9 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             ccOut[0].store (juce::jlimit (0, 127, (int) state.getProperty ("ccDynamik", 1)));
             ccOut[1].store (juce::jlimit (0, 127, (int) state.getProperty ("ccAusdruck", 11)));
             exportBars.store (juce::jlimit (1, 64, (int) state.getProperty ("exportTakte", 8)));
+            const auto lockTree=state.getChildWithName("HARMONY_LOCK");
+            const auto restoredLock=harmonyLockFromState(lockTree);
+            if(lockTree.isValid()&&!restoredLock.valid){auto parameter=state.getChildWithProperty("id","harmonyLock");if(parameter.isValid())parameter.setProperty("value",0.f,nullptr);}
             inHandOver.store (true);
             apvts.replaceState (state);
             for (int a = 0; a < 3; ++a) { axisLive[a].store (pAxis[a]->load()); pendingMidiAxis[a].store (-1.0f); }
@@ -1027,7 +1030,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             driveGeneration.fetch_add (1); driveArrived.store (false); driveOutcome.store (0);
             handOverPending.store (false);
             inHandOver.store (false);
-            harmonyLockRestore.publish(harmonyLockFromState(state.getChildWithName("HARMONY_LOCK")));
+            harmonyLockRestore.publish(restoredLock);
             interpretationRestore.publish({interpretationFromState(state.getChildWithName("INTERPRETATION")),automaticMaterial.load()});
             restoreRevision.fetch_add(1,std::memory_order_release);
             flushPending.store (true);

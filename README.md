@@ -172,15 +172,16 @@ gehen erst einige Prozent unter ihrer Schwelle wieder aus und bleiben mindestens
 |---|---|
 | TONART | Grundton der Tonart. |
 | TAKT | Vom Projekt übernehmen oder fest: 4/4, 3/4, 6/8, 5/4, 7/8, 5/8, 12/8. Ungerade Takte bekommen eigene Betonungsgruppen (z. B. 3+3+2+2 im 5/4). |
-| VARIATION | Wählt, welche der passenden Wendungen in welcher Phrase drankommt und welche Figuren sie spielt. Die Stimmung bleibt, nur das Arrangement ändert sich. Gleiche Nummer, gleiches Ergebnis. |
-| ABWECHSLUNG | Wie viele passende Wendungen sich abwechseln: ganz links immer nur die passendste, weiter rechts auch entferntere Nachbarn. |
+| SPIELART / ALTERNATIVE / ZURÜCK | Die Engine entwickelt passendes Material automatisch aus Stimmung, Stil und gehörtem Verlauf. ALTERNATIVE sucht eine passende andere Ausgestaltung; ZURÜCK ruft eine weiterhin zulässige vorherige Idee auf. SPIELART zeigt den Status. |
 | SWING | Verschiebt die Zwischen-Achtel nach hinten, bis zum Triolen-Gefühl. |
 | WECHSEL | Wann eine neue Wendung einsetzt: nächster Schlag, nächster Takt, alle 2 oder alle 4 Takte. |
-| EIGENE FOLGE | Spielt deine Akkorde statt der Wendungen. Über **Bearbeiten** bis zu acht Akkorde mit Grundton, Art (Dur, Moll, maj7, m7, 7, sus4, sus2, add9, m6, m(maj7), m7b5, dim7, +, m(maj9), Quarten, m9, 7b9, offene Quinte) und Länge in Takten. Vorgabe: F – C – B – G mit je 2 Takten. Die Akkorde bleiben fest; die Färbung leiht den Stil der Wendung am Punkt im Feld (Figuren, Bass-Muster, Rhythmus der Fläche), Intensität und Unruhe wirken wie sonst. VARIATION wählt die Lage der Fläche. |
-| DURCHGÄNGE | Bei viel Intensität erklingt auf dem letzten Schlag eines Akkords kurz die Dominante des nächsten Akkords. Abschaltbar. |
+| EIGENE FOLGE | Spielt deine Akkorde statt der Wendungen. Über **Bearbeiten** bis zu acht Akkorde mit Grundton, Art (Dur, Moll, maj7, m7, 7, sus4, sus2, add9, m6, m(maj7), m7b5, dim7, +, m(maj9), Quarten, m9, 7b9, offene Quinte) und Länge in Takten. Vorgabe: F – C – B – G mit je 2 Takten. Die Akkorde bleiben fest; die Färbung leiht den Stil der Wendung am Punkt im Feld (Figuren, Bass-Muster, Rhythmus der Fläche), Intensität und Unruhe wirken wie sonst. Die Lage der Fläche entsteht aus dem musikalischen Kontext. |
+| HARMONIE HALTEN | Hält die tatsächlich gewählte Akkordfolge mit ihren Farben fest. Die Folge läuft weiter; XYZ verändert Rollen, Rhythmik und Ausdruck. Ein Tonartwechsel transponiert Katalogfolgen; eigene Akkordgrundtöne bleiben wie bisher absolut. Stilwechsel oder Bearbeitung einer eigenen Folge bindet deren neues Material. Beim Lösen setzt die reguläre Harmonieentwicklung an ihren musikalischen Grenzen wieder ein. |
 | VORHÖREN | Einfacher Testklang im Plugin. Spielt auch bei stehender DAW mit eigener Uhr im Projekttempo, dann nur als Testklang ohne MIDI an die Spuren. |
 | MIDI | Auf die DAW ziehen: eine neue Szene ab Takt 1 mit 8, 16 oder 32 Takten als MIDI-Datei, eine Spur je eingestelltem MIDI-Kanal, mit allen aktuellen Einstellungen. Klick wechselt die Länge. Mit Solo ziehst du einzelne Ebenen heraus. |
 | Dynamik per CC | Im Menü des CC-Knopfs unter „Ausgabe an die Spuren“: jeder benutzte Kanal bekommt CC 1 (Dynamik) und CC 11 (Ausdruck) für Orchester-Libraries, mit atmenden Bögen nach der Intensität. Nummern änderbar, abschaltbar. Getrennt von den Controllern am Eingang. |
+
+Harmonische Durchgänge entstehen in 4.0 DEV automatisch nur in geeigneten funktionalen Zusammenhängen. Geschützte Farbakkorde, Slash-Bass-Vorgaben und festgehaltene Harmonien erhalten keine zusätzlichen Durchgangsakkorde. VARIATION, ABWECHSLUNG und DURCHGÄNGE sind keine Bedienparameter mehr.
 
 ### MIDI-Export
 

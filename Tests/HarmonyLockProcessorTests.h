@@ -1,16 +1,19 @@
 static int testHarmonyLockProcessor(){
- using namespace stromscore;using Row=std::tuple<long long,int,int,int,int>;
+ using namespace stromscore;using Row=std::tuple<long long,int,int,int,int>;int acceptedAlternatives=0;
  for(int style=0;style<8;++style){
   auto p=std::make_unique<StromscoreProcessor>();FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;
   p->setPlayHead(&host);p->prepareToPlay(48000,512);setParam(*p,"komponist",style);setParam(*p,"aufbau",0);setParam(*p,"szenenLaenge",0);
   setParam(*p,"faerbung",.45f);setParam(*p,"intensitaet",.75f);setParam(*p,"unruhe",.65f);
   juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(131072);Counts ledger;LockedHarmony saved;
   for(int at=0;at<16*115200;at+=512){host.ppq=at/28800.;if(at==4*115200)setParam(*p,"harmonyLock",1);
-   if(at>=4*115200&&at%115200==0){const double phase=at/115200.;setParam(*p,"faerbung",.5f+.49f*std::sin(phase));setParam(*p,"intensitaet",.5f+.49f*std::sin(phase+1));setParam(*p,"unruhe",.5f+.49f*std::sin(phase+2));}
-   midi.clear();{NoCHeap heap;NoAllocations guard;p->processBlock(audio,midi);}collect(midi,ledger);CHECK(!ledger.broken);
+   if(at>=4*115200&&at%115200==0&&!(at>8*115200&&at<10*115200)&&!(at>12*115200&&at<14*115200)){const double phase=at/115200.;setParam(*p,"faerbung",.5f+.49f*std::sin(phase));setParam(*p,"intensitaet",.5f+.49f*std::sin(phase+1));setParam(*p,"unruhe",.5f+.49f*std::sin(phase+2));}
+   const bool request=at==8*115200||(at==12*115200&&p->alternativeHistory.load()>0);
+   if(request)p->requestInterpretation(at==12*115200);
+   midi.clear();{NoCHeap heap;NoAllocations guard;p->processBlock(audio,midi);}if(request)alternativeWait(*p);collect(midi,ledger);CHECK(!ledger.broken);
    const auto lock=p->currentSettings().lockedHarmony;
    if(at>=4*115200){CHECK(lock.valid);if(!saved.valid)saved=lock;CHECK(lock.source==saved.source&&lock.count==saved.count);for(int i=0;i<lock.count;++i)CHECK(lock.chords[i].root==saved.chords[i].root&&lock.chords[i].type==saved.chords[i].type&&lock.chords[i].bars==saved.chords[i].bars&&lock.chords[i].bass==saved.chords[i].bass);}
   }
+  acceptedAlternatives+=p->alternativeHistory.load()>0;
   juce::MemoryBlock state;p->getStateInformation(state);host.playing=false;midi.clear();p->processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
   auto q=std::make_unique<StromscoreProcessor>();FakeHost other;other.playing=false;other.bpm=100;other.numerator=4;other.denominator=4;q->setPlayHead(&other);q->prepareToPlay(48000,512);
   q->setStateInformation(state.getData(),static_cast<int>(state.getSize()));CHECK(q->currentSettings().harmonyLock&&q->currentSettings().lockedHarmony.source==saved.source);
@@ -24,5 +27,5 @@ static int testHarmonyLockProcessor(){
   stream.reset();file.deleteFile();p->setPlayHead(nullptr);q->setPlayHead(nullptr);
   std::cout<<"Harmony lock processor style "<<style<<": XYZ/state/live/export/ownership passed\n";
  }
- return 0;
+ CHECK(acceptedAlternatives>0);return 0;
 }

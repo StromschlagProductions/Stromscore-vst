@@ -603,6 +603,8 @@ public:
                 ||s.automaticDevelopment!=old.automaticDevelopment||(!s.automaticDevelopment&&s.variation!=old.variation)||s.profile!=old.profile||s.custom!=old.custom||s.key!=old.key)interpretation={};
         }
         if(previousSettings&&s.automaticDevelopment!=previousSettings->automaticDevelopment){materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};}
+        const bool lockedKeyChanged=locked.valid&&!locked.custom&&previousSettings&&previousSettings->key!=s.key;
+        const int lockedKeyDelta=lockedKeyChanged?s.key-previousSettings->key:0;
         const bool configurationChanged=!previousSettings||!sameSettings(*previousSettings,s);
         if(configurationChanged&&interpretation.valid&&!interpretationAllowed(interpretation,s,true))interpretation={};
         // A change of musical use must release the previous stock performer,
@@ -617,19 +619,25 @@ public:
         const double ppqEnd = t.ppq + (double) numSamples / samplesPerQuarter;
         const double transportTolerance=std::max(1./samplesPerQuarter,
             8*std::numeric_limits<double>::epsilon()*std::max(1.,std::abs(t.ppq)));
-        const bool jumped = running && std::fabs (t.ppq - lastPpqEnd) > transportTolerance;
+        const bool jumped = running && (lockedKeyChanged||std::fabs (t.ppq - lastPpqEnd) > transportTolerance);
         const float ax = s.x, ay = s.y;   // Punkt A im Feld (die Fahrt bewegt den klingenden Punkt von hier nach B)
         if(jumped)cancelInterpretation();
         if (! running || jumped)
         {
             ++observationEpoch;
             const auto retainedPedal=independentPedal;
+            if(lockedKeyChanged){
+                // Reuse the warm chase, retaining relative sequence phase but
+                // never the former key's absolute pedal or frozen last tone.
+                for(auto& use:sequences)if(use.source)use.base+=lockedKeyDelta;
+                for(auto& note:sequenceLast)if(note>=0)note+=lockedKeyDelta;
+            }
             resetLayers();
             sequenceFreezeEnd={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};
             allNotesOff (out, 0);
             // Chase releases physical notes, not an already known musical intent.
             // A cold start still needs an explicit source at the destination.
-            if(running&&retainedPedal.contains(execution::floorTime(t.ppq)))independentPedal=retainedPedal;
+            if(!lockedKeyChanged&&running&&retainedPedal.contains(execution::floorTime(t.ppq)))independentPedal=retainedPedal;
             for(auto& state:voices)if(!state.motif.material(motifCatalog).complete)state.motif.clear();
             for(auto& state:voices)state.capture.clear();
             resetVoicing();
@@ -863,10 +871,13 @@ private:
 public:
     const LockedHarmony& harmonyLockMaterial()const {return locked;}
 private:
-    void projectLockedHarmony(const Wendung& original)
+    void projectLockedHarmony(const Wendung& original,int key)
     {
         lockedProjection=original;lockedProjection.n=locked.count;
-        for(int i=0;i<locked.count;++i)lockedProjection.ch[i]=locked.chords[static_cast<size_t>(i)];
+        for(int i=0;i<locked.count;++i){auto c=locked.chords[static_cast<size_t>(i)];
+            if(locked.custom){c.root=(c.root-key+12)%12;if(c.bass>=0)c.bass=(c.bass-key+12)%12;}
+            lockedProjection.ch[i]=c;
+        }
         lockedProjection.coloration=ChordColoration::protectedColor;
     }
     void captureHarmonyLock(const Settings& s,float color)
@@ -874,20 +885,21 @@ private:
         if(!s.harmonyLock||locked.valid||!hasWendung()||s.custom!=(current==kCustomWendung))return;
         const auto original=W();locked.valid=true;locked.custom=s.custom;locked.profile=s.profile;locked.source=original.id;
         locked.customContent=s.custom?customInterpretationContent(s):0;locked.count=original.n;
-        for(int i=0;i<original.n;++i){auto c=original.ch[i];c.type=coloredChordType(c.type,color,original.coloration);locked.chords[static_cast<size_t>(i)]=c;}
-        projectLockedHarmony(original);still=false;resetVoicing();
+        for(int i=0;i<original.n;++i){auto c=original.ch[i];c.type=coloredChordType(c.type,color,original.coloration);if(s.custom){c.root=(c.root+s.key)%12;if(c.bass>=0)c.bass=(c.bass+s.key)%12;}locked.chords[static_cast<size_t>(i)]=c;}
+        projectLockedHarmony(original,s.key);still=false;resetVoicing();
     }
     void updateHarmonyLock(const Settings& s)
     {
         const bool compatible=locked.valid&&locked.profile==s.profile&&locked.custom==s.custom
             &&(!s.custom||locked.customContent==customInterpretationContent(s));
         if(!s.harmonyLock||!compatible){if(locked.valid){locked={};resetVoicing();} }
+        if(compatible&&locked.custom)projectLockedHarmony(custom,s.key);
         if(!s.harmonyLock||locked.valid)return;
         const auto& saved=s.lockedHarmony;
         const int index=wendungIndex(s.genre,saved.source,s.profile);
         if(saved.valid&&saved.profile==s.profile&&saved.custom==s.custom&&saved.count>0&&saved.count<=kCatalogChordSlots
             &&(s.custom?saved.customContent==customInterpretationContent(s):index>=0)){
-            locked=saved;const auto& original=s.custom?custom:wendungAt(s.genre,index,s.profile);projectLockedHarmony(original);
+            locked=saved;const auto& original=s.custom?custom:wendungAt(s.genre,index,s.profile);projectLockedHarmony(original,s.key);
             current=s.custom?kCustomWendung:index;chordBase=0;still=false;resetVoicing();return;
         }
         // A live gesture holds the last heard colour, not an already moved GUI value.

@@ -818,7 +818,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Die Hauptmelodie ist standardmäßig ausgeschaltet. AKTIV ermöglicht in allen acht Stilen eine eigene monophone Vordergrundstimme auf dem neunten Standardziel. LEGATO und MOTIV sind unabhängig von der Gegenstimme. Ohne MOTIV entstehen freie harmonisch passende Linien statt gezielter gespeicherter Wiederkehr. LEGATO gestaltet die Phrasierung innerhalb der Instrumentenfähigkeiten; musikalische Pausen bleiben erhalten. Die Hauptmelodie ist kein dauerhafter Lead-Zwang.");
 
     head ("Harmonie halten");
-    body ("HARMONIE HALTEN bindet die gewählte Akkordfolge samt Farben und harmonischen Komponenten. Die Folge läuft weiter; das XYZ-Feld verändert Rhythmus, Textur und Ausdruck. ALTERNATIVE respektiert die gebundene Harmonik. TONART transponiert die Bindung. Ein Stilwechsel bindet die erste passende Folge des neuen Stils; Bearbeiten einer eigenen Folge übernimmt deren ausdrückliche Änderungen. Ohne Sperre werden harmonische Durchgänge nur an passenden funktionalen Übergängen eingesetzt, nicht pauschal in Farbakkorde eingefügt.");
+    body ("HARMONIE HALTEN bindet die gewählte Akkordfolge samt Farben und harmonischen Komponenten. Die Folge läuft weiter; das XYZ-Feld verändert Rhythmus, Textur und Ausdruck. ALTERNATIVE respektiert die gebundene Harmonik. TONART transponiert gebundene Katalogfolgen; bei eigenen Folgen bleiben die eingegebenen absoluten Grundtöne erhalten. Ein Stilwechsel bindet die erste passende Folge des neuen Stils; Bearbeiten einer eigenen Folge übernimmt deren ausdrückliche Änderungen. Ohne Sperre werden harmonische Durchgänge nur an passenden funktionalen Übergängen eingesetzt, nicht pauschal in Farbakkorde eingefügt.");
 
     head ("Satz der Fläche");
     body ("Die Fläche ist weit gesetzt wie im Orchester: Grundton und Quinte unten, Terz und Farbtöne eine Oktave höher, bei viel Intensität mit Verdopplung oben.");
@@ -972,7 +972,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     harmonyLockButton.setClickingTogglesState (true);
     content.addAndMakeVisible (harmonyLockButton);
     harmonyLockAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "harmonyLock", harmonyLockButton);
-    harmonyLockButton.setTooltip(u8("Die aktuelle Akkordfolge samt Farben und harmonischen Komponenten halten. Die Folge läuft weiter; XYZ verändert ihre Ausgestaltung. Tonart transponiert die Bindung; Stilwechsel oder Bearbeitung einer eigenen Folge bindet deren neues Material."));
+    harmonyLockButton.setTooltip(u8("Die aktuelle Akkordfolge samt Farben und harmonischen Komponenten halten. Die Folge läuft weiter; XYZ verändert ihre Ausgestaltung. Tonart transponiert gebundene Katalogfolgen; eigene Grundtöne bleiben absolut; Stilwechsel oder Bearbeitung einer eigenen Folge bindet deren neues Material."));
     editButton.onClick = [this] { slots.setVisible (! slots.isVisible()); if (slots.isVisible()) slots.toFront (false); };
     content.addAndMakeVisible (editButton);
     for (int i = 0; i < stromscore::kMaxChords; ++i)
@@ -1498,7 +1498,7 @@ void StromscoreEditor::timerCallback()
     {
         const auto custom = stromscore::customWendung (settings);
         auto wd = w == stromscore::kCustomWendung ? custom : stromscore::wendungAt (gen, w,settings.profile);
-        if(settings.harmonyLock&&settings.lockedHarmony.valid&&settings.lockedHarmony.profile==settings.profile&&settings.lockedHarmony.source==wd.id){wd.n=settings.lockedHarmony.count;for(int i=0;i<wd.n;++i)wd.ch[i]=settings.lockedHarmony.chords[static_cast<size_t>(i)];}
+        if(settings.harmonyLock&&settings.lockedHarmony.valid&&settings.lockedHarmony.profile==settings.profile&&settings.lockedHarmony.source==wd.id){wd.n=settings.lockedHarmony.count;for(int i=0;i<wd.n;++i){auto c=settings.lockedHarmony.chords[static_cast<size_t>(i)];if(settings.lockedHarmony.custom){c.root=(c.root-settings.key+12)%12;if(c.bass>=0)c.bass=(c.bass-settings.key+12)%12;}wd.ch[i]=c;}}
         auto withComponents=[&](juce::String primary){
             if(gen==stromscore::GenreScore&&w!=stromscore::kCustomWendung&&settings.policy.layers.enabled)
                 for(int i=0;i<settings.policy.layers.harmonyCount;++i){const auto& b=settings.policy.layers.harmonies[i];

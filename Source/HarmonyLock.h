@@ -1,7 +1,8 @@
 #pragma once
 #include "HarmonyRuntime.h"
 namespace stromscore {
-// Relative harmonic material, never sounding notes, voices or transport state.
+// Catalog roots are tonic-relative; custom roots remain absolute, like CustomChord.
+// This is harmonic material, never sounding notes, voices or transport state.
 // IDs retain the authored component/binding strategies in the shared catalog.
 struct LockedHarmony {
     bool valid=false,custom=false;
