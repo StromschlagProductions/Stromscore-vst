@@ -14,7 +14,7 @@
   "linux_before_gui": {
     "run": 46683429247,
     "processor_release": 26,
-    "processor_asan": "pending",
+    "processor_asan": 26,
     "core_asan": "pending"
   },
   "local": {
@@ -38,9 +38,23 @@
     "No subjective musical approval claimed"
   ],
   "pending": [
-    "Final GUI/state/test commit",
-    "Neutral8percent no-HM studies",
+    "Final GUI status test and commit",
     "Final CI artifact after GUI correction",
     "Sanitizer inventory verification"
-  ]
+  ],
+  "scope_clarification": "8 percent was incidental, no preference or target. Completed observations archived only; no further single-value special investigation or tuning.",
+  "product_commit": "1182adfcdd988aaab5ecaf9020115b6969f406a9",
+  "source_tree": "b40bf4c8931dd6d97dc89099259a0b312b0c1993",
+  "final_windows": {
+    "run": 46689509119,
+    "status": "in progress",
+    "publish": false
+  },
+  "gui_local": {
+    "timer_real_message_loop": true,
+    "both_themes": true,
+    "passed": true,
+    "same_layout": true
+  },
+  "musical_evidence_validity": "git diff110c378..1182adf changes Source only PluginEditor.cpp/h; musical core unchanged"
 }

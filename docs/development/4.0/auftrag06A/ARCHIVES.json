@@ -1,0 +1,30 @@
+{
+  "analysis/RAW_RENDERINGS.zip": {
+    "bytes": 14511665,
+    "sha256": "68f6fe018e2725f6d5c9edd3d9b17763e087cb538f8231bff50dcdfa8a87fcbc",
+    "entries": 768,
+    "crc_ok": true,
+    "unique_names": true
+  },
+  "analysis/DEVELOPMENT_AB_MIDI.zip": {
+    "bytes": 1041496,
+    "sha256": "e01287c375717ce3c762f8cfd7beab6b22c9f49a19aad9ab8e5a98292af1dc73",
+    "entries": 113,
+    "crc_ok": true,
+    "unique_names": true
+  },
+  "neutral08/NEUTRAL08_AB_MIDI.zip": {
+    "bytes": 150710,
+    "sha256": "bc3ff42fbc0063a63b70cf74009dce0b2625689462514bd3df316cafbd35f374",
+    "entries": 12,
+    "crc_ok": true,
+    "unique_names": true
+  },
+  "neutral08/RAW_NEUTRAL08.zip": {
+    "bytes": 1348687,
+    "sha256": "5bb090e4633ee80b008e966f937e44991c8726b523d260ac08d13350b125d024",
+    "entries": 24,
+    "crc_ok": true,
+    "unique_names": true
+  }
+}

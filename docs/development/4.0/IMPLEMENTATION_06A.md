@@ -1,6 +1,6 @@
 # Auftrag 06A – automatische Materialentwicklung
 
-**Technische Endprüfung einschließlich nachgereichter GUI-Korrektur läuft; keine musikalische Hörabnahme behaupten.** Referenz `aa93e9c` / Produkt05 `359f73c`; Branch `develop/stromscore-4.0`. Musikalischer Produktstand: `110c378`, Source-Baum vor der zusätzlichen reinen GUI-Korrektur `cf322157e0a7f43d3dd2b14d8563c411848c4262`. Die abschließende Buildzuordnung steht in `auftrag06A/QUALIFICATION.json`.
+**Technische Endprüfung einschließlich nachgereichter GUI-Korrektur läuft; keine musikalische Hörabnahme behaupten.** Referenz `aa93e9c` / Produkt05 `359f73c`; Branch `develop/stromscore-4.0`. Produktstand einschließlich GUI-Korrektur: `1182adf`, Source-Baum `b40bf4c8931dd6d97dc89099259a0b312b0c1993`. Musikalischer Kern unverändert gegenüber `110c378`; ausschließlich `PluginEditor.cpp/.h` unterscheiden sich. Die abschließende Buildzuordnung steht in `auftrag06A/QUALIFICATION.json`.
 
 ## Umfang und bewusste Grenze
 
@@ -64,3 +64,9 @@ Performance: gleiche Compileroptionen `-O2 -DNDEBUG`, wiederholte sequenzielle M
 4. Die verschiedenen stilistischen Arten von Stasis und Entwicklung weiter praktisch abnehmen. Materialvielfalt, Harmonieplan-Wechsel und hörbare Kohärenz sind unterschiedliche Abnahmegrößen.
 
 Keine Umsetzung von Harmony Lock, Präsenz, Expression, Merken, Custom Builder oder Remote. Kein Release/Tag; Version4.0 DEV. Nach technischer Übergabe Entwicklungsstopp zur Anwender-Hörabnahme.
+
+## Verbindliche Bedienziel-Klarstellung
+
+Die spätere vollständige Entfernung von ABWECHSLUNG und nummerierter Expertenwahl bleibt das Ziel. Beide sind im jetzigen Zwischenstand nicht vollständig musikalisch ersetzt, deshalb noch vorläufig zugänglich. Dies ist ausdrücklich keine geplante versteckte Dauerbedienebene. Die heutige Abwechslungsfläche ist für PRÄSENZ reserviert, ohne Implementierung dieses Folgeauftrags.
+
+Der zwischendurch genannte Wert 8 % war laut Anwender zufällig. Keine Auswahlpolicy, Gewichtung oder musikalische Logik wurde daran angepasst. Schon abgeschlossene Renderings wurden lediglich archiviert; weitere Sonderuntersuchungen beendet. Die Hauptbefunde beruhen auf mehreren Stimmungen und Verläufen aller acht Stile, nicht auf einer Optimierung dieses Einzelwerts.
