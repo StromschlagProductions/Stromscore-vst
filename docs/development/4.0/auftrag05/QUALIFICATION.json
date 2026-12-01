@@ -39,7 +39,13 @@
           "passed": 20,
           "artifact": 15495272040
         }
-      ]
+      ],
+      "processor_asan_ubsan": {
+        "passed": 26,
+        "total": 26,
+        "artifact": 15495579434,
+        "junit": "validation/CI_PROCESSOR_ASAN_UBSAN.xml"
+      }
     },
     "windows": {
       "run": 46660072700,
