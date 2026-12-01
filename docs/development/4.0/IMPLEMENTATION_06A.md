@@ -60,6 +60,8 @@ Performance: gleiche Compileroptionen `-O2 -DNDEBUG`, wiederholte sequenzielle M
 
 ## Verbleibende Aufgaben bis zur vollständigen Reglerablösung
 
+Konkrete Verbraucher und ihre noch offenen Entscheidungen: [REMAINING_ACCESS.md](auftrag06A/REMAINING_ACCESS.md).
+
 1. Eigenständige musikalische Kriterien für harmonische Auswahlbreite und langfristige Kontinuität anhand der Hörbeispiele bestimmen; nicht einfach einen größeren oder festen Kandidatenraum einsetzen.
 2. Noch variantenbezogene Ausführungs-/Voicing-/Linienentscheidungen und spezielle freie Pop-Hook-Zugriffe vollständig erfassen und ohne Verlust gezielter Möglichkeiten ersetzen.
 3. Für neue Motivoriginale nach bereits etablierter Einführung eine eigene musikalische Begründung entwickeln. Aktuell bleiben Originale bewusst geschützt; weder Zwangsrotation noch eine neue allgemeine Themenverwaltung einführen.
