@@ -371,7 +371,11 @@ bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,E
  const std::array<float,3> point{{s.x,layerY(s,kBass),s.z}};
  const std::array<int,10> controls{{s.key,s.variation,s.channel[OutBassLong],s.channel[OutBassShort],s.octave[kBass],int(s.rangeOn[kOutputRange[OutBassShort]]),s.rangeLo[kOutputRange[OutBassShort]],s.rangeHi[kOutputRange[OutBassShort]],s.meterNum,s.meterDen}};
  const auto bar=musicaltime::sixteenth*meter.len;
- if(!state.observed||state.controls!=controls){cancelBassTransition(offset,out);state.observed=true;state.point=point;state.controls=controls;return false;}
+ if(!state.observed||state.controls!=controls){
+  const bool entry=state.reenter&&time>sceneTime;
+  cancelBassTransition(offset,out);state.observed=true;state.point=point;state.controls=controls;
+  if(!entry)return false;state.movingUntil=time+bar;
+ }
  float delta=0;for(int d=0;d<3;++d)delta=std::max(delta,std::abs(point[d]-state.point[d]));
  state.point=point;if(delta>0)state.movingUntil=time+bar;
  if(!state.plan.pending&&time>=state.movingUntil)return false;
@@ -391,7 +395,7 @@ bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,E
  // Select the same authored vocabulary/weights, now at the intended entry.
  // Revalidate at every update/commit: a pending handover never holds stale XYZ.
  const auto chosen=selectSequence(0,at,s,&previous);
- if(!previous.source&&!chosen.source){state.plan.pending=false;return false;}
+ if(!previous.source&&!chosen.source){state.plan.pending=false;return true;}
  if(use.source&&chosen.source==use.source&&chosen.base==use.base&&chosen.origin==use.origin){state.plan.pending=false;return true;}
  const auto requested=state.plan.pending?state.plan.requested:time;
  state.plan={previous,chosen,requested,at,wholeFit?TransitionReason::preference:TransitionReason::harmonicContext,
@@ -414,7 +418,10 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
  const int outputs[]={OutBassShort,OutArp,OutCounter};
  if(!sequenceStrategy(s)){for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(outputs[slot],offset,out);sequences={};cancelBassTransition(offset,out);return;}
  for(int slot=0;slot<3;++slot){auto& use=sequences[slot];const int output=outputs[slot];
-  if(!sequenceEligible(output,s)||!sequenceRoute(output,s)||!on[kOutputLayer[output]]||still||sceneEnded||(slot==0&&sequenceBassless(s))){if(use.source)releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};if(slot==0)cancelBassTransition(offset,out);continue;}
+  if(!sequenceEligible(output,s)||!sequenceRoute(output,s)||!on[kOutputLayer[output]]||still||sceneEnded||(slot==0&&sequenceBassless(s))){if(use.source)releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};if(slot==0){
+   const bool reenter=bassHandover.reenter||!muteSoloOk(s,kBass)||s.bassPattern!=BassAuto||!s.follow[kBass];
+   cancelBassTransition(offset,out);bassHandover.reenter=reenter;
+  }continue;}
   if(sequenceFreezeEnd[slot]>time&&!sequenceCanHold(sequenceLast[slot],output,time,sequenceFreezeEnd[slot],s)){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};}
   if(slot==0&&prepareBassTransition(time,s,offset,out))continue;
   if(use.source&&use.tonic==s.key&&use.revision==s.variation){

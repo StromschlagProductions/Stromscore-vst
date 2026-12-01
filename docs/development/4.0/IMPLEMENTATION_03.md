@@ -7,7 +7,7 @@ Grundlage: [Untersuchung 02](INVESTIGATION_02.md), [Masterplan](MASTERPLAN.md).
 
 Erster Verbraucher einer gemeinsamen musikalischen Übergabsicht ist der automatische Dark-Synth-Bass. Keine neue Bibliothek, keine andere Harmonieauswahl, keine Änderungen an Motivik, AR-/GS-Strategien, Akzenten oder GUI. Neutral, Barry, Herrmann, Williams, Morricone, Goldsmith und 80s Pop-Rock verwenden ihre bisherigen musikalischen Regeln.
 
-Statische Eingaben bleiben unverändert. Die zusätzliche Planung wird bei tatsächlicher XYZ-Bewegung und gegebenenfalls noch ausstehender Übergabe benutzt, nicht als neues dauerhaftes Bassprogramm. Die Nachbeobachtung einer Bewegung reicht einen Takt; eine bereits angeforderte Übergabe bleibt bis zur Entscheidung gültig. Eine neue Benutzer-/Instrumentenkonfiguration verwirft diesen Auftrag.
+Statische Eingaben bleiben unverändert. Die zusätzliche Planung wird bei tatsächlicher XYZ-Bewegung, noch ausstehender Übergabe oder ausdrücklichem Wiedereintritt nach Mute/Solo beziehungsweise manueller Bass-/Follow-Verwendung benutzt, nicht als neues dauerhaftes Bassprogramm. Die Nachbeobachtung einer Bewegung reicht einen Takt; eine bereits angeforderte Übergabe bleibt bis zur Entscheidung gültig. Eine neue Benutzer-/Instrumentenkonfiguration verwirft diesen Auftrag.
 
 ## Gemeinsame Daten und tatsächlicher Verbraucher
 
@@ -28,6 +28,8 @@ Statische Eingaben bleiben unverändert. Die zusätzliche Planung wird bei tats�
 7. Beim Wechsel zur bestehenden gehaltenen Stock-Spielweise kann diese an der Übergabeposition beginnen, statt ohne musikalischen Grund auf den nächsten Akkordwechsel warten zu müssen. Tonwahl und Spielweise stammen aus dem vorhandenen Basspfad.
 
 Die gemeinsame 960-PPQ-Ausführung erhält lediglich den konkreten ausstehenden Planungstermin als zusätzliche Grenze. Es wurde kein neuer Scheduler eingeführt. Viertelnotenakzente sind vom Swing nicht verschoben; die anschließenden Figuren verwenden weiterhin ihre vorhandene rhythmische Ausführung.
+
+Auch nach einer ausdrücklich stummgeschalteten/manuellen Phase gilt die Eintrittsprüfung, selbst bei inzwischen unverändertem XYZ. Scheitert der vollständige neue Eintritt, wird nicht anschließend doch noch der alte Tail-Picker aufgerufen. Der vorhandene Stock-Pfad beziehungsweise eine zulässige Pause bleibt dann die Alternative. Ein automatischer bassloser Abschnitt allein aktiviert diese neue Wiedereintrittsregel nicht; die statischen Referenzausgaben bleiben erhalten.
 
 ## Liegetöne, Prioritäten und Sicherheit
 
@@ -54,6 +56,25 @@ Stop, Profil-/Szenenneustart und Chase verwerfen ausstehende Übergaben. Bei ein
 Die unveränderten Fälle werden als **vollständige geordnete MIDI-Ereignisströme** verglichen. Bei den betroffenen Dark-Synth-Fahrten müssen Harmonie-ID-Verläufe und alle musikalischen Ereignisse außerhalb LB/KB einschließlich Tonhöhe, Zeitpunkt, Dauer und Velocity erhalten bleiben. Das Entfernen anderer Bass-Claims kann die interne Reihenfolge gleichzeitig ausgegebener Note-offs anderer unabhängiger Kanäle permutieren; dies wird gesondert behandelt, nicht als Änderung der Flächenlage ausgegeben.
 
 [REGRESSION.json](auftrag03/REGRESSION.json) enthält Fallparameter, Prüfsummen, konkrete hinzugekommene/entfallene Bassereignisse und Übergabeabsichten. Die zugehörigen CSV-/MIDI-Dateien enthalten die tatsächlichen vollständigen Engine-Ausgaben einschließlich Stop-Freigaben.
+
+### Tatsächliche musikalische Unterschiede
+
+| 64-Takt-Verlauf | LB-Anschläge vorher/nachher | KB-Anschläge vorher/nachher | Entfallene/zusätzliche Bass-MIDI-Ereignisse |
+|---|---:|---:|---:|
+| Pfad 1, langsame Welle | 2 / 2 | 321 / 322 | 10 / 12 |
+| Pfad 2, metrische Sprünge | 8 / 8 | 538 / 538 | 0 / 0 |
+| Pfad 3, XYZ-Fahrt | 8 / 10 | 231 / 238 | 129 / 147 |
+
+Die Zahlen schließen Note-offs ein, wo von „Ereignissen“ die Rede ist; Anschläge zählen ausschließlich Note-ons. Weniger oder mehr Noten ist kein Abnahmekriterium. Harmonieverlauf sowie Tonhöhen, Zeitpunkte und Velocities aller anderen Rollen bleiben in diesen A/Bs gleich.
+
+Konkrete Beispiele, nullbasierte Takte und MIDI-Notennummern:
+
+- **Pfad 1, Takt 33:** JC-B014 (2014) begann bisher in der zweiten Hälfte seines zweitaktigen Zyklus und wurde bei 34 schon ersetzt; seine charakteristischen Anfangsanschläge fehlten. Jetzt eigener gültiger Eintritt bei 33: MIDI 38 auf 33,000 und 33,1875, jeweils 0,075 Viertel lang. Die komponierte anschließende Pause bleibt erhalten; die nächste Figur wird erst bei 35 übernommen. Die gespeicherte Vorlage wurde nicht geändert.
+- **Pfad 3, Takt 15:** Die bisher bei Phase sieben Takte zugelassene Acht-Takt-Quelle JC-B048 erzeugte dort keinen Anschlag. Ein vollständiger neuer Eintritt dieser Quelle ist im folgenden Kontext nicht geeignet und wird daher ausgelassen. Nach dem vorhandenen kurzen Stock-Basseinsatz MIDI 26 bei 15,000 übernimmt DS-B21 (4121) bei 15,250 mit MIDI 43, anschließend MIDI 55 bei 15,750. Kein erzwungener fremder Acht-Takt-Verlauf und kein bloßes Beibehalten einer stummen Planreferenz.
+- **Pfad 3, Takt 39:** Ein gültiger Langbass MIDI 50 beginnt am Übergabetermin 39,000. Die laufende Note wird bei 39,500 nicht neu angeschlagen. Erst beim tatsächlichen Eintritt der kurzen Figur bei 39,750 wird der abhängige Langbass freigegeben; KB beginnt mit MIDI 49, gefolgt von 50, 49 und 48 in der vorhandenen Figur. Ein ausdrücklich autorisiertes unabhängiges Pedal würde durch diese Übernahme nicht abgeschnitten.
+- **Pfad 2:** Die vorhandenen Wechsel bei 4/8/12/16 … sind bereits passend ausgerichtet. Ihr musikalischer Ereignisstrom bleibt gleich; die neue Fähigkeit muss dort keinen künstlichen Unterschied erzeugen.
+
+Eine Quellen-ID 0 in einem Plan ist nicht gleichbedeutend mit stummer Bassrolle: Sie kann den bestehenden Stock-Pfad oder eine erlaubte Pause bedeuten. Für die tatsächliche Musik sind die `N`-Zeilen maßgeblich. Eine neu beschlossene Phase wirkt für die betroffene Verwendung weiter, bis diese endet oder erneut übergeben wird; sie wird nicht nach einer willkürlichen Zeitspanne ins alte Raster zurückgesetzt, um Prüfsummen zu erzwingen.
 
 ### Hördateien und Leseschlüssel
 

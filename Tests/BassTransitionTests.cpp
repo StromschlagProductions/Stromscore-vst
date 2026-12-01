@@ -18,6 +18,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static auto use(const Generator& g){return g.sequences[0];}
  static bool bound(const Generator& g){return g.bassHandover.boundLong;}
  static void markBound(Generator& g){g.bassHandover.boundLong=true;}
+ static void reenter(Generator& g){g.bassHandover.reenter=true;}
  static void claim(Generator& g,const Settings& s,EventList& e){g.cur=&s;g.nowTime={};g.noteOn(OutBassShort,36,80,4*quarter,0,e);}
  static void pedal(Generator& g,const Settings& s,EventList& e){g.cur=&s;g.nowTime={};g.noteOn(OutBassLong,24,65,64*quarter,0,e,true);}
  static void stockLong(Generator& g,const Settings& s,EventList& e){g.cur=&s;g.nowTime={};g.noteOn(OutBassLong,36,65,4*quarter,0,e);g.bassHandover.retireBoundLong=true;}
@@ -47,7 +48,8 @@ static std::vector<Row> render(int block,int scenario=0,float swing=0.f,int key=
   const int n=static_cast<int>(std::min<int64_t>({block,total-at,1920-at%1920}));const auto bar=(at/1920*1920)/115200.;
   if(scenario==0){s.y=.12f+.78f*(.5f-.5f*std::cos(bar*.15));s.z=.1f+.8f*(.5f-.5f*std::cos(bar*.15));}
   if(scenario==1){s.y=int(bar/4)%2?.9f:.18f;s.z=int(bar/4)%2?.85f:.1f;}
-  if(scenario==2||scenario>=8){s.x=.5+.45*std::sin(bar*.13);s.y=.65+.25*std::sin(bar*.11);s.z=.5+.45*std::cos(bar*.17);}
+  if(scenario==2||(scenario>=8&&scenario<=11)){s.x=.5+.45*std::sin(bar*.13);s.y=.65+.25*std::sin(bar*.11);s.z=.5+.45*std::cos(bar*.17);}
+  if(scenario==12){s.x=.45f;s.y=.65f;s.z=.45f;s.mute[kBass]=bar<15.25;}
   if(scenario==10&&bar>=3.125)s.bassPattern=BassQuarter;
   if(scenario==11&&bar>=3.125)s.follow[kBass]=false;
   if(scenario>=3&&scenario<=7){s.y=.4f;s.z=.2f;if(scenario==3)s.bassPattern=BassQuarter;if(scenario==4)s.follow[kBass]=false;
@@ -57,7 +59,7 @@ static std::vector<Row> render(int block,int scenario=0,float swing=0.f,int key=
   }
   t.ppq=at/28800.;if(scenario==8&&bar>=16)t.ppq-=32;if(scenario==9&&bar>=16)t.ppq+=17.125;
   events.clear();{NoAllocations guard;g.process(t,s,n,events);}collect(at);at+=n;
-  if(scenario>=10&&bar>=3.125)CHECK(!ExecutionTestAccess::bound(g));
+  if((scenario==10||scenario==11)&&bar>=3.125)CHECK(!ExecutionTestAccess::bound(g));
   if(scenario==10&&bar>=3.125)for(auto [note,count]:open)if(note.first==3)CHECK(count==0);
   const auto& use=g.inspectSequences()[0];CHECK(!use.source||use.origin<=execution::floorTime(t.ppq+n/28800.));
  }
@@ -96,8 +98,11 @@ int main(){
   ExecutionTestAccess::prepare(g,56*quarter,s,e);s.y=.5f;ExecutionTestAccess::prepare(g,60*quarter,s,e);
   CHECK(ExecutionTestAccess::use(g).source==&longCell);CHECK(ExecutionTestAccess::use(g).origin==60*quarter);
   ExecutionTestAccess::play(g,60*quarter,s,e);CHECK(e.size>0);CHECK(sequenceIdentity(longCell)==identity);
+  // Explicit re-entry after a manual/muted period works without an XYZ change.
+  Generator fresh;ExecutionTestAccess::prime(fresh,s);ExecutionTestAccess::heldHarmony(fresh);ExecutionTestAccess::reenter(fresh);e.clear();
+  ExecutionTestAccess::prepare(fresh,60*quarter,s,e);CHECK(ExecutionTestAccess::use(fresh).source==&longCell);CHECK(ExecutionTestAccess::use(fresh).origin==60*quarter);
  }
- for(int scenario=0;scenario<12;++scenario)for(float swing:{0.f,.6f})CHECK(render(127,scenario,swing)==render(1024,scenario,swing));
+ for(int scenario=0;scenario<13;++scenario)for(float swing:{0.f,.6f})CHECK(render(127,scenario,swing)==render(1024,scenario,swing));
  for(bool retain:{false,true}){
   auto s=settings();FigureHarmonyBinding binding{61034,false,false,retain};s.policy.sequences.harmonies=&binding;s.policy.sequences.harmonyCount=1;
   Generator g;ExecutionTestAccess::prime(g,s,&sources[0]);EventList e;ExecutionTestAccess::stockLong(g,s,e);e.clear();ExecutionTestAccess::play(g,quarter,s,e);

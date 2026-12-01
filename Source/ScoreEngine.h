@@ -4183,7 +4183,7 @@ private:
     struct BassHandover {
         composition::SequenceTransition plan;
         std::array<float,3> point{};std::array<int,10> controls{};
-        musicaltime::Tick movingUntil{};bool observed=false,retireBoundLong=false,boundLong=false;
+        musicaltime::Tick movingUntil{};bool observed=false,retireBoundLong=false,boundLong=false,reenter=false;
     } bassHandover;
     composition::FigureEventPlan figureEvent,leadEvent;
     std::array<int,3> sequenceLast{{-1,-1,-1}};std::array<musicaltime::Tick,3> sequenceFreezeEnd{};int64_t figureEventSlot=-1,leadEventSlot=-1;composition::FigureHistory figureHistory;
