@@ -14,12 +14,32 @@
     "pairs_changed": 24,
     "extra_transport_replay": "8 styles x loop/seek/restart x 128/1024, swing 0.65; Release and ASan/UBSan pass",
     "gui": "Both themes inspected; square XYZ208x208; rebuilt processor2/2 pass",
-    "vst3_build": "Linux successful"
+    "vst3_build": "Linux successful",
+    "extra_transport_source": "Tests/AlternativeTests.cpp in 1dd279a",
+    "extra_transport_instrumentation": "c++ -std=c++17 -O1 -g1 -pthread -fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer; ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1:print_stacktrace=1; mode lifecycle"
   },
   "ci": {
     "linux": {
       "run": 46660066428,
-      "status": "pending"
+      "status": "pending",
+      "processor_release": {
+        "passed": 26,
+        "total": 26,
+        "artifact": 15495215259,
+        "junit": "validation/CI_PROCESSOR_RELEASE.xml"
+      },
+      "sanitizer_shards": [
+        {
+          "shard": 2,
+          "passed": 20,
+          "artifact": 15494078818
+        },
+        {
+          "shard": 3,
+          "passed": 20,
+          "artifact": 15495272040
+        }
+      ]
     },
     "windows": {
       "run": 46660072700,

@@ -17,6 +17,8 @@ Drei feste XYZ-Punkte je Stil: (0,20 / 0,40 / 0,30), (0,45 / 0,75 / 0,65), (0,80
 
 Die angenommenen Entscheidungen enthalten jeweils einen strukturellen Materialunterschied **und** einen tatsächlich unterschiedlichen physischen Notenverlauf im zweitaktigen Prüfzeitfenster. Ablehnungen bleiben Ablehnungen; keine künstliche Erfolgsquote. Eine Rückkehr kann an neuer Harmonik, nicht mehr geeigneter Quelle oder fehlendem tatsächlich unterschiedlichen Einsatz scheitern. Verlauf wird dann nicht verbraucht.
 
+Von zwölf abgelehnten Rückkehranfragen scheitern drei ausschließlich an der tatsächlichen Materialzulassung, fünf zusätzlich am hörbaren Unterschied und vier ausschließlich am hörbaren Unterschied im Prüfzeitfenster. Die jüngste Identität darf bei ZURÜCK wiederverwendet werden; ein „bereits besucht“-Fingerprint ist hier kein Ablehnungsgrund. Auch eine zur aktuellen natürlichen Entwicklung vorübergehend äquivalente oder erst später unterschiedliche Rückkehr wird wegen des begrenzten Nachweisfensters nicht als hörbarer Erfolg ausgegeben. Das ist eine konkrete Grenze dieser ersten Umsetzung, keine Behauptung, alle zwölf früheren Ideen seien grundsätzlich musikalisch unmöglich.
+
 ## Erschließbarkeit gegenüber Experten-Variation
 
 Vergleich tatsächlicher Quelleninhalte je Rolle, nicht bloß Quell-IDs oder Gesamt-MIDI-Prüfsummen. A und B vereinen drei XYZ-Punkte, Experten-Spalte vereint 16 Variationen **nur am mittleren Punkt**. 64 Takte je Lauf. Daher keine prozentuale Vollständigkeits-/Überlegenheitsaussage aus den Anzahlen ableiten. Momentaufnahmen an Taktgrenzen sind eine Untergrenze und können kurze zwischenzeitliche Figuren übersehen.
