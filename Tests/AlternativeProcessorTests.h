@@ -16,7 +16,7 @@ static int testAlternativeProcessor(){
    midi.clear();{NoCHeap heap;NoAllocations guard;p->processBlock(audio,midi);}collect(midi,ledger);
    if(at==230400||at==691200||at==1152000)alternativeWait(*p);
    const int status=p->alternativeStatus.load();if(status!=lastStatus&&status==static_cast<int>(AlternativeStatus::applied))++applied;lastStatus=status;
-   CHECK(p->apvts.getRawParameterValue("variation")->load()==3);CHECK(p->currentSettings().x==.45f&&p->currentSettings().y==.75f&&p->currentSettings().z==.65f);
+   CHECK(p->diagnosticVariation.load()==3);CHECK(p->currentSettings().x==.45f&&p->currentSettings().y==.75f&&p->currentSettings().z==.65f);
   }
   CHECK(applied>0);CHECK(!ledger.broken);
   Interpretation idea;CHECK(p->currentInterpretation(idea)&&idea.valid);
@@ -39,8 +39,8 @@ static int testAlternativeProcessor(){
   CHECK(p->automaticMaterial.load()&&q->automaticMaterial.load());
   p->automaticMaterial=false;CHECK(!p->currentInterpretation(restored)); // No stale auto recipe in an expert preset before the next audio block.
   p->getStateInformation(state);q->setStateInformation(state.getData(),static_cast<int>(state.getSize()));
-  CHECK(!q->automaticMaterial.load()&&!q->currentSettings().automaticDevelopment);
-  q->automaticMaterial=true;CHECK(!q->currentInterpretation(restored));
+  CHECK(q->automaticMaterial.load()&&q->currentSettings().automaticDevelopment); // No saved expert mode.
+  q->automaticMaterial=true;
   std::cout<<"Alternative actual processor style "<<style<<": "<<applied<<" decisions, unchanged parameters, state/live/export passed\n";
  }
  return 0;
@@ -54,25 +54,28 @@ static int testAlternativeGui(const char* directory){
  std::array<std::unique_ptr<StromscoreProcessor>,2> processors;
  std::array<std::unique_ptr<juce::AudioProcessorEditor>,2> editors;
  for(int theme=0;theme<2;++theme){processors[theme]=std::make_unique<StromscoreProcessor>();auto* p=processors[theme].get();p->uiTheme=theme;editors[theme].reset(p->createEditor());auto* editor=editors[theme].get();CHECK(editor);
-  auto* a=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative"));auto* b=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative-back"));auto* expert=drumFind(*editor,"expert-variation");CHECK(a&&b&&expert);
+  auto* a=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative"));auto* b=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative-back"));auto* expert=drumFind(*editor,"expert-variation");CHECK(a&&b&&!expert);
+  for(const char* removed:{"variation","abwechslung","durchgaenge"})CHECK(!p->apvts.getParameter(removed));
+  CHECK(p->apvts.getParameter("harmonyLock"));
+  auto* hold=dynamic_cast<juce::TextButton*>(drumFind(*editor,"harmony-lock"));CHECK(hold&&hold->getBounds()==juce::Rectangle<int>(422,188,152,26));
+  hold->setToggleState(true,juce::sendNotificationSync);CHECK(p->currentSettings().harmonyLock);
+  hold->setToggleState(false,juce::sendNotificationSync);CHECK(!p->currentSettings().harmonyLock);
   auto* status=dynamic_cast<juce::Label*>(drumFind(*editor,"interpretation-status"));CHECK(status&&!b->isEnabled());
-  CHECK(status->getBounds()==juce::Rectangle<int>(256,220,122,18));
+  CHECK(status->getBounds()==juce::Rectangle<int>(256,220,142,18));
   // One real message loop drives both editors and verifies status/history
   // changes without opening the drum view or calling an editor refresh API.
   for(auto state:{AS::searching,AS::waiting,AS::applied,AS::expired,AS::unavailable,AS::backUnavailable,AS::cancelled,AS::stopped,AS::ready}){
    sequence.steps.push_back([p,state]{p->alternativeStatus=static_cast<int>(state);p->alternativeHistory=state==AS::applied?1:0;});
    sequence.steps.push_back([status,b,state]{
-    CHECK(status->getText().startsWith(juce::String::fromUTF8("SPIELART · ")));CHECK(b->isEnabled()==(state==AS::applied));
+    CHECK(status->getText().startsWith("SPIELART"));CHECK(b->isEnabled()==(state==AS::applied));
     if(state==AS::searching)CHECK(status->getText().endsWith(juce::String::fromUTF8("PRÜFT")));
     if(state==AS::waiting)CHECK(status->getText().endsWith("WARTET"));
     if(state==AS::applied)CHECK(status->getText().endsWith("OK"));
-    if(state==AS::ready)CHECK(status->getText().endsWith("AUTO"));
+    if(state==AS::ready)CHECK(status->getText()=="SPIELART");
    });
   }
-  sequence.steps.push_back([p]{p->automaticMaterial=false;});
-  sequence.steps.push_back([status]{CHECK(status->getText().endsWith("EXPERT"));});
   sequence.steps.push_back([p]{p->automaticMaterial=true;p->alternativeHistory=1;});
-  sequence.steps.push_back([=]{CHECK(status->getText().endsWith("AUTO")&&b->isEnabled());
+  sequence.steps.push_back([=]{CHECK(status->getText()=="SPIELART"&&b->isEnabled());
    CHECK(a->getButtonText()=="ALTERNATIVE"&&b->getButtonText()==juce::String::fromUTF8("ZURÜCK"));CHECK(a->getBounds()==juce::Rectangle<int>(256,240,88,24));CHECK(b->getBounds()==juce::Rectangle<int>(348,240,50,24));
    CHECK(!a->getBounds().intersects(b->getBounds()));
    bool square=false;std::function<void(juce::Component&)> scan=[&](auto& c){if(dynamic_cast<MoodPad*>(&c)){CHECK(c.getWidth()==208&&c.getHeight()==208);square=true;}for(auto* child:c.getChildren())scan(*child);};scan(*editor);CHECK(square);

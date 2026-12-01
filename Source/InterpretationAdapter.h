@@ -19,7 +19,8 @@ static bool interpretationAllowed(const composition::Interpretation& idea,const 
     const auto id=s.custom?idea.borrowed:idea.harmony;
     const int index=wendungIndex(s.genre,id,s.profile);
     if(index<0)return false;
-    if(!s.custom){const auto fit=weight(wendungAt(s.genre,index,s.profile),s);
+    if(s.harmonyLock&&s.lockedHarmony.valid&&!s.custom&&idea.harmony!=s.lockedHarmony.source)return false;
+    if(!s.custom&&!s.harmonyLock){const auto fit=weight(wendungAt(s.genre,index,s.profile),s);
         const auto ratio=retaining&&s.automaticDevelopment?s.policy.material.movementRetention:keepRatio(s);
         if(!(fit>0.f)||fit<ratio*bestWeight(s)-1e-9f)return false;}
     if((s.padPattern!=PadAuto&&idea.pad!=s.padPattern)||(s.bassPattern!=BassAuto&&idea.bass!=s.bassPattern)
@@ -49,7 +50,7 @@ composition::Interpretation proposeInterpretation(Settings s,int selector,Wendun
 {
     s.variation=selector;s.automaticDevelopment=false;cur=&s;interpretation={};pendingInterpretation={};
     const int selected=wendungIndex(s.genre,harmony,s.profile);if(selected<0){cur=nullptr;return {};}
-    if(s.custom)style=selected;else {current=selected;chordBase=0;wendungTime=time;}
+    if(s.custom)style=selected;else if(!locked.valid){current=selected;chordBase=0;wendungTime=time;}
     phraseIndex=phraseOf(time);layerUses={};layerGroup=0;layerGroupEnd={};sequences={};bassHandover={};
     EventList discarded;nowTime=time;prepareAt(time,0,s,discarded);
     auto result=captureInterpretation(s);cur=nullptr;return result;
@@ -77,7 +78,7 @@ int interpretationStyle(const Settings& s,long long salt)const
 void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
 {
     if(!pendingInterpretation.valid||time<interpretationAt)return;
-    if(!interpretationAllowed(pendingInterpretation,s)){cancelInterpretation();return;}
+    if(!interpretationAllowed(pendingInterpretation,s)||(locked.valid&&!s.custom&&pendingInterpretation.harmony!=locked.source)){cancelInterpretation();return;}
     const auto desired=pendingInterpretation;
     const bool harmonic=!s.custom&&W().id!=desired.harmony;
     if(harmonic){

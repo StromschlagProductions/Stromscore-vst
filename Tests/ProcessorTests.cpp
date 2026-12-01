@@ -52,6 +52,12 @@ void collect (const juce::MidiBuffer& midi, Counts& c)
 void setParam (StromscoreProcessor& p, const char* id, float value)
 {
     auto* prm = p.apvts.getParameter (id);
+    if(!prm){
+        const juce::String legacy(id);
+        if(legacy=="variation"){p.diagnosticVariation=juce::roundToInt(value);return;}
+        if(legacy=="abwechslung"){p.diagnosticVariety=value;return;}
+        if(legacy=="durchgaenge"){p.diagnosticPassing=value>=.5f;return;}
+    }
     CHECK (prm != nullptr);
     prm->setValueNotifyingHost (prm->convertTo0to1 (value));
 }
@@ -206,11 +212,13 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "StyleArchitectureProcessorTests.h"
 #include "BassTransitionProcessorTests.h"
 #include "AlternativeProcessorTests.h"
+#include "HarmonyLockProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
     if(argc==2&&std::string(argv[1])=="--alternatives")return testAlternativeProcessor();
+    if(argc>=2&&std::string(argv[1])=="--harmony-lock")return testHarmonyLockProcessor();
     if(argc>=2&&std::string(argv[1])=="--alternatives-gui")return testAlternativeGui(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--bass-transitions")return testBassTransitionProcessor();
     if(argc==2&&std::string(argv[1])=="--styles-v4")return testStyleArchitectureV4();
@@ -255,7 +263,7 @@ int main(int argc,char** argv)
     CHECK (p->acceptsMidi() && p->producesMidi());
 
     // Parameter-IDs
-    for (auto* id : { "key", "faerbung", "intensitaet", "unruhe", "takt", "swing", "variation", "preview", "padPattern", "bassPattern", "arpFigure", "arpRate" })
+    for (auto* id : { "key", "faerbung", "intensitaet", "unruhe", "takt", "swing", "harmonyLock", "preview", "padPattern", "bassPattern", "arpFigure", "arpRate" })
         CHECK (p->apvts.getParameter (id) != nullptr);
 
     // Bei geringem Verlauf: nur Flaeche und Bass (gehalten, also die Kanaele fuer lang); bei vollem: alle Ebenen.
@@ -402,8 +410,8 @@ int main(int argc,char** argv)
         for (int i = 1; i <= 5; ++i)
             for (auto* id : { "mute", "solo", "intensitaet" }) CHECK (p->apvts.getParameter (id + juce::String (i)) != nullptr);
         for (int i = 1; i <= 3; ++i) CHECK (p->apvts.getParameter ("follow" + juce::String (i)) != nullptr);
-        CHECK (p->apvts.getParameter ("abwechslung") != nullptr);
-        CHECK (p->apvts.getParameter ("durchgaenge") != nullptr);
+        CHECK (p->apvts.getParameter ("abwechslung") == nullptr);
+        CHECK (p->apvts.getParameter ("durchgaenge") == nullptr);
         CHECK (StromscoreProcessor::layerNames()[4] == "Gegenstimme");
         setParam (*p, "solo3", 1.0f); setParam (*p, "intensitaet3", 0.5f);
         setParam (*p, "intensitaet", 0.0f);

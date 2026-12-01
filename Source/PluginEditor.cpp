@@ -226,7 +226,7 @@ void ChordDisplay::paint (juce::Graphics& g)
     g.setFont (juce::FontOptions (13.0f, juce::Font::bold));
     g.drawText (playing ? (custom ? wendung : u8 ("Wendung: ") + wendung) : u8 ("Wiedergabe starten oder VORHÖREN einschalten"), 14, 52, w - 28, 18, juce::Justification::centredLeft);
 
-    // Woraus VARIATION an dieser Stelle waehlt
+    // Passende musikalische Nachbarn an dieser Stelle
     if (candidates.isNotEmpty())
     {
         g.setColour (dim);
@@ -778,14 +778,14 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
 
     head ("Wendungen und Akkorde");
     body ("Rechts oben steht der klingende Akkord, darunter die Wendung und ihre Akkorde. Eine Wendung dauert acht Takte. Welche Wendung kommt, hängt vom Punkt im Feld ab: An jeder Stelle kommen die Wendungen in Frage, die dort gut passen. Sie stehen in der Akkord-Anzeige unter „Hier“, die passendste zuerst. Die Akkorde stehen mit deutschen Notennamen (H statt B); ein Schrägstrich zeigt einen eigenen Basston, etwa D/C.");
-    body ("VARIATION bestimmt, welcher dieser Kandidaten in welcher Phrase drankommt und welche der bevorzugten Figuren und Bass-Muster er spielt. Die Stimmung bleibt dabei gleich, nur das Arrangement ändert sich; gleiche Nummer, gleiches Ergebnis. ABWECHSLUNG legt fest, wie viele Kandidaten es gibt: ganz links spielt immer nur die passendste Wendung, weiter rechts mischen sich auch entferntere Nachbarn hinein.");
+    body ("Stromscore wählt passende musikalische Möglichkeiten selbstständig nach Stil, Stimmung und bisheriger tatsächlicher Verwendung. Laufende Figuren und Motive behalten ihre musikalischen Bindungen. ALTERNATIVE fordert freiwillig eine andere passende Interpretation an; ZURÜCK greift eine frühere weiterhin zulässige Idee auf. SPIELART zeigt Prüfung, geplante Übernahme und Ergebnis.");
     body ("Die verfügbaren Wendungen folgen dem gewählten Stil. Neutral und die Künstlerprofile besitzen ihre bisherigen Kataloge; 80s Pop-Rock übernimmt sämtliche 39 bisherigen Pop/Rock-Wendungen einschließlich der später importierten Vorlagen. Das Infofenster zeigt die Akkorde und Muster des aktuellen Stilkatalogs.");
 
     head ("Eigene Folge");
-    body ("Mit EIGENE FOLGE spielt Stromscore deine Akkorde statt der Wendungen. Über „Bearbeiten“ legst du bis zu acht Akkorde fest, jeweils mit Grundton, Art (Dur, Moll, maj7, m7, 7, sus4, sus2, add9, m6, m(maj7), m7b5, dim7, +) und Länge in Takten. Die Grundtöne gelten unabhängig von TONART. Vorgabe ist F – C – B – G mit je 2 Takten. Die Akkorde bleiben fest, alles andere bestimmt weiter das Stimmungsfeld: Die Färbung leiht den Stil der Wendung, die am Punkt im Feld liegt, also ihre Figuren, Bass-Muster und den Rhythmus der Fläche. So spielt deine Folge zum Beispiel mit Funk-Bass und Riff oder mit Walking Bass, je nachdem, wohin du den Punkt ziehst. Welcher Stil gerade gilt, steht in der Akkord-Anzeige. Intensität und Unruhe wirken wie sonst. VARIATION wählt bei eigener Folge außerdem die Lage der Fläche: weit, eng oder ohne tiefen Grundton.");
+    body ("Mit EIGENE FOLGE spielt Stromscore deine Akkorde statt der Wendungen. Über „Bearbeiten“ legst du bis zu acht Akkorde fest, jeweils mit Grundton, Art (Dur, Moll, maj7, m7, 7, sus4, sus2, add9, m6, m(maj7), m7b5, dim7, +) und Länge in Takten. Die Grundtöne gelten unabhängig von TONART. Vorgabe ist F – C – B – G mit je 2 Takten. Die Akkorde bleiben fest, alles andere bestimmt weiter das Stimmungsfeld: Die Färbung leiht den Stil der Wendung, die am Punkt im Feld liegt, also ihre Figuren, Bass-Muster und den Rhythmus der Fläche. So spielt deine Folge zum Beispiel mit Funk-Bass und Riff oder mit Walking Bass, je nachdem, wohin du den Punkt ziehst. Welcher Stil gerade gilt, steht in der Akkord-Anzeige. Intensität und Unruhe wirken wie sonst. Die Lage und Besetzung der Fläche werden passend zur Harmonik und den Instrumenten automatisch gewählt.");
 
-    head ("TONART, TAKT, VARIATION, SWING");
-    body ("TONART legt den Grundton fest. TAKT übernimmt die Taktart aus dem Projekt oder legt sie fest (4/4, 3/4, 6/8, 5/4, 7/8, 5/8, 12/8); ungerade Takte bekommen eigene Betonungsgruppen, etwa 3+3+2+2 im 5/4. VARIATION wählt eine von sechzehn Kombinationen aus Wendungen und Figuren; gleiche Nummer, gleiches Ergebnis. SWING verschiebt die Zwischen-Achtel nach hinten, bis zum Triolen-Gefühl.");
+    head ("TONART, TAKT, SWING");
+    body ("TONART legt den Grundton fest. TAKT übernimmt die Taktart aus dem Projekt oder legt sie fest (4/4, 3/4, 6/8, 5/4, 7/8, 5/8, 12/8); ungerade Takte bekommen eigene Betonungsgruppen, etwa 3+3+2+2 im 5/4. SWING verschiebt die Zwischen-Achtel nach hinten, bis zum Triolen-Gefühl.");
 
     head ("Die sechs Rollengruppen");
     body ("Oben in jedem Kasten stehen der Name, M (Mute), S (Solo) wie in Studio One und die Lampe, die bei jedem Ton leuchtet. Bei Fläche, Bass und Akzent sind es zwei Lampen, eine je Kanal. Mute lässt die Ebene schweigen, Solo lässt nur die Solo-Ebenen spielen, auch mehrere gleichzeitig. So kannst du zum Beispiel nur mit dem Bass oder nur mit einer Fläche beginnen. Die Beschreibung jeder Ebene steht im Tooltip über ihrem Kasten.");
@@ -817,8 +817,8 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     head ("Optionale Hauptmelodie");
     body ("Die Hauptmelodie ist standardmäßig ausgeschaltet. AKTIV ermöglicht in allen acht Stilen eine eigene monophone Vordergrundstimme auf dem neunten Standardziel. LEGATO und MOTIV sind unabhängig von der Gegenstimme. Ohne MOTIV entstehen freie harmonisch passende Linien statt gezielter gespeicherter Wiederkehr. LEGATO gestaltet die Phrasierung innerhalb der Instrumentenfähigkeiten; musikalische Pausen bleiben erhalten. Die Hauptmelodie ist kein dauerhafter Lead-Zwang.");
 
-    head ("Durchgänge");
-    body ("Mit DURCHGÄNGE erklingt bei viel Intensität (ab 60 %) auf dem letzten Schlag eines Akkords kurz die Dominante des nächsten Akkords. Das zieht in den Wechsel hinein. Es gilt für Wendungen und eigene Folge und lässt sich jederzeit abschalten.");
+    head ("Harmonie halten");
+    body ("HARMONIE HALTEN bindet die gewählte Akkordfolge samt Farben und harmonischen Komponenten. Die Folge läuft weiter; das XYZ-Feld verändert Rhythmus, Textur und Ausdruck. ALTERNATIVE respektiert die gebundene Harmonik. TONART transponiert die Bindung. Ein Stilwechsel bindet die erste passende Folge des neuen Stils; Bearbeiten einer eigenen Folge übernimmt deren ausdrückliche Änderungen. Ohne Sperre werden harmonische Durchgänge nur an passenden funktionalen Übergängen eingesetzt, nicht pauschal in Farbakkorde eingefügt.");
 
     head ("Satz der Fläche");
     body ("Die Fläche ist weit gesetzt wie im Orchester: Grundton und Quinte unten, Terz und Farbtöne eine Oktave höher, bei viel Intensität mit Verdopplung oben.");
@@ -894,7 +894,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     pad.onHover = [this] (float hx, float hy)
     {
         auto st = processor.currentSettings();
-        st.x = hx; st.y = hy; st.variety = 1.0f;
+        st.x = hx; st.y = hy;
         int c[3];
         const int n = stromscore::Generator::candidates (st, c, 3);
         pad.numHover = n;
@@ -921,32 +921,12 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     content.addAndMakeVisible (pad);
 
 
-    variation.setSliderStyle (juce::Slider::IncDecButtons);
-    variation.setTextBoxStyle (juce::Slider::TextBoxLeft, false, 60, 24);
-    content.addChildComponent (variation); // Parameter retained in the expert menu.
-    alternativeButton.setComponentID("alternative");backButton.setComponentID("alternative-back");expertVariationButton.setComponentID("expert-variation");
-    alternativeButton.setButtonText("ALTERNATIVE");backButton.setButtonText(u8("ZURÜCK"));expertVariationButton.setButtonText("...");
-    for(auto* button:{&alternativeButton,&backButton,&expertVariationButton})content.addAndMakeVisible(*button);
-    alternativeButton.onClick=[this]{processor.requestInterpretation();};
-    backButton.onClick=[this]{processor.requestInterpretation(true);};
-    expertVariationButton.onClick=[this]{
-        juce::PopupMenu menu;menu.addSectionHeader("Experten-Variation (Diagnose)");
-        menu.addItem(100,u8("Automatische Materialentwicklung"),true,processor.automaticMaterial.load());
-        menu.addSeparator();
-        const int selected=juce::roundToInt(variation.getValue());
-        for(int i=1;i<=16;++i)menu.addItem(i,"Variation "+juce::String(i),true,!processor.automaticMaterial.load()&&selected==i);
-        const juce::Component::SafePointer<StromscoreEditor> safe(this);
-        menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(&expertVariationButton),[safe](int id){
-            if(!safe||id<=0)return;
-            safe->processor.automaticMaterial.store(id==100);
-            if(id<=16)safe->variation.setValue(id,juce::sendNotificationSync);
-            safe->processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));
-        });
-    };
-    alternativeButton.setTooltip(u8("Andere passende Materialwahl bei unverändertem Stil und XYZ. Die Prüfung wartet auf eine musikalische Grenze. Bei zu engem Spielraum bleibt die aktuelle Idee erhalten."));
-    backButton.setTooltip(u8("Die vorherige übernommene Idee an der jetzigen Zeitposition aufgreifen. Kein Zurückspulen. Sitzungsverlauf, maximal acht Entscheidungen."));
-    expertVariationButton.setTooltip(u8("Die bisherige Variation bleibt vorübergehend als Expertenfunktion erhalten."));
-    variationAttachment = std::make_unique<APVTS::SliderAttachment> (processor.apvts, "variation", variation);
+    alternativeButton.setComponentID("alternative");backButton.setComponentID("alternative-back");
+    alternativeButton.setButtonText("ALTERNATIVE");backButton.setButtonText(u8("ZURÜCK"));
+    content.addAndMakeVisible(alternativeButton);content.addAndMakeVisible(backButton);
+    alternativeButton.onClick=[this]{processor.requestInterpretation();};backButton.onClick=[this]{processor.requestInterpretation(true);};
+    alternativeButton.setTooltip(u8("Eine andere passende Interpretation derselben Stimmung. Bei gehaltener Harmonie bleibt deren Akkordfolge erhalten."));
+    backButton.setTooltip(u8("Die vorherige weiterhin zulässige Idee aufgreifen, ohne zurückzuspulen."));
 
     swing.setSliderStyle (juce::Slider::LinearHorizontal);
     swing.setTextBoxStyle (juce::Slider::TextBoxRight, false, 50, 20);
@@ -971,12 +951,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     keyAttachment = std::make_unique<APVTS::ComboBoxAttachment> (processor.apvts, "key", keyBox);
     meterAttachment = std::make_unique<APVTS::ComboBoxAttachment> (processor.apvts, "takt", meterBox);
 
-    label (varietyLabel, "ABWECHSLUNG", juce::Justification::centredLeft);
-    variety.setSliderStyle (juce::Slider::LinearHorizontal);
-    variety.setTextBoxStyle (juce::Slider::TextBoxRight, false, 50, 20);
-    content.addAndMakeVisible (variety);
-    varietyAttachment = std::make_unique<APVTS::SliderAttachment> (processor.apvts, "abwechslung", variety);
-    variety.setTooltip (u8 ("Wie viele passende Wendungen sich abwechseln. Ganz links: immer nur die passendste. Weiter rechts: auch entferntere Nachbarn. Welche gerade in Frage kommen, steht in der Akkord-Anzeige unter „Hier“."));
+
 
     changeBox.addItemList (StromscoreProcessor::changeNames(), 1);
     content.addAndMakeVisible (changeBox);
@@ -992,11 +967,12 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     infoButton.onClick = [this] { showWendungInfo(); }; content.addAndMakeVisible (infoButton);
     editButton.setButtonText (u8 ("…"));
     editButton.setName ("Bearbeiten");
-    passingButton.setButtonText (u8 ("Durchgänge"));
-    passingButton.setClickingTogglesState (true);
-    content.addAndMakeVisible (passingButton);
-    passingAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "durchgaenge", passingButton);
-    passingButton.setTooltip (u8 ("Bei viel Intensität (ab 60 %) erklingt auf dem letzten Schlag eines Akkords kurz die Dominante des nächsten Akkords, als Durchgang. Gilt für Wendungen und eigene Folge."));
+    harmonyLockButton.setButtonText (u8 ("HARMONIE HALTEN"));
+    harmonyLockButton.setComponentID("harmony-lock");
+    harmonyLockButton.setClickingTogglesState (true);
+    content.addAndMakeVisible (harmonyLockButton);
+    harmonyLockAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "harmonyLock", harmonyLockButton);
+    harmonyLockButton.setTooltip(u8("Die aktuelle Akkordfolge samt Farben und harmonischen Komponenten halten. Die Folge läuft weiter; XYZ verändert ihre Ausgestaltung. Tonart transponiert die Bindung; Stilwechsel oder Bearbeitung einer eigenen Folge bindet deren neues Material."));
     editButton.onClick = [this] { slots.setVisible (! slots.isVisible()); if (slots.isVisible()) slots.toFront (false); };
     content.addAndMakeVisible (editButton);
     for (int i = 0; i < stromscore::kMaxChords; ++i)
@@ -1303,7 +1279,6 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     editButton.setTooltip (u8 ("Eigene Akkordfolge bearbeiten: bis zu acht Akkorde mit Grundton, Art und Länge."));
     keyBox.setTooltip (u8 ("Grundton der Tonart."));
     meterBox.setTooltip (u8 ("Taktart: vom Projekt übernehmen oder fest einstellen. Ungerade Takte bekommen eigene Betonungen."));
-    variation.setTooltip (u8 ("Expertenvergleich: Sechzehn bisherige Auswahlkombinationen. Die automatische Materialentwicklung ist im Menü wieder einschaltbar."));
     swing.setTooltip (u8 ("Verschiebt die Zwischen-Achtel nach hinten, bis zum Triolen-Gefühl."));
     previewButton.setTooltip (u8 ("Einfacher Testklang im Plugin. Spielt auch ohne Wiedergabe mit eigener Uhr (nur der Testklang, kein MIDI)."));
     chordDisplay.setTooltip (u8 ("Der klingende Akkord, darunter die Wendung (acht Takte) oder deine eigene Folge und ihre Akkorde. Unten Färbung, Intensität und Unruhe: Die Balken lassen sich mit der Maus ziehen. Ab 80 % Unruhe, wo der Riss einsetzt, wird der Balken rot."));
@@ -1350,9 +1325,9 @@ void StromscoreEditor::updateInterpretationStatus()
 {
     using AS=stromscore::composition::AlternativeStatus;
     const auto state=static_cast<AS>(processor.alternativeStatus.load());
-    const char* status=state==AS::searching?"PRÜFT":state==AS::waiting?"WARTET":state==AS::applied?"OK":state==AS::expired?"ZU SPÄT":state==AS::unavailable?"KEINE":state==AS::backUnavailable?"KEINE":state==AS::cancelled?"ABBRUCH":state==AS::stopped?"STARTEN":processor.automaticMaterial.load()?"AUTO":"EXPERT";
-    const char* detail=state==AS::searching?"Passende Alternative wird geprüft.":state==AS::waiting?"Die Entscheidung wartet auf ihren musikalischen Einsatz.":state==AS::applied?"Die Entscheidung wurde übernommen.":state==AS::expired?"Das geprüfte Einsatzfenster ist abgelaufen.":state==AS::unavailable?"Keine andere passende Interpretation gefunden.":state==AS::backUnavailable?"Die vorherige Entscheidung ist hier nicht zulässig.":state==AS::cancelled?"Die Auswahl wurde abgebrochen.":state==AS::stopped?"Für die Auswahl die Wiedergabe starten.":processor.automaticMaterial.load()?"Automatische Materialentwicklung aktiv.":"Vorübergehender Expertenvergleich mit nummerierter Variation.";
-    variationLabel.setText(u8("SPIELART · ")+u8(status),juce::dontSendNotification);
+    const char* status=state==AS::searching?"PRÜFT":state==AS::waiting?"WARTET":state==AS::applied?"OK":state==AS::expired?"ZU SPÄT":state==AS::unavailable?"KEINE":state==AS::backUnavailable?"KEINE":state==AS::cancelled?"ABBRUCH":state==AS::stopped?"STARTEN":"";
+    const char* detail=state==AS::searching?"Passende Alternative wird geprüft.":state==AS::waiting?"Die Entscheidung wartet auf ihren musikalischen Einsatz.":state==AS::applied?"Die Entscheidung wurde übernommen.":state==AS::expired?"Das geprüfte Einsatzfenster ist abgelaufen.":state==AS::unavailable?"Keine andere passende Interpretation gefunden.":state==AS::backUnavailable?"Die vorherige Entscheidung ist hier nicht zulässig.":state==AS::cancelled?"Die Auswahl wurde abgebrochen.":state==AS::stopped?"Für die Auswahl die Wiedergabe starten.":"Die musikalische Auswahl folgt Stil, Stimmung und bisheriger Entwicklung.";
+    variationLabel.setText(status[0]?u8("SPIELART · ")+u8(status):juce::String("SPIELART"),juce::dontSendNotification);
     variationLabel.setTooltip(u8(detail));
     backButton.setEnabled(processor.alternativeHistory.load()>0);
 }
@@ -1522,7 +1497,8 @@ void StromscoreEditor::timerCallback()
     if (chordDisplay.playing)
     {
         const auto custom = stromscore::customWendung (settings);
-        const auto& wd = w == stromscore::kCustomWendung ? custom : stromscore::wendungAt (gen, w,settings.profile);
+        auto wd = w == stromscore::kCustomWendung ? custom : stromscore::wendungAt (gen, w,settings.profile);
+        if(settings.harmonyLock&&settings.lockedHarmony.valid&&settings.lockedHarmony.profile==settings.profile&&settings.lockedHarmony.source==wd.id){wd.n=settings.lockedHarmony.count;for(int i=0;i<wd.n;++i)wd.ch[i]=settings.lockedHarmony.chords[static_cast<size_t>(i)];}
         auto withComponents=[&](juce::String primary){
             if(gen==stromscore::GenreScore&&w!=stromscore::kCustomWendung&&settings.policy.layers.enabled)
                 for(int i=0;i<settings.policy.layers.harmonyCount;++i){const auto& b=settings.policy.layers.harmonies[i];
@@ -1715,7 +1691,7 @@ void StromscoreEditor::applyTheme()
     look.setColour (juce::TooltipWindow::textColourId, theme.text);
     look.setColour (juce::TooltipWindow::outlineColourId, theme.accent.withAlpha (0.6f));
 
-    for (auto* l : { &padLabel, &varietyLabel, &profileLabel, &keyLabel, &meterLabel, &variationLabel, &swingLabel, &chordLabel, &changeLabel, &customLabel,
+    for (auto* l : { &padLabel, &profileLabel, &keyLabel, &meterLabel, &variationLabel, &swingLabel, &chordLabel, &changeLabel, &customLabel,
                      &sceneLabel, &driveLabel, &entryLabel, &lengthLabel, &endLabel, &startLabel, &durLabel, &curveLabel })
         l->setColour (juce::Label::textColourId, theme.dim);
     sceneStatus.setColour (juce::Label::textColourId, theme.text);
@@ -1855,7 +1831,7 @@ void StromscoreEditor::resized()
     keyBox.setBounds(256,148,142,24);
     meterLabel.setBounds(256,174,142,18);
     meterBox.setBounds(256,194,142,24);
-    variationLabel.setBounds(256,220,122,18);expertVariationButton.setBounds(380,220,18,18);
+    variationLabel.setBounds(256,220,142,18);
     alternativeButton.setBounds(256,240,88,24);backButton.setBounds(348,240,50,24);
     swingLabel.setBounds(256,266,142,18);
     swing.setBounds(252,286,150,24);
@@ -1866,9 +1842,7 @@ void StromscoreEditor::resized()
     customLabel.setBounds (422, 136, 150, 18);
     customButton.setBounds (422, 156, 116, 26);
     editButton.setBounds (542, 156, 32, 26);
-    passingButton.setBounds (422, 188, 152, 26);
-    varietyLabel.setBounds (422, 222, 150, 18);
-    variety.setBounds (418, 240, 160, 24);
+    harmonyLockButton.setBounds (422, 188, 152, 26);
     previewButton.setBounds (422, 280, 94, 26);
     midiDrag.setBounds (520, 280, 54, 26);
 

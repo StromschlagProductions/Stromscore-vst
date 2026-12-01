@@ -1,5 +1,6 @@
 #include "PluginProcessor.h"
 #include "InterpretationState.h"
+#include "HarmonyLockState.h"
 #include "PluginEditor.h"
 
 namespace
@@ -114,7 +115,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "unruhe", 1 }, "Unruhe", NormalisableRange<float> (0.0f, 1.0f), 0.0f, percent()));
     layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "takt", 1 }, "Takt", meterNames(), 0));
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "swing", 1 }, "Swing", NormalisableRange<float> (0.0f, 1.0f), 0.0f, percent()));
-    layout.add (std::make_unique<AudioParameterInt> (ParameterID { "variation", 1 }, "Variation", 1, 16, 1));
+    layout.add(std::make_unique<AudioParameterBool>(ParameterID{"harmonyLock",1},"Harmonie halten",false));
     const auto signedPercent = AudioParameterFloatAttributes()
         .withStringFromValueFunction ([] (float v, int) { const int p = roundToInt (v * 100.0f); return (p > 0 ? "+" : p < 0 ? String (CharPointer_UTF8 ("\xe2\x88\x92")) : String (CharPointer_UTF8 ("\xc2\xb1"))) + String (std::abs (p)) + " %"; })
         .withValueFromStringFunction ([] (const String& t) { const auto c = t.replace (CharPointer_UTF8 ("\xe2\x88\x92"), "-").retainCharacters ("-0123456789.,").replaceCharacter (',', '.'); return jlimit (-1.0f, 1.0f, c.getFloatValue() / 100.0f); });
@@ -126,12 +127,10 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
         layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "intensitaet" + n, 1 }, layerNames()[i] + u8 (" Intensität"),
             NormalisableRange<float> (-1.0f, 1.0f), 0.0f, signedPercent));
     }
-    layout.add (std::make_unique<AudioParameterBool> (ParameterID { "durchgaenge", 1 }, u8 ("Durchgänge"), false));
     layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "genre", 1 }, "Genre (3.0 Import, ohne Funktion)", genreNames(), 0, juce::AudioParameterChoiceAttributes().withAutomatable(false).withMeta(true)));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumMute", 1 }, "Drums Mute", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumSolo", 1 }, "Drums Solo", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "dynamikCc", 1 }, "Dynamik per CC", false));
-    layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "abwechslung", 1 }, "Abwechslung", NormalisableRange<float> (0.0f, 1.0f), 0.5f, percent()));
     for (int i = 0; i < 3; ++i)
         layout.add (std::make_unique<AudioParameterBool> (ParameterID { "follow" + String (i + 1), 1 },
             layerNames()[i] + " folgt den Akkorden", true));
@@ -238,7 +237,7 @@ StromscoreProcessor::StromscoreProcessor()
     }
     pMeter = apvts.getRawParameterValue ("takt");
     pSwing = apvts.getRawParameterValue ("swing");
-    pVariation = apvts.getRawParameterValue ("variation");
+    pHarmonyLock=apvts.getRawParameterValue("harmonyLock");
     pPreview = apvts.getRawParameterValue ("preview");
     pDrumMute=apvts.getRawParameterValue("drumMute");pDrumSolo=apvts.getRawParameterValue("drumSolo");
     for (int i = 0; i < stromscore::kNumLayers; ++i)
@@ -248,8 +247,6 @@ StromscoreProcessor::StromscoreProcessor()
         pSolo[i] = apvts.getRawParameterValue ("solo" + n);
         pLayerIntensity[i] = apvts.getRawParameterValue ("intensitaet" + n);
     }
-    pVariety = apvts.getRawParameterValue ("abwechslung");
-    pPassing = apvts.getRawParameterValue ("durchgaenge");
     pDynamics = apvts.getRawParameterValue ("dynamikCc");
     for (int i = 0; i < 3; ++i) pFollow[i] = apvts.getRawParameterValue ("follow" + juce::String (i + 1));
     pPad = apvts.getRawParameterValue ("padPattern");
@@ -340,7 +337,6 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     s.meterDen = m == 0 ? (int) (signature & 0xffff) : dens[m];
     if (s.meterDen != 1 && s.meterDen != 2 && s.meterDen != 4 && s.meterDen != 8 && s.meterDen != 16) s.meterDen = 4;
     s.swing = pSwing->load();
-    s.variation = juce::roundToInt (pVariation->load());
     s.automaticDevelopment=automaticMaterial.load(std::memory_order_relaxed);
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
@@ -348,8 +344,8 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
         s.solo[i] = pSolo[i]->load() >= 0.5f;
         s.layerIntensity[i] = pLayerIntensity[i]->load();
     }
-    s.variety = pVariety->load();
-    s.passing = pPassing->load() >= 0.5f;
+    s.harmonyLock=pHarmonyLock->load()>=.5f;
+    if(!s.automaticDevelopment){s.variation=diagnosticVariation.load();s.variety=diagnosticVariety.load();s.passing=diagnosticPassing.load();}
     s.dynamics = pDynamics->load() >= 0.5f;
     s.ccDynamics = ccOut[0].load();
     if (s.ccDynamics < 0 || s.ccDynamics > 119) s.ccDynamics = 0;
@@ -412,6 +408,10 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     // Like an unavailable melody, a disabled drum module does not join the solo group.
     if(drums.outputEnabled()&&pDrumSolo->load()>=.5f&&!stromscore::hasSolo(s))
         for(auto& mute:s.mute)mute=true;
+    if(s.harmonyLock){
+        if(restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire))harmonyLockRestore.read(s.lockedHarmony);
+        else harmonyLockView.read(s.lockedHarmony);
+    }
     return s;
 }
 
@@ -653,6 +653,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if(t.playing||!withPreview){
         alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
         interpretationView.publish({generator.activeInterpretation(),settings.automaticDevelopment});
+        harmonyLockView.publish(generator.harmonyLockMaterial());
     }
     if (events.overflow)
     {
@@ -683,6 +684,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         alternatives.after(previewGenerator,own,audio.getNumSamples());
         alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
         interpretationView.publish({previewGenerator.activeInterpretation(),settings.automaticDevelopment});
+        harmonyLockView.publish(previewGenerator.harmonyLockMaterial());
         previewPpq += (double) audio.getNumSamples() / (own.sampleRate * 60.0 / own.bpm);
         publish (previewGenerator, true);
         wendung.store (previewGenerator.wendung());
@@ -945,7 +947,11 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
     state.setProperty("styleSchema",4,nullptr);
-    state.setProperty("automaticMaterial",automaticMaterial.load(),nullptr);
+    state.removeProperty("automaticMaterial",nullptr);
+    for(const char* obsolete:{"variation","abwechslung","durchgaenge"}){auto old=state.getChildWithProperty("id",obsolete);if(old.isValid())state.removeChild(old,nullptr);}
+    auto oldLock=state.getChildWithName("HARMONY_LOCK");if(oldLock.isValid())state.removeChild(oldLock,nullptr);
+    const auto locked=currentSettings().lockedHarmony;
+    if(locked.valid)state.addChild(harmonyLockState(locked),-1,nullptr);
     auto oldIdea=state.getChildWithName("INTERPRETATION");if(oldIdea.isValid())state.removeChild(oldIdea,nullptr);
     stromscore::composition::Interpretation idea;
     if(currentInterpretation(idea)&&idea.valid)state.addChild(interpretationState(idea),-1,nullptr);
@@ -979,7 +985,9 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
-            automaticMaterial.store(static_cast<bool>(state.getProperty("automaticMaterial",true)));
+            automaticMaterial.store(true);
+            for(const char* obsolete:{"variation","abwechslung","durchgaenge"}){auto old=state.getChildWithProperty("id",obsolete);if(old.isValid())state.removeChild(old,nullptr);}
+            state.removeProperty("automaticMaterial",nullptr);
             // 3.0 had two independent controls. Import their actual musical context once.
             if(static_cast<int>(state.getProperty("styleSchema",0))<4)
             {
@@ -1019,6 +1027,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             driveGeneration.fetch_add (1); driveArrived.store (false); driveOutcome.store (0);
             handOverPending.store (false);
             inHandOver.store (false);
+            harmonyLockRestore.publish(harmonyLockFromState(state.getChildWithName("HARMONY_LOCK")));
             interpretationRestore.publish({interpretationFromState(state.getChildWithName("INTERPRETATION")),automaticMaterial.load()});
             restoreRevision.fetch_add(1,std::memory_order_release);
             flushPending.store (true);

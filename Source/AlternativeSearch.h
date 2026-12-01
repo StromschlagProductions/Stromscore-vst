@@ -15,7 +15,7 @@ public:
     void begin(const Generator& live,const Settings& s,const Transport& t,const Idea* back,
                const std::array<uint64_t,16>& visited,int count,uint64_t ordinal){
         using namespace musicaltime;
-        context=s;transport=t;returning=back!=nullptr;requestedBack=back?*back:Idea{};
+        context=s;if(s.harmonyLock)context.lockedHarmony=live.harmonyLockMaterial();transport=t;returning=back!=nullptr;requestedBack=back?*back:Idea{};
         attempts=0;rejectedFit=rejectedSilent=rejectedRecent=rejectedEligibility=0;candidate={};selectedFingerprint=0;recent=visited;recentSize=count;generation=ordinal;
         baseline=live;previous=baseline.captureInterpretation(s);referenceKnown=false;
         const auto bar=sixteenth*Meter::from(s.meterNum,s.meterDen).len;
@@ -55,7 +55,9 @@ public:
             else{
                 if(attempts==attemptLimit){phase=0;status=Status::unavailable;return;}
                 std::array<int,kMaxWendungen> choices{};
-                const int n=Generator::candidates(context,choices.data(),static_cast<int>(choices.size()));
+                int n=0;
+                if(context.harmonyLock&&context.lockedHarmony.valid&&!context.custom){const int index=wendungIndex(context.genre,context.lockedHarmony.source,context.profile);if(index>=0)choices[n++]=index;}
+                else n=Generator::candidates(context,choices.data(),static_cast<int>(choices.size()));
                 if(!n){phase=0;status=Status::unavailable;return;}
                 const auto ordinal=(generation-1)*attemptLimit+static_cast<unsigned>(attempts);
                 const auto id=wendungAt(context.genre,choices[ordinal%static_cast<unsigned>(n)],context.profile).id;

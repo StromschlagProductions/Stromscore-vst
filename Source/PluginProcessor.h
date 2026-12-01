@@ -73,7 +73,9 @@ public:
     static constexpr const char* kAxisIds[3] = { "faerbung", "intensitaet", "unruhe" };
 
     juce::AudioProcessorValueTreeState apvts;
-    std::atomic<bool> automaticMaterial{true}; // Expert comparison mode, not a new creative parameter.
+    // Internal regression inputs only: never an APVTS parameter, GUI mode or project setting.
+    std::atomic<bool> automaticMaterial{true};
+    std::atomic<int> diagnosticVariation{1};std::atomic<float> diagnosticVariety{.5f};std::atomic<bool> diagnosticPassing{false};
     void requestInterpretation(bool back=false) {
         const auto n=alternativeSerial.fetch_add(1,std::memory_order_relaxed)+1;
         alternativeRequest.store((n<<2)|(back?2u:1u),std::memory_order_release);
@@ -173,6 +175,7 @@ private:
     struct InterpretationView {stromscore::composition::Interpretation idea;bool automatic=true;};
     stromscore::composition::ValueMailbox<InterpretationView> interpretationView;
     stromscore::composition::ValueMailbox<InterpretationView> interpretationRestore;
+    stromscore::composition::ValueMailbox<stromscore::LockedHarmony> harmonyLockView,harmonyLockRestore;
     std::atomic<uint64_t> restoreRevision{0},restoredRevision{0};
     std::atomic<uint64_t> alternativeRequest{0},alternativeSerial{0};
     uint64_t alternativeConsumed=0;
@@ -204,9 +207,9 @@ private:
     std::atomic<float> pendingMidiAxis[3] { { -1.0f }, { -1.0f }, { -1.0f } };
     std::atomic<float>* pProfile = nullptr;
     std::atomic<float>* pKey = nullptr; std::atomic<float>* pAxis[3] {}; std::atomic<float>* pMeter = nullptr;
-    std::atomic<float>* pSwing = nullptr; std::atomic<float>* pVariation = nullptr; std::atomic<float>* pPreview = nullptr;
+    std::atomic<float>* pSwing = nullptr; std::atomic<float>* pPreview = nullptr;
     std::atomic<float>* pMute[stromscore::kNumLayers] {}; std::atomic<float>* pSolo[stromscore::kNumLayers] {};
-    std::atomic<float>* pLayerIntensity[stromscore::kNumLayers] {}; std::atomic<float>* pVariety = nullptr; std::atomic<float>* pPassing = nullptr; std::atomic<float>* pDynamics = nullptr; std::atomic<float>* pFollow[3] {};
+    std::atomic<float>* pLayerIntensity[stromscore::kNumLayers] {}; std::atomic<float>* pHarmonyLock = nullptr; std::atomic<float>* pDynamics = nullptr; std::atomic<float>* pFollow[3] {};
     std::atomic<float>* pPad = nullptr; std::atomic<float>* pBass = nullptr; std::atomic<float>* pArp = nullptr; std::atomic<float>* pRate = nullptr;
     std::atomic<float>* pChange = nullptr; std::atomic<float>* pOctave[stromscore::kNumLayers] {};
     std::atomic<float>* pRangeOn[stromscore::kNumRanges] {}; std::atomic<float>* pRangeLo[stromscore::kNumRanges] {}; std::atomic<float>* pRangeHi[stromscore::kNumRanges] {};

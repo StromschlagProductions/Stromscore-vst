@@ -1,0 +1,11 @@
+Test project /workspace/work/stromscore-4-build
+    Start  98: ProcessorHarmonyLock
+1/3 Test  #98: ProcessorHarmonyLock .............   Passed    0.52 sec
+    Start  99: ProcessorAlternatives
+2/3 Test  #99: ProcessorAlternatives ............   Passed    1.39 sec
+    Start 100: ProcessorAlternativesGui
+3/3 Test #100: ProcessorAlternativesGui .........   Passed    3.33 sec
+
+100% tests passed out of 3
+
+Total Test time (real) =   5.25 sec

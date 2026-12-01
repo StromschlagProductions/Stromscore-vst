@@ -458,19 +458,16 @@ private:
     MoodPad pad;
     std::unique_ptr<juce::ParameterAttachment> axisAttachment[3];
 
-    juce::Label varietyLabel;
-    juce::Slider variety;
-    std::unique_ptr<APVTS::SliderAttachment> varietyAttachment;
     juce::Label padLabel, profileLabel, keyLabel, meterLabel, variationLabel, swingLabel, chordLabel, changeLabel, customLabel;
-    juce::Slider variation, swing;
-    juce::TextButton alternativeButton,backButton,expertVariationButton;
-    std::unique_ptr<APVTS::SliderAttachment> variationAttachment, swingAttachment;
+    juce::Slider swing;
+    juce::TextButton alternativeButton,backButton;
+    std::unique_ptr<APVTS::SliderAttachment> swingAttachment;
     juce::ComboBox profileBox, keyBox, meterBox, changeBox;
     std::unique_ptr<juce::ParameterAttachment> profileAttachment;
     std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;
-    juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, passingButton;
+    juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, harmonyLockButton;
     MidiDragBox midiDrag;
-    std::unique_ptr<APVTS::ButtonAttachment> previewAttachment, customAttachment, passingAttachment;
+    std::unique_ptr<APVTS::ButtonAttachment> previewAttachment, customAttachment, harmonyLockAttachment;
     SlotPanel slots;
     std::unique_ptr<APVTS::ComboBoxAttachment> slotAttachment[3 * stromscore::kMaxChords];
     ChordDisplay chordDisplay;
