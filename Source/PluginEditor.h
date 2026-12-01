@@ -318,6 +318,10 @@ public:
 class StromLook : public juce::LookAndFeel_V4
 {
 public:
+    juce::Font getTextButtonFont(juce::TextButton& button,int height) override {
+        if(button.getComponentID()=="alternative"||button.getComponentID()=="alternative-back")return juce::Font(juce::FontOptions(11.0f));
+        return juce::LookAndFeel_V4::getTextButtonFont(button,height);
+    }
     static int arrowWidth (int height) { return height <= 24 ? 18 : 30; }
     juce::Font getComboBoxFont (juce::ComboBox& box) override
     { return juce::Font (juce::FontOptions (juce::jmin (16.0f, (float) box.getHeight() * (box.getHeight() <= 24 ? 0.58f : 0.62f)))); }
@@ -458,6 +462,7 @@ private:
     std::unique_ptr<APVTS::SliderAttachment> varietyAttachment;
     juce::Label padLabel, profileLabel, keyLabel, meterLabel, variationLabel, swingLabel, chordLabel, changeLabel, customLabel;
     juce::Slider variation, swing;
+    juce::TextButton alternativeButton,backButton,expertVariationButton;
     std::unique_ptr<APVTS::SliderAttachment> variationAttachment, swingAttachment;
     juce::ComboBox profileBox, keyBox, meterBox, changeBox;
     std::unique_ptr<juce::ParameterAttachment> profileAttachment;

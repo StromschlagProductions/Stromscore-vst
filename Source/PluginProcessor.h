@@ -1,6 +1,7 @@
 #pragma once
 #include <juce_audio_utils/juce_audio_utils.h>
 #include "ScoreEngine.h"
+#include "AlternativeSession.h"
 #include "DrumState.h"
 #include "DrumMidiMerge.h"
 #include <bitset>
@@ -72,6 +73,17 @@ public:
     static constexpr const char* kAxisIds[3] = { "faerbung", "intensitaet", "unruhe" };
 
     juce::AudioProcessorValueTreeState apvts;
+    void requestInterpretation(bool back=false) {
+        const auto n=alternativeSerial.fetch_add(1,std::memory_order_relaxed)+1;
+        alternativeRequest.store((n<<2)|(back?2u:1u),std::memory_order_release);
+    }
+    std::atomic<int> alternativeStatus{0},alternativeHistory{0};
+    bool currentInterpretation(stromscore::composition::Interpretation& idea)const{
+        const bool available=restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire)
+            ?interpretationRestore.read(idea):interpretationView.read(idea);
+        return available&&(!idea.valid||stromscore::Generator::interpretationAllowed(idea,currentSettings()));
+    }
+    bool interpretationSearchFinished()const{return alternatives.searchFinished();}
     DrumState drums;
     std::atomic<int> drumPlayhead{-1};
     std::atomic<float> drumActivity{0.0f};
@@ -153,6 +165,12 @@ private:
     void passThrough (const juce::MidiBuffer& incoming, juce::MidiBuffer& out, int numSamples);
 
     stromscore::Generator generator;
+    stromscore::AlternativeSession alternatives;
+    stromscore::composition::ValueMailbox<stromscore::composition::Interpretation> interpretationView;
+    stromscore::composition::ValueMailbox<stromscore::composition::Interpretation> interpretationRestore;
+    std::atomic<uint64_t> restoreRevision{0},restoredRevision{0};
+    std::atomic<uint64_t> alternativeRequest{0},alternativeSerial{0};
+    uint64_t alternativeConsumed=0;
     std::bitset<128> thruSounding[16];
     int thruActiveMask = 0;
     std::atomic<int> auditionNoteReq { -1 }, auditionMaskReq { 0 };

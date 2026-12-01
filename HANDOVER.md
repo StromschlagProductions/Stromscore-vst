@@ -1,3 +1,17 @@
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 05 in Endprüfung
+
+Aktiver Auftrag: musikalische ALTERNATIVE und ZURÜCK auf `develop/stromscore-4.0`, Referenz `fa3da47`. Die bisherigen Entwicklungsstopps unten sind historisch; Auftrag 05 ist ausdrücklich beauftragt. Keine Folgepakete, kein Release/Tag/Main-/Homepage-/Bundle-Eingriff.
+
+Implementierung vorhanden: explizite stabile Materialpläne, begrenzte isolierte Suche mit derselben Engine auf eigenem Hilfsthread, feste musikalische Übernahmegrenze, achtstufiger tatsächlicher Entscheidungsverlauf, GUI-Buttons mit Status und Experten-Variation, gesicherte Zustandsübergabe und aktuelle Auswahl im Projekt/MIDI-Export. Keine Änderung von XYZ, Stil, Variation, Benutzerakkorden, manuellen Spielweisen oder Transportposition. Motivgedächtnis und musikalischer Fortschritt werden nicht zurückgesetzt. Die Harmonie erhält ein begrenztes Präsentationsfenster; anschließend bleibt natürliche Entwicklung erhalten.
+
+Zusätzliche Sicherheitsprüfungen: tatsächlich klingende Tonklassen und Folgeanschläge statt bloßer IDs/Velocity/Kanäle/Oktaven/Neuanschlag am Übernahmepunkt; harmonische Anker-Alias-IDs normalisiert; laufende Vordergrundnoten dürfen keine unzulässige neue Harmonie erhalten; bestehende Sequencer-Übergangsursprünge wiederverwendet; veraltete/zu spät geprüfte Anfragen werden ausdrücklich abgelehnt. Mailboxen arbeiten ohne Warten/Heap im Audiopfad, getrennte Instanzen und Writer-/Reader-Besitz.
+
+Vorprüfungen (noch nicht die finale Freigabe dieses Quellstands): tatsächlicher Prozessor bei allen acht Stilen mit zwei Alternativen und Rückkehr sowie State-/Live-/Export-Gleichheit erfolgreich. Weitere gezielte Grenz-, Determinismus-, Register-, Takt-/Tempo-/Swing-, Ownership- und Nachrichtentests ergänzt. Abschließender einzelner Neuaufbau und vollständige Qualifikation sind noch offen; keine bestandene musikalische Hörabnahme behaupten.
+
+Nächste Schritte ausschließlich innerhalb Auftrag 05: finale lokale Tests und 736 bytegleiche No-Command-Vergleiche zu `fa3da47`; kontinuierliche A/B-MIDI-/Materialanalyse und Performance-Nachweis; vollständige CI/ASan/UBSan und Windows/pluginval 8; Dokumentation, Entwicklungsbranch pushen und geprüften 4.0-DEV-Download liefern. Bericht: `docs/development/4.0/IMPLEMENTATION_05.md`. Diagnosewerkzeuge: `tools/alternative_probe.cpp`, `tools/alternative_performance.cpp`, `scripts/analyze_alternatives.py`.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 04 technisch abgeschlossen
 
 Produktquellstand `3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955`, Source-Baum `6b3e57d11e61db65ece2d31e1d4f9e6cbc5325dd`, eingefroren. Referenz `4c63314` / Produkt aus Auftrag 03 `2492ea7`. Engine-Thread-API `Generator::musicalState()` beschreibt getrennt musikalische Identität, Entwicklung, vorhandene Ausführungsansprüche und tatsächliche Kern-MIDI-Beiträge. Keine neue musikalische Auswahl, GUI, Parallelengine oder Notenverwaltung. Keine Rohzeiger im Snapshot; keine automatische Kopie der 22184 Bytes je leerem Audioblock.

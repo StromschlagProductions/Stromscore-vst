@@ -872,7 +872,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     label (profileLabel, "STIL", juce::Justification::centredLeft);
     label (keyLabel, "TONART", juce::Justification::centredLeft);
     label (meterLabel, "TAKT", juce::Justification::centredLeft);
-    label (variationLabel, "VARIATION", juce::Justification::centredLeft);
+    label (variationLabel, "SPIELART", juce::Justification::centredLeft);
     label (swingLabel, "SWING", juce::Justification::centredLeft);
     label (chordLabel, "AKKORD", juce::Justification::centredLeft);
     label (changeLabel, "WECHSEL", juce::Justification::centredLeft);
@@ -922,7 +922,23 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
     variation.setSliderStyle (juce::Slider::IncDecButtons);
     variation.setTextBoxStyle (juce::Slider::TextBoxLeft, false, 60, 24);
-    content.addAndMakeVisible (variation);
+    content.addChildComponent (variation); // Parameter retained in the expert menu.
+    alternativeButton.setComponentID("alternative");backButton.setComponentID("alternative-back");expertVariationButton.setComponentID("expert-variation");
+    alternativeButton.setButtonText("ALTERNATIVE");backButton.setButtonText(u8("ZURÜCK"));expertVariationButton.setButtonText("...");
+    for(auto* button:{&alternativeButton,&backButton,&expertVariationButton})content.addAndMakeVisible(*button);
+    alternativeButton.onClick=[this]{processor.requestInterpretation();};
+    backButton.onClick=[this]{processor.requestInterpretation(true);};
+    expertVariationButton.onClick=[this]{
+        juce::PopupMenu menu;menu.addSectionHeader("Experten-Variation (Diagnose)");
+        const int selected=juce::roundToInt(variation.getValue());
+        for(int i=1;i<=16;++i)menu.addItem(i,"Variation "+juce::String(i),true,selected==i);
+        menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(&expertVariationButton),[safe=juce::Component::SafePointer<StromscoreEditor>(this)](int id){
+            if(safe&&id>0)safe->variation.setValue(id,juce::sendNotificationSync);
+        });
+    };
+    alternativeButton.setTooltip(u8("Andere passende Materialwahl bei unverändertem Stil und XYZ. Die Prüfung wartet auf eine musikalische Grenze. Bei zu engem Spielraum bleibt die aktuelle Idee erhalten."));
+    backButton.setTooltip(u8("Die vorherige übernommene Idee an der jetzigen Zeitposition aufgreifen. Kein Zurückspulen. Sitzungsverlauf, maximal acht Entscheidungen."));
+    expertVariationButton.setTooltip(u8("Die bisherige Variation bleibt vorübergehend als Expertenfunktion erhalten."));
     variationAttachment = std::make_unique<APVTS::SliderAttachment> (processor.apvts, "variation", variation);
 
     swing.setSliderStyle (juce::Slider::LinearHorizontal);
@@ -1318,6 +1334,11 @@ void StromscoreEditor::setDrumView(bool visible)
 {
     musicBody.setVisible(!visible);drumsView.setVisible(visible);
     drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
+    using AS=stromscore::composition::AlternativeStatus;
+    const auto alternativeState=static_cast<AS>(processor.alternativeStatus.load());
+    const char* alternativeText=alternativeState==AS::searching?"Prüfung läuft":alternativeState==AS::waiting?"Wartet auf Einsatz":alternativeState==AS::applied?"Übernommen":alternativeState==AS::expired?"Prüfung zu spät":alternativeState==AS::unavailable?"Keine gefunden":alternativeState==AS::backUnavailable?"Rückkehr ungeeignet":alternativeState==AS::cancelled?"Auswahl abgebrochen":alternativeState==AS::stopped?"Wiedergabe starten":"SPIELART";
+    variationLabel.setText(u8(alternativeText),juce::dontSendNotification);
+    backButton.setEnabled(processor.alternativeHistory.load()>0);
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     if(visible){drumsView.refresh();drumsView.toFront(false);}
 }
@@ -1819,8 +1840,8 @@ void StromscoreEditor::resized()
     keyBox.setBounds(256,148,142,24);
     meterLabel.setBounds(256,174,142,18);
     meterBox.setBounds(256,194,142,24);
-    variationLabel.setBounds(256,220,142,18);
-    variation.setBounds(256,240,142,24);
+    variationLabel.setBounds(256,220,122,18);expertVariationButton.setBounds(380,220,18,18);
+    alternativeButton.setBounds(256,240,88,24);backButton.setBounds(348,240,50,24);
     swingLabel.setBounds(256,266,142,18);
     swing.setBounds(252,286,150,24);
 

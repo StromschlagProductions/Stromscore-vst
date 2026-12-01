@@ -359,6 +359,7 @@ composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Se
    // Joint admission of the documented onbeat/offbeat pair; not a collision-removal mask.
    if(on[kArp]&&on[kGegenstimme]&&s.variation%3==0&&source.complement>0
      &&((slot==1&&source.id<source.complement)||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id)))score*=4.f;
+   if(interpretation.valid&&interpretation.sequences[slot]==source.id)score*=10000.f;
    if(score>best){best=score;chosen=candidate;}
   }
  return chosen;

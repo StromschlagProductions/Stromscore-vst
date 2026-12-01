@@ -156,6 +156,7 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
    const int output=static_cast<int>(part.part);if(!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
    const auto begin=sceneTime+part.period*std::max<int64_t>(0,(time-sceneTime)/part.period);fits&=layerFits(part,begin,s,output);}
   rank*=1.f+.2f*(hashInt(candidate.group,(time-sceneTime)/candidate.period/4)%100)/100.f;
+  if(interpretation.valid&&interpretation.group==candidate.group)rank*=10000.f;
   if(fits&&rank>groupBest){groupBest=rank;group=candidate.group;}
  }
  if(layerGroup&&time<layerGroupEnd)group=layerGroup;
@@ -170,7 +171,8 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
    int placement=0;if(!layerFits(source,begin,s,output,&placement))continue;
    const float dy=layerY(s,kOutputLayer[output])-source.y,dz=s.z-source.z;const float distance=dy*dy+.64f*dz*dz;
    const auto cycle=(time-sceneTime)/source.period;const float rank=std::exp(-distance/.06f)*(1.f+.25f*(hashInt(source.id+output,cycle/4)%100)/100.f);
-   if(rank>best){best=rank;chosen={&source,sceneTime,id,placement};}
+   const float preference=interpretation.valid&&interpretation.layers[output]==source.id?10000.f:1.f;
+   if(rank*preference>best){best=rank*preference;chosen={&source,sceneTime,id,placement};}
   }
   if(use.source!=chosen.source||use.placement!=chosen.placement)for(int a=0;a<numActive;)if(active[a].layerOwner&&!active[a].layerAnchor&&active[a].out==output)removeActive(a,offset,out);else ++a;
   use=chosen;

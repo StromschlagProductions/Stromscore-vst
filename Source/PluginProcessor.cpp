@@ -1,4 +1,5 @@
 #include "PluginProcessor.h"
+#include "InterpretationState.h"
 #include "PluginEditor.h"
 
 namespace
@@ -313,7 +314,7 @@ void StromscoreProcessor::prepareToPlay (double sampleRate, int)
     drumMerged.ensureSize (131072);
     auditionBuffer.ensureSize(65536);additionalMerged.ensureSize(131072);
     flushPending = true;
-    generator.reset();
+    generator.reset();alternatives.reset();
     previewGenerator.reset(); previewRunning = false;
     preview.prepare (sampleRate);
 }
@@ -572,7 +573,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
 {
     audio.clear();
     events.clear();
-    if (wasBypassed) { generator.reset(); wasBypassed = false; }
+    const bool resumedBypass=wasBypassed;
+    if (wasBypassed) { generator.reset();alternatives.reset(); wasBypassed = false; }
     const bool shouldFlush = flushPending.exchange (false);
     drums.tryRead(drumSettings,drumRevision);
     drumEvents.clear();
@@ -586,7 +588,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if (shouldFlush)
     {
         flushAdditionalVoices (thruBuffer,auditionBuffer);
-        generator.reset(); previewGenerator.reset(); previewRunning = false; preview.reset();
+        generator.reset();alternatives.reset(); previewGenerator.reset(); previewRunning = false; preview.reset();
     }
     handleControllers (midi);
     passThrough (midi, thruBuffer, audio.getNumSamples());
@@ -599,6 +601,19 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if (shouldFlush) flushSounding (midi, false);
     hostPlaying.store (t.playing);
     const auto settings = currentSettings();
+    const auto restore=restoreRevision.load(std::memory_order_acquire);
+    if((shouldFlush||resumedBypass)&&restore==restoredRevision.load(std::memory_order_relaxed)){
+        stromscore::composition::Interpretation retained;
+        if(interpretationView.read(retained)&&generator.interpretationAllowed(retained,settings))generator.useInterpretationAtStart(retained);
+    }
+    if(shouldFlush&&restore!=restoredRevision.load(std::memory_order_relaxed)){
+        stromscore::composition::Interpretation idea;
+        if(interpretationRestore.read(idea)){
+            if(generator.interpretationAllowed(idea,settings))generator.useInterpretationAtStart(idea);
+            else if(idea.valid)alternatives.status=stromscore::composition::AlternativeStatus::unavailable;
+            restoredRevision.store(restore,std::memory_order_release);
+        }
+    }
     const bool drumSolo=pDrumSolo->load()>=.5f;
     drumAudible=drumSettings.enabled&&((stromscore::hasSolo(settings)||drumSolo)?drumSolo:pDrumMute->load()<.5f);
     if(!drumAudible)drumActivity.store(0.0f,std::memory_order_relaxed);
@@ -622,11 +637,25 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         ccResetChannels = configuredCcChannels;
     }
     meterNum.store (settings.meterNum); meterDen.store (settings.meterDen);
+    const bool withPreview = pPreview->load() >= 0.5f;
+    if(previewRunning&&(t.playing||!withPreview)&&generator.interpretationAllowed(previewGenerator.activeInterpretation(),settings))generator.useInterpretationAtStart(previewGenerator.activeInterpretation());
+    auto requestTransport=t;
+    if(withPreview&&!t.playing){requestTransport.playing=true;requestTransport.ppq=previewPpq;requestTransport.bpm=hostBpm.load()>1.?hostBpm.load():120.;}
+    const bool ready=t.playing?generator.interpretationContextReady(settings,t):withPreview?previewGenerator.interpretationContextReady(settings,requestTransport):true;
+    const auto requested=alternativeRequest.load(std::memory_order_acquire);
+    const auto command=ready&&requested!=alternativeConsumed?static_cast<stromscore::composition::AlternativeCommand>(requested&3):stromscore::composition::AlternativeCommand::none;
+    if(ready)alternativeConsumed=requested;
+    if(t.playing||!withPreview)alternatives.before(generator,t,settings,audio.getNumSamples(),command);
     generator.process (t, settings, audio.getNumSamples(), events);
+    if(t.playing||!withPreview)alternatives.after(generator,t,audio.getNumSamples());
+    if(t.playing||!withPreview){
+        alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
+        interpretationView.publish(generator.activeInterpretation());
+    }
     if (events.overflow)
     {
         // Never forward a partial list with potentially missing note-offs.
-        events.clear(); generator.reset(); flushSounding (midi, true); preview.reset();
+        events.clear(); generator.reset();alternatives.reset(); flushSounding (midi, true); preview.reset();
     }
     publish (generator, t.playing);
     wendung.store (t.playing ? generator.wendung() : -1);
@@ -637,18 +666,21 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     chordRoot.store (generator.chordRoot());
     chordType.store (generator.chordType());
 
-    const bool withPreview = pPreview->load() >= 0.5f;
     if (! withPreview) preview.reset();
 
     // Vorhoeren ohne Wiedergabe: eigene Uhr im Projekttempo, nur der Testklang, kein MIDI an die Spuren
     if (withPreview && ! t.playing)
     {
-        if (! previewRunning) { previewGenerator.reset(); preview.reset(); previewPpq = 0.0; previewRunning = true; }
+        if (! previewRunning) { previewGenerator.reset();if(generator.interpretationAllowed(generator.activeInterpretation(),settings))previewGenerator.useInterpretationAtStart(generator.activeInterpretation()); preview.reset(); previewPpq = 0.0; previewRunning = true; }
         stromscore::Transport own;
         own.playing = true; own.ppq = previewPpq; own.sampleRate = t.sampleRate;
         own.bpm = hostBpm.load() > 1.0 ? hostBpm.load() : 120.0;
         previewEvents.clear();
+        alternatives.before(previewGenerator,own,settings,audio.getNumSamples(),command);
         previewGenerator.process (own, settings, audio.getNumSamples(), previewEvents);
+        alternatives.after(previewGenerator,own,audio.getNumSamples());
+        alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
+        interpretationView.publish(previewGenerator.activeInterpretation());
         previewPpq += (double) audio.getNumSamples() / (own.sampleRate * 60.0 / own.bpm);
         publish (previewGenerator, true);
         wendung.store (previewGenerator.wendung());
@@ -888,7 +920,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
     midi.clear();
     if (! wasBypassed)
     {
-        generator.reset();
+        generator.reset();alternatives.reset();
         previewGenerator.reset(); previewRunning = false;
         auto& output = drumMixActive ? sliceBuffer : midi;
         output.clear();
@@ -911,6 +943,9 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
     state.setProperty("styleSchema",4,nullptr);
+    auto oldIdea=state.getChildWithName("INTERPRETATION");if(oldIdea.isValid())state.removeChild(oldIdea,nullptr);
+    stromscore::composition::Interpretation idea;
+    if(currentInterpretation(idea)&&idea.valid)state.addChild(interpretationState(idea),-1,nullptr);
     for (auto child : state)
         for (int a = 0; a < 3; ++a)
             if (child.getProperty ("id").toString() == kAxisIds[a]) child.setProperty ("value", axisLive[a].load(), nullptr);
@@ -980,6 +1015,8 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             driveGeneration.fetch_add (1); driveArrived.store (false); driveOutcome.store (0);
             handOverPending.store (false);
             inHandOver.store (false);
+            interpretationRestore.publish(interpretationFromState(state.getChildWithName("INTERPRETATION")));
+            restoreRevision.fetch_add(1,std::memory_order_release);
             flushPending.store (true);
         }
     }
@@ -1007,6 +1044,8 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
 
     stromscore::Generator gen;
     gen.reset();
+    stromscore::composition::Interpretation exportIdea;
+    if(currentInterpretation(exportIdea)&&gen.interpretationAllowed(exportIdea,settings))gen.useInterpretationAtStart(exportIdea);
     auto events = std::make_unique<stromscore::EventList>();
     const auto drumConfig=drums.document().settings;
     const bool drumAudition=drumOutputAudible();

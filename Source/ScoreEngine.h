@@ -25,6 +25,7 @@
 #include "FigureEvent.h"
 #include "MusicalTransition.h"
 #include "MusicalState.h"
+#include "Interpretation.h"
 #include "WendungId.h"
 #include "HarmonicPreferences.h"
 #include "DrivePath.h"
@@ -288,11 +289,13 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
     composition::MusicalState musicalState()const;
+
+    #include "InterpretationAdapter.h"
 
     uint32_t unavailablePadPitchClasses() const { return unavailablePad; }
 
@@ -557,14 +560,17 @@ public:
             if (running) releaseHeld (0, out);
         }
 
+        if(pendingInterpretation.valid&&!interpretationAllowed(pendingInterpretation,s))cancelInterpretation();
         if (! t.playing || ! std::isfinite (t.bpm) || ! std::isfinite (t.sampleRate) || ! std::isfinite (t.ppq) || std::abs (t.ppq) > 1.0e9 || t.bpm <= 0.0 || t.sampleRate <= 0.0 || numSamples <= 0)
         {
             if (running) allNotesOff (out, 0);
             for(auto& state:voices){state.capture.clear();if(!state.motif.material(motifCatalog).complete)state.motif.clear();}
-            running = false; curChord = -1; cur = nullptr; sceneBarNow = -1;
+            cancelInterpretation();running = false; curChord = -1; cur = nullptr; sceneBarNow = -1;
             return;
         }
+        if(interpretation.valid&&previousSettings&&(s.x!=previousSettings->x||s.y!=previousSettings->y||s.z!=previousSettings->z||s.variation!=previousSettings->variation||s.profile!=previousSettings->profile||s.custom!=previousSettings->custom||s.key!=previousSettings->key))interpretation={};
         const bool configurationChanged=!previousSettings||!sameSettings(*previousSettings,s);
+        if(configurationChanged&&interpretation.valid&&!interpretationAllowed(interpretation,s))interpretation={};
         // A change of musical use must release the previous stock performer,
         // even when the destination currently admits no new figure.
         if(sequenceStrategy(s))for(int output:{OutBassShort,OutArp,OutCounter})
@@ -579,6 +585,7 @@ public:
             8*std::numeric_limits<double>::epsilon()*std::max(1.,std::abs(t.ppq)));
         const bool jumped = running && std::fabs (t.ppq - lastPpqEnd) > transportTolerance;
         const float ax = s.x, ay = s.y;   // Punkt A im Feld (die Fahrt bewegt den klingenden Punkt von hier nach B)
+        if(jumped)cancelInterpretation();
         if (! running || jumped)
         {
             ++observationEpoch;
@@ -602,6 +609,9 @@ public:
             // Re-admit at the destination using the existing chase, not replay.
             if(s.policy.sequences.bassTransitions&&sequences[0].origin>destination)sequences[0]={};
             const auto barDuration=musicaltime::sixteenth*meter.len;
+            // An explicit idea is timeless material, not its former entry date.
+            // Restart/loop before that entry must not wait for a future section.
+            if(interpretation.valid&&(!running||destination<wendungTime)){current=-1;style=-1;chordBase=0;interpretationNeedsEntry=true;}
             if (! running) { manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; }
             if (! running || destination<sceneTime) { sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; sceneTime=barDuration*floorDiv(destination.value,barDuration.value); driveLatched = false; drivePrev = false; driveSeen = false; }
             running = true;
@@ -1957,11 +1967,12 @@ private:
             if(still||boundary<wendungTime+duration){phraseIndex=phrase;return;}
         }
         // Stillness holds a valid harmony; it must not block selection after a profile change.
-        if (! still || initialise) { current = s.custom ? kCustomWendung : pick (s, phrase); chordBase = 0; }
+        if (! still || initialise) { current = s.custom ? kCustomWendung : interpretationPick(s,phrase); chordBase = 0; }
         rememberHarmonicEntry(musicaltime::sixteenth*(phrase * phraseBars * meter.len),previous,s);
-        if (s.custom) style = pick (s, phrase);
+        if (s.custom) style = interpretationStyle(s,phrase);
         phraseIndex = phrase;
         wendungTime = musicaltime::fromGridStep(phrase * phraseBars * meter.len);
+        if(interpretation.valid&&interpretationNeedsEntry){interpretationHarmonyUntil=interpretationSpanEnd(nowTime);interpretationNeedsEntry=false;}
     }
 
     bool metricGroup(const Pos& p)const
@@ -1998,18 +2009,18 @@ private:
         const auto k=p.k;
         if(!still&&sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=musicaltime::sixteenth*meter.len*W().ch[i].bars;
-            if(time>=wendungTime+duration){const int previous=current;current=pick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
+            if(time>=wendungTime+duration){const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
         }
         if (still || time == p.phraseStartTime || ! isChangePoint (p, s)) return false;
         if (current == kCustomWendung)   // eigene Folge: nur der geliehene Stil wechselt, die Akkorde bleiben
         {
-            if (style < 0 || weight (wendungAt (genre, style,lastProfile), s) < std::min (kKeepRatio, keepRatio (s)) * bestWeight (s)) style = pick (s, k * 7 + 3);
+            if (style < 0 || weight (wendungAt (genre, style,lastProfile), s) < std::min (kKeepRatio, keepRatio (s)) * bestWeight (s)) style = interpretationStyle(s,k*7+3);
             return false;
         }
         if (s.custom) return false;
         if (weight (wendungAt (genre, current,lastProfile), s) >= std::min (kKeepRatio, keepRatio (s)) * bestWeight (s)) return false;
         const int previous=current;
-        current = pick (s, k * 7 + 3);
+        current = interpretationPick(s,k*7+3);
         if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony)chordBase=0;
         rememberHarmonicEntry(time,previous,s);
         wendungTime = time;
@@ -2074,6 +2085,7 @@ private:
     int chooseArp (const Settings& s, long long phrase) const
     {
         if (s.arpFigure != ArpAuto) return s.arpFigure;
+        if(interpretation.valid&&interpretation.arp>ArpAuto)return interpretation.arp;
         // Barry's three-quarter movement is a circling ostinato, not a new meter.
         if(fieldAccompaniment(s)&&s.meterNum==3&&s.meterDen==4&&s.z>=.4f)return ArpCircle;
         return SW().arp[hashInt (31u, phrase) % 2];
@@ -2082,6 +2094,7 @@ private:
     {
         if (bassOverride >= 0) return bassOverride;   // Einstieg: Bass-Schlag (gehalten) oder Puls
         if (s.bassPattern != BassAuto) return s.bassPattern;
+        if(interpretation.valid&&interpretation.bass>BassAuto)return interpretation.bass;
         const float y = layerY (s, kBass);
         if(fieldAccompaniment(s))
         {
@@ -2261,6 +2274,7 @@ private:
     {
         if (padShy) return PadHeld;                   // Einstieg: ein stehender Ton
         if (s.padPattern != PadAuto) return s.padPattern;
+        if(interpretation.valid&&interpretation.pad>PadAuto)return interpretation.pad;
         const float y = layerY (s, kFlaeche);
         if(fieldAccompaniment(s))
         {
@@ -3219,6 +3233,7 @@ private:
         for(int i=0;i<meter.numGroups;++i)consider(barBegin+musicaltime::fromGridStep(meter.groupStart[i]));
         if(sceneEndTime)consider(*sceneEndTime);if(manualEndTime)consider(*manualEndTime);
         if(bassHandover.plan.pending)consider(bassHandover.plan.at);
+        if(pendingInterpretation.valid)consider(interpretationAt);
         return best;
     }
     void renderRhythmAt(musicaltime::Tick time,int offset,const Settings& s,EventList& out)
@@ -3318,6 +3333,7 @@ private:
     {
         observationDirty=true;
         nowTime=time;const long long phrase = phraseOf (time);
+        applyInterpretation(time,s,offset,out);
         ensurePhrase (phrase, s);
         Pos p = locate(time);
         bool restart = restartAt&&time==*restartAt;
@@ -4309,6 +4325,10 @@ private:
     float gain[kNumLayers] { 1.0f, 1.0f, 1.0f, 1.0f, 1.0f };
     int boost[kNumLayers] {};
     float dens = 1.0f, yAdd = 0.0f, curX = 0.0f, curY = 0.0f, driveAY = 0.0f;
+    composition::Interpretation interpretation,pendingInterpretation,previousInterpretation;
+    musicaltime::Tick interpretationAt{},interpretationHarmonyUntil{};
+    bool interpretationNeedsEntry=false;
+    uint64_t interpretationTicket=0,committedInterpretation=0;
     Meter meter;
     Wendung custom {};
     const Settings* cur = nullptr;   // nur waehrend process() gueltig

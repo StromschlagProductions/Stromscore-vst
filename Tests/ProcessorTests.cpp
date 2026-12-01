@@ -205,10 +205,13 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "ProductionProcessorTests.h"
 #include "StyleArchitectureProcessorTests.h"
 #include "BassTransitionProcessorTests.h"
+#include "AlternativeProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==2&&std::string(argv[1])=="--alternatives")return testAlternativeProcessor();
+    if(argc>=2&&std::string(argv[1])=="--alternatives-gui")return testAlternativeGui(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--bass-transitions")return testBassTransitionProcessor();
     if(argc==2&&std::string(argv[1])=="--styles-v4")return testStyleArchitectureV4();
     if(argc==2&&std::string(argv[1])=="--production-native-routing")return testProductionNativeRouting();
