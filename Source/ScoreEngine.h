@@ -324,6 +324,8 @@ public:
             ||(output==OutCounter&&!snapshot.dialogueMayLead(snapshot.locate(tick),settings)))return {};
         return snapshot.motifOccurrence(musicaltime::fromGridStep(tick),snapshot.locate(tick),settings,output);
     }
+    composition::DensityUnit inspectDensityUnit(musicaltime::Tick time,const Settings& settings,int output)const
+    {auto snapshot=*this;snapshot.cur=&settings;return snapshot.densityUse(output,time,settings).unit;}
     const auto& inspectSequences()const{return sequences;}
     const auto& inspectFigureEvent(int output)const{return output==OutMelody?leadEvent:figureEvent;}
     const auto& inspectLayers()const{return layerUses;}
@@ -628,7 +630,7 @@ public:
         if(jumped)cancelInterpretation();
         if (! running || jumped)
         {
-            densityMemory={};
+            densityMemory={};densityUsed=s.density<1.f;densityFullUntil=musicaltime::Tick{INT64_MIN};
             ++observationEpoch;
             const auto retainedPedal=independentPedal;
             if(lockedKeyChanged){

@@ -34,6 +34,24 @@ DensityUse densityUse(int output,musicaltime::Tick time,const Settings& s,
     if(role==kAkzent)result.importance=.035f;
     auto cycle=[&](Tick origin,Tick period){if(period>Tick{}){result.unit.begin=origin+period*floorDiv((time-origin).value,period.value);result.unit.end=result.unit.begin+period;}};
     if(role==kBass&&bassPhrase.valid&&time>=bassPhrase.begin&&time<bassPhrase.end){result.unit.begin=bassPhrase.begin;result.unit.end=bassPhrase.end;result.importance=std::max(result.importance,.22f);}
+    // Derive the existing stock contour's complete cycle, including the actual
+    // range-folded tone count. A long held chord must not become one enormous
+    // density lockout; harmonic boundaries may still end the original thought.
+    if(role==kArp&&!layerOwns(OutArp,s)&&!sequenceOwns(OutArp,s)){
+        const int figure=chooseArp(s,p.phrase);const auto chord=chordFor(p,kArp,s);const auto& shape=kShapes[chord.type];
+        const int n=std::min(shape.n,5);int count=2*n,tones[10];
+        const int base=place(s.key+chord.root,55+static_cast<int>(std::lround(s.x*7.f)))+(figure==ArpGlitter?12:0);
+        for(int i=0;i<count;++i)tones[i]=base+shape.iv[i%n]+12*(i/n);
+        if(rangeOn(OutArp))count=fitGroup(OutArp,tones,count);
+        int steps=count;
+        switch(figure){case ArpCircle:steps=std::max(1,2*count-2);break;case ArpCell:steps=4;break;
+            case ArpRiff:steps=8;break;case ArpLeaps:case ArpQuartal:steps=6;break;
+            case ArpCascade:steps=3*n;break;case ArpOctatonic:steps=14;break;case ArpSid:steps=std::min(3,shape.n);break;default:break;}
+        auto period=arpeggioPeriod(s,p.phrase)*std::max(1,steps);
+        if(movementRhythm(p,s).active)period=Tick{std::lcm(period.value,bar.value)};
+        cycle(s.follow[kArp]?p.chordStartTime:p.phraseStartTime,period);
+        result.unit.end=std::min(result.unit.end,s.follow[kArp]?p.chordEndTime:p.phraseEndTime);
+    }
     const int slot=role==kBass?0:role==kArp?1:output==OutCounter?2:-1;
     if(slot>=0&&sequences[static_cast<size_t>(slot)].source){const auto& use=sequences[static_cast<size_t>(slot)];
         cycle(use.origin,use.source->cycle());key=MaterialHash{};key.add(1);key.add(use.source->id);
