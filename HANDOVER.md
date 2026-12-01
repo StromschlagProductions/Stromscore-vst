@@ -1,3 +1,11 @@
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 04 in technischer Qualifikation
+
+Referenz `4c63314` / Produkt `2492ea7`. Source-Metadatenmodell implementiert, keine musikalische Verhaltensänderung beabsichtigt. Öffentliche lesende Engine-Thread-API `Generator::musicalState()`, getrennte Identität, Entwicklung, Ausführung und Realisierung. Source-IDs, echte Motivmaterialien, Schichten, Pedale und unabhängige Sequenzzyklen erhalten. MIDI-Nachweise direkt am Note-on-/Ownership-Pfad; keine zweite Notenverwaltung. Nur zusätzlicher read-only Snapshot bestehender Claims.
+
+Gezielte Vorprüfungen, 736 strikte MIDI-Vergleiche zu Auftrag 03 und 24×128-Takt-Verläufe ohne MIDI-Abweichung. Weitere vollständige technische Prüfungen laufen; Ergebnisse ausdrücklich noch nicht endgültig. Bericht `docs/development/4.0/IMPLEMENTATION_04.md`, Werkzeuge und Spuren unter `auftrag04`. Kein neuer Windows-Hörtestbuild angefordert. Nur auf `develop/stromscore-4.0` sichern und pushen. Keine Folgefunktionen, GUI-Änderungen, Release, Tags, Homepage oder Bundle. Nach Abschluss dokumentieren und stoppen.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 03 technisch abgeschlossen
 
 Produktquellstand `2492ea76ba405716977237b674b869636b31ec79`, Source-Baum `753b072de645aa9333beae0f11e803f4f6fcbbbb`. Ausschließlich `develop/stromscore-4.0`, vollständig gepusht. Begrenzte gemeinsame Bassübergabsicht, zunächst nur Dark Synth Auto-Bass. Andere Stile/Rollen, Bibliothek, Harmonieauswahl, Gewichte, Motive und GUI erhalten. Kein Folgepaket implementiert.

@@ -24,6 +24,7 @@
 #include "PedalPlan.h"
 #include "FigureEvent.h"
 #include "MusicalTransition.h"
+#include "MusicalState.h"
 #include "WendungId.h"
 #include "HarmonicPreferences.h"
 #include "DrivePath.h"
@@ -287,8 +288,11 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
+
+    // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
+    composition::MusicalState musicalState()const;
 
     uint32_t unavailablePadPitchClasses() const { return unavailablePad; }
 
@@ -493,6 +497,7 @@ public:
 
     void process (const Transport& t, const Settings& sIn, int numSamples, EventList& out)
     {
+        ObservationBoundary observation{*this,out};
         captureRead=0;
         Settings s = sIn;
         if(s.profile==composition::ProfileId::popRock80s)s.genre=GenrePopRock;
@@ -545,7 +550,7 @@ public:
         s.genre = std::clamp (s.genre, 0, kNumGenres - 1);
         if (s.custom != wasCustom || bars != phraseBars || s.genre != lastGenre || s.profile != lastProfile)   // Umschalten, neue Laenge oder anderes Genre: neue Phrase
         {
-            if(s.genre!=lastGenre||s.profile!=lastProfile){for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
+            if(s.genre!=lastGenre||s.profile!=lastProfile){observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
             preparedTime.reset();
             phraseIndex = -1; wasCustom = s.custom; phraseBars = bars; style = -1;
             genre = s.genre; lastGenre = s.genre;lastProfile=s.profile;
@@ -576,6 +581,7 @@ public:
         const float ax = s.x, ay = s.y;   // Punkt A im Feld (die Fahrt bewegt den klingenden Punkt von hier nach B)
         if (! running || jumped)
         {
+            ++observationEpoch;
             const auto retainedPedal=independentPedal;
             resetLayers();
             sequenceFreezeEnd={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};
@@ -787,7 +793,7 @@ private:
 
     static constexpr float kKeepRatio = 0.5f;   // so gut muss die laufende Wendung mindestens passen, sonst wird gewechselt
 
-    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; };
+    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material; };
     composition::PedalPlan independentPedal;
     void resetLayers(){layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};}
     std::array<composition::LayerUse,9> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
@@ -1866,6 +1872,7 @@ private:
         }
         const auto occurrence=motifOccurrence(time,p,s,output);
         auto local=p;if(complete){local.phraseStartTime = occurrence.begin;local.phraseEndTime = occurrence.end;}
+        MaterialScope materialScope(*this,output,{{composition::MaterialKind::motif,memory.vocabularyId,memory.identity},local.phraseStartTime,W().id});
         for(int i=0;i<(occurrence.figure.count?occurrence.figure.count:authoredMotifs(s)?(complete?memory.count:8):5);++i)
         {
             const auto note=planMotifNote(i,local,s,output,complete?&memory:nullptr,occurrence.varied,&occurrence);
@@ -2395,6 +2402,7 @@ private:
     // behaelt seinen eigenen Anspruch; erst das Ende des letzten Anspruchs beendet die physische MIDI-Note.
     void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
     {
+        AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
         if(cur&&layerOwns(o,*cur)&&!layerEmission)return;
         // Sequencers own TU, not the independently scheduled accent role. The
         // Stich mode chooses its pitch addressing, never whether a hit exists.
@@ -2452,7 +2460,9 @@ private:
 #ifdef STROMSCORE_DIAGNOSTIC_EVENTS
             const int physicalIndex=out.size;
 #endif
+            const int receiptIndex=out.size;
             out.add (offset, channel, note, velocity, o);
+            receipt.physical=out.size>receiptIndex;receipt.overflow=!receipt.physical;
 #ifdef STROMSCORE_DIAGNOSTIC_EVENTS
             if(out.size>physicalIndex){auto& e=out.events[static_cast<size_t>(physicalIndex)];e.diagnosticHarmony=static_cast<int>(W().id);
                 if(layerEmission&&!layerAnchor&&layerUses[o].source)e.diagnosticSource=layerUses[o].source->id;
@@ -2471,6 +2481,7 @@ private:
             for (int i = 0; i < numActive; ++i)
                 if (active[(size_t) i].channel == channel && active[(size_t) i].note == note) active[(size_t) i].attack = dispatchIdentity;
         }
+        const int receiptOwner=own>=0?own:numActive;
         if (own >= 0)
         {
             auto& a = active[(size_t) own];
@@ -2479,6 +2490,8 @@ private:
             a.attack = dispatchIdentity;a.layerOwner=layerEmission;a.layerAnchor|=layerAnchor;a.pedalOwner=pedalOwner;a.pedalOctave=static_cast<int8_t>(octaveOf(o));
         }
         else active[(size_t) numActive++] = { (uint8_t) channel, (uint8_t) note, (uint8_t) o, endTime, currentTiming, dispatchIdentity, pedalOwner,static_cast<int8_t>(octaveOf(o)),layerEmission,layerAnchor };
+        active[static_cast<size_t>(receiptOwner)].material=receipt.use;
+        receipt.admitted=true;receipt.note=note;
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
     }
 
@@ -2980,6 +2993,7 @@ private:
         currentTiming=saved;
     }
 
+    #include "MusicalStateAdapter.h"
     #include "SequenceAdapter.h"
     #include "LayerAdapter.h"
 
@@ -2987,12 +3001,14 @@ private:
     void sustained (const Pos& p, const Settings& s, int offset, EventList& out, bool restart, unsigned mask = 3u)
     {
         const int pad = choosePad (s);
+        observeStock(OutPadLong,OutPadShort,composition::MaterialKind::stockPad,pad);
         const bool padFollow = s.follow[kFlaeche];
         const bool phraseStart = p.time == p.phraseStartTime;
         if (!roleRhythm(p,s).harmony.active && (mask & 1u) && pad == PadHeld && (padFollow || phraseStart || restart))
             padChord (p, s, OutPadLong, offset, padFollow ? p.chordEndTime : p.phraseEndTime, (int) (40 + 45 * layerY (s, kFlaeche)), out);
 
         const int bp = chooseBass (s, p.phrase);
+        observeStock(OutBassLong,OutBassShort,composition::MaterialKind::stockBass,bp);
         if (!sequenceBassless(s)&&(!sequenceOwns(OutBassShort,s)||sequenceRetainsBass(s))&&!independentPedal.contains(p.time) && !roleRhythm(p,s).bass.active && !authoredRhythmBar(p,s,true).active && (mask & 2u) && ((bp == BassHeld && (s.follow[kBass] || phraseStart || restart)) || bp == BassPedal))
         {
             const bool pedal = bp == BassPedal;
@@ -3300,6 +3316,7 @@ private:
 
     void prepareAt (musicaltime::Tick time, int offset, const Settings& s, EventList& out)
     {
+        observationDirty=true;
         nowTime=time;const long long phrase = phraseOf (time);
         ensurePhrase (phrase, s);
         Pos p = locate(time);
@@ -3433,6 +3450,7 @@ private:
         if(answer.reference.value!=plan.reference.material.value||answer.introduction!=plan.reference.introduction)
             if(!answer.adopt(plan.reference,motifCatalog))return false;
         const auto& source=answer.material(motifCatalog);
+        MaterialScope materialScope(*this,OutCounter,{{composition::MaterialKind::answer,source.vocabularyId,source.identity},playable.origin+plan.begin,W().id});
         const auto origin=source.notes[static_cast<size_t>(plan.first)].at;
         for(int i=0;i<plan.count;++i)
         {
@@ -3493,6 +3511,7 @@ private:
             if((pitch%12+12)%12==(s.key+chord.root+shape.iv[j])%12){ladder[count++]=pitch;break;}
         if(!count)return true; // No harmonic answer possible within the user's range.
         const int base=composition::adaptMotifPitch(motifMemory.origin-oct,ladder,count);
+        MaterialScope materialScope(*this,responseOutput,{{composition::MaterialKind::answer,motifMemory.vocabularyId,motifMemory.identity},plan.answerBegin,W().id});
         const int notes=plan.answerNotes;
         for(int i=0;i<notes;++i)
         {
@@ -3531,6 +3550,7 @@ private:
         if(phrased&&figureEnd<=time)return;
         const bool group=metricGroup(p);const float z=s.z,yArp=layerY(s,kArp);
         const int fig = chooseArp (s, phrase);
+        observeStock(OutArp,OutArp,composition::MaterialKind::stockArp,fig);
         const auto period=arpeggioPeriod(s,phrase);
         const auto anchor=s.follow[kArp]?p.chordStartTime:p.phraseStartTime;
         const auto rel=time-anchor;
@@ -3618,6 +3638,8 @@ private:
             if(protectedColoration()&&!authoredPitch(c,note,s))note=tones[c0%count];
             const int vel = (int) ((fig == ArpGlitter ? 40 : 52) + 35 * yArp) + (authored ? onset->accent : group ? 6 : 0) + jitter (sourceStep, kArp, 6);
             const auto len = onset?onset->length:period;
+            const auto source=authored?composition::MaterialUse{{composition::MaterialKind::rhythm,static_cast<uint32_t>(authored->id),0},authored->staticHarmony?wendungTime:sceneTime,W().id}:observedStock[OutArp];
+            MaterialScope scope(*this,OutArp,source);
             noteOn (OutArp, note, vel, phrased?std::min(time+len,figureEnd):time+len, offset, out);
         }
     }
@@ -3670,10 +3692,18 @@ private:
 
         // --- Flaeche: Schlaege, Puls oder Staccato
         const int pad = sequenceOwns(OutPadShort,s)?-1:choosePad (s);
+        if(pad>=0)observeStock(OutPadLong,OutPadShort,composition::MaterialKind::stockPad,pad);
         const auto coordinated=roleRhythm(p,s);
+        for(int o:{OutPadLong,OutPadShort,OutBassLong,OutBassShort})observedRhythm[o]={};
+        if(coordinated.source){
+            if(coordinated.harmony.active)observedRhythm[OutPadShort]={{composition::MaterialKind::rhythm,static_cast<uint32_t>(coordinated.source->rhythm),0},sceneTime,W().id};
+            if(coordinated.bass.active)observedRhythm[coordinated.source->pedal?OutBassLong:OutBassShort]={{composition::MaterialKind::rhythm,static_cast<uint32_t>(coordinated.source->bassId),0},sceneTime,W().id};
+        }
         if(optional&&coordinated.harmony.active&&on[kFlaeche])
-            if(const auto* hit=coordinated.harmony.at(time-p.bar*16*musicaltime::sixteenth))
-                padChord(p,s,OutPadShort,offset,time+hit->length,static_cast<int>(50+40*yPad)+hit->accent,out);
+            if(const auto* hit=coordinated.harmony.at(time-p.bar*16*musicaltime::sixteenth)){
+                MaterialScope scope(*this,OutPadShort,observedRhythm[OutPadShort]);
+                padChord(p,s,OutPadShort,offset,time+hit->length,static_cast<int>(50+40*yPad)+hit->accent,out);}
+
         if (!coordinated.harmony.active && templateSlot && optional && pad == PadStabs && p.pos % 4 == 2)
             padChord (p, s, OutPadShort, offset, time + musicaltime::sixteenth*1, (int) (55 + 40 * yPad) + jitter (k, kFlaeche, 4), out);
         else if (!coordinated.harmony.active && templateSlot && optional && pad == PadPulse && beat)
@@ -3693,6 +3723,7 @@ private:
             int root = bassPlacement (p, s, place (s.key + ((pat == BassPedal || pat == kPulseTick) ? pedalRoot() : bassRoot (c)), low), pat == BassPedal || pat == kPulseTick);
             const int vel = (int) (58 + 38 * yBass) + (group ? 8 : 0) + jitter (k, kBass, 3);
             const int pattern = chooseBass (s, phrase);
+            observeStock(OutBassLong,OutBassShort,composition::MaterialKind::stockBass,pattern);
             const int bo = bassOut (pattern);
             const bool lastEighth = time == p.chordEndTime - 2*musicaltime::sixteenth;
             // Chromatische Annaeherung an den naechsten Grundton im letzten Achtel des Akkords
@@ -3709,6 +3740,8 @@ private:
                 {
                     const auto pitch=bassPlacement(p,s,place(s.key+bassRoot(c),low),false);
                     const int target=hit->length>4*musicaltime::sixteenth?OutBassLong:OutBassShort;
+                    const auto* rhythm=authoredRhythmCache.source;
+                    MaterialScope scope(*this,target,{{composition::MaterialKind::rhythm,static_cast<uint32_t>(rhythm?rhythm->id:0),0},rhythm&&rhythm->staticHarmony?wendungTime:sceneTime,W().id});
                     cut(kBass,time,time,offset,out);
                     noteOn(target,pitch,static_cast<int>(58+38*yBass)+hit->accent,time+hit->length,offset,out);
                 }
@@ -3716,6 +3749,7 @@ private:
                 if(const auto* hit=coordinated.bass.at(time-p.bar*16*musicaltime::sixteenth))
                 {
                     const auto& cell=*coordinated.source;
+                    MaterialScope scope(*this,cell.pedal?OutBassLong:OutBassShort,observedRhythm[cell.pedal?OutBassLong:OutBassShort]);
                     const int interval=composition::roleBassInterval(cell,p.bar-floorDiv(sceneTime.value,(16*musicaltime::sixteenth).value),p.pos);
                     const int target=cell.pedal?OutBassLong:OutBassShort;
                     const int anchor=cell.pedal?0:bassRoot(c);
@@ -3983,6 +4017,7 @@ private:
         const int hook=popHookPattern(W().id);
         if (hook>=0 && ! s.custom)
         {
+            observeStock(OutCounter,OutCounter,composition::MaterialKind::hook,static_cast<int>(W().id));
             // Each new study has its own two-bar rhythm and contour, with real rests.
             static constexpr int starts[9][8] = {
                 {0,3,6,10,16,19,23,28}, {0,8,14,20,28,-1,-1,-1}, {0,12,24,-1,-1,-1,-1,-1},
@@ -4016,7 +4051,9 @@ private:
         const int rate = yc < 0.45f ? 4 : 2;
         if ((time-p.phraseStartTime) % (musicaltime::sixteenth*rate) != musicaltime::Tick{}) return {};
         const int slot = (int) (((time-p.phraseStartTime) / (musicaltime::sixteenth*rate)) % 8);
-        const int* fig = figures[hash3 ((uint32_t) s.variation, 17u, 523u) % 6];
+        const auto figure=hash3 ((uint32_t) s.variation, 17u, 523u) % 6;
+        const int* fig = figures[figure];
+        observeStock(OutCounter,OutCounter,composition::MaterialKind::hook,static_cast<int>(figure));
         const Chord c = chordFor (p, kGegenstimme, s);
         const ChordShape& sh = kShapes[c.type];
         const int base = place (s.key + c.root, 67 + (int) std::lround (s.x * 4.0f));
@@ -4222,7 +4259,7 @@ private:
     composition::HarmonicPlan::Slot entryVoicing; bool entryVoicingValid=false;
     uint64_t planKey = 0; bool planValid = false;
     uint32_t unavailablePad = 0;
-    static constexpr int kMaxActive = 192;
+    static constexpr int kMaxActive = composition::MusicalExecutionState::claimCapacity;
     std::array<Active, kMaxActive> active {};
     int numActive = 0;
     bool running = false, wasCustom = false;
@@ -4278,6 +4315,8 @@ private:
 };
 
 // Einfacher Vorhoer-Klang: weiche Sinus-Stimmen, damit man ohne eigene Instrumente etwas hoert
+#include "MusicalStateSnapshot.h"
+
 class Preview
 {
 public:

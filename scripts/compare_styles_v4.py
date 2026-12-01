@@ -2,13 +2,13 @@
 from pathlib import Path
 import argparse,hashlib,itertools,json,subprocess,tempfile
 from reference_headers import header_snapshot
-p=argparse.ArgumentParser();p.add_argument('--probe',required=True);p.add_argument('--compiler',default='c++');p.add_argument('--output',required=True);a=p.parse_args();root=Path(__file__).resolve().parents[1];out=Path(a.output);out.mkdir(parents=True,exist_ok=True);rows=[]
+p=argparse.ArgumentParser();p.add_argument('--probe',required=True);p.add_argument('--compiler',default='c++');p.add_argument('--output',required=True);p.add_argument('--reference',default='v3.0');p.add_argument('--strict',action='store_true');a=p.parse_args();root=Path(__file__).resolve().parents[1];out=Path(a.output);out.mkdir(parents=True,exist_ok=True);rows=[]
 def compare(old,new,args):
  if old==new:return 'byte_identical'
  # Auftrag 03 deliberately changes only Auto bass handovers during Dark
  # Synth XYZ motion. Keep every historical case; verify all other events,
  # including bass CC, and complete bass ownership instead of demanding the bug.
- if args[0]==5 and args[1]==0 and args[2]in(1,2):
+ if not a.strict and args[0]==5 and args[1]==0 and args[2]in(1,2):
   streams=[[tuple(map(int,line.split(b',')))for line in data.splitlines()]for data in(old,new)]
   bass=lambda r:r[1]in(2,3)and r[5]==0
   if sorted(r for r in streams[0]if not bass(r))==sorted(r for r in streams[1]if not bass(r)):
@@ -24,7 +24,7 @@ def compare(old,new,args):
  (out/'before.csv').write_bytes(old);(out/'after.csv').write_bytes(new);raise AssertionError(('MIDI changed',args))
 with tempfile.TemporaryDirectory() as tmp:
  tmp=Path(tmp)
- for name,data in header_snapshot(root,'v3.0').items():(tmp/name).write_bytes(data)
+ for name,data in header_snapshot(root,a.reference).items():(tmp/name).write_bytes(data)
  before=tmp/'reference';subprocess.run([a.compiler,'-std=c++17','-O2','-I',str(tmp),str(root/'tools/style_regression_probe.cpp'),'-o',str(before)],check=True)
  cases=[]
  for style,scenario,key,meter in itertools.product(range(8),range(7),(0,2,11),((4,4),(3,8),(5,8),(7,8))):
@@ -41,5 +41,5 @@ with tempfile.TemporaryDirectory() as tmp:
   old=subprocess.check_output([str(before),*map(str,args)]);new=subprocess.check_output([a.probe,*map(str,args)]);comparison=compare(old,new,args)
   rows.append({'args':args,'events':len(old.splitlines()),'sha256':hashlib.sha256(old).hexdigest(),'after_sha256':hashlib.sha256(new).hexdigest(),'comparison':comparison})
 changed=sum(r['comparison']=='intentional_bass_transition'for r in rows)
-(out/'summary.json').write_text(json.dumps({'reference':'v3.0','ordered_event_comparisons':len(rows),'byte_identical_cases':len(rows)-changed,'intentional_dark_synth_bass_transition_cases':changed,'includes':['notes','CC','custom harmony','static/slow/fast XYZ','low/max intensity','variation/variety','three keys','4/4 and odd eighth meters','loop','multiple block sizes'],'results':rows},indent=2)+'\n')
+(out/'summary.json').write_text(json.dumps({'reference':a.reference,'ordered_event_comparisons':len(rows),'byte_identical_cases':len(rows)-changed,'intentional_dark_synth_bass_transition_cases':changed,'includes':['notes','CC','custom harmony','static/slow/fast XYZ','low/max intensity','variation/variety','three keys','4/4 and odd eighth meters','loop','multiple block sizes'],'results':rows},indent=2)+'\n')
 print('All',len(rows),'MIDI comparisons passed;',len(rows)-changed,'byte-identical;',changed,'intentional bass-only handovers',flush=True)
