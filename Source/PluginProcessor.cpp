@@ -309,7 +309,7 @@ bool StromscoreProcessor::isBusesLayoutSupported (const BusesLayout& layouts) co
 
 void StromscoreProcessor::prepareToPlay (double sampleRate, int)
 {
-    currentRate = sampleRate;
+    currentRate = sampleRate;customInUse.store(0,std::memory_order_release);
     inputBuffer.ensureSize (65536); sliceBuffer.ensureSize (65536); thruBuffer.ensureSize (65536);
     drumMerged.ensureSize (131072);
     auditionBuffer.ensureSize(65536);additionalMerged.ensureSize(131072);
@@ -332,9 +332,11 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,requestedProfile);
     stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
     s.customField=requestedProfile==8;
-    if(s.customField){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];
-        const int point=stromscore::customstyle::nearest(field,axisLive[0].load(),axisLive[1].load());
-        if(point>=0){s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}}
+    if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];
+        const bool driven=pDrive->load()>=.5f&&customInUse.load()&&sceneBar.load()>=0&&(hostPlaying.load()||pPreview->load()>=.5f);
+        const int point=stromscore::customstyle::nearest(field,driven?pointX.load():axisLive[0].load(),driven?pointY.load():axisLive[1].load());
+        if(point>=0){s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}else s.customSelectionAvailable=false;}
+    if(s.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto actual=customMaterialInUse();if(actual.valid())stromscore::selectStyle(s,actual.idea.profile);}
     s.key = juce::roundToInt (pKey->load());
     s.x = axisLive[0].load(); s.y = axisLive[1].load(); s.z = axisLive[2].load();
     static constexpr int nums[] = { 0, 4, 3, 6, 5, 7, 5, 12 };
@@ -354,6 +356,7 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
         s.layerIntensity[i] = pLayerIntensity[i]->load();
     }
     s.harmonyLock=pHarmonyLock->load()>=.5f;
+    if(s.customField&&s.harmonyLock){const auto held=customMaterialInUse();if(held.valid()){s.favorite=held;stromscore::selectStyle(s,held.idea.profile);}}
     if(!s.automaticDevelopment){s.variation=diagnosticVariation.load();s.variety=diagnosticVariety.load();s.passing=diagnosticPassing.load();}
     s.dynamics = pDynamics->load() >= 0.5f;
     s.ccDynamics = ccOut[0].load();
@@ -570,14 +573,6 @@ void StromscoreProcessor::processBlock (juce::AudioBuffer<float>& audio, juce::M
         }
         int finish = std::min (total, start + 512);
         if (it != end && (*it).samplePosition > start) finish = std::min (finish, (*it).samplePosition);
-        if(juce::roundToInt(pProfile->load())==8||customInUse.load(std::memory_order_relaxed)){
-            const auto meter=currentSettings();
-            const double bar=4.0*meter.meterNum/meter.meterDen;
-            const double at=t.ppq+start*t.bpm/(60.0*t.sampleRate);
-            const double boundary=bar*(std::floor((at+1.e-10)/bar)+1);
-            const int sample=static_cast<int>(std::ceil((boundary-t.ppq)*60.0*t.sampleRate/t.bpm-1.e-7));
-            if(sample>start)finish=std::min(finish,sample);
-        }
         auto sliceTransport = t;
         sliceTransport.ppq += (double) start * t.bpm / (60.0 * t.sampleRate);
         juce::AudioBuffer<float> view (audio.getArrayOfWritePointers(), audio.getNumChannels(), start, finish - start);
@@ -605,6 +600,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     thruBuffer.clear();auditionBuffer.clear();
     if (shouldFlush)
     {
+        customInUse.store(0,std::memory_order_release);
         flushAdditionalVoices (thruBuffer,auditionBuffer);
         generator.reset();alternatives.reset(); previewGenerator.reset(); previewRunning = false; preview.reset();
     }
@@ -664,9 +660,10 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     const auto requested=alternativeRequest.load(std::memory_order_acquire);
     const auto command=ready&&requested!=alternativeConsumed?static_cast<stromscore::composition::AlternativeCommand>(requested&3):stromscore::composition::AlternativeCommand::none;
     if(ready)alternativeConsumed=requested;
-    if(t.playing||!withPreview)alternatives.before(generator,t,settings,audio.getNumSamples(),command);
+    const auto musicalSettings=generator.customPlanningSettings(settings);
+    if(t.playing||!withPreview)alternatives.before(generator,t,musicalSettings,audio.getNumSamples(),command);
     generator.process (t, settings, audio.getNumSamples(), events);
-    if(t.playing)observeCustom(generator,settings);
+    if(t.playing||!withPreview)observeCustom(generator,settings);
     customInUse.store(generator.customIdentityInUse(),std::memory_order_release);
     if(t.playing||!withPreview)alternatives.after(generator,t,audio.getNumSamples());
     if(t.playing||!withPreview){
@@ -682,7 +679,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     publish (generator, t.playing);
     wendung.store (t.playing ? generator.wendung() : -1);
     styleIndex.store (generator.styleWendung());
-    genreInUse.store (generator.genreInUse());
+    genreInUse.store (generator.genreInUse());profileInUse.store(static_cast<int>(generator.profileInUse()));
     nextRoot.store (generator.nextRoot()); nextType.store (generator.nextType()); chordProgress.store (generator.chordProgress());
     chordIndex.store (t.playing ? generator.chordInWendung() : -1);
     chordRoot.store (generator.chordRoot());
@@ -698,7 +695,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         own.playing = true; own.ppq = previewPpq; own.sampleRate = t.sampleRate;
         own.bpm = hostBpm.load() > 1.0 ? hostBpm.load() : 120.0;
         previewEvents.clear();
-        alternatives.before(previewGenerator,own,settings,audio.getNumSamples(),command);
+        alternatives.before(previewGenerator,own,previewGenerator.customPlanningSettings(settings),audio.getNumSamples(),command);
         previewGenerator.process (own, settings, audio.getNumSamples(), previewEvents);
         observeCustom(previewGenerator,settings);
         customInUse.store(previewGenerator.customIdentityInUse(),std::memory_order_release);
@@ -710,7 +707,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         publish (previewGenerator, true);
         wendung.store (previewGenerator.wendung());
         styleIndex.store (previewGenerator.styleWendung());
-        genreInUse.store (previewGenerator.genreInUse());
+        genreInUse.store (previewGenerator.genreInUse());profileInUse.store(static_cast<int>(previewGenerator.profileInUse()));
         nextRoot.store (previewGenerator.nextRoot()); nextType.store (previewGenerator.nextType()); chordProgress.store (previewGenerator.chordProgress());
         chordIndex.store (previewGenerator.chordInWendung());
         chordRoot.store (previewGenerator.chordRoot());
@@ -975,6 +972,8 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
     auto oldLock=state.getChildWithName("HARMONY_LOCK");if(oldLock.isValid())state.removeChild(oldLock,nullptr);
     const auto locked=currentSettings().lockedHarmony;
     if(locked.valid)state.addChild(harmonyLockState(locked),-1,nullptr);
+    auto oldHeld=state.getChildWithName("CUSTOM_HELD");if(oldHeld.isValid())state.removeChild(oldHeld,nullptr);
+    if(juce::roundToInt(pProfile->load())==8&&pHarmonyLock->load()>=.5f){const auto held=customMaterialInUse();if(held.valid()){juce::ValueTree value("CUSTOM_HELD");value.addChild(stromscore::customstyle::materialState(held),-1,nullptr);state.addChild(value,-1,nullptr);}}
     auto oldIdea=state.getChildWithName("INTERPRETATION");if(oldIdea.isValid())state.removeChild(oldIdea,nullptr);
     stromscore::composition::Interpretation idea;
     if(currentInterpretation(idea)&&idea.valid)state.addChild(interpretationState(idea),-1,nullptr);
@@ -1011,9 +1010,15 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             const auto customTree=state.getChildWithName("CUSTOM_LIBRARY");
             stromscore::customstyle::Library library;juce::String customError;
             if(customTree.isValid()&&!stromscore::customstyle::libraryFromState(customTree,library,customError)){
-                library={};const juce::ScopedLock lock(customErrorLock);customErrorText=customError;
+                library={};
             }
-            customStore.replace(std::move(library));customRevision.fetch_add(1);
+            stromscore::composition::CustomIdentity held;const auto heldTree=state.getChildWithName("CUSTOM_HELD");
+            const bool heldValid=!heldTree.isValid()||stromscore::customstyle::materialFromState(heldTree.getChildWithName("MATERIAL"),held,customError);
+            customHeldRestore.publish(held);
+            const bool published=customStore.replace(std::move(library));customStateUnavailable.store(!published||!heldValid,std::memory_order_release);
+            if(!published)customError="Projektfeld konnte nicht uebernommen werden. Projektzustand erneut laden.";
+            {const juce::ScopedLock lock(customErrorLock);customErrorText=customError;}
+            customRevision.fetch_add(1);
             automaticMaterial.store(true);
             for(const char* obsolete:{"variation","abwechslung","durchgaenge"}){auto old=state.getChildWithProperty("id",obsolete);if(old.isValid())state.removeChild(old,nullptr);}
             state.removeProperty("automaticMaterial",nullptr);
@@ -1079,6 +1084,8 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
 {
     auto settings = currentSettings();
     if(settings.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto heard=customMaterialInUse();if(heard.valid()){settings.favorite=heard;stromscore::selectStyle(settings,heard.idea.profile);}}
+    const auto customDocument=settings.customField?customLibrary():stromscore::customstyle::Library{};
+    if(settings.customField&&settings.drive&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,settings.x,settings.y);if(point>=0)settings.favorite=field.points[point].material;}
     settings.endRequested=false; // Export starts a fresh scene, not the latched end of live playback.
     const double bpm = hostBpm.load() > 1.0 ? hostBpm.load() : 120.0;
     const double sr = 48000.0;
@@ -1134,6 +1141,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
         t.ppq = static_cast<double>(at) / samplesPerQuarter;
         const int n = static_cast<int>(std::min<int64_t>(block,totalSamples-at));
         events->clear();
+        if(settings.customField&&settings.drive&&at>0&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,gen.pointX(),gen.pointY());if(point>=0)settings.favorite=field.points[point].material;}
         gen.process (t, settings, std::max (1, n), *events);
         collect (t.ppq,n);
     }
@@ -1163,7 +1171,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
         seq.updateMatchedPairs();
         file.addTrack (seq);
     }
-    const auto name = juce::String ("Stromscore ") + profileNames()[static_cast<int>(settings.profile)] + " " + juce::String (bars) + " Takte.mid";
+    const auto name = juce::String ("Stromscore ") + (settings.customField?juce::String("CUSTOM"):profileNames()[static_cast<int>(settings.profile)]) + " " + juce::String (bars) + " Takte.mid";
     auto out = juce::File::getSpecialLocation (juce::File::tempDirectory).getChildFile ("Stromscore").getNonexistentChildFile (name.upToLastOccurrenceOf (".mid", false, false), ".mid");
     out.getParentDirectory().createDirectory();
     out.deleteFile();

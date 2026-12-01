@@ -17,20 +17,42 @@ inline uint64_t number(const juce::ValueTree& t,const char* key){return static_c
 inline juce::String materialName(const CustomIdentity& f){
     const auto* profile=composition::findProfile(f.idea.profile);
     const auto* harmony=findHarmonyTemplate(f.harmony.source);
-    return (profile?juce::String(profile->name):juce::String("?"))+" · "+(harmony?juce::String::fromUTF8(harmony->name):juce::String("Eigene Folge"));
+    juce::String name=(profile?juce::String(profile->name):juce::String("?"))+juce::String::fromUTF8(" · ")+(harmony?juce::String::fromUTF8(harmony->name):juce::String("Eigene Folge"));
+    const char* pad[]={"","LF gehalten","KF Stabs","KF Puls","KF Staccato","KF Gate"};
+    if(f.idea.pad>0&&f.idea.pad<kNumPadPatterns)name<<" / "<<pad[f.idea.pad];
+    if(f.idea.sequences[1])name<<" / AR #"<<f.idea.sequences[1];else if(f.idea.layers[OutArp])name<<" / AR #"<<f.idea.layers[OutArp];
+    else if(f.idea.arp>0){const char* arp[]={"","auf","ab","kreisend","Zelle","Riff","Glitzer","Spruenge","Kaskade","oktatonisch","Quarten","SID"};if(f.idea.arp<kNumArpFigures)name<<" / AR "<<arp[f.idea.arp];}
+    if(f.idea.sequences[0])name<<" / KB #"<<f.idea.sequences[0];else if(f.idea.bass>0){const char* bass[]={"","gehalten","Halbe","Viertel","Achtel","Puls","Funk","Pendel","Walking","Wechsel","Herzschlag","gebrochen","Pedal","HiNRG","Galopp"};if(f.idea.bass<kNumBassPatterns)name<<" / Bass "<<bass[f.idea.bass];}
+    for(const auto& m:f.motifs)if(m.complete){name<<" / Motiv "<<m.count<<" Toene";break;}return name;
 }
 inline juce::String validate(const CustomIdentity& f){
-    if(!f.valid()||!std::isfinite(f.x)||!std::isfinite(f.y)||!std::isfinite(f.z)||f.x<0||f.x>1||f.y<0||f.y>1||f.z<0||f.z>1||f.heard>511)return "Ungueltige musikalische Identitaet";
+    if(!f.valid()||!validLockedHarmony(f.harmony)||!std::isfinite(f.x)||!std::isfinite(f.y)||!std::isfinite(f.z)||f.x<0||f.x>1||f.y<0||f.y>1||f.z<0||f.z>1||f.heard>511)return "Ungueltige musikalische Identitaet";
+    if(f.seed<0||f.seed>9999||f.seedReference<0||f.seedReference>9999)return "Ungueltiger Entwicklungskontext";
+    if(f.explicitStyles>7u||(f.explicitArpPulse.value!=0&&f.explicitArpPulse!=musicaltime::sixteenth&&f.explicitArpPulse!=2*musicaltime::sixteenth&&f.explicitArpPulse!=musicaltime::quarter))return "Ungueltige Spielweisenzeit";
+    for(float swing:f.motifSwing)if(!std::isfinite(swing)||swing<0||swing>1)return "Ungueltiger Motiv-Swing";
+    if(f.sourceSignature!=Generator::customHarmonyReferenceHash(f.idea.profile,f.idea.borrowed))return "Harmonische Quelle oder Schichtbindung hat sich geaendert";
     if(f.idea.profile!=f.harmony.profile||f.idea.custom!=f.harmony.custom||f.idea.harmony!=f.harmony.source)return "Widerspruechlicher Harmoniebezug";
     Settings s;selectStyle(s,f.idea.profile);s.x=f.x;s.y=f.y;s.z=f.z;s.harmonyLock=true;s.lockedHarmony=f.harmony;s.custom=f.idea.custom;
     if(s.custom){for(int i=0;i<kMaxChords;++i)if(i<f.harmony.count)s.customChords[i]={f.harmony.chords[i].root,f.harmony.chords[i].type,f.harmony.chords[i].bars};else s.customChords[i].bars=0;}
     auto idea=f.idea;if(s.custom)idea.customContent=Generator::customInterpretationContent(s);
     if(!Generator::interpretationAllowed(idea,s,true))return "Fehlende oder unpassende Figurenreferenz";
+    for(int o=0;o<9;++o){const auto& m=f.performed[o];
+        if(m.kind==composition::MaterialKind::sequence){bool found=false;for(int i=0;i<s.policy.sequences.count;++i){const auto& source=s.policy.sequences.sources[i];if(static_cast<uint32_t>(source.id)==m.id)found=composition::musicalContent(source)==m.content;}if(!found)return "Sequenzquelle fehlt oder hat sich geaendert";}
+        if(m.kind==composition::MaterialKind::layer){bool found=false;for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];if(static_cast<uint32_t>(source.id)==m.id)found=composition::musicalContent(source)==m.content;}if(!found)return "Schichtquelle fehlt oder hat sich geaendert";}
+    }
     for(int id:f.rhythms)if(id){bool found=false;for(const auto& r:composition::barry::rhythms)found|=r.id==id;
         for(const auto& r:composition::williamsRhythms)found|=r.rhythm==id||r.bassId==id;if(!found)return "Unbekannte Rhythmusreferenz";}
     for(int i=0;i<2;++i)if(f.events[i]){bool found=false;const auto* sources=i?s.policy.sequences.leads:s.policy.sequences.events;const int count=i?s.policy.sequences.leadCount:s.policy.sequences.eventCount;
         for(int j=0;j<count;++j)found|=sources[j].id==f.events[i];if(!found)return "Unbekannte Ereignisreferenz";}
+    auto knownVocabulary=[&](uint32_t id){
+        if(!id)return true;bool found=false;for(int i=0;i<s.policy.authoredCount;++i)found|=static_cast<uint32_t>(s.policy.authoredSources[i].id)==id;
+        if(f.idea.profile==composition::ProfileId::johnBarry)for(const auto& m:composition::barry::motifs)found|=static_cast<uint32_t>(m.id)==id;
+        if(f.idea.profile==composition::ProfileId::johnWilliams)for(const auto& m:composition::williamsMotifs)found|=static_cast<uint32_t>(m.id)==id;
+        for(int i=0;i<s.policy.sequences.eventCount;++i)found|=static_cast<uint32_t>(s.policy.sequences.events[i].id)==id;
+        for(int i=0;i<s.policy.sequences.leadCount;++i)found|=static_cast<uint32_t>(s.policy.sequences.leads[i].id)==id;return found;
+    };
     for(const auto& m:f.motifs)if(m.complete){
+        if(!knownVocabulary(m.vocabularyId))return "Unbekannte Motivquelle";
         if(m.count<2||m.count>8||m.origin< -128||m.origin>255||m.cycleLength.value<0||m.cycleLength.value>960LL*4096)return "Ungueltiges Motiv";
         for(int i=0;i<m.count;++i){const auto& n=m.notes[i];if(n.at.value<0||n.at.value>960LL*4096||n.length.value<=0||n.length.value>960LL*4096||n.interval< -127||n.interval>127||n.velocity<1||n.velocity>127||(i&&n.at<m.notes[i-1].at))return "Ungueltige Motivnote";}
         auto check=m;check.complete=false;check.finish();if(!check.complete||check.identity!=m.identity)return "Motividentitaet stimmt nicht mit Noten ueberein";
@@ -39,9 +61,10 @@ inline juce::String validate(const CustomIdentity& f){
     return {};
 }
 inline juce::ValueTree materialState(const CustomIdentity& f){
-    juce::ValueTree t("MATERIAL");t.setProperty("version",CustomIdentity::formatVersion,nullptr);t.setProperty("id",hex(f.id),nullptr);
-    t.setProperty("x",f.x,nullptr);t.setProperty("y",f.y,nullptr);t.setProperty("z",f.z,nullptr);t.setProperty("seed",f.seed,nullptr);
-    t.setProperty("heard",static_cast<int>(f.heard),nullptr);t.setProperty("heardChords",static_cast<int>(f.heardChords),nullptr);
+    juce::ValueTree t("MATERIAL");t.setProperty("version",CustomIdentity::formatVersion,nullptr);t.setProperty("id",hex(f.id),nullptr);t.setProperty("sourceSignature",hex(f.sourceSignature),nullptr);
+    t.setProperty("x",f.x,nullptr);t.setProperty("y",f.y,nullptr);t.setProperty("z",f.z,nullptr);t.setProperty("seed",f.seed,nullptr);t.setProperty("seedReference",f.seedReference,nullptr);
+    t.setProperty("heard",static_cast<int>(f.heard),nullptr);t.setProperty("heardChords",static_cast<int>(f.heardChords),nullptr);t.setProperty("explicitStyles",static_cast<int>(f.explicitStyles),nullptr);t.setProperty("explicitArpPulse",static_cast<juce::int64>(f.explicitArpPulse.value),nullptr);
+    for(int i=0;i<3;++i)t.setProperty("motifSwing"+juce::String(i),f.motifSwing[i],nullptr);
     t.addChild(interpretationState(f.idea),-1,nullptr);t.addChild(harmonyLockState(f.harmony),-1,nullptr);
     for(int o=0;o<9;++o){juce::ValueTree r("ROLE");r.setProperty("output",o,nullptr);const auto& m=f.performed[o];
         r.setProperty("kind",static_cast<int>(m.kind),nullptr);r.setProperty("source",static_cast<int>(m.id),nullptr);r.setProperty("content",hex(m.content),nullptr);r.setProperty("rhythm",f.rhythms[o],nullptr);t.addChild(r,-1,nullptr);}
@@ -54,7 +77,9 @@ inline juce::ValueTree materialState(const CustomIdentity& f){
 }
 inline bool materialFromState(const juce::ValueTree& t,CustomIdentity& f,juce::String& error){
     f={};if(!t.hasType("MATERIAL")||static_cast<int>(t.getProperty("version",0))!=1){error="Unbekanntes Materialformat";return false;}
-    f.id=number(t,"id");f.x=t.getProperty("x",-1.f);f.y=t.getProperty("y",-1.f);f.z=t.getProperty("z",-1.f);f.seed=t.getProperty("seed",1);
+    f.id=number(t,"id");f.sourceSignature=number(t,"sourceSignature");f.x=t.getProperty("x",-1.f);f.y=t.getProperty("y",-1.f);f.z=t.getProperty("z",-1.f);f.seed=t.getProperty("seed",1);f.seedReference=t.getProperty("seedReference",1);
+    f.explicitStyles=static_cast<int>(t.getProperty("explicitStyles",0));f.explicitArpPulse={static_cast<juce::int64>(t.getProperty("explicitArpPulse",0))};
+    for(int i=0;i<3;++i)f.motifSwing[i]=t.getProperty("motifSwing"+juce::String(i),0.f);
     f.heard=static_cast<int>(t.getProperty("heard",0));f.heardChords=static_cast<int>(t.getProperty("heardChords",0));
     f.idea=interpretationFromState(t.getChildWithName("INTERPRETATION"));f.harmony=harmonyLockFromState(t.getChildWithName("HARMONY_LOCK"));
     unsigned seenRoles=0,seenVoices=0;
@@ -70,13 +95,13 @@ inline bool materialFromState(const juce::ValueTree& t,CustomIdentity& f,juce::S
     error=validate(f);return error.isEmpty();
 }
 inline juce::ValueTree libraryState(const Library& l){
-    juce::ValueTree t("CUSTOM_LIBRARY");t.setProperty("version",1,nullptr);t.setProperty("active",l.active,nullptr);
+    juce::ValueTree t("CUSTOM_LIBRARY");t.setProperty("version",1,nullptr);t.setProperty("ppq",960,nullptr);t.setProperty("active",l.active,nullptr);
     for(const auto& f:l.favorites){juce::ValueTree v("FAVORITE");v.setProperty("name",f.name,nullptr);v.addChild(materialState(f.material),-1,nullptr);t.addChild(v,-1,nullptr);}
     for(const auto& f:l.fields){juce::ValueTree field("FIELD");field.setProperty("name",f.name,nullptr);
         for(const auto& p:f.points){juce::ValueTree point("POINT");point.setProperty("name",p.name,nullptr);point.setProperty("x",p.x,nullptr);point.setProperty("y",p.y,nullptr);point.setProperty("manual",p.manual,nullptr);point.addChild(materialState(p.material),-1,nullptr);field.addChild(point,-1,nullptr);}t.addChild(field,-1,nullptr);}return t;
 }
 inline bool libraryFromState(const juce::ValueTree& t,Library& l,juce::String& error){
-    if(!t.hasType("CUSTOM_LIBRARY")||static_cast<int>(t.getProperty("version",0))!=1){error="Unbekanntes Custom-Feldformat";return false;}
+    if(!t.hasType("CUSTOM_LIBRARY")||static_cast<int>(t.getProperty("version",0))!=1||static_cast<int>(t.getProperty("ppq",0))!=960){error="Unbekanntes Custom-Feldformat";return false;}
     Library result;result.fields.clear();
     for(auto child:t){if(child.hasType("FAVORITE")){Favorite f;f.name=child.getProperty("name").toString();if(!materialFromState(child.getChildWithName("MATERIAL"),f.material,error))return false;result.favorites.push_back(f);
         }else if(child.hasType("FIELD")){Field f;f.name=child.getProperty("name","Mein Feld").toString();for(auto p:child){if(!p.hasType("POINT")){error="Unbekannter Feldeintrag";return false;}Point a;
@@ -114,7 +139,7 @@ class Store {
     static constexpr unsigned writing=1u<<31;
     struct Slot {std::atomic<unsigned> readers{0};std::unique_ptr<Library> document;};
     mutable std::array<Slot,3> slots;
-    std::atomic<int> active{0};std::mutex writer;
+    std::atomic<int> active{0};mutable std::mutex writer;
 public:
     struct Read {const Library* value=nullptr;std::atomic<unsigned>* readers=nullptr;
         Read()=default;Read(const Read&)=delete;Read& operator=(const Read&)=delete;
@@ -127,6 +152,7 @@ public:
             if(active.load(std::memory_order_acquire)==index){r.value=slot.document.get();r.readers=&slot.readers;return r;}slot.readers.fetch_sub(1,std::memory_order_release);
         }return r;
     }
+    Library copy()const{std::lock_guard<std::mutex> lock(writer);return *slots[active.load(std::memory_order_acquire)].document;}
     bool replace(Library document){
         std::lock_guard<std::mutex> lock(writer);for(int i=0;i<3;++i)if(i!=active.load(std::memory_order_acquire)){unsigned expected=0;
             if(!slots[i].readers.compare_exchange_strong(expected,writing,std::memory_order_acquire))continue;

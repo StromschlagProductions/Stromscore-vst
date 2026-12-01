@@ -3,12 +3,19 @@
 composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
 {
     using namespace composition;
-    if(activeFavorite.valid())return activeFavorite;
+    if(activeFavorite.valid()){
+        if(!running||observedOverflow)return {};
+        for(const auto& role:realization){const auto& r=role.lastAttack;
+            if(r.result==AttemptResult::physicalAttack&&r.style==activeFavorite.idea.profile&&r.use.executionEpoch==observationEpoch&&r.at>=favoriteEnteredAt)return activeFavorite;
+        }return {};
+    }
     CustomIdentity f;if(!hasWendung()||!running||observedOverflow)return f;
-    Settings s=settings;
-    // captureInterpretation only observes selectors; it does not change plans.
-    f.idea=const_cast<Generator*>(this)->captureInterpretation(s);
-    f.x=curX;f.y=curY;f.z=s.z;f.seed=sceneSeed;
+    Settings s=settings;if(s.profile!=lastProfile)selectStyle(s,lastProfile);s.custom=current==kCustomWendung;
+    f.idea.valid=true;f.idea.profile=lastProfile;f.idea.genre=genre;f.idea.custom=s.custom;
+    f.idea.customContent=s.custom?customInterpretationContent(s):0;
+    f.idea.harmony=W().id;f.idea.borrowed=s.custom&&style>=0?SW().id:W().id;
+    f.x=curX;f.y=curY;f.z=s.z;f.seed=sceneSeed;f.seedReference=s.seed;
+    f.sourceSignature=customHarmonyReferenceHash(f.idea.profile,f.idea.borrowed);
     f.harmony.valid=true;f.harmony.custom=s.custom;f.harmony.profile=s.profile;f.harmony.source=W().id;
     f.harmony.customContent=f.idea.customContent;f.harmony.count=W().n;
     for(int i=0;i<W().n;++i){auto c=W().ch[i];c.type=coloredChordType(c.type,s.z,W().coloration);
@@ -20,9 +27,15 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
     f.idea.pad=f.idea.bass=f.idea.arp=0;
     for(int o=0;o<9;++o){const auto& r=realization[o].lastAttack;
         if(r.result!=AttemptResult::physicalAttack||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id)continue;
-        f.heard|=1u<<o;f.performed[o]=r.use.material;
+        f.heard|=1u<<o;f.performed[o]=developmentContent(r.use.material,s);
         if(curChord>=0)f.heardChords|=1u<<curChord;
         const auto id=static_cast<int>(r.use.material.id);
+        if(s.profile==ProfileId::johnBarry&&authoredRhythmCache.source&&(o==OutArp||o==OutBassLong||o==OutBassShort)){
+            const auto& source=*authoredRhythmCache.source;const auto bar=musicaltime::sixteenth*meter.len;
+            const auto local=r.at-bar*floorDiv(r.at.value,bar.value);
+            const auto plan=barry::planBar(source,o!=OutArp,floorDiv((r.at-(source.staticHarmony?wendungTime:sceneTime)).value,bar.value));
+            if(plan.at(local))f.rhythms[o]=source.id;
+        }
         switch(r.use.material.kind){
             case MaterialKind::stockPad:f.idea.pad=id-1;break;
             case MaterialKind::stockBass:f.idea.bass=id-1;break;
@@ -30,71 +43,133 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
             case MaterialKind::layer:f.idea.layers[o]=id;f.idea.group=layerGroup;break;
             case MaterialKind::sequence:{const int slot=o==OutBassLong||o==OutBassShort?0:o==OutArp?1:o==OutCounter?2:-1;if(slot>=0)f.idea.sequences[slot]=id;break;}
             case MaterialKind::rhythm:f.rhythms[o]=id;break;
-            case MaterialKind::event:if(o==OutTupfer||o==OutMelody)f.events[o==OutMelody?1:0]=id;break;
+            case MaterialKind::event:if(o==OutTupfer||o==OutMelody){const auto* sources=o==OutMelody?s.policy.sequences.leads:s.policy.sequences.events;const int count=o==OutMelody?s.policy.sequences.leadCount:s.policy.sequences.eventCount;
+                for(int n=0;n<count;++n)if(sources[n].id==id)f.events[o==OutMelody?1:0]=id;
+                // Generated echoes have performed content, not a catalog source ID.
+                // Their source/history relationship continues under the existing echo policy.
+            }break;
             default:break;
         }
     }
+    if(f.idea.pad>0)f.explicitStyles|=(customEmittedStyles[OutPadLong]|customEmittedStyles[OutPadShort])&1u;
+    if(f.idea.bass>0)f.explicitStyles|=(customEmittedStyles[OutBassLong]|customEmittedStyles[OutBassShort])&2u;
+    if(f.idea.arp>0)f.explicitStyles|=customEmittedStyles[OutArp]&4u;
+    if(f.performed[OutArp].kind==MaterialKind::stockArp)f.explicitArpPulse=customEmittedArpPulse;
     for(int i=0;i<3;++i){const int output=i==0?OutCounter:i==1?OutMelody:OutTupfer;
         const auto& m=voice(output).motif.material(motifCatalog);
         if(!(f.heard&(1u<<output))||!m.complete)continue;
+        if(i==0&&!s.motif||i==1&&!s.melodyMotif)continue;
+        const auto kind=f.performed[output].kind;
+        if(kind!=MaterialKind::motif&&kind!=MaterialKind::answer&&kind!=MaterialKind::hook&&kind!=MaterialKind::event)continue;
         // Both score and performed pop material retain their recorded timing.
-        f.motifs[i]=m;f.motifs[i].origin-=s.key+12*s.octave[kOutputLayer[output]];
+        f.motifSwing[i]=voice(output).captureSwing;f.motifs[i]=m;f.motifs[i].origin-=s.key+12*s.octave[kOutputLayer[output]];
     }
     if(f.heard)f.id=customIdentityHash(f);
     return f;
 }
+static uint64_t customHarmonyReferenceHash(composition::ProfileId profile,WendungId id){
+    Settings s;selectStyle(s,profile);const int index=wendungIndex(s.genre,id,profile);return index>=0?developmentHarmonyContent(wendungAt(s.genre,index,profile),s):0;
+}
 uint64_t customObservationSerial()const{
-    uint64_t n=observationEpoch;for(const auto& r:realization)n+=r.physicalAttacks;
-    for(const auto& v:voices){const auto& m=v.motif.material(motifCatalog);if(m.complete)n^=m.identity;}
-    return n;
+    composition::MaterialHash h;h.add(observationEpoch);for(const auto& r:realization)h.add(r.physicalAttacks);
+    for(const auto& v:voices){const auto& m=v.motif.material(motifCatalog);h.add(m.complete?m.identity:0);}
+    h.add(activeFavorite.id);return h.value;
 }
 const composition::CustomIdentity& customMaterialInUse()const{return activeFavorite;}
 std::array<int,9> customRoleClaims()const{std::array<int,9> result{};for(int i=0;i<numActive;++i)++result[active[i].out];return result;}
 uint64_t customIdentityInUse()const{return activeFavorite.id;}
 std::optional<musicaltime::Tick> customTransitionAt()const{return favoriteSwitchAt;}
+Settings customPlanningSettings(Settings s)const{if(activeFavorite.valid())applyCustomMaterialSettings(s,activeFavorite);return s;}
 private:
+std::array<unsigned,9> customEmittedStyles{};musicaltime::Tick customEmittedArpPulse{};
 composition::CustomIdentity activeFavorite;
+musicaltime::Tick favoriteEnteredAt{};
 std::optional<musicaltime::Tick> favoriteSwitchAt;
-bool favoriteChanged=false;
+bool favoriteChanged=false,favoriteKeepHarmony=false;
+std::array<std::optional<musicaltime::Tick>,9> favoriteRetireEnds{};
+static void applyCustomMaterialSettings(Settings& s,const composition::CustomIdentity& favorite){
+        s.customField=true;s.favorite=favorite;
+        s.seed=(favorite.seed+s.seed-favorite.seedReference+10000)%10000;
+        selectStyle(s,favorite.idea.profile);s.x=favorite.x;s.y=favorite.y;
+        if(s.padPattern==PadAuto&&(favorite.explicitStyles&1u))s.padPattern=favorite.idea.pad;
+        if(s.bassPattern==BassAuto&&(favorite.explicitStyles&2u))s.bassPattern=favorite.idea.bass;
+        if(s.arpFigure==ArpAuto&&(favorite.explicitStyles&4u))s.arpFigure=favorite.idea.arp;
+        const bool userHarmony=s.custom;
+        if(!userHarmony&&favorite.idea.custom){s.custom=true;
+            for(int i=0;i<kMaxChords;++i)if(i<favorite.harmony.count){const auto& c=favorite.harmony.chords[i];s.customChords[i]={(c.root+s.key)%12,c.type,c.bars};}else s.customChords[i].bars=0;
+        }
+        if(!userHarmony){s.harmonyLock=true;s.lockedHarmony=favorite.harmony;
+            if(s.custom){for(int i=0;i<s.lockedHarmony.count;++i){auto& c=s.lockedHarmony.chords[i];c.root=(c.root+s.key)%12;if(c.bass>=0)c.bass=(c.bass+s.key)%12;}s.lockedHarmony.customContent=customInterpretationContent(s);}
+        }
+}
 void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
 {
-    const auto desired=s.customField&&s.harmonyLock&&activeFavorite.valid()?activeFavorite:s.customField?s.favorite:composition::CustomIdentity{};
-    if(running&&std::abs(t.ppq-lastPpqEnd)>std::max(t.bpm/(t.sampleRate*60.),1.e-8))favoriteSwitchAt.reset();
+    s.customAddressX=s.x;s.customAddressY=s.y;
+    const auto desired=s.customField&&(!s.customSelectionAvailable||s.harmonyLock)&&activeFavorite.valid()?activeFavorite:s.customField?s.favorite:composition::CustomIdentity{};
+    const bool validTime=std::isfinite(t.ppq)&&std::abs(t.ppq)<=1.e9&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0;
+    if(!validTime||(running&&std::abs(t.ppq-lastPpqEnd)>std::max(t.bpm/(t.sampleRate*60.),1.e-8))){favoriteSwitchAt.reset();favoriteRetireEnds={};}
     if(desired.id!=activeFavorite.id){
-        const auto at=execution::floorTime(t.ppq);
-        const auto bar=musicaltime::quarter*4*s.meterNum/s.meterDen;
-        if(running&&t.playing&&!favoriteSwitchAt){
+        const auto at=validTime?execution::floorTime(t.ppq):musicaltime::Tick{};
+        const auto bar=musicaltime::sixteenth*Meter::from(s.meterNum,s.meterDen).len;
+        if(validTime&&running&&t.playing&&!favoriteSwitchAt){
             auto end=at;
             // Finish already sounding foreground gates and whole source cells.
             for(int i=0;i<numActive;++i)if(active[i].out==OutCounter||active[i].out==OutMelody)end=std::max(end,active[i].endTime);
-            for(const auto& u:sequences)if(u.source&&u.source->period>musicaltime::Tick{}){
-                const auto cycle=(at-u.origin)/u.source->period;end=std::max(end,u.origin+(cycle+1)*u.source->period);}
-            favoriteSwitchAt=bar*(floorDiv(end.value,bar.value)+1);
+            if(previousSettings&&hasWendung()){
+                const auto* saved=cur;cur=&*previousSettings;
+                for(int output:{OutPadShort,OutBassShort,OutArp,OutCounter,OutMelody,OutTupfer,OutStich}){
+                    const auto& heard=realization[output].lastAttack;auto unit=densityUse(output,at,*previousSettings,heard.use).unit;
+                    // Finish only a cell actually entered in this execution.
+                    // A planned future source must never delay the switch.
+                    if(heard.use.executionEpoch==observationEpoch&&heard.at>=unit.begin&&unit.begin<at&&unit.end>at)end=std::max(end,unit.end);
+                    favoriteRetireEnds[output]=heard.at>=unit.begin&&unit.begin<at?std::max(at,unit.end):at;
+                }
+                cur=saved;
+            }
+            for(int i=0;i<3;++i){const auto& voiceState=voices[i];const int output=i==0?OutCounter:i==1?OutMelody:OutTupfer;
+                if(voiceState.recurrence.started&&voiceState.recurrence.plan.active&&voiceState.recurrence.plan.end>at){end=std::max(end,voiceState.recurrence.plan.end);favoriteRetireEnds[output]=voiceState.recurrence.plan.end;}}
+            favoriteSwitchAt=bar*(-floorDiv(-end.value,bar.value));
+
         }
-        if(!running||!t.playing||(favoriteSwitchAt&&at>=*favoriteSwitchAt)){
+        if(!validTime||!running||!t.playing||(favoriteSwitchAt&&at>=*favoriteSwitchAt)){
             // Existing ownership emits individual note-offs (including shared claims).
             // No CC reset and no generator reset or stale sounding-note bitmap.
-            allNotesOff(out,0);activeFavorite=desired;favoriteSwitchAt.reset();favoriteChanged=true;
+            favoriteKeepHarmony=activeFavorite.valid()&&desired.valid()&&activeFavorite.idea.profile==desired.idea.profile
+                &&activeFavorite.harmony.source==desired.harmony.source&&activeFavorite.harmony.count==desired.harmony.count
+                &&activeFavorite.sourceSignature==desired.sourceSignature;
+            if(favoriteKeepHarmony)for(int i=0;i<desired.harmony.count;++i){const auto& a=activeFavorite.harmony.chords[i];const auto& b=desired.harmony.chords[i];favoriteKeepHarmony&=a.root==b.root&&a.type==b.type&&a.bass==b.bass&&a.bars==b.bars;}
+            if(favoriteKeepHarmony){
+                // Preserve an identical harmonic foundation and its current chord
+                // phase. Changed figures have completed their own cells above.
+                for(int i=0;i<numActive;){const int output=active[i].out;
+                    const bool pad=output==OutPadLong&&activeFavorite.idea.pad==desired.idea.pad&&activeFavorite.idea.layers[OutPadLong]==desired.idea.layers[OutPadLong]&&composition::sameMaterial(activeFavorite.performed[OutPadLong],desired.performed[OutPadLong]);
+                    const bool bass=output==OutBassLong&&activeFavorite.idea.bass==desired.idea.bass&&activeFavorite.idea.sequences[0]==desired.idea.sequences[0]&&activeFavorite.idea.layers[OutBassLong]==desired.idea.layers[OutBassLong]&&composition::sameMaterial(activeFavorite.performed[OutBassLong],desired.performed[OutBassLong]);
+                    if(!pad&&!bass){if(active[i].pedalOwner)independentPedal={};removeActive(i,0,out);}else ++i;
+                }
+            }else allNotesOff(out,0);
+            activeFavorite=desired;favoriteEnteredAt=at;favoriteSwitchAt.reset();favoriteRetireEnds={};favoriteChanged=true;
         }
-    }else favoriteSwitchAt.reset();
+    }else {favoriteSwitchAt.reset();favoriteRetireEnds={};}
+    if(favoriteSwitchAt&&!activeFavorite.valid()&&previousSettings){
+        // During entry from a normal style, finish the music actually playing;
+        // do not run the requested favorite's artist at its new XY address first.
+        selectStyle(s,previousSettings->profile);s.customField=false;s.favorite={};
+        s.x=previousSettings->x;s.y=previousSettings->y;s.drive=false;
+        s.custom=previousSettings->custom;std::copy(std::begin(previousSettings->customChords),std::end(previousSettings->customChords),std::begin(s.customChords));
+        s.harmonyLock=previousSettings->harmonyLock;s.lockedHarmony=previousSettings->lockedHarmony;
+    }
     if(activeFavorite.valid()){
-        s.customField=true;s.favorite=activeFavorite;
-        selectStyle(s,activeFavorite.idea.profile);s.x=activeFavorite.x;s.y=activeFavorite.y;
-        const bool userHarmony=s.custom;
-        if(!userHarmony&&activeFavorite.idea.custom){s.custom=true;
-            for(int i=0;i<kMaxChords;++i)if(i<activeFavorite.harmony.count){const auto& c=activeFavorite.harmony.chords[i];s.customChords[i]={(c.root+s.key)%12,c.type,c.bars};}else s.customChords[i].bars=0;
-        }
-        if(!userHarmony){s.harmonyLock=true;s.lockedHarmony=activeFavorite.harmony;
-            if(s.custom){for(int i=0;i<s.lockedHarmony.count;++i){auto& c=s.lockedHarmony.chords[i];c.root=(c.root+s.key)%12;if(c.bass>=0)c.bass=(c.bass+s.key)%12;}s.lockedHarmony.customContent=customInterpretationContent(s);}
-        }
+        applyCustomMaterialSettings(s,activeFavorite);
+        if(favoriteChanged&&!favoriteKeepHarmony)sceneSeed=s.seed;
     }
 }
 void enterFavorite(const Settings& s)
 {
-    current=-1;style=-1;phraseIndex=-1;preparedTime.reset();locked={};
+    if(!favoriteKeepHarmony){current=-1;style=-1;phraseIndex=-1;locked={};}
+    preparedTime.reset();
     resetLayers();sequences={};sequenceFreezeEnd={};figureEvent={};leadEvent={};figureEventSlot=leadEventSlot=-1;
     motifCatalog.clear();voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();
-    clearHarmonicEntries();resetVoicing();
+    if(!favoriteKeepHarmony){clearHarmonicEntries();resetVoicing();}
     if(!activeFavorite.valid()){interpretation={};return;}
     auto idea=activeFavorite.idea;
     idea.custom=s.custom;idea.customContent=s.custom?customInterpretationContent(s):0;
@@ -102,7 +177,7 @@ void enterFavorite(const Settings& s)
     if(s.padPattern!=PadAuto)idea.pad=s.padPattern;
     if(s.bassPattern!=BassAuto)idea.bass=s.bassPattern;
     if(s.arpFigure!=ArpAuto)idea.arp=s.arpFigure;
-    useInterpretationAtStart(idea);
+    if(favoriteKeepHarmony){interpretation=idea;interpretationNeedsEntry=false;}else useInterpretationAtStart(idea);
 }
 void seedFavoriteMotifs(const Settings& s,musicaltime::Tick at)
 {
@@ -112,6 +187,7 @@ void seedFavoriteMotifs(const Settings& s,musicaltime::Tick at)
         auto m=activeFavorite.motifs[i];if(!m.complete)continue;
         m.origin+=s.key+12*s.octave[kOutputLayer[output]];
         const auto ref=motifCatalog.publish(m);if(ref.value<0)continue;
+        voice(output).captureSwing=activeFavorite.motifSwing[i];
         voice(output).motif.adopt({ref,std::max<int64_t>(0,phraseOf(at)),at},motifCatalog);
     }
 }

@@ -6,7 +6,7 @@ std::array<composition::MaterialUse,9> experienceUse{};
 std::array<musicaltime::Tick,9> experienceOccurrence{};
 composition::MaterialUse experienceHarmony;
 
-uint64_t developmentHarmonyContent(const Wendung& w,const Settings& s)const
+static uint64_t developmentHarmonyContent(const Wendung& w,const Settings& s)
 {
     composition::MaterialHash h;h.add(w.n);h.add(static_cast<int>(w.coloration));
     for(int i=0;i<w.n;++i){const auto& c=w.ch[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);}

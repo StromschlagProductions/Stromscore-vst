@@ -444,7 +444,7 @@ private:
     std::unique_ptr<juce::Component> calloutContent;
     std::unique_ptr<juce::CallOutBox> calloutWindow;
     CustomStyleEditor customView;juce::TextButton rememberButton,builderButton;
-    uint64_t customUiRevision=UINT64_MAX;
+    uint64_t customUiRevision=UINT64_MAX;int rememberFeedback=0;
     DrumEditor drumsView;
     juce::TextButton drumButton;
     struct DrumLamp final:juce::Component {

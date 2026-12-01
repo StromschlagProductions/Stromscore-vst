@@ -10,13 +10,14 @@ void StromscoreProcessor::observeCustom(const stromscore::Generator& g,const str
 stromscore::composition::CustomHistory StromscoreProcessor::recentIdeas()const
 {stromscore::composition::CustomHistory result;heardView.read(result);return result;}
 stromscore::customstyle::Library StromscoreProcessor::customLibrary()const
-{auto lease=customStore.read();return lease.value?*lease.value:stromscore::customstyle::Library{};}
+{return customStore.copy();}
 bool StromscoreProcessor::replaceCustomLibrary(stromscore::customstyle::Library library,juce::String& error)
 {
     // Validate off-thread through exactly the same persistent path as import.
     stromscore::customstyle::Library checked;
     if(!stromscore::customstyle::libraryFromState(stromscore::customstyle::libraryState(library),checked,error))return false;
     if(!customStore.replace(std::move(checked))){error="Feld wird gerade gelesen. Bitte erneut versuchen.";return false;}
+    customStateUnavailable.store(false,std::memory_order_release);
     {const juce::ScopedLock lock(customErrorLock);customErrorText.clear();}
     customRevision.fetch_add(1,std::memory_order_release);updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));return true;
 }
@@ -59,8 +60,8 @@ juce::String StromscoreProcessor::customFieldDescription()const
         point->setProperty("name",p.name);point->setProperty("identity",hex(p.material.id));point->setProperty("x",p.x);point->setProperty("y",p.y);
         juce::Array<juce::var> polygon;for(auto v:region(field,i)){juce::Array<juce::var> xy;xy.add(v.x);xy.add(v.y);polygon.add(xy);}point->setProperty("region",polygon);points.add(point.get());}
     root->setProperty("points",points);root->setProperty("selection","nearest-point; ties: field order; adoption: complete cell at nominal bar");
-    root->setProperty("activeIdentity",hex(customInUse.load()));root->setProperty("x",axisLive[0].load());root->setProperty("y",axisLive[1].load());root->setProperty("z",axisLive[2].load());
+    root->setProperty("activeIdentity",hex(customInUse.load()));root->setProperty("targetIdentity",hex(currentSettings().favorite.id));root->setProperty("playing",hostPlaying.load()||(pPreview->load()>=.5f&&sceneBar.load()>=0));root->setProperty("x",axisLive[0].load());root->setProperty("y",axisLive[1].load());root->setProperty("z",axisLive[2].load());
     root->setProperty("density",pDensity->load());root->setProperty("harmonyLock",pHarmonyLock->load()>=.5f);
-    juce::Array<juce::var> roles;for(const auto& a:customRoleActivity)roles.add(a.load());root->setProperty("roles",roles);
+    juce::Array<juce::var> roles;const char* codes[]={"LF","KF","LB","KB","AR","TU","ST","GS","HM"};for(int i=0;i<9;++i){juce::DynamicObject::Ptr role=new juce::DynamicObject;role->setProperty("output",codes[i]);role->setProperty("claims",hostPlaying.load()||pPreview->load()>=.5f?customRoleActivity[i].load():0);roles.add(role.get());}root->setProperty("roles",roles);
     return juce::JSON::toString(root.get(),true);
 }

@@ -84,6 +84,16 @@ struct AdmissionReceipt {
             :admitted?composition::AttemptResult::claimContinued:composition::AttemptResult::notAdmitted;
         state.lastAttempt={use,generator.nowTime,end,note,result,generator.lastProfile};
         if(admitted){++state.admissions;state.lastAdmission=state.lastAttempt;}
-        if(physical){++state.physicalAttacks;state.lastAttack=state.lastAttempt;generator.developmentHeard(output,use);}
+        if(physical){
+            if(const auto* settings=generator.cur){using K=composition::MaterialKind;unsigned explicitStyle=0;
+                if(use.material.kind==K::stockPad&&settings->padPattern!=PadAuto)explicitStyle|=1u;
+                if(use.material.kind==K::stockBass&&settings->bassPattern!=BassAuto)explicitStyle|=2u;
+                if(use.material.kind==K::stockArp){if(settings->arpFigure!=ArpAuto)explicitStyle|=4u;
+                    const int figure=static_cast<int>(use.material.id)-1;
+                    generator.customEmittedArpPulse=settings->arpRate==RateAuto?musicaltime::Tick{}:(figure==ArpGlitter||figure==ArpSid||settings->arpRate==RateSixteenth)?musicaltime::sixteenth:settings->arpRate==RateEighth?2*musicaltime::sixteenth:musicaltime::quarter;
+                }
+                generator.customEmittedStyles[output]=explicitStyle;
+            }
+            ++state.physicalAttacks;state.lastAttack=state.lastAttempt;generator.developmentHeard(output,use);}
     }
 };

@@ -957,7 +957,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     for(int id:{0,3,1,6,2,4,5,7,8})profileBox.addItem(profileNames[id],id+1);
     profileBox.setName("Stil");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
-    profileBox.setTooltip(u8("Die Stilauswahl bestimmt die gesamte musikalische Arbeitsweise: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Dark Synth oder 80s Pop-Rock. Alle Stile nutzen denselben Kompositionskern. Manuelle Spielweisen, eigene Akkorde und die optionale Hauptmelodie bleiben verfügbar. Ein Stilwechsel beginnt eine neue Planung."));
+    profileBox.setTooltip(u8("Die Stilauswahl bestimmt die gesamte musikalische Arbeitsweise: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Dark Synth oder 80s Pop-Rock. Alle Stile nutzen denselben Kompositionskern. Manuelle Spielweisen, eigene Akkorde und die optionale Hauptmelodie bleiben verfügbar. Ein Stilwechsel beginnt eine neue Planung. CUSTOM spielt eigene gemerkte Spielarten; deren XY-Adressen veraendern nicht ihr Material."));
     content.addAndMakeVisible(profileBox);
     profileAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("komponist"),
         [this](float value){profileBox.setSelectedId(juce::roundToInt(value)+1,juce::dontSendNotification);});
@@ -1325,7 +1325,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     musicBody.addAndMakeVisible(rememberButton);musicBody.addAndMakeVisible(builderButton);
     rememberButton.setButtonText("MERKEN");rememberButton.setComponentID("remember-idea");builderButton.setButtonText("CUSTOM-FELD");builderButton.setComponentID("custom-view-button");
     rememberButton.setTooltip(u8("Die zuletzt tatsächlich gehörte Spielart sichern. Frühere Spielarten können im Custom Builder gewählt werden."));
-    rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setButtonText(ok?"GEMERKT":"NOCH NICHT");};
+    rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setToggleState(ok,juce::dontSendNotification);rememberFeedback=45;rememberButton.setTooltip(ok?u8("Spielart gemerkt. Im Custom Builder platzieren."):u8("Noch keine gehörte Spielart verfügbar. Wiedergabe oder Vorhören starten."));};
     content.addChildComponent(customView);customView.onClose=[this]{customView.setVisible(false);setDrumView(false);};
     builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);};
     setDrumView(false);
@@ -1493,6 +1493,7 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    if(rememberFeedback>0&&--rememberFeedback==0)rememberButton.setToggleState(false,juce::dontSendNotification);
     const bool isCustom=profileBox.getSelectedId()==9;
     if(pad.customField!=isCustom||customUiRevision!=processor.customRevision.load()){
         pad.customField=isCustom;const auto l=processor.customLibrary();pad.customPoints=l.fields[l.active];customUiRevision=processor.customRevision.load();pad.repaint();
@@ -1513,7 +1514,10 @@ void StromscoreEditor::timerCallback()
     const int w = processor.wendung.load();
     const int key = juce::roundToInt (processor.apvts.getRawParameterValue ("key")->load());
     auto settings = processor.currentSettings();
-    if(settings.customField){const auto played=processor.customMaterialInUse();if(played.valid()){stromscore::selectStyle(settings,played.idea.profile);settings.favorite=played;settings.harmonyLock=true;settings.lockedHarmony=played.harmony;}}
+    if(settings.customField){stromscore::selectStyle(settings,static_cast<stromscore::composition::ProfileId>(processor.profileInUse.load()));const auto played=processor.customMaterialInUse();if(played.valid()){stromscore::selectStyle(settings,played.idea.profile);settings.favorite=played;settings.x=played.x;settings.y=played.y;settings.harmonyLock=true;settings.lockedHarmony=played.harmony;
+        if(played.harmony.custom&&!settings.custom){settings.custom=true;for(int i=0;i<stromscore::kMaxChords;++i)if(i<played.harmony.count){const auto& c=played.harmony.chords[i];settings.customChords[i]={(c.root+settings.key)%12,c.type,c.bars};}else settings.customChords[i].bars=0;
+            for(int i=0;i<settings.lockedHarmony.count;++i){auto& c=settings.lockedHarmony.chords[i];c.root=(c.root+settings.key)%12;if(c.bass>=0)c.bass=(c.bass+settings.key)%12;}}
+        }}
     const int gen = processor.genreInUse.load();
     chordDisplay.playing = w >= 0 && (w == stromscore::kCustomWendung || w < stromscore::wendungCount (gen,settings.profile));
     chordDisplay.meter = u8 ("Takt ") + juce::String (processor.meterNum.load()) + "/" + juce::String (processor.meterDen.load());
@@ -1587,6 +1591,7 @@ void StromscoreEditor::timerCallback()
         const int n = stromscore::Generator::candidates (settings, c, 6);
         juce::String t;
         for (int i = 0; i < n; ++i) t << (i > 0 ? u8 (" · ") : juce::String()) << juce::String (juce::CharPointer_UTF8 (stromscore::wendungAt (settings.genre, c[i],settings.profile).name));
+        if(settings.customField){const auto l=processor.customLibrary();const auto& field=l.fields[l.active];const int i=stromscore::customstyle::nearest(field,pad.x,pad.y);t=i>=0?field.name+u8(" · ")+field.points[i].name:u8("Custom-Feld ist leer · Spielarten im Builder hinzufügen");if(processor.currentSettings().harmonyLock)t<<u8(" · Spielart gehalten");if(processor.customError().isNotEmpty())t=processor.customError();}
         chordDisplay.candidates = t;
     }
 

@@ -1,33 +1,48 @@
 #pragma once
 #include "Interpretation.h"
 #include "HarmonyLock.h"
+#include <cstring>
 
 namespace stromscore::composition {
 // Portable musical material. No generator state, phase, local catalog index,
 // MIDI routing, user range, name or XY address belongs to this value.
 struct CustomIdentity {
     static constexpr int formatVersion=1;
-    uint64_t id=0;
+    uint64_t id=0,sourceSignature=0;
     Interpretation idea;
     LockedHarmony harmony;
     float x=.5f,y=.5f,z=0;
-    int seed=1;
+    int seed=1,seedReference=1;
     unsigned heard=0,heardChords=0;
     std::array<MaterialReference,9> performed{};
     std::array<RememberedMotif,3> motifs{}; // Origins relative to tonic and user octave.
+    std::array<float,3> motifSwing{};
+    unsigned explicitStyles=0;
+    musicaltime::Tick explicitArpPulse{};
     std::array<int,9> rhythms{};
     std::array<int,2> events{};
-    bool valid()const{return id&&idea.valid&&heard&&validLockedHarmony(harmony);}
+    bool valid()const{return id&&idea.valid&&heard&&harmony.valid;}
 };
-inline uint64_t customIdentityHash(const CustomIdentity& f)
+inline uint64_t customFamilyHash(const CustomIdentity& f)
 {
-    MaterialHash h;h.add(static_cast<int>(f.idea.profile));h.add(f.idea.custom);h.add(static_cast<int>(f.idea.harmony));
+    MaterialHash h;h.add(f.sourceSignature);h.add(static_cast<int>(f.idea.profile));h.add(f.idea.custom);h.add(static_cast<int>(f.idea.harmony));
     for(int i=0;i<f.harmony.count;++i){const auto& c=f.harmony.chords[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);}
     h.add(f.idea.pad);h.add(f.idea.bass);h.add(f.idea.arp);h.add(f.idea.group);
     for(int id:f.idea.layers)h.add(id);for(int id:f.idea.sequences)h.add(id);
     for(auto m:f.performed){h.add(static_cast<int>(m.kind));h.add(m.id);h.add(m.content);}
-    for(auto m:f.motifs)h.add(m.complete?m.identity:0);
+    for(int i=0;i<3;++i){const auto& m=f.motifs[i];h.add(m.complete?m.identity:0);if(m.complete&&m.performedTiming)h.add(static_cast<int64_t>(std::lround(f.motifSwing[i]*1000000)));}
+    h.add(f.explicitStyles);h.add(f.explicitArpPulse.value);
     for(int id:f.rhythms)h.add(id);for(int id:f.events)h.add(id);
+    return h.value?h.value:1;
+}
+// A favorite also owns its musical source context. Different source intensity,
+// register or recorded accent patterns must not alias merely because the same
+// harmonic/figure family was heard. Point names/addresses remain separate.
+inline uint64_t customIdentityHash(const CustomIdentity& f){
+    MaterialHash h;h.add(customFamilyHash(f));
+    for(float coordinate:{f.x,f.y}){uint32_t bits=0;std::memcpy(&bits,&coordinate,sizeof(bits));h.add(bits);}
+    h.add(f.seed);h.add(f.seedReference);
+    for(const auto& m:f.motifs)if(m.complete){h.add(m.origin);h.add(m.legatoAtCapture);h.add(m.performedTiming);for(int i=0;i<m.count;++i)h.add(m.notes[i].velocity);}
     return h.value?h.value:1;
 }
 struct CustomHistory {
@@ -36,7 +51,7 @@ struct CustomHistory {
     int count=0;
     void add(const CustomIdentity& value){
         if(!value.valid())return;
-        if(count&&ideas[0].id==value.id){const auto heard=ideas[0].heardChords;ideas[0]=value;ideas[0].heardChords|=heard;return;}
+        if(count&&customFamilyHash(ideas[0])==customFamilyHash(value)){const auto heard=ideas[0].heardChords;ideas[0]=value;ideas[0].heardChords|=heard;return;}
         for(int i=std::min(count,capacity-1);i>0;--i)ideas[i]=ideas[i-1];
         ideas[0]=value;count=std::min(count+1,capacity);
     }

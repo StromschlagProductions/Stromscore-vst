@@ -101,7 +101,7 @@ public:
     bool loadCustomField(const juce::File&,juce::String& error);
     juce::String customFieldDescription()const;
     std::atomic<uint64_t> customInUse{0},customRevision{0};
-    stromscore::composition::CustomIdentity customMaterialInUse()const{stromscore::composition::CustomIdentity f;customPlayedView.read(f);return f;}
+    stromscore::composition::CustomIdentity customMaterialInUse()const{stromscore::composition::CustomIdentity f;if(restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire))customHeldRestore.read(f);else customPlayedView.read(f);return f;}
     std::atomic<int> customRoleActivity[9]{};
     juce::String customError()const {const juce::ScopedLock lock(customErrorLock);return customErrorText;}
     DrumState drums;
@@ -115,7 +115,7 @@ public:
 
     // Fuer die Anzeige
     std::atomic<float> activity[stromscore::kNumOutputs] {};   // je Ausgang, fuer die Lampen
-    std::atomic<int> styleIndex { -1 }, genreInUse { 0 }, nextRoot { 0 }, nextType { 0 };
+    std::atomic<int> styleIndex { -1 }, genreInUse { 0 }, profileInUse{0}, nextRoot { 0 }, nextType { 0 };
     std::atomic<float> chordProgress { 0.0f };
     std::atomic<int> ccOut[2] { { 1 }, { 11 } };   // Dynamik, Ausdruck (0 = nicht senden)
     std::atomic<int> exportBars { 8 };
@@ -157,8 +157,9 @@ private:
     stromscore::customstyle::Store customStore;
     stromscore::composition::CustomHistory heardHistory;
     stromscore::composition::ValueMailbox<stromscore::composition::CustomHistory> heardView;
+    std::atomic<bool> customStateUnavailable{false};
     uint64_t heardSerial=0,playedCustomSerial=UINT64_MAX;
-    stromscore::composition::ValueMailbox<stromscore::composition::CustomIdentity> customPlayedView;
+    stromscore::composition::ValueMailbox<stromscore::composition::CustomIdentity> customPlayedView,customHeldRestore;
     mutable juce::CriticalSection customErrorLock;juce::String customErrorText;
     void observeCustom(const stromscore::Generator&,const stromscore::Settings&);
     void parameterChanged (const juce::String& id, float value) override;

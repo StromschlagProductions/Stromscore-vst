@@ -85,7 +85,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 
 struct Settings
 {
-    bool customField=false;composition::CustomIdentity favorite;
+    bool customField=false,customSelectionAvailable=true;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;
     composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
     composition::FreeCompositionPolicy policy = *composition::policyForProfile(composition::ProfileId::neutral); // Internal scene policy; no host parameter or preset switch.
     bool melodyLegato = true, melodyMotif = true;
@@ -297,7 +297,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { activeFavorite={};favoriteSwitchAt.reset();favoriteChanged=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteRetireEnds={};favoriteChanged=favoriteKeepHarmony=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -353,6 +353,7 @@ public:
     uint32_t driveGenerationNow() const { return driveGenerationSeen; }
     float driveProgress() const { return driveProgressNow; }
     int driveFromNow() const { return driveLatched ? driveFromLatched : -1; }   // Fahrt, die waehrend der Wiedergabe eingeschaltet wurde: Startbar
+    composition::ProfileId profileInUse()const{return lastProfile;}
     float pointX() const { return curX; }                     // Punkt im Feld, wie er gerade klingt (mit Fahrt)
     float pointY() const { return curY; }
     bool layerPlaying (int l) const { return on[std::clamp (l, 0, kNumLayers - 1)]; }
@@ -532,12 +533,31 @@ public:
         bassHandover={};
     }
 
-    void process (const Transport& t, const Settings& sIn, int numSamples, EventList& out)
+    void process (const Transport& t, const Settings& sIn, int numSamples, EventList& out, int eventBegin=0, double musicalEnd=std::numeric_limits<double>::infinity(), double eventOrigin=std::numeric_limits<double>::quiet_NaN())
     {
         ObservationBoundary observation{*this,out};
-        captureRead=0;
+        const double samplePpq=std::isfinite(eventOrigin)?eventOrigin:t.ppq;
+        captureRead=eventBegin;
         Settings s = sIn;
         resolveFavoriteInput(s,t,out);
+        if(favoriteSwitchAt&&t.playing&&std::isfinite(t.ppq)&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0){
+            const double boundary=musicaltime::toQuarters(*favoriteSwitchAt),spq=t.sampleRate*60./t.bpm;
+            const double end=std::min(musicalEnd,samplePpq+numSamples/spq);
+            if(boundary>t.ppq+1.e-12&&boundary<end-1.e-12){
+                const int first=static_cast<int>(std::llround(boundary*spq)-std::llround(samplePpq*spq));
+                if(first>0&&first<numSamples){
+                    // A finite Custom adoption event uses the existing dispatcher
+                    // twice, without another event buffer, owner or execution clock.
+                    // Do not execute the old identity's boundary at the last sample.
+                    process(t,sIn,first,out,eventBegin,boundary,samplePpq);
+                    const int begin=out.size;auto tail=t;tail.ppq=boundary;
+                    process(tail,sIn,numSamples-first,out,begin,musicalEnd,samplePpq+first/spq);
+                    for(int i=begin;i<out.size;++i)out.events[i].offset+=first;
+                    return;
+                }
+                if(first==0){auto aligned=t;aligned.ppq=boundary;process(aligned,sIn,numSamples,out,eventBegin,musicalEnd,samplePpq);return;}
+            }
+        }
         if(s.profile==composition::ProfileId::popRock80s)s.genre=GenrePopRock;
         if (! running) sceneSeed = s.seed;
         s.seed = sceneSeed;
@@ -628,11 +648,11 @@ public:
         releaseSilencedLayers (s, out);
 
         const double samplesPerQuarter = t.sampleRate * 60.0 / t.bpm;
-        const double ppqEnd = t.ppq + (double) numSamples / samplesPerQuarter;
+        const double ppqEnd = std::min(musicalEnd,samplePpq + (double) numSamples / samplesPerQuarter);
         const double transportTolerance=std::max(1./samplesPerQuarter,
             8*std::numeric_limits<double>::epsilon()*std::max(1.,std::abs(t.ppq)));
         const bool jumped = running && (lockedKeyChanged||std::fabs (t.ppq - lastPpqEnd) > transportTolerance);
-        const float ax = s.x, ay = s.y;   // Punkt A im Feld (die Fahrt bewegt den klingenden Punkt von hier nach B)
+        const float ax = s.customField?s.customAddressX:s.x, ay = s.customField?s.customAddressY:s.y;   // Punkt A im Feld (die Fahrt bewegt den klingenden Punkt von hier nach B)
         if(jumped)cancelInterpretation();
         if (! running || jumped)
         {
@@ -683,7 +703,7 @@ public:
         // The local Settings starts from the host parameters each block. Onset queries
         // must see the last evaluated trajectory point, not the raw point A, until
         // the next controller event evaluates the curve. No second clock/state copy.
-        if(s.drive){s.x=curX;s.y=curY;}
+        if(s.drive){s.x=s.customField?s.favorite.x:curX;s.y=s.customField?s.favorite.y:curY;}
 
         // Independent nominal controls, concrete musical onsets and note deadlines.
         // A stock pattern may use sixteenths; neither a plan nor the dispatcher must.
@@ -707,11 +727,11 @@ public:
             if(when>=ppqEnd-1e-12)break;
             const bool planning=execution::coincides(std::max(t.ppq,musicaltime::toQuarters(nominal)),when);
             bool rhythm=execution::coincides(execution::quarters(pulse,execution::Timing::groove,s.swing),when);
-            const int offset=std::clamp(static_cast<int>(std::llround((when-t.ppq)*samplesPerQuarter)),0,numSamples-1);
+            const int offset=std::clamp(static_cast<int>(std::llround((when-samplePpq)*samplesPerQuarter)),0,numSamples-1);
             beginDispatch(when);
-            capturePerformance(t.ppq,when,samplesPerQuarter,s,out);
+            capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
             releaseAt(when,offset,out,planning);
-            capturePerformance(t.ppq,when,samplesPerQuarter,s,out);
+            capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
             if(planning)
             {
                 currentTiming=execution::Timing::nominal;nowTime=nominal;
@@ -727,7 +747,7 @@ public:
                 rhythm=execution::coincides(execution::quarters(pulse,execution::Timing::groove,s.swing),when);
             }
             if(!rhythm)releaseAt(when,offset,out);
-            capturePerformance(t.ppq,when,samplesPerQuarter,s,out);
+            capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
             if(rhythm)
             {
                 currentTiming=execution::Timing::groove;nowTime=pulse;
@@ -740,7 +760,7 @@ public:
                 rhythmCursor=pulse+musicaltime::Tick{1};
             }
             releaseAt(when,offset,out);
-            capturePerformance(t.ppq,when,samplesPerQuarter,s,out);
+            capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
             // State changes may register future sources, never retroactive ones.
             auto nominalFloor=execution::floorTime(when);
             while(musicaltime::toQuarters(nominalFloor)<=when+1e-12)nominalFloor+=musicaltime::Tick{1};
@@ -749,7 +769,7 @@ public:
             while(execution::quarters(grooveFloor,execution::Timing::groove,s.swing)<=when+1e-12)grooveFloor+=musicaltime::Tick{1};
             rhythmCursor=std::max(rhythmCursor,grooveFloor);
         }
-        capturePerformance(t.ppq,ppqEnd,samplesPerQuarter,s,out);
+        capturePerformance(samplePpq,ppqEnd,samplesPerQuarter,s,out);
         lastPpqEnd = ppqEnd;
         cur = nullptr;
     }
@@ -1010,6 +1030,7 @@ private:
         }
         else { s.x = ax; s.y = ay; }
         curX = s.x; curY = s.y;
+        if(s.customField&&s.favorite.valid()){s.x=s.favorite.x;s.y=s.favorite.y;}
     }
 
     // Platz einer Ebene in der Reihenfolge des Einstiegs (stumme Ebenen zaehlen nicht mit); m = Anzahl der Plaetze
@@ -1128,7 +1149,7 @@ private:
         // ein Stich kuendigt an; am Ziel selbst setzen alle Ebenen kraeftig neu ein
         bool prep = hasEnd && s.ending == EndHard && bs == (long long) s.sceneBars - 1;
         peak = false;
-        if (s.drive && s.driveY - driveAY >= 0.2f)
+        if (s.drive && !s.customField && s.driveY - driveAY >= 0.2f)
         {
             const long long arrive = s.driveFrom + (s.driveCurve == CurveWave ? s.driveBars / 2 : s.driveBars);
             if (arrive > 0 && bs == arrive - 1) prep = true;
@@ -1737,7 +1758,8 @@ private:
         const auto yc=layerY(s,kOutputLayer[output]);
         const Motif mo=motifFor(s,p.phrase);
         // Preserve the existing introduced material (tone count/rhythm), independently of restored expression.
-        const float materialBase=(dens<.999f||yAdd>.001f)?std::clamp(curY*dens+yAdd,0.f,1.f):curY;
+        const float sourceY=s.customField?s.favorite.y:curY;
+        const float materialBase=(dens<.999f||yAdd>.001f)?std::clamp(sourceY*dens+yAdd,0.f,1.f):sourceY;
         const float materialY=std::clamp(materialBase+s.layerIntensity[kOutputLayer[output]],0.f,1.f);
         const auto* figure=occurrence&&occurrence->figure.count?&occurrence->figure:nullptr;
         const int count=figure?figure->count:memory?memory->count:materialY>=.55f?mo.n:materialY>=.3f?std::max(2,mo.n-1):std::max(2,mo.n-2);
@@ -2591,6 +2613,7 @@ private:
     // behaelt seinen eigenen Anspruch; erst das Ende des letzten Anspruchs beendet die physische MIDI-Note.
     void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
     {
+        if(favoriteSwitchAt&&favoriteRetireEnds[o]&&nowTime>=*favoriteRetireEnds[o])return;
         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
         if(cur&&densityEmissionOutput!=o&&!(sceneEnded&&cur->ending==EndHard)&&!densityAdmits(o,nowTime,*cur,receipt.use,pedalOwner,layerAnchor))return;
         if(cur&&layerOwns(o,*cur)&&!layerEmission)return;
@@ -3212,6 +3235,7 @@ private:
     musicaltime::Tick arpeggioPeriod(const Settings& s,long long phrase)const
     {
         const int figure=chooseArp(s,phrase);
+        if(s.customField&&s.arpRate==RateAuto&&s.favorite.explicitArpPulse>musicaltime::Tick{})return s.favorite.explicitArpPulse;
         if(fieldAccompaniment(s)&&s.arpFigure==ArpAuto&&s.arpRate==RateAuto)
         {
             auto fastest=s.policy.accompaniment.fastestArp;
