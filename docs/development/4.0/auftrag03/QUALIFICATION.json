@@ -7,7 +7,7 @@
   "unchanged_midi_comparisons": 135,
   "dark_synth_ab_paths": 3,
   "windows_run": 46610994758,
-  "linux_sanitizer_run": 46610999056,
+  "linux_sanitizer_run": 46614925338,
   "superseded_cancelled_runs": [
     46603077942,
     46603083406,
@@ -45,5 +45,7 @@
     "failed_test": "StyleArchitectureRegression",
     "cause": "Historical test demanded bug-preserving Dark Synth moving-bass equality",
     "runtime_changed": false
-  }
+  },
+  "linux_test_commit": "9b53a2ef9ea2dbb867dde98c82dc141407c7f77f",
+  "linux_product_source_equal_to": "2492ea76ba405716977237b674b869636b31ec79"
 }
