@@ -1,0 +1,397 @@
+Start testing: Dec 01 16:40 UTC
+----------------------------------------------------------
+3/84 Testing: MusicalTime
+3/84 Test: MusicalTime
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/MusicalTimeTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MusicalTime" start time: Dec 01 16:40 UTC
+Output:
+----------------------------------------------------------
+Musical time units, all supported meters, 1M-step drift and allocation tests passed
+<end of output>
+Test time =   0.26 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalTime" end time: Dec 01 16:40 UTC
+"MusicalTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/84 Testing: RealtimeNeutrality
+11/84 Test: RealtimeNeutrality
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/RealtimeNeutralityTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"RealtimeNeutrality" start time: Dec 01 16:40 UTC
+Output:
+----------------------------------------------------------
+100000 exact placement comparisons and 3456 output capability comparisons passed
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"RealtimeNeutrality" end time: Dec 01 16:40 UTC
+"RealtimeNeutrality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/84 Testing: BassTransitions
+15/84 Test: BassTransitions
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/BassTransitionTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"BassTransitions" start time: Dec 01 16:40 UTC
+Output:
+----------------------------------------------------------
+Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed
+<end of output>
+Test time =  24.88 sec
+----------------------------------------------------------
+Test Passed.
+"BassTransitions" end time: Dec 01 16:41 UTC
+"BassTransitions" time elapsed: 00:00:24
+----------------------------------------------------------
+
+7/84 Testing: Goldsmith
+7/84 Test: Goldsmith
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/GoldsmithTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Goldsmith" start time: Dec 01 16:40 UTC
+Output:
+----------------------------------------------------------
+Goldsmith: automatic production, 12 keys, exact scoped foreign component, ranges, blocks, jumps, odd meters, manual settings, note balance and no allocations passed
+<end of output>
+Test time =  26.92 sec
+----------------------------------------------------------
+Test Passed.
+"Goldsmith" end time: Dec 01 16:41 UTC
+"Goldsmith" time elapsed: 00:00:26
+----------------------------------------------------------
+
+23/84 Testing: Development_lifecycle
+23/84 Test: Development_lifecycle
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/DevelopmentTests" "lifecycle"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Development_lifecycle" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Material development lifecycle passed; no callback allocation, balanced MIDI
+<end of output>
+Test time =  27.99 sec
+----------------------------------------------------------
+Test Passed.
+"Development_lifecycle" end time: Dec 01 16:41 UTC
+"Development_lifecycle" time elapsed: 00:00:27
+----------------------------------------------------------
+
+27/84 Testing: IndependentPedals
+27/84 Test: IndependentPedals
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/PedalTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"IndependentPedals" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Independent pedals: 36 transposed sources; ownership, lifetime, transport, capability and dissonance checks passed
+<end of output>
+Test time =   8.24 sec
+----------------------------------------------------------
+Test Passed.
+"IndependentPedals" end time: Dec 01 16:41 UTC
+"IndependentPedals" time elapsed: 00:00:08
+----------------------------------------------------------
+
+31/84 Testing: Octatonic
+31/84 Test: Octatonic
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/OctatonicTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Octatonic" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Octatonic score: 36 actual passing notes / 36 actual resolutions; twelve transpositions, immutable originals, both roles, warm passing-note chase/loop, no allocations
+<end of output>
+Test time =   5.72 sec
+----------------------------------------------------------
+Test Passed.
+"Octatonic" end time: Dec 01 16:41 UTC
+"Octatonic" time elapsed: 00:00:05
+----------------------------------------------------------
+
+35/84 Testing: MotifReprise
+35/84 Test: MotifReprise
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/MotifRepriseTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MotifReprise" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Actual complete reprise before variations; independent evidence, whole contours and unlimited restart passed
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"MotifReprise" end time: Dec 01 16:41 UTC
+"MotifReprise" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/84 Testing: Alternatives_lifecycle
+19/84 Test: Alternatives_lifecycle
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/AlternativeTests" "lifecycle"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Alternatives_lifecycle" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Alternative lifecycle passed; no audio allocations, balanced ownership
+<end of output>
+Test time =  45.99 sec
+----------------------------------------------------------
+Test Passed.
+"Alternatives_lifecycle" end time: Dec 01 16:41 UTC
+"Alternatives_lifecycle" time elapsed: 00:00:45
+----------------------------------------------------------
+
+43/84 Testing: RoleRegressionValidation
+43/84 Test: RoleRegressionValidation
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/RoleRegressionTests.py"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"RoleRegressionValidation" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.017s
+
+OK
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"RoleRegressionValidation" end time: Dec 01 16:41 UTC
+"RoleRegressionValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/84 Testing: HarmonyCatalog
+47/84 Test: HarmonyCatalog
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonyCatalogTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HarmonyCatalog" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonyCatalog" end time: Dec 01 16:41 UTC
+"HarmonyCatalog" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/84 Testing: BassPhrases
+51/84 Test: BassPhrases
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/BassPhraseTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"BassPhrases" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Bass phrase tests passed
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"BassPhrases" end time: Dec 01 16:41 UTC
+"BassPhrases" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/84 Testing: CompositionCore
+55/84 Test: CompositionCore
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/CompositionCoreTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"CompositionCore" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Composition core tests passed
+<end of output>
+Test time =   0.44 sec
+----------------------------------------------------------
+Test Passed.
+"CompositionCore" end time: Dec 01 16:41 UTC
+"CompositionCore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/84 Testing: PopRoles
+39/84 Test: PopRoles
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/PopRoleTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"PopRoles" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+Pop roles: independent melody, cycle breathing, motif controls, policy, transport, Swing and physical ledger passed
+<end of output>
+Test time =  33.55 sec
+----------------------------------------------------------
+Test Passed.
+"PopRoles" end time: Dec 01 16:42 UTC
+"PopRoles" time elapsed: 00:00:33
+----------------------------------------------------------
+
+63/84 Testing: WendungInventory
+63/84 Test: WendungInventory
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/build_wendung_inventory.py" "--exporter" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/WendungInventory" "--check"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"WendungInventory" start time: Dec 01 16:42 UTC
+Output:
+----------------------------------------------------------
+87 unique entries; generated inventories agree with compiled catalog.
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"WendungInventory" end time: Dec 01 16:42 UTC
+"WendungInventory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/84 Testing: BarryVocabulary
+59/84 Test: BarryVocabulary
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/BarryVocabularyTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"BarryVocabulary" start time: Dec 01 16:41 UTC
+Output:
+----------------------------------------------------------
+M1 type 5 captured 6/6 cycle 3840 complete 1
+M2 type 5 captured 4/4 cycle 3840 complete 1
+M3 type 6 captured 6/6 cycle 7680 complete 1
+M4 type 5 captured 4/4 cycle 7680 complete 1
+M7 type 5 captured 8/8 cycle 3840 complete 1
+M8 type 11 captured 5/5 cycle 3840 complete 1
+M10 type 11 captured 3/3 cycle 3840 complete 1
+M11 type 14 captured 3/3 cycle 3840 complete 1
+M12 type 5 captured 4/4 cycle 3840 complete 1
+M13 type 3 captured 5/5 cycle 3840 complete 1
+M14 type 5 captured 6/6 cycle 3840 complete 1
+M15 type 5 captured 5/5 cycle 7680 complete 1
+M16 type 6 captured 4/4 cycle 3840 complete 1
+M17 type 5 captured 4/4 cycle 2880 complete 1
+M19 type 11 captured 6/6 cycle 7680 complete 1
+M20 type 11 captured 3/3 cycle 3840 complete 1
+M21 type 5 captured 5/5 cycle 3840 complete 1
+M22 type 5 captured 4/4 cycle 3840 complete 1
+M23 type 5 captured 7/7 cycle 3840 complete 1
+M24 type 6 captured 4/4 cycle 3840 complete 1
+20 actual initial motif sources and 16 coordinated rhythm sources passed
+<end of output>
+Test time =  70.21 sec
+----------------------------------------------------------
+Test Passed.
+"BarryVocabulary" end time: Dec 01 16:43 UTC
+"BarryVocabulary" time elapsed: 00:01:10
+----------------------------------------------------------
+
+67/84 Testing: PopMemoryRegression
+67/84 Test: PopMemoryRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_memory.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/PopMemoryProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/pop-memory"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"PopMemoryRegression" start time: Dec 01 16:42 UTC
+Output:
+----------------------------------------------------------
+252 16-bar byte-exact Score/Pop regressions and block comparisons passed
+<end of output>
+Test time =  61.39 sec
+----------------------------------------------------------
+Test Passed.
+"PopMemoryRegression" end time: Dec 01 16:43 UTC
+"PopMemoryRegression" time elapsed: 00:01:01
+----------------------------------------------------------
+
+75/84 Testing: TransitionComparison
+75/84 Test: TransitionComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_transitions.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/TransitionProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/transition-comparison"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"TransitionComparison" start time: Dec 01 16:43 UTC
+Output:
+----------------------------------------------------------
+39 128-bar comparisons, 78 block comparisons; 507 Wendung changes verified
+<end of output>
+Test time = 176.86 sec
+----------------------------------------------------------
+Test Passed.
+"TransitionComparison" end time: Dec 01 16:46 UTC
+"TransitionComparison" time elapsed: 00:02:56
+----------------------------------------------------------
+
+79/84 Testing: PhraseComparison
+79/84 Test: PhraseComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_phrases.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/PhraseProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/phrase-comparison"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"PhraseComparison" start time: Dec 01 16:46 UTC
+Output:
+----------------------------------------------------------
+87 pinned comparisons and 174 alternate-block comparisons passed; closing intervals: [-4, -3, -2, 1, 3, 4]
+held-low 3 9 1.0 0.96875
+held-high 48 12 1.0 0.96875
+bright 48 12 1.0 0.96875
+dark-minor 48 9 1.0 0.96875
+changes-high 48 42 1.0 0.875
+changes-low 12 36 1.0 0.875
+unrest-high 51 15 1.0 0.96875
+unrest-medium 51 15 1.0 0.96875
+single-pitch-fallback 48 48 1.0 1.0
+passing 60 51 1.0 0.90625
+motif-protected 8 8 0.166667 0.166667
+melody-protected 0 0 0.0 0.0
+handoff-protected 3 3 0.052083 0.052083
+dialogue-arp-protected 8 8 0.166667 0.166667
+pop-protected 192 192 1.0 1.0
+seek-loop 48 45 1.0 0.875
+restart 48 45 1.0 0.875
+still 3 9 1.0 0.96875
+one-bar 48 72 1.0 0.75
+narrow-fallback 48 48 1.0 1.0
+octave-range 48 12 1.0 0.96875
+buildup-fade 32 8 0.666667 0.645833
+catalog 48 33 1.0 0.875
+muted 0 0 0.0 0.0
+below-threshold 0 0 0.0 0.0
+short-meter-fallback 64 64 0.833333 0.833333
+scene-boundary 8 4 0.169271 0.15625
+detached 48 12 0.875 0.945312
+unequal-durations 48 30 1.0 0.90625
+<end of output>
+Test time =  51.16 sec
+----------------------------------------------------------
+Test Passed.
+"PhraseComparison" end time: Dec 01 16:47 UTC
+"PhraseComparison" time elapsed: 00:00:51
+----------------------------------------------------------
+
+71/84 Testing: RhythmComparison
+71/84 Test: RhythmComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_rhythm.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/RhythmProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/rhythmic-interlock"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"RhythmComparison" start time: Dec 01 16:43 UTC
+Output:
+----------------------------------------------------------
+195 128-bar A/B cases; 390 block comparisons; 864 coordinated bars; 2544 shifted arp attacks
+<end of output>
+Test time = 518.40 sec
+----------------------------------------------------------
+Test Passed.
+"RhythmComparison" end time: Dec 01 16:51 UTC
+"RhythmComparison" time elapsed: 00:08:38
+----------------------------------------------------------
+
+83/84 Testing: StyleArchitectureRegression
+83/84 Test: StyleArchitectureRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/StyleRegressionProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/styles-v4"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"StyleArchitectureRegression" start time: Dec 01 16:47 UTC
+Output:
+----------------------------------------------------------
+Exact style comparisons 100 / 672
+Exact style comparisons 200 / 672
+Exact style comparisons 300 / 672
+Exact style comparisons 400 / 672
+Exact style comparisons 500 / 672
+Exact style comparisons 600 / 672
+All 736 MIDI comparisons passed; 728 byte-identical; 8 intentional bass-only handovers
+<end of output>
+Test time = 280.62 sec
+----------------------------------------------------------
+Test Passed.
+"StyleArchitectureRegression" end time: Dec 01 16:52 UTC
+"StyleArchitectureRegression" time elapsed: 00:04:40
+----------------------------------------------------------
+
+End testing: Dec 01 16:52 UTC

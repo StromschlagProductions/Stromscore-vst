@@ -186,6 +186,18 @@
       "passed": 26,
       "total": 26,
       "artifact_id": 15512807471
-    }
+    },
+    "completed_core_shards": [
+      {
+        "shard": 2,
+        "passed": 21,
+        "artifact_id": 15514231201
+      },
+      {
+        "shard": 3,
+        "passed": 21,
+        "artifact_id": 15514401335
+      }
+    ]
   }
 }

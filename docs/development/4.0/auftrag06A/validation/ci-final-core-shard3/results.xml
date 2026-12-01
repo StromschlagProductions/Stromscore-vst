@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="21"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="runnervm3lb7s"
+	time="672"
+	timestamp="2026-12-01T16:40:47"
+	>
+	<testcase name="MusicalTime" classname="MusicalTime" time="0.255205" status="run">
+		<properties/>
+		<system-out>Musical time units, all supported meters, 1M-step drift and allocation tests passed
+</system-out>
+	</testcase>
+	<testcase name="Goldsmith" classname="Goldsmith" time="26.9211" status="run">
+		<properties/>
+		<system-out>Goldsmith: automatic production, 12 keys, exact scoped foreign component, ranges, blocks, jumps, odd meters, manual settings, note balance and no allocations passed
+</system-out>
+	</testcase>
+	<testcase name="RealtimeNeutrality" classname="RealtimeNeutrality" time="0.123093" status="run">
+		<properties/>
+		<system-out>100000 exact placement comparisons and 3456 output capability comparisons passed
+</system-out>
+	</testcase>
+	<testcase name="BassTransitions" classname="BassTransitions" time="24.8827" status="run">
+		<properties/>
+		<system-out>Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed
+</system-out>
+	</testcase>
+	<testcase name="Alternatives_lifecycle" classname="Alternatives_lifecycle" time="45.9897" status="run">
+		<properties/>
+		<system-out>Alternative lifecycle passed; no audio allocations, balanced ownership
+</system-out>
+	</testcase>
+	<testcase name="Development_lifecycle" classname="Development_lifecycle" time="27.993" status="run">
+		<properties/>
+		<system-out>Material development lifecycle passed; no callback allocation, balanced MIDI
+</system-out>
+	</testcase>
+	<testcase name="IndependentPedals" classname="IndependentPedals" time="8.23748" status="run">
+		<properties/>
+		<system-out>Independent pedals: 36 transposed sources; ownership, lifetime, transport, capability and dissonance checks passed
+</system-out>
+	</testcase>
+	<testcase name="Octatonic" classname="Octatonic" time="5.72112" status="run">
+		<properties/>
+		<system-out>Octatonic score: 36 actual passing notes / 36 actual resolutions; twelve transpositions, immutable originals, both roles, warm passing-note chase/loop, no allocations
+</system-out>
+	</testcase>
+	<testcase name="MotifReprise" classname="MotifReprise" time="0.171628" status="run">
+		<properties/>
+		<system-out>Actual complete reprise before variations; independent evidence, whole contours and unlimited restart passed
+</system-out>
+	</testcase>
+	<testcase name="PopRoles" classname="PopRoles" time="33.5495" status="run">
+		<properties/>
+		<system-out>Pop roles: independent melody, cycle breathing, motif controls, policy, transport, Swing and physical ledger passed
+</system-out>
+	</testcase>
+	<testcase name="RoleRegressionValidation" classname="RoleRegressionValidation" time="0.119038" status="run">
+		<properties/>
+		<system-out>....
+----------------------------------------------------------------------
+Ran 4 tests in 0.017s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="HarmonyCatalog" classname="HarmonyCatalog" time="0.0290564" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="BassPhrases" classname="BassPhrases" time="0.113304" status="run">
+		<properties/>
+		<system-out>Bass phrase tests passed
+</system-out>
+	</testcase>
+	<testcase name="CompositionCore" classname="CompositionCore" time="0.441218" status="run">
+		<properties/>
+		<system-out>Composition core tests passed
+</system-out>
+	</testcase>
+	<testcase name="BarryVocabulary" classname="BarryVocabulary" time="70.2067" status="run">
+		<properties/>
+		<system-out>M1 type 5 captured 6/6 cycle 3840 complete 1
+M2 type 5 captured 4/4 cycle 3840 complete 1
+M3 type 6 captured 6/6 cycle 7680 complete 1
+M4 type 5 captured 4/4 cycle 7680 complete 1
+M7 type 5 captured 8/8 cycle 3840 complete 1
+M8 type 11 captured 5/5 cycle 3840 complete 1
+M10 type 11 captured 3/3 cycle 3840 complete 1
+M11 type 14 captured 3/3 cycle 3840 complete 1
+M12 type 5 captured 4/4 cycle 3840 complete 1
+M13 type 3 captured 5/5 cycle 3840 complete 1
+M14 type 5 captured 6/6 cycle 3840 complete 1
+M15 type 5 captured 5/5 cycle 7680 complete 1
+M16 type 6 captured 4/4 cycle 3840 complete 1
+M17 type 5 captured 4/4 cycle 2880 complete 1
+M19 type 11 captured 6/6 cycle 7680 complete 1
+M20 type 11 captured 3/3 cycle 3840 complete 1
+M21 type 5 captured 5/5 cycle 3840 complete 1
+M22 type 5 captured 4/4 cycle 3840 complete 1
+M23 type 5 captured 7/7 cycle 3840 complete 1
+M24 type 6 captured 4/4 cycle 3840 complete 1
+20 actual initial motif sources and 16 coordinated rhythm sources passed
+</system-out>
+	</testcase>
+	<testcase name="WendungInventory" classname="WendungInventory" time="0.0894626" status="run">
+		<properties/>
+		<system-out>87 unique entries; generated inventories agree with compiled catalog.
+</system-out>
+	</testcase>
+	<testcase name="PopMemoryRegression" classname="PopMemoryRegression" time="61.3949" status="run">
+		<properties/>
+		<system-out>252 16-bar byte-exact Score/Pop regressions and block comparisons passed
+</system-out>
+	</testcase>
+	<testcase name="RhythmComparison" classname="RhythmComparison" time="518.4" status="run">
+		<properties/>
+		<system-out>195 128-bar A/B cases; 390 block comparisons; 864 coordinated bars; 2544 shifted arp attacks
+</system-out>
+	</testcase>
+	<testcase name="TransitionComparison" classname="TransitionComparison" time="176.858" status="run">
+		<properties/>
+		<system-out>39 128-bar comparisons, 78 block comparisons; 507 Wendung changes verified
+</system-out>
+	</testcase>
+	<testcase name="PhraseComparison" classname="PhraseComparison" time="51.1599" status="run">
+		<properties/>
+		<system-out>87 pinned comparisons and 174 alternate-block comparisons passed; closing intervals: [-4, -3, -2, 1, 3, 4]
+held-low 3 9 1.0 0.96875
+held-high 48 12 1.0 0.96875
+bright 48 12 1.0 0.96875
+dark-minor 48 9 1.0 0.96875
+changes-high 48 42 1.0 0.875
+changes-low 12 36 1.0 0.875
+unrest-high 51 15 1.0 0.96875
+unrest-medium 51 15 1.0 0.96875
+single-pitch-fallback 48 48 1.0 1.0
+passing 60 51 1.0 0.90625
+motif-protected 8 8 0.166667 0.166667
+melody-protected 0 0 0.0 0.0
+handoff-protected 3 3 0.052083 0.052083
+dialogue-arp-protected 8 8 0.166667 0.166667
+pop-protected 192 192 1.0 1.0
+seek-loop 48 45 1.0 0.875
+restart 48 45 1.0 0.875
+still 3 9 1.0 0.96875
+one-bar 48 72 1.0 0.75
+narrow-fallback 48 48 1.0 1.0
+octave-range 48 12 1.0 0.96875
+buildup-fade 32 8 0.666667 0.645833
+catalog 48 33 1.0 0.875
+muted 0 0 0.0 0.0
+below-threshold 0 0 0.0 0.0
+short-meter-fallback 64 64 0.833333 0.833333
+scene-boundary 8 4 0.169271 0.15625
+detached 48 12 0.875 0.945312
+unequal-durations 48 30 1.0 0.90625
+</system-out>
+	</testcase>
+	<testcase name="StyleArchitectureRegression" classname="StyleArchitectureRegression" time="280.616" status="run">
+		<properties/>
+		<system-out>Exact style comparisons 100 / 672
+Exact style comparisons 200 / 672
+Exact style comparisons 300 / 672
+Exact style comparisons 400 / 672
+Exact style comparisons 500 / 672
+Exact style comparisons 600 / 672
+All 736 MIDI comparisons passed; 728 byte-identical; 8 intentional bass-only handovers
+</system-out>
+	</testcase>
+</testsuite>
