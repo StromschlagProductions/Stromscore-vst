@@ -873,6 +873,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     label (keyLabel, "TONART", juce::Justification::centredLeft);
     label (meterLabel, "TAKT", juce::Justification::centredLeft);
     label (variationLabel, "SPIELART", juce::Justification::centredLeft);
+    variationLabel.setComponentID("interpretation-status");
     label (swingLabel, "SWING", juce::Justification::centredLeft);
     label (chordLabel, "AKKORD", juce::Justification::centredLeft);
     label (changeLabel, "WECHSEL", juce::Justification::centredLeft);
@@ -1328,6 +1329,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     drumButton.setTooltip("Drum-Editor oeffnen/schliessen. Orange: Drum-Ausgabe aktiv. EDIT: Editor sichtbar.");
     drumsView.onChange=[this]{drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);};
     setDrumView(false);
+    updateInterpretationStatus();
     applyTheme();
     const int savedW = processor.uiWidth.load();
     const int restoredW = juce::jlimit (kBaseW / 2, kBaseW * 3, savedW);
@@ -1340,13 +1342,19 @@ void StromscoreEditor::setDrumView(bool visible)
 {
     musicBody.setVisible(!visible);drumsView.setVisible(visible);
     drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
-    using AS=stromscore::composition::AlternativeStatus;
-    const auto alternativeState=static_cast<AS>(processor.alternativeStatus.load());
-    const char* alternativeText=alternativeState==AS::searching?"Prüfung läuft":alternativeState==AS::waiting?"Wartet auf Einsatz":alternativeState==AS::applied?"Übernommen":alternativeState==AS::expired?"Prüfung zu spät":alternativeState==AS::unavailable?"Keine gefunden":alternativeState==AS::backUnavailable?"Rückkehr ungeeignet":alternativeState==AS::cancelled?"Auswahl abgebrochen":alternativeState==AS::stopped?"Wiedergabe starten":"SPIELART";
-    variationLabel.setText(u8(alternativeState==AS::ready?(processor.automaticMaterial.load()?"SPIELART · AUTO":"SPIELART · EXPERT"):alternativeText),juce::dontSendNotification);
-    backButton.setEnabled(processor.alternativeHistory.load()>0);
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     if(visible){drumsView.refresh();drumsView.toFront(false);}
+}
+
+void StromscoreEditor::updateInterpretationStatus()
+{
+    using AS=stromscore::composition::AlternativeStatus;
+    const auto state=static_cast<AS>(processor.alternativeStatus.load());
+    const char* status=state==AS::searching?"PRÜFT":state==AS::waiting?"WARTET":state==AS::applied?"OK":state==AS::expired?"ZU SPÄT":state==AS::unavailable?"KEINE":state==AS::backUnavailable?"KEINE":state==AS::cancelled?"ABBRUCH":state==AS::stopped?"STARTEN":processor.automaticMaterial.load()?"AUTO":"EXPERT";
+    const char* detail=state==AS::searching?"Passende Alternative wird geprüft.":state==AS::waiting?"Die Entscheidung wartet auf ihren musikalischen Einsatz.":state==AS::applied?"Die Entscheidung wurde übernommen.":state==AS::expired?"Das geprüfte Einsatzfenster ist abgelaufen.":state==AS::unavailable?"Keine andere passende Interpretation gefunden.":state==AS::backUnavailable?"Die vorherige Entscheidung ist hier nicht zulässig.":state==AS::cancelled?"Die Auswahl wurde abgebrochen.":state==AS::stopped?"Für die Auswahl die Wiedergabe starten.":processor.automaticMaterial.load()?"Automatische Materialentwicklung aktiv.":"Vorübergehender Expertenvergleich mit nummerierter Variation.";
+    variationLabel.setText(u8("SPIELART · ")+u8(status),juce::dontSendNotification);
+    variationLabel.setTooltip(u8(detail));
+    backButton.setEnabled(processor.alternativeHistory.load()>0);
 }
 
 StromscoreEditor::~StromscoreEditor() { stopTimer(); closeOwnedCallout(); setLookAndFeel (nullptr); }
@@ -1486,6 +1494,7 @@ void StromscoreEditor::showCcMenu()
 void StromscoreEditor::timerCallback()
 {
     if(calloutWindow&&!calloutWindow->isCurrentlyModal())closeOwnedCallout();
+    updateInterpretationStatus();
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     const float drumPulse=processor.drumActivity.exchange(0.0f);
     drumLamp.activity=processor.drumOutputAudible()?std::max(drumPulse,drumLamp.activity*.88f):0.f;drumLamp.repaint();

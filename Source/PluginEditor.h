@@ -417,6 +417,7 @@ private:
     static Theme lightTheme();
     void applyTheme();
     void timerCallback() override;
+    void updateInterpretationStatus();
     void updateCcButton();
     void showCcMenu();
     void showCcRanges (int channel, juce::Component& anchor);

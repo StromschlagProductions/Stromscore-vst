@@ -46,13 +46,40 @@ static int testAlternativeProcessor(){
  return 0;
 }
 static int testAlternativeGui(const char* directory){
- for(int theme=0;theme<2;++theme){auto p=std::make_unique<StromscoreProcessor>();p->uiTheme=theme;std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());CHECK(editor);
+ using AS=stromscore::composition::AlternativeStatus;
+ struct GuiSequence final:juce::Timer {
+  std::vector<std::function<void()>> steps;size_t index=0;
+  void timerCallback()override{steps[index++]();if(index==steps.size()){stopTimer();juce::MessageManager::getInstance()->stopDispatchLoop();}}
+ } sequence;
+ std::array<std::unique_ptr<StromscoreProcessor>,2> processors;
+ std::array<std::unique_ptr<juce::AudioProcessorEditor>,2> editors;
+ for(int theme=0;theme<2;++theme){processors[theme]=std::make_unique<StromscoreProcessor>();auto* p=processors[theme].get();p->uiTheme=theme;editors[theme].reset(p->createEditor());auto* editor=editors[theme].get();CHECK(editor);
   auto* a=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative"));auto* b=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative-back"));auto* expert=drumFind(*editor,"expert-variation");CHECK(a&&b&&expert);
-  CHECK(a->getButtonText()=="ALTERNATIVE"&&b->getButtonText()==juce::String::fromUTF8("ZURÜCK"));CHECK(a->getBounds()==juce::Rectangle<int>(256,240,88,24));CHECK(b->getBounds()==juce::Rectangle<int>(348,240,50,24));
-  CHECK(!a->getBounds().intersects(b->getBounds()));
-  bool square=false;std::function<void(juce::Component&)> scan=[&](auto& c){if(dynamic_cast<MoodPad*>(&c)){CHECK(c.getWidth()==208&&c.getHeight()==208);square=true;}for(auto* child:c.getChildren())scan(*child);};scan(*editor);CHECK(square);
-  a->onClick(); // Only a queued command: no GUI-side query/mutation of Generator.
-  if(directory){juce::File folder(juce::String::fromUTF8(directory));folder.createDirectory();auto stream=folder.getChildFile(theme?"alternative-light.png":"alternative-dark.png").createOutputStream();CHECK(stream);juce::PNGImageFormat png;CHECK(png.writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*stream));}
+  auto* status=dynamic_cast<juce::Label*>(drumFind(*editor,"interpretation-status"));CHECK(status&&!b->isEnabled());
+  CHECK(status->getBounds()==juce::Rectangle<int>(256,220,122,18));
+  // One real message loop drives both editors and verifies status/history
+  // changes without opening the drum view or calling an editor refresh API.
+  for(auto state:{AS::searching,AS::waiting,AS::applied,AS::expired,AS::unavailable,AS::backUnavailable,AS::cancelled,AS::stopped,AS::ready}){
+   sequence.steps.push_back([p,state]{p->alternativeStatus=static_cast<int>(state);p->alternativeHistory=state==AS::applied?1:0;});
+   sequence.steps.push_back([status,b,state]{
+    CHECK(status->getText().startsWith(juce::String::fromUTF8("SPIELART · ")));CHECK(b->isEnabled()==(state==AS::applied));
+    if(state==AS::searching)CHECK(status->getText().endsWith(juce::String::fromUTF8("PRÜFT")));
+    if(state==AS::waiting)CHECK(status->getText().endsWith("WARTET"));
+    if(state==AS::applied)CHECK(status->getText().endsWith("OK"));
+    if(state==AS::ready)CHECK(status->getText().endsWith("AUTO"));
+   });
+  }
+  sequence.steps.push_back([p]{p->automaticMaterial=false;});
+  sequence.steps.push_back([status]{CHECK(status->getText().endsWith("EXPERT"));});
+  sequence.steps.push_back([p]{p->automaticMaterial=true;p->alternativeHistory=1;});
+  sequence.steps.push_back([=]{CHECK(status->getText().endsWith("AUTO")&&b->isEnabled());
+   CHECK(a->getButtonText()=="ALTERNATIVE"&&b->getButtonText()==juce::String::fromUTF8("ZURÜCK"));CHECK(a->getBounds()==juce::Rectangle<int>(256,240,88,24));CHECK(b->getBounds()==juce::Rectangle<int>(348,240,50,24));
+   CHECK(!a->getBounds().intersects(b->getBounds()));
+   bool square=false;std::function<void(juce::Component&)> scan=[&](auto& c){if(dynamic_cast<MoodPad*>(&c)){CHECK(c.getWidth()==208&&c.getHeight()==208);square=true;}for(auto* child:c.getChildren())scan(*child);};scan(*editor);CHECK(square);
+   a->onClick(); // Only a queued command: no GUI-side query/mutation of Generator.
+   if(directory){juce::File folder(juce::String::fromUTF8(directory));folder.createDirectory();auto stream=folder.getChildFile(theme?"alternative-light.png":"alternative-dark.png").createOutputStream();CHECK(stream);juce::PNGImageFormat png;CHECK(png.writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*stream));}
+  });
  }
- std::cout<<"Alternative GUI: both themes, compact controls, 208x208 XYZ, queued command passed\n";return 0;
+ sequence.startTimer(60);juce::MessageManager::getInstance()->runDispatchLoop();CHECK(sequence.index==sequence.steps.size());
+ std::cout<<"Alternative GUI: both themes, timer-driven status/history, compact controls, 208x208 XYZ, queued command passed\n";return 0;
 }
