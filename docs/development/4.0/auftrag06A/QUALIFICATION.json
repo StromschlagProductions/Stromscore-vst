@@ -176,6 +176,11 @@
     "run": 46691604695,
     "test_commit": "fe2d8cbe71ecdc84770af51e4c654bfd0cb27844",
     "source_tree": "b40bf4c8931dd6d97dc89099259a0b312b0c1993",
-    "status": "in progress"
+    "status": "in progress",
+    "processor_release": {
+      "passed": 26,
+      "total": 26,
+      "artifact_id": 15511571723
+    }
   }
 }

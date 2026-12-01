@@ -1,5 +1,8 @@
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 06A, finale Qualifikation
 
+**Neueste verbindliche Anweisung:** Auftrag06A zuerst vollständig erfolgreich prüfen, final committen und pushen. Anschließend ohne weitere Rückfrage unmittelbar Auftrag06B ausführen. Bis dahin keine06B-Implementierung. Die bisherige Stopp-Anweisung nach06A ist dadurch aufgehoben. Vollständiger neuer06B-Auftrag heruntergeladen unter `/workspace/attachments/e46ab0b4-a147-4411-8b36-33590860aa14/Eingefügter Text.txt` (Upload `file_00000000b384820aac26459a886ce273`). Er ersetzt frühere06B-Teilaufträge: vollständige Ablösung Variation/Abwechslung samt Experten-/Auto-GUI, autonome harmonische Durchgänge nach Vergleich EIN/AUS, Harmony Lock im bisherigen Durchgänge-Platz, alle acht Stile/Vokabulare erhalten. Noch keine PRÄSENZ/Expression/Merken/Custom/Remote. Kein Release/Tag;4.0DEV. **8 % war zufälliger Momentanwert, keinerlei Optimierung oder weitere Sonderuntersuchung darauf.**
+
+
 Branch `develop/stromscore-4.0`, Referenz `aa93e9c`, musikalischer Produktstand `110c378`. Auftrag und verbindliche Anwenderergänzung unter `docs/development/4.0/auftrag06A/`. Kein Release/Tag/Main-/Homepage-/Bundle-Eingriff.
 
 BACK-Zulassungsfehler in `5c31c9c` korrigiert; Auswahlpfad `e739df7` und `110c378`: tatsächliche kanonische physische Materialbeiträge, begrenzte Nutzungsgeschichte, unveränderte musikalische Eignungsräume, inhaltsbezogene Harmonie-/Stock-/Motiv-/Schicht-/Sequencerwahl an bestehenden Grenzen. Keine neue globale Variationsrotation, keine periodischen Suchrenderings. Passende Sequenzen, gebundene Originalmotive und vorhandene Entwicklungsstrategien bleiben erhalten.
