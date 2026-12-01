@@ -27,6 +27,8 @@ DensityUse densityUse(int output,musicaltime::Tick time,const Settings& s,
     result.essential=pedal||anchor||output==OutPadLong
         ||(role==kBass&&W().ch[p.chordIdx].bass>=0
             &&(output!=OutBassShort||!sequenceRetainsBass(s)));
+    if(const auto* binding=layerBinding(s);binding&&binding->upperRoot>=0&&!layerFused(*binding,s)&&output==OutArp)
+        result.essential=true; // The broken upper object is a harmonic component, not optional AR decoration.
     const int core=on[kFlaeche]?kFlaeche:on[kBass]?kBass:on[kArp]?kArp:on[kGegenstimme]?kGegenstimme:on[kMelodie]?kMelodie:kAkzent;
     result.importance=role==core?.45f:.06f;
     if(role==kAkzent)result.importance=.035f;

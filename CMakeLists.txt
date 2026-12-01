@@ -195,6 +195,7 @@ if(BUILD_TESTING)
     add_test(NAME AutonomousSelection COMMAND AutonomyTests)
     add_test(NAME HarmonyLock COMMAND HarmonyLockTests)
     add_test(NAME CompositionDensity COMMAND DensityTests)
+    add_test(NAME CompositionDensityMaximum COMMAND DensityTests --maximum)
 
     add_executable(DevelopmentTests Tests/DevelopmentTests.cpp)
     target_include_directories(DevelopmentTests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/Source)

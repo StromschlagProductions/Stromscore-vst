@@ -173,6 +173,7 @@ gehen erst einige Prozent unter ihrer Schwelle wieder aus und bleiben mindestens
 | TONART | Grundton der Tonart. |
 | TAKT | Vom Projekt übernehmen oder fest: 4/4, 3/4, 6/8, 5/4, 7/8, 5/8, 12/8. Ungerade Takte bekommen eigene Betonungsgruppen (z. B. 3+3+2+2 im 5/4). |
 | SPIELART / ALTERNATIVE / ZURÜCK | Die Engine entwickelt passendes Material automatisch aus Stimmung, Stil und gehörtem Verlauf. ALTERNATIVE sucht eine passende andere Ausgestaltung; ZURÜCK ruft eine weiterhin zulässige vorherige Idee auf. SPIELART zeigt den Status. |
+| DICHTE | Umfang der musikalischen Ausgestaltung: 100 % entspricht der vollständigen Spielart, 0 % einer sparsamen Begleitung. Ganze Figuren und passende Freiräume statt geringerer Intensität oder Lautstärke. Manuelle Spielweisen und Solo haben Vorrang. |
 | SWING | Verschiebt die Zwischen-Achtel nach hinten, bis zum Triolen-Gefühl. |
 | WECHSEL | Wann eine neue Wendung einsetzt: nächster Schlag, nächster Takt, alle 2 oder alle 4 Takte. |
 | EIGENE FOLGE | Spielt deine Akkorde statt der Wendungen. Über **Bearbeiten** bis zu acht Akkorde mit Grundton, Art (Dur, Moll, maj7, m7, 7, sus4, sus2, add9, m6, m(maj7), m7b5, dim7, +, m(maj9), Quarten, m9, 7b9, offene Quinte) und Länge in Takten. Vorgabe: F – C – B – G mit je 2 Takten. Die Akkorde bleiben fest; die Färbung leiht den Stil der Wendung am Punkt im Feld (Figuren, Bass-Muster, Rhythmus der Fläche), Intensität und Unruhe wirken wie sonst. Die Lage der Fläche entsteht aus dem musikalischen Kontext. |
