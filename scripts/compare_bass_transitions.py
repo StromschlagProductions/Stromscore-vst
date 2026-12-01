@@ -15,6 +15,9 @@ def checked_notes(text):
   else:assert(o,n)in held;del held[o,n]
  assert not held
  return rows
+def long_retriggers(rows):
+ off={(at,n)for at,o,n,v,k in rows if o==2 and k==0 and v==0}
+ return {(at,n)for at,o,n,v,k in rows if o==2 and k==0 and v>0 and(at,n)in off}
 with tempfile.TemporaryDirectory()as d:
  d=Path(d);bins=[]
  for tag,revision in [('before','aba076b'),('after',None)]:
@@ -48,6 +51,7 @@ with tempfile.TemporaryDirectory()as d:
    if key!=last:transitions.append(fields);last=key
   removed=list((collections.Counter(old)-collections.Counter(new)).elements());added=list((collections.Counter(new)-collections.Counter(old)).elements())
   assert all(n[1]in(2,3)for n in removed+added)
+  assert not(long_retriggers(new)-long_retriggers(old)),('new unnecessary long-bass retrigger',path)
   paths.append({'path':path,'args':args,'before_sha256':hashlib.sha256(a.encode()).hexdigest(),'after_sha256':hashlib.sha256(b.encode()).hexdigest(),
    'removed_bass_events':removed,'added_bass_events':added,'non_bass_events_unchanged':True,'harmony_ids_unchanged':True,'transitions':transitions})
  (out/'REGRESSION.json').write_text(json.dumps({'reference':'aba076b','ordered_unchanged_cases':len(result),'results':result,'paths':paths},indent=2)+'\n')

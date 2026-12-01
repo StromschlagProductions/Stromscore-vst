@@ -393,7 +393,13 @@ bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,E
  if(time<at)return true;
  // Existing ownership emits the note-off only when its last physical claim ends.
  releaseSequence(OutBassShort,offset,out);sequenceFreezeEnd[0]={};use=chosen;state.plan.pending=false;
- if(!use.source&&!bassRest)sustained(locate(time),s,offset,out,false,2u);
+ state.retireBoundLong=use.source!=nullptr;
+ if(!use.source&&!bassRest){
+  const auto position=locate(time);const bool saved=extendOnly;extendOnly=true;sustained(position,s,offset,out,false,2u);extendOnly=saved;
+  for(int i=0;i<numActive;++i)if(active[i].out==OutBassLong&&!active[i].pedalOwner&&active[i].attack==dispatchIdentity){
+   limitClaim(active[i],position.chordEndTime,execution::Timing::nominal);state.boundLong=true;
+  }
+ }
  return true;
 }
 void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventList& out)

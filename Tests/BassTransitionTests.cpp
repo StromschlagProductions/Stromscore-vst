@@ -18,6 +18,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static auto use(const Generator& g){return g.sequences[0];}
  static void claim(Generator& g,const Settings& s,EventList& e){g.cur=&s;g.nowTime={};g.noteOn(OutBassShort,36,80,4*quarter,0,e);}
  static void pedal(Generator& g,const Settings& s,EventList& e){g.cur=&s;g.nowTime={};g.noteOn(OutBassLong,24,65,64*quarter,0,e,true);}
+ static void stockLong(Generator& g,const Settings& s,EventList& e){g.cur=&s;g.nowTime={};g.noteOn(OutBassLong,36,65,4*quarter,0,e);g.bassHandover.retireBoundLong=true;}
  static void conflict(Generator& g){g.current=kCustomWendung;g.custom={};g.custom.n=1;g.custom.ch[0]={1,Min,8};g.custom.coloration=ChordColoration::protectedColor;g.resetVoicing();}
  static void heldHarmony(Generator& g){conflict(g);g.custom.ch[0].root=0;}
  static void play(Generator& g,Tick time,const Settings& s,EventList& e){g.cur=&s;g.nowTime=time;g.renderSequences(time,s,0,e);}
@@ -70,6 +71,7 @@ int main(){
   s.y=.55f;ExecutionTestAccess::prepare(g,quarter+Tick{240},s,e);CHECK(!ExecutionTestAccess::plan(g).pending);CHECK(ExecutionTestAccess::use(g).source==&sources[0]);
   s.y=.95f;ExecutionTestAccess::prepare(g,quarter+Tick{360},s,e);CHECK(ExecutionTestAccess::plan(g).at==2*quarter);
   ExecutionTestAccess::prepare(g,2*quarter,s,e);CHECK(!ExecutionTestAccess::plan(g).pending);CHECK(ExecutionTestAccess::use(g).source==&sources[1]);
+  ExecutionTestAccess::play(g,2*quarter,s,e);
   for(int i=0;i<e.size;++i)CHECK(e.events[i].out!=OutBassLong);
  }
  // A present conflict retires the physical claim immediately; no unauthorized
@@ -90,6 +92,12 @@ int main(){
   ExecutionTestAccess::play(g,60*quarter,s,e);CHECK(e.size>0);CHECK(sequenceIdentity(longCell)==identity);
  }
  for(int scenario=0;scenario<10;++scenario)for(float swing:{0.f,.6f})CHECK(render(127,scenario,swing)==render(1024,scenario,swing));
+ for(bool retain:{false,true}){
+  auto s=settings();FigureHarmonyBinding binding{61034,false,false,retain};s.policy.sequences.harmonies=&binding;s.policy.sequences.harmonyCount=1;
+  Generator g;ExecutionTestAccess::prime(g,s,&sources[0]);EventList e;ExecutionTestAccess::stockLong(g,s,e);e.clear();ExecutionTestAccess::play(g,quarter,s,e);
+  int retired=0,attacks=0;for(int i=0;i<e.size;++i){const auto& n=e.events[i];retired+=n.out==OutBassLong&&n.velocity==0;attacks+=n.out==OutBassShort&&n.velocity>0;}
+  CHECK(attacks==1);CHECK(retired==(retain?0:1));
+ }
  for(int key=0;key<12;++key)render(512,2,.3f,key);
  std::cout<<"Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed\n";
 }

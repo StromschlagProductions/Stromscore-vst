@@ -2271,6 +2271,10 @@ private:
     {
         const auto a = active[(size_t) i];
         active[(size_t) i] = active[(size_t) --numActive];
+        if(a.out==OutBassLong&&bassHandover.boundLong){
+            bool remains=false;for(int j=0;j<numActive;++j)remains|=active[j].out==OutBassLong;
+            if(!remains)bassHandover.boundLong=false;
+        }
         for (int j = 0; j < numActive; ++j)
             if (active[(size_t) j].channel == a.channel && active[(size_t) j].note == a.note) return;
         out.add (offset, a.channel, a.note, 0, a.out);
@@ -2285,7 +2289,8 @@ private:
         for(int i=0;i<numActive;)
         {
             const auto& claim=active[static_cast<size_t>(i)];const double due=performed(claim.endTime,claim.timing);
-            if(due<=quarter+1e-12&&!(deferPadBoundary&&claim.out==OutPadLong&&execution::coincides(due,quarter)))removeActive(i,offset,out);
+            const bool reconcile=claim.out==OutPadLong||(claim.out==OutBassLong&&bassHandover.boundLong);
+            if(due<=quarter+1e-12&&!(deferPadBoundary&&reconcile&&execution::coincides(due,quarter)))removeActive(i,offset,out);
             else ++i;
         }
     }
@@ -2315,6 +2320,11 @@ private:
     {
         for (int i = 0; i < numActive;)
         {
+            if(cur&&bassHandover.boundLong&&active[i].out==OutBassLong&&cur->bassPattern==BassAuto&&cur->follow[kBass]){
+                const auto c=chordFor(locate(nowTime),kBass,*cur);const int n=active[i].note;
+                const auto cap=outputDescription(*cur,OutBassLong).track.instrument;
+                if(n%12==(cur->key+bassRoot(c))%12&&n>=cap.range.low&&n<=cap.range.high){++i;continue;}
+            }
             if((active[static_cast<size_t>(i)].layerOwner&&cur&&layerStrategy(*cur))||active[static_cast<size_t>(i)].pedalOwner||(cur&&sequenceOwns(active[static_cast<size_t>(i)].out,*cur))){++i;continue;}
             if (keepPad && active[(size_t) i].out == OutPadLong) limitClaim(active[static_cast<size_t>(i)],nowTime,execution::Timing::nominal);
             const int layer = kOutputLayer[active[(size_t) i].out];
@@ -2404,8 +2414,18 @@ private:
             if(o==OutStich&&!(composition::pitchBit(physical)&(composition::pitchBit(note)|chordMask)))return;
         }
         note = (o == OutStich && cur != nullptr && cur->stichFixed) ? std::clamp (note, 0, 127) : sounding (o, note);
+        if(o==OutBassLong&&!pedalOwner&&cur&&bassHandover.boundLong&&cur->bassPattern==BassAuto&&cur->follow[kBass])
+            for(int i=0;i<numActive;++i)if(active[i].out==OutBassLong&&active[i].note%12==note%12){note=active[i].note;break;}
         if (! forceOn) velocity = (int) std::lround ((float) velocity * (cur != nullptr && cur->dynamics && cur->ccExpression > 0 ? 1.0f : (0.6f + 0.4f * gain[layer]))) + boost[layer];
         velocity = std::clamp (velocity, 1, 127);
+        // Transfer an old chord-bound long patch only at the first REAL short
+        // attack. An independent pedal has its own lifetime and is not retired.
+        if(o==OutBassShort&&sequenceEmission&&(bassHandover.retireBoundLong||bassHandover.boundLong)){
+            if(!cur||!sequenceRetainsBass(*cur))
+                for(int i=0;i<numActive;)if(active[i].out==OutBassLong&&!active[i].pedalOwner)removeActive(i,offset,out);else ++i;
+            bassHandover.retireBoundLong=false;
+            bassHandover.boundLong=false;
+        }
         // A newly playable Auto articulation replaces the old long patch of the
         // same Barry part. Otherwise a held chord/bass can mask the new rhythm
         // for the rest of an eight-bar field. Manual and other profiles are untouched.
@@ -2422,7 +2442,7 @@ private:
         {
             const auto& a = active[(size_t) i];
             if (a.channel != channel || a.note != note) continue;
-            existing = true; sameStep = sameStep || a.attack == dispatchIdentity;heldPedal|=a.pedalOwner||a.layerAnchor;
+            existing = true; sameStep = sameStep || a.attack == dispatchIdentity;heldPedal|=a.pedalOwner||a.layerAnchor||(o==OutBassLong&&a.out==OutBassLong&&bassHandover.boundLong);
             if (a.out == o) own = i;
         }
         if (own < 0 && numActive >= kMaxActive) return;
@@ -4163,7 +4183,7 @@ private:
     struct BassHandover {
         composition::SequenceTransition plan;
         std::array<float,3> point{};std::array<int,10> controls{};
-        musicaltime::Tick movingUntil{};bool observed=false;
+        musicaltime::Tick movingUntil{};bool observed=false,retireBoundLong=false,boundLong=false;
     } bassHandover;
     composition::FigureEventPlan figureEvent,leadEvent;
     std::array<int,3> sequenceLast{{-1,-1,-1}};std::array<musicaltime::Tick,3> sequenceFreezeEnd{};int64_t figureEventSlot=-1,leadEventSlot=-1;composition::FigureHistory figureHistory;
