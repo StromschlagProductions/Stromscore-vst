@@ -116,6 +116,15 @@ int main(){
   CHECK(!ExecutionTestAccess::prepare(g,quarter+Tick{120},s,e));CHECK(!ExecutionTestAccess::bound(g));
   CHECK(std::any_of(e.events.begin(),e.events.begin()+e.size,[](const auto& n){return n.out==OutBassLong&&n.velocity==0;}));
  }
+ // DS-B13 is a real eight-bar bass source with a nearly bar-long first note.
+ // A preference change must finish that actual gate, not cut it at beat two.
+ {
+  const SequenceSource* held=nullptr;for(const auto& item:darkSynth::sources)if(item.id==4113)held=&item;CHECK(held);
+  SequenceSource pair[]={*held,source(99004,0,1,8)};auto s=settings();s.policy.sequences.sources=pair;s.policy.sequences.count=2;
+  Generator g;ExecutionTestAccess::prime(g,s,&pair[0]);ExecutionTestAccess::heldHarmony(g);EventList e;
+  ExecutionTestAccess::prepare(g,Tick{},s,e);ExecutionTestAccess::play(g,Tick{},s,e);e.clear();s.z=.35f;
+  ExecutionTestAccess::prepare(g,quarter+Tick{120},s,e);CHECK(ExecutionTestAccess::plan(g).at==4*quarter);CHECK(e.size==0);
+ }
  for(int key=0;key<12;++key)render(512,2,.3f,key);
  std::cout<<"Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed\n";
 }

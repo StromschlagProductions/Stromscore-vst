@@ -389,6 +389,12 @@ bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,E
  const bool urgent=delta>.3f||(state.plan.pending&&state.plan.urgency!=TransitionUrgency::finishCell);
  auto at=transitionBoundary(time,use.origin,cycle,bar,urgent);
  if(state.plan.pending)at=std::min(at,state.plan.at); // a stream of updates cannot postpone forever
+ // Capture the current physical gate once, not the ends of subsequently
+ // started notes. This finishes a held cell without an endlessly moving target.
+ if(!urgent&&!state.plan.pending)for(int i=0;i<numActive;++i)if(active[i].out==OutBassShort){
+  const auto release=musicaltime::quarter*static_cast<int64_t>(std::ceil(performed(active[i].endTime,active[i].timing)-1e-10));
+  if(release-time<=2*bar)at=std::max(at,release);
+ }
  const bool continuation=bassContinuationFits(use,time,std::max(time+Tick{1},at),s);
  const auto previous=use.source?use:(state.plan.pending?state.plan.previous:use);
  if(!continuation){releaseSequence(OutBassShort,offset,out);sequenceFreezeEnd[0]={};use={};at=transitionBoundary(time,{},Tick{},bar,true);}
