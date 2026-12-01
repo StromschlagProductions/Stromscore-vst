@@ -1,0 +1,49 @@
+2026-12-01T09:25:39.0600867Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules origin +9b53a2ef9ea2dbb867dde98c82dc141407c7f77f:refs/remotes/origin/develop/stromscore-4.0
+2026-12-01T09:25:39.0689268Z  + 72bc98e...9b53a2e 9b53a2ef9ea2dbb867dde98c82dc141407c7f77f -> origin/develop/stromscore-4.0  (forced update)
+2026-12-01T09:25:39.3725216Z 9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:25:39.4076020Z   name: Sanitizer-runtime-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:25:39.7455479Z - Sanitizer-runtime-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f (ID: 15470502245, Size: 82138584, Expected Digest: sha256:bb0b0992a7b771c030b8751ba3f5223dfb293b9adbb70f911305c98d222b4a60)
+2026-12-01T09:25:41.1253561Z [36;1mprint('Exact disjoint test shard:',expected)[0m
+2026-12-01T09:25:43.2875061Z Exact disjoint test shard: ['MotifTime', 'GoldsmithData', 'Stich', 'HarmonicLayers', 'ScoreRealization', 'WilliamsMotifData', 'ScoreRealizationActivity', 'PopRoleActivity', 'ChordDefinitions', 'ChordDisposition', 'HookDevelopment', 'BarryAccompaniment', 'HarmonicProfiles', 'Engine', 'ModalComparison', 'HarmonyDataRegression', 'MotifDevelopmentComparison', 'AccompanimentComparison']
+2026-12-01T09:25:43.3055610Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+2026-12-01T09:25:43.3114564Z       Start  4: MotifTime
+2026-12-01T09:25:43.3123404Z       Start  8: GoldsmithData
+2026-12-01T09:25:43.8710485Z  1/18 Test  #4: MotifTime ........................   Passed    0.56 sec
+2026-12-01T09:25:43.8719898Z       Start 12: Stich
+2026-12-01T09:25:44.0340931Z  2/18 Test  #8: GoldsmithData ....................   Passed    0.72 sec
+2026-12-01T09:25:44.0341725Z       Start 16: HarmonicLayers
+2026-12-01T09:26:04.5314642Z  3/18 Test #12: Stich ............................   Passed   20.66 sec
+2026-12-01T09:26:04.5315528Z       Start 20: ScoreRealization
+2026-12-01T09:26:04.5752092Z  4/18 Test #20: ScoreRealization .................   Passed    0.04 sec
+2026-12-01T09:26:04.5753088Z       Start 24: WilliamsMotifData
+2026-12-01T09:26:05.3165224Z  5/18 Test #24: WilliamsMotifData ................   Passed    0.74 sec
+2026-12-01T09:26:05.3166331Z       Start 28: ScoreRealizationActivity
+2026-12-01T09:26:44.1028636Z  6/18 Test #28: ScoreRealizationActivity .........   Passed   38.79 sec
+2026-12-01T09:26:44.1029859Z       Start 32: PopRoleActivity
+2026-12-01T09:27:17.1674990Z  7/18 Test #16: HarmonicLayers ...................   Passed   93.13 sec
+2026-12-01T09:27:17.1676334Z       Start 36: ChordDefinitions
+2026-12-01T09:27:17.4944449Z  8/18 Test #36: ChordDefinitions .................   Passed    0.33 sec
+2026-12-01T09:27:17.4945241Z       Start 40: ChordDisposition
+2026-12-01T09:27:18.7167983Z  9/18 Test #32: PopRoleActivity ..................   Passed   34.61 sec
+2026-12-01T09:27:18.7171127Z       Start 44: HookDevelopment
+2026-12-01T09:27:18.9262489Z 10/18 Test #44: HookDevelopment ..................   Passed    0.21 sec
+2026-12-01T09:27:18.9263486Z       Start 48: BarryAccompaniment
+2026-12-01T09:27:19.6082450Z 11/18 Test #40: ChordDisposition .................   Passed    2.11 sec
+2026-12-01T09:27:19.6083322Z       Start 52: HarmonicProfiles
+2026-12-01T09:27:20.0293613Z 12/18 Test #52: HarmonicProfiles .................   Passed    0.42 sec
+2026-12-01T09:27:20.0294854Z       Start 56: Engine
+2026-12-01T09:27:22.1090420Z 13/18 Test #48: BarryAccompaniment ...............   Passed    3.18 sec
+2026-12-01T09:27:22.1094531Z       Start 60: ModalComparison
+2026-12-01T09:27:50.6065047Z 14/18 Test #56: Engine ...........................   Passed   30.58 sec
+2026-12-01T09:27:50.6065877Z       Start 64: HarmonyDataRegression
+2026-12-01T09:28:50.9430640Z 15/18 Test #60: ModalComparison ..................   Passed   88.83 sec
+2026-12-01T09:28:50.9431906Z       Start 68: MotifDevelopmentComparison
+2026-12-01T09:30:32.7324877Z 16/18 Test #68: MotifDevelopmentComparison .......   Passed  101.79 sec
+2026-12-01T09:30:32.7327867Z       Start 72: AccompanimentComparison
+2026-12-01T09:31:42.1923019Z 17/18 Test #72: AccompanimentComparison ..........   Passed   69.46 sec
+2026-12-01T09:52:18.0724826Z 18/18 Test #64: HarmonyDataRegression ............   Passed  1467.47 sec
+2026-12-01T09:52:18.0728369Z 100% tests passed out of 18
+2026-12-01T09:52:18.0728846Z Total Test time (real) = 1594.77 sec
+2026-12-01T09:52:18.0813590Z   name: Sanitizer-results-4-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:52:18.9217615Z Artifact Sanitizer-results-4-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f.zip successfully finalized. Artifact ID 15472682480
+2026-12-01T09:52:18.9219729Z Artifact Sanitizer-results-4-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f has been successfully uploaded! Final size is 6820 bytes. Artifact ID is 15472682480

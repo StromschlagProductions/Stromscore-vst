@@ -1,0 +1,20 @@
+{
+  "id": 15469790071,
+  "node_id": "MDg6QXJ0aWZhY3QxNTQ2OTc5MDA3MQ==",
+  "name": "Stromscore-4.0-Testbuild-Windows",
+  "size_in_bytes": 3286929,
+  "url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/15469790071",
+  "archive_download_url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/15469790071/zip",
+  "expired": false,
+  "digest": "sha256:bb32f1a5fc02d5abc4930a721f9b1abe706b20625c6250a6e100bbcd851cd812",
+  "created_at": "2026-12-01T09:06:26Z",
+  "updated_at": "2026-12-01T09:06:26Z",
+  "expires_at": "2026-12-31T09:06:25Z",
+  "workflow_run": {
+    "id": 46610994758,
+    "repository_id": 1466301548,
+    "head_repository_id": 1466301548,
+    "head_branch": "develop/stromscore-4.0",
+    "head_sha": "2492ea76ba405716977237b674b869636b31ec79"
+  }
+}

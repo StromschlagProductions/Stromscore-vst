@@ -1,0 +1,123 @@
+{
+  "linux_run": 46614925338,
+  "test_commit": "9b53a2ef9ea2dbb867dde98c82dc141407c7f77f",
+  "product_source_tree": "753b072de645aa9333beae0f11e803f4f6fcbbbb",
+  "total_unique_core_tests": 74,
+  "all_assigned_tests_present": true,
+  "all_passed_without_skips": true,
+  "disjoint_shards": [
+    {
+      "shard": 1,
+      "job": 142534188930,
+      "artifact": 15470339301,
+      "passed": 19,
+      "names": [
+        "HarmonyColoration",
+        "PlanningTime",
+        "DarkSynth",
+        "Drums",
+        "HerrmannData",
+        "MotifConsistency",
+        "Williams",
+        "ScoreRealizationRegression",
+        "RoleCoordination",
+        "HarmonyImport",
+        "RhythmPlan",
+        "PopMemory",
+        "ProfileSwitch",
+        "WendungIds",
+        "VoiceLeading",
+        "BassPhraseComparison",
+        "WendungTransitions",
+        "RecurrenceComparison",
+        "HarmonyImportAnalysis"
+      ]
+    },
+    {
+      "shard": 2,
+      "job": 142534189078,
+      "artifact": 15471186971,
+      "passed": 19,
+      "names": [
+        "ChordDefinitionRegression",
+        "MorriconeTransitions",
+        "DarkSynthData",
+        "IndependentSequences",
+        "IndependentPedals",
+        "Octatonic",
+        "MotifReprise",
+        "PopRoles",
+        "RoleRegressionValidation",
+        "HarmonyCatalog",
+        "BassPhrases",
+        "CompositionCore",
+        "BarryVocabulary",
+        "WendungInventory",
+        "PopMemoryRegression",
+        "RhythmComparison",
+        "TransitionComparison",
+        "PhraseComparison",
+        "StyleArchitectureRegression"
+      ]
+    },
+    {
+      "shard": 3,
+      "job": 142534189050,
+      "artifact": 15471324961,
+      "passed": 18,
+      "names": [
+        "MusicalTime",
+        "Goldsmith",
+        "RealtimeNeutrality",
+        "BassTransitions",
+        "Execution",
+        "WilliamsMotifs",
+        "MotifWindowRegression",
+        "PopRoleCatalog",
+        "MusicalExecutionRegression",
+        "HarmonyDataValidation",
+        "ModalPassing",
+        "Barry",
+        "BarryVocabularyData",
+        "Policy",
+        "HookDevelopmentComparison",
+        "ChordDispositionComparison",
+        "MotifDevelopment",
+        "DensityComparison"
+      ]
+    },
+    {
+      "shard": 4,
+      "job": 142534189055,
+      "artifact": 15472682480,
+      "passed": 18,
+      "names": [
+        "MotifTime",
+        "GoldsmithData",
+        "Stich",
+        "HarmonicLayers",
+        "ScoreRealization",
+        "WilliamsMotifData",
+        "ScoreRealizationActivity",
+        "PopRoleActivity",
+        "ChordDefinitions",
+        "ChordDisposition",
+        "HookDevelopment",
+        "BarryAccompaniment",
+        "HarmonicProfiles",
+        "Engine",
+        "ModalComparison",
+        "HarmonyDataRegression",
+        "MotifDevelopmentComparison",
+        "AccompanimentComparison"
+      ]
+    }
+  ],
+  "processor_release": 24,
+  "processor_asan_ubsan": 24,
+  "style_midi_comparisons": {
+    "total": 736,
+    "byte_identical": 728,
+    "intentional_dark_synth_bass_only": 8
+  }
+}

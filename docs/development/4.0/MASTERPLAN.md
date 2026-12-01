@@ -116,3 +116,9 @@ Keines der Pakete A–J wird ohne folgenden Entwicklungsauftrag eigenständig um
 Die Untersuchung auf Referenz `5a17f8f` ist unter [INVESTIGATION_02.md](INVESTIGATION_02.md) dokumentiert. Reproduzierbare Auswahl-/MIDI-Analysen und Dark-Synth-Übergangsspuren liegen unter [auftrag02](auftrag02/README.md). Produktcode und musikalisches Verhalten sind unverändert; die praktische Abnahme von Auftrag 01 bleibt offen.
 
 Empfehlung zur gemeinsamen Bewertung: zunächst eine begrenzte Bass-Texturübergabe als Auftrag 03, danach beschlossene musikalische Identität und darauf abgestimmte Alternative, Entwicklung, Harmony Lock, Präsenz und Merken. Diese Empfehlung ist noch keine Freigabe zur Implementierung. Die Anforderungen A–J bleiben vollständig erhalten.
+
+## Auftrag 03 – begrenzte gemeinsame Bassübergabe
+
+Technisch abgeschlossen; praktische musikalische Hörabnahme offen. [Implementierung, konkrete Ereignisfolgen und Grenzen](IMPLEMENTATION_03.md), [Prüfnachweise](auftrag03/QUALIFICATION.json), [A/B-Hörpaket](auftrag03/MIDI_AB.zip). Gemeinsame Übergabsicht mit bisheriger/gewünschter Quelle, musikalischer Phase, Grund, Dringlichkeit und Übernahmetick. Zunächst ausschließlich Dark Synth Auto-Bass: geeignete Zellen abschließen, sinnvollen vollständigen Eintritt prüfen, echte gehaltene Noten ohne unnötigen Neuanschlag übernehmen und vorhandenen Notenbesitz/Pedalplan respektieren.
+
+Produkt `2492ea7`; Windows 77/77 + pluginval 8, Linux Kern 74/74 ASan/UBSan und Prozessor 24/24 regulär + 24/24 instrumentiert bestanden. 135 statische/andere Stilfälle unverändert; vollständiger Stilvergleich 728 bytegleiche und acht beabsichtigte reine Bassänderungen. Keine Umsetzung von Alternative, Harmony Lock, Präsenz, Merken, Custom Builder oder weiteren Paketen. Nach technischer Übergabe Entwicklungsstopp zur Hörabnahme.

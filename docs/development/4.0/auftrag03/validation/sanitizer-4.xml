@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="18"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="ip-10-0-143-9"
+	time="1594"
+	timestamp="2026-12-01T09:25:43"
+	>
+	<testcase name="MotifTime" classname="MotifTime" time="0.559197" status="run">
+		<properties/>
+		<system-out>meter=3/8 genre=0 identity=12631549848520695373 returns=12
+meter=3/8 genre=1 identity=8402214849967027577 returns=11
+meter=5/8 genre=0 identity=1287046444462412973 returns=12
+meter=5/8 genre=1 identity=8402214849967027577 returns=12
+meter=7/8 genre=0 identity=12164289199399772221 returns=12
+meter=7/8 genre=1 identity=8402214849967027577 returns=12
+Common motif PPQ identity, capture, transformations, odd-meter recurrence and answer tests passed
+</system-out>
+	</testcase>
+	<testcase name="GoldsmithData" classname="GoldsmithData" time="0.721481" status="run">
+		<properties/>
+		<system-out>.Goldsmith: 63 harmonies, 58 rhythm/bass consumers, 12 ordered figures, 15 Tupfer, 16 leads, 3 short memory sources
+..
+----------------------------------------------------------------------
+Ran 3 tests in 0.626s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="Stich" classname="Stich" time="20.6592" status="run">
+		<properties/>
+		<system-out>Stich core: tonal/fixed modes, twelve keys, register eligibility and note balance passed
+</system-out>
+	</testcase>
+	<testcase name="HarmonicLayers" classname="HarmonicLayers" time="93.133" status="run">
+		<properties/>
+		<system-out>CHECK SOURCE 1 KEY 0
+CHECK SOURCE 1 KEY 11
+CHECK SOURCE 2 KEY 0
+CHECK SOURCE 2 KEY 11
+CHECK SOURCE 3 KEY 0
+CHECK SOURCE 3 KEY 11
+CHECK SOURCE 5 KEY 0
+CHECK SOURCE 5 KEY 11
+CHECK SOURCE 6 KEY 0
+CHECK SOURCE 6 KEY 11
+CHECK SOURCE 7 KEY 0
+CHECK SOURCE 7 KEY 11
+CHECK SOURCE 8 KEY 0
+CHECK SOURCE 8 KEY 11
+CHECK SOURCE 9 KEY 0
+CHECK SOURCE 9 KEY 11
+CHECK SOURCE 10 KEY 0
+CHECK SOURCE 10 KEY 11
+CHECK SOURCE 11 KEY 0
+CHECK SOURCE 11 KEY 11
+CHECK SOURCE 13 KEY 0
+CHECK SOURCE 13 KEY 11
+CHECK SOURCE 14 KEY 0
+CHECK SOURCE 14 KEY 11
+CHECK SOURCE 15 KEY 0
+CHECK SOURCE 15 KEY 11
+CHECK SOURCE 16 KEY 0
+CHECK SOURCE 16 KEY 11
+CHECK SOURCE 17 KEY 0
+CHECK SOURCE 17 KEY 11
+CHECK SOURCE 18 KEY 0
+CHECK SOURCE 18 KEY 11
+CHECK SOURCE 19 KEY 0
+CHECK SOURCE 19 KEY 11
+CHECK SOURCE 20 KEY 0
+CHECK SOURCE 20 KEY 11
+CHECK SOURCE 21 KEY 0
+CHECK SOURCE 21 KEY 11
+CHECK SOURCE 22 KEY 0
+CHECK SOURCE 22 KEY 11
+CHECK SOURCE 23 KEY 0
+CHECK SOURCE 23 KEY 11
+CHECK SOURCE 24 KEY 0
+CHECK SOURCE 24 KEY 11
+CHECK SOURCE 25 KEY 0
+CHECK SOURCE 25 KEY 11
+CHECK...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="ScoreRealization" classname="ScoreRealization" time="0.0432744" status="run">
+		<properties/>
+		<system-out>Bounded Score motif realization: exact anchor, contour, timing, duration limits and immutable source passed
+</system-out>
+	</testcase>
+	<testcase name="WilliamsMotifData" classname="WilliamsMotifData" time="0.740932" status="run">
+		<properties/>
+		<system-out>....
+----------------------------------------------------------------------
+Ran 4 tests in 0.642s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="ScoreRealizationActivity" classname="ScoreRealizationActivity" time="38.7858" status="run">
+		<properties/>
+		<system-out>c835747 g0-p3-m0 [20, 20] 76.0
+c835747 g0-p3-m4 [0, 20] 76.0
+c835747 g0-p3-m8 [20, 0] 76.0
+c835747 g0-p3-m14 [5, 20] 108.875
+c835747 g0-p4-m0 [8, 20] 169.5
+c835747 g0-p4-m4 [0, 8] 169.5
+c835747 g0-p4-m8 [8, 0] 169.5
+c835747 g0-p4-m14 [5, 20] 236.0
+c835747 g0-p13-m0 [5, 68] 28.0
+c835747 g0-p13-m4 [0, 5] 252.0
+c835747 g0-p13-m8 [5, 0] 252.0
+c835747 g0-p13-m14 [5, 68] 28.0
+c835747 g1-p3-m0 [0, 970] 0.875
+working g0-p3-m0 [50, 46] 22.0
+working g0-p3-m4 [0, 60] 28.0
+working g0-p3-m8 [60, 0] 28.0
+working g0-p3-m14 [5, 61] 54.0
+working g0-p4-m0 [22, 42] 47.0
+working g0-p4-m4 [0, 17] 108.0
+working g0-p4-m8 [32, 0] 76.0
+working g0-p4-m14 [5, 43] 61.75
+working g0-p13-m0 [57, 49] 14.875
+working g0-p13-m4 [0, 64] 28.5
+working g0-p13-m8 [64, 0] 28.5
+working g0-p13-m14 [7, 40] 30.875
+working g1-p3-m0 [0, 970] 0.875
+</system-out>
+	</testcase>
+	<testcase name="PopRoleActivity" classname="PopRoleActivity" time="34.6135" status="run">
+		<properties/>
+		<system-out>a6affa0 g1-p0-m0 [0, 976] 0.875
+a6affa0 g1-p0-m4 [0, 976] 0.875
+a6affa0 g1-p0-m8 [0, 0] 256.0
+a6affa0 g1-p3-m0 [0, 970] 0.875
+a6affa0 g1-p3-m4 [0, 970] 0.875
+a6affa0 g1-p3-m8 [0, 0] 256.0
+a6affa0 g1-p4-m0 [0, 908] 2.125
+a6affa0 g1-p4-m4 [0, 908] 2.125
+a6affa0 g1-p4-m8 [0, 0] 256.0
+a6affa0 g1-p14-m0 [0, 256] 28.0
+a6affa0 g1-p14-m4 [0, 256] 28.0
+a6affa0 g1-p14-m8 [0, 0] 256.0
+a6affa0 g1-p15-m0 [0, 960] 15.875
+a6affa0 g1-p15-m4 [0, 960] 15.875
+a6affa0 g1-p15-m8 [0, 0] 256.0
+a6affa0 g0-p3-m0 [49, 36] 20.0
+working g1-p0-m0 [58, 340] 6.25
+working g1-p0-m4 [0, 504] 4.875
+working g1-p0-m8 [53, 0] 29.5
+working g1-p3-m0 [41, 455] 5.625
+working g1-p3-m4 [0, 571] 4.75
+working g1-p3-m8 [58, 0] 32.5
+working g1-p4-m0 [47, 391] 12.0
+working g1-p4-m4 [0, 532] 12.0
+working g1-p4-m8 [44, 0] 44.0
+working g1-p14-m0 [29, 120] 13.125
+working g1-p14-m4 [0, 128] 28.0
+working g1-p14-m8 [35, 0] 29.125
+working g1-p15-m0 [58, 336] 12.0
+working g1-p15-m4 [0, 496] 20.0
+working g1-p15-m8 [63, 0] 28.0
+working g0-p3-m0 [50, 46] 22.0
+</system-out>
+	</testcase>
+	<testcase name="ChordDefinitions" classname="ChordDefinitions" time="0.326517" status="run">
+		<properties/>
+		<system-out>New chord definitions: 2472 valid voice allocations, 2712 controlled insufficient-voice rejections
+</system-out>
+	</testcase>
+	<testcase name="ChordDisposition" classname="ChordDisposition" time="2.11337" status="run">
+		<properties/>
+		<system-out>Chord disposition tests passed; 2532 open cases, 2340 reductions, 492 wider cases
+</system-out>
+	</testcase>
+	<testcase name="HookDevelopment" classname="HookDevelopment" time="0.209096" status="run">
+		<properties/>
+		<system-out>Hook development tests passed
+</system-out>
+	</testcase>
+	<testcase name="BarryAccompaniment" classname="BarryAccompaniment" time="3.18237" status="run">
+		<properties/>
+		<system-out>Barry accompaniment: long/short balance, energy/unrest, exact real-XYZ bass cells, patch transitions, transport, swing and block sizes passed
+</system-out>
+	</testcase>
+	<testcase name="HarmonicProfiles" classname="HarmonicProfiles" time="0.42065" status="run">
+		<properties/>
+		<system-out>Profiles: actual catalog selection, XYZ eligibility, shared material and unchanged Pop pools passed
+</system-out>
+	</testcase>
+	<testcase name="Engine" classname="Engine" time="30.5767" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="ModalComparison" classname="ModalComparison" time="88.8336" status="run">
+		<properties/>
+		<system-out>24 128-bar modal A/B cases, 48 block comparisons; 9 resolved passing tones
+</system-out>
+	</testcase>
+	<testcase name="HarmonyDataRegression" classname="HarmonyDataRegression" time="1467.47" status="run">
+		<properties/>
+		<system-out>1008 complete 64-bar MIDI regressions; 2016 alternate-block comparisons; full catalog facts equal
+</system-out>
+	</testcase>
+	<testcase name="MotifDevelopmentComparison" classname="MotifDevelopmentComparison" time="101.789" status="run">
+		<properties/>
+		<system-out>36 128-bar cases; 72 block comparisons; {0: 165, 1: 51, 2: 21, 3: 18, 4: 27}
+</system-out>
+	</testcase>
+	<testcase name="AccompanimentComparison" classname="AccompanimentComparison" time="69.4594" status="run">
+		<properties/>
+		<system-out>77 baseline comparisons; 90 alternate-block comparisons passed. Evidence: /home/runner/work/Stromscore-vst/Stromscore-vst/build/accompaniment-comparison
+dialog 128 96 32 4
+melody 128 96 32 4
+pop-rock 128 128 0 64
+unplayable-melody 128 128 0 0
+melody-motif-off 128 128 0 16
+dialog-arp-answer 67 67 0 4
+melody-dialog-answer 128 128 0 4
+shared-channel 128 128 0 4
+muted-dialog 128 128 0 0
+solo-arp 128 128 0 0
+chord-changes 128 96 32 4
+three-four-swing 96 72 24 4
+catalog-harmony 128 96 32 4
+both-motifs-off 128 128 0 16
+auto-melody-dialog-answer 128 96 32 4
+dialog 128 96 32 4
+melody 128 96 32 4
+pop-rock 128 128 0 64
+unplayable-melody 128 128 0 0
+</system-out>
+	</testcase>
+</testsuite>

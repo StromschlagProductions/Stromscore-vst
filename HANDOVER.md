@@ -1,12 +1,16 @@
-# Aktuell: STROMSCORE 4.0 DEV – Auftrag 03
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 03 technisch abgeschlossen
 
-Produktquellstand `2492ea7`, Source-Baum `753b072de645aa9333beae0f11e803f4f6fcbbbb`, eingefroren. Auf `develop/stromscore-4.0` vollständig gepusht. Nur Dark Synth Auto-Bass, keine Folgefunktionen. 135/135 statische/andere Stil-Vergleiche unverändert, drei vollständige 64-Takt-A/B-Paare und `MIDI_AB.zip` im Repository. Lokal 25/25, gezielter ASan/UBSan und Linux-VST3 bestanden.
+Produktquellstand `2492ea76ba405716977237b674b869636b31ec79`, Source-Baum `753b072de645aa9333beae0f11e803f4f6fcbbbb`. Ausschließlich `develop/stromscore-4.0`, vollständig gepusht. Begrenzte gemeinsame Bassübergabsicht, zunächst nur Dark Synth Auto-Bass. Andere Stile/Rollen, Bibliothek, Harmonieauswahl, Gewichte, Motive und GUI erhalten. Kein Folgepaket implementiert.
 
-Windows `46610994758` auf genau Produktcommit `2492ea7`: 77/77, pluginval Strictness 8 SUCCESS und Paketprüfung bestanden; ZIP heruntergeladen, SHA-256, CRC, PE-x64 und 4.0 DEV geprüft. Artefakt `15469790071`, Download und Prüfnachweise im Implementierungsbericht. Noch vollständige Linux-Qualifikation abwarten.
+Prüfungen abgeschlossen:
+- Windows `46610994758` auf Produktcommit `2492ea7`: 77/77, pluginval Strictness 8 SUCCESS, Hersteller-/Versions-/Paketprüfung bestanden. Installations-ZIP heruntergeladen, SHA-256, CRC, PE-x64 und Kennzeichnung 4.0 DEV geprüft.
+- Linux `46614925338` auf Testcommit `9b53a2e`: gesamte Suite erfolgreich, 74/74 eindeutige Kernprüfungen ASan/UBSan in vier disjunkten Gruppen, Prozessor 24/24 Release und 24/24 ASan/UBSan. Inventare und JUnit-Ergebnisse abgeglichen, keine Kernprüfung ausgelassen. Source, Daten, C++-Tests, Tools und CMake identisch zum Windows-Produktstand.
+- Lokal 25/25 sowie gezielter ASan/UBSan und Linux-VST3 bestanden. 135/135 statische/andere Stil-MIDI-Regressionen unverändert. Vollständiger 736-Fall-Stilvergleich lokal und instrumentiert: 728 bytegleiche + acht beabsichtigte reine Dark-Synth-Bassänderungen. Veraltete Bytegleichheitsanforderung für genau diese Übergänge korrigiert, keine Produktänderung deswegen.
 
-Linux-Vorlauf `46610999056`: Prozessor Release 24/24 und instrumentiert 24/24 bestanden. Der alte StyleArchitectureRegression-Test verlangte auch bei beabsichtigt geänderten dynamischen Dark-Synth-Bassübergängen Bytegleichheit. Ausschließlich diese Erwartung in Testcommit `9b53a2e` korrigiert: alle 736 Fälle beibehalten, nur bewegte Dark-Synth-Bassnoten dürfen abweichen; andere Rollen/CC und vollständige Bassbilanz geschützt. Lokal 728 bytegleiche + acht beabsichtigte reine Bassänderungen. KEINE Produkt-/Test-C++-/CMake-Änderung gegenüber `2492ea7`.
+Windows-Download: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46610994758/artifacts/15469790071
+Inneres ZIP: `Stromscore-v4.0-Windows-VST3.zip`, SHA-256 `c91e76425c29c2855880ddb7d9a29bb770db58e908581c1b373ecb079f92811e`. GitHub-Artefakt 30 Tage verfügbar. Vollständige Prüfnachweise und Bericht: `docs/development/4.0/IMPLEMENTATION_03.md`, `auftrag03/QUALIFICATION.json`, `auftrag03/validation/`. Drei vollständige 64-Takt-A/B-Paare und deutsche Höranleitung in `auftrag03/MIDI_AB.zip`.
 
-Aktuelle vollständige Linux-/Sanitizer-Neuqualifikation: `46614925338` auf Testcommit `9b53a2e`; gesamte Suite erneut, Ergebnis noch offen. Nichts vorsorglich am Runtime ändern. Nur echte Prüffehler abarbeiten. Nach Abschluss eindeutige Testinventare, Logs und Ergebnisse archivieren, Bericht/QUALIFICATION/MASTERPLAN/HANDOVER aktualisieren, Dokumentation committen/pushen und geprüften Windows-Download mit Produktcommit nennen. Kein erneuter Windows-Bau für unveränderten Produktcode erforderlich. Keine Release-/Main-/Homepage-/Bundle-/Tag-Änderung. Danach Entwicklungsstopp und praktische Hörabnahme.
+Praktische musikalische Hörabnahme steht aus. Keine Garantie kontinuierlicher Bassaktivität, keine Rekonstruktion beliebiger vergangener XYZ-Fahrten bei kaltem Seek. Manual/Mute/Solo/Follow/Register/Sicherheitsregeln sowie unabhängige Pedalbesitzer behalten Vorrang. Beabsichtigte Änderungen und Grenzen sind im Bericht konkret dokumentiert. Kein Release, kein Tag, keine Main-/Homepage-/Bundle-Änderung. **Entwicklungsstopp: auf praktische Hörabnahme/nächsten Auftrag warten.**
 
 ---
 

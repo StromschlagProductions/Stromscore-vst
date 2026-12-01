@@ -1,7 +1,7 @@
 {
   "product_commit": "2492ea76ba405716977237b674b869636b31ec79",
   "source_tree": "753b072de645aa9333beae0f11e803f4f6fcbbbb",
-  "status": "Windows qualified; final Linux processors 24/24 Release and 24/24 instrumented passed; core shards 1 and 2 passed, 3 and 4 pending",
+  "status": "Technically qualified; practical musical listening acceptance pending",
   "local_target_tests": "2/2 passed",
   "local_target_asan_ubsan": "passed",
   "unchanged_midi_comparisons": 135,
@@ -44,7 +44,9 @@
     "first_run": 46610999056,
     "failed_test": "StyleArchitectureRegression",
     "cause": "Historical test demanded bug-preserving Dark Synth moving-bass equality",
-    "runtime_changed": false
+    "runtime_changed": false,
+    "complete_rerun": 46614925338,
+    "complete_rerun_result": "success"
   },
   "linux_test_commit": "9b53a2ef9ea2dbb867dde98c82dc141407c7f77f",
   "linux_product_source_equal_to": "2492ea76ba405716977237b674b869636b31ec79",
@@ -52,5 +54,41 @@
     "job": 142529588130,
     "passed": 24,
     "evidence": "validation/processor-asan.xml"
-  }
+  },
+  "completed_utc": "2026-12-01T09:53:43.974749+00:00",
+  "linux_core_asan_ubsan": {
+    "run": 46614925338,
+    "passed": 74,
+    "shards": [
+      {
+        "shard": 1,
+        "job": 142534188930,
+        "artifact": 15470339301,
+        "passed": 19
+      },
+      {
+        "shard": 2,
+        "job": 142534189078,
+        "artifact": 15471186971,
+        "passed": 19
+      },
+      {
+        "shard": 3,
+        "job": 142534189050,
+        "artifact": 15471324961,
+        "passed": 18
+      },
+      {
+        "shard": 4,
+        "job": 142534189055,
+        "artifact": 15472682480,
+        "passed": 18
+      }
+    ],
+    "inventory_evidence": "validation/sanitizer-inventory-verification.json",
+    "core_leak_detection": true,
+    "processor_leak_detection": false,
+    "processor_note": "JUCE/display process-global caches excluded; bounds and UB checks active"
+  },
+  "musical_acceptance": "pending"
 }
