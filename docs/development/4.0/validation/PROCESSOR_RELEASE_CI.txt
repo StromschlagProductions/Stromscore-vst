@@ -1,0 +1,382 @@
+Start testing: Dec 01 05:43 UTC
+----------------------------------------------------------
+74/96 Testing: ProcessorOwnership
+74/96 Test: ProcessorOwnership
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-ownership"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorOwnership" start time: Dec 01 05:43 UTC
+Output:
+----------------------------------------------------------
+Production ownership: music/thru/audition on all 16 channels passed
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorOwnership" end time: Dec 01 05:43 UTC
+"ProcessorOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+81/96 Testing: ProcessorStylesV4
+81/96 Test: ProcessorStylesV4
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--styles-v4"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorStylesV4" start time: Dec 01 05:43 UTC
+Output:
+----------------------------------------------------------
+4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStylesV4" end time: Dec 01 05:43 UTC
+"ProcessorStylesV4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+75/96 Testing: ProcessorChannels
+75/96 Test: ProcessorChannels
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-channels"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorChannels" start time: Dec 01 05:43 UTC
+Output:
+----------------------------------------------------------
+Production routing/CC: 224 native configurations, all 16 channels, rerouting and stopped custom CC reset passed
+<end of output>
+Test time =   0.77 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorChannels" end time: Dec 01 05:43 UTC
+"ProcessorChannels" time elapsed: 00:00:00
+----------------------------------------------------------
+
+76/96 Testing: ProcessorNativeRouting
+76/96 Test: ProcessorNativeRouting
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-native-routing"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorNativeRouting" start time: Dec 01 05:43 UTC
+Output:
+----------------------------------------------------------
+Native automatic routing: 224 complete event translations across all 16 channels, 7 styles and both genres passed
+<end of output>
+Test time =   2.67 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorNativeRouting" end time: Dec 01 05:43 UTC
+"ProcessorNativeRouting" time elapsed: 00:00:02
+----------------------------------------------------------
+
+77/96 Testing: ProcessorState
+77/96 Test: ProcessorState
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-state"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorState" start time: Dec 01 05:43 UTC
+Output:
+----------------------------------------------------------
+Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+<end of output>
+Test time =   1.29 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorState" end time: Dec 01 05:44 UTC
+"ProcessorState" time elapsed: 00:00:01
+----------------------------------------------------------
+
+78/96 Testing: ProcessorProductionReadiness
+78/96 Test: ProcessorProductionReadiness
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-readiness"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorProductionReadiness" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Production readiness: 64 all-channel bass/profile/drum/CC/state cases passed
+<end of output>
+Test time =   2.15 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorProductionReadiness" end time: Dec 01 05:44 UTC
+"ProcessorProductionReadiness" time elapsed: 00:00:02
+----------------------------------------------------------
+
+79/96 Testing: Processor
+79/96 Test: Processor
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Processor" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Large block: 845 on, 845 off, broken=0
+<end of output>
+Test time =   6.40 sec
+----------------------------------------------------------
+Test Passed.
+"Processor" end time: Dec 01 05:44 UTC
+"Processor" time elapsed: 00:00:06
+----------------------------------------------------------
+
+80/96 Testing: ProcessorProfileSwitch
+80/96 Test: ProcessorProfileSwitch
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--profile-switch"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorProfileSwitch" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Real processor/editor: 8 live/stopped profile scenarios, 56 GUI states, harmony progression, preview and transport passed
+<end of output>
+Test time =   5.71 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorProfileSwitch" end time: Dec 01 05:44 UTC
+"ProcessorProfileSwitch" time elapsed: 00:00:05
+----------------------------------------------------------
+
+82/96 Testing: ProcessorPedals
+82/96 Test: ProcessorPedals
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--pedals"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorPedals" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Williams pedals real processor live/export: 12 cases, no hanging notes or process allocations
+<end of output>
+Test time =   3.33 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorPedals" end time: Dec 01 05:44 UTC
+"ProcessorPedals" time elapsed: 00:00:03
+----------------------------------------------------------
+
+83/96 Testing: ProcessorMorricone
+83/96 Test: ProcessorMorricone
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--morricone"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorMorricone" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Morricone P1 real processor live/export: 16 cases, no hanging notes or process allocations
+<end of output>
+Test time =   1.68 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMorricone" end time: Dec 01 05:44 UTC
+"ProcessorMorricone" time elapsed: 00:00:01
+----------------------------------------------------------
+
+84/96 Testing: ProcessorCarpenter
+84/96 Test: ProcessorCarpenter
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--carpenter"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorCarpenter" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Carpenter P1 real processor live/export: 20 cases, no hanging notes or process allocations
+<end of output>
+Test time =   2.84 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCarpenter" end time: Dec 01 05:44 UTC
+"ProcessorCarpenter" time elapsed: 00:00:02
+----------------------------------------------------------
+
+85/96 Testing: ProcessorHerrmann
+85/96 Test: ProcessorHerrmann
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--herrmann"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorHerrmann" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Herrmann P1 real processor live/export: 28 cases, no hanging notes or process allocations
+<end of output>
+Test time =   8.03 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmann" end time: Dec 01 05:44 UTC
+"ProcessorHerrmann" time elapsed: 00:00:08
+----------------------------------------------------------
+
+86/96 Testing: ProcessorHerrmannActivity
+86/96 Test: ProcessorHerrmannActivity
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--herrmann-activity"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorHerrmannActivity" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Herrmann normal processor activity/live-export: 60 cases passed
+<end of output>
+Test time =  20.60 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmannActivity" end time: Dec 01 05:44 UTC
+"ProcessorHerrmannActivity" time elapsed: 00:00:20
+----------------------------------------------------------
+
+87/96 Testing: ProcessorCcOutput
+87/96 Test: ProcessorCcOutput
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--cc-output"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorCcOutput" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+CC output: 32 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+<end of output>
+Test time =   0.51 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCcOutput" end time: Dec 01 05:44 UTC
+"ProcessorCcOutput" time elapsed: 00:00:00
+----------------------------------------------------------
+
+88/96 Testing: ProcessorGoldsmith
+88/96 Test: ProcessorGoldsmith
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--goldsmith"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorGoldsmith" start time: Dec 01 05:44 UTC
+Output:
+----------------------------------------------------------
+Goldsmith P1 real processor: 96 automatic cases, balanced live/export; AR note-ons 26069
+<end of output>
+Test time =  11.60 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorGoldsmith" end time: Dec 01 05:45 UTC
+"ProcessorGoldsmith" time elapsed: 00:00:11
+----------------------------------------------------------
+
+89/96 Testing: ProcessorDarkSynth
+89/96 Test: ProcessorDarkSynth
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--dark-synth"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorDarkSynth" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Dark Synth P2 real processor: 38 automatic cases, balanced live/export; AR note-ons 12811
+<end of output>
+Test time =   3.72 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDarkSynth" end time: Dec 01 05:45 UTC
+"ProcessorDarkSynth" time elapsed: 00:00:03
+----------------------------------------------------------
+
+90/96 Testing: ProcessorHerrmannArQuiet
+90/96 Test: ProcessorHerrmannArQuiet
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--herrmann-ar-quiet"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorHerrmannArQuiet" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Herrmann AR/quiet real processor: 176 automatic cases, balanced live/export; AR note-ons 9941
+<end of output>
+Test time =  12.33 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHerrmannArQuiet" end time: Dec 01 05:45 UTC
+"ProcessorHerrmannArQuiet" time elapsed: 00:00:12
+----------------------------------------------------------
+
+91/96 Testing: ProcessorWilliamsMotifs
+91/96 Test: ProcessorWilliamsMotifs
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--williams-motifs"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorWilliamsMotifs" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Williams P3 real processor live/export: 8 cases, no hanging notes or process allocations
+<end of output>
+Test time =   2.52 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorWilliamsMotifs" end time: Dec 01 05:45 UTC
+"ProcessorWilliamsMotifs" time elapsed: 00:00:02
+----------------------------------------------------------
+
+92/96 Testing: ProcessorStichModes
+92/96 Test: ProcessorStichModes
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--stich-modes"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorStichModes" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Stich real processor: 216 static cases, both modes, twelve keys, live/export and note ledger checked
+<end of output>
+Test time =  11.72 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStichModes" end time: Dec 01 05:45 UTC
+"ProcessorStichModes" time elapsed: 00:00:11
+----------------------------------------------------------
+
+93/96 Testing: ProcessorDrums
+93/96 Test: ProcessorDrums
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--drums"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorDrums" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+<end of output>
+Test time =   3.42 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrums" end time: Dec 01 05:45 UTC
+"ProcessorDrums" time elapsed: 00:00:03
+----------------------------------------------------------
+
+94/96 Testing: ProcessorDrumGui
+94/96 Test: ProcessorDrumGui
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/headless_realtime.py" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--drums-gui" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/drum-gui"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorDrumGui" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+<end of output>
+Test time =   8.35 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrumGui" end time: Dec 01 05:45 UTC
+"ProcessorDrumGui" time elapsed: 00:00:08
+----------------------------------------------------------
+
+95/96 Testing: ProcessorCallout
+95/96 Test: ProcessorCallout
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/headless_realtime.py" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-callout"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorCallout" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Editor/callout/processor destruction ordering passed
+<end of output>
+Test time =   0.34 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCallout" end time: Dec 01 05:45 UTC
+"ProcessorCallout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+96/96 Testing: ProcessorProductionStress
+96/96 Test: ProcessorProductionStress
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/headless_realtime.py" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-stress"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ProcessorProductionStress" start time: Dec 01 05:45 UTC
+Output:
+----------------------------------------------------------
+Production stress cycle 0: MIDI balanced
+Production stress cycle 1: MIDI balanced
+Production stress cycle 2: MIDI balanced
+Production GUI/audio/state stress: 1296804096 accelerated samples, 266505 physical note-ons, 9 processor lifetimes passed
+<end of output>
+Test time =  22.81 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorProductionStress" end time: Dec 01 05:46 UTC
+"ProcessorProductionStress" time elapsed: 00:00:22
+----------------------------------------------------------
+
+End testing: Dec 01 05:46 UTC

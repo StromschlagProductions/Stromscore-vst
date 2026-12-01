@@ -1,0 +1,140 @@
+{
+  "run": 46584630864,
+  "source_commit": "94acaaa8f4bd985e2fbae318875e62fa58a0d8f0",
+  "pending_core_shards": [
+    2
+  ],
+  "groups": [
+    {
+      "label": "CORE_4",
+      "passed": 18,
+      "tests": [
+        "MotifTime",
+        "GoldsmithData",
+        "Stich",
+        "HerrmannData",
+        "MotifConsistency",
+        "Williams",
+        "ScoreRealizationRegression",
+        "RoleCoordination",
+        "HarmonyImport",
+        "RhythmPlan",
+        "PopMemory",
+        "ProfileSwitch",
+        "WendungIds",
+        "VoiceLeading",
+        "BassPhraseComparison",
+        "WendungTransitions",
+        "RecurrenceComparison",
+        "HarmonyImportAnalysis"
+      ]
+    },
+    {
+      "label": "CORE_1",
+      "passed": 19,
+      "tests": [
+        "HarmonyColoration",
+        "PlanningTime",
+        "DarkSynth",
+        "Drums",
+        "IndependentPedals",
+        "Octatonic",
+        "MotifReprise",
+        "PopRoles",
+        "RoleRegressionValidation",
+        "HarmonyCatalog",
+        "BassPhrases",
+        "CompositionCore",
+        "BarryVocabulary",
+        "WendungInventory",
+        "PopMemoryRegression",
+        "RhythmComparison",
+        "TransitionComparison",
+        "PhraseComparison",
+        "StyleArchitectureRegression"
+      ]
+    },
+    {
+      "label": "CORE_3",
+      "passed": 18,
+      "tests": [
+        "MusicalTime",
+        "Goldsmith",
+        "RealtimeNeutrality",
+        "HarmonicLayers",
+        "ScoreRealization",
+        "WilliamsMotifData",
+        "ScoreRealizationActivity",
+        "PopRoleActivity",
+        "ChordDefinitions",
+        "ChordDisposition",
+        "HookDevelopment",
+        "BarryAccompaniment",
+        "HarmonicProfiles",
+        "Engine",
+        "ModalComparison",
+        "HarmonyDataRegression",
+        "MotifDevelopmentComparison",
+        "AccompanimentComparison"
+      ]
+    },
+    {
+      "label": "PROCESSOR_ASAN",
+      "passed": 23,
+      "tests": [
+        "ProcessorOwnership",
+        "ProcessorChannels",
+        "ProcessorNativeRouting",
+        "ProcessorState",
+        "ProcessorProductionReadiness",
+        "Processor",
+        "ProcessorProfileSwitch",
+        "ProcessorStylesV4",
+        "ProcessorPedals",
+        "ProcessorMorricone",
+        "ProcessorCarpenter",
+        "ProcessorHerrmann",
+        "ProcessorHerrmannActivity",
+        "ProcessorCcOutput",
+        "ProcessorGoldsmith",
+        "ProcessorDarkSynth",
+        "ProcessorHerrmannArQuiet",
+        "ProcessorWilliamsMotifs",
+        "ProcessorStichModes",
+        "ProcessorDrums",
+        "ProcessorDrumGui",
+        "ProcessorCallout",
+        "ProcessorProductionStress"
+      ]
+    },
+    {
+      "label": "PROCESSOR_RELEASE",
+      "passed": 23,
+      "tests": [
+        "ProcessorOwnership",
+        "ProcessorChannels",
+        "ProcessorNativeRouting",
+        "ProcessorState",
+        "ProcessorProductionReadiness",
+        "Processor",
+        "ProcessorProfileSwitch",
+        "ProcessorStylesV4",
+        "ProcessorPedals",
+        "ProcessorMorricone",
+        "ProcessorCarpenter",
+        "ProcessorHerrmann",
+        "ProcessorHerrmannActivity",
+        "ProcessorCcOutput",
+        "ProcessorGoldsmith",
+        "ProcessorDarkSynth",
+        "ProcessorHerrmannArQuiet",
+        "ProcessorWilliamsMotifs",
+        "ProcessorStichModes",
+        "ProcessorDrums",
+        "ProcessorDrumGui",
+        "ProcessorCallout",
+        "ProcessorProductionStress"
+      ]
+    }
+  ]
+}
