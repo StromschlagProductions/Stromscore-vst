@@ -96,7 +96,16 @@ Neue gezielte Prüfungen:
 - `BassTransitions`: vollständige Zellen, Pausen, metrischer Eintritt, schnelle Richtungswechsel, wirkliche Harmonieverletzung mit sofortiger Freigabe, hörbarer Eintritt einer langen Figur, unveränderte Quellidentität, gültiges Pedal ohne Neuanschlag, zwölf Tonarten, manuell/Follow, Benutzerregister, Mute/Solo, Kanalwechsel, Swing, Seek/Loop, Stop und identische Automation bei unterschiedlichen Blockpartitionen. Allokationswächter um die Audiobearbeitung.
 - `ProcessorBassTransitions`: zwölf Fälle mit tatsächlichem APVTS-/Host-Fahrtpfad und tatsächlichem `renderMidiFile()`-Export, auf- und absteigende Intensität, drei Tonarten, gerader/geswingter Ausführung. Note-on/off-Bilanz und C-/C++-Heap-Wächter.
 
-Die vollständigen lokalen und CI-Prüfergebnisse sowie der Windows-Download werden nach Abschluss der laufenden Qualifikation hier ergänzt. Dieser Zwischenstand ist noch keine Freigabe eines Windows-Artefakts.
+Produktquellstand: `2492ea76ba405716977237b674b869636b31ec79`. Spätere Nachweis-/Dokumentationscommits ändern diesen Quellstand nicht.
+
+- Lokal: 25/25 Prüfungen (24 tatsächliche Prozessorfälle plus `BassTransitions`), gezielter ASan/UBSan-Lauf und Linux-VST3-Build bestanden.
+- Windows: [Lauf 46610994758](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46610994758), **77/77** Tests, **pluginval Strictness 8 SUCCESS**, Hersteller-/Versions- und Paketprüfung bestanden. Kein zusätzlicher Steinberg-Validator konfiguriert; dies wird nicht als dessen Prüfung ausgegeben.
+- Heruntergeladenes Windows-Artefakt: äußeres und inneres ZIP auf CRC geprüft, Installations-SHA-256 mit mitgelieferter Prüfsumme abgeglichen, PE-AMD64 und eingebettete Kennzeichnung `4.0 DEV` bestätigt. SHA-256 des inneren Installations-ZIP: `c91e76425c29c2855880ddb7d9a29bb770db58e908581c1b373ecb079f92811e`.
+- Linux-Prozessor Release: **24/24** bestanden. Abschließende Kern-/Prozessor-Sanitizer-Qualifikation läuft noch unter [46610999056](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46610999056); deren Ergebnis wird vor der endgültigen Übergabe ergänzt.
+
+Prüfnachweise: [QUALIFICATION.json](auftrag03/QUALIFICATION.json) und [validation](auftrag03/validation). Frühere absichtlich abgebrochene Läufe sind keine Qualifikation dieses Quellstands. Kein offizielles Release, kein Tag.
+
+[Windows-x64-VST3-Testbuild 4.0 DEV](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46610994758/artifacts/15469790071) · [A/B-MIDI-Paket](auftrag03/MIDI_AB.zip). GitHub-Artefakte erfordern gegebenenfalls Anmeldung und werden 30 Tage aufbewahrt. Im äußeren Download liegt `Stromscore-v4.0-Windows-VST3.zip`; daraus den vollständigen Ordner `Stromscore.vst3` nach `C:\Program Files\Common Files\VST3` kopieren. Studio One vorher schließen und anschließend neu scannen. Die Entwicklungsfassung ersetzt unter derselben Plugin-Identität den zuvor installierten Stand; keine parallele 3.0/4.0-Installation unter derselben Identität voraussetzen.
 
 ## Grenzen und Wiederverwendung
 

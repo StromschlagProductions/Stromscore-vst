@@ -1,0 +1,175 @@
+2026-12-01T08:52:54.2858828Z 2492ea76ba405716977237b674b869636b31ec79
+2026-12-01T08:52:54.8801614Z 2492ea76ba405716977237b674b869636b31ec79
+2026-12-01T08:54:47.7184964Z   Checking validated static harmony data
+2026-12-01T09:01:40.4014508Z Test project D:/a/Stromscore-vst/Stromscore-vst/build
+2026-12-01T09:01:40.4500863Z       Start  1: HarmonyColoration
+2026-12-01T09:01:59.3709289Z  1/77 Test  #1: HarmonyColoration ................   Passed   18.92 sec
+2026-12-01T09:01:59.3814950Z       Start  2: MusicalTime
+2026-12-01T09:01:59.3981868Z  2/77 Test  #2: MusicalTime ......................   Passed    0.02 sec
+2026-12-01T09:01:59.3985985Z       Start  3: MotifTime
+2026-12-01T09:01:59.4461285Z  3/77 Test  #3: MotifTime ........................   Passed    0.05 sec
+2026-12-01T09:01:59.4465425Z       Start  4: PlanningTime
+2026-12-01T09:01:59.5837465Z  4/77 Test  #4: PlanningTime .....................   Passed    0.14 sec
+2026-12-01T09:01:59.5842019Z       Start  5: MorriconeTransitions
+2026-12-01T09:02:00.2424849Z  5/77 Test  #5: MorriconeTransitions .............   Passed    0.66 sec
+2026-12-01T09:02:00.2432215Z       Start  6: Goldsmith
+2026-12-01T09:02:02.8239275Z  6/77 Test  #6: Goldsmith ........................   Passed    2.58 sec
+2026-12-01T09:02:02.8244339Z       Start  7: GoldsmithData
+2026-12-01T09:02:03.4412007Z  7/77 Test  #7: GoldsmithData ....................   Passed    0.62 sec
+2026-12-01T09:02:03.4416455Z       Start  8: DarkSynth
+2026-12-01T09:02:04.3341100Z  8/77 Test  #8: DarkSynth ........................   Passed    0.89 sec
+2026-12-01T09:02:04.3345749Z       Start  9: DarkSynthData
+2026-12-01T09:02:04.6555750Z  9/77 Test  #9: DarkSynthData ....................   Passed    0.32 sec
+2026-12-01T09:02:04.6560191Z       Start 10: RealtimeNeutrality
+2026-12-01T09:02:04.6918225Z 10/77 Test #10: RealtimeNeutrality ...............   Passed    0.04 sec
+2026-12-01T09:02:04.6922717Z       Start 11: Stich
+2026-12-01T09:02:06.7729812Z 11/77 Test #11: Stich ............................   Passed    2.08 sec
+2026-12-01T09:02:06.7734224Z       Start 12: Drums
+2026-12-01T09:02:06.8127338Z 12/77 Test #12: Drums ............................   Passed    0.04 sec
+2026-12-01T09:02:06.8131916Z       Start 13: IndependentSequences
+2026-12-01T09:02:07.4071970Z 13/77 Test #13: IndependentSequences .............   Passed    0.59 sec
+2026-12-01T09:02:07.4076847Z       Start 14: BassTransitions
+2026-12-01T09:02:09.1500951Z 14/77 Test #14: BassTransitions ..................   Passed    1.74 sec
+2026-12-01T09:02:09.1505874Z       Start 15: HarmonicLayers
+2026-12-01T09:02:18.7655540Z 15/77 Test #15: HarmonicLayers ...................   Passed    9.61 sec
+2026-12-01T09:02:18.7660835Z       Start 16: HerrmannData
+2026-12-01T09:02:19.0331138Z 16/77 Test #16: HerrmannData .....................   Passed    0.27 sec
+2026-12-01T09:02:19.0336246Z       Start 17: IndependentPedals
+2026-12-01T09:02:19.8315608Z 17/77 Test #17: IndependentPedals ................   Passed    0.80 sec
+2026-12-01T09:02:19.8320497Z       Start 18: Execution
+2026-12-01T09:02:22.5456373Z 18/77 Test #18: Execution ........................   Passed    2.71 sec
+2026-12-01T09:02:22.5461401Z       Start 19: ScoreRealization
+2026-12-01T09:02:22.5555127Z 19/77 Test #19: ScoreRealization .................   Passed    0.01 sec
+2026-12-01T09:02:22.5558565Z       Start 20: MotifConsistency
+2026-12-01T09:02:22.5638041Z 20/77 Test #20: MotifConsistency .................   Passed    0.01 sec
+2026-12-01T09:02:22.5641447Z       Start 21: Octatonic
+2026-12-01T09:02:23.2879511Z 21/77 Test #21: Octatonic ........................   Passed    0.72 sec
+2026-12-01T09:02:23.2884406Z       Start 22: WilliamsMotifs
+2026-12-01T09:02:24.6619857Z 22/77 Test #22: WilliamsMotifs ...................   Passed    1.37 sec
+2026-12-01T09:02:24.6622905Z       Start 23: WilliamsMotifData
+2026-12-01T09:02:25.6418090Z 23/77 Test #23: WilliamsMotifData ................   Passed    0.98 sec
+2026-12-01T09:02:25.6423268Z       Start 24: Williams
+2026-12-01T09:02:35.2270712Z 24/77 Test #24: Williams .........................   Passed    9.58 sec
+2026-12-01T09:02:35.2275502Z       Start 25: MotifReprise
+2026-12-01T09:02:35.2449512Z 25/77 Test #25: MotifReprise .....................   Passed    0.02 sec
+2026-12-01T09:02:35.2453635Z       Start 26: PopRoles
+2026-12-01T09:02:38.3495389Z 26/77 Test #26: PopRoles .........................   Passed    3.10 sec
+2026-12-01T09:02:38.3502142Z       Start 27: RoleCoordination
+2026-12-01T09:02:45.7881486Z 27/77 Test #27: RoleCoordination .................   Passed    7.44 sec
+2026-12-01T09:02:45.7886688Z       Start 28: RoleRegressionValidation
+2026-12-01T09:02:45.9519097Z 28/77 Test #28: RoleRegressionValidation .........   Passed    0.16 sec
+2026-12-01T09:02:45.9523636Z       Start 29: ChordDefinitions
+2026-12-01T09:02:45.9946035Z 29/77 Test #29: ChordDefinitions .................   Passed    0.04 sec
+2026-12-01T09:02:45.9951949Z       Start 30: HarmonyImport
+2026-12-01T09:02:46.1384676Z 30/77 Test #30: HarmonyImport ....................   Passed    0.14 sec
+2026-12-01T09:02:46.1389628Z       Start 31: HarmonyCatalog
+2026-12-01T09:02:46.1480051Z 31/77 Test #31: HarmonyCatalog ...................   Passed    0.01 sec
+2026-12-01T09:02:46.1483542Z       Start 32: HarmonyDataValidation
+2026-12-01T09:02:58.9432543Z 32/77 Test #32: HarmonyDataValidation ............   Passed   12.79 sec
+2026-12-01T09:02:58.9438062Z       Start 33: ChordDisposition
+2026-12-01T09:02:59.1381276Z 33/77 Test #33: ChordDisposition .................   Passed    0.19 sec
+2026-12-01T09:02:59.1386116Z       Start 34: RhythmPlan
+2026-12-01T09:02:59.1479495Z 34/77 Test #34: RhythmPlan .......................   Passed    0.01 sec
+2026-12-01T09:02:59.1482974Z       Start 35: BassPhrases
+2026-12-01T09:02:59.1663030Z 35/77 Test #35: BassPhrases ......................   Passed    0.02 sec
+2026-12-01T09:02:59.1666849Z       Start 36: ModalPassing
+2026-12-01T09:02:59.1875678Z 36/77 Test #36: ModalPassing .....................   Passed    0.02 sec
+2026-12-01T09:02:59.1879540Z       Start 37: HookDevelopment
+2026-12-01T09:02:59.2118302Z 37/77 Test #37: HookDevelopment ..................   Passed    0.02 sec
+2026-12-01T09:02:59.2122729Z       Start 38: PopMemory
+2026-12-01T09:03:00.4449367Z 38/77 Test #38: PopMemory ........................   Passed    1.23 sec
+2026-12-01T09:03:00.4453870Z       Start 39: CompositionCore
+2026-12-01T09:03:00.4792990Z 39/77 Test #39: CompositionCore ..................   Passed    0.03 sec
+2026-12-01T09:03:00.4797553Z       Start 40: Barry
+2026-12-01T09:03:02.6781075Z 40/77 Test #40: Barry ............................   Passed    2.20 sec
+2026-12-01T09:03:02.6786012Z       Start 41: BarryAccompaniment
+2026-12-01T09:03:02.9228679Z 41/77 Test #41: BarryAccompaniment ...............   Passed    0.24 sec
+2026-12-01T09:03:02.9233822Z       Start 42: ProfileSwitch
+2026-12-01T09:03:23.4518760Z 42/77 Test #42: ProfileSwitch ....................   Passed   20.53 sec
+2026-12-01T09:03:23.4524586Z       Start 43: BarryVocabulary
+2026-12-01T09:03:28.7986219Z 43/77 Test #43: BarryVocabulary ..................   Passed    5.35 sec
+2026-12-01T09:03:28.7991021Z       Start 44: BarryVocabularyData
+2026-12-01T09:03:28.8439423Z 44/77 Test #44: BarryVocabularyData ..............   Passed    0.04 sec
+2026-12-01T09:03:28.8443550Z       Start 45: HarmonicProfiles
+2026-12-01T09:03:28.9226080Z 45/77 Test #45: HarmonicProfiles .................   Passed    0.08 sec
+2026-12-01T09:03:28.9230042Z       Start 46: WendungIds
+2026-12-01T09:03:28.9307962Z 46/77 Test #46: WendungIds .......................   Passed    0.01 sec
+2026-12-01T09:03:28.9312432Z       Start 47: WendungInventory
+2026-12-01T09:03:28.9934162Z 47/77 Test #47: WendungInventory .................   Passed    0.06 sec
+2026-12-01T09:03:28.9937575Z       Start 48: Policy
+2026-12-01T09:03:29.0199459Z 48/77 Test #48: Policy ...........................   Passed    0.03 sec
+2026-12-01T09:03:29.0203397Z       Start 49: Engine
+2026-12-01T09:03:32.2097175Z 49/77 Test #49: Engine ...........................   Passed    3.19 sec
+2026-12-01T09:03:32.2101220Z       Start 50: VoiceLeading
+2026-12-01T09:03:34.1577904Z 50/77 Test #50: VoiceLeading .....................   Passed    1.95 sec
+2026-12-01T09:03:34.1582031Z       Start 51: WendungTransitions
+2026-12-01T09:03:34.2248649Z 51/77 Test #51: WendungTransitions ...............   Passed    0.07 sec
+2026-12-01T09:03:34.2253007Z       Start 52: MotifDevelopment
+2026-12-01T09:03:34.2390254Z 52/77 Test #52: MotifDevelopment .................   Passed    0.01 sec
+2026-12-01T09:03:34.2394064Z       Start 53: MotifDevelopmentComparison
+2026-12-01T09:03:44.8990994Z 53/77 Test #53: MotifDevelopmentComparison .......   Passed   10.66 sec
+2026-12-01T09:03:44.8995597Z       Start 54: ProcessorOwnership
+2026-12-01T09:03:44.9829177Z 54/77 Test #54: ProcessorOwnership ...............   Passed    0.08 sec
+2026-12-01T09:03:44.9833985Z       Start 55: ProcessorChannels
+2026-12-01T09:03:45.8329717Z 55/77 Test #55: ProcessorChannels ................   Passed    0.85 sec
+2026-12-01T09:03:45.8334480Z       Start 56: ProcessorNativeRouting
+2026-12-01T09:03:48.5795325Z 56/77 Test #56: ProcessorNativeRouting ...........   Passed    2.75 sec
+2026-12-01T09:03:48.5802813Z       Start 57: ProcessorState
+2026-12-01T09:03:50.2427738Z 57/77 Test #57: ProcessorState ...................   Passed    1.66 sec
+2026-12-01T09:03:50.2433061Z       Start 58: ProcessorProductionReadiness
+2026-12-01T09:03:53.2394890Z 58/77 Test #58: ProcessorProductionReadiness .....   Passed    3.00 sec
+2026-12-01T09:03:53.2400006Z       Start 59: Processor
+2026-12-01T09:04:01.0438325Z 59/77 Test #59: Processor ........................   Passed    7.80 sec
+2026-12-01T09:04:01.0443463Z       Start 60: ProcessorProfileSwitch
+2026-12-01T09:04:06.9162085Z 60/77 Test #60: ProcessorProfileSwitch ...........   Passed    5.87 sec
+2026-12-01T09:04:06.9167299Z       Start 61: ProcessorStylesV4
+2026-12-01T09:04:07.0379435Z 61/77 Test #61: ProcessorStylesV4 ................   Passed    0.12 sec
+2026-12-01T09:04:07.0384224Z       Start 62: ProcessorPedals
+2026-12-01T09:04:10.5460122Z 62/77 Test #62: ProcessorPedals ..................   Passed    3.51 sec
+2026-12-01T09:04:10.5466287Z       Start 63: ProcessorMorricone
+2026-12-01T09:04:12.2638494Z 63/77 Test #63: ProcessorMorricone ...............   Passed    1.72 sec
+2026-12-01T09:04:12.2643931Z       Start 64: ProcessorCarpenter
+2026-12-01T09:04:14.8406753Z 64/77 Test #64: ProcessorCarpenter ...............   Passed    2.58 sec
+2026-12-01T09:04:14.8410995Z       Start 65: ProcessorBassTransitions
+2026-12-01T09:04:15.3806148Z 65/77 Test #65: ProcessorBassTransitions .........   Passed    0.54 sec
+2026-12-01T09:04:15.3810401Z       Start 66: ProcessorHerrmann
+2026-12-01T09:04:22.9526702Z 66/77 Test #66: ProcessorHerrmann ................   Passed    7.57 sec
+2026-12-01T09:04:22.9531296Z       Start 67: ProcessorHerrmannActivity
+2026-12-01T09:04:42.0277883Z 67/77 Test #67: ProcessorHerrmannActivity ........   Passed   19.07 sec
+2026-12-01T09:04:42.0282450Z       Start 68: ProcessorCcOutput
+2026-12-01T09:04:42.7035800Z 68/77 Test #68: ProcessorCcOutput ................   Passed    0.67 sec
+2026-12-01T09:04:42.7040848Z       Start 69: ProcessorGoldsmith
+2026-12-01T09:04:55.4002804Z 69/77 Test #69: ProcessorGoldsmith ...............   Passed   12.70 sec
+2026-12-01T09:04:55.4006973Z       Start 70: ProcessorDarkSynth
+2026-12-01T09:04:58.5678988Z 70/77 Test #70: ProcessorDarkSynth ...............   Passed    3.17 sec
+2026-12-01T09:04:58.5683693Z       Start 71: ProcessorHerrmannArQuiet
+2026-12-01T09:05:10.0637634Z 71/77 Test #71: ProcessorHerrmannArQuiet .........   Passed   11.49 sec
+2026-12-01T09:05:10.0643052Z       Start 72: ProcessorWilliamsMotifs
+2026-12-01T09:05:12.4663472Z 72/77 Test #72: ProcessorWilliamsMotifs ..........   Passed    2.40 sec
+2026-12-01T09:05:12.4668070Z       Start 73: ProcessorStichModes
+2026-12-01T09:05:22.0404318Z 73/77 Test #73: ProcessorStichModes ..............   Passed    9.57 sec
+2026-12-01T09:05:22.0408450Z       Start 74: ProcessorDrums
+2026-12-01T09:05:26.2712617Z 74/77 Test #74: ProcessorDrums ...................   Passed    4.23 sec
+2026-12-01T09:05:26.2717107Z       Start 75: ProcessorDrumGui
+2026-12-01T09:05:34.4331117Z 75/77 Test #75: ProcessorDrumGui .................   Passed    8.16 sec
+2026-12-01T09:05:34.4339438Z       Start 76: ProcessorCallout
+2026-12-01T09:05:34.9865443Z 76/77 Test #76: ProcessorCallout .................   Passed    0.55 sec
+2026-12-01T09:05:34.9870276Z       Start 77: ProcessorProductionStress
+2026-12-01T09:06:01.3822699Z 77/77 Test #77: ProcessorProductionStress ........   Passed   26.39 sec
+2026-12-01T09:06:01.3834317Z 100% tests passed out of 77
+2026-12-01T09:06:01.3834660Z Total Test time (real) = 260.97 sec
+2026-12-01T09:06:02.1500440Z SHA256 digest of uploaded artifact zip is 80dbb76e7f42f0c3cdb6aa8402e4dcbd1f28ee841005f0bf43abba913e6ce1fd
+2026-12-01T09:06:03.7649781Z SHA256 digest of uploaded artifact zip is c16abaca4f9adc10d6dee4f3374dbf644281d91d9e204fa73e03c99e53fb41d9
+2026-12-01T09:06:04.1796067Z [36;1m$arguments = @("--strictness-level", "8", "--output-dir", ('"' + $logDir + '"'), "--validate", ('"' + $bundle + '"'))[0m
+2026-12-01T09:06:04.1800174Z [36;1mif ($combined -notmatch '(?m)^SUCCESS\s*$') { throw "pluginval hat keinen vollstaendigen Erfolg gemeldet" }[0m
+2026-12-01T09:06:21.6803856Z Started validating: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3
+2026-12-01T09:06:21.6804732Z Validation started
+2026-12-01T09:06:21.6804915Z Strictness level: 8
+2026-12-01T09:06:21.6852286Z Starting tests in: pluginval / vst3 validator...
+2026-12-01T09:06:21.6852504Z INFO: Skipping vst3 validator as validator path hasn't been set
+2026-12-01T09:06:21.6852716Z Completed tests in pluginval / vst3 validator
+2026-12-01T09:06:21.6857902Z SUCCESS
+2026-12-01T09:06:22.3461307Z SHA256 digest of uploaded artifact zip is cfb7033cde27e13d34d5948a5e1a64e37d44c2a17341d4968242e2e8945b20f3
+2026-12-01T09:06:25.2597820Z ##[group]Run python scripts/validate_release.py "Stromscore-v4.0-Windows-VST3.zip" "4.0"
+2026-12-01T09:06:25.2598236Z [36;1mpython scripts/validate_release.py "Stromscore-v4.0-Windows-VST3.zip" "4.0"[0m
+2026-12-01T09:06:26.6104367Z SHA256 digest of uploaded artifact zip is bb32f1a5fc02d5abc4930a721f9b1abe706b20625c6250a6e100bbcd851cd812

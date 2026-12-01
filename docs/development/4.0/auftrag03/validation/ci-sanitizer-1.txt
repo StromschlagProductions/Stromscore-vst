@@ -1,0 +1,51 @@
+2026-12-01T08:59:46.7295366Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules origin +2492ea76ba405716977237b674b869636b31ec79:refs/remotes/origin/develop/stromscore-4.0
+2026-12-01T08:59:46.7356447Z  + 7d8fccf...2492ea7 2492ea76ba405716977237b674b869636b31ec79 -> origin/develop/stromscore-4.0  (forced update)
+2026-12-01T08:59:46.9523863Z 2492ea76ba405716977237b674b869636b31ec79
+2026-12-01T08:59:46.9718946Z   name: Sanitizer-runtime-2492ea76ba405716977237b674b869636b31ec79
+2026-12-01T08:59:47.2561755Z - Sanitizer-runtime-2492ea76ba405716977237b674b869636b31ec79 (ID: 15469356027, Size: 82151372, Expected Digest: sha256:0a5302643b299c2f5e6d6e1bbb6bdb4df442f72b471331b06aff9698fc1615f2)
+2026-12-01T08:59:49.5404285Z [36;1mprint('Exact disjoint test shard:',expected)[0m
+2026-12-01T08:59:51.0193611Z Exact disjoint test shard: ['HarmonyColoration', 'PlanningTime', 'DarkSynth', 'Drums', 'HerrmannData', 'MotifConsistency', 'Williams', 'ScoreRealizationRegression', 'RoleCoordination', 'HarmonyImport', 'RhythmPlan', 'PopMemory', 'ProfileSwitch', 'WendungIds', 'VoiceLeading', 'BassPhraseComparison', 'WendungTransitions', 'RecurrenceComparison', 'HarmonyImportAnalysis']
+2026-12-01T08:59:51.0463135Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+2026-12-01T08:59:51.0555994Z       Start  1: HarmonyColoration
+2026-12-01T08:59:51.0574375Z       Start  5: PlanningTime
+2026-12-01T08:59:52.1089905Z  1/19 Test  #5: PlanningTime .....................   Passed    1.05 sec
+2026-12-01T08:59:52.1096418Z       Start  9: DarkSynth
+2026-12-01T08:59:58.1786438Z  2/19 Test  #9: DarkSynth ........................   Passed    6.07 sec
+2026-12-01T08:59:58.1787315Z       Start 13: Drums
+2026-12-01T08:59:58.3914890Z  3/19 Test #13: Drums ............................   Passed    0.21 sec
+2026-12-01T08:59:58.3919924Z       Start 17: HerrmannData
+2026-12-01T08:59:58.5441966Z  4/19 Test #17: HerrmannData .....................   Passed    0.15 sec
+2026-12-01T08:59:58.5442659Z       Start 21: MotifConsistency
+2026-12-01T08:59:58.5725177Z  5/19 Test #21: MotifConsistency .................   Passed    0.03 sec
+2026-12-01T08:59:58.5726085Z       Start 25: Williams
+2026-12-01T09:00:39.5615734Z  6/19 Test #25: Williams .........................   Passed   40.99 sec
+2026-12-01T09:00:39.5619820Z       Start 29: ScoreRealizationRegression
+2026-12-01T09:01:21.1191544Z  7/19 Test  #1: HarmonyColoration ................   Passed   90.06 sec
+2026-12-01T09:01:21.1195973Z       Start 33: RoleCoordination
+2026-12-01T09:01:25.0194462Z  8/19 Test #29: ScoreRealizationRegression .......   Passed   45.46 sec
+2026-12-01T09:01:25.0195629Z       Start 37: HarmonyImport
+2026-12-01T09:01:25.8728085Z  9/19 Test #37: HarmonyImport ....................   Passed    0.85 sec
+2026-12-01T09:01:25.8729244Z       Start 41: RhythmPlan
+2026-12-01T09:01:25.9094714Z 10/19 Test #41: RhythmPlan .......................   Passed    0.04 sec
+2026-12-01T09:01:25.9114604Z       Start 45: PopMemory
+2026-12-01T09:01:33.3653617Z 11/19 Test #45: PopMemory ........................   Passed    7.45 sec
+2026-12-01T09:01:33.3654643Z       Start 49: ProfileSwitch
+2026-12-01T09:02:07.5666017Z 12/19 Test #33: RoleCoordination .................   Passed   46.45 sec
+2026-12-01T09:02:07.5667052Z       Start 53: WendungIds
+2026-12-01T09:02:07.5840621Z 13/19 Test #53: WendungIds .......................   Passed    0.02 sec
+2026-12-01T09:02:07.5844153Z       Start 57: VoiceLeading
+2026-12-01T09:02:22.2456342Z 14/19 Test #57: VoiceLeading .....................   Passed   14.66 sec
+2026-12-01T09:02:22.2457316Z       Start 61: BassPhraseComparison
+2026-12-01T09:03:35.6265622Z 15/19 Test #49: ProfileSwitch ....................   Passed  122.26 sec
+2026-12-01T09:03:35.6266328Z       Start 65: WendungTransitions
+2026-12-01T09:03:36.1029110Z 16/19 Test #65: WendungTransitions ...............   Passed    0.48 sec
+2026-12-01T09:03:36.1029786Z       Start 69: RecurrenceComparison
+2026-12-01T09:04:02.5672003Z 17/19 Test #61: BassPhraseComparison .............   Passed  100.32 sec
+2026-12-01T09:04:02.5673094Z       Start 73: HarmonyImportAnalysis
+2026-12-01T09:05:32.3427226Z 18/19 Test #69: RecurrenceComparison .............   Passed  116.24 sec
+2026-12-01T09:07:04.4309212Z 19/19 Test #73: HarmonyImportAnalysis ............   Passed  181.86 sec
+2026-12-01T09:07:04.4314839Z 100% tests passed out of 19
+2026-12-01T09:07:04.4315173Z Total Test time (real) = 433.39 sec
+2026-12-01T09:07:04.4379980Z   name: Sanitizer-results-1-2492ea76ba405716977237b674b869636b31ec79
+2026-12-01T09:07:05.4144297Z Artifact Sanitizer-results-1-2492ea76ba405716977237b674b869636b31ec79.zip successfully finalized. Artifact ID 15468782576
+2026-12-01T09:07:05.4145349Z Artifact Sanitizer-results-1-2492ea76ba405716977237b674b869636b31ec79 has been successfully uploaded! Final size is 7831 bytes. Artifact ID is 15468782576

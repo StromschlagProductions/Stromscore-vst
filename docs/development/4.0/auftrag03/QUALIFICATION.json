@@ -1,7 +1,7 @@
 {
   "product_commit": "2492ea76ba405716977237b674b869636b31ec79",
   "source_tree": "753b072de645aa9333beae0f11e803f4f6fcbbbb",
-  "status": "Final frozen runtime; full CI in progress; no qualified artifact yet",
+  "status": "Windows 77/77, pluginval 8 and package passed; final Linux sanitizer qualification pending",
   "local_target_tests": "2/2 passed",
   "local_target_asan_ubsan": "passed",
   "unchanged_midi_comparisons": 135,
@@ -19,5 +19,20 @@
     46609719557
   ],
   "release": false,
-  "local_processor_regression_previous_runtime": "24/24 passed on 3b0a793; final 72d8b2d CI pending"
+  "local_tests": "25/25 (24 processor cases plus BassTransitions)",
+  "linux_processor_release": {
+    "job": 142516019863,
+    "passed": 24,
+    "evidence": "validation/processor-release.xml"
+  },
+  "windows": {
+    "run": 46610994758,
+    "job": 142515911577,
+    "passed": 77,
+    "pluginval_strictness": 8,
+    "pluginval": "SUCCESS",
+    "package": "validation/windows-package.json",
+    "artifact": 15469790071,
+    "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46610994758/artifacts/15469790071"
+  }
 }
