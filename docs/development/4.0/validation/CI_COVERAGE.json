@@ -1,9 +1,7 @@
 {
   "run": 46584630864,
   "source_commit": "94acaaa8f4bd985e2fbae318875e62fa58a0d8f0",
-  "pending_core_shards": [
-    2
-  ],
+  "pending_core_shards": [],
   "groups": [
     {
       "label": "CORE_4",
@@ -135,6 +133,32 @@
         "ProcessorCallout",
         "ProcessorProductionStress"
       ]
+    },
+    {
+      "label": "CORE_2",
+      "passed": 18,
+      "tests": [
+        "ChordDefinitionRegression",
+        "MorriconeTransitions",
+        "DarkSynthData",
+        "IndependentSequences",
+        "Execution",
+        "WilliamsMotifs",
+        "MotifWindowRegression",
+        "PopRoleCatalog",
+        "MusicalExecutionRegression",
+        "HarmonyDataValidation",
+        "ModalPassing",
+        "Barry",
+        "BarryVocabularyData",
+        "Policy",
+        "HookDevelopmentComparison",
+        "ChordDispositionComparison",
+        "MotifDevelopment",
+        "DensityComparison"
+      ]
     }
-  ]
+  ],
+  "core_total_passed": 73,
+  "all_tests_passed": true
 }
