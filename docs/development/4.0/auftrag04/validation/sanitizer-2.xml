@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="19"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="runnervm3lb7s"
+	time="427"
+	timestamp="2026-12-01T10:47:43"
+	>
+	<testcase name="ChordDefinitionRegression" classname="ChordDefinitionRegression" time="122.154" status="run">
+		<properties/>
+		<system-out>522 existing-template comparisons; linear renders byte-exact, explicit chase claims validated
+</system-out>
+	</testcase>
+	<testcase name="MorriconeTransitions" classname="MorriconeTransitions" time="6.15485" status="run">
+		<properties/>
+		<system-out>Morricone: 14 sources x 12 keys, physical holds, colour, claims, transport, manual/capability fallbacks passed
+</system-out>
+	</testcase>
+	<testcase name="DarkSynthData" classname="DarkSynthData" time="0.347631" status="run">
+		<properties/>
+		<system-out>DS registered 236 harmony 64 sequences 43 TU 29
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.248s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="IndependentSequences" classname="IndependentSequences" time="5.42507" status="run">
+		<properties/>
+		<system-out>Production LB/KB/AR/GS 1/87/36/36
+Shared independent figures: full cycles, 12 keys, transport, ownership, manual/Follow, meters and block sizes passed
+</system-out>
+	</testcase>
+	<testcase name="HerrmannData" classname="HerrmannData" time="0.150696" status="run">
+		<properties/>
+		<system-out>.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.075s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="MotifConsistency" classname="MotifConsistency" time="0.0353914" status="run">
+		<properties/>
+		<system-out>Motif harmony matches actual timeline; revised/failing/started caches and read-only preflight passed
+</system-out>
+	</testcase>
+	<testcase name="Williams" classname="Williams" time="45.5913" status="run">
+		<properties/>
+		<system-out>49 protected harmonies reachable; typed roles, durations, manual/meter/profile fallback and allocation guard passed
+</system-out>
+	</testcase>
+	<testcase name="ScoreRealizationRegression" classname="ScoreRealizationRegression" time="46.6521" status="run">
+		<properties/>
+		<system-out>1001 0 0 20 20
+1001 0 1 25 25
+1001 1 0 20 20
+1001 1 1 25 25
+1001 2 0 20 20
+1001 2 1 25 25
+1002 0 0 23 23
+1002 0 1 24 24
+1002 1 0 23 23
+1002 1 1 24 24
+1002 2 0 23 23
+1002 2 1 24 24
+1003 0 0 0 0
+1003 0 1 0 0
+1003 1 0 0 0
+1003 1 1 0 0
+1003 2 0 0 0
+1003 2 1 0 0
+1004 0 0 13 13
+1004 0 1 17 17
+1004 1 0 13 13
+1004 1 1 17 17
+1004 2 0 13 13
+1004 2 1 17 17
+1005 0 0 19 19
+1005 0 1 21 21
+1005 1 0 19 19
+1005 1 1 21 21
+1005 2 0 19 19
+1005 2 1 21 21
+1006 0 0 24 24
+1006 0 1 29 29
+1006 1 0 24 24
+1006 1 1 29 29
+1006 2 0 24 24
+1006 2 1 29 29
+1007 0 0 22 22
+1007 0 1 25 25
+1007 1 0 22 22
+1007 1 1 25 25
+1007 2 0 22 22
+1007 2 1 25 25
+1008 0 0 16 19
+1008 0 1 32 32
+1008 1 0 16 19
+1008 1 1 32 32
+1008 2 0 16 19
+1008 2 1 32 32
+1009 0 0 18 18
+1009 0 1 21 21
+1009 1 0 18 18
+1009 1 1 21 21
+1009 2 0 18 18
+1009 2 1 21 21
+1010 0 0 20 20
+1010 0 1 25 25
+1010 1 0 20 20
+1010 1 1 25 25
+1010 2 0 20 20
+1010 2 1 25 25
+1011 0 0 24 24
+1011 0 1 29 29
+1011 1 0 24 24
+1011 1 1 29 29
+1011 2 0 24 24
+1011 2 1 29 29
+1012 0 0 44 44
+1012 0 1 69 69
+1012 1 0 44 44
+1...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="RoleCoordination" classname="RoleCoordination" time="47.2017" status="run">
+		<properties/>
+		<system-out>Playable Score foreground windows, independent dialogue, Mute/Solo/thresholds, no overlap and block determinism passed
+</system-out>
+	</testcase>
+	<testcase name="HarmonyImport" classname="HarmonyImport" time="0.843936" status="run">
+		<properties/>
+		<system-out>Import definitions, 12-key modal facts, real automatic selection and no-allocation transport passed
+</system-out>
+	</testcase>
+	<testcase name="RhythmPlan" classname="RhythmPlan" time="0.030682" status="run">
+		<properties/>
+		<system-out>Rhythmic interlock tests passed
+</system-out>
+	</testcase>
+	<testcase name="PopMemory" classname="PopMemory" time="6.99305" status="run">
+		<properties/>
+		<system-out>Pop shared memory tests passed
+</system-out>
+	</testcase>
+	<testcase name="ProfileSwitch" classname="ProfileSwitch" time="117.949" status="run">
+		<properties/>
+		<system-out>Profile switches: 64 long renders with valid selection, harmonic development, transport, swing and exact block equality passed
+</system-out>
+	</testcase>
+	<testcase name="WendungIds" classname="WendungIds" time="0.0128338" status="run">
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="VoiceLeading" classname="VoiceLeading" time="13.7206" status="run">
+		<properties/>
+		<system-out>Common-note reattacks: 14 -&gt; 0; bidirectional displacement: 321 -&gt; 84 semitones
+Cold worst-case plan (16 slots, 64-sample block): p95=1022.8 us; max=1109.49 us
+Voice-leading tests passed
+</system-out>
+	</testcase>
+	<testcase name="BassPhraseComparison" classname="BassPhraseComparison" time="94.8347" status="run">
+		<properties/>
+		<system-out>90 128-bar A/B cases; 180 block comparisons; 24 transposed adapter renders; 87 phrases; 87 resolved passing tones
+</system-out>
+	</testcase>
+	<testcase name="WendungTransitions" classname="WendungTransitions" time="0.47465" status="run">
+		<properties/>
+		<system-out>Wendung entry tests passed
+</system-out>
+	</testcase>
+	<testcase name="RecurrenceComparison" classname="RecurrenceComparison" time="102.751" status="run">
+		<properties/>
+		<system-out>78 128-bar A/B comparisons, 156 alternate-block comparisons passed; intervals [8.0, 11.0, 12.0, 13.0, 16.0]
+quiet [0.0, 16.0, 32.0, 48.0, 64.0, 80.0, 96.0, 112.0] 16 7
+active [0.0, 8.0, 24.0, 32.0, 43.0, 56.0, 64.0, 72.0, 88.0, 96.0, 107.0, 120.0] 24 11
+bright [0.0, 8.0, 24.0, 32.0, 43.0, 56.0, 64.0, 72.0, 88.0, 96.0, 107.0, 120.0] 24 11
+dark-unrest [0.0, 8.0, 24.0, 32.0, 43.0, 56.0, 64.0, 72.0, 88.0, 96.0, 107.0, 120.0] 24 11
+changes [0.0, 8.0, 24.0, 32.0, 44.0, 56.0, 64.0, 72.0, 88.0, 96.0, 108.0, 120.0] 24 11
+changes-quiet [0.0, 16.0, 32.0, 48.0, 64.0, 80.0, 96.0, 112.0] 16 7
+catalog [0.0, 8.0, 24.0, 32.0, 44.0, 56.0, 64.0, 72.0, 88.0, 96.0, 106.0, 120.0] 24 11
+one-bar-cycle [0.0, 8.0, 24.0, 32.0, 45.0, 56.0, 64.0, 72.0, 88.0, 96.0, 109.0, 120.0] 12 11
+four-bar-cycle [0.0, 8.0, 24.0, 32.0, 44.0, 56.0, 64.0, 72.0, 88.0, 96.0, 108.0, 120.0] 24 11
+melody-handoff [0.0, 8.0, 24.0, 32.0, 43.0, 56.0, 64.0, 72.0, 88.0, 96.0, 107.0, 120.0] 24 11
+melody-manual-arp [0.0, 8.0, 24.0, 32.0, 43.0, 56.0, 64.0, 72.0, 88.0,...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="HarmonyImportAnalysis" classname="HarmonyImportAnalysis" time="167.708" status="run">
+		<properties/>
+		<system-out>504 byte-exact explicit regressions; 1296 8-bar new-template renders; 8/32/128-bar voices and transport tests passed
+</system-out>
+	</testcase>
+</testsuite>

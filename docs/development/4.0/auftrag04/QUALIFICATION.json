@@ -1,5 +1,5 @@
 {
-  "status": "Local checks passed; complete CI qualification in progress",
+  "status": "Local qualification passed; CI processors24/24 Release and24/24 ASan passed; core shards2/3 passed,1/4 still pending",
   "reference": "4c63314",
   "product_commit": "3c93d0a9c2d8543b27e9cb7ad989a3c81bf7e955",
   "source_tree": "6b3e57d11e61db65ece2d31e1d4f9e6cbc5325dd",
@@ -14,5 +14,15 @@
   "snapshot_bytes_linux": 22184,
   "windows_user_build_requested": false,
   "release": false,
-  "tag": false
+  "tag": false,
+  "processor_release": {
+    "job": 142576954395,
+    "passed": 24,
+    "artifact": 15479056398
+  },
+  "processor_asan_ubsan": {
+    "job": 142576954271,
+    "passed": 24,
+    "artifact": 15480495445
+  }
 }
