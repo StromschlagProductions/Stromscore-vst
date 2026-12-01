@@ -57,6 +57,13 @@ static int testAlternativeGui(const char* directory){
   auto* a=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative"));auto* b=dynamic_cast<juce::TextButton*>(drumFind(*editor,"alternative-back"));auto* expert=drumFind(*editor,"expert-variation");CHECK(a&&b&&!expert);
   for(const char* removed:{"variation","abwechslung","durchgaenge"})CHECK(!p->apvts.getParameter(removed));
   CHECK(p->apvts.getParameter("harmonyLock"));
+  auto* density=dynamic_cast<juce::Slider*>(drumFind(*editor,"density"));auto* densityLabel=dynamic_cast<juce::Label*>(drumFind(*editor,"density-label"));
+  CHECK(density&&densityLabel&&densityLabel->getText()=="DICHTE");
+  CHECK(density->getBounds()==juce::Rectangle<int>(418,240,160,24));CHECK(std::abs(density->getValue()-1.)<1.e-6);
+  density->setValue(.27,juce::sendNotificationSync);CHECK(std::abs(p->currentSettings().density-.27f)<1.e-6f);
+  setParam(*p,"dichte",.63f);
+  sequence.steps.push_back([density]{CHECK(std::abs(density->getValue()-.63)<1.e-6);});
+
   auto* hold=dynamic_cast<juce::TextButton*>(drumFind(*editor,"harmony-lock"));CHECK(hold&&hold->getBounds()==juce::Rectangle<int>(422,188,152,26));
   hold->setToggleState(true,juce::sendNotificationSync);CHECK(p->currentSettings().harmonyLock);
   hold->setToggleState(false,juce::sendNotificationSync);CHECK(!p->currentSettings().harmonyLock);

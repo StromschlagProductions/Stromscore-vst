@@ -207,6 +207,7 @@ private:
     std::atomic<float> pendingMidiAxis[3] { { -1.0f }, { -1.0f }, { -1.0f } };
     std::atomic<float>* pProfile = nullptr;
     std::atomic<float>* pKey = nullptr; std::atomic<float>* pAxis[3] {}; std::atomic<float>* pMeter = nullptr;
+    std::atomic<float>* pDensity=nullptr;
     std::atomic<float>* pSwing = nullptr; std::atomic<float>* pPreview = nullptr;
     std::atomic<float>* pMute[stromscore::kNumLayers] {}; std::atomic<float>* pSolo[stromscore::kNumLayers] {};
     std::atomic<float>* pLayerIntensity[stromscore::kNumLayers] {}; std::atomic<float>* pHarmonyLock = nullptr; std::atomic<float>* pDynamics = nullptr; std::atomic<float>* pFollow[3] {};

@@ -1,8 +1,8 @@
-static int testHarmonyLockProcessor(){
+static int testHarmonyLockProcessor(float density=1.f){
  using namespace stromscore;using Row=std::tuple<long long,int,int,int,int>;int acceptedAlternatives=0;
  for(int style=0;style<8;++style){
   auto p=std::make_unique<StromscoreProcessor>();FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;
-  p->setPlayHead(&host);p->prepareToPlay(48000,512);setParam(*p,"komponist",style);setParam(*p,"aufbau",0);setParam(*p,"szenenLaenge",0);
+  p->setPlayHead(&host);p->prepareToPlay(48000,512);setParam(*p,"dichte",density);setParam(*p,"komponist",style);setParam(*p,"aufbau",0);setParam(*p,"szenenLaenge",0);
   setParam(*p,"faerbung",.45f);setParam(*p,"intensitaet",.75f);setParam(*p,"unruhe",.65f);
   juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(131072);Counts ledger;LockedHarmony saved;
   for(int at=0;at<16*115200;at+=512){host.ppq=at/28800.;if(at==4*115200)setParam(*p,"harmonyLock",1);
@@ -16,7 +16,7 @@ static int testHarmonyLockProcessor(){
   acceptedAlternatives+=p->alternativeHistory.load()>0;
   juce::MemoryBlock state;p->getStateInformation(state);host.playing=false;midi.clear();p->processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
   auto q=std::make_unique<StromscoreProcessor>();FakeHost other;other.playing=false;other.bpm=100;other.numerator=4;other.denominator=4;q->setPlayHead(&other);q->prepareToPlay(48000,512);
-  q->setStateInformation(state.getData(),static_cast<int>(state.getSize()));CHECK(q->currentSettings().harmonyLock&&q->currentSettings().lockedHarmony.source==saved.source);
+  q->setStateInformation(state.getData(),static_cast<int>(state.getSize()));CHECK(std::abs(q->currentSettings().density-density)<1.e-6f);CHECK(q->currentSettings().harmonyLock&&q->currentSettings().lockedHarmony.source==saved.source);
   midi.clear();q->processBlock(audio,midi);CHECK(q->currentSettings().lockedHarmony.source==saved.source);
   auto file=q->renderMidiFile(8);auto stream=file.createInputStream();juce::MidiFile mf;CHECK(stream&&mf.readFrom(*stream));std::vector<Row> exported,live;
   auto add=[](auto& rows,const juce::MidiMessage& m,long long tick){if(m.isNoteOnOrOff())rows.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);else if(m.isController()&&!m.isAllNotesOff())rows.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};

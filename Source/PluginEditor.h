@@ -459,9 +459,10 @@ private:
     std::unique_ptr<juce::ParameterAttachment> axisAttachment[3];
 
     juce::Label padLabel, profileLabel, keyLabel, meterLabel, variationLabel, swingLabel, chordLabel, changeLabel, customLabel;
-    juce::Slider swing;
+    juce::Label densityLabel;
+    juce::Slider swing,density;
     juce::TextButton alternativeButton,backButton;
-    std::unique_ptr<APVTS::SliderAttachment> swingAttachment;
+    std::unique_ptr<APVTS::SliderAttachment> swingAttachment,densityAttachment;
     juce::ComboBox profileBox, keyBox, meterBox, changeBox;
     std::unique_ptr<juce::ParameterAttachment> profileAttachment;
     std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;

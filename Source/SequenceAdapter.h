@@ -471,12 +471,12 @@ void renderSequences(musicaltime::Tick time,const Settings& s,int offset,EventLi
   const auto cycle=use.source->cycle();
   if(use.source->contexts&&outputs[slot]==OutArp){
    const auto start=use.origin+cycle*((time-use.origin)/cycle),end=start+cycle;
-   bool reserved=leadEvent.ready&&start<leadEvent.end()&&end>leadEvent.begin;
+   bool reserved=leadEvent.ready&&start<leadEvent.end()&&end>leadEvent.begin&&densityAdmits(OutMelody,leadEvent.begin,s,{},false,false,true);
    const auto position=locate(start);
    for(int output:{OutMelody,OutCounter}){
     if(output==OutCounter&&!dialogueMayLead(position,s))continue;
     const auto window=motifVoiceWindow(position,s,output,true,true);
-    reserved|=window.owner.value>=0&&start<window.end&&end>window.begin;
+    reserved|=window.owner.value>=0&&start<window.end&&end>window.begin&&densityAdmits(output,window.begin,s,{},false,false,true);
    }
    if(reserved)continue; // Reserve a complete cell, never randomly chop its notes.
   }

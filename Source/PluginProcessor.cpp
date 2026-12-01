@@ -115,6 +115,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "unruhe", 1 }, "Unruhe", NormalisableRange<float> (0.0f, 1.0f), 0.0f, percent()));
     layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "takt", 1 }, "Takt", meterNames(), 0));
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "swing", 1 }, "Swing", NormalisableRange<float> (0.0f, 1.0f), 0.0f, percent()));
+    layout.add(std::make_unique<AudioParameterFloat>(ParameterID{"dichte",1},"Dichte",NormalisableRange<float>(0.f,1.f),1.f,percent()));
     layout.add(std::make_unique<AudioParameterBool>(ParameterID{"harmonyLock",1},"Harmonie halten",false));
     const auto signedPercent = AudioParameterFloatAttributes()
         .withStringFromValueFunction ([] (float v, int) { const int p = roundToInt (v * 100.0f); return (p > 0 ? "+" : p < 0 ? String (CharPointer_UTF8 ("\xe2\x88\x92")) : String (CharPointer_UTF8 ("\xc2\xb1"))) + String (std::abs (p)) + " %"; })
@@ -237,6 +238,7 @@ StromscoreProcessor::StromscoreProcessor()
     }
     pMeter = apvts.getRawParameterValue ("takt");
     pSwing = apvts.getRawParameterValue ("swing");
+    pDensity=apvts.getRawParameterValue("dichte");
     pHarmonyLock=apvts.getRawParameterValue("harmonyLock");
     pPreview = apvts.getRawParameterValue ("preview");
     pDrumMute=apvts.getRawParameterValue("drumMute");pDrumSolo=apvts.getRawParameterValue("drumSolo");
@@ -337,6 +339,7 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     s.meterDen = m == 0 ? (int) (signature & 0xffff) : dens[m];
     if (s.meterDen != 1 && s.meterDen != 2 && s.meterDen != 4 && s.meterDen != 8 && s.meterDen != 16) s.meterDen = 4;
     s.swing = pSwing->load();
+    s.density=pDensity->load();
     s.automaticDevelopment=automaticMaterial.load(std::memory_order_relaxed);
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
@@ -1023,6 +1026,9 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             const auto lockTree=state.getChildWithName("HARMONY_LOCK");
             const auto restoredLock=harmonyLockFromState(lockTree);
             if(lockTree.isValid()&&!restoredLock.valid){auto parameter=state.getChildWithProperty("id","harmonyLock");if(parameter.isValid())parameter.setProperty("value",0.f,nullptr);}
+            if(!state.getChildWithProperty("id","dichte").isValid()){
+                juce::ValueTree parameter("PARAM");parameter.setProperty("id","dichte",nullptr);parameter.setProperty("value",1.f,nullptr);state.addChild(parameter,-1,nullptr);
+            }
             inHandOver.store (true);
             apvts.replaceState (state);
             for (int a = 0; a < 3; ++a) { axisLive[a].store (pAxis[a]->load()); pendingMidiAxis[a].store (-1.0f); }

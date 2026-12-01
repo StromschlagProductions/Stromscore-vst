@@ -817,6 +817,9 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     head ("Optionale Hauptmelodie");
     body ("Die Hauptmelodie ist standardmäßig ausgeschaltet. AKTIV ermöglicht in allen acht Stilen eine eigene monophone Vordergrundstimme auf dem neunten Standardziel. LEGATO und MOTIV sind unabhängig von der Gegenstimme. Ohne MOTIV entstehen freie harmonisch passende Linien statt gezielter gespeicherter Wiederkehr. LEGATO gestaltet die Phrasierung innerhalb der Instrumentenfähigkeiten; musikalische Pausen bleiben erhalten. Die Hauptmelodie ist kein dauerhafter Lead-Zwang.");
 
+    head ("Dichte");
+    body ("DICHTE bestimmt den Umfang der musikalischen Ausgestaltung, unabhängig von dramaturgischer Intensität und Lautstärke. 100 % entfaltet die bisherige vollständige Spielart. Bei geringer Dichte lässt die Engine vollständige Figuren und Rollen seltener zusammentreffen; Harmonik, notwendige Klangkomponenten und prägende musikalische Gedanken bleiben erhalten. 0 % ist eine sparsame Begleitung, kein Stummschalter. Laufende Figuren dürfen zu Ende spielen. Manuelle Spielweisen, Solo und ausdrücklich angehobene Rollen behalten Vorrang. Die Einstellung wird mit dem Projekt gespeichert und beim MIDI-Export verwendet.");
+
     head ("Harmonie halten");
     body ("HARMONIE HALTEN bindet die gewählte Akkordfolge samt Farben und harmonischen Komponenten. Die Folge läuft weiter; das XYZ-Feld verändert Rhythmus, Textur und Ausdruck. ALTERNATIVE respektiert die gebundene Harmonik. TONART transponiert gebundene Katalogfolgen; bei eigenen Folgen bleiben die eingegebenen absoluten Grundtöne erhalten. Ein Stilwechsel bindet die erste passende Folge des neuen Stils; Bearbeiten einer eigenen Folge übernimmt deren ausdrückliche Änderungen. Ohne Sperre werden harmonische Durchgänge nur an passenden funktionalen Übergängen eingesetzt, nicht pauschal in Farbakkorde eingefügt.");
 
@@ -874,6 +877,8 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     label (meterLabel, "TAKT", juce::Justification::centredLeft);
     label (variationLabel, "SPIELART", juce::Justification::centredLeft);
     variationLabel.setComponentID("interpretation-status");
+    label(densityLabel,"DICHTE",juce::Justification::centredLeft);
+    densityLabel.setComponentID("density-label");
     label (swingLabel, "SWING", juce::Justification::centredLeft);
     label (chordLabel, "AKKORD", juce::Justification::centredLeft);
     label (changeLabel, "WECHSEL", juce::Justification::centredLeft);
@@ -927,6 +932,13 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     alternativeButton.onClick=[this]{processor.requestInterpretation();};backButton.onClick=[this]{processor.requestInterpretation(true);};
     alternativeButton.setTooltip(u8("Eine andere passende Interpretation derselben Stimmung. Bei gehaltener Harmonie bleibt deren Akkordfolge erhalten."));
     backButton.setTooltip(u8("Die vorherige weiterhin zulässige Idee aufgreifen, ohne zurückzuspulen."));
+
+    density.setSliderStyle(juce::Slider::LinearHorizontal);
+    density.setTextBoxStyle(juce::Slider::TextBoxRight,false,50,20);
+    density.setComponentID("density");density.setName("Dichte");
+    density.setTooltip(u8("Umfang der musikalischen Ausgestaltung: vollständige Figuren und passende Freiräume. 100 % entspricht der vollständigen Spielart, 0 % einer sparsamen Begleitung. Intensität und Lautstärke bleiben unabhängig. Begonnene Gedanken dürfen ausklingen; manuelle Spielweisen und Solo haben Vorrang."));
+    content.addAndMakeVisible(density);
+    densityAttachment=std::make_unique<APVTS::SliderAttachment>(processor.apvts,"dichte",density);
 
     swing.setSliderStyle (juce::Slider::LinearHorizontal);
     swing.setTextBoxStyle (juce::Slider::TextBoxRight, false, 50, 20);
@@ -1691,7 +1703,7 @@ void StromscoreEditor::applyTheme()
     look.setColour (juce::TooltipWindow::textColourId, theme.text);
     look.setColour (juce::TooltipWindow::outlineColourId, theme.accent.withAlpha (0.6f));
 
-    for (auto* l : { &padLabel, &profileLabel, &keyLabel, &meterLabel, &variationLabel, &swingLabel, &chordLabel, &changeLabel, &customLabel,
+    for (auto* l : { &padLabel, &profileLabel, &keyLabel, &meterLabel, &variationLabel, &densityLabel, &swingLabel, &chordLabel, &changeLabel, &customLabel,
                      &sceneLabel, &driveLabel, &entryLabel, &lengthLabel, &endLabel, &startLabel, &durLabel, &curveLabel })
         l->setColour (juce::Label::textColourId, theme.dim);
     sceneStatus.setColour (juce::Label::textColourId, theme.text);
@@ -1843,6 +1855,8 @@ void StromscoreEditor::resized()
     customButton.setBounds (422, 156, 116, 26);
     editButton.setBounds (542, 156, 32, 26);
     harmonyLockButton.setBounds (422, 188, 152, 26);
+    densityLabel.setBounds(422,222,150,18);
+    density.setBounds(418,240,160,24);
     previewButton.setBounds (422, 280, 94, 26);
     midiDrag.setBounds (520, 280, 54, 26);
 

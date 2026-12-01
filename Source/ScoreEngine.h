@@ -32,6 +32,7 @@
 #include "HarmonyRuntime.h"
 #include "MaterialDevelopment.h"
 #include "HarmonyLock.h"
+#include "CompositionDensity.h"
 
 namespace stromscore
 {
@@ -101,6 +102,7 @@ struct Settings
     bool solo[kNumLayers] = {};                               // ist eine Ebene solo, spielen nur die Solo-Ebenen
     float layerIntensity[kNumLayers] = {};                    // -1 ... +1 zur Intensitaet des Feldes (0 = wie das Feld)
     float variety = 0.5f;
+    float density = 1.f; // Musical extent; independent of XYZ energy and expression.
     int genre = GenreScore;     // Internal strategy selected by selectStyle; not a second user selection.
     bool dynamics = false;      // Dynamik als CC an die Spuren senden
     int ccDynamics = 1, ccExpression = 11;   // 0 = diesen CC nicht senden
@@ -293,7 +295,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -546,6 +548,7 @@ public:
         if(!composition::findProfile(s.profile))s.profile=composition::ProfileId::neutral;
         if(!composition::valid(s.policy.pedal)||!composition::valid(s.policy.arpeggioPhrase)||!composition::valid(s.policy.accompaniment)||!composition::valid(s.policy.popRoles)||!composition::valid(s.policy.texture)||!composition::valid(s.policy.motif)||!composition::valid(s.policy.popHooks.recurrence)||!composition::valid(s.policy.passing)||!composition::valid(s.policy.bass)||!composition::valid(s.policy.rhythm)||!composition::valid(s.policy.chords))s.policy=composition::neutralFreePolicy;
         s.variety = std::clamp (s.variety, 0.0f, 1.0f);
+        s.density=std::isfinite(s.density)?std::clamp(s.density,0.f,1.f):1.f;
         for (auto& o : s.octave) o = std::clamp (o, -2, 2);
         for (auto& c : s.channel) c = std::clamp (c, 1, 16);
         for (int i = 0; i < kNumRanges; ++i)
@@ -580,7 +583,7 @@ public:
         s.genre = std::clamp (s.genre, 0, kNumGenres - 1);
         if (s.custom != wasCustom || bars != phraseBars || s.genre != lastGenre || s.profile != lastProfile)   // Umschalten, neue Laenge oder anderes Genre: neue Phrase
         {
-            if(s.genre!=lastGenre||s.profile!=lastProfile){materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
+            if(s.genre!=lastGenre||s.profile!=lastProfile){densityMemory={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
             preparedTime.reset();
             phraseIndex = -1; wasCustom = s.custom; phraseBars = bars; style = -1;
             genre = s.genre; lastGenre = s.genre;lastProfile=s.profile;
@@ -612,6 +615,7 @@ public:
         if(sequenceStrategy(s))for(int output:{OutBassShort,OutArp,OutCounter})
             if(sequenceOwns(output,s)&&(!previousSettings||!sequenceOwns(output,*previousSettings)))
                 releaseSequence(output,0,out);
+        if(s.density<1.f&&!densityUsed){densityUsed=true;densityFullUntil=running&&previousSettings&&previousSettings->density>=1.f?execution::floorTime(t.ppq):musicaltime::Tick{INT64_MIN};}
         previousSettings=s;
         releaseSilencedLayers (s, out);
 
@@ -624,6 +628,7 @@ public:
         if(jumped)cancelInterpretation();
         if (! running || jumped)
         {
+            densityMemory={};
             ++observationEpoch;
             const auto retainedPedal=independentPedal;
             if(lockedKeyChanged){
@@ -1779,6 +1784,7 @@ private:
         const auto catalog=outputCatalog(s);composition::RoleNeed need;need.range=catalog[output].track.instrument.range;
         if(!composition::suitable(catalog[output].track,need))return {};
         const auto occurrence=motifOccurrence(p.time,p,s,output,preview,!roleWindow);if(!occurrence.active)return {};
+        if(!densitySpanAdmits(output,occurrence.begin,occurrence.end,s,true))return {};
         auto memory=performanceMaterial(output,s);
         if(memory.count&&p.phrase-phraseOf(sceneTime)!=voice(output).motif.introduction)memory.finish();
         const bool complete=memory.complete;const auto mo=motifFor(s,p.phrase);
@@ -1944,7 +1950,8 @@ private:
         if((s.genre!=GenreScore&&!phrasedHook(s))||s.arpFigure!=ArpAuto)return {};
         // Shared physical notes can alter motif recording/retriggers. Preserve that routing verbatim.
         for(int o=0;o<kNumOutputs;++o)if(o!=OutArp&&s.channel[o]==s.channel[OutArp])return {};
-        const auto primary=motifVoiceWindow(p,s,on[kMelodie]&&!popMelodicRoles(s)?OutMelody:OutCounter);
+        const int primaryOutput=on[kMelodie]&&!popMelodicRoles(s)?OutMelody:OutCounter;
+        const auto primary=motifVoiceWindow(p,s,primaryOutput);
         if(primary.contains(p.time))return primary;
         const auto response=playableMelodyHandoff(p.time,p,s);
         if(response.plan.active)
@@ -1980,6 +1987,8 @@ private:
         const auto occurrence=motifOccurrence(time,p,s,output);
         auto local=p;if(complete){local.phraseStartTime = occurrence.begin;local.phraseEndTime = occurrence.end;}
         MaterialScope materialScope(*this,output,{{composition::MaterialKind::motif,memory.vocabularyId,memory.identity},local.phraseStartTime,W().id});
+        DensityFigureScope densityFigure(*this,output,occurrence.begin,occurrence.end,s);
+        if(!densityFigure.allowed)return true;
         for(int i=0;i<(occurrence.figure.count?occurrence.figure.count:authoredMotifs(s)?(complete?memory.count:8):5);++i)
         {
             const auto note=planMotifNote(i,local,s,output,complete?&memory:nullptr,occurrence.varied,&occurrence);
@@ -2568,6 +2577,7 @@ private:
     void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
     {
         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
+        if(cur&&densityEmissionOutput!=o&&!(sceneEnded&&cur->ending==EndHard)&&!densityAdmits(o,nowTime,*cur,receipt.use,pedalOwner,layerAnchor))return;
         if(cur&&layerOwns(o,*cur)&&!layerEmission)return;
         // Sequencers own TU, not the independently scheduled accent role. The
         // Stich mode chooses its pitch addressing, never whether a hit exists.
@@ -2659,6 +2669,8 @@ private:
         receipt.admitted=true;receipt.note=note;
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
     }
+
+    #include "DensityAdapter.h"
 
     void updateMask (const Settings& s)
     {
@@ -3543,6 +3555,8 @@ private:
             const auto occurrence=motifOccurrence(time,p,s,output);
             if(occurrence.active&&time>=occurrence.begin&&time<occurrence.end)
             {
+                DensityFigureScope densityFigure(*this,output,occurrence.begin,occurrence.end,s);
+                if(!densityFigure.allowed)continue;
                 auto local=p;local.phraseStartTime = occurrence.begin;local.phraseEndTime = occurrence.end;
                 for(int i=0;i<(occurrence.figure.count?occurrence.figure.count:memory.count);++i)
                 {
@@ -3603,6 +3617,7 @@ private:
             const auto soundingChord=motifHarmonyAt(tick,s).chord;
             if(soundingChord.root!=chord.root||soundingChord.type!=chord.type)return {};
         }
+        if(!densitySpanAdmits(OutCounter,origin+plan.begin,origin+plan.end,s,true))return {};
         return {plan,base,origin};
     }
 
@@ -3611,6 +3626,8 @@ private:
 
         const auto playable=playableMelodyHandoff(time,p,s);
         const auto& plan=playable.plan;if(!plan.active)return false;
+        DensityFigureScope densityFigure(*this,OutCounter,playable.origin+plan.begin,playable.origin+plan.end,s);
+        if(!densityFigure.allowed)return false;
         const int base=playable.base,oct=12*octaveOf(OutCounter);
         const auto relative=time-playable.origin;
         const auto capability=outputDescription(s,OutCounter).track.instrument;
@@ -3680,6 +3697,8 @@ private:
         if(!count)return true; // No harmonic answer possible within the user's range.
         const int base=composition::adaptMotifPitch(motifMemory.origin-oct,ladder,count);
         MaterialScope materialScope(*this,responseOutput,{{composition::MaterialKind::answer,motifMemory.vocabularyId,motifMemory.identity},plan.answerBegin,W().id});
+        DensityFigureScope densityFigure(*this,responseOutput,plan.answerBegin,plan.answerBegin+window,s);
+        if(!densityFigure.allowed)return true;
         const int notes=plan.answerNotes;
         for(int i=0;i<notes;++i)
         {
@@ -4237,6 +4256,7 @@ private:
 
     void leadHook(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out)
     {
+        if(!densityAdmits(OutCounter,time,s))return;
         armHookCapture(time,p,s);
         const auto n=hookNote(time,p,s);if(!n.valid)return;
         auto end=n.at+n.length;
@@ -4317,6 +4337,7 @@ private:
 
         if(!dialogueMayLead(p,s))return true;
         const auto plan=freeLinePhrase(p,s);if(!plan.valid)return false;
+        if(!densityAdmits(OutCounter,time,s))return true;
         voice(OutCounter).pendingAt.reset();
         if(time>=plan.breath){cut(kGegenstimme,time,time,offset,out);return true;}
         for(int i=0;i<plan.count;++i)
