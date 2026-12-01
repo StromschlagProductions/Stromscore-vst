@@ -39,6 +39,8 @@ Die alte akkordgebundene Langspielweise wird erst beim tatsächlichen ersten Kur
 
 Manuelle Bassmuster, Follow AUS, Mute/Solo, nicht verfügbare Ausgänge, Basslosigkeit, Ruhe-/Szenenende und Routing-Sicherheitsregeln haben Vorrang. Tonart, Variation, Benutzeroktave und Bassregister-/Kanaländerungen verwerfen ausstehende Bassübergaben und werden durch die vorhandene Neuvalidierung übernommen. Die zusätzliche Planung verändert diese Benutzereinstellungen nicht.
 
+Dabei wird auch eine bereits aus der Übergabe entstandene abhängige Langbassnote freigegeben, wenn der neue Benutzer-/Instrumentenauftrag ihre Zuständigkeit beendet. Sie darf insbesondere nicht unter einem anschließend manuell gewählten Kurzpattern stehen bleiben. Unabhängige Pedalbesitzer werden weiterhin durch ihren eigenen Plan verwaltet. Zusätzliche Tests schalten während einer tatsächlich laufenden XYZ-Fahrt auf manuelles Bassmuster beziehungsweise Follow AUS und prüfen den sofortigen Vorrang; Tonart-/Registerwechsel sind gesondert abgesichert.
+
 Stop, Profil-/Szenenneustart und Chase verwerfen ausstehende Übergaben. Bei einem rückwärtigen Sprung vor den eigenen Eintritt einer neu übernommenen Bassfigur darf deren zukünftiger Ursprung nicht als Wartezustand stehen bleiben. Der Bass wird am Ziel erneut durch den vorhandenen Chase zugelassen. Kein unbeschränktes Replay vergangener XYZ-Fahrten und kein erfundener gespielter Präfix.
 
 ## Reproduzierbare A/B-Prüfung
