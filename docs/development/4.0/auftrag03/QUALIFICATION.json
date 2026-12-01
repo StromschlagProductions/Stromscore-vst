@@ -1,18 +1,22 @@
 {
-  "product_commit": "72d8b2de3006d2e8431ef2ff14af7bc2c73c7459",
-  "source_tree": "25b8b152c405d215e8f278ca4732d1bcffd6f956",
-  "status": "CI in progress; no qualified artifact yet",
+  "product_commit": "2492ea76ba405716977237b674b869636b31ec79",
+  "source_tree": "753b072de645aa9333beae0f11e803f4f6fcbbbb",
+  "status": "Final frozen runtime; full CI in progress; no qualified artifact yet",
   "local_target_tests": "2/2 passed",
   "local_target_asan_ubsan": "passed",
   "unchanged_midi_comparisons": 135,
   "dark_synth_ab_paths": 3,
-  "windows_run": 46606796745,
-  "linux_sanitizer_run": 46606802068,
+  "windows_run": 46610994758,
+  "linux_sanitizer_run": 46610999056,
   "superseded_cancelled_runs": [
     46603077942,
     46603083406,
     46605060127,
-    46605064797
+    46605064797,
+    46606796745,
+    46606802068,
+    46609714049,
+    46609719557
   ],
   "release": false,
   "local_processor_regression_previous_runtime": "24/24 passed on 3b0a793; final 72d8b2d CI pending"
