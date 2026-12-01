@@ -22,6 +22,12 @@ namespace stromscore {struct ExecutionTestAccess {
   AlternativeSearch::Proof held,retrigger;MusicalExecutionState owners;owners.count=1;owners.claims[0].channel=1;owners.claims[0].note=60;
   held.prime(owners);retrigger.prime(owners);EventList empty,attack;attack.add(0,1,60,0,OutArp);attack.add(0,1,60,100,OutArp);
   held.observe(empty,t,Tick{},4*quarter);retrigger.observe(attack,t,Tick{},4*quarter);CHECK(held.signature()==retrigger.signature());
+  AlternativeSearch back;back.returning=true;back.entryKnown=true;back.candidate.valid=true;
+  back.admitted=back.candidate;back.finishCandidate();CHECK(back.status==AlternativeStatus::waiting);
+  back.status=AlternativeStatus::searching;back.candidate.layers[OutArp]=12345;
+  back.finishCandidate();CHECK(back.status==AlternativeStatus::backUnavailable);
+  back.returning=false;back.candidate.layers[OutArp]=0;back.status=AlternativeStatus::searching;
+  back.finishCandidate();CHECK(back.status!=AlternativeStatus::waiting); // ALT still needs a real difference.
  }
  static void unspecifiedSourcesContinue(){
   for(auto profile:{ProfileId::johnCarpenter,ProfileId::bernardHerrmann}){

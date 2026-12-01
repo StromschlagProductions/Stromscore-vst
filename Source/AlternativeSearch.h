@@ -145,7 +145,10 @@ private:
         const auto f=fingerprint(actual,candidate);
         const bool seen=std::find(recent.begin(),recent.begin()+recentSize,f)!=recent.begin()+recentSize;
         if(!matches)++rejectedFit;if(!heard)++rejectedSilent;if(seen)++rejectedRecent;
-        if(matches&&heard&&(returning||!seen)){
+        // BACK restores an admitted previous decision, even if its next two
+        // bars happen to equal the ongoing development or contain a rest.
+        // Admission/fit stays mandatory; only ALT needs new audible material.
+        if(matches&&(returning||(heard&&!seen))){
             selectedFingerprint=f;status=Status::waiting;phase=0;
         }else if(returning){status=Status::backUnavailable;phase=0;}
         else phase=2;
