@@ -1,6 +1,6 @@
 # Auftrag 05 – Musikalische Alternativen und Rückkehr
 
-**Technische Endprüfung läuft; musikalische Hörabnahme steht aus.** Referenz: `fa3da47` / Produktquellen `3c93d0a`. Branch: `develop/stromscore-4.0`. Eingefrorene Produktquellen: `359f73c`, Source-Baum `78ad014ae33452fa3c4ea5abf99272cd622645e8`.
+**Technisch abgeschlossen; musikalische Hörabnahme steht aus.** Referenz: `fa3da47` / Produktquellen `3c93d0a`. Branch: `develop/stromscore-4.0`. Eingefrorene Produktquellen: `359f73c`, Source-Baum `78ad014ae33452fa3c4ea5abf99272cd622645e8`.
 
 ## Umgesetzter Pfad
 
@@ -50,7 +50,9 @@ Ausführliche Callback-Messung mit 40 Profil-/Pufferkombinationen: [PERFORMANCE.
 
 Windows `46660072700`: **84/84 Tests, pluginval Strictness 8 SUCCESS und Paketprüfung bestanden**. ZIP unabhängig heruntergeladen und SHA-256, CRC, PE-x64 sowie 4.0-DEV-Kennzeichnung geprüft. [Windows-Download](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46660072700/artifacts/15496700840), 30 Tage verfügbar. Inneres ZIP `Stromscore-v4.0-Windows-VST3.zip`, SHA-256 `f62d6c2a4284346de0f88fb20a6b49fe79e719493824655f84b18ddef81885a5`. Das äußere GitHub-Artefakt enthält dieses Installations-ZIP und die Prüfsumme. Installations-ZIP entpacken und den gesamten Ordner `Stromscore.vst3` bei geschlossenem Studio One nach `C:\Program Files\Common Files\VST3` kopieren. Anschließend Studio One neu starten und Plugins bei Bedarf neu einlesen.
 
-Die noch laufende vollständige Linux-/ASan-/UBSan-Prüfung wird abschließend in `auftrag05/QUALIFICATION.json` eingetragen. Noch ausstehende Resultate nicht als bestanden behandeln. Kein Release oder Tag.
+Linux `46660066428` auf exakt `359f73c` vollständig erfolgreich: **80/80 eindeutige Kernprüfungen ASan/UBSan** in vier disjunkten Gruppen, **26/26 tatsächliche Prozessortests Release und 26/26 ASan/UBSan**. Alle vier Inventare und JUnit-Dateien heruntergeladen und gegen die gesamte Kern-Testliste abgeglichen: keine Auslassung oder doppelte Zählung. Kern mit Leakprüfung; beim GUI-Prozessor bleiben bekannte prozessglobale Font-/Displaycaches von der Leakprüfung ausgenommen, Bounds/UAF/UB-Prüfungen aktiv. Die diagnostischen/historischen Sonder-Nachlaufjobs wurden nicht angefordert; sie sind keine ausgelassenen regulären Tests.
+
+Vollständiger Prüfnachweis: `auftrag05/QUALIFICATION.json`, `validation/CI_INVENTORY_CHECK.json`, JUnit-Dateien und Windows-/pluginval-Protokolle. Spätere Test-/Dokumentationscommits enthalten ausschließlich ergänzende lokale Transportvergleiche und Nachweise; Source, Daten, CMake und Workflows sind gegenüber dem geprüften Produktstand unverändert. Kein Release oder Tag. **Entwicklungsstopp für die musikalische Hörabnahme; keine Folgefunktion begonnen.**
 
 ## Relevante Stellen
 

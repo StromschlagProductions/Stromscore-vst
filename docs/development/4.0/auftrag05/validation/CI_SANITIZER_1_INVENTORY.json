@@ -1,0 +1,550 @@
+{
+  "backtraceGraph" : 
+  {
+    "commands" : 
+    [
+      "add_test"
+    ],
+    "files" : 
+    [
+      "/home/runner/work/Stromscore-vst/Stromscore-vst/CMakeLists.txt"
+    ],
+    "nodes" : 
+    [
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 85,
+        "parent" : 0
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 104,
+        "parent" : 2
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 132,
+        "parent" : 4
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 151,
+        "parent" : 6
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 181,
+        "parent" : 8
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 196,
+        "parent" : 10
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 206,
+        "parent" : 12
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 216,
+        "parent" : 14
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 228,
+        "parent" : 16
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 239,
+        "parent" : 18
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 252,
+        "parent" : 20
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 275,
+        "parent" : 22
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 318,
+        "parent" : 24
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 344,
+        "parent" : 26
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 357,
+        "parent" : 28
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 390,
+        "parent" : 30
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 433,
+        "parent" : 32
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 455,
+        "parent" : 34
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 492,
+        "parent" : 36
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 560,
+        "parent" : 38
+      }
+    ]
+  },
+  "kind" : "ctestInfo",
+  "tests" : 
+  [
+    {
+      "backtrace" : 1,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonyColorationTests",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/coloration-examples.csv"
+      ],
+      "name" : "HarmonyColoration",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 3,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/PlanningTimeTests"
+      ],
+      "name" : "PlanningTime",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 5,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/DarkSynthTests"
+      ],
+      "name" : "DarkSynth",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 7,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/DrumTests"
+      ],
+      "name" : "Drums",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 9,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/AlternativeTests",
+        "decisions"
+      ],
+      "name" : "Alternatives_decisions",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 11,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/LayerTests"
+      ],
+      "name" : "HarmonicLayers",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 13,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ScoreRealizationTests"
+      ],
+      "name" : "ScoreRealization",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 15,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/WilliamsMotifDataTests.py"
+      ],
+      "name" : "WilliamsMotifData",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 17,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_score_realization.py",
+        "--quick",
+        "--compiler",
+        "/usr/bin/c++",
+        "--output",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/score-realization-activity"
+      ],
+      "name" : "ScoreRealizationActivity",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 19,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_pop_roles.py",
+        "--quick",
+        "--dynamics",
+        "--compiler",
+        "/usr/bin/c++",
+        "--output",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/pop-role-activity"
+      ],
+      "name" : "PopRoleActivity",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 21,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ChordDefinitionTests"
+      ],
+      "name" : "ChordDefinitions",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 23,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ChordDispositionTests"
+      ],
+      "name" : "ChordDisposition",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 25,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HookDevelopmentTests"
+      ],
+      "name" : "HookDevelopment",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 27,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/BarryAccompanimentTests"
+      ],
+      "name" : "BarryAccompaniment",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 29,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonicProfileTests"
+      ],
+      "name" : "HarmonicProfiles",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 31,
+      "command" : 
+      [
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/EngineTests"
+      ],
+      "name" : "Engine",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 33,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_modal.py",
+        "--probe",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ModalProbe",
+        "--compiler",
+        "/usr/bin/c++",
+        "--output",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/modal-passing"
+      ],
+      "name" : "ModalComparison",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 35,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py",
+        "--baseline",
+        "1a58273",
+        "--with-passing",
+        "--probe",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonyDataProbe",
+        "--compiler",
+        "/usr/bin/c++",
+        "--output",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/harmony-data-regression"
+      ],
+      "name" : "HarmonyDataRegression",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 37,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_motif_development.py",
+        "--probe",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/VariationProbe",
+        "--output",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/motif-development"
+      ],
+      "name" : "MotifDevelopmentComparison",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 39,
+      "command" : 
+      [
+        "/usr/bin/python3.14",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_accompaniment.py",
+        "--probe",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/AccompanimentProbe",
+        "--compiler",
+        "/usr/bin/c++",
+        "--output",
+        "/home/runner/work/Stromscore-vst/Stromscore-vst/build/accompaniment-comparison"
+      ],
+      "name" : "AccompanimentComparison",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "/home/runner/work/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    }
+  ],
+  "version" : 
+  {
+    "major" : 1,
+    "minor" : 0
+  }
+}

@@ -1,6 +1,6 @@
 2026-12-01T13:47:33.5841835Z 359f73c7bb81fc1b0d113b663085e68e13a149f0
 2026-12-01T13:47:34.4564978Z 359f73c7bb81fc1b0d113b663085e68e13a149f0
-2026-12-01T14:01:02.2508332Z [36;1mWrite-Host "VST3 und Windows-Binaerdatei entsprechen $env:STROMSCORE_VERSION"[0m
+2026-12-01T14:01:02.2508332Z Write-Host "VST3 und Windows-Binaerdatei entsprechen $env:STROMSCORE_VERSION"
 2026-12-01T14:01:02.7022062Z VST3 und Windows-Binaerdatei entsprechen 4.0
 2026-12-01T14:01:35.2890156Z  1/84 Test  #1: HarmonyColoration ................   Passed   31.71 sec
 2026-12-01T14:01:35.3286536Z  2/84 Test  #2: MusicalTime ......................   Passed    0.03 sec

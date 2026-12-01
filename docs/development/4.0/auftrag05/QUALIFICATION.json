@@ -1,5 +1,5 @@
 {
-  "status": "local_passed_ci_pending",
+  "status": "complete_technical_qualification_musical_acceptance_pending",
   "reference": "fa3da47",
   "product_commit": "359f73c7bb81fc1b0d113b663085e68e13a149f0",
   "source_tree": "78ad014ae33452fa3c4ea5abf99272cd622645e8",
@@ -21,7 +21,7 @@
   "ci": {
     "linux": {
       "run": 46660066428,
-      "status": "pending",
+      "status": "success",
       "processor_release": {
         "passed": 26,
         "total": 26,
@@ -30,14 +30,116 @@
       },
       "sanitizer_shards": [
         {
+          "shard": 1,
+          "passed": 20,
+          "total": 20,
+          "artifact": 15497611650,
+          "names": [
+            "HarmonyColoration",
+            "PlanningTime",
+            "DarkSynth",
+            "Drums",
+            "Alternatives_decisions",
+            "HarmonicLayers",
+            "ScoreRealization",
+            "WilliamsMotifData",
+            "ScoreRealizationActivity",
+            "PopRoleActivity",
+            "ChordDefinitions",
+            "ChordDisposition",
+            "HookDevelopment",
+            "BarryAccompaniment",
+            "HarmonicProfiles",
+            "Engine",
+            "ModalComparison",
+            "HarmonyDataRegression",
+            "MotifDevelopmentComparison",
+            "AccompanimentComparison"
+          ]
+        },
+        {
           "shard": 2,
           "passed": 20,
-          "artifact": 15494078818
+          "total": 20,
+          "artifact": 15494078818,
+          "names": [
+            "ChordDefinitionRegression",
+            "MorriconeTransitions",
+            "DarkSynthData",
+            "IndependentSequences",
+            "Alternatives_constraints",
+            "HerrmannData",
+            "MotifConsistency",
+            "Williams",
+            "ScoreRealizationRegression",
+            "RoleCoordination",
+            "HarmonyImport",
+            "RhythmPlan",
+            "PopMemory",
+            "ProfileSwitch",
+            "WendungIds",
+            "VoiceLeading",
+            "BassPhraseComparison",
+            "WendungTransitions",
+            "RecurrenceComparison",
+            "HarmonyImportAnalysis"
+          ]
         },
         {
           "shard": 3,
           "passed": 20,
-          "artifact": 15495272040
+          "total": 20,
+          "artifact": 15495272040,
+          "names": [
+            "MusicalTime",
+            "Goldsmith",
+            "RealtimeNeutrality",
+            "BassTransitions",
+            "Alternatives_lifecycle",
+            "IndependentPedals",
+            "Octatonic",
+            "MotifReprise",
+            "PopRoles",
+            "RoleRegressionValidation",
+            "HarmonyCatalog",
+            "BassPhrases",
+            "CompositionCore",
+            "BarryVocabulary",
+            "WendungInventory",
+            "PopMemoryRegression",
+            "RhythmComparison",
+            "TransitionComparison",
+            "PhraseComparison",
+            "StyleArchitectureRegression"
+          ]
+        },
+        {
+          "shard": 4,
+          "passed": 20,
+          "total": 20,
+          "artifact": 15496973743,
+          "names": [
+            "MotifTime",
+            "GoldsmithData",
+            "Stich",
+            "Alternatives_baseline",
+            "MusicalState",
+            "Execution",
+            "WilliamsMotifs",
+            "MotifWindowRegression",
+            "PopRoleCatalog",
+            "MusicalExecutionRegression",
+            "HarmonyDataValidation",
+            "ModalPassing",
+            "Barry",
+            "BarryVocabularyData",
+            "Policy",
+            "HookDevelopmentComparison",
+            "ChordDispositionComparison",
+            "MotifDevelopment",
+            "DensityComparison",
+            "MusicalStateRegression"
+          ]
         }
       ],
       "processor_asan_ubsan": {
@@ -45,7 +147,11 @@
         "total": 26,
         "artifact": 15495579434,
         "junit": "validation/CI_PROCESSOR_ASAN_UBSAN.xml"
-      }
+      },
+      "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46660066428",
+      "core_passed": 80,
+      "core_total": 80,
+      "omitted_tests": []
     },
     "windows": {
       "run": 46660072700,
@@ -78,5 +184,8 @@
     "fixed_in": "359f73c"
   },
   "musical_acceptance": "Awaiting user; Auftrag03 listening also remains open",
-  "release": false
+  "release": false,
+  "source_verified_equal_at_final_documentation": true,
+  "listening_archive_sha256": "d430fde4cec4ce731c9e5644ca426463b6f32fc4613f8a930bcd75c3b9f32b65",
+  "timestamp_utc": "2026-12-01"
 }
