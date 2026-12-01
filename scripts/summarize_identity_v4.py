@@ -135,7 +135,8 @@ def dark():
             if velocity:
                 assert key not in active, (number, key, at, 'unreleased same-output pitch')
                 active[key] = at
-            elif key in active:
+            else:
+                assert key in active, (number, key, at, 'note-off without note-on')
                 begin = active.pop(key)
                 intervals.append(dict(begin=begin/115200, end=at/115200,
                                       output=output, note=note, quarters=(at-begin)/28800))
@@ -156,6 +157,8 @@ def dark():
 
 
 def main():
+    assert subprocess.check_output(['git', 'rev-parse', '5a17f8f:Source'], cwd=ROOT) == subprocess.check_output(['git', 'rev-parse', 'HEAD:Source'], cwd=ROOT)
+    assert not subprocess.check_output(['git', 'diff', 'HEAD', '--', 'Source'], cwd=ROOT)
     parser = argparse.ArgumentParser()
     parser.add_argument('--selection-csv', type=Path)
     args = parser.parse_args()

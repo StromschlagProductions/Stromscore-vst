@@ -2,6 +2,22 @@
   "reference": "5a17f8f",
   "source_tree": "751909c0d300490e535d930bf048f4d4feba8086",
   "observer_music_hash_checks": 32,
+  "observer_exact_event_checks": 32,
+  "seed": 0,
+  "cc_enabled": false,
+  "scene_build_drive": false,
+  "octaves": 0,
+  "default_channels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
   "matrix_runs": 384,
   "bars_per_run": 128,
   "matrix_xyz": [
@@ -21,5 +37,16 @@
   "release_codes": {
     "1": "domain expired at cycle boundary",
     "2": "whole-cycle fit failed"
-  }
+  },
+  "additional_live_switch_checks": 8,
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "compile_flags": [
+    "-std=c++17",
+    "-O2"
+  ],
+  "selection_query_rows": 48000,
+  "selection_draws": 768000,
+  "midi_pair_renderings": 32,
+  "live_switch_renderings": 8,
+  "dark_path_renderings": 3
 }

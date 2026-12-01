@@ -110,3 +110,9 @@ Action Synth und Space Synth als mögliche zukünftige Erweiterungen vormerken. 
 
 
 Keines der Pakete A–J wird ohne folgenden Entwicklungsauftrag eigenständig umgesetzt.
+
+## Auftrag 02 – Untersuchung und Konzept, keine Implementierung
+
+Die Untersuchung auf Referenz `5a17f8f` ist unter [INVESTIGATION_02.md](INVESTIGATION_02.md) dokumentiert. Reproduzierbare Auswahl-/MIDI-Analysen und Dark-Synth-Übergangsspuren liegen unter [auftrag02](auftrag02/README.md). Produktcode und musikalisches Verhalten sind unverändert; die praktische Abnahme von Auftrag 01 bleibt offen.
+
+Empfehlung zur gemeinsamen Bewertung: zunächst eine begrenzte Bass-Texturübergabe als Auftrag 03, danach beschlossene musikalische Identität und darauf abgestimmte Alternative, Entwicklung, Harmony Lock, Präsenz und Merken. Diese Empfehlung ist noch keine Freigabe zur Implementierung. Die Anforderungen A–J bleiben vollständig erhalten.

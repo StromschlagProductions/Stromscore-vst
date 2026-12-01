@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "reference": "5a17f8f",
+  "source_tree": "751909c0d300490e535d930bf048f4d4feba8086",
+  "product_source_matches_reference": true,
+  "exact_observer_event_comparisons": 32,
+  "exact_live_switch_event_comparisons": 8,
+  "static_renders": 384,
+  "bars_per_static_render": 128,
+  "actual_midi_pair_renders": 32,
+  "bars_per_pair_render": 32,
+  "live_switch_renders": 8,
+  "bars_per_live_switch_render": 64,
+  "selection_rows": 48000,
+  "selection_draws": 768000,
+  "dark_synth_traces": 3,
+  "bars_per_dark_synth_trace": 64,
+  "dark_synth_note_on_off_totals": [
+    [
+      902,
+      902
+    ],
+    [
+      1126,
+      1126
+    ],
+    [
+      1392,
+      1392
+    ]
+  ],
+  "python_syntax": "passed",
+  "offline_probe_compilation": "C++17 -O2 passed",
+  "local_document_links": "passed",
+  "git_diff_check": "passed",
+  "full_regression_rerun": false,
+  "new_windows_build": false,
+  "note": "Analysis only; no new musical acceptance. Task 01 practical host acceptance remains pending."
+}
