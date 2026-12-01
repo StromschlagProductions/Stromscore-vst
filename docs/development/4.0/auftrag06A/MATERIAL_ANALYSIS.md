@@ -87,3 +87,20 @@ A und B enthalten verschiedene natürliche Materialentscheidungen. Die Erfolgsza
 - Automatische Themenablösung und vollständige freie Hook-/Voicing-/Liniensteuerung bleiben offen.
 - Die bestehende harmonische Phrasenorganisation ist noch keine vollständig eigenständige Identitäts-/Langformentscheidung.
 - Ob Wiederverwendungspräferenz und vorhandene Grenzen musikalisch besser zusammenwirken,muss der Anwender hören. Intervall-/Rhythmusfiguren,Quellenbeiträge und Notenbilanzen sind überprüfbare Befunde,keine endgültige Qualitätsnote.
+
+## Entwicklung innerhalb eines statischen Kontexts
+
+Mittleres XYZ .45/.75/.65, 128 Takte, B Automatik. Die Tabelle zählt verschiedene tatsächlich gespielte Zweitaktfiguren je Rolle als Einsatz-/Dauer-/Intervallfolgen. Absolute Registerversetzung und Velocity erzeugen keine neue Figur. Eine Zahl größer eins kann auch aus zulässigen Pausen, Harmonieanpassung und der bestehenden Rollenkoordination entstehen; sie beweist keine neue Themenidentität oder bessere Musik. Diese vorhandene natürliche Entwicklung wurde nicht durch einen neuen periodischen Identitätswechsel ersetzt.
+
+|Stil|LF/KF|LB/KB|AR|GS|HM|
+|---|---:|---:|---:|---:|---:|
+|Neutral|4/3|1/7|36|5|2|
+|Barry|0/4|0/2|26|6|3|
+|Herrmann|2/1|2/2|19|4|2|
+|Williams|0/22|0/17|56|8|4|
+|Morricone|6/0|1/0|28|4|6|
+|Dark Synth|4/0|0/19|22|21|6|
+|Goldsmith|7/2|2/38|42|3|2|
+|80s Pop-Rock|0/8|0/4|30|3|6|
+
+Die Variation entsteht hier weiterhin aus vorhandener Motivwiederkehr/-variation, harmonischer Realisierung, Stock-Figuren, Schichtmodulen und stilabhängigen Perioden. Neu ist die gemeinsame quellbezogene Auswahlpräferenz an diesen Entscheidungen. Noch nicht neu modelliert ist eine übergreifende, stilabhängige vollständige Identitätslebensdauer über mehrere harmonische Vorlagen.

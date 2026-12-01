@@ -56,5 +56,13 @@
     "passed": true,
     "same_layout": true
   },
-  "musical_evidence_validity": "git diff110c378..1182adf changes Source only PluginEditor.cpp/h; musical core unchanged"
+  "musical_evidence_validity": "git diff110c378..1182adf changes Source only PluginEditor.cpp/h; musical core unchanged",
+  "final_local": {
+    "processor_passed": 26,
+    "processor_total": 26,
+    "seconds": 196.06,
+    "linux_vst3_build": true,
+    "gui_timer_both_themes": true,
+    "actual_alternative_processor": true
+  }
 }
