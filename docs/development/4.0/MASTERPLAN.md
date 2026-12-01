@@ -54,13 +54,13 @@ Die aktuelle harmonische Wendung soll festgehalten werden können, während der 
 
 Das Festhalten einzelner Akkorde ist als zusätzliche Möglichkeit zu untersuchen.
 
-**E – Global Musical Presence**
+**E – Globale musikalische Dichte (Auftrag 07)**
 
-Ein globaler musikalischer Präsenzregler soll dramaturgische Intensität und musikalische Vordergründigkeit voneinander trennen.
+Ein globaler musikalischer Dichteregler soll dramaturgische Intensität und musikalische Vordergründigkeit voneinander trennen.
 
-Das gesamte XYZ-Feld muss auch bei niedriger Präsenz als dezentes Underscoring unter Sprache nutzbar sein.
+Das gesamte XYZ-Feld muss auch bei niedriger Dichte als dezentes Underscoring unter Sprache nutzbar sein.
 
-Beispielsweise soll eine triumphale oder extrem bedrohliche Stimmung auch bei 15–20 % Präsenz ihren Charakter behalten, jedoch wesentlich sparsamer ausgestaltet werden.
+Beispielsweise soll eine triumphale oder extrem bedrohliche Stimmung auch bei 15–20 % Dichte ihren Charakter behalten, jedoch wesentlich sparsamer ausgestaltet werden.
 
 Dies ist ausdrücklich kein Lautstärkeregler und keine bloße Skalierung von CC-Werten.
 
@@ -92,7 +92,7 @@ Mehrere persönliche Custom-Felder sollen speicherbar sein.
 
 Vorbereitung einer späteren Verbindung zu STROMSCHLAG LIVE.
 
-Übertragung der tatsächlichen Custom-Feldbelegung, Stimmungsbezeichnungen, XYZ-Werte, Präsenz und relevanter musikalischer Zustände.
+Übertragung der tatsächlichen Custom-Feldbelegung, Stimmungsbezeichnungen, XYZ-Werte, Dichte und relevanter musikalischer Zustände.
 
 Fernsteuerung dieser Parameter mit zuverlässiger Rückmeldung.
 
@@ -160,3 +160,13 @@ Die verbleibenden normalen Variations-/Abwechslungszugriffe verwenden tatsächli
 VARIATION, ABWECHSLUNG, Expertenmenü, AUTO/EXPERT und DURCHGÄNGE aus GUI und Host-Parameterliste entfernt. Automatische Durchgänge nur im passenden harmonischen Kontext; HARMONIE HALTEN bindet tatsächliche Folge/Farben/Komponenten mit fortlaufender Zeit und State. ALTERNATIVE und ZURÜCK berücksichtigen die Bindung. Katalog-Tonartwechsel transponiert, eigene Grundtöne bleiben absolut. SPIELART im laufenden Timer; TAKT/SWING/208×208 unverändert. Präsenz-Platz frei, noch keine Präsenz.
 
 Fünf gezielte lokale Gruppen bestanden, einschließlich tatsächlichem Prozessor, Live-/Exportgleichheit, GUI, zwölf Tonarten und Transport-/Blockgrößenprüfungen. Nach geändertem Entwicklungsrhythmus kein neuer vollständiger CI-/Sanitizer-/Windows-Zyklus. Musikalische Hörabnahme und umfassender gemeinsamer Qualifikationsmeilenstein offen. Vorhandenes 06A-Windows-Paket enthält 06B nicht. Keine Folgefunktionen implementiert; anschließend auf nächsten Auftrag warten.
+
+## Auftrag 07 – globaler DICHTE-Regler
+
+Verbindliche Bezeichnung **DICHTE**; PRÄSENZ ist nur noch der historische Arbeitsname älterer Aufträge. [Implementierung](IMPLEMENTATION_07.md), [Prüfstand](auftrag07/QUALIFICATION.json), [MIDI-Vergleiche](auftrag07/MUSICAL_COMPARISON.md). Runtime `9fb16f5`, `1efb03e`, `f54236d`.
+
+0–100 %, neuer Instanzstandard 100 %. Umfang vollständiger musikalischer Einheiten und Rollen unabhängig von XYZ-Energie, Velocity und CC-Werten. Tatsächliche Sequencer-/Gruppen-/Motiv-/Bass-/Arpeggiozyklen, notwendige Harmoniekomponenten und Pedale respektiert. Keine starre Rollenquote oder permanente Rollensperre. Manuelle Entscheidungen und Solo haben Vorrang. Parameter und Projektzustand über APVTS, tatsächliche Live-/Export-Gleichheit geprüft. Exakte ehemalige ABWECHSLUNG-Position, beide Themes; unverändertes quadratisches XYZ-Feld.
+
+Drei abschließende gezielte Gruppen bestanden; bereits bestandene unveränderte GUI-/100-%-ALT-/Lock-Prüfungen wiederverwendet. 32 bytegleiche 100-%-Referenzfälle, 128 echte Dichte-Produktionsfassungen aller acht Stile, maximale Y/Z bei 0 %, vollständige Motive und harmonische Komponenten, Automation/Transport/Blockgrößen/Register/Notenbilanz. Keine vollständigen CI-/Windows-/Sanitizerzyklen oder Installationspakete. Musikalische Hörabnahme weiterhin offen.
+
+Bereit für Auftrag 08 – MERKEN und Custom Style Builder. Noch keine Implementierung dieses Folgeauftrags; Expression, Remote und weitere vorgemerkte Funktionen bleiben unverändert im Fahrplan.

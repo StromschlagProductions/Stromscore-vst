@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-01",
+  "branch": "develop/stromscore-4.0",
+  "version": "4.0 DEV",
+  "base": "d09c358",
+  "runtime_commit": "f54236dff2f059e1e4abb31bd3985d700c7503b1",
+  "source_tree": "1c6b3e507592f1c94b2fa22c5d7846b16e38c42d",
+  "data_tree_unchanged": "9154f980e3fb5b03d6aa70e3c12fec7278131f6d",
+  "targeted_final": [
+    {
+      "name": "CompositionDensity",
+      "result": "passed",
+      "seconds": "18.8823"
+    },
+    {
+      "name": "CompositionDensityMaximum",
+      "result": "passed",
+      "seconds": "1.4146"
+    },
+    {
+      "name": "ProcessorDensity",
+      "result": "passed",
+      "seconds": "2.11602"
+    }
+  ],
+  "reused_passed_scopes": [
+    "ProcessorHarmonyLock (100%)",
+    "ProcessorAlternatives (100%)",
+    "ProcessorAlternativesGui (both themes and actual DICHTE parameter/control)"
+  ],
+  "reuse_reason": "Final changes were confined to low-density contour admission and transient transport grants. Unity-density production paths and GUI/parameter sources unchanged; affected reduced-density/core/maximum/actual processor paths rerun. No claim of one fresh full suite.",
+  "evidence": {
+    "final": "validation/final.xml",
+    "final_log": "validation/final.log",
+    "unity_processor": "validation/processor-unity.xml",
+    "gui_log": "validation/gui.log",
+    "source_hashes": "validation/SOURCE_SHA256.json",
+    "musical_metrics": "validation/material/SUMMARY.json"
+  },
+  "musical_comparisons": {
+    "density_runs": 128,
+    "styles": 8,
+    "xyz_contexts": 4,
+    "density_values": [
+      0,
+      0.25,
+      0.6,
+      1
+    ],
+    "bars_each": 16,
+    "unity_byte_exact_reference_cases": 32,
+    "forced_catalog_indices": false,
+    "midi_examples": 32,
+    "note_balance": "All actual production renderings and core/processor fixtures balanced."
+  },
+  "extra_proofs": [
+    "Y=100%, Z=100%, D=0% in all eight styles",
+    "128/1024 block comparisons; density+XYZ automation, swing, loop/seek/stop",
+    "Actual complete motif returns at zero density; immutable captured original",
+    "Actual automatically selected polychord LF/AR components retained",
+    "Complete existing Auto-Arp contour across a density decrease",
+    "No stale unity-density grant after seek",
+    "Manual patterns, solo, mute, ranges and octave settings",
+    "Identical CC streams under identical held harmony",
+    "Real processor state, independent instances, ALT/BACK, held harmony and note+CC live/export equality",
+    "C++ heap guards in core; C/C++ heap guards in actual processor"
+  ],
+  "artifacts": {
+    "validation/material/DENSITY_RAW.zip": {
+      "sha256": "ec0101200539a6eadb93221fd3c029a3b9c38a413b8d7577a6525975aebe83ff",
+      "files": 256
+    },
+    "validation/material/DENSITY_MIDI.zip": {
+      "sha256": "7ca8410a55b1f6fed0f9d27404947ea68c39764e18c22b5a5643e266b6576f1a",
+      "files": 32
+    }
+  },
+  "not_performed": [
+    "Full CI/Linux/Windows/Sanitizer cycle",
+    "Windows/VST3 installation package",
+    "User musical listening acceptance"
+  ],
+  "reason": "Explicit Auftrag07 and DEVELOPMENT_RHYTHM.md: targeted local checks, comprehensive qualification only at separately ordered joint milestones.",
+  "release": false,
+  "tag": false,
+  "next_task_08_started": false
+}

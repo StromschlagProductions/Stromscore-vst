@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="3"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="18"
+	timestamp="2026-12-01T19:56:47"
+	>
+	<testcase name="CompositionDensity" classname="CompositionDensity" time="18.8823" status="run">
+		<properties/>
+		<system-out>Seek uses current density; no stale full-density continuation window
+Actual automatically selected polychord: complete LF/AR harmonic components unchanged at zero density
+2 actual complete zero-density motif returns; immutable original 12141351452132690542
+Style 0: full=822, zero=281; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 1: full=576, zero=436; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 2: full=342, zero=120; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 3: full=753, zero=341; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 4: full=399, zero=166; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 5: full=408, zero=203; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 6: full=365, zero=125; block/loop/stop, explicit choices, custom lock, unchanged CC passed
+Style 7: full=862, zero=160; block/loop/stop, explicit choices, custom lock, unchanged C...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="CompositionDensityMaximum" classname="CompositionDensityMaximum" time="1.4146" status="run">
+		<properties/>
+		<system-out>Style 0: Y=100%, Z=100%, D=0%, 145 note-ons, balanced release/no allocation passed
+Style 1: Y=100%, Z=100%, D=0%, 423 note-ons, balanced release/no allocation passed
+Style 2: Y=100%, Z=100%, D=0%, 120 note-ons, balanced release/no allocation passed
+Style 3: Y=100%, Z=100%, D=0%, 234 note-ons, balanced release/no allocation passed
+Style 4: Y=100%, Z=100%, D=0%, 153 note-ons, balanced release/no allocation passed
+Style 5: Y=100%, Z=100%, D=0%, 119 note-ons, balanced release/no allocation passed
+Style 6: Y=100%, Z=100%, D=0%, 130 note-ons, balanced release/no allocation passed
+Style 7: Y=100%, Z=100%, D=0%, 170 note-ons, balanced release/no allocation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDensity" classname="ProcessorDensity" time="2.11602" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+</testsuite>
