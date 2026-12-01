@@ -1229,7 +1229,7 @@ int main(int argc,char** argv)
         for(auto* c:profile->getParentComponent()->getChildren())
             if(c->isVisible()&&c->getX()>=252&&c->getRight()<=404&&c->getY()>=82&&c->getBottom()<=310)
                 column.push_back(c->getBounds());
-        CHECK(column.size()==10);
+        CHECK(column.size()==12); // Variation slider replaced by Alternative, Back and expert menu.
         for(size_t i=0;i<column.size();++i)for(size_t j=0;j<i;++j)CHECK(!column[i].intersects(column[j]));
         setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
         q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;

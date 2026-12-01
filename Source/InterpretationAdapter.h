@@ -88,10 +88,15 @@ void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,Eve
         current=wendungIndex(s.genre,desired.harmony,s.profile);chordBase=0;wendungTime=time;
         bool fits=true;
         for(int i=0;i<numActive&&fits;++i){const auto& a=active[i];
-            if((a.out!=OutCounter&&a.out!=OutMelody)||a.layerOwner||sequenceOwns(a.out,s))continue;
-            const auto end=execution::floorTime(performed(a.endTime,a.timing));auto at=time;
+            if((a.out!=OutCounter&&a.out!=OutMelody&&a.out!=OutArp)||a.layerOwner||sequenceOwns(a.out,s))continue;
+            const auto performedEnd=performed(a.endTime,a.timing);auto end=execution::floorTime(performedEnd);
+            if(musicaltime::toQuarters(end)<performedEnd-1.e-12)end+=musicaltime::Tick{1}; // Cover a final fractional swing tick.
+            auto at=time;
             for(int part=0;at<end&&part<32;++part){const auto p=locate(at);const auto chord=chordFor(p,kOutputLayer[a.out],s);
-                if(!(motifPitchMask(chord,s,a.out)&composition::pitchBit(a.note))||p.chordEndTime<=at){fits=false;break;}
+                unsigned allowed=0;
+                if(a.out==OutArp){for(int n=0;n<kShapes[chord.type].n;++n)allowed|=composition::pitchBit(s.key+chord.root+kShapes[chord.type].iv[n]);}
+                else allowed=motifPitchMask(chord,s,a.out);
+                if(!(allowed&composition::pitchBit(a.note))||p.chordEndTime<=at){fits=false;break;}
                 at=std::min(end,p.chordEndTime);
             }
             fits&=at>=end;
@@ -107,7 +112,7 @@ void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,Eve
     }
     // Keep an identical component and its phase. Replace only changed sources;
     // existing claim ownership reconciles physically shared notes.
-    for(int i=0;i<3;++i)if((sequences[i].source?sequences[i].source->id:0)!=desired.sequences[i]){
+    for(int i=0;i<3;++i)if(desired.sequences[i]&&(sequences[i].source?sequences[i].source->id:0)!=desired.sequences[i]){
         const auto previous=sequences[i];
         releaseSequence(i==0?OutBassShort:i==1?OutArp:OutCounter,offset,out);sequences[i]={};sequenceFreezeEnd[i]={};
         if(i==0)bassHandover={};
@@ -117,11 +122,11 @@ void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,Eve
         if(i==0)bassHandover.retireBoundLong=sequences[i].source!=nullptr;
         restartAt=time;
     }
-    for(int output=0;output<9;++output)if(layerUses[output].source&&layerUses[output].source->id!=desired.layers[output]){
+    for(int output=0;output<9;++output)if(desired.layers[output]&&layerUses[output].source&&layerUses[output].source->id!=desired.layers[output]){
         for(int i=0;i<numActive;)if(active[i].out==output&&active[i].layerOwner&&!active[i].layerAnchor)removeActive(i,offset,out);else ++i;
         layerUses[output]={};
     }
-    if(layerGroup!=desired.group){layerGroup=0;layerGroupEnd={};}
+    if(desired.group&&layerGroup!=desired.group){layerGroup=0;layerGroupEnd={};}
     if(harmonic){releaseHeld(offset,out,true);restartAt=time;}
     else if(previousInterpretation.pad!=desired.pad||previousInterpretation.bass!=desired.bass){
         for(int i=0;i<numActive;){const auto& a=active[i];const bool changed=(kOutputLayer[a.out]==kFlaeche&&previousInterpretation.pad!=desired.pad)

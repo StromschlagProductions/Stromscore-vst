@@ -23,12 +23,38 @@ namespace stromscore {struct ExecutionTestAccess {
   held.prime(owners);retrigger.prime(owners);EventList empty,attack;attack.add(0,1,60,0,OutArp);attack.add(0,1,60,100,OutArp);
   held.observe(empty,t,Tick{},4*quarter);retrigger.observe(attack,t,Tick{},4*quarter);CHECK(held.signature()==retrigger.signature());
  }
- static void heldForeground(){
+ static void unspecifiedSourcesContinue(){
+  for(auto profile:{ProfileId::johnCarpenter,ProfileId::bernardHerrmann}){
+   Settings s;selectStyle(s,profile);s.key=2;s.x=.45f;s.y=.75f;s.z=.65f;s.variety=.6f;
+   auto g=std::make_unique<Generator>();g->reset();Transport t;t.playing=true;t.bpm=100;EventList out;
+   bool found=false;for(int at=0;at<460800&&!found;at+=480){t.ppq=at/28800.;out.clear();g->process(t,s,480,out);
+    for(const auto& use:g->sequences)found|=use.source!=nullptr;for(const auto& use:g->layerUses)found|=use.source!=nullptr;}
+   CHECK(found);auto idea=g->captureInterpretation(s);idea.sequences={};idea.layers={};idea.group=0;
+   const auto sequences=g->sequences;const auto layers=g->layerUses;const auto group=g->layerGroup;const int active=g->numActive;
+   g->cur=&s;out.clear();g->scheduleInterpretation(idea,88,g->nowTime);g->applyInterpretation(g->nowTime,s,0,out);
+   CHECK(g->interpretationCommit()==88&&g->numActive==active&&out.size==0&&g->layerGroup==group);
+   for(int i=0;i<3;++i)CHECK(g->sequences[i].source==sequences[i].source&&g->sequences[i].origin==sequences[i].origin);
+   for(int i=0;i<9;++i)CHECK(g->layerUses[i].source==layers[i].source&&g->layerUses[i].origin==layers[i].origin);
+   g->allNotesOff(out,0);g->cur=nullptr;
+  }
+ }
+ static void admittedCellMayDevelop(){
+  Settings s;selectStyle(s,ProfileId::jerryGoldsmith);s.key=2;s.x=.8f;s.y=.9f;s.z=.9f;s.variety=.6f;s.variation=3;s.melody=true;s.dynamics=true;
+  auto g=std::make_unique<Generator>();g->reset();Transport t;t.playing=true;t.bpm=100;EventList out;
+  for(int at=0;at<921600;at+=480){t.ppq=at/28800.;out.clear();g->process(t,s,480,out);}t.ppq=32.;
+  auto search=std::make_unique<AlternativeSearch>();search->begin(*g,s,t,nullptr,{},0,1);
+  for(int work=0;work<2048&&search->status==AlternativeStatus::searching;++work)search->advance();
+  CHECK(search->status!=AlternativeStatus::searching&&search->entryKnown&&search->rejectedFit==0);
+  CHECK(search->candidate.sequences[1]>0&&search->candidate.sequences[1]==search->admitted.sequences[1]);
+  CHECK(search->probe.captureInterpretation(s).sequences[1]==0); // Correct retirement at the next harmony, not failed admission.
+  // Musical equivalence/recent-choice rejection remains valid; no success quota is forced.
+ }
+ static void heldForeground(){for(int output:{OutMelody,OutArp}){
   Settings s;selectStyle(s,ProfileId::neutral);s.key=0;s.x=.45f;s.y=.75f;s.z=.65f;s.variety=1;s.melody=true;
   auto g=std::make_unique<Generator>();g->reset();Transport t;t.playing=true;EventList out;g->process(t,s,128,out);
-  g->cur=&s;g->allNotesOff(out,0);g->on[kMelodie]=true;g->nowTime=4*quarter;g->currentPerformanceQuarter=4.;++g->dispatchIdentity;
+  g->cur=&s;g->allNotesOff(out,0);g->on[kOutputLayer[output]]=true;g->nowTime=4*quarter;g->currentPerformanceQuarter=4.;++g->dispatchIdentity;
   const int pc=(s.key+g->W().ch[0].root+kShapes[g->W().ch[0].type].iv[0])%12;
-  g->noteOn(OutMelody,72+pc,80,8*quarter,0,out);CHECK(g->numActive==1);
+  g->noteOn(output,72+pc,80,8*quarter,0,out);CHECK(g->numActive==1);
   int candidates[kMaxWendungen];const int n=Generator::candidates(s,candidates,kMaxWendungen);bool tested=false;
   for(int i=0;i<n;++i){const auto& w=wendungAt(s.genre,candidates[i],s.profile);if(w.id==g->W().id)continue;unsigned mask=0;
    for(int j=0;j<kShapes[w.ch[0].type].n;++j)mask|=pitchBit(s.key+w.ch[0].root+kShapes[w.ch[0].type].iv[j]);if(mask&pitchBit(pc))continue;
@@ -36,7 +62,7 @@ namespace stromscore {struct ExecutionTestAccess {
    out.clear();g->scheduleInterpretation(idea,99,4*quarter);g->applyInterpretation(4*quarter,s,0,out);
    CHECK(g->current==before&&g->interpretationCommit()==0&&!g->interpretationPending());CHECK(g->numActive==1&&out.size==0);tested=true;break;
   }CHECK(tested);out.clear();g->allNotesOff(out,0);CHECK(out.size==1&&!out.events[0].velocity&&g->numActive==0);g->cur=nullptr;
- }
+ }}
 };}
 using Row=std::tuple<int64_t,int,int,int,int,int>;
 struct Result {std::vector<Row> midi;std::vector<std::pair<int64_t,int>> commits;int success=0,history=0,unavailable=0;uint64_t lastHarmony=0;};
@@ -86,7 +112,7 @@ static Result render(int profile,int block,float x=.45f,float y=.75f,float z=.65
 static void baseline(){for(int profile=0;profile<8;++profile){auto a=render(profile,128,.45,.75,.65,false);auto b=render(profile,512,.45,.75,.65,false);CHECK(a.midi==b.midi);CHECK(a.success==0);}}
 static void decisions(){
  int successes[8]{};
- for(int profile=0;profile<8;++profile)for(auto xyz:{std::array<float,3>{.2f,.4f,.3f},std::array<float,3>{.45f,.75f,.65f},std::array<float,3>{.8f,.9f,.9f}}){
+ for(int profile=0;profile<8;++profile)for(auto xyz:{std::array<float,3>{.08f,.02f,0.f},std::array<float,3>{.95f,.02f,.95f},std::array<float,3>{.2f,.4f,.3f},std::array<float,3>{.45f,.75f,.65f},std::array<float,3>{.8f,.9f,.9f}}){
   const auto a=render(profile,128,xyz[0],xyz[1],xyz[2]);const auto b=render(profile,512,xyz[0],xyz[1],xyz[2]);
   CHECK(a.midi==b.midi);CHECK(a.commits==b.commits);CHECK(a.history<=2&&a.history>=0);successes[profile]+=a.success;
   std::cout<<"style="<<profile<<" xyz="<<xyz[0]<<","<<xyz[1]<<","<<xyz[2]<<" decisions="<<a.success<<" history="<<a.history<<'\n';
@@ -99,7 +125,7 @@ static void constraints(){for(int profile=0;profile<8;++profile)for(int kind=1;k
  for(int profile=0;profile<8;++profile)for(double bpm:{60.,137.})for(float swing:{0.f,.65f,.95f}){const auto a=render(profile,128,.45,.75,.65,true,true,2,4,4,0,bpm,swing);const auto b=render(profile,1024,.45,.75,.65,true,true,2,4,4,0,bpm,swing);CHECK(a.midi==b.midi&&a.commits==b.commits);}
 }
 static void lifecycle(){
- ExecutionTestAccess::proof();ExecutionTestAccess::heldForeground();
+ ExecutionTestAccess::proof();ExecutionTestAccess::heldForeground();ExecutionTestAccess::admittedCellMayDevelop();ExecutionTestAccess::unspecifiedSourcesContinue();
  struct Message {uint64_t value=0,inverse=~uint64_t{};};ValueMailbox<Message> mailbox;CHECK(mailbox.publish({0,~uint64_t{}}));
  std::atomic<bool> done{false};
  auto read=[&]{while(!done.load()){Message m;if(mailbox.read(m))CHECK(m.inverse==~m.value);}};

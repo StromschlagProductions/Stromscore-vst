@@ -17,7 +17,7 @@ public:
         using namespace musicaltime;
         context=s;transport=t;returning=back!=nullptr;requestedBack=back?*back:Idea{};
         attempts=0;rejectedFit=rejectedSilent=rejectedRecent=rejectedEligibility=0;candidate={};selectedFingerprint=0;recent=visited;recentSize=count;generation=ordinal;
-        baseline=live;previous=baseline.captureInterpretation(s);
+        baseline=live;previous=baseline.captureInterpretation(s);referenceKnown=false;
         const auto bar=sixteenth*Meter::from(s.meterNum,s.meterDen).len;
         units=static_cast<int>(2*bar/sixteenth);
         // Fixed musical deadline, independent of host block size and of which
@@ -42,8 +42,14 @@ public:
             const int count=std::max(1,static_cast<int>(std::llround(toQuarters(sixteenth)*sim.sampleRate*60./sim.bpm)));
             events.clear();probe.process(sim,context,count,events);
             auto& proof=phase==1?baselineProof:candidateProof;proof.observe(events,sim,adoption,proofEnd);
+            if(phase==1&&!referenceKnown&&sim.ppq+toQuarters(sixteenth)>toQuarters(adoption)+1.e-12){
+                reference=comparable(probe.musicalState().identity);referenceIdea=probe.captureInterpretation(context);referenceKnown=true;
+            }
+            if(phase==3&&!entryKnown&&probe.interpretationCommit()==probeTicket){
+                entry=comparable(probe.musicalState().identity);admitted=probe.captureInterpretation(context);entryKnown=true;
+            }
             if(events.overflow){phase=0;status=returning?Status::backUnavailable:Status::unavailable;return;}
-            if(++step==units){if(phase==1){reference=comparable(probe.musicalState().identity);phase=2;}else finishCandidate();}
+            if(++step==units){if(phase==1){phase=2;}else finishCandidate();}
         }else{
             if(returning){candidate=requestedBack;++attempts;}
             else{
@@ -58,7 +64,7 @@ public:
             if(!baseline.interpretationAllowed(candidate,context)){++rejectedEligibility;
                 if(returning){phase=0;status=Status::backUnavailable;}return;
             }
-            probe=baseline;probeTicket=baseline.interpretationCommit()+1;probe.scheduleInterpretation(candidate,probeTicket,adoption);candidateProof={};candidateProof.prime(baseline.musicalState().execution);step=0;phase=3;
+            probe=baseline;probeTicket=baseline.interpretationCommit()+1;probe.scheduleInterpretation(candidate,probeTicket,adoption);candidateProof={};candidateProof.prime(baseline.musicalState().execution);entryKnown=false;step=0;phase=3;
         }
     }
     const Idea& resultIdea()const{return candidate;}
@@ -117,22 +123,26 @@ private:
     }
     void remember(uint64_t f){if(recentSize==static_cast<int>(recent.size())){std::move(recent.begin()+1,recent.end(),recent.begin());--recentSize;}recent[recentSize++]=f;}
     void finishCandidate(){
-        const auto state=probe.musicalState();const auto resolved=probe.captureInterpretation(context);
-        bool matches=probe.interpretationCommit()==probeTicket&&resolved.valid&&resolved.harmony==candidate.harmony&&resolved.borrowed==candidate.borrowed;
-        // A return is never silently relabelled after a failed source admission.
+        const auto& resolved=admitted;
+        bool matches=entryKnown&&resolved.valid&&resolved.harmony==candidate.harmony&&resolved.borrowed==candidate.borrowed
+            &&resolved.pad==candidate.pad&&resolved.bass==candidate.bass&&resolved.arp==candidate.arp&&(!candidate.group||resolved.group==candidate.group);
+        // Match actual admission, not a source still being selected two bars
+        // later. A correctly played cell may retire on the next chord; that is
+        // development, not failed admission. The entire window still has to
+        // produce a genuine musical difference through the normal validators.
         for(int i=0;i<9;++i)if(candidate.layers[i])matches&=candidate.layers[i]==resolved.layers[i];
         for(int i=0;i<3;++i)if(candidate.sequences[i])matches&=candidate.sequences[i]==resolved.sequences[i];
-        const auto actual=comparable(state.identity);
+        const auto& actual=entry;
         const auto difference=composition::compareIdentity(reference,actual);
         bool heard=false;
         for(int o=0;o<9;++o){const bool material=!composition::sameMaterial(reference.roles[o].foundation,actual.roles[o].foundation)
             ||!composition::sameMaterial(reference.roles[o].rhythm,actual.roles[o].rhythm)
             ||reference.roles[o].companions!=actual.roles[o].companions
-            ||(o<2&&previous.pad!=candidate.pad)||(o>=2&&o<=3&&previous.bass!=candidate.bass)||(o==OutArp&&previous.arp!=candidate.arp);
+            ||(o<2&&referenceIdea.pad!=candidate.pad)||(o>=2&&o<=3&&referenceIdea.bass!=candidate.bass)||(o==OutArp&&referenceIdea.arp!=candidate.arp);
             if((difference.harmony||material)&&candidateProof.attacks[o]>0&&baselineProof.hashes[o].value!=candidateProof.hashes[o].value)heard=true;
         }
         heard=heard&&baselineProof.signature()!=candidateProof.signature();
-        const auto f=fingerprint(state.identity,candidate);
+        const auto f=fingerprint(actual,candidate);
         const bool seen=std::find(recent.begin(),recent.begin()+recentSize,f)!=recent.begin()+recentSize;
         if(!matches)++rejectedFit;if(!heard)++rejectedSilent;if(seen)++rejectedRecent;
         if(matches&&heard&&(returning||!seen)){
@@ -143,13 +153,13 @@ private:
     Generator baseline,probe;
     EventList events;
     Settings context;Transport transport;
-    Idea previous,candidate,requestedBack;
-    composition::MusicalIdentity reference;
+    Idea previous,candidate,requestedBack,referenceIdea,admitted;
+    composition::MusicalIdentity reference,entry;
     std::array<uint64_t,16> recent{};
     Proof baselineProof,candidateProof;
     int phase=0,step=0,units=0,recentSize=0;
     uint64_t generation=1,selectedFingerprint=0,probeTicket=0;
     musicaltime::Tick proofEnd{};
-    bool returning=false;
+    bool returning=false,referenceKnown=false,entryKnown=false;
 };
 }

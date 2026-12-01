@@ -27,15 +27,18 @@ def midi(path,rows,trace):
   track+=b'\x00\xff\x2f\x00';data+=b'MTrk'+struct.pack('>I',len(track))+track
  path.write_bytes(data)
 def vocabulary(trace):
- roles=[set()for _ in range(9)];last=[0]*9;harmonies=set()
+ roles=[set()for _ in range(9)];stock=[set()for _ in range(9)];unresolved=[set()for _ in range(9)];last=[0]*9;harmonies=set()
  for frame in trace:
   # Harmonic identities describe authored content, not merely catalog names.
   harmonies.add(frame['content'])
   for role,item in enumerate(frame['sources']):
    kind,identity,content,count,heard_kind,heard,heard_content=item
-   if count>last[role]and heard_kind:roles[role].add((heard_kind,heard_content if int(heard_content)else str(heard)))
+   if count>last[role]and heard_kind:
+    if int(heard_content):roles[role].add((heard_kind,heard_content))
+    elif heard_kind in(1,2,3):stock[role].add((heard_kind,heard))
+    else:unresolved[role].add((heard_kind,heard))
    last[role]=count
- return {'selected_harmonic_contents':sorted(harmonies),'realized_role_contents':[sorted(items)for items in roles]}
+ return {'selected_harmonic_contents':sorted(harmonies),'realized_role_contents':[sorted(items)for items in roles],'realized_stock_families':[sorted(items)for items in stock],'unresolved_realized_sources':[sorted(items)for items in unresolved]}
 results=[]
 for style,name in enumerate(names):
  for pos,xyz in enumerate(positions):
@@ -70,7 +73,7 @@ for style,name in enumerate(names):
   survey.append({'style':style,'variation':variation,**vocabulary(trace)})
  print('expert material survey',style,flush=True)
 (out/'EXPERT_MATERIAL_SURVEY.json').write_text(json.dumps({'xyz':positions[1],'bars_per_setting':64,'scope':'realized material snapshots at bar boundaries; no exhaustive event identity claim','cases':survey},indent=2)+'\n')
-(out/'SUMMARY.json').write_text(json.dumps({'reference':'fa3da47','key':'D','bpm':100,'meter':'4/4','ppq':960,'sample_rate':48000,'block':480,'variation':3,'variety':.6,'melody':True,'command_bars':{'Alternative':[8,16,40],'Zurueck':[24,48]},'cases':results},indent=2)+'\n')
+(out/'SUMMARY.json').write_text(json.dumps({'reference':'fa3da47','product_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'source_tree':subprocess.check_output(['git','rev-parse','HEAD:Source'],text=True).strip(),'readiness':'offline host explicitly waits outside callbacks for worker completion','key':'D','bpm':100,'meter':'4/4','ppq':960,'sample_rate':48000,'block':480,'variation':3,'variety':.6,'melody':True,'command_bars':{'Alternative':[8,16,40],'Zurueck':[24,48]},'cases':results},indent=2)+'\n')
 with zipfile.ZipFile(out/'ALTERNATIVE_AB_MIDI.zip','w',zipfile.ZIP_DEFLATED)as z:
  for path in sorted(out.glob('*.mid')):z.write(path,path.name)
 print('complete',sum(r['changed']for r in results),'of',len(results),'changed')

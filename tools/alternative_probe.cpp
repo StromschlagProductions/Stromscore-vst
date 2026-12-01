@@ -25,7 +25,14 @@ int main(int argc,char** argv){
   if(at%115200==0||last!=static_cast<int>(session->status)){
    const auto state=g->musicalState();std::cerr<<"{\"sample\":"<<at<<",\"bar\":"<<at/115200.<<",\"command\":"<<int(command)<<",\"status\":"<<int(session->status)<<",\"search_wait_us\":"<<waitMicros<<",\"history\":"<<session->historySize<<",\"attempts\":"<<session->attempts<<",\"rejections\":["<<session->rejections[0]<<','<<session->rejections[1]<<','<<session->rejections[2]<<','<<session->rejections[3]<<"],\"harmony\":"<<int(state.identity.harmony)<<",\"content\":\""<<state.identity.harmonicContent<<"\",\"sources\":[";
    for(int o=0;o<9;++o){const auto& r=state.realized[o];const auto& material=state.identity.roles[o].foundation;const auto& heard=r.lastAttack.use.material;
-    if(o)std::cerr<<',';std::cerr<<"["<<int(material.kind)<<','<<material.id<<",\""<<material.content<<"\","<<r.physicalAttacks<<','<<int(heard.kind)<<','<<heard.id<<",\""<<heard.content<<"\"]";}std::cerr<<"]}\n";
+    uint64_t heardContent=heard.content;
+    if(!heardContent&&heard.kind==material.kind&&heard.id==material.id)heardContent=material.content;
+    const auto& event=state.development.roles[o].event.material;
+    if(!heardContent&&heard.kind==event.kind&&heard.id==event.id)heardContent=event.content;
+    if(!heardContent&&heard.kind==composition::MaterialKind::sequence)for(int i=0;i<s.policy.sequences.count;++i)if(s.policy.sequences.sources[i].id==static_cast<int>(heard.id))heardContent=composition::musicalContent(s.policy.sequences.sources[i]);
+    if(!heardContent&&heard.kind==composition::MaterialKind::harmonicAnchor&&heard.id==static_cast<uint32_t>(state.identity.harmony))heardContent=state.identity.harmonicContent;
+
+    if(o)std::cerr<<',';std::cerr<<"["<<int(material.kind)<<','<<material.id<<",\""<<material.content<<"\","<<r.physicalAttacks<<','<<int(heard.kind)<<','<<heard.id<<",\""<<heardContent<<"\"]";}std::cerr<<"]}\n";
    last=static_cast<int>(session->status);
   }
  }
