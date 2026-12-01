@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "branch": "develop/stromscore-4.0",
+  "version": "4.0 DEV",
+  "base": "1fd0330",
+  "implementation_commits": [
+    "d1808d3",
+    "ccbc78b",
+    "a176a34"
+  ],
+  "tested_source_commit": "a176a34871587cab1e9b7ea0c85605b2a7c068de",
+  "source_tree": "d2887fa9ab5f08695688e63749ffd5db528a97d3",
+  "scope": "Targeted local functional/regression checks; DEVELOPMENT_RHYTHM.md overrides prior per-task full qualification requirements.",
+  "test_groups": [
+    {
+      "name": "AutonomousSelection",
+      "seconds": 2.25599,
+      "result": "passed"
+    },
+    {
+      "name": "HarmonyLock",
+      "seconds": 21.4768,
+      "result": "passed"
+    },
+    {
+      "name": "ProcessorHarmonyLock",
+      "seconds": 0.738596,
+      "result": "passed"
+    },
+    {
+      "name": "ProcessorAlternatives",
+      "seconds": 1.42486,
+      "result": "passed"
+    },
+    {
+      "name": "ProcessorAlternativesGui",
+      "seconds": 3.15191,
+      "result": "passed"
+    }
+  ],
+  "comparison_renderings": {
+    "material": {
+      "runs": 48,
+      "bars_each": 32,
+      "styles": 8,
+      "paths": [
+        "static P1",
+        "slow P5",
+        "fast P6"
+      ],
+      "raw": "validation/material/MATERIAL_RAW.zip",
+      "summary": "validation/material/SUMMARY.json"
+    },
+    "passing": {
+      "runs": 42,
+      "bars_each": 16,
+      "modes": [
+        "old off",
+        "old on",
+        "new contextual"
+      ],
+      "forced_catalog_indices": false,
+      "raw": "validation/passing/PASSING_RAW.zip",
+      "summary": "validation/passing/SUMMARY.json"
+    }
+  },
+  "catalog_anchor_test": {
+    "total": 407,
+    "by_profile_id": [
+      48,
+      46,
+      54,
+      49,
+      14,
+      94,
+      63,
+      39
+    ],
+    "meaning": "Admission at each source anchor, not complete audible rendering of every source."
+  },
+  "proofs": {
+    "source_hashes": "validation/SOURCE_SHA256.json",
+    "tests": "validation/targeted-final.xml",
+    "log": "validation/targeted-final.log",
+    "gui": [
+      "validation/gui/alternative-dark.png",
+      "validation/gui/alternative-light.png"
+    ]
+  },
+  "artifacts": {
+    "validation/passing/PASSING_RAW.zip": {
+      "sha256": "f94d416358cccba329d4c0ea87355a055cdc0088e0d23bec72cfd78adcdfcfa4",
+      "files": 84
+    },
+    "validation/passing/PASSING_AB_MIDI.zip": {
+      "sha256": "0e3cd6c3bbd091202e90ef277834573a65a558e3bd92cffbbc030fc2931d11b9",
+      "files": 18
+    },
+    "validation/material/MATERIAL_RAW.zip": {
+      "sha256": "e7c30c8ad35fe86f0496825a2264aa2c7fa46221adf1c876ffd920dc5731f7b8",
+      "files": 96
+    },
+    "validation/material/MATERIAL_AB_MIDI.zip": {
+      "sha256": "51cef0ff00643826a464145be61f52ced0836273322ae6d0e103124f58fbed0f",
+      "files": 32
+    }
+  },
+  "not_performed": [
+    "Full Linux/Windows regression cycle",
+    "ASan/UBSan cycle for06B",
+    "New VST3/package/pluginval qualification",
+    "User musical listening acceptance"
+  ],
+  "reason": "Explicit user instruction: implementation and targeted local tests now; comprehensive checks at separately ordered joint milestones.",
+  "existing_windows_build": "06A only; does not contain06B",
+  "limits": [
+    "Bounded actual production comparisons are not exhaustive musical coverage.",
+    "Existing cold-seek prehistory and small-buffer CPU limits remain.",
+    "Stored original motifs remain immutable; no new scene/form engine."
+  ],
+  "release": false,
+  "tag": false
+}

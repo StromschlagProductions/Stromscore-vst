@@ -1,17 +1,11 @@
-# Auftrag 06B – Implementierungsstand
+# Auftrag 06B – abgeschlossener lokaler Entwicklungsstand
 
-Basis: abgeschlossener Auftrag06A, Commit1fd0330. Verbindlich gilt DEVELOPMENT_RHYTHM.md: gezielte lokale Tests und sichere Git-Zwischenstände, keine neuen obligatorischen CI-/Windows-Pakete.
+Basis: Auftrag 06A, `1fd0330`. Umsetzung: `d1808d3`, `ccbc78b`, `a176a34`. [Vollständiger Bericht](../IMPLEMENTATION_06B.md).
 
-1. Automatische Auswahl: lokaler harmonischer Eignungsraum aus tatsächlicher Vorlagengeometrie und momentaner Mehrdeutigkeit statt ABWECHSLUNG. Szeneneinstieg, rhythmische Ausführungsentscheidungen, Besetzungszyklen, lokale melodische Tonwahl, freie Hooks, Echooperationen und Schichtphasen nutzen getrennte musikalische Kontextschlüssel statt globaler Variation. Geeignete Quellen und laufende Zyklen bleiben gebunden. Diagnosepfad unverändert separat zugänglich nur intern.
-2. Nächster interner Schritt: harmonische Durchgänge kontextbezogen entscheiden, bisherige EIN-/AUS-Wirkungen berücksichtigen; Harmony Lock als echter fortlaufender Harmonieplan mit gespeicherten Farben/Quellenbindungen.
-3. Anschließend GUI/Parameter/State vollständig bereinigen und gezielt reale Bedienung, Transport und Export prüfen. Keine PRÄSENZ oder andere Folgefunktionen implementieren.
+- Normale musikalische Auswahl unabhängig von Variation, Abwechslung und altem Durchgänge-Schalter. Tatsächlicher Kontext und vorhandener musikalischer Verlauf statt konstanter Ersatzwerte oder rotierender Nummer.
+- Alle genannten Bedienelemente einschließlich Experten-/Automatikmodus aus GUI und Host-Parameterliste entfernt. SPIELART ist kompakter Status; TAKT/SWING und 208×208-XYZ unverändert. Platz für spätere Präsenz frei, Präsenz nicht implementiert.
+- HARMONIE HALTEN bindet tatsächlich gewählte Folge und Farben samt Quellenbindung. Zeit und Ausgestaltung laufen weiter. Katalogfolgen transponieren mit Tonart; eigene Grundtöne bleiben absolut. Stilwechsel und explizite Custom-Bearbeitung binden neues Material. State, ALT/BACK, sichere Freigabe und Live-/Exportgleichheit geprüft.
+- DURCHGÄNGE durch konkrete harmonische Eignung und tatsächliche Konfliktfenster ersetzt; alte EIN-/AUS-Wirkungen anhand wirklicher MIDI-Ausgabe verglichen.
+- Fünf gezielte lokale Testgruppen bestanden. Acht Stile, zwölf Tonarten, Transport/Blockgrößen, tatsächlicher Prozessor, beide GUI-Themes. 48 begrenzte Material- und 42 Durchgangsrenderings dokumentiert. Kein vollständiger CI-/Sanitizer-/Windows-Zyklus gemäß verbindlichem Entwicklungsrhythmus.
 
-Erster lokaler Nachweis: alle407 stilbezogenen Katalogeinträge an ihren eigenen XYZ-Ankern zulässig; acht reale16-Takt-Produktionsvergleiche bei alten Einstellungen1/0% gegen16/100% erzeugen im Automatikpfad exakt dieselben MIDI-Ereignisse, zugleich128/1024 Samples identisch. Dies beweist Auswahlunabhängigkeit und Ankerzugang, noch keine vollständige musikalische Realisierung sämtlicher Vorlagen. Bisherige Bibliotheksdateien unverändert.
-
-Harmony Lock und Bedienung sind implementiert: tatsächliche relative Akkordfolge mit eingefrorener automatischer Färbung, stabiler Katalogidentität für Komponenten/Bindungen, fortlaufender harmonischer Zeit. XYZ bleibt für die Ausgestaltung aktiv. Tonart transponiert die Bindung; Stilwechsel bindet die erste passende Folge des neuen Stils, explizite Änderungen eigener Akkorde übernehmen deren neue Folge. Projektzustand speichert die tatsächliche Harmonik, nicht lediglich den Schalter. ALTERNATIVE bleibt innerhalb der gebundenen Harmonik, unzulässige Rückkehr wird abgelehnt.
-
-ABWECHSLUNG, nummerierte Variation, Expertenmenü, AUTO/EXPERT und DURCHGÄNGE sind aus GUI und Host-Parameterliste entfernt. Nur interne, nicht gespeicherte Diagnoseeingaben bleiben für alte Referenztests. SPIELART bleibt Statuszeile, TAKT/SWING/208×208 unverändert. PRÄSENZ ist nicht implementiert; dessen zukünftiger Platz bleibt frei. Harmonie halten nutzt die bisherige Durchgänge-Position.
-
-Bestanden: Kern8Stile×12Tonarten mit vollständiger harmonischer Komponentenidentität über XYZ-Fahrten, Wiederherstellung und Entsperren, ausgeglichener MIDI-Bilanz und ohne Callback-Allokation. Tatsächlicher Prozessor: drei gezielte Testgruppen HarmonyLock/Alternatives/AlternativesGui bestanden; HarmonyLock umfasst alle acht Stile, State und exakte Live-/Export-Gleichheit. Kein neuer CI-, Sanitizer- oder Windows-Paketlauf.
-
-Noch gezielt abzuschließen: musikalischer Vergleich alter Durchgänge EIN/AUS gegen automatische Regeln, erweiterte Transport-/manuelle Vorgaben und reale Materialerschließung auf normalen Verläufen. Keine bloße Katalogstatistik als vollständigen Hörnachweis ausgeben.
+Alle 407 stilbezogenen Katalogeinträge an ihren eigenen Ankern auswählbar. Kein Vokabular entfernt; diese vollständige Ankerprüfung und begrenzte Produktionsrenderings sind keine exhaustive musikalische Hörabnahme aller Vorlagen. Bekannte Grenzen und noch ausstehender gemeinsamer Qualifikationsmeilenstein im Hauptbericht. Kein Release, kein Tag, keine Folgefunktion begonnen.

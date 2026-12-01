@@ -1,0 +1,15 @@
+Test project /workspace/work/stromscore-4-build
+    Start  21: HarmonyLock
+    Start  20: AutonomousSelection
+1/5 Test  #20: AutonomousSelection ..............   Passed    2.26 sec
+    Start  98: ProcessorHarmonyLock
+2/5 Test  #98: ProcessorHarmonyLock .............   Passed    0.74 sec
+    Start 100: ProcessorAlternativesGui
+3/5 Test #100: ProcessorAlternativesGui .........   Passed    3.15 sec
+    Start  99: ProcessorAlternatives
+4/5 Test  #99: ProcessorAlternatives ............   Passed    1.42 sec
+5/5 Test  #21: HarmonyLock ......................   Passed   21.48 sec
+
+100% tests passed out of 5
+
+Total Test time (real) =  21.48 sec
