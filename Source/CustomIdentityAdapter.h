@@ -107,11 +107,12 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
     s.customAddressX=s.x;s.customAddressY=s.y;
     const auto desired=s.customField&&(!s.customSelectionAvailable||s.harmonyLock)&&activeFavorite.valid()?activeFavorite:s.customField?s.favorite:composition::CustomIdentity{};
     const bool validTime=std::isfinite(t.ppq)&&std::abs(t.ppq)<=1.e9&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0;
-    if(!validTime||(running&&std::abs(t.ppq-lastPpqEnd)>std::max(t.bpm/(t.sampleRate*60.),1.e-8))){favoriteSwitchAt.reset();favoriteRetireEnds={};}
+    const bool transportJump=validTime&&running&&std::abs(t.ppq-lastPpqEnd)>std::max(t.bpm/(t.sampleRate*60.),1.e-8);
+    if(!validTime||transportJump){favoriteSwitchAt.reset();favoriteRetireEnds={};}
     if(desired.id!=activeFavorite.id){
         const auto at=validTime?execution::floorTime(t.ppq):musicaltime::Tick{};
         const auto bar=musicaltime::sixteenth*Meter::from(s.meterNum,s.meterDen).len;
-        if(validTime&&running&&t.playing&&!favoriteSwitchAt){
+        if(validTime&&running&&!transportJump&&t.playing&&!favoriteSwitchAt){
             auto end=at;
             // Finish already sounding foreground gates and whole source cells.
             for(int i=0;i<numActive;++i)if(active[i].out==OutCounter||active[i].out==OutMelody)end=std::max(end,active[i].endTime);
@@ -131,7 +132,7 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
             favoriteSwitchAt=bar*(-floorDiv(-end.value,bar.value));
 
         }
-        if(!validTime||!running||!t.playing||(favoriteSwitchAt&&at>=*favoriteSwitchAt)){
+        if(!validTime||transportJump||!running||!t.playing||(favoriteSwitchAt&&at>=*favoriteSwitchAt)){
             // Existing ownership emits individual note-offs (including shared claims).
             // No CC reset and no generator reset or stale sounding-note bitmap.
             favoriteKeepHarmony=activeFavorite.valid()&&desired.valid()&&activeFavorite.idea.profile==desired.idea.profile

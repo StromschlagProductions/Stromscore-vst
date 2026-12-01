@@ -38,6 +38,20 @@ std::vector<Recorded> transitions(const CustomIdentity& first,const CustomIdenti
     events->clear();g->process({true,4,bpm,48000},s,512,*events);CHECK(!events->overflow);events->clear();g->process({false,4,bpm,48000},s,64,*events);
     return result;
 }
+void pendingBackwardSeek(const CustomIdentity& first,const CustomIdentity& second){
+    Settings s;s.customField=true;s.favorite=first;s.melody=true;s.automaticDevelopment=true;s.z=.65f;
+    auto g=std::make_unique<Generator>();auto events=std::make_unique<EventList>();int ledger[16][128]{};bool verified=false;
+    auto perform=[&](Transport t){events->clear();{NoAllocations guard;g->process(t,s,512,*events);}CHECK(!events->overflow);
+        for(int i=0;i<events->size;++i){const auto& e=events->events[i];if(!e.type){if(e.velocity)CHECK(++ledger[e.channel-1][e.note]==1);else CHECK(--ledger[e.channel-1][e.note]==0);}}};
+    for(int at=0;at<64*96000&&!verified;at+=512){perform({true,at/24000.,120,48000});const auto state=g->musicalState();
+        for(const auto& v:state.development.voices)if(v.started&&v.planned&&v.begin>musicaltime::quarter*8&&v.end>state.development.observedAt){
+            s.favorite=second;perform({true,(at+512)/24000.,120,48000});CHECK(g->customTransitionAt());
+            perform({true,2,120,48000});CHECK(!g->customTransitionAt()&&g->customIdentityInUse()==second.id);
+            perform({false,2,120,48000});for(auto& channel:ledger)for(int n:channel)CHECK(n==0);verified=true;break;
+        }
+    }CHECK(verified);
+    puts("Custom pending backward seek: no old motif deadline, requested identity adopted, balanced note ownership");
+}
 int main(){
     std::vector<CustomIdentity> captured;int motifs=0;
     for(int profile=0;profile<8;++profile){Settings s;selectStyle(s,static_cast<ProfileId>(profile));s.x=.4f;s.y=.78f;s.z=.65f;s.melody=true;s.scene=false;s.automaticDevelopment=true;
@@ -74,6 +88,7 @@ int main(){
         }
         std::cout<<"Custom transition "<<meter.first<<"/"<<meter.second<<" bpm "<<bpm<<": "<<a.size()<<" events, "<<differences<<" sample roundings, max "<<maximum<<"\n";
     }
+    pendingBackwardSeek(captured[3],captured[5]);
     Settings empty;empty.customField=true;CHECK(render(empty,2).ons==0);
     puts("CustomIdentity: eight heard styles, relocation, block sizes, density, twelve keys, note ownership passed");
 }
