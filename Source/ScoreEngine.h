@@ -389,7 +389,11 @@ public:
         float total = 0.0f;
         for (float v : w) total += v;
         if (total <= 0.0f) return EntryAll;
-        const float r = (float) (hash3 ((uint32_t) s.seed, (uint32_t) s.variation, 1301u) % 100000u) / 100000.0f * total;
+        composition::MaterialHash context;context.add(static_cast<int>(s.profile));
+        context.add(static_cast<int>(std::lround(s.x*127)));context.add(static_cast<int>(std::lround(s.y*127)));context.add(static_cast<int>(std::lround(s.z*127)));
+        for(int layer=0;layer<kNumLayers;++layer)context.add(ok(layer));
+        const auto choice=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,context.value,0,1301u):hash3(s.seed,s.variation,1301u);
+        const float r = (choice % 100000u) / 100000.f * total;
         float acc = 0.0f;
         for (int e = 1; e < kNumEntries; ++e) { acc += w[e]; if (r < acc) return e; }
         return EntryPad;
@@ -430,7 +434,25 @@ public:
     static bool layerActive (const Settings& s, int layer) { return muteSoloOk (s, layer) && levelOn (s, layer); }
 
     // Ab welchem Anteil der besten Passung eine Wendung in Frage kommt (Abwechslung 0 = nur die beste)
-    static float keepRatio (const Settings& s) { return 1.0f - 0.85f * std::clamp (s.variety, 0.0f, 1.0f); }
+    static float keepRatio (const Settings& s)
+    {
+        if(!s.automaticDevelopment)return 1.f-.85f*std::clamp(s.variety,0.f,1.f);
+        // Local vocabulary geometry, not a fixed replacement for VARIETY.
+        // Near a sparse anchor the next distinct neighbour sets the scale;
+        // between anchors the actual ambiguity widens the suitable cloud.
+        const auto* table=wendungTable(s.genre,s.profile);const int count=wendungCount(s.genre,s.profile);
+        int closest=-1;float best=0.f;
+        for(int i=0;i<count;++i){const float fit=weight(table[i],s);if(fit>best){best=fit;closest=i;}}
+        if(closest<0)return 1.f;
+        float separation=.05f;
+        for(int i=0;i<count;++i)if(i!=closest&&weight(table[i],s)>0.f){
+            const float dx=table[i].x-table[closest].x,dy=.7f*(table[i].y-table[closest].y),dz=.8f*(table[i].z-table[closest].z);
+            const float d=dx*dx+dy*dy+dz*dz;
+            if(d>1.e-8f)separation=std::min(separation,d);
+        }
+        const float ambiguity=-.05f*std::log(std::max(best,std::numeric_limits<float>::min()));
+        return std::exp(-std::min(.05f,separation+ambiguity)/.05f);
+    }
 
     // Wendungen, die an der aktuellen Stelle in Frage kommen, nach Passung sortiert
     static int candidates (const Settings& s, int* out, int maxOut)
@@ -574,7 +596,7 @@ public:
         if(interpretation.valid&&previousSettings){const auto& old=*previousSettings;
             const bool pointChanged=s.x!=old.x||s.y!=old.y||s.z!=old.z;
             if((pointChanged&&(!s.automaticDevelopment||!interpretationAllowed(interpretation,s,true)))
-                ||s.automaticDevelopment!=old.automaticDevelopment||s.variation!=old.variation||s.profile!=old.profile||s.custom!=old.custom||s.key!=old.key)interpretation={};
+                ||s.automaticDevelopment!=old.automaticDevelopment||(!s.automaticDevelopment&&s.variation!=old.variation)||s.profile!=old.profile||s.custom!=old.custom||s.key!=old.key)interpretation={};
         }
         if(previousSettings&&s.automaticDevelopment!=previousSettings->automaticDevelopment){materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};}
         const bool configurationChanged=!previousSettings||!sameSettings(*previousSettings,s);
@@ -732,9 +754,9 @@ private:
             ||a.swing!=b.swing
             ||a.automaticDevelopment!=b.automaticDevelopment
             ||a.policy.material.leastReuseWeight!=b.policy.material.leastReuseWeight||a.policy.material.continuityWeight!=b.policy.material.continuityWeight||a.policy.material.movementRetention!=b.policy.material.movementRetention
-            ||a.variation!=b.variation
+            ||(!a.automaticDevelopment&&a.variation!=b.variation)
             ||a.change!=b.change
-            ||a.variety!=b.variety
+            ||(!a.automaticDevelopment&&a.variety!=b.variety)
             ||a.genre!=b.genre
             ||a.dynamics!=b.dynamics
             ||a.ccDynamics!=b.ccDynamics
@@ -949,7 +971,7 @@ private:
         const long long bs = barsSince (time);
         const bool barStart = time % musicaltime::fromGridStep(meter.len) == musicaltime::Tick{};
         sceneBarNow = (int) std::clamp (bs, 0LL, 1LL << 30);
-        const long long autoKey = ((long long) s.seed << 12) ^ ((long long) s.variation << 2) ^ (long long) s.genre;
+        const long long autoKey = ((long long) s.seed << 12) ^ ((long long) (s.automaticDevelopment?static_cast<int>(s.profile):s.variation) << 2) ^ (long long) s.genre;
         if (fresh || autoKey != autoSeed) { autoValue = autoEntry (s); autoSeed = autoKey; }
         const int e = s.entry == EntryAuto ? autoValue : s.entry;
         entryInUse = e;
@@ -2097,7 +2119,10 @@ private:
         return note;
     }
 
-    int hashInt (uint32_t salt, long long a) const { return (int) (hash3 ((uint32_t) cur->variation, (uint32_t) a, salt) & 0x7fffffff); }
+    uint32_t musicalChoice(const Settings& s,int64_t position,uint32_t purpose)const
+    {return composition::MaterialExperience::draw(s.seed,hasWendung()?developmentHarmonyContent(W(),s):static_cast<uint64_t>(s.profile),position,purpose);}
+    int hashInt (uint32_t salt, long long a) const
+    {return static_cast<int>((cur->automaticDevelopment?musicalChoice(*cur,a,salt):hash3(cur->variation,static_cast<uint32_t>(a),salt))&0x7fffffff); }
 
     bool fieldAccompaniment(const Settings& s)const
     {return s.genre==GenreScore&&s.policy.accompaniment.fieldAndOstinato;}
@@ -2554,7 +2579,7 @@ private:
 
     int jitter (long long k, int layer, int range) const
     {
-        return (int) (hash3 ((uint32_t) cur->variation, (uint32_t) k, (uint32_t) layer) % (uint32_t) (2 * range + 1)) - range;
+        return (int) ((cur->automaticDevelopment?musicalChoice(*cur,k,static_cast<uint32_t>(layer)+2003u):hash3(static_cast<uint32_t>(cur->variation),static_cast<uint32_t>(k),static_cast<uint32_t>(layer))) % (uint32_t) (2 * range + 1)) - range;
     }
 
     static int padLow (const Settings& s)  { return 62 + (int) std::lround (s.x * 6.0f); }   // Flaeche: mittlere Lage
@@ -2741,7 +2766,7 @@ private:
         const int oct=12*s.octave[kFlaeche];
         const int lo=s.rangeOn[0]?s.rangeLo[0]-oct:std::max(-oct,padLow(s)-18);
         const int hi=s.rangeOn[0]?s.rangeHi[0]-oct:std::min(127-oct,padLow(s)+24);
-        const auto mode=s.policy.chords.cycle[static_cast<size_t>((p.phrase+s.variation-1)%s.policy.chords.cycle.size())];
+        const auto mode=s.policy.chords.cycle[static_cast<size_t>((p.phrase+(s.automaticDevelopment?musicalChoice(s,sceneTime.value,1901u):s.variation-1))%s.policy.chords.cycle.size())];
         uint64_t signature=planKey;auto mix=[&](int n){signature^=static_cast<uint32_t>(n);signature*=1099511628211ull;};
         mix(static_cast<int>(mode.population));mix(static_cast<int>(mode.spacing));mix(s.policy.chords.minimumOpenSpan);mix(s.policy.chords.maximumOpenSpan);mix(cap.polyphony);
         // Root support is admitted only for an unchanged, sustained bass tone.
@@ -4029,7 +4054,7 @@ private:
             if (pc == rootPc) score += 1.5f;                       // Grundton hat der Bass
             if (s.x < 0.4f && d > 0) score += 0.5f;                // dunkel: eher abwaerts
             if (s.x > 0.6f && d < 0) score += 0.5f;                // hell: eher aufwaerts
-            score += (float) (hash3 ((uint32_t) s.variation, (uint32_t) (k * 16 + n), 401u) % 100u) / 250.0f;
+            score += (float) ((s.automaticDevelopment?musicalChoice(s,k*16+n+voice(output).note*2048,401u):hash3(static_cast<uint32_t>(s.variation),static_cast<uint32_t>(k*16+n),401u)) % 100u) / 250.0f;
             if (score < bestScore) { bestScore = score; best = n; }
         }
         return best >= 0 ? best : place (s.key + c.root + sh.iv[std::min (1, sh.n - 1)], a);
@@ -4103,7 +4128,7 @@ private:
         const int rate = yc < 0.45f ? 4 : 2;
         if ((time-p.phraseStartTime) % (musicaltime::sixteenth*rate) != musicaltime::Tick{}) return {};
         const int slot = (int) (((time-p.phraseStartTime) / (musicaltime::sixteenth*rate)) % 8);
-        const auto figure=hash3 ((uint32_t) s.variation, 17u, 523u) % 6;
+        const auto figure=(s.automaticDevelopment?musicalChoice(s,p.phraseStartTime.value,523u):hash3(static_cast<uint32_t>(s.variation),17u,523u)) % 6;
         const int* fig = figures[figure];
         observeStock(OutCounter,OutCounter,composition::MaterialKind::hook,static_cast<int>(figure));
         const Chord c = chordFor (p, kGegenstimme, s);

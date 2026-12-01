@@ -114,7 +114,7 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
  }
  // A real echo is an explicit request, never an accidental catalog lookup.
  if(s.policy.sequences.echo&&ordinal%4==3&&figureHistory.count&&time-figureHistory.tones[figureHistory.count-1].at<4*musicaltime::quarter){
-  const int operation=static_cast<int>((ordinal/4+s.variation)%4),wanted=operation==1?1:operation==2?3:2;
+  const int operation=static_cast<int>((ordinal/4+(s.automaticDevelopment?musicalChoice(s,figureHistory.tones[figureHistory.count-1].at.value,2011u):s.variation))%4),wanted=operation==1?1:operation==2?3:2;
   if(figureHistory.count>=wanted){const int first=figureHistory.count-wanted;const auto& initial=figureHistory.tones[first];
    SequenceSource echo=s.policy.sequences.events[0];echo.id=4301+operation;echo.reference="DS-TO echo";echo.count=echo.tones=wanted;echo.contextMask=initial.context;echo.major=initial.major;echo.sourceIntents=true;
    echo.period={};for(int n=0;n<wanted;++n){const auto& heard=figureHistory.tones[first+n];echo.pitches[n]=heard.pitch-initial.base;echo.functions[n]=heard.intent;
@@ -480,7 +480,7 @@ void renderSequences(musicaltime::Tick time,const Settings& s,int offset,EventLi
    }
    if(reserved)continue; // Reserve a complete cell, never randomly chop its notes.
   }
-  if(!LayerCycle::active(slot,time,use.origin,cycle,layerY(s,kOutputLayer[outputs[slot]]),s.z,static_cast<uint32_t>(s.variation+17*slot)))continue;
+  if(!LayerCycle::active(slot,time,use.origin,cycle,layerY(s,kOutputLayer[outputs[slot]]),s.z,(s.automaticDevelopment?musicalChoice(s,use.origin.value,static_cast<uint32_t>(2017+slot)):static_cast<uint32_t>(s.variation+17*slot))))continue;
   if(figureEvent.replyTo==outputs[slot]&&time>=figureEvent.replyBegin&&time<figureEvent.replyEnd)continue;
   auto hit=use.source->attack(i,time,use.origin);const int note=use.base+use.source->pitch(use.tone(time,i),time,use.origin);
   if(use.source->frozen(time,use.origin)){
@@ -500,7 +500,7 @@ void renderSequences(musicaltime::Tick time,const Settings& s,int offset,EventLi
  }
  // JC-R001 quarter pulse (480-tick gates), only as an eligible short harmony layer.
  if(s.policy.sequences.chordPulse&&on[kFlaeche]&&s.padPattern==PadAuto&&s.y>=.55f&&s.z<=.4f&&s.channel[OutPadShort]!=s.channel[OutPadLong]&&time%musicaltime::quarter==musicaltime::Tick{}
-   &&LayerCycle::active(1,time,sceneTime,16*musicaltime::sixteenth,s.y,s.z,s.variation+3))
+   &&LayerCycle::active(1,time,sceneTime,16*musicaltime::sixteenth,s.y,s.z,s.automaticDevelopment?musicalChoice(s,sceneTime.value,2027u):s.variation+3))
   padChord(locate(time),s,OutPadShort,offset,time+musicaltime::Tick{480},static_cast<int>(48+35*s.y),out);
  renderFigureEvent(time,s,offset,out);renderLeadEvent(time,s,offset,out);
  sequenceEmission=saved;
