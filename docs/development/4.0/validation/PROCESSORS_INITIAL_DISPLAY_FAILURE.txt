@@ -1,0 +1,75 @@
+Test project /workspace/work/stromscore-4-build
+      Start 74: ProcessorOwnership
+      Start 81: ProcessorStylesV4
+ 1/23 Test #74: ProcessorOwnership ...............   Passed    0.10 sec
+      Start 75: ProcessorChannels
+ 2/23 Test #81: ProcessorStylesV4 ................   Passed    0.17 sec
+ 3/23 Test #75: ProcessorChannels ................   Passed    0.97 sec
+      Start 76: ProcessorNativeRouting
+ 4/23 Test #76: ProcessorNativeRouting ...........   Passed    4.20 sec
+      Start 77: ProcessorState
+ 5/23 Test #77: ProcessorState ...................   Passed    2.07 sec
+      Start 78: ProcessorProductionReadiness
+ 6/23 Test #78: ProcessorProductionReadiness .....   Passed    3.61 sec
+      Start 79: Processor
+ 7/23 Test #79: Processor ........................   Passed    9.45 sec
+      Start 80: ProcessorProfileSwitch
+ 8/23 Test #80: ProcessorProfileSwitch ...........   Passed    6.01 sec
+      Start 82: ProcessorPedals
+ 9/23 Test #82: ProcessorPedals ..................   Passed    4.56 sec
+      Start 83: ProcessorMorricone
+10/23 Test #83: ProcessorMorricone ...............   Passed    2.43 sec
+      Start 84: ProcessorCarpenter
+11/23 Test #84: ProcessorCarpenter ...............   Passed    3.94 sec
+      Start 85: ProcessorHerrmann
+12/23 Test #85: ProcessorHerrmann ................   Passed    8.94 sec
+      Start 86: ProcessorHerrmannActivity
+13/23 Test #86: ProcessorHerrmannActivity ........   Passed   21.05 sec
+      Start 87: ProcessorCcOutput
+14/23 Test #87: ProcessorCcOutput ................   Passed    0.85 sec
+      Start 88: ProcessorGoldsmith
+15/23 Test #88: ProcessorGoldsmith ...............   Passed   15.49 sec
+      Start 89: ProcessorDarkSynth
+16/23 Test #89: ProcessorDarkSynth ...............   Passed    4.31 sec
+      Start 90: ProcessorHerrmannArQuiet
+17/23 Test #90: ProcessorHerrmannArQuiet .........   Passed   14.34 sec
+      Start 91: ProcessorWilliamsMotifs
+18/23 Test #91: ProcessorWilliamsMotifs ..........   Passed    3.71 sec
+      Start 92: ProcessorStichModes
+19/23 Test #92: ProcessorStichModes ..............   Passed   10.72 sec
+      Start 93: ProcessorDrums
+20/23 Test #93: ProcessorDrums ...................   Passed    4.12 sec
+      Start 94: ProcessorDrumGui
+21/23 Test #94: ProcessorDrumGui .................***Failed    0.06 sec
+Traceback (most recent call last):
+  File "/workspace/work/stromscore-final/scripts/headless_realtime.py", line 10, in <module>
+    d=x.XOpenDisplay(os.environ.get('DISPLAY',':99').encode());assert d,'X11 display unavailable'
+                                                                      ^
+AssertionError: X11 display unavailable
+
+      Start 95: ProcessorCallout
+22/23 Test #95: ProcessorCallout .................***Failed    0.05 sec
+Traceback (most recent call last):
+  File "/workspace/work/stromscore-final/scripts/headless_realtime.py", line 10, in <module>
+    d=x.XOpenDisplay(os.environ.get('DISPLAY',':99').encode());assert d,'X11 display unavailable'
+                                                                      ^
+AssertionError: X11 display unavailable
+
+      Start 96: ProcessorProductionStress
+23/23 Test #96: ProcessorProductionStress ........***Failed    0.05 sec
+Traceback (most recent call last):
+  File "/workspace/work/stromscore-final/scripts/headless_realtime.py", line 10, in <module>
+    d=x.XOpenDisplay(os.environ.get('DISPLAY',':99').encode());assert d,'X11 display unavailable'
+                                                                      ^
+AssertionError: X11 display unavailable
+
+
+87% tests passed, 3 tests failed out of 23
+
+Total Test time (real) = 121.04 sec
+
+The following tests FAILED:
+	 94 - ProcessorDrumGui (Failed)
+	 95 - ProcessorCallout (Failed)
+	 96 - ProcessorProductionStress (Failed)
+Errors while running CTest

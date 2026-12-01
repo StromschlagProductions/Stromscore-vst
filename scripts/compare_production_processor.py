@@ -13,4 +13,4 @@ for(p,g),b,s in itertools.product([(p,0)for p in range(7)]+[(0,1)],(64,128,256,5
  assert pair[0]==pair[1],(args,pair)
  records.append(dict(args=args,digest=pair[0]))
  if len(records)%40==0:print(len(records),flush=True)
-Path(sys.argv[3]).write_text(json.dumps(dict(reference='5ed30a1',passed=len(records),comparison='Complete actual-processor event-stream deterministic hashes (not just note counts); 48 kHz, aligned render end',cases=records),indent=2)+'\n')
+Path(sys.argv[3]).write_text(json.dumps(dict(reference=sys.argv[4] if len(sys.argv)>4 else '5ed30a1',passed=len(records),comparison='Complete actual-processor event-stream deterministic hashes (not just note counts); 48 kHz, aligned render end',cases=records),indent=2)+'\n')
