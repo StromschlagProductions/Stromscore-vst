@@ -1,0 +1,1330 @@
+[
+  {
+    "style": 0,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          44,
+          44
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          4,
+          8
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          192,
+          128
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          392,
+          392
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          38,
+          38
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          16,
+          13
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          20,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 0,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          44,
+          37
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          152,
+          152
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          28,
+          8
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          64,
+          128
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          448,
+          416
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          38,
+          38
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          12,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          10,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 1,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          512,
+          512
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          16,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          84,
+          56
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          96,
+          96
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          22,
+          22
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          17,
+          17
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          20,
+          20
+        ],
+        "note_timing_pitch_ends_equal": true
+      }
+    ]
+  },
+  {
+    "style": 1,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          528,
+          560
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          28,
+          27
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          58,
+          29
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          96,
+          90
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          22,
+          22
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          21,
+          21
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          17,
+          7
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          20,
+          20
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 2,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          37,
+          37
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          16,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          104,
+          184
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          25,
+          27
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          16,
+          10
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          6,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 2,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          24,
+          52
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          16,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          96,
+          168
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          20,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          12,
+          8
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          10,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 3,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          544,
+          928
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          185,
+          163
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          316,
+          320
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          22,
+          22
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          25,
+          26
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          20,
+          9
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          15,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 3,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          31,
+          41
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          384,
+          508
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          0,
+          11
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          196,
+          119
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          340,
+          344
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          22,
+          22
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          28,
+          26
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          15,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          12,
+          8
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 4,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          45,
+          45
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          16,
+          16
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          424,
+          424
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          22,
+          22
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          18,
+          15
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          15,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 4,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          40,
+          35
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          16,
+          17
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          424,
+          392
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          22,
+          22
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          18,
+          14
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          15,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 5,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          40,
+          40
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          260,
+          216
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          132,
+          92
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          11,
+          19
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          280,
+          336
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          20,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 5,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          18,
+          18
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          1,
+          1
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          223,
+          216
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          88,
+          92
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          12,
+          20
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          19,
+          19
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          216,
+          368
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          15,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 6,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          210,
+          216
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          384,
+          384
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          37,
+          40
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          392,
+          424
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          4,
+          4
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          24,
+          24
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          10,
+          9
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          20,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 6,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          192,
+          219
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          390,
+          384
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          37,
+          33
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          0,
+          0
+        ],
+        "note_timing_pitch_ends_equal": true
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          374,
+          363
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          7,
+          4
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          28,
+          25
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          12,
+          6
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          19,
+          16
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 7,
+    "variety": 0.1,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          28,
+          29
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          256,
+          256
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          10,
+          5
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          192,
+          288
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          512,
+          512
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          31,
+          34
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          40,
+          36
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          96,
+          96
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          15,
+          12
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  },
+  {
+    "style": 7,
+    "variety": 1.0,
+    "bars": 32,
+    "variations": [
+      1,
+      2
+    ],
+    "roles": [
+      {
+        "output": 0,
+        "note_ons": [
+          0,
+          15
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 1,
+        "note_ons": [
+          784,
+          256
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 2,
+        "note_ons": [
+          0,
+          20
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 3,
+        "note_ons": [
+          320,
+          216
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 4,
+        "note_ons": [
+          512,
+          480
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 5,
+        "note_ons": [
+          41,
+          38
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 6,
+        "note_ons": [
+          40,
+          36
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 7,
+        "note_ons": [
+          80,
+          66
+        ],
+        "note_timing_pitch_ends_equal": false
+      },
+      {
+        "output": 8,
+        "note_ons": [
+          15,
+          10
+        ],
+        "note_timing_pitch_ends_equal": false
+      }
+    ]
+  }
+]
