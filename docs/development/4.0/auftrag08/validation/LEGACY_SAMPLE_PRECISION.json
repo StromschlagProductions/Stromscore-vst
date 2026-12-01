@@ -1,0 +1,16 @@
+{
+  "base": "d6d4e29",
+  "probe": "tools/custom08_time_probe.cpp",
+  "bpm": 97,
+  "blocks": [
+    128,
+    1024
+  ],
+  "events": [
+    2640,
+    2640
+  ],
+  "different_samples": 4,
+  "maximum_sample_difference": 1,
+  "same_notes_order_cc": true
+}

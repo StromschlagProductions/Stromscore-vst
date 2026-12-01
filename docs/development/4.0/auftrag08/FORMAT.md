@@ -1,6 +1,6 @@
 # Custom-Feldformat 1
 
-Endung `.stromscore-field`, UTF-8-XML (`CUSTOM_LIBRARY`, `version=1`, `ppq=960`). Ein Feldexport enthält das aktive Feld samt sämtlichen darin verwendeten musikalischen Werten. Unbenutzte persönliche Favoriten werden nicht mit exportiert. Projektzustände enthalten die gesamte lokale Bibliothek mit aktiver Feldauswahl. Mehrere Felder und Merkliste sind instanzbezogen.
+Endung `.stromscore-field`, UTF-8-XML (`CUSTOM_LIBRARY`, `version=1`, `ppq=960`). Ein Feldexport enthält das aktive Feld samt sämtlichen darin verwendeten musikalischen Werten. Unbenutzte persönliche Favoriten werden nicht mit exportiert. Projektzustände enthalten die gesamte lokale Bibliothek mit aktiver Feldauswahl. `CUSTOM_HELD` erhält bei HARMONIE HALTEN das tatsächlich gebundene Material als eigenen validierten Wert, unabhängig von der momentanen Zeigerposition und ohne Transport-/Stimmen-Cursor. Mehrere Felder und Merkliste sind instanzbezogen.
 
 Ein `POINT` enthält Namen, XY-Adresse, Kennzeichen für manuelle Platzierung und ein eigenständiges `MATERIAL`. Ein `FAVORITE` enthält Namen und ebenfalls einen Materialwert. Punktkopien bleiben erhalten, wenn der zugehörige Eintrag aus der Merkliste gelöscht wird. Namen und Punktadressen beeinflussen nicht die musikalische Identität.
 

@@ -1,3 +1,25 @@
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 08 abgeschlossen
+
+Ausschließlich `/workspace/work/stromscore-final`, `develop/stromscore-4.0`. Basis `d6d4e29`, Runtime-Commits `12a1aba`, `27215c2`, abschließend **`79bd7ea`**. Source-Baum **`c968dd4a5a0b8b93431a96730f6ec396c121d5a5`**. Die nachfolgenden Abschnitte sind historische Übergaben; maßgeblich ist dieser oberste Abschnitt.
+
+MERKEN erfasst physisch beigetragenes Kernmaterial; zwölf kürzlich gehörte Materialfamilien. Portable musikalische Werte mit konkreter Harmonik/Farben, Figurenreferenzen, abgeschlossenen Motiven und musikalischem Quellkontext, keine Parameterpreset-/MIDI-Loop-Sammlung oder Generatorabbilder. Aufnahme ohne mutierende Auswahlabfragen. Ein stummer Import allein gilt nicht als gehörte Musik.
+
+CUSTOM ist zusätzliche GUI-Auswahl und nutzt intern den vorhandenen gemeinsamen Generator und acht Herkunftsstile. Separater Builder: wählen, hinzufügen, benennen, frei verschieben, entfernen, automatisch verteilen/manuelle Positionen bewahren, mehrere Felder und Dateiaustausch. Neue Punkte sind zunächst automatisch verteilbar; Ziehen markiert manuelle Platzierung. Feldadresse und musikalische Identität getrennt. Tatsächliche Voronoi-Einflussbereiche; keine zufällige Favoritenvermischung.
+
+UNRUHE, DICHTE, Tonart/Tempo, Mute/Solo, manuelle Entscheidungen und Instrumentengrenzen erhalten. Übergabe nach tatsächlich begonnenen Figuren und am Takt; vorhandene Ownership/Dispatcher. Identische Grundlagen können weiterliegen. HARMONIE HALTEN bindet im Custom-Feld die ganze Spielart; ihr Material wird auch bei anders positioniertem Zeiger zuverlässig im Projekt wiederhergestellt. ALTERNATIVE/ZURÜCK verändern keine gespeicherten Favoriten. Bei Seek keine vergangenen Motivfenster als Wartezeit übernehmen.
+
+Format `.stromscore-field`, Schema1/960PPQ. Projekt enthält Bibliothek/aktive Auswahl und gegebenenfalls gehaltene Spielart. Validierung/Dateioperationen außerhalb des Audiothreads, atomarer Leserbesitz für unveränderliche Dokumente; keine neuen Callback-Allokationen/Dateioperationen/blockierenden Sperren. Maschinenlesbare JSON-Feldbeschreibung vorhanden, keine Netzwerkverbindung.
+
+**Prüfungen:** sechs gezielte Gruppen bestanden (Kern/Custom-Prozessor/Stilzustand/Dichte+Hold/ALT+BACK/bestehende GUI),64/64 bytegleiche normale MIDI-/CC-Renderings gegen07. Acht tatsächliche Stile, zwölf Tonarten,3/8/5/8/7/8,97/120/143.5BPM, Positionierung, Source-Kontext, Motive, eigene Akkorde/manuelle Figuren, State/Datei/Instanzen, stummer Import, Callback-Heapwächter, Notenbilanz, tatsächliche Noten+CC-Live-/Exportgleichheit einschließlich Custom-Fahrt, beide Themes und echte Builderaktionen geprüft. Custom-Seekfehler reproduziert (altes Fenster bisTick23040 nach Sprung aufTick1920), gezielt korrigiert und regressionsgeprüft.
+
+Grenzen: keine eingefrorene musikalische Vorgeschichte/kein alter MIDI-Loop; nur abgeschlossene Motive werden als vollständig gespeichert. Lange Figuren können die Übergabe verzögern. Katalogkompatible Referenzen notwendig; keine stille Ersatzmusik bei ungültigen Dateien. Dichte-/Instrumenten-/Benutzergrenzen können Bestandteile pausieren lassen. Bei gebrochenen Samplegrenzen maximal ein Sample Rundungsabweichung bereits im unveränderten `d6d4e29` nachgewiesen; keine globale Scheduleränderung dafür. Keine automatische kollisionsfreie Beschriftung sehr dichter Felder. Musikalische Anwenderabnahme bleibt offen.
+
+Bericht `docs/development/4.0/IMPLEMENTATION_08.md`, Format `auftrag08/FORMAT.md`, Prüfnachweis `auftrag08/QUALIFICATION.json`, Screenshots und tatsächliches Austauschfeld unter `auftrag08/validation/`.
+
+**Verbindlich:** nur gezielte lokale Prüfungen; keine vollständigen Linux-/Windows-/Sanitizerzyklen, kein Installationspaket, kein Release/Tag/Main-/Homepage-/Bundle-Eingriff. Umfassende Prüfungen erst am ausdrücklich beauftragten Meilenstein. Auftrag08 beenden; Expression, Remote und sonstige Folgefunktionen nicht eigenständig beginnen.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 07 abgeschlossen
 
 Repository `/workspace/work/stromscore-final`, ausschließlich `develop/stromscore-4.0`. Basis `d09c358`. Runtime-Commits `9fb16f5`, `1efb03e`, final **`f54236d`**. Bericht `docs/development/4.0/IMPLEMENTATION_07.md`, exakter Prüfstand `auftrag07/QUALIFICATION.json`, MIDI/Messdaten im selben Bereich.

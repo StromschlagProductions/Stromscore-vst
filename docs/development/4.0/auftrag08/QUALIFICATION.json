@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-01",
+  "branch": "develop/stromscore-4.0",
+  "version": "4.0 DEV",
+  "base": "d6d4e29",
+  "runtime_commit": "79bd7ea967b0b2a8bcb5ca16d639928b628def07",
+  "source_tree": "c968dd4a5a0b8b93431a96730f6ec396c121d5a5",
+  "data_tree_unchanged": "9154f980e3fb5b03d6aa70e3c12fec7278131f6d",
+  "targeted": [
+    {
+      "name": "CustomIdentity",
+      "passed": true,
+      "source": "79bd7ea",
+      "log": "validation/CustomIdentity.log"
+    },
+    {
+      "name": "ProcessorCustomStyle",
+      "passed": true,
+      "source": "79bd7ea",
+      "log": "validation/ProcessorCustomStyle.log"
+    },
+    {
+      "name": "StyleStateRegression",
+      "passed": true,
+      "seconds": 1.271
+    },
+    {
+      "name": "DensityHoldCoexistence",
+      "passed": true,
+      "seconds": 1.45
+    },
+    {
+      "name": "AlternativeBackRegression",
+      "passed": true,
+      "seconds": 1.482
+    },
+    {
+      "name": "NormalGuiCoexistence",
+      "passed": true,
+      "seconds": 3.231
+    }
+  ],
+  "reused_coexistence_source": "27215c2; subsequent runtime change exclusively discards Custom handoff windows at transport jumps",
+  "normal_midi_cc_byte_exact_cases": 64,
+  "normal_regression_source": "27215c2; same unchanged normal performers after Custom-only seek fix",
+  "profiles": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "transpositions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "meters": [
+    "4/4",
+    "3/8",
+    "5/8",
+    "7/8"
+  ],
+  "transition_tempi": [
+    97,
+    120,
+    143.5
+  ],
+  "legacy_sample_precision": {
+    "base": "d6d4e29",
+    "probe": "tools/custom08_time_probe.cpp",
+    "bpm": 97,
+    "blocks": [
+      128,
+      1024
+    ],
+    "events": [
+      2640,
+      2640
+    ],
+    "different_samples": 4,
+    "maximum_sample_difference": 1,
+    "same_notes_order_cc": true
+  },
+  "coverage": [
+    "physical contribution rather than planned-only source",
+    "silent import does not enter heard history",
+    "12 recent material families",
+    "independent voice material; original motif identity retained",
+    "XY relocation retains output and source context",
+    "source-context changes receive distinct favorite identifiers",
+    "eight styles; source references and harmonic colors",
+    "own chord sequences and explicit patterns",
+    "density; Mute/Solo; manual overrides",
+    "field/project roundtrip; invalid references rejected",
+    "held favorite restored with pointer at a different point",
+    "Custom drive actual notes+CC live/export at 128 and 1024 samples",
+    "pending backward seek does not retain previous motif deadline",
+    "independent instances; guarded callback C/C++ heap; balanced note ownership",
+    "actual GUI controls in both themes; square pads; add/move/rename/remove/auto-distribute"
+  ],
+  "binaries": {
+    "ProcessorTests": "2ffb405bbb2fcc768e4a846489f0b142f12efd362ea3615940dd2e0d36560a4d",
+    "CustomIdentityTests": "6243a4996150546a3ff94571b8adc7f3e9c38ef49fddd9c2084d47e08fc4df8d"
+  },
+  "not_run": [
+    "full Linux suite",
+    "Windows CI",
+    "ASan/UBSan full suite",
+    "pluginval",
+    "VST3 installer/package"
+  ],
+  "release": false,
+  "tag": false
+}
