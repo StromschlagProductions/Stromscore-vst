@@ -1,6 +1,7 @@
 #pragma once
 #include "PluginProcessor.h"
 #include "DrumEditor.h"
+#include "CustomStyleEditor.h"
 
 // Onboard-Hilfe: formatierter Text, scrollbar in einem Viewport (wie bei den anderen Stromschlag-Plugins)
 class HelpView : public juce::Component
@@ -63,6 +64,7 @@ public:
     struct HoverItem { juce::String name; float x = 0, y = 0; };
     HoverItem hover[3];
     int numHover = 0;
+    bool customField=false;stromscore::customstyle::Field customPoints;
     void paint (juce::Graphics& g) override;
     void mouseDown (const juce::MouseEvent& e) override
     {
@@ -441,6 +443,8 @@ private:
     // Panels/attachments may reference processor and look; destroy synchronously before either.
     std::unique_ptr<juce::Component> calloutContent;
     std::unique_ptr<juce::CallOutBox> calloutWindow;
+    CustomStyleEditor customView;juce::TextButton rememberButton,builderButton;
+    uint64_t customUiRevision=UINT64_MAX;
     DrumEditor drumsView;
     juce::TextButton drumButton;
     struct DrumLamp final:juce::Component {

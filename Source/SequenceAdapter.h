@@ -14,6 +14,7 @@ void prepareLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventL
  int exposition=0;for(int i=0;i<s.policy.sequences.eventCount;++i)if(static_cast<unsigned>(s.policy.sequences.events[i].id)==material.vocabularyId)exposition=s.policy.sequences.events[i].exposition;
  const auto chord=chordFor(locate(begin),kMelodie,s);float best=-1;FigureEventPlan chosen;
  for(int i=0;i<s.policy.sequences.leadCount;++i){const auto& source=s.policy.sequences.leads[i];
+  if(s.customField&&s.favorite.events[1]&&source.id!=s.favorite.events[1])continue;
   // Explicit seed-to-full-figure relation. This does not activate a disabled HM.
   if(source.expansionOnly&&(!material.complete||memory.reference.value<0||source.id!=exposition))continue;
   const float xyz[]={s.x,layerY(s,kMelodie),s.z};float distance=0;for(int d=0;d<3;++d){const float delta=xyz[d]-(source.domains[d][0]+source.domains[d][1])*.5f;distance+=delta*delta;}
@@ -134,7 +135,8 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
  }
  begin=contextual?time:sceneTime+window*ordinal+4*musicaltime::quarter;
  if(best<0){
-  for(int i=0;i<s.policy.sequences.eventCount;++i){const auto& source=s.policy.sequences.events[i];const float xyz[]={s.x,layerY(s,kAkzent),s.z};float distance=0;
+  for(int i=0;i<s.policy.sequences.eventCount;++i){const auto& source=s.policy.sequences.events[i];
+   if(s.customField&&s.favorite.events[0]&&source.id!=s.favorite.events[0])continue;const float xyz[]={s.x,layerY(s,kAkzent),s.z};float distance=0;
    for(int d=0;d<3;++d){const float delta=xyz[d]-(source.domains[d][0]+source.domains[d][1])*.5f;distance+=delta*delta;}
    const auto content=s.automaticDevelopment?musicalContent(source):0;
    const auto draw=s.automaticDevelopment?MaterialExperience::draw(s.seed,content,ordinal,1601u):static_cast<uint32_t>(hashInt(1601+static_cast<unsigned>(ordinal),source.id));
@@ -342,6 +344,7 @@ composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Se
  const auto c=chordFor(locate(time),kOutputLayer[output],s);
   float best=-1;SequenceUse chosen;
   for(int material=0;material<s.policy.sequences.count;++material){const auto& source=s.policy.sequences.sources[material];
+   if(s.customField&&s.favorite.idea.sequences[slot]&&source.id!=s.favorite.idea.sequences[slot])continue;
    if(source.bass!=(slot==0)||(source.outputs&&!(source.outputs&(1u<<output))))continue;
    const float coords[]={s.x,layerY(s,kOutputLayer[output]),s.z};bool domain=true;
    float distance=0;

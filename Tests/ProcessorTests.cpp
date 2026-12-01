@@ -214,10 +214,12 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "AlternativeProcessorTests.h"
 #include "HarmonyLockProcessorTests.h"
 #include "DensityProcessorTests.h"
+#include "CustomStyleProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--custom")return testCustomStyleProcessor(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--density")return testDensityProcessor();
     if(argc==2&&std::string(argv[1])=="--alternatives")return testAlternativeProcessor();
     if(argc>=2&&std::string(argv[1])=="--harmony-lock")return testHarmonyLockProcessor();
@@ -1225,7 +1227,7 @@ int main(int argc,char** argv)
             for(auto* child:c.getChildren())find(*child);
         };find(*editor);
         CHECK(profile&&mood&&label&&!score&&!pop);
-        CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
+        CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())+1&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
         const int visibleIds[]={0,3,1,6,2,4,5,7};
         for(int i=0;i<8;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
         for(int i=0;i<8;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}

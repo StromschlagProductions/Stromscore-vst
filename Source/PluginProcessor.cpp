@@ -52,6 +52,7 @@ juce::StringArray StromscoreProcessor::profileNames()
 {
     juce::StringArray names;
     for(const auto& profile:stromscore::composition::compositionProfiles)names.add(profile.name);
+    names.add("CUSTOM");
     return names;
 }
 
@@ -327,8 +328,13 @@ void StromscoreProcessor::reset()
 stromscore::Settings StromscoreProcessor::currentSettings() const
 {
     stromscore::Settings s;
-    const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,juce::roundToInt(pProfile->load()));
+    const int requestedProfile=juce::roundToInt(pProfile->load());
+    const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,requestedProfile);
     stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
+    s.customField=requestedProfile==8;
+    if(s.customField){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];
+        const int point=stromscore::customstyle::nearest(field,axisLive[0].load(),axisLive[1].load());
+        if(point>=0){s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}}
     s.key = juce::roundToInt (pKey->load());
     s.x = axisLive[0].load(); s.y = axisLive[1].load(); s.z = axisLive[2].load();
     static constexpr int nums[] = { 0, 4, 3, 6, 5, 7, 5, 12 };
@@ -564,6 +570,14 @@ void StromscoreProcessor::processBlock (juce::AudioBuffer<float>& audio, juce::M
         }
         int finish = std::min (total, start + 512);
         if (it != end && (*it).samplePosition > start) finish = std::min (finish, (*it).samplePosition);
+        if(juce::roundToInt(pProfile->load())==8||customInUse.load(std::memory_order_relaxed)){
+            const auto meter=currentSettings();
+            const double bar=4.0*meter.meterNum/meter.meterDen;
+            const double at=t.ppq+start*t.bpm/(60.0*t.sampleRate);
+            const double boundary=bar*(std::floor((at+1.e-10)/bar)+1);
+            const int sample=static_cast<int>(std::ceil((boundary-t.ppq)*60.0*t.sampleRate/t.bpm-1.e-7));
+            if(sample>start)finish=std::min(finish,sample);
+        }
         auto sliceTransport = t;
         sliceTransport.ppq += (double) start * t.bpm / (60.0 * t.sampleRate);
         juce::AudioBuffer<float> view (audio.getArrayOfWritePointers(), audio.getNumChannels(), start, finish - start);
@@ -652,6 +666,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if(ready)alternativeConsumed=requested;
     if(t.playing||!withPreview)alternatives.before(generator,t,settings,audio.getNumSamples(),command);
     generator.process (t, settings, audio.getNumSamples(), events);
+    if(t.playing)observeCustom(generator,settings);
+    customInUse.store(generator.customIdentityInUse(),std::memory_order_release);
     if(t.playing||!withPreview)alternatives.after(generator,t,audio.getNumSamples());
     if(t.playing||!withPreview){
         alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
@@ -684,6 +700,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         previewEvents.clear();
         alternatives.before(previewGenerator,own,settings,audio.getNumSamples(),command);
         previewGenerator.process (own, settings, audio.getNumSamples(), previewEvents);
+        observeCustom(previewGenerator,settings);
+        customInUse.store(previewGenerator.customIdentityInUse(),std::memory_order_release);
         alternatives.after(previewGenerator,own,audio.getNumSamples());
         alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
         interpretationView.publish({previewGenerator.activeInterpretation(),settings.automaticDevelopment});
@@ -950,6 +968,8 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
     state.setProperty("styleSchema",4,nullptr);
+    auto oldCustom=state.getChildWithName("CUSTOM_LIBRARY");if(oldCustom.isValid())state.removeChild(oldCustom,nullptr);
+    state.addChild(stromscore::customstyle::libraryState(customLibrary()),-1,nullptr);
     state.removeProperty("automaticMaterial",nullptr);
     for(const char* obsolete:{"variation","abwechslung","durchgaenge"}){auto old=state.getChildWithProperty("id",obsolete);if(old.isValid())state.removeChild(old,nullptr);}
     auto oldLock=state.getChildWithName("HARMONY_LOCK");if(oldLock.isValid())state.removeChild(oldLock,nullptr);
@@ -988,6 +1008,12 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
+            const auto customTree=state.getChildWithName("CUSTOM_LIBRARY");
+            stromscore::customstyle::Library library;juce::String customError;
+            if(customTree.isValid()&&!stromscore::customstyle::libraryFromState(customTree,library,customError)){
+                library={};const juce::ScopedLock lock(customErrorLock);customErrorText=customError;
+            }
+            customStore.replace(std::move(library));customRevision.fetch_add(1);
             automaticMaterial.store(true);
             for(const char* obsolete:{"variation","abwechslung","durchgaenge"}){auto old=state.getChildWithProperty("id",obsolete);if(old.isValid())state.removeChild(old,nullptr);}
             state.removeProperty("automaticMaterial",nullptr);
@@ -1052,6 +1078,7 @@ juce::AudioProcessor* JUCE_CALLTYPE createPluginFilter() { return new Stromscore
 juce::File StromscoreProcessor::renderMidiFile (int bars) const
 {
     auto settings = currentSettings();
+    if(settings.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto heard=customMaterialInUse();if(heard.valid()){settings.favorite=heard;stromscore::selectStyle(settings,heard.idea.profile);}}
     settings.endRequested=false; // Export starts a fresh scene, not the latched end of live playback.
     const double bpm = hostBpm.load() > 1.0 ? hostBpm.load() : 120.0;
     const double sr = 48000.0;
@@ -1147,3 +1174,5 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     out.deleteFile(); return {};
 }
 
+
+#include "CustomStyleProcessor.inc"

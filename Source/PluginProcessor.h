@@ -4,6 +4,7 @@
 #include "AlternativeSession.h"
 #include "DrumState.h"
 #include "DrumMidiMerge.h"
+#include "CustomStyleLibrary.h"
 #include <bitset>
 
 class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
@@ -90,6 +91,19 @@ public:
         idea=view.idea;return !idea.valid||stromscore::Generator::interpretationAllowed(idea,settings,true);
     }
     bool interpretationSearchFinished()const{return alternatives.searchFinished();}
+    // Message-thread document operations. Audio sees immutable published values only.
+    stromscore::customstyle::Library customLibrary()const;
+    bool replaceCustomLibrary(stromscore::customstyle::Library,juce::String& error);
+    bool rememberCurrent(int recentIndex=0);
+    bool rememberMaterial(const stromscore::composition::CustomIdentity&);
+    stromscore::composition::CustomHistory recentIdeas()const;
+    bool saveCustomField(const juce::File&,juce::String& error)const;
+    bool loadCustomField(const juce::File&,juce::String& error);
+    juce::String customFieldDescription()const;
+    std::atomic<uint64_t> customInUse{0},customRevision{0};
+    stromscore::composition::CustomIdentity customMaterialInUse()const{stromscore::composition::CustomIdentity f;customPlayedView.read(f);return f;}
+    std::atomic<int> customRoleActivity[9]{};
+    juce::String customError()const {const juce::ScopedLock lock(customErrorLock);return customErrorText;}
     DrumState drums;
     std::atomic<int> drumPlayhead{-1};
     std::atomic<float> drumActivity{0.0f};
@@ -140,6 +154,13 @@ public:
     int channelMaskForRange (int rangeIndex) const;
 
 private:
+    stromscore::customstyle::Store customStore;
+    stromscore::composition::CustomHistory heardHistory;
+    stromscore::composition::ValueMailbox<stromscore::composition::CustomHistory> heardView;
+    uint64_t heardSerial=0,playedCustomSerial=UINT64_MAX;
+    stromscore::composition::ValueMailbox<stromscore::composition::CustomIdentity> customPlayedView;
+    mutable juce::CriticalSection customErrorLock;juce::String customErrorText;
+    void observeCustom(const stromscore::Generator&,const stromscore::Settings&);
     void parameterChanged (const juce::String& id, float value) override;
     void timerCallback() override { serviceDrive(); }
     void handOver();   // aktuelle Position des klingenden Punkts wird zu A, Fahrt aus

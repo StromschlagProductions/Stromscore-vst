@@ -20,7 +20,7 @@ static bool interpretationAllowed(const composition::Interpretation& idea,const 
     const int index=wendungIndex(s.genre,id,s.profile);
     if(index<0)return false;
     if(s.harmonyLock&&s.lockedHarmony.valid&&!s.custom&&idea.harmony!=s.lockedHarmony.source)return false;
-    if(!s.custom&&!s.harmonyLock){const auto fit=weight(wendungAt(s.genre,index,s.profile),s);
+    if(!s.custom&&!s.harmonyLock&&!s.customField){const auto fit=weight(wendungAt(s.genre,index,s.profile),s);
         const auto ratio=retaining&&s.automaticDevelopment?s.policy.material.movementRetention:keepRatio(s);
         if(!(fit>0.f)||fit<ratio*bestWeight(s)-1e-9f)return false;}
     if((s.padPattern!=PadAuto&&idea.pad!=s.padPattern)||(s.bassPattern!=BassAuto&&idea.bass!=s.bassPattern)
@@ -70,7 +70,7 @@ musicaltime::Tick interpretationSpanEnd(musicaltime::Tick at)const{
     const auto bar=musicaltime::sixteenth*meter.len,phrase=bar*phraseBars;
     return phrase*(floorDiv((at+2*bar).value,phrase.value)+1);
 }
-bool interpretationFocus()const{return interpretationNeedsEntry||nowTime<interpretationHarmonyUntil;}
+bool interpretationFocus()const{return activeFavorite.valid()||interpretationNeedsEntry||nowTime<interpretationHarmonyUntil;}
 int interpretationPick(const Settings& s,long long salt)const
 {return interpretation.valid&&interpretationFocus()&&interpretationAllowed(interpretation,s,true)?wendungIndex(s.genre,interpretation.harmony,s.profile):developmentPick(s,salt);}
 int interpretationStyle(const Settings& s,long long salt)const

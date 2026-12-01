@@ -149,7 +149,7 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
  if(layerHarmony!=id){layerUses={};layerHarmony=id;layerGroup=0;layerGroupEnd={};
   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out!=OutPadLong&&active[i].out!=OutBassLong)removeActive(i,offset,out);else ++i;}
  int group=layerGroup;float groupBest=-1;
- if(!layerGroup||time>=layerGroupEnd)for(int i=0;i<s.policy.layers.count;++i){const auto& candidate=s.policy.layers.figures[i];if(!candidate.group||(i>0&&s.policy.layers.figures[i-1].group==candidate.group))continue;
+ if(!layerGroup||time>=layerGroupEnd)for(int i=0;i<s.policy.layers.count;++i){const auto& candidate=s.policy.layers.figures[i];if(s.customField&&s.favorite.idea.group&&candidate.group!=s.favorite.idea.group)continue;if(!candidate.group||(i>0&&s.policy.layers.figures[i-1].group==candidate.group))continue;
   const float dy=s.y-candidate.y,dz=s.z-candidate.z;float rank=std::exp(-(dy*dy+.64f*dz*dz)/.06f);
   bool fits=s.x>=candidate.xLow&&s.x<=candidate.xHigh;
   for(int j=0;j<s.policy.layers.count;++j){const auto& part=s.policy.layers.figures[j];if(part.group!=candidate.group)continue;
@@ -168,7 +168,8 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
    int placement=0;
    if(layerGroupAllows(*use.source,group,output,s)&&layerFits(*use.source,begin,s,output,&placement)&&placement==use.placement&&s.x>=use.source->xLow&&s.x<=use.source->xHigh){if((time-use.origin)%use.source->period!=musicaltime::Tick{}||hashInt(1901+output,(time-sceneTime)/use.source->period)%4!=0)continue;}}
   float best=s.policy.layers.minimumAffinity;composition::LayerUse chosen;
-  for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];if(static_cast<int>(source.part)!=output||!layerGroupAllows(source,group,output,s)||s.x<source.xLow||s.x>source.xHigh)continue;
+  for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];
+   if(s.customField&&s.favorite.idea.layers[output]&&source.id!=s.favorite.idea.layers[output])continue;if(static_cast<int>(source.part)!=output||!layerGroupAllows(source,group,output,s)||s.x<source.xLow||s.x>source.xHigh)continue;
    const auto begin=sceneTime+source.period*std::max<int64_t>(0,(time-sceneTime)/source.period);
    int placement=0;if(!layerFits(source,begin,s,output,&placement))continue;
    const float dy=layerY(s,kOutputLayer[output])-source.y,dz=s.z-source.z;const float distance=dy*dy+.64f*dz*dz;

@@ -2,7 +2,7 @@
 static int testStyleArchitectureV4()
 {
  using namespace stromscore;using composition::ProfileId;
- CHECK(StromscoreProcessor::profileNames().size()==8);
+ CHECK(StromscoreProcessor::profileNames().size()==9);
  for(int old=0;old<7;++old)for(int genre=0;genre<2;++genre){
   StromscoreProcessor source,loaded;setParam(source,"komponist",old);setParam(source,"kanal3",10);setParam(source,"oct2",0);
   juce::MemoryBlock saved;source.getStateInformation(saved);auto xml=juce::AudioProcessor::getXmlFromBinary(saved.getData(),static_cast<int>(saved.getSize()));CHECK(xml);

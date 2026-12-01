@@ -92,16 +92,22 @@ void MoodPad::paint (juce::Graphics& g)
         g.fillRect (a.getX(), a.getY() + a.getHeight() * (float) i / 4.0f - 0.5f, a.getWidth(), 1.0f);
     }
 
+    if(customField){
+        auto screen=[&](juce::Point<float> p){return juce::Point<float>{a.getX()+a.getWidth()*p.x,a.getBottom()-a.getHeight()*p.y};};
+        for(int i=0;i<static_cast<int>(customPoints.points.size());++i){juce::Path path;const auto polygon=stromscore::customstyle::region(customPoints,i);
+            for(size_t n=0;n<polygon.size();++n){auto p=screen(polygon[n]);if(n==0)path.startNewSubPath(p);else path.lineTo(p);}path.closeSubPath();g.setColour(line);g.strokePath(path,juce::PathStrokeType(1));
+            const auto& point=customPoints.points[i];auto p=screen({point.x,point.y});g.setColour(text);g.fillEllipse(p.x-3,p.y-3,6,6);g.setFont(juce::FontOptions(10));g.drawFittedText(point.name,juce::Rectangle<int>(juce::roundToInt(p.x)-48,juce::jlimit(10,getHeight()-30,juce::roundToInt(p.y)+5),96,24),juce::Justification::centredTop,2);}
+    }
     // Ecken: die vier Grundstimmungen
     g.setColour (dim);
     g.setFont (juce::FontOptions (11.0f));
     const int pad = 6;
     const auto ai = a.toNearestInt().reduced (pad);
-    g.drawText (u8 ("Angst"), ai, juce::Justification::topLeft);
+    if(!customField){g.drawText (u8 ("Angst"), ai, juce::Justification::topLeft);
     g.drawText (u8 ("Triumph"), ai, juce::Justification::topRight);
     g.drawText (u8 ("Lauern"), ai, juce::Justification::bottomLeft);
     g.drawText (u8 ("Ruhe"), ai, juce::Justification::centredBottom);
-    g.drawText (u8 ("Wärme"), ai, juce::Justification::bottomRight);
+    g.drawText (u8 ("Wärme"), ai, juce::Justification::bottomRight);}
 
     auto toScreen = [&a] (float fx, float fy) { return juce::Point<float> (a.getX() + fx * a.getWidth(), a.getBottom() - fy * a.getHeight()); };
 
@@ -853,7 +859,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
 
 // ---------------------------------------------------------------- Editor
 
-StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p), drumsView(p)
+StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p), customView(p), drumsView(p)
 {
     addAndMakeVisible (content);
     setResizable (true, true);
@@ -899,6 +905,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     pad.onHover = [this] (float hx, float hy)
     {
         auto st = processor.currentSettings();
+        if(st.customField){const auto l=processor.customLibrary();const auto& field=l.fields[l.active];const int i=stromscore::customstyle::nearest(field,hx,hy);pad.numHover=i>=0?1:0;if(i>=0)pad.hover[0]={field.points[i].name,field.points[i].x,field.points[i].y};pad.repaint();return;}
         st.x = hx; st.y = hy;
         int c[3];
         const int n = stromscore::Generator::candidates (st, c, 3);
@@ -947,7 +954,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
     // Menu order is presentation only. Item IDs retain the parameter's stable identities.
     const auto profileNames=StromscoreProcessor::profileNames();
-    for(int id:{0,3,1,6,2,4,5,7})profileBox.addItem(profileNames[id],id+1);
+    for(int id:{0,3,1,6,2,4,5,7,8})profileBox.addItem(profileNames[id],id+1);
     profileBox.setName("Stil");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
     profileBox.setTooltip(u8("Die Stilauswahl bestimmt die gesamte musikalische Arbeitsweise: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Dark Synth oder 80s Pop-Rock. Alle Stile nutzen denselben Kompositionskern. Manuelle Spielweisen, eigene Akkorde und die optionale Hauptmelodie bleiben verfügbar. Ein Stilwechsel beginnt eine neue Planung."));
@@ -1315,6 +1322,12 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     drumButton.onClick=[this]{setDrumView(!drumsView.isVisible());};
     drumButton.setTooltip("Drum-Editor oeffnen/schliessen. Orange: Drum-Ausgabe aktiv. EDIT: Editor sichtbar.");
     drumsView.onChange=[this]{drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);};
+    musicBody.addAndMakeVisible(rememberButton);musicBody.addAndMakeVisible(builderButton);
+    rememberButton.setButtonText("MERKEN");rememberButton.setComponentID("remember-idea");builderButton.setButtonText("CUSTOM-FELD");builderButton.setComponentID("custom-view-button");
+    rememberButton.setTooltip(u8("Die zuletzt tatsächlich gehörte Spielart sichern. Frühere Spielarten können im Custom Builder gewählt werden."));
+    rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setButtonText(ok?"GEMERKT":"NOCH NICHT");};
+    content.addChildComponent(customView);customView.onClose=[this]{customView.setVisible(false);setDrumView(false);};
+    builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);};
     setDrumView(false);
     updateInterpretationStatus();
     applyTheme();
@@ -1327,7 +1340,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
 void StromscoreEditor::setDrumView(bool visible)
 {
-    musicBody.setVisible(!visible);drumsView.setVisible(visible);
+    customView.setVisible(false);musicBody.setVisible(!visible);drumsView.setVisible(visible);
     drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     if(visible){drumsView.refresh();drumsView.toFront(false);}
@@ -1480,6 +1493,10 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    const bool isCustom=profileBox.getSelectedId()==9;
+    if(pad.customField!=isCustom||customUiRevision!=processor.customRevision.load()){
+        pad.customField=isCustom;const auto l=processor.customLibrary();pad.customPoints=l.fields[l.active];customUiRevision=processor.customRevision.load();pad.repaint();
+    }
     if(calloutWindow&&!calloutWindow->isCurrentlyModal())closeOwnedCallout();
     updateInterpretationStatus();
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
@@ -1495,7 +1512,8 @@ void StromscoreEditor::timerCallback()
     // Akkord-Anzeige
     const int w = processor.wendung.load();
     const int key = juce::roundToInt (processor.apvts.getRawParameterValue ("key")->load());
-    const auto settings = processor.currentSettings();
+    auto settings = processor.currentSettings();
+    if(settings.customField){const auto played=processor.customMaterialInUse();if(played.valid()){stromscore::selectStyle(settings,played.idea.profile);settings.favorite=played;settings.harmonyLock=true;settings.lockedHarmony=played.harmony;}}
     const int gen = processor.genreInUse.load();
     chordDisplay.playing = w >= 0 && (w == stromscore::kCustomWendung || w < stromscore::wendungCount (gen,settings.profile));
     chordDisplay.meter = u8 ("Takt ") + juce::String (processor.meterNum.load()) + "/" + juce::String (processor.meterDen.load());
@@ -1521,6 +1539,7 @@ void StromscoreEditor::timerCallback()
         stromscore::chordName (key, processor.chordRoot.load(), processor.chordType.load(), buf, (int) sizeof (buf));
         chordDisplay.chord = withComponents(juce::String (juce::CharPointer_UTF8 (buf)));
         chordDisplay.wendung = juce::String (juce::CharPointer_UTF8 (wd.name));
+        if(settings.customField){const auto l=processor.customLibrary();for(const auto& p:l.fields[l.active].points)if(p.material.id==processor.customInUse.load()){chordDisplay.wendung=p.name;break;}}
         chordDisplay.custom = w == stromscore::kCustomWendung;
         const int st = processor.styleIndex.load();
         if (chordDisplay.custom && st >= 0 && st < stromscore::wendungCount (gen,settings.profile))
@@ -1716,6 +1735,7 @@ void StromscoreEditor::applyTheme()
     slots.panel = theme.panel; slots.line = theme.line; slots.accent = theme.accent; slots.text = theme.text; slots.dim = theme.dim;
     for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; }
     drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
+    customView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     themeButton.setButtonText (theme.dark ? "Look: Dunkel" : "Look: Hell");
     helpText.setAttributed (buildHelp (theme.text, theme.accent, theme.dim));
     helpScroll.fill = theme.panel;
@@ -1823,6 +1843,8 @@ void StromscoreEditor::resized()
     const int w = kBaseW;
     musicBody.setBounds(0,0,kBaseW,kBaseH);
     drumsView.setBounds(0,64,kBaseW,kBaseH-64);
+    customView.setBounds(0,64,kBaseW,kBaseH-64);
+    rememberButton.setBounds(24,80,94,20);builderButton.setBounds(124,80,108,20);
     // Kopfzeile: CC-Knopf klein links neben dem Look-Schalter
     helpButton.setBounds (w - 44, 18, 30, 28);
     themeButton.setBounds (w - 150, 18, 100, 28);
@@ -1833,7 +1855,7 @@ void StromscoreEditor::resized()
     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
 
     // Stimmungsfeld, darunter Unruhe
-    padLabel.setBounds (24, 82, 208, 18);
+    padLabel.setBounds (24, 64, 208, 16);
     pad.setBounds (24, 102, 208, 208);
 
     // Single style selection; the square mood pad retains its exact bounds.

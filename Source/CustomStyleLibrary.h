@@ -1,0 +1,136 @@
+#pragma once
+#include "ScoreEngine.h"
+#include "InterpretationState.h"
+#include "HarmonyLockState.h"
+#include <memory>
+#include <mutex>
+#include <vector>
+
+namespace stromscore::customstyle {
+using composition::CustomIdentity;
+struct Favorite {juce::String name;CustomIdentity material;};
+struct Point {juce::String name;float x=.5f,y=.5f;bool manual=false;CustomIdentity material;};
+struct Field {juce::String name="Mein Feld";std::vector<Point> points;};
+struct Library {std::vector<Favorite> favorites;std::vector<Field> fields{{}};int active=0;};
+inline juce::String hex(uint64_t n){return juce::String::toHexString(static_cast<juce::int64>(n));}
+inline uint64_t number(const juce::ValueTree& t,const char* key){return static_cast<uint64_t>(t.getProperty(key).toString().getHexValue64());}
+inline juce::String materialName(const CustomIdentity& f){
+    const auto* profile=composition::findProfile(f.idea.profile);
+    const auto* harmony=findHarmonyTemplate(f.harmony.source);
+    return (profile?juce::String(profile->name):juce::String("?"))+" · "+(harmony?juce::String::fromUTF8(harmony->name):juce::String("Eigene Folge"));
+}
+inline juce::String validate(const CustomIdentity& f){
+    if(!f.valid()||!std::isfinite(f.x)||!std::isfinite(f.y)||!std::isfinite(f.z)||f.x<0||f.x>1||f.y<0||f.y>1||f.z<0||f.z>1||f.heard>511)return "Ungueltige musikalische Identitaet";
+    if(f.idea.profile!=f.harmony.profile||f.idea.custom!=f.harmony.custom||f.idea.harmony!=f.harmony.source)return "Widerspruechlicher Harmoniebezug";
+    Settings s;selectStyle(s,f.idea.profile);s.x=f.x;s.y=f.y;s.z=f.z;s.harmonyLock=true;s.lockedHarmony=f.harmony;s.custom=f.idea.custom;
+    if(s.custom){for(int i=0;i<kMaxChords;++i)if(i<f.harmony.count)s.customChords[i]={f.harmony.chords[i].root,f.harmony.chords[i].type,f.harmony.chords[i].bars};else s.customChords[i].bars=0;}
+    auto idea=f.idea;if(s.custom)idea.customContent=Generator::customInterpretationContent(s);
+    if(!Generator::interpretationAllowed(idea,s,true))return "Fehlende oder unpassende Figurenreferenz";
+    for(int id:f.rhythms)if(id){bool found=false;for(const auto& r:composition::barry::rhythms)found|=r.id==id;
+        for(const auto& r:composition::williamsRhythms)found|=r.rhythm==id||r.bassId==id;if(!found)return "Unbekannte Rhythmusreferenz";}
+    for(int i=0;i<2;++i)if(f.events[i]){bool found=false;const auto* sources=i?s.policy.sequences.leads:s.policy.sequences.events;const int count=i?s.policy.sequences.leadCount:s.policy.sequences.eventCount;
+        for(int j=0;j<count;++j)found|=sources[j].id==f.events[i];if(!found)return "Unbekannte Ereignisreferenz";}
+    for(const auto& m:f.motifs)if(m.complete){
+        if(m.count<2||m.count>8||m.origin< -128||m.origin>255||m.cycleLength.value<0||m.cycleLength.value>960LL*4096)return "Ungueltiges Motiv";
+        for(int i=0;i<m.count;++i){const auto& n=m.notes[i];if(n.at.value<0||n.at.value>960LL*4096||n.length.value<=0||n.length.value>960LL*4096||n.interval< -127||n.interval>127||n.velocity<1||n.velocity>127||(i&&n.at<m.notes[i-1].at))return "Ungueltige Motivnote";}
+        auto check=m;check.complete=false;check.finish();if(!check.complete||check.identity!=m.identity)return "Motividentitaet stimmt nicht mit Noten ueberein";
+    }
+    if(composition::customIdentityHash(f)!=f.id)return "Material-Pruefsumme stimmt nicht ueberein";
+    return {};
+}
+inline juce::ValueTree materialState(const CustomIdentity& f){
+    juce::ValueTree t("MATERIAL");t.setProperty("version",CustomIdentity::formatVersion,nullptr);t.setProperty("id",hex(f.id),nullptr);
+    t.setProperty("x",f.x,nullptr);t.setProperty("y",f.y,nullptr);t.setProperty("z",f.z,nullptr);t.setProperty("seed",f.seed,nullptr);
+    t.setProperty("heard",static_cast<int>(f.heard),nullptr);t.setProperty("heardChords",static_cast<int>(f.heardChords),nullptr);
+    t.addChild(interpretationState(f.idea),-1,nullptr);t.addChild(harmonyLockState(f.harmony),-1,nullptr);
+    for(int o=0;o<9;++o){juce::ValueTree r("ROLE");r.setProperty("output",o,nullptr);const auto& m=f.performed[o];
+        r.setProperty("kind",static_cast<int>(m.kind),nullptr);r.setProperty("source",static_cast<int>(m.id),nullptr);r.setProperty("content",hex(m.content),nullptr);r.setProperty("rhythm",f.rhythms[o],nullptr);t.addChild(r,-1,nullptr);}
+    for(int i=0;i<2;++i)t.setProperty("event"+juce::String(i),f.events[i],nullptr);
+    for(int i=0;i<3;++i){const auto& m=f.motifs[i];if(!m.complete)continue;juce::ValueTree v("MOTIF");v.setProperty("voice",i,nullptr);
+        v.setProperty("identity",hex(m.identity),nullptr);v.setProperty("source",static_cast<int>(m.vocabularyId),nullptr);v.setProperty("origin",m.origin,nullptr);
+        v.setProperty("legato",m.legatoAtCapture,nullptr);v.setProperty("performed",m.performedTiming,nullptr);v.setProperty("cycle",static_cast<juce::int64>(m.cycleLength.value),nullptr);
+        for(int n=0;n<m.count;++n){const auto& a=m.notes[n];juce::ValueTree note("NOTE");note.setProperty("at",static_cast<juce::int64>(a.at.value),nullptr);note.setProperty("duration",static_cast<juce::int64>(a.length.value),nullptr);note.setProperty("interval",a.interval,nullptr);note.setProperty("velocity",a.velocity,nullptr);v.addChild(note,-1,nullptr);}t.addChild(v,-1,nullptr);}
+    return t;
+}
+inline bool materialFromState(const juce::ValueTree& t,CustomIdentity& f,juce::String& error){
+    f={};if(!t.hasType("MATERIAL")||static_cast<int>(t.getProperty("version",0))!=1){error="Unbekanntes Materialformat";return false;}
+    f.id=number(t,"id");f.x=t.getProperty("x",-1.f);f.y=t.getProperty("y",-1.f);f.z=t.getProperty("z",-1.f);f.seed=t.getProperty("seed",1);
+    f.heard=static_cast<int>(t.getProperty("heard",0));f.heardChords=static_cast<int>(t.getProperty("heardChords",0));
+    f.idea=interpretationFromState(t.getChildWithName("INTERPRETATION"));f.harmony=harmonyLockFromState(t.getChildWithName("HARMONY_LOCK"));
+    unsigned seenRoles=0,seenVoices=0;
+    for(auto child:t){if(child.hasType("ROLE")){const int o=child.getProperty("output",-1);if(o<0||o>=9||(seenRoles&(1u<<o))){error="Ungueltige Rollenreferenz";return false;}seenRoles|=1u<<o;
+            const int kind=child.getProperty("kind",-1);if(kind<0||kind>static_cast<int>(composition::MaterialKind::answer)){error="Unbekannte Materialart";return false;}
+            f.performed[o]={static_cast<composition::MaterialKind>(kind),static_cast<uint32_t>(static_cast<int>(child.getProperty("source",0))),number(child,"content")};f.rhythms[o]=child.getProperty("rhythm",0);
+        }else if(child.hasType("MOTIF")){const int i=child.getProperty("voice",-1);if(i<0||i>2||(seenVoices&(1u<<i))||child.getNumChildren()<2||child.getNumChildren()>8){error="Ungueltige Motivstimme";return false;}seenVoices|=1u<<i;
+            auto& m=f.motifs[i];m.complete=true;m.identity=number(child,"identity");m.vocabularyId=static_cast<int>(child.getProperty("source",0));m.origin=child.getProperty("origin",0);
+            m.legatoAtCapture=child.getProperty("legato",false);m.performedTiming=child.getProperty("performed",false);m.cycleLength={static_cast<juce::int64>(child.getProperty("cycle",0))};m.count=child.getNumChildren();
+            for(int n=0;n<m.count;++n){const auto a=child.getChild(n);if(!a.hasType("NOTE")){error="Ungueltige Motivnote";return false;}m.notes[n]={{static_cast<juce::int64>(a.getProperty("at",-1))},{static_cast<juce::int64>(a.getProperty("duration",0))},static_cast<int>(a.getProperty("interval",0)),static_cast<int>(a.getProperty("velocity",64))};}
+        }}
+    for(int i=0;i<2;++i)f.events[i]=t.getProperty("event"+juce::String(i),0);
+    error=validate(f);return error.isEmpty();
+}
+inline juce::ValueTree libraryState(const Library& l){
+    juce::ValueTree t("CUSTOM_LIBRARY");t.setProperty("version",1,nullptr);t.setProperty("active",l.active,nullptr);
+    for(const auto& f:l.favorites){juce::ValueTree v("FAVORITE");v.setProperty("name",f.name,nullptr);v.addChild(materialState(f.material),-1,nullptr);t.addChild(v,-1,nullptr);}
+    for(const auto& f:l.fields){juce::ValueTree field("FIELD");field.setProperty("name",f.name,nullptr);
+        for(const auto& p:f.points){juce::ValueTree point("POINT");point.setProperty("name",p.name,nullptr);point.setProperty("x",p.x,nullptr);point.setProperty("y",p.y,nullptr);point.setProperty("manual",p.manual,nullptr);point.addChild(materialState(p.material),-1,nullptr);field.addChild(point,-1,nullptr);}t.addChild(field,-1,nullptr);}return t;
+}
+inline bool libraryFromState(const juce::ValueTree& t,Library& l,juce::String& error){
+    if(!t.hasType("CUSTOM_LIBRARY")||static_cast<int>(t.getProperty("version",0))!=1){error="Unbekanntes Custom-Feldformat";return false;}
+    Library result;result.fields.clear();
+    for(auto child:t){if(child.hasType("FAVORITE")){Favorite f;f.name=child.getProperty("name").toString();if(!materialFromState(child.getChildWithName("MATERIAL"),f.material,error))return false;result.favorites.push_back(f);
+        }else if(child.hasType("FIELD")){Field f;f.name=child.getProperty("name","Mein Feld").toString();for(auto p:child){if(!p.hasType("POINT")){error="Unbekannter Feldeintrag";return false;}Point a;
+                a.name=p.getProperty("name").toString();a.x=p.getProperty("x",-1.f);a.y=p.getProperty("y",-1.f);a.manual=p.getProperty("manual",false);
+                if(!std::isfinite(a.x)||!std::isfinite(a.y)||a.x<0||a.x>1||a.y<0||a.y>1){error="Ungueltige XY-Adresse";return false;}
+                if(!materialFromState(p.getChildWithName("MATERIAL"),a.material,error))return false;f.points.push_back(a);}result.fields.push_back(f);
+        }else{error="Unbekannter Bibliothekseintrag";return false;}}
+    result.active=t.getProperty("active",0);if(result.fields.empty()||result.active<0||result.active>=static_cast<int>(result.fields.size())){error="Aktives Feld fehlt";return false;}
+    l=std::move(result);return true;
+}
+inline int nearest(const Field& f,float x,float y){int best=-1;float distance=1e20f;for(size_t i=0;i<f.points.size();++i){const auto& p=f.points[i];const float d=(p.x-x)*(p.x-x)+(p.y-y)*(p.y-y);if(d<distance){distance=d;best=static_cast<int>(i);}}return best;}
+// Exact clipped Voronoi polygons, also used in the machine-readable description.
+inline std::vector<juce::Point<float>> region(const Field& field,int index){
+    std::vector<juce::Point<float>> polygon{{0,0},{1,0},{1,1},{0,1}};const auto& p=field.points[index];
+    for(int i=0;i<static_cast<int>(field.points.size())&&!polygon.empty();++i)if(i!=index){const auto& q=field.points[i];
+        if(p.x==q.x&&p.y==q.y){if(i<index)polygon.clear();continue;}
+        const float ax=q.x-p.x,ay=q.y-p.y,c=(q.x*q.x+q.y*q.y-p.x*p.x-p.y*p.y)*.5f;
+        auto value=[&](juce::Point<float> a){return ax*a.x+ay*a.y-c;};std::vector<juce::Point<float>> clipped;
+        for(size_t n=0;n<polygon.size();++n){const auto a=polygon[n],b=polygon[(n+1)%polygon.size()];const float va=value(a),vb=value(b);if(va<=0)clipped.push_back(a);if((va<0&&vb>0)||(va>0&&vb<0))clipped.push_back(a+(b-a)*(va/(va-vb)));}polygon=std::move(clipped);
+    }return polygon;
+}
+inline void distribute(Field& field,bool preserveManual){
+    const int count=static_cast<int>(field.points.size());if(!count)return;
+    const int side=std::max(2,static_cast<int>(std::ceil(std::sqrt(static_cast<double>(count)))));
+    std::vector<juce::Point<float>> occupied;for(const auto& p:field.points)if(preserveManual&&p.manual)occupied.push_back({p.x,p.y});
+    for(auto& p:field.points)if(!(preserveManual&&p.manual)){float best=-1;juce::Point<float> chosen{.5f,.5f};
+        for(int y=0;y<side;++y)for(int x=0;x<side;++x){juce::Point<float> at{.1f+.8f*x/(side-1),.1f+.8f*y/(side-1)};float distance=2;
+            for(auto q:occupied)distance=std::min(distance,at.getDistanceSquaredFrom(q));if(distance>best){best=distance;chosen=at;}}
+        p.x=chosen.x;p.y=chosen.y;p.manual=false;occupied.push_back(chosen);
+    }
+}
+// Three immutable documents: readers only pin/copy; publication and reclamation
+// (including strings/vectors) occur exclusively on the non-audio writer.
+class Store {
+    static constexpr unsigned writing=1u<<31;
+    struct Slot {std::atomic<unsigned> readers{0};std::unique_ptr<Library> document;};
+    mutable std::array<Slot,3> slots;
+    std::atomic<int> active{0};std::mutex writer;
+public:
+    struct Read {const Library* value=nullptr;std::atomic<unsigned>* readers=nullptr;
+        Read()=default;Read(const Read&)=delete;Read& operator=(const Read&)=delete;
+        Read(Read&& other)noexcept:value(other.value),readers(other.readers){other.readers=nullptr;}
+        ~Read(){if(readers)readers->fetch_sub(1,std::memory_order_release);}};
+    Store(){slots[0].document=std::make_unique<Library>();}
+    Read read()const{
+        Read r;for(int attempt=0;attempt<6;++attempt){const int index=active.load(std::memory_order_acquire);auto& slot=slots[index];auto count=slot.readers.load(std::memory_order_acquire);
+            if(count&writing)continue;if(!slot.readers.compare_exchange_weak(count,count+1,std::memory_order_acquire))continue;
+            if(active.load(std::memory_order_acquire)==index){r.value=slot.document.get();r.readers=&slot.readers;return r;}slot.readers.fetch_sub(1,std::memory_order_release);
+        }return r;
+    }
+    bool replace(Library document){
+        std::lock_guard<std::mutex> lock(writer);for(int i=0;i<3;++i)if(i!=active.load(std::memory_order_acquire)){unsigned expected=0;
+            if(!slots[i].readers.compare_exchange_strong(expected,writing,std::memory_order_acquire))continue;
+            slots[i].document=std::make_unique<Library>(std::move(document));slots[i].readers.store(0,std::memory_order_release);active.store(i,std::memory_order_release);return true;}return false;
+    }
+};
+}
