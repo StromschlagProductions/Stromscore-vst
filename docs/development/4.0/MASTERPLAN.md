@@ -2,7 +2,7 @@
 
 Stand: 01.12.2026. Leitprinzip: **Mehr musikalische Intelligenz, mehr musikalische Tiefe und gleichzeitig weniger notwendige Bedienhandlungen.** STROMSCORE bleibt ein Underscoring-Instrument für Hörspiele; spätere Live-Begleitung ist ein zusätzliches Ziel.
 
-## Auftrag 01 – einziger aktueller Implementierungsumfang
+## Auftrag 01 – ursprünglicher Implementierungsumfang
 
 Einheitliche Stilauswahl mit Neutral, John Williams, John Barry, Jerry Goldsmith, Bernard Herrmann, Ennio Morricone, Dark Synth und 80s Pop-Rock. Vollständige bestehende Strategien und musikalische 3.0-Substanz erhalten. Genre-Buttons entfallen; keine weiteren kreativen Bedienelemente ändern. 3.0 bleibt unveränderte Referenz. Danach praktische Anwenderabnahme.
 
@@ -122,3 +122,9 @@ Empfehlung zur gemeinsamen Bewertung: zunächst eine begrenzte Bass-Texturüberg
 Technisch abgeschlossen; praktische musikalische Hörabnahme offen. [Implementierung, konkrete Ereignisfolgen und Grenzen](IMPLEMENTATION_03.md), [Prüfnachweise](auftrag03/QUALIFICATION.json), [A/B-Hörpaket](auftrag03/MIDI_AB.zip). Gemeinsame Übergabsicht mit bisheriger/gewünschter Quelle, musikalischer Phase, Grund, Dringlichkeit und Übernahmetick. Zunächst ausschließlich Dark Synth Auto-Bass: geeignete Zellen abschließen, sinnvollen vollständigen Eintritt prüfen, echte gehaltene Noten ohne unnötigen Neuanschlag übernehmen und vorhandenen Notenbesitz/Pedalplan respektieren.
 
 Produkt `2492ea7`; Windows 77/77 + pluginval 8, Linux Kern 74/74 ASan/UBSan und Prozessor 24/24 regulär + 24/24 instrumentiert bestanden. 135 statische/andere Stilfälle unverändert; vollständiger Stilvergleich 728 bytegleiche und acht beabsichtigte reine Bassänderungen. Keine Umsetzung von Alternative, Harmony Lock, Präsenz, Merken, Custom Builder oder weiteren Paketen. Nach technischer Übergabe Entwicklungsstopp zur Hörabnahme.
+
+## Auftrag 04 – musikalische Identität und Realisierung
+
+[Implementierung und Diagnosevertrag](IMPLEMENTATION_04.md), [Auftrag](auftrag04/REQUEST.md). Gemeinsame lesende Beschreibung beschlossener Quellen/Harmonik, Entwicklung, vorhandener Notenansprüche und tatsächlicher Kern-MIDI-Beiträge. Kein neuer Auswahlalgorithmus und keine GUI-Änderung. Stabile Datenreferenzen und tatsächliche Motivmaterialien bleiben von Phasen, Varianten, Velocity und Transport getrennt. Keine automatische vollständige Spielartklassifikation aus einer einzelnen Inhaltskennung.
+
+Implementierung auf `3c93d0a`; 736 strikte MIDI-Vergleiche zu Auftrag 03 sowie 24×128-Takt-Produktionsverläufe unverändert. Technische Gesamtqualifikation noch in Arbeit; danach auf den nächsten Auftrag warten. Empfohlenes Folgepaket 05: explizite passende Alternative und Rücknahme einer beschlossenen Interpretation mit validiertem Übernahmevertrag. Noch keine Umsetzung von Alternative/Zurück, Harmony Lock, Präsenz, Merken, Custom oder Remote. Auftrag 03 bleibt ohne musikalische Hörabnahme; Auftrag 04 verändert dessen Musik nicht.
