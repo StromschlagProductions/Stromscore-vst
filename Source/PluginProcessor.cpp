@@ -126,7 +126,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
             NormalisableRange<float> (-1.0f, 1.0f), 0.0f, signedPercent));
     }
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "durchgaenge", 1 }, u8 ("Durchgänge"), false));
-    layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "genre", 1 }, "Genre", genreNames(), 0));
+    layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "genre", 1 }, "Genre (3.0 Import, ohne Funktion)", genreNames(), 0, juce::AudioParameterChoiceAttributes().withAutomatable(false).withMeta(true)));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumMute", 1 }, "Drums Mute", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumSolo", 1 }, "Drums Solo", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "dynamikCc", 1 }, "Dynamik per CC", false));
@@ -249,7 +249,6 @@ StromscoreProcessor::StromscoreProcessor()
     }
     pVariety = apvts.getRawParameterValue ("abwechslung");
     pPassing = apvts.getRawParameterValue ("durchgaenge");
-    pGenre = apvts.getRawParameterValue ("genre");
     pDynamics = apvts.getRawParameterValue ("dynamikCc");
     for (int i = 0; i < 3; ++i) pFollow[i] = apvts.getRawParameterValue ("follow" + juce::String (i + 1));
     pPad = apvts.getRawParameterValue ("padPattern");
@@ -329,7 +328,7 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
 {
     stromscore::Settings s;
     const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,juce::roundToInt(pProfile->load()));
-    s.profile=stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id;
+    stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
     s.key = juce::roundToInt (pKey->load());
     s.x = axisLive[0].load(); s.y = axisLive[1].load(); s.z = axisLive[2].load();
     static constexpr int nums[] = { 0, 4, 3, 6, 5, 7, 5, 12 };
@@ -349,7 +348,6 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     }
     s.variety = pVariety->load();
     s.passing = pPassing->load() >= 0.5f;
-    s.genre = juce::roundToInt (pGenre->load());
     s.dynamics = pDynamics->load() >= 0.5f;
     s.ccDynamics = ccOut[0].load();
     if (s.ccDynamics < 0 || s.ccDynamics > 119) s.ccDynamics = 0;
@@ -408,7 +406,6 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     for(int i=0;i<5;++i) s.route.bends[(size_t)i]={pBend[2*i]->load(),pBend[2*i+1]->load()};
     s.stichFixed = juce::roundToInt (pStichMode->load()) == 0;
     s.stichNote = juce::jlimit (0, 127, juce::roundToInt (pStichNote->load()));
-    s.policy=stromscore::composition::policyForContext(s.profile,s.genre==stromscore::GenreScore);
     // Listening mask only: never write the stored musical activation/mute parameters.
     // Like an unavailable melody, a disabled drum module does not join the solo group.
     if(drums.outputEnabled()&&pDrumSolo->load()>=.5f&&!stromscore::hasSolo(s))
@@ -913,6 +910,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
 void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
+    state.setProperty("styleSchema",4,nullptr);
     for (auto child : state)
         for (int a = 0; a < 3; ++a)
             if (child.getProperty ("id").toString() == kAxisIds[a]) child.setProperty ("value", axisLive[a].load(), nullptr);
@@ -943,6 +941,18 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
+            // 3.0 had two independent controls. Import their actual musical context once.
+            if(static_cast<int>(state.getProperty("styleSchema",0))<4)
+            {
+                auto genre=state.getChildWithProperty("id","genre");
+                if(genre.isValid()&&static_cast<float>(genre.getProperty("value",0.f))>=.5f)
+                {
+                    auto profile=state.getChildWithProperty("id","komponist");
+                    if(!profile.isValid()){profile=juce::ValueTree("PARAM");profile.setProperty("id","komponist",nullptr);state.addChild(profile,-1,nullptr);}
+                    profile.setProperty("value",7.f,nullptr);
+                }
+                state.setProperty("styleSchema",4,nullptr);
+            }
             // A V1 project without the newly introduced listening switches starts unmuted.
             for(const char* id:{"drumMute","drumSolo"})if(!state.getChildWithProperty("id",id).isValid()){
                 juce::ValueTree parameter("PARAM");parameter.setProperty("id",id,nullptr);parameter.setProperty("value",0.f,nullptr);state.addChild(parameter,-1,nullptr);
@@ -1065,7 +1075,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
         seq.updateMatchedPairs();
         file.addTrack (seq);
     }
-    const auto name = juce::String ("Stromscore ") + (settings.genre == stromscore::GenrePopRock ? "Pop-Rock" : "Score") + " " + juce::String (bars) + " Takte.mid";
+    const auto name = juce::String ("Stromscore ") + profileNames()[static_cast<int>(settings.profile)] + " " + juce::String (bars) + " Takte.mid";
     auto out = juce::File::getSpecialLocation (juce::File::tempDirectory).getChildFile ("Stromscore").getNonexistentChildFile (name.upToLastOccurrenceOf (".mid", false, false), ".mid");
     out.getParentDirectory().createDirectory();
     out.deleteFile();

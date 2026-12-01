@@ -7,7 +7,7 @@ static StichRun renderStichProcessor(int profile,int genre,int key,bool fixed,in
  using namespace stromscore;
  StromscoreProcessor q;FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;
  q.setPlayHead(&host);q.prepareToPlay(48000,block);
- setParam(q,"komponist",static_cast<float>(profile));setParam(q,"genre",static_cast<float>(genre));
+ setParam(q,"komponist",static_cast<float>(profile));setTestGenre(q,static_cast<float>(genre));
  setParam(q,"key",static_cast<float>(key));setParam(q,"aufbau",0);setParam(q,"fahrt",0);setParam(q,"szenenLaenge",0);
  setParam(q,"faerbung",.45f);setParam(q,"intensitaet",.9f);setParam(q,"unruhe",.8f);setParam(q,"variation",3);
  setParam(q,"stichModus",fixed?0.f:1.f);setParam(q,"stichTon",static_cast<float>(trigger));setParam(q,"oct4",static_cast<float>(octave+2));

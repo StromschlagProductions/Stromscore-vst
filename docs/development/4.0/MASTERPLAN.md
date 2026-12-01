@@ -1,0 +1,112 @@
+# STROMSCORE 4.0 – Entwicklungsfahrplan
+
+Stand: 01.12.2026. Leitprinzip: **Mehr musikalische Intelligenz, mehr musikalische Tiefe und gleichzeitig weniger notwendige Bedienhandlungen.** STROMSCORE bleibt ein Underscoring-Instrument für Hörspiele; spätere Live-Begleitung ist ein zusätzliches Ziel.
+
+## Auftrag 01 – einziger aktueller Implementierungsumfang
+
+Einheitliche Stilauswahl mit Neutral, John Williams, John Barry, Jerry Goldsmith, Bernard Herrmann, Ennio Morricone, Dark Synth und 80s Pop-Rock. Vollständige bestehende Strategien und musikalische 3.0-Substanz erhalten. Genre-Buttons entfallen; keine weiteren kreativen Bedienelemente ändern. 3.0 bleibt unveränderte Referenz. Danach praktische Anwenderabnahme.
+
+## Verbindlich vorgemerkte Folgepakete – noch nicht implementiert
+
+Die nachstehenden Anforderungen werden vollständig aus dem Anwenderauftrag übernommen. Sie erteilen in Auftrag 01 keinen zusätzlichen Implementierungsauftrag. Auswahlentscheidungen für Alternative/Identität sollten vor Harmony Lock und Merken abgestimmt werden; Präsenz und rollenbezogener Ausdruck benötigen getrennte musikalische Abnahmen. Die Remote-Schnittstelle setzt definierte Zustandsdaten voraus. STROMSCHLAG LIVE bleibt ein eigenes Projekt.
+
+### 7. Masterplan für STROMSCORE 4.0 hinterlegen
+
+Zusätzlich ein deutschsprachiges Entwicklungsdokument für die nachfolgenden Arbeitspakete im Repository anlegen.
+
+Die folgenden Punkte vollständig festhalten, jedoch noch nicht implementieren:
+
+**A – Variation und Abwechslung**
+
+Die bisherigen Regler VARIATION 1–16 und ABWECHSLUNG sind musikalisch schwer vorhersehbar und werden im praktischen Einsatz kaum gezielt bedient.
+
+Untersuchen, wie das gesamte vorhandene musikalische Potenzial durch intelligente interne Auswahl und einen bewusst ausgelösten ALTERNATIVE-Button zugänglich gemacht werden kann.
+
+Der Anwender bevorzugt momentan niedrige Abwechslungswerte um 10 %. Höhere Werte wirken teilweise zu unvorhersehbar und musikalisch unzusammenhängend.
+
+Kein Verlust musikalischen Vokabulars. Keine bloße Ersetzung der Regler durch willkürliche Konstanten.
+
+**B – Musikalische Identität und Entwicklung**
+
+Eine Spielart soll eine erkennbare musikalische Identität besitzen und sich innerhalb dieser Identität bereits über wenige Takte organisch weiterentwickeln können.
+
+Keine willkürlichen Wechsel zwischen grundlegend unterschiedlichen musikalischen Ideen.
+
+Natürliche Entwicklung, Alternative, Harmony Lock und das spätere Merken von Lieblingsspielarten müssen aufeinander abgestimmt werden.
+
+**C – Musical Texture Transitions**
+
+Organische Übergänge beim Bewegen im XYZ-Feld.
+
+Besonderer konkreter Untersuchungsfall: Bei Dark Synth wirken die Wechsel zwischen langen Basstönen und kurzen rhythmischen Bassfiguren teilweise abrupt und musikalisch unzusammenhängend.
+
+Rhythmische Kontinuität, Phasenbezug, Abschluss begonnener Figuren, gehaltene Töne und koordinierte Rollenwechsel untersuchen.
+
+Keine unnötige Verzögerung bei bewusst drastischen Stimmungsveränderungen.
+
+**D – Harmony Lock**
+
+Die aktuelle harmonische Wendung soll festgehalten werden können, während der Anwender weiterhin durch das XYZ-Feld fährt und die übrige musikalische Ausgestaltung verändert.
+
+Das Festhalten einzelner Akkorde ist als zusätzliche Möglichkeit zu untersuchen.
+
+**E – Global Musical Presence**
+
+Ein globaler musikalischer Präsenzregler soll dramaturgische Intensität und musikalische Vordergründigkeit voneinander trennen.
+
+Das gesamte XYZ-Feld muss auch bei niedriger Präsenz als dezentes Underscoring unter Sprache nutzbar sein.
+
+Beispielsweise soll eine triumphale oder extrem bedrohliche Stimmung auch bei 15–20 % Präsenz ihren Charakter behalten, jedoch wesentlich sparsamer ausgestaltet werden.
+
+Dies ist ausdrücklich kein Lautstärkeregler und keine bloße Skalierung von CC-Werten.
+
+Die Engine soll charaktertragende musikalische Elemente erhalten und weniger notwendige Elemente intelligent reduzieren.
+
+**F – Automatic Orchestral Expression**
+
+Individuelle musikalische CC1-/CC11-Phrasierung für die einzelnen Instrumentenrollen.
+
+Natürliche Atembewegungen, dynamische Bögen innerhalb gehaltener Töne und Akkorde sowie musikalisch sinnvolle Legato-Phrasierung.
+
+Keine gleichförmigen globalen Lautstärkeschwankungen oder künstliches Pumpen.
+
+**G – Merken und Custom Style Builder**
+
+Tatsächlich gehörte musikalische Lieblingsspielarten erfassen und zuverlässig wiederherstellen.
+
+Retrospektives Merken untersuchen, damit eine gerade gehörte Spielart auch dann noch gesichert werden kann, wenn sich die Musik bereits weiterentwickelt hat.
+
+Lieblingsspielarten aus unterschiedlichen Stilprofilen sollen in einem eigenen Custom-XY-Feld frei platziert, benannt, automatisch verteilt und musikalisch sinnvoll miteinander verbunden werden können.
+
+Die Unruhe-Dimension bleibt nutzbar.
+
+Keine starren MIDI-Loops, sondern reproduzierbare musikalische Identitäten mit weiterhin lebendiger Entwicklung.
+
+Mehrere persönliche Custom-Felder sollen speicherbar sein.
+
+**H – Bidirektionale Remote-Schnittstelle**
+
+Vorbereitung einer späteren Verbindung zu STROMSCHLAG LIVE.
+
+Übertragung der tatsächlichen Custom-Feldbelegung, Stimmungsbezeichnungen, XYZ-Werte, Präsenz und relevanter musikalischer Zustände.
+
+Fernsteuerung dieser Parameter mit zuverlässiger Rückmeldung.
+
+Keine Netzwerkoperationen im Echtzeit-Audiothread.
+
+**I – STROMSCHLAG LIVE**
+
+Separates zukünftiges Projekt für eine Museumspräsentation im März 2027 und weitere Live-Veranstaltungen.
+
+Lokale iPad-Browseroberfläche, Windows-Server, Storyboard Player, Cue-Editor und Kommunikation mit Studio One Pro.
+
+Studio One bleibt für sämtliche Audioaufgaben verantwortlich.
+
+Dieses Projekt ist nicht Bestandteil des aktuellen Implementierungsauftrags.
+
+**J – Spätere Stilprofile**
+
+Action Synth und Space Synth als mögliche zukünftige Erweiterungen vormerken. Noch keine Umsetzung.
+
+
+Keines der Pakete A–J wird ohne folgenden Entwicklungsauftrag eigenständig umgesetzt.

@@ -26,7 +26,7 @@ static int testProductionChannels(){
  int cases=0;
  for(int genre=0;genre<2;++genre)for(int profile=0;profile<7;++profile)for(int ch=1;ch<=16;++ch){
   StromscoreProcessor p;FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;p.setPlayHead(&host);p.prepareToPlay(48000,128);productionBass(p,ch);
-  setParam(p,"komponist",static_cast<float>(profile));setParam(p,"genre",static_cast<float>(genre));setParam(p,"dynamikCc",1);
+  setParam(p,"komponist",static_cast<float>(profile));setTestGenre(p,static_cast<float>(genre));setParam(p,"dynamikCc",1);
   for(int out=1;out<=9;++out)productionParameter(p,"kanal"+juce::String(out),static_cast<float>(ch-1));
   p.ccOut[0]=2;p.ccOut[1]=11;productionParameter(p,"cc0Lo"+juce::String(ch),23);productionParameter(p,"cc0Hi"+juce::String(ch),79);
   juce::AudioBuffer<float> audio(2,128);juce::MidiBuffer midi;midi.ensureSize(131072);Counts ledger;int on=0;
@@ -55,7 +55,7 @@ static int testProductionState(){
   CHECK(other.uiTheme==theme&&other.uiWidth==p.uiWidth&&other.ccOut[0]==2&&other.ccOut[1]==19);
   CHECK(other.drums.document().names==p.drums.document().names&&other.drums.document().settings.lanes[11].step(31)==2);
   const auto ranges=other.currentSettings();
-  for(int next=0;next<7;++next){setParam(other,"komponist",static_cast<float>(next));setParam(other,"genre",static_cast<float>(next%2));const auto s=other.currentSettings();for(int r=0;r<7;++r)CHECK(s.rangeOn[r]==ranges.rangeOn[r]&&s.rangeLo[r]==ranges.rangeLo[r]&&s.rangeHi[r]==ranges.rangeHi[r]);}
+  for(int next=0;next<7;++next){setParam(other,"komponist",static_cast<float>(next));setTestGenre(other,static_cast<float>(next%2));const auto s=other.currentSettings();for(int r=0;r<7;++r)CHECK(s.rangeOn[r]==ranges.rangeOn[r]&&s.rangeLo[r]==ranges.rangeLo[r]&&s.rangeHi[r]==ranges.rangeHi[r]);}
   other.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));compare();
   {std::unique_ptr<juce::AudioProcessorEditor> editor(other.createEditor());editor->setSize(theme?600:3600,theme?328:1968);}
   compare();for(int r=1;r<=7;++r)CHECK(other.apvts.getRawParameterValue("umfang"+juce::String(r))->load()==1);
@@ -89,7 +89,7 @@ public:
 private:
  void timerCallback()override{
   for(int i=0;i<3;++i){auto& q=*parts[i];const int stage=frame+i;
-   setParam(q.p,"komponist",static_cast<float>((stage/3)%7));setParam(q.p,"genre",static_cast<float>((stage/11)%2));
+   setParam(q.p,"komponist",static_cast<float>((stage/3)%7));setTestGenre(q.p,static_cast<float>((stage/11)%2));
    setParam(q.p,"faerbung",static_cast<float>((stage*7)%101)/100);setParam(q.p,"intensitaet",static_cast<float>((stage*11)%101)/100);setParam(q.p,"unruhe",static_cast<float>((stage*13)%101)/100);
    setParam(q.p,"variation",static_cast<float>(1+stage%19));setParam(q.p,"abwechslung",static_cast<float>(stage%11)/10);
    setParam(q.p,"dynamikCc",static_cast<float>((stage/4)%2));setParam(q.p,"melodie",static_cast<float>((stage/5)%2));
@@ -111,7 +111,7 @@ static int testProductionNativeRouting(){
  using Row=std::tuple<int64_t,int,int,int,int>;int cases=0;
  for(int genre=0;genre<2;++genre)for(int profile=0;profile<7;++profile){std::vector<Row> reference;
   for(int shift=0;shift<16;++shift){StromscoreProcessor p;FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;p.setPlayHead(&host);p.prepareToPlay(48000,512);
-   setParam(p,"komponist",static_cast<float>(profile));setParam(p,"genre",static_cast<float>(genre));setParam(p,"aufbau",0);setParam(p,"szenenLaenge",0);setParam(p,"intensitaet",.85f);setParam(p,"unruhe",.8f);setParam(p,"melodie",1);setParam(p,"dynamikCc",1);
+   setParam(p,"komponist",static_cast<float>(profile));setTestGenre(p,static_cast<float>(genre));setParam(p,"aufbau",0);setParam(p,"szenenLaenge",0);setParam(p,"intensitaet",.85f);setParam(p,"unruhe",.8f);setParam(p,"melodie",1);setParam(p,"dynamikCc",1);
    for(int out=0;out<9;++out)productionParameter(p,"kanal"+juce::String(out+1),static_cast<float>((out+shift)%16));
    juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(262144);Counts ledger;std::vector<Row> rows;
    auto collectRows=[&](int64_t at){collect(midi,ledger);CHECK(!ledger.broken);for(auto e:midi){const auto m=e.getMessage();CHECK(m.isNoteOnOrOff()||m.isController());const int original=(m.getChannel()-1-shift+16)%16;CHECK(original<9);rows.emplace_back(at+e.samplePosition,original,m.isController()?2:m.isNoteOn()?1:0,m.isController()?m.getControllerNumber():m.getNoteNumber(),m.isController()?m.getControllerValue():m.isNoteOn()?m.getVelocity():0);}};

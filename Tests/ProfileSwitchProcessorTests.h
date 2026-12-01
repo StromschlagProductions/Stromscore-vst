@@ -13,12 +13,12 @@ static int testProfileSwitchProcessor()
     run=[&](int index,int stage,std::shared_ptr<State> state)
     {
         ++progress;
-        const int genre=index/4,from=(index/2)%2;const bool stopped=(index%2)!=0;
+        const int genre=index/4,from=genre?7:(index/2)%2;const bool stopped=(index%2)!=0;
         if(!state)
         {
             state=std::make_shared<State>();state->processor=std::make_unique<StromscoreProcessor>();auto& p=*state->processor;
             state->host.bpm=100;state->host.numerator=4;state->host.denominator=4;p.setPlayHead(&state->host);
-            setParam(p,"genre",genre);setParam(p,"komponist",from);setParam(p,"key",2);setParam(p,"aufbau",0);
+            setTestGenre(p,genre);setParam(p,"komponist",from);setParam(p,"key",2);setParam(p,"aufbau",0);
             setParam(p,"faerbung",.2f);setParam(p,"intensitaet",.05f);setParam(p,"unruhe",.5f);setParam(p,"melodie",1);setParam(p,"preview",0);
             p.prepareToPlay(48000,512);state->editor.reset(p.createEditor());
             std::function<void(juce::Component&)> find=[&](juce::Component& c){if(auto* d=dynamic_cast<ChordDisplay*>(&c))state->display=d;for(auto* child:c.getChildren())find(*child);};
@@ -26,13 +26,13 @@ static int testProfileSwitchProcessor()
         }
         auto& p=*state->processor;juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(65536);
         auto process=[&](int n){midi.clear();{NoCHeap heap;NoAllocations allocations;p.processBlock(audio,midi);}collect(midi,state->ledger);
-            if(state->host.playing){const auto settings=p.currentSettings();CHECK(p.wendung.load()>=0&&p.wendung.load()<stromscore::wendungCount(genre,settings.profile));
+            if(state->host.playing){const auto settings=p.currentSettings();CHECK(p.wendung.load()>=0&&p.wendung.load()<stromscore::wendungCount(settings.genre,settings.profile));
                 state->harmonies.emplace(p.chordRoot.load(),p.chordType.load());}
             state->sample+=n;};
         if(stage==1)
         {
             if(stopped){state->host.playing=false;process(512);}
-            setParam(p,"komponist",1-from); // Switch while still quiet, also when transport is stopped.
+            setParam(p,"komponist",(from==7?0:1-from)); // Switch while still quiet, also when transport is stopped.
             if(stopped)process(512);
             state->host.playing=true;
         }
@@ -53,11 +53,11 @@ static int testProfileSwitchProcessor()
         juce::Timer::callAfterDelay(100,[&,index,stage,state,genre,from]
         {
             auto& p=*state->processor;auto* d=state->display;const auto s=p.currentSettings();
-            CHECK(d->playing);CHECK(p.wendung.load()>=0&&p.wendung.load()<stromscore::wendungCount(genre,s.profile));
+            CHECK(d->playing);CHECK(p.wendung.load()>=0&&p.wendung.load()<stromscore::wendungCount(s.genre,s.profile));
             char name[64];stromscore::chordName(s.key,p.chordRoot.load(),p.chordType.load(),name,64);
             CHECK(d->chord==juce::String::fromUTF8(name));CHECK(d->current==p.chordIndex.load());
-            CHECK(d->wendung==juce::String::fromUTF8(stromscore::wendungAt(genre,p.wendung.load(),s.profile).name));
-            CHECK(s.profile==static_cast<stromscore::composition::ProfileId>(stage?1-from:from));
+            CHECK(d->wendung==juce::String::fromUTF8(stromscore::wendungAt(s.genre,p.wendung.load(),s.profile).name));
+            CHECK(s.profile==static_cast<stromscore::composition::ProfileId>(stage?(from==7?0:1-from):from));
             if(stage<6)run(index,stage+1,state);
             else
             {

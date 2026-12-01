@@ -669,16 +669,15 @@ private:
 class WendungInfoPanel final : public juce::Component
 {
 public:
-    WendungInfoPanel (int genre, int selected, int key, stromscore::composition::ProfileId profile) : tonic (key), profile(profile)
+    WendungInfoPanel (int genre, int selected, int key, stromscore::composition::ProfileId profile) : tonic (key), genre(genre), profile(profile)
     {
         setSize (650, 410); addAndMakeVisible (choices); addAndMakeVisible (details);
         details.setMultiLine (true); details.setReadOnly (true); details.setScrollbarsShown (true); details.setCaretVisible (false);
         details.setFont (juce::FontOptions (14.0f));
-        for (int g = 0; g < 2; ++g)
-            for (int i = 0; i < stromscore::wendungCount (g,profile); ++i)
-                choices.addItem (u8 (g == 0 ? "Score · " : "Pop-Rock · ") + u8 (stromscore::wendungAt (g, i,profile).name), 1 + g * 100 + i);
+        for (int i = 0; i < stromscore::wendungCount (genre,profile); ++i)
+            choices.addItem (u8 (stromscore::wendungAt (genre,i,profile).name),i+1);
         choices.onChange = [this] { update(); };
-        choices.setSelectedId (1 + genre * 100 + juce::jlimit (0, stromscore::wendungCount (genre,profile) - 1, selected), juce::dontSendNotification);
+        choices.setSelectedId (1 + juce::jlimit (0, stromscore::wendungCount (genre,profile) - 1, selected), juce::dontSendNotification);
         update();
     }
     void paint (juce::Graphics& g) override { g.fillAll (getLookAndFeel().findColour (juce::PopupMenu::backgroundColourId)); }
@@ -686,7 +685,7 @@ public:
 private:
     void update()
     {
-        const int id = choices.getSelectedId() - 1, genre = id / 100, index = id % 100;
+        const int index = choices.getSelectedId() - 1;
         const auto& w = stromscore::wendungAt (genre, index,profile);
         const auto& info = genre == 0 ? scoreProfileInfo(profile,index) : kPopInfo[index];
         juce::String t = u8 (w.name) + "\n\nHarmonik (aktuelle Tonart):\n";
@@ -706,7 +705,7 @@ private:
         t << "\n\nEigene regelbasierte Wendung, keine Transkription eines bestimmten Titels. Instrumente und Artikulationen kommen aus deinen eigenen Patches. Taktart und Tempo folgen deiner Auswahl bzw. dem Projekt; Walzer bitte in 3/4 einrichten. Leise Intensität erhält die Akkordfarben; Tonumfang und Mute/Solo können die tatsächlich spielbare Besetzung begrenzen.";
         details.setText (t, false);
     }
-    int tonic;
+    int tonic,genre;
     stromscore::composition::ProfileId profile;
     juce::ComboBox choices;
     juce::TextEditor details;
@@ -736,7 +735,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Bis zu vier Wegpunkte: Bei ausgeschalteter Fahrt Alt-Klick auf die Bahn zum Einfügen, Alt-Ziehen am Punkt zum Verschieben, Alt-Rechtsklick am Punkt zum Entfernen. Alt nahe der Bahn zeigt versetzte Kurvengriffe; Ziehen biegt den Abschnitt. Links bleibt A, rechts B. Die Gesamtfahrtdauer verteilt sich nach Weglänge. Routenbearbeitung erfolgt bei ausgeschalteter Fahrt.");
     body ("Aufbau, Länge, Fahrtstart und Dauer erlauben jetzt direkte Eingabe ganzer Takte bis 4096. Länge 0 ist unbegrenzt, Start 1 der erste Takt. Szene beenden ist automatisierbar: hart mit Schlussakzent, offen ohne Akzent, ausklingend mit zwei Takten Schlussphase. Der Befehl wirkt am nächsten Sechzehntelraster. Schalter zurücksetzen allein startet keine neue Szene. Vor erneutem Wiedergabestart ausschalten. Neu würfeln wird erst beim nächsten Szenenstart übernommen; die Statuszeile zeigt den vorgemerkten Wurf. MIDI-Export beginnt eine frische Szene und übernimmt keine bereits ausgelöste Live-Beendigung oder vergangene DAW-Automation.");
     head ("Neu: Wendungsinfo und CC-Bereiche");
-    body ("WENDUNGSINFO neben der Akkordanzeige erklärt die Wendungen des gewählten SCORE-Stils beziehungsweise des POP/ROCK-Katalogs: Akkorde in deiner Tonart, Muster und musikalische Bezüge. Die Instrumentierung bestimmst du in der DAW. Bekannte Melodien werden nicht kopiert.");
+    body ("WENDUNGSINFO neben der Akkordanzeige erklärt die Wendungen des gewählten Stils: Akkorde in deiner Tonart, Muster und musikalische Bezüge. Die Instrumentierung bestimmst du in der DAW. Bekannte Melodien werden nicht kopiert.");
     body ("Oben im Menü MIDI / CC unter „Ausgang: CC-Bereiche …“ stehen die Dynamik- und Ausdrucksbereiche je MIDI-Kanal. Die Kanalnamen zeigen alle zugeordneten Ausgänge, auch Fläche kurz und Akzent Stich. „CC-Ausgabe für alle Kanäle“ schaltet die gesamte Ausgabe ein; die Bereiche gelten jeweils nur für den gewählten Kanal. Beispiel: Dynamik von 100 bis 127, Ausdruck von 60 bis 127. Die ganze Kurve wird relativ in diesen Bereich übersetzt; gleiche Grenzen ergeben einen festen Wert. Geteilte Kanäle teilen immer denselben Bereich und dieselben Controller. Bei vertauschten Grenzen zählt der kleinere Wert als Minimum. Die Grundeinstellung neuer Bereiche ist 60–127. Die Ausgabe bleibt zunächst aus und wird im CC-Menü oder im Bereichsfenster eingeschaltet.");
     body ("Dynamik (normal CC1) wählt bei vielen Orchesterbibliotheken die Klangstärke, Ausdruck (normal CC11) regelt die Lautstärke. Das ist patchabhängig: CC1 kann auch Vibrato oder Modulation sein. Prüfe die Zuordnung in deinem Instrument. Weiche Ein-/Ausblendungen laufen über Ausdruck bis 0, bewusst auch unterhalb des eingestellten Arbeitsbereichs. Hohe Dynamikbereiche bleiben davon unberührt. Ohne passenden Ausdrucks-CC kann eine bereits gehaltene Note nicht weich einblenden; Velocity allein wirkt nur beim Anschlag.");
     body ("Bei geringer Intensität bleiben Septimen, Nonen und andere Akkordfarben vollständig erhalten, auch beim schüchternen Flächeneinstieg. Er wird über Lautstärke und Einsatz weich, nicht durch das Weglassen der Harmonik. Enge Tonumfänge können mehrere Akkordtöne auf dieselbe Note falten. Für alle Farben mindestens eine Oktave, bei komplexen Akkorden besser mehr zulassen.");
@@ -767,9 +766,9 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     head ("Trägheit");
     body ("Damit eine Ebene nicht an- und ausgeht, wenn der Punkt an ihrer Schwelle wackelt, schalten die Ebenen nur auf Taktanfängen. Eine Ebene geht erst wieder aus, wenn die Intensität einige Prozent unter ihre Schwelle fällt, und frühestens nach zwei Takten. Mute und Solo wirken sofort.");
 
-    head ("Genre: Score oder 80er Pop-Rock");
-    body ("Die beiden Knöpfe neben STIMMUNG wählen das Vokabular. Score enthält die Wendungen für Filmmusik, von Lauern bis Triumph, orchestral und mit 80er-Synth-Farben. 80er Pop-Rock enthält Powerchord-Riffs, Hi-NRG- und Galopp-Bass, SID-Arpeggios, gehackte Flächen und Hymnen-Wendungen wie ♭VI – ♭VII – I, dazu Disco-Funk und Fernsehmusik um 1980: Septakkorde mit Oktav-Bass, Quintfall-Sequenzen in Moll wie bei einem Teufelsgeiger und sehnsüchtige Balladen. Das Stimmungsfeld funktioniert in beiden gleich: links dunkel, rechts hell, oben aufgewühlt. Alle anderen Funktionen bleiben, auch die eigene Folge, die dann den Pop-Rock-Stil leiht.");
-    body ("Im Pop-Rock spielt die Gegenstimme eine durchgehende, gleichbleibende Hook-Linie in Achteln, bei wenig Intensität in Vierteln. Welche Figur, bestimmt VARIATION.");
+    head ("Stil: eine musikalische Auswahl");
+    body ("Wähle die gesamte musikalische Arbeitsweise im Menü STIL: Neutral, John Williams, John Barry, Jerry Goldsmith, Bernard Herrmann, Ennio Morricone, Dark Synth oder 80s Pop-Rock. Die Künstlerstile behalten ihre eigenen Kataloge und Strategien; 80s Pop-Rock übernimmt sämtliche bisherigen Begleit-, Bass-, Arpeggio- und Hook-Verfahren. Das XYZ-Feld bleibt in allen Stilen wirksam. Die Instrumentierung bestimmst du unabhängig davon in der DAW.");
+    body ("80s Pop-Rock behält seine eigenständigen Bassfiguren, Begleitmuster und Hooks. Groovebildende Ostinati und phrasenbezogene Hooks besitzen unterschiedliche Wiederkehrstrategien; Melodie und Dialog bleiben koordiniert und die Hauptmelodie optional.");
 
     head ("WECHSEL");
     body ("Bewegst du den Punkt deutlich, wechselt die Wendung am nächsten Wechselpunkt: am nächsten Schlag (Vorgabe), am nächsten Takt, alle 2 oder alle 4 Takte. Die neue Wendung beginnt dort mit ihrem ersten Akkord. Gehaltene Töne der alten Stimmung enden genau am Wechselpunkt, der Arp läuft im Takt weiter und spielt gleich die neuen Akkordtöne. Kleine Bewegungen lösen keinen Wechsel aus, solange die laufende Wendung noch gut zur Lage passt; die Ebenen reagieren trotzdem sofort auf Intensität und Unruhe.");
@@ -780,7 +779,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     head ("Wendungen und Akkorde");
     body ("Rechts oben steht der klingende Akkord, darunter die Wendung und ihre Akkorde. Eine Wendung dauert acht Takte. Welche Wendung kommt, hängt vom Punkt im Feld ab: An jeder Stelle kommen die Wendungen in Frage, die dort gut passen. Sie stehen in der Akkord-Anzeige unter „Hier“, die passendste zuerst. Die Akkorde stehen mit deutschen Notennamen (H statt B); ein Schrägstrich zeigt einen eigenen Basston, etwa D/C.");
     body ("VARIATION bestimmt, welcher dieser Kandidaten in welcher Phrase drankommt und welche der bevorzugten Figuren und Bass-Muster er spielt. Die Stimmung bleibt dabei gleich, nur das Arrangement ändert sich; gleiche Nummer, gleiches Ergebnis. ABWECHSLUNG legt fest, wie viele Kandidaten es gibt: ganz links spielt immer nur die passendste Wendung, weiter rechts mischen sich auch entferntere Nachbarn hinein.");
-    body ("Der Vorrat umfasst 48 Wendungen: von Lauern, Trauer, Unruhigem Schlaf und Grusel über Verfolgung, Sog, Achse, Ermittlung, Geheimnis, Wurmloch, Fremde Orte, Synth-Nächte und Funk bis zu Schneelinien, Gleiten, Offenen Quinten, Sehnsucht, Romantik, Terrassen, Erhabenem, Heiterkeit, Western, Abenteuer, Erhebung, Fanfare und Triumph. Im 80er Pop-Rock sind es 36, von Kalter Welle und Feindkontakt über Teufelsgeiger, Vorahnung und Weltraum-Disco bis zu Serenade, Startfreigabe und Stadionhymne.");
+    body ("Die verfügbaren Wendungen folgen dem gewählten Stil. Neutral und die Künstlerprofile besitzen ihre bisherigen Kataloge; 80s Pop-Rock übernimmt sämtliche 39 bisherigen Pop/Rock-Wendungen einschließlich der später importierten Vorlagen. Das Infofenster zeigt die Akkorde und Muster des aktuellen Stilkatalogs.");
 
     head ("Eigene Folge");
     body ("Mit EIGENE FOLGE spielt Stromscore deine Akkorde statt der Wendungen. Über „Bearbeiten“ legst du bis zu acht Akkorde fest, jeweils mit Grundton, Art (Dur, Moll, maj7, m7, 7, sus4, sus2, add9, m6, m(maj7), m7b5, dim7, +) und Länge in Takten. Die Grundtöne gelten unabhängig von TONART. Vorgabe ist F – C – B – G mit je 2 Takten. Die Akkorde bleiben fest, alles andere bestimmt weiter das Stimmungsfeld: Die Färbung leiht den Stil der Wendung, die am Punkt im Feld liegt, also ihre Figuren, Bass-Muster und den Rhythmus der Fläche. So spielt deine Folge zum Beispiel mit Funk-Bass und Riff oder mit Walking Bass, je nachdem, wohin du den Punkt ziehst. Welcher Stil gerade gilt, steht in der Akkord-Anzeige. Intensität und Unruhe wirken wie sonst. VARIATION wählt bei eigener Folge außerdem die Lage der Fläche: weit, eng oder ohne tiefen Grundton.");
@@ -797,7 +796,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Fläche und Bass haben zwei Kanäle, LANG und KURZ, denn Orchester-Instrumente brauchen für gehaltene und für kurze Töne verschiedene Patches. Bei der Fläche gehen gehaltene Akkorde auf „Lang“, Schläge, Puls, Staccato und Gated auf „Kurz“. Beim Bass gehen Gehalten, Halbe und Orgelpunkt auf „Lang“, alle anderen Muster auf „Kurz“. Stellst du bei beiden denselben Kanal ein, spielt alles auf einem Instrument.");
 
     head ("Akzente");
-    body ("Der Akzent wirft nur ab und zu etwas ein und bleibt nie stehen. Er hat zwei Stimmen mit eigenem Kanal. Der TUPFER spielt einzelne kurze, hohe Töne auf Zwischenzeiten, für Celesta, Glocken, Harfe oder Pizzicato. Der STICH ist ein einzelner kurzer Schlag an Akkordwechseln, am Ende einer Phrase und als Antwort kurz nach einem Tupfer; er kündigt auch das harte Ende und das Ziel einer Fahrt an und setzt den Schlussschlag. Bei wenig Intensität spielt nur der Tupfer, ab 50 % kommt der Stich dazu, bei viel Intensität schlagen am Phrasenende beide zugleich. Im Pop-Rock setzt der Stich zusätzlich Stabs auf die Zwischenzeit. Bei Unruhe kommt in der Mitte jedes Akkords ein fremder, reibender Ton hinzu. Gibst du beiden Akzenten denselben Kanal, spielen sie auf einem Instrument.");
+    body ("Der Akzent wirft nur ab und zu etwas ein und bleibt nie stehen. Er hat zwei Stimmen mit eigenem Kanal. Der TUPFER spielt einzelne kurze, hohe Töne auf Zwischenzeiten, für Celesta, Glocken, Harfe oder Pizzicato. Der STICH ist ein einzelner kurzer Schlag an Akkordwechseln, am Ende einer Phrase und als Antwort kurz nach einem Tupfer; er kündigt auch das harte Ende und das Ziel einer Fahrt an und setzt den Schlussschlag. Bei wenig Intensität spielt nur der Tupfer, ab 50 % kommt der Stich dazu, bei viel Intensität schlagen am Phrasenende beide zugleich. Im Stil 80s Pop-Rock setzt der Stich zusätzlich Stabs auf die Zwischenzeit. Bei Unruhe kommt in der Mitte jedes Akkords ein fremder, reibender Ton hinzu. Gibst du beiden Akzenten denselben Kanal, spielen sie auf einem Instrument.");
     body ("Der Knopf unter dem Kanal des Stichs öffnet ein Fenster mit zwei Arten. FEST (Vorgabe): Der Stich spielt immer dieselbe Taste, unabhängig von Akkord, Oktave und Tonumfang. Das passt für ein perkussives Sample, etwa eine Pauke oder große Trommel, das in deiner Library auf genau einer Taste liegt. Die Taste wählst du aus der Liste oder lernst sie an: „Taste anlernen“ klicken und die Taste auf dem Keyboard drücken. „Hören“ schlägt sie einmal an. AKKORD: Der Stich spielt den Grundton des aktuellen Akkords in tiefer Mittellage, für Klavier, Synth-Stab oder Pizzicato-Bass; dafür gibt es dort auch den Tonumfang. Im Knopf steht, was gilt, etwa „Fest: C1“.");
 
     head ("Muster");
@@ -810,13 +809,13 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Das Feld MIDI neben VORHÖREN ziehst du auf deine DAW: Es entsteht eine MIDI-Datei mit den nächsten Takten, eine Spur je eingestelltem MIDI-Kanal, benannt nach den Ebenen darauf, mit allen aktuellen Einstellungen. Stumme Ebenen bleiben leer, mit Solo ziehst du also auch einzelne Ebenen heraus. Ein Klick auf das Feld wechselt die Länge zwischen 8, 16 und 32 Takten. Ist die Dynamik eingeschaltet, sind die Dynamikkurven mit in der Datei.");
 
     head ("Dynamik per CC");
-    body ("Im Menü des CC-Knopfs schaltest du unter „Ausgabe an die Spuren“ die Dynamik ein. Dann bekommt jeder benutzte Kanal CC 1 (Dynamik) und CC 11 (Ausdruck), wie es Orchester-Libraries erwarten; beide Nummern lassen sich dort ändern oder abschalten. Der Grundwert folgt der Intensität, darauf liegen atmende Bögen von einem bis vier Vierteln, im Score weiter und bei Unruhe mit einem Akzent beim Akkordwechsel, im Pop-Rock fast flach. Das ist getrennt von den Controllern am Eingang: Dein Controller bewegt das Stimmungsfeld, die Ausgabe geht an deine Instrumente. Für Synth-Klänge lässt du die Dynamik besser aus, weil CC 1 dort oft ein Vibrato steuert.");
+    body ("Im Menü des CC-Knopfs schaltest du unter „Ausgabe an die Spuren“ die Dynamik ein. Dann bekommt jeder benutzte Kanal CC 1 (Dynamik) und CC 11 (Ausdruck), wie es Orchester-Libraries erwarten; beide Nummern lassen sich dort ändern oder abschalten. Der Grundwert folgt der Intensität, darauf liegen atmende Bögen von einem bis vier Vierteln, im Score weiter und bei Unruhe mit einem Akzent beim Akkordwechsel, im Stil 80s Pop-Rock fast flach. Das ist getrennt von den Controllern am Eingang: Dein Controller bewegt das Stimmungsfeld, die Ausgabe geht an deine Instrumente. Für Synth-Klänge lässt du die Dynamik besser aus, weil CC 1 dort oft ein Vibrato steuert.");
 
     head ("Gegenstimme und Motivgedächtnis");
     body ("Die Gegenstimme übernimmt je nach Stil freie melodische Linien, wiedererkennbare Motivfiguren, Dialogantworten oder eine eigenständige Sequencerfigur. Ihr Einsatz wird mit tatsächlichen Vordergrundfenstern der Hauptmelodie koordiniert. Eine aktivierte Hauptmelodie sperrt sie nicht pauschal. Tonumfang, Artikulation, Mute/Solo und manuelle Einstellungen bleiben maßgeblich.");
-    body ("Mit MOTIV verwendet die Stimme tatsächlich ausgegebenes gespeichertes Material. Wiederkehr und Varianten bleiben an Harmonie, Rhythmus, Rollenplan und Spielbarkeit gebunden; eine Wiederholung wird nicht um jeden Preis erzwungen. POP/ROCK unterscheidet durchgehende groovebildende Ostinati von phrasenbezogenen Hooks. Hauptmelodie und Gegenstimme besitzen unabhängige Verwendungszustände. Ein neuer Szenenstart beginnt eine neue Motivgeschichte; kaltes Seek kennt die nicht zuvor gespielte Geschichte nicht.");
+    body ("Mit MOTIV verwendet die Stimme tatsächlich ausgegebenes gespeichertes Material. Wiederkehr und Varianten bleiben an Harmonie, Rhythmus, Rollenplan und Spielbarkeit gebunden; eine Wiederholung wird nicht um jeden Preis erzwungen. 80s Pop-Rock unterscheidet durchgehende groovebildende Ostinati von phrasenbezogenen Hooks. Hauptmelodie und Gegenstimme besitzen unabhängige Verwendungszustände. Ein neuer Szenenstart beginnt eine neue Motivgeschichte; kaltes Seek kennt die nicht zuvor gespielte Geschichte nicht.");
     head ("Optionale Hauptmelodie");
-    body ("Die Hauptmelodie ist standardmäßig ausgeschaltet. AKTIV ermöglicht in SCORE und POP/ROCK eine eigene monophone Vordergrundstimme auf dem neunten Standardziel. LEGATO und MOTIV sind unabhängig von der Gegenstimme. Ohne MOTIV entstehen freie harmonisch passende Linien statt gezielter gespeicherter Wiederkehr. LEGATO gestaltet die Phrasierung innerhalb der Instrumentenfähigkeiten; musikalische Pausen bleiben erhalten. Die Hauptmelodie ist kein dauerhafter Lead-Zwang.");
+    body ("Die Hauptmelodie ist standardmäßig ausgeschaltet. AKTIV ermöglicht in allen acht Stilen eine eigene monophone Vordergrundstimme auf dem neunten Standardziel. LEGATO und MOTIV sind unabhängig von der Gegenstimme. Ohne MOTIV entstehen freie harmonisch passende Linien statt gezielter gespeicherter Wiederkehr. LEGATO gestaltet die Phrasierung innerhalb der Instrumentenfähigkeiten; musikalische Pausen bleiben erhalten. Die Hauptmelodie ist kein dauerhafter Lead-Zwang.");
 
     head ("Durchgänge");
     body ("Mit DURCHGÄNGE erklingt bei viel Intensität (ab 60 %) auf dem letzten Schlag eines Akkords kurz die Dominante des nächsten Akkords. Das zieht in den Wechsel hinein. Es gilt für Wendungen und eigene Folge und lässt sich jederzeit abschalten.");
@@ -906,23 +905,6 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         pad.repaint();
     };
 
-    // Genre: Score oder 80er Pop-Rock
-    genreScore.setButtonText ("Score");
-    genrePop.setButtonText ("Pop-Rock");
-    for (auto* b : { &genreScore, &genrePop }) { b->setRadioGroupId (77); content.addAndMakeVisible (b); }
-    genreAttachment = std::make_unique<juce::ParameterAttachment> (*processor.apvts.getParameter ("genre"),
-        [this] (float v)
-        {
-            const bool pop = juce::roundToInt (v) == 1;
-            genreScore.setToggleState (! pop, juce::dontSendNotification);
-            genrePop.setToggleState (pop, juce::dontSendNotification);
-        }, nullptr);
-    genreScore.onClick = [this] { genreAttachment->setValueAsCompleteGesture (0.0f); };
-    genrePop.onClick = [this] { genreAttachment->setValueAsCompleteGesture (1.0f); };
-    genreAttachment->sendInitialUpdate();
-    genreScore.setTooltip (u8 ("Vokabular für Filmmusik: Wendungen von Lauern bis Triumph, orchestral und mit 80er-Synth-Farben."));
-    genrePop.setTooltip (u8 ("Vokabular für 80er Pop-Rock: Powerchords, Hi-NRG- und Galopp-Bass, SID-Arpeggios, gehackte Flächen, eine durchgehende Hook-Linie. Alle anderen Funktionen bleiben gleich."));
-
     // MIDI herausziehen
     midiDrag.render = [this] { return processor.renderMidiFile (processor.exportBars.load()); };
     midiDrag.onClick = [this]
@@ -950,10 +932,10 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
     // Menu order is presentation only. Item IDs retain the parameter's stable identities.
     const auto profileNames=StromscoreProcessor::profileNames();
-    for(int id:{0,3,1,6,2,4,5})profileBox.addItem(profileNames[id],id+1);
+    for(int id:{0,3,1,6,2,4,5,7})profileBox.addItem(profileNames[id],id+1);
     profileBox.setName("Stil");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
-    profileBox.setTooltip(u8("SCORE: Neutral sowie eigene harmonische, rhythmische und motivische Strategien für Williams, Barry, Goldsmith, Herrmann, Morricone und Dark Synth. POP/ROCK verwendet die gemeinsame Pop-/Rock-Strategie, kein separates Künstlerprofil. Die optionale Hauptmelodie funktioniert in beiden Betriebsarten. Ein Stilwechsel beginnt eine neue Planung; manuelle Spielweisen und eigene Akkorde bleiben erhalten."));
+    profileBox.setTooltip(u8("Die Stilauswahl bestimmt die gesamte musikalische Arbeitsweise: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Dark Synth oder 80s Pop-Rock. Alle Stile nutzen denselben Kompositionskern. Manuelle Spielweisen, eigene Akkorde und die optionale Hauptmelodie bleiben verfügbar. Ein Stilwechsel beginnt eine neue Planung."));
     content.addAndMakeVisible(profileBox);
     profileAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("komponist"),
         [this](float value){profileBox.setSelectedId(juce::roundToInt(value)+1,juce::dontSendNotification);});
@@ -983,7 +965,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     content.addAndMakeVisible (customButton);
     customAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "eigeneFolge", customButton);
     infoButton.setButtonText ("Wendungsinfo"); infoButton.setName ("Wendungsinfo");
-    infoButton.setTooltip (u8 ("Harmonische Wendungen des gewählten SCORE-Stils beziehungsweise POP/ROCK: Akkorde, Muster und musikalische Bezüge."));
+    infoButton.setTooltip (u8 ("Harmonische Wendungen des gewählten Stils: Akkorde, Muster und musikalische Bezüge."));
     infoButton.onClick = [this] { showWendungInfo(); }; content.addAndMakeVisible (infoButton);
     editButton.setButtonText (u8 ("…"));
     editButton.setName ("Bearbeiten");
@@ -1128,7 +1110,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     layers[4].motifButton.setVisible (true);
     layers[4].motifButton.setClickingTogglesState (true);
     layers[4].motifButton.setButtonText ("Motiv");
-    layers[4].motifButton.setTooltip (u8 ("Score-Motiv: gespielte Figur merken, eine ganze Phrase pausieren und anschließend wieder aufnehmen. Rhythmus bleibt, Töne folgen Harmonie und Umfang. Neuer Szenenstart leert das Gedächtnis. Pop-Rock: Hook-Linie."));
+    layers[4].motifButton.setTooltip (u8 ("Gespieltes Motiv merken und im passenden harmonischen und rhythmischen Kontext wieder aufnehmen. 80s Pop-Rock verwendet sein vorhandenes Hook-Verfahren. Neuer Szenenstart leert die Motivgeschichte."));
     motifAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "motiv", layers[4].motifButton);
     auto& melody=layers[stromscore::kMelodie];
     melody.rowLabel[1]="Linie";
@@ -1827,12 +1809,10 @@ void StromscoreEditor::resized()
     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
 
     // Stimmungsfeld, darunter Unruhe
-    padLabel.setBounds (24, 82, 90, 18);
-    genreScore.setBounds (118, 80, 52, 20);
-    genrePop.setBounds (172, 80, 60, 20);
+    padLabel.setBounds (24, 82, 208, 18);
     pad.setBounds (24, 102, 208, 208);
 
-    // Compact five-row key column; the mood pad and genre buttons keep their exact bounds.
+    // Single style selection; the square mood pad retains its exact bounds.
     profileLabel.setBounds(256,82,142,18);
     profileBox.setBounds(256,102,142,24);
     keyLabel.setBounds(256,128,142,18);

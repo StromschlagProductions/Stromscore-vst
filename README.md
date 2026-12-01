@@ -1,6 +1,8 @@
 # STROMSCORE – Audio Drama Underscore Inspirator
 
-**Version 3.0:** Abgeschlossene Produktionsversion mit gemeinsamem Kompositionskern, Stilprofilen und optionalem Drum-Sequencer. [Release-Hinweise und Installation](docs/releases/3.0.md).
+**Dieser Entwicklungsbranch: 4.0 DEV.** Einheitliche Auswahl von acht Stilen; SCORE/POP-ROCK-Schalter entfallen. [Masterplan](docs/development/4.0/MASTERPLAN.md) · [Umsetzung und Migration](docs/development/4.0/IMPLEMENTATION_01.md).
+
+**Unveränderte Referenz Version 3.0:** Abgeschlossene Produktionsversion mit gemeinsamem Kompositionskern, Stilprofilen und optionalem Drum-Sequencer. [Release-Hinweise und Installation](docs/releases/3.0.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dunkel.png">

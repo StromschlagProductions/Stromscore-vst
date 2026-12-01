@@ -6,7 +6,7 @@ static void drumCollect(std::vector<DrumRow>& rows,const juce::MidiBuffer& midi,
 }
 static std::vector<DrumRow> drumRenderProcessor(int profile,int genre,bool enabled,int block,bool exportCheck=false,int channel=10,double bpm=120,int numerator=4,int denominator=4,bool monitorMute=false,bool monitorSolo=false,int musicSolos=0){
  StromscoreProcessor q;FakeHost host;host.bpm=bpm;host.numerator=numerator;host.denominator=denominator;q.setPlayHead(&host);q.prepareToPlay(48000,block);
- setParam(q,"komponist",static_cast<float>(profile));setParam(q,"genre",static_cast<float>(genre));setParam(q,"faerbung",.45f);setParam(q,"intensitaet",.8f);setParam(q,"unruhe",.8f);setParam(q,"aufbau",0);setParam(q,"szenenLaenge",0);setParam(q,"fahrt",0);
+ setParam(q,"komponist",static_cast<float>(profile));setTestGenre(q,static_cast<float>(genre));setParam(q,"faerbung",.45f);setParam(q,"intensitaet",.8f);setParam(q,"unruhe",.8f);setParam(q,"aufbau",0);setParam(q,"szenenLaenge",0);setParam(q,"fahrt",0);
  setParam(q,"drumMute",monitorMute?1.f:0.f);setParam(q,"drumSolo",monitorSolo?1.f:0.f);
  for(int i=0;i<stromscore::kNumLayers;++i)setParam(q,("solo"+juce::String(i+1)).toRawUTF8(),(musicSolos&(1<<i))?1.f:0.f);
  if(musicSolos&(1<<stromscore::kMelodie))setParam(q,"melodie",1);
@@ -48,7 +48,7 @@ static void testDrumLiveChanges(){
  midi.clear();other.processBlock(audio,midi);for(auto e:midi)CHECK(!e.getMessage().isNoteOn());CHECK(drumOns==9);
  // Drum timing and pitch ignore profile/genre/XYZ/swing and global musical CC output.
  setParam(q,"dynamikCc",1);q.drums.edit([](auto& d){d.settings.enabled=true;stromscore::drums::startingPattern(d.settings,5);});
- for(int i=0;i<7;++i){setParam(q,"komponist",static_cast<float>(i%6));setParam(q,"genre",static_cast<float>(i==6));setParam(q,"swing",.8f);setParam(q,"faerbung",i/6.f);setParam(q,"intensitaet",i/6.f);setParam(q,"unruhe",i/6.f);
+ for(int i=0;i<7;++i){setParam(q,"komponist",static_cast<float>(i%6));setTestGenre(q,static_cast<float>(i==6));setParam(q,"swing",.8f);setParam(q,"faerbung",i/6.f);setParam(q,"intensitaet",i/6.f);setParam(q,"unruhe",i/6.f);
   CHECK(run(16.+i*4)==2);for(auto e:midi){auto m=e.getMessage();if(m.getChannel()==10)CHECK(!m.isController());}}
  host.playing=false;run(48);CHECK(ledger.ons==ledger.offs&&!ledger.broken);
 }

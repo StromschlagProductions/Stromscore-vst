@@ -802,6 +802,14 @@
         90075,
         90077
       ]
+    },
+    {
+      "id": 7,
+      "symbol": "popRock80s",
+      "name": "80s Pop-Rock",
+      "harmony_selection_only": false,
+      "weights": [],
+      "base_strategy": "pop_rock"
     }
   ]
 }

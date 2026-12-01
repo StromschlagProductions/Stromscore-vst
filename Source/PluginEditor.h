@@ -462,8 +462,7 @@ private:
     juce::ComboBox profileBox, keyBox, meterBox, changeBox;
     std::unique_ptr<juce::ParameterAttachment> profileAttachment;
     std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;
-    juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, passingButton, genreScore, genrePop;
-    std::unique_ptr<juce::ParameterAttachment> genreAttachment;
+    juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, passingButton;
     MidiDragBox midiDrag;
     std::unique_ptr<APVTS::ButtonAttachment> previewAttachment, customAttachment, passingAttachment;
     SlotPanel slots;

@@ -82,7 +82,10 @@ jobs:
           if ($cmake -match '(?i)COMPANY_NAME\s+"[^"]*(Claude|Anthropic)') { throw "Falscher Plugin-Hersteller" }
 
       - name: Konfigurieren
-        run: cmake -B build -A x64
+        shell: pwsh
+        env:
+          STROMSCORE_BUILD_LABEL: ${{ github.ref != 'refs/heads/main' && 'DEV' || '' }}
+        run: cmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL"
 
       - name: Bauen
         run: cmake --build build --config Release --parallel

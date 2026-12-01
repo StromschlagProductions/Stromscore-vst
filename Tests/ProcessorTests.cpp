@@ -56,6 +56,13 @@ void setParam (StromscoreProcessor& p, const char* id, float value)
     prm->setValueNotifyingHost (prm->convertTo0to1 (value));
 }
 
+// Old two-coordinate fixtures now explicitly select the equivalent style.
+void setTestGenre(StromscoreProcessor& p,float genre)
+{
+    if(genre>=.5f)setParam(p,"komponist",7);
+    else if(p.currentSettings().profile==stromscore::composition::ProfileId::popRock80s)setParam(p,"komponist",0);
+}
+
 // spielt 'bars' Takte (4/4) in Bloecken ab ppq 0 und sammelt das MIDI
 Counts play (StromscoreProcessor& p, FakeHost& host, int bars, int blockSize)
 {
@@ -91,7 +98,7 @@ static int testProtectedCatalogExport()
     for(float unrest:{.1f,.6f,.95f})for(bool follow:{false,true})
     {
         StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
-        setParam(q,"genre",static_cast<float>(genre));setParam(q,"komponist",static_cast<float>(profile));
+        setParam(q,"komponist",genre?7.f:static_cast<float>(profile));
         setParam(q,"faerbung",.65f);setParam(q,"intensitaet",.8f);setParam(q,"unruhe",unrest);setParam(q,"durchgaenge",1);
         for(int i=1;i<=3;++i)setParam(q,("follow"+std::to_string(i)).c_str(),follow?1.f:0.f);
         using Timed=std::tuple<long long,int,int,int,int>;
@@ -127,7 +134,7 @@ static void testImportedCatalogExport(bool extended=false,int meter=0)
         if(extended)CHECK(h->chords[0].type==18+static_cast<int>(id)-2001);
         StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
         if(meter){host.numerator=meter;host.playing=false;juce::AudioBuffer<float> prime(2,512);juce::MidiBuffer midi;q.processBlock(prime,midi);host.playing=true;}
-        setParam(q,"genre",1);setParam(q,"komponist",static_cast<float>(profile));setParam(q,"key",static_cast<float>(key));
+        setParam(q,"komponist",7);setParam(q,"key",static_cast<float>(key));
         setParam(q,"faerbung",h->x);setParam(q,"intensitaet",h->y);setParam(q,"unruhe",h->z);setParam(q,"abwechslung",0);
         setParam(q,"durchgaenge",1);for(int i=1;i<=3;++i)setParam(q,("follow"+std::to_string(i)).c_str(),follow?1.f:0.f);
         using Timed=std::tuple<long long,int,int,int,int>;std::vector<Timed> live,exported;
@@ -161,7 +168,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
  for(unsigned id:herrmann?std::vector<unsigned>{70003u,70023u,70051u,70053u,70057u,70064u,70068u}:carpenter?std::vector<unsigned>{60001u,60017u,60023u,60068u,60084u}:morricone?std::vector<unsigned>{50004u,50016u,50023u,50051u}:pedals?std::vector<unsigned>{40003u,40050u,40061u}:std::vector<unsigned>{40002u,40014u})for(int key:{0,11})for(float swing:{0.f,.3f}){
   const auto* h=findHarmonyTemplate(static_cast<WendungId>(id));CHECK(h);
   StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
-  setParam(q,"komponist",herrmann?2.f:carpenter?5.f:morricone?4.f:3.f);setParam(q,"genre",0);setParam(q,"key",static_cast<float>(key));setParam(q,"aufbau",0);
+  setParam(q,"komponist",herrmann?2.f:carpenter?5.f:morricone?4.f:3.f);setTestGenre(q,0);setParam(q,"key",static_cast<float>(key));setParam(q,"aufbau",0);
   setParam(q,"faerbung",h->x);setParam(q,"intensitaet",h->y);setParam(q,"unruhe",h->z);setParam(q,"abwechslung",0);
   setParam(q,"durchgaenge",1);setParam(q,"melodie",1);setParam(q,"motiv",1);setParam(q,"melodieMotiv",1);setParam(q,"swing",swing);
   if(morricone&&key==0){setParam(q,"melodie",0);setParam(q,"mute5",1);setParam(q,"mute3",1);setParam(q,"mute4",1);}
@@ -196,10 +203,12 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "DrumGuiTests.h"
 #include "ProductionReadinessTests.h"
 #include "ProductionProcessorTests.h"
+#include "StyleArchitectureProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==2&&std::string(argv[1])=="--styles-v4")return testStyleArchitectureV4();
     if(argc==2&&std::string(argv[1])=="--production-native-routing")return testProductionNativeRouting();
     if(argc==2&&std::string(argv[1])=="--production-stress")return testProductionStress();
     if(argc==2&&std::string(argv[1])=="--production-callout")return testProductionCallout();
@@ -489,7 +498,7 @@ int main(int argc,char** argv)
         setParam (*p, "dynamikCc", 1.0f);
         c = play (*p, host, 8, 512);
         CHECK (c.ccs > 10 && c.ons == c.offs && ! c.broken);
-        setParam (*p, "genre", 1.0f);
+        setTestGenre(*p,1.0f);
         c = play (*p, host, 8, 512);
         CHECK (c.ons > 0 && c.ons == c.offs && ! c.broken);
         CHECK (StromscoreProcessor::bassPatternNames().contains ("Hi-NRG") && StromscoreProcessor::arpFigureNames().contains ("SID"));
@@ -520,7 +529,7 @@ int main(int argc,char** argv)
         const auto meter = stromscore::Meter::from (st.meterNum, st.meterDen);
         CHECK (last <= 8.0 * meter.len * stromscore::kStep * 960.0 + 1.0);   // genau 8 Takte im aktuellen Takt
         CHECK (last >= 7.0 * meter.len * stromscore::kStep * 960.0);
-        setParam (*p, "genre", 0.0f); setParam (*p, "dynamikCc", 0.0f);
+        setTestGenre(*p,0.0f); setParam (*p, "dynamikCc", 0.0f);
     }
 
     // Tonumfang: Parameter, Notennamen, Vorlagen, Anlernen per MIDI-Eingang und die herausgezogene Datei
@@ -895,7 +904,7 @@ int main(int argc,char** argv)
     for(float intensity : {.4f,.7f,.8f,.9f,1.f,.99f,.97f,.96f,.95f,.94f,.93f,.92f,.91f,.89f,.88f,.87f,.86f,.85f,.84f,.83f,.82f,.81f,.79f,.78f,.77f,.76f,.75f,.74f,.73f,.72f})
     {
         StromscoreProcessor q; FakeHost h; q.setPlayHead (&h); q.prepareToPlay (48000, 512);
-        if(intensity==.89f||intensity==.88f||intensity==.87f||intensity==.86f||intensity==.85f||intensity==.84f||intensity==.83f)setParam(q,"genre",1);
+        if(intensity==.89f||intensity==.88f||intensity==.87f||intensity==.86f||intensity==.85f||intensity==.84f||intensity==.83f)setTestGenre(q,1);
         setParam (q, "aufbau", 0); setParam (q, "key", 0); setParam (q, "intensitaet", intensity);
         setParam(q,"durchgaenge",intensity>=.6f?1.f:0.f);
         setParam (q, "eigeneFolge", 1); setParam (q, "padPattern", stromscore::PadHeld); setParam (q, "dynamikCc", 1);
@@ -980,7 +989,7 @@ int main(int argc,char** argv)
         const bool barryLead=barryAccompaniment||intensity==.77f||intensity==.76f||intensity==.75f||intensity==.74f;
         if(barryLead)
         {
-            setParam(q,"komponist",1);setParam(q,"genre",0);setParam(q,"aufbau",0);setParam(q,"melodie",1);setParam(q,"mute6",0);
+            setParam(q,"komponist",1);setTestGenre(q,0);setParam(q,"aufbau",0);setParam(q,"melodie",1);setParam(q,"mute6",0);
             setParam(q,"faerbung",intensity==.77f||intensity==.75f?.2f:.8f);setParam(q,"unruhe",.3f);
             setParam(q,"melodieMotiv",intensity==.75f||intensity==.74f?0.f:1.f);setParam(q,"motiv",intensity==.76f||intensity==.74f?0.f:1.f);
             CHECK(q.currentSettings().policy.accompaniment.fieldAndOstinato);
@@ -995,7 +1004,7 @@ int main(int argc,char** argv)
         const bool popLead=intensity==.82f||intensity==.81f||intensity==.79f||intensity==.78f;
         if(popLead)
         {
-            setParam(q,"genre",1);setParam(q,"melodie",1);setParam(q,"mute6",0);setParam(q,"unruhe",.4f);
+            setTestGenre(q,1);setParam(q,"melodie",1);setParam(q,"mute6",0);setParam(q,"unruhe",.4f);
             setParam(q,"melodieMotiv",intensity==.81f||intensity==.78f?0.f:1.f);
             setParam(q,"motiv",intensity==.79f||intensity==.78f?0.f:1.f);
             setParam(q,"melodieLegato",intensity==.78f?0.f:1.f);
@@ -1199,15 +1208,14 @@ int main(int argc,char** argv)
             {if(b->getButtonText()=="Score")score=b;if(b->getButtonText()=="Pop-Rock")pop=b;}
             for(auto* child:c.getChildren())find(*child);
         };find(*editor);
-        CHECK(profile&&mood&&label&&score&&pop);
+        CHECK(profile&&mood&&label&&!score&&!pop);
         CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
-        const int visibleIds[]={0,3,1,6,2,4,5};
-        for(int i=0;i<7;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
-        for(int i=0;i<7;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
+        const int visibleIds[]={0,3,1,6,2,4,5,7};
+        for(int i=0;i<8;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
+        for(int i=0;i<8;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
         setParam(q,"komponist",0);
         CHECK(label->getText()=="STIL"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
-        CHECK(score->getBounds()==juce::Rectangle<int>(118,80,52,20)&&pop->getBounds()==juce::Rectangle<int>(172,80,60,20));
         for(int width:{600,900,1200,1800})
         {editor->setSize(width,width*656/1200);CHECK(mood->getBounds()==juce::Rectangle<int>(24,102,208,208));
             const auto visible=editor->getLocalArea(mood,mood->getLocalBounds().toFloat());CHECK(std::abs(visible.getWidth()-visible.getHeight())<.0001f);}
@@ -1221,7 +1229,7 @@ int main(int argc,char** argv)
         setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
         q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;
         int phrase=0;
-        for(int item:{2,3,4,5,6,7,1})
+        for(int item:{2,3,4,5,6,7,8,1})
         {
             profile->setSelectedId(item,juce::sendNotificationSync);
             const auto settings=q.currentSettings();CHECK(static_cast<int>(settings.profile)==item-1);
@@ -1230,7 +1238,7 @@ int main(int argc,char** argv)
             CHECK(q.wendung.load()==stromscore::Generator::pick(settings,phrase));++phrase;
         }
         setParam(q,"komponist",1);CHECK(q.currentSettings().policy.accompaniment.fieldAndOstinato);
-        setParam(q,"genre",1);CHECK(!q.currentSettings().policy.accompaniment.fieldAndOstinato);setParam(q,"genre",0);
+        setTestGenre(q,1);CHECK(!q.currentSettings().policy.accompaniment.fieldAndOstinato);setTestGenre(q,0);
         setParam(q,"komponist",2);CHECK(profile->getSelectedId()==3&&q.currentSettings().profile==ProfileId::bernardHerrmann);
         juce::MemoryBlock state;q.getStateInformation(state);editor.reset();
         auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),static_cast<int>(state.getSize()));

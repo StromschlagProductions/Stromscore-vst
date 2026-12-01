@@ -1,0 +1,29 @@
+# STROMSCORE 4.0 – Auftrag 01
+
+## Architektur und Umfang
+
+Einzige aktive musikalische Auswahl ist die bestehende Parameter-ID `komponist`. Alte IDs 0–6 bleiben unverändert; ID 7 ist 80s Pop-Rock. Sichtbare Reihenfolge: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Dark Synth, 80s Pop-Rock. Der validierte Datenpfad beschreibt die Basisstrategie typisiert als `StyleStrategy`. `selectStyle(Settings&, ProfileId)` stellt Identität, interne Strategie und Policy gemeinsam ein; `PluginProcessor::currentSettings()` verwendet diese eine Stelle für Live-Ausgabe, Anzeige und Export.
+
+Die vorhandenen musikalischen Score-/Pop-Rock-Mechanismen bleiben als interne Ausführungsstrategien erhalten. `Settings.genre` ist ein internes Rendererfeld für bestehende musikalische Verfahren und deren isolierte Prüffixtures, kein zweiter Benutzerparameter. Neue Pop-Identitäten werden im Generator in den Pop-Pfad geleitet. Kein paralleler Legacy-Generator und keine neue Kompositionsregel. Der bestehende Goldsmith-Datengenerator behält seine feste ID 6 unabhängig von später angehängten Profilen.
+
+Die Genre-Buttons samt Bindungen entfallen. XYZ bleibt bei 208 × 208 und unverzerrt; seine Überschrift nutzt die freigewordene Breite. Die übrigen Bedienelemente behalten ihre Positionen. Wendungsinfo zeigt ausschließlich den Katalog des gewählten Stils.
+
+## Referenz und bisherige Ergebnisse
+
+Unveränderlicher 3.0-Tag fd8df90. Zunächst 147 alte Pop/Rock-Renderings: alle sieben gespeicherten Künstlerwerte bei gleichen Einstellungen ohne MIDI-Unterschied. Der frühere Wechsel eines solchen Werts setzte dennoch die laufende Planung zurück (`Generator::process`, lastProfile). Diese wirkungslose zweite Auswahl entfällt.
+
+736 vollständige geordnete Note-/Controller-Ereignisvergleiche gegen v3.0 sind bytegleich: sieben ursprüngliche Score-Stile und der bisherige neutrale Pop-Pfad; statisches/langsames/schnelles XYZ, Ruhe/Maximum, Variationen 1/9/16, Abwechslung 10/70 Prozent, Tonarten C/D/H, 4/4 und 3/8/5/8/7/8, eigene Akkorde, Swing, Loop sowie Blockgrößen 127/512/1024. Vollständige Prüfsummen und Fallparameter: MIDI_REGRESSION/summary.json. Datenpfad: 12/12 Tests bestanden. Noch laufende Prozessor-/GUI-/CI-Prüfungen werden vor Abschluss ergänzt.
+
+Ein ausdrücklicher Wechsel zwischen dem neuen Pop-Stil und einem anderen Stil verwendet die vorhandene vollständige Stil-Neuplanung. Anders als beim alten bloßen Genre-Schalter wird dabei eine andere Stilidentität gesetzt; Notenbesitz und Motiv-/Voicinghistorie werden eindeutig zurückgesetzt. Keine Garantie einer fortgesetzten alten Phrase über einen bewusst ausgelösten Stilwechsel.
+
+## Übernahme von 3.0
+
+Die reservierte Parameter-ID `genre` bleibt an ihrer bisherigen Position zur Zuordnung alter Zustände erhalten, ist nicht automatisierbar, als Importparameter bezeichnet und wird vom laufenden Prozessor nicht ausgewertet. Das ist keine zweite aktive Stilsteuerung.
+
+Fehlt die Zustandsmarkierung `styleSchema=4`, wird genre=Pop unabhängig vom gespeicherten Künstlerwert auf Stil-ID 7 abgebildet; genre=Score erhält die alte ID 0–6. Sonstige Parameter, Kanäle, Oktaven, Bereiche, Drums, CC und eigene Akkorde werden regulär wiederhergestellt. Neue Speicherstände tragen die Markierung 4, damit ein alter verbliebener Genre-Wert eine später gewählte Identität nicht erneut überschreibt.
+
+**Hostgrenze:** Die Importzusage bezieht sich auf den Plugin-State. Alte Genre-Automationsspuren werden nicht in neue Stil-Automation übersetzt. Die Erweiterung der Choice von sieben auf acht Werte verändert zudem normalisierte Hostwerte (z. B. Goldsmith vorher 1.0, jetzt 6/7). Solche alten Stil-Automationsspuren müssen in der DAW geprüft und bei Bedarf neu zugeordnet werden. Es gibt keine pauschale Zusage für jedes ältere Host-Automationsformat. Kopien bestehender Projekte verwenden. Die VST3-Identität bleibt erhalten; 3.0 und 4.0 DEV nicht parallel mit identischer Plugin-ID installieren.
+
+## Ausdrücklich nicht umgesetzt
+
+Keine neuen musikalischen Verfahren, Vokabulare, Künstler, CC-Strategien, Alternative-/Presence-/Lock-/Custom-/Remote-Funktionen. Folgeanforderungen vollständig unter MASTERPLAN.md, Pakete A–J. Keine Veröffentlichung, kein Tag, keine Main-/Homepage-/Bundle-Änderung.

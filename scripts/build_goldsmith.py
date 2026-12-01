@@ -29,6 +29,7 @@ cat['templates']=[t for t in cat['templates']if t['id']not in owned]
 arr['bindings']=[t for t in arr['bindings']if t['template_id']not in owned]
 arr['recipes']=[t for t in arr['recipes']if not t['id'].startswith('goldsmith_')]
 notes['entries']=[t for t in notes['entries']if t['template_id']not in owned]
+goldsmithProfileId=next((p['id']for p in prof['profiles']if p['symbol']=='jerryGoldsmith'),6)
 prof['profiles']=[p for p in prof['profiles']if p['symbol']!='jerryGoldsmith']
 if not any(s['id']=='goldsmith_p1'for s in cat['sources']):cat['sources'].append(dict(id='goldsmith_p1',text='docs/research/jerry-goldsmith/JG_Vokabular.json; constructed canonical sources, not film transcriptions',verification='canonical_research_constructions'))
 harmonies=[];bindings=[]
@@ -222,8 +223,9 @@ for r in records:
  r['stage']='registered_projection'if r['runtime']else 'not_activated'
 # Stable additive fields H047/H048 use explicitly validated singleton chords.
 # No additional pitch or chord colour is inferred.
-profile=dict(id=len(prof['profiles']),symbol='jerryGoldsmith',name='Jerry Goldsmith',harmony_selection_only=False,weights=[],score_pool=[t['id']for h,t in harmonies])
+profile=dict(id=goldsmithProfileId,symbol='jerryGoldsmith',name='Jerry Goldsmith',harmony_selection_only=False,weights=[],score_pool=[t['id']for h,t in harmonies])
 prof['profiles'].append(profile)
+prof['profiles'].sort(key=lambda p:p['id'])
 # Runtime header: only POD/static immutable data. No parser or validation in processBlock.
 header='// Generated offline by scripts/build_goldsmith.py. Originals remain immutable.\n#pragma once\n#include "LayerPlan.h"\n#include "AuthoredMotifSource.h"\nnamespace stromscore::composition::goldsmith {\n'
 header+='inline constexpr HarmonicLayerBinding harmonies[]={\n'

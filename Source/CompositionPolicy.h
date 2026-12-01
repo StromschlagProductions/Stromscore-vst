@@ -137,10 +137,11 @@ struct CompositionProfile
     const char* name;
     const FreeCompositionPolicy* policy;
     bool harmonySelectionOnly=false;
+    StyleStrategy strategy=StyleStrategy::score;
 };
 inline constexpr auto compositionProfiles=[] {
     std::array<CompositionProfile,profileIdentities.size()> result {};
-    for(size_t i=0;i<result.size();++i){const auto& p=profileIdentities[i];result[i]={p.id,p.name,p.id==ProfileId::jerryGoldsmith?&goldsmithPolicy:p.id==ProfileId::bernardHerrmann?&herrmannPolicy:p.id==ProfileId::johnCarpenter?&carpenterPolicy:p.id==ProfileId::johnBarry?&barryPolicy:p.id==ProfileId::johnWilliams?&williamsPolicy:&neutralFreePolicy,p.harmonySelectionOnly};}
+    for(size_t i=0;i<result.size();++i){const auto& p=profileIdentities[i];result[i]={p.id,p.name,p.id==ProfileId::jerryGoldsmith?&goldsmithPolicy:p.id==ProfileId::bernardHerrmann?&herrmannPolicy:p.id==ProfileId::johnCarpenter?&carpenterPolicy:p.id==ProfileId::johnBarry?&barryPolicy:p.id==ProfileId::johnWilliams?&williamsPolicy:&neutralFreePolicy,p.harmonySelectionOnly,p.strategy};}
     return result;
 }();
 inline constexpr const CompositionProfile* findProfile(ProfileId id)

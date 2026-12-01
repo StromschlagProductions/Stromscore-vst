@@ -78,7 +78,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 
 struct Settings
 {
-    composition::ProfileId profile=composition::ProfileId::neutral; // Internal selection, no GUI/host parameter.
+    composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
     composition::FreeCompositionPolicy policy = *composition::policyForProfile(composition::ProfileId::neutral); // Internal scene policy; no host parameter or preset switch.
     bool melodyLegato = true, melodyMotif = true;
     bool melody = false; // Explicit foreground opt-in; background is the default.
@@ -94,7 +94,7 @@ struct Settings
     bool solo[kNumLayers] = {};                               // ist eine Ebene solo, spielen nur die Solo-Ebenen
     float layerIntensity[kNumLayers] = {};                    // -1 ... +1 zur Intensitaet des Feldes (0 = wie das Feld)
     float variety = 0.5f;
-    int genre = GenreScore;     // Vokabular: Score oder 80er Pop-Rock
+    int genre = GenreScore;     // Internal strategy selected by selectStyle; not a second user selection.
     bool dynamics = false;      // Dynamik als CC an die Spuren senden
     int ccDynamics = 1, ccExpression = 11;   // 0 = diesen CC nicht senden
     int ccLo[2][16] = {}, ccHi[2][16] = {};
@@ -136,6 +136,16 @@ struct Settings
     int stichNote = 36;
 };
 
+// Single public style identity; genre remains an internal execution-strategy field.
+// Direct strategy fixtures can still exercise the internal renderer independently.
+inline void selectStyle(Settings& s,composition::ProfileId id)
+{
+    const auto* profile=composition::findProfile(id);
+    if(!profile)profile=composition::findProfile(composition::ProfileId::neutral);
+    s.profile=profile->id;
+    s.genre=profile->strategy==composition::StyleStrategy::popRock?GenrePopRock:GenreScore;
+    s.policy=*profile->policy;
+}
 // Genre strategy seam, also frozen only in historical offline feature probes.
 inline bool popMelodicRoles(const Settings& s){return s.genre==GenrePopRock;}
 inline bool sourceHarmonyStrategy(const Settings& s){return s.policy.sequences.enabled&&s.policy.sequences.harmonies&&s.policy.sequences.harmonyCount>0&&s.genre==GenreScore&&!s.custom;}
@@ -483,6 +493,7 @@ public:
     {
         captureRead=0;
         Settings s = sIn;
+        if(s.profile==composition::ProfileId::popRock80s)s.genre=GenrePopRock;
         if (! running) sceneSeed = s.seed;
         s.seed = sceneSeed;
         if (s.dynamics != ccWasEnabled) { resetCc(); ccWasEnabled = s.dynamics; }

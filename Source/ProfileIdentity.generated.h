@@ -2,15 +2,17 @@
 #pragma once
 #include <array>
 namespace stromscore::composition {
-enum class ProfileId { neutral=0,johnBarry=1,bernardHerrmann=2,johnWilliams=3,ennioMorricone=4,johnCarpenter=5,jerryGoldsmith=6 };
-struct ProfileIdentity {ProfileId id;const char* name;bool harmonySelectionOnly;};
-inline constexpr std::array<ProfileIdentity,7> profileIdentities {{
-{ProfileId::neutral,"Neutral",false},
-{ProfileId::johnBarry,"John Barry",false},
-{ProfileId::bernardHerrmann,"Bernard Herrmann",false},
-{ProfileId::johnWilliams,"John Williams",false},
-{ProfileId::ennioMorricone,"Ennio Morricone",false},
-{ProfileId::johnCarpenter,"Dark Synth",false},
-{ProfileId::jerryGoldsmith,"Jerry Goldsmith",false},
+enum class ProfileId { neutral=0,johnBarry=1,bernardHerrmann=2,johnWilliams=3,ennioMorricone=4,johnCarpenter=5,jerryGoldsmith=6,popRock80s=7 };
+enum class StyleStrategy { score, popRock };
+struct ProfileIdentity {ProfileId id;const char* name;bool harmonySelectionOnly;StyleStrategy strategy=StyleStrategy::score;};
+inline constexpr std::array<ProfileIdentity,8> profileIdentities {{
+{ProfileId::neutral,"Neutral",false,StyleStrategy::score},
+{ProfileId::johnBarry,"John Barry",false,StyleStrategy::score},
+{ProfileId::bernardHerrmann,"Bernard Herrmann",false,StyleStrategy::score},
+{ProfileId::johnWilliams,"John Williams",false,StyleStrategy::score},
+{ProfileId::ennioMorricone,"Ennio Morricone",false,StyleStrategy::score},
+{ProfileId::johnCarpenter,"Dark Synth",false,StyleStrategy::score},
+{ProfileId::jerryGoldsmith,"Jerry Goldsmith",false,StyleStrategy::score},
+{ProfileId::popRock80s,"80s Pop-Rock",false,StyleStrategy::popRock},
 }};
 }
