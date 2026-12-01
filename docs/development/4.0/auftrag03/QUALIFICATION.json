@@ -1,7 +1,7 @@
 {
   "product_commit": "2492ea76ba405716977237b674b869636b31ec79",
   "source_tree": "753b072de645aa9333beae0f11e803f4f6fcbbbb",
-  "status": "Windows 77/77, pluginval 8 and package passed; final Linux sanitizer qualification pending",
+  "status": "Windows qualified; unchanged product source; rerun complete Linux suite with corrected expectation for intentional moving Dark Synth bass output",
   "local_target_tests": "2/2 passed",
   "local_target_asan_ubsan": "passed",
   "unchanged_midi_comparisons": 135,
@@ -34,5 +34,16 @@
     "package": "validation/windows-package.json",
     "artifact": 15469790071,
     "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46610994758/artifacts/15469790071"
+  },
+  "style_regression_local": {
+    "total": 736,
+    "byte_identical": 728,
+    "intentional_bass_changes": 8
+  },
+  "linux_sanitizer_expectation_correction": {
+    "first_run": 46610999056,
+    "failed_test": "StyleArchitectureRegression",
+    "cause": "Historical test demanded bug-preserving Dark Synth moving-bass equality",
+    "runtime_changed": false
   }
 }
