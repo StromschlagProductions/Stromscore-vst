@@ -948,6 +948,7 @@ int main(int argc,char** argv)
         // Real auto bass/arp interlock, including a shifted onset and its export timing.
         if(intensity==.84f)
         {
+            q.automaticMaterial=false; // This fixture explicitly selects a legacy hash pair below; keep its exact onset assertion.
             setParam(q,"eigeneFolge",0);setParam(q,"faerbung",.88f);setParam(q,"intensitaet",.48f);
             setParam(q,"unruhe",.03f);setParam(q,"abwechslung",0);setParam(q,"durchgaenge",0);
             setParam(q,"bassPattern",stromscore::BassAuto);setParam(q,"arpFigure",stromscore::ArpAuto);
@@ -1234,6 +1235,7 @@ int main(int argc,char** argv)
         setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
         q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;
         int phrase=0;
+        q.automaticMaterial=false; // Exact legacy pick() binding; default automatic profile playback is covered by ProcessorAlternatives.
         for(int item:{2,3,4,5,6,7,8,1})
         {
             profile->setSelectedId(item,juce::sendNotificationSync);

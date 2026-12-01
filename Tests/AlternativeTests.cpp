@@ -72,9 +72,9 @@ namespace stromscore {struct ExecutionTestAccess {
 };}
 using Row=std::tuple<int64_t,int,int,int,int,int>;
 struct Result {std::vector<Row> midi;std::vector<std::pair<int64_t,int>> commits;int success=0,history=0,unavailable=0;uint64_t lastHarmony=0;};
-static Result render(int profile,int block,float x=.45f,float y=.75f,float z=.65f,bool commands=true,bool back=true,int key=0,int numerator=4,int denominator=4,int restriction=0,double bpm=100.,float swing=0.f,int transportMode=0){
+static Result render(int profile,int block,float x=.45f,float y=.75f,float z=.65f,bool commands=true,bool back=true,int key=0,int numerator=4,int denominator=4,int restriction=0,double bpm=100.,float swing=0.f,int transportMode=0,bool automatic=false){
  auto g=std::make_unique<Generator>();g->reset();auto session=std::make_unique<AlternativeSession>();
- Settings s;selectStyle(s,static_cast<ProfileId>(profile));s.x=x;s.y=y;s.z=z;s.key=key;s.variety=.6f;s.scene=false;s.melody=true;
+ Settings s;selectStyle(s,static_cast<ProfileId>(profile));s.automaticDevelopment=automatic;s.x=x;s.y=y;s.z=z;s.key=key;s.variety=.6f;s.scene=false;s.melody=true;
  s.meterNum=numerator;s.meterDen=denominator;s.swing=swing;
  if(restriction==1){s.custom=true;s.customChords[0]={key,Min,4};s.customChords[1]={(key+5)%12,Min,4};}
  if(restriction==2){s.padPattern=PadStabs;s.bassPattern=BassQuarter;s.arpFigure=ArpDown;s.arpRate=RateEighth;}
@@ -133,6 +133,11 @@ static void constraints(){for(int profile=0;profile<8;++profile)for(int kind=1;k
  for(int profile=0;profile<8;++profile)for(double bpm:{60.,137.})for(float swing:{0.f,.65f,.95f}){const auto a=render(profile,128,.45,.75,.65,true,true,2,4,4,0,bpm,swing);const auto b=render(profile,1024,.45,.75,.65,true,true,2,4,4,0,bpm,swing);CHECK(a.midi==b.midi&&a.commits==b.commits);}
 }
 static void lifecycle(){
+ for(int style=0;style<8;++style){
+  auto a=render(style,128,.45,.75,.65,true,true,2,4,4,0,100.,.65f,0,true);
+  auto b=render(style,1024,.45,.75,.65,true,true,2,4,4,0,100.,.65f,0,true);
+  CHECK(a.midi==b.midi&&a.commits==b.commits);
+ }
  ExecutionTestAccess::proof();ExecutionTestAccess::heldForeground();ExecutionTestAccess::admittedCellMayDevelop();ExecutionTestAccess::unspecifiedSourcesContinue();
  for(int profile=0;profile<8;++profile)for(int mode=1;mode<=3;++mode){
   const auto a=render(profile,128,.45,.75,.65,true,true,2,4,4,0,100.,.65f,mode);

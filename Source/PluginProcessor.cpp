@@ -341,6 +341,7 @@ stromscore::Settings StromscoreProcessor::currentSettings() const
     if (s.meterDen != 1 && s.meterDen != 2 && s.meterDen != 4 && s.meterDen != 8 && s.meterDen != 16) s.meterDen = 4;
     s.swing = pSwing->load();
     s.variation = juce::roundToInt (pVariation->load());
+    s.automaticDevelopment=automaticMaterial.load(std::memory_order_relaxed);
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
         s.mute[i] = pMute[i]->load() >= 0.5f;
@@ -603,14 +604,14 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     const auto settings = currentSettings();
     const auto restore=restoreRevision.load(std::memory_order_acquire);
     if((shouldFlush||resumedBypass)&&restore==restoredRevision.load(std::memory_order_relaxed)){
-        stromscore::composition::Interpretation retained;
-        if(interpretationView.read(retained)&&generator.interpretationAllowed(retained,settings))generator.useInterpretationAtStart(retained);
+        InterpretationView retained;
+        if(interpretationView.read(retained)&&retained.automatic==settings.automaticDevelopment&&generator.interpretationAllowed(retained.idea,settings,true))generator.useInterpretationAtStart(retained.idea);
     }
     if(shouldFlush&&restore!=restoredRevision.load(std::memory_order_relaxed)){
-        stromscore::composition::Interpretation idea;
-        if(interpretationRestore.read(idea)){
-            if(generator.interpretationAllowed(idea,settings))generator.useInterpretationAtStart(idea);
-            else if(idea.valid)alternatives.status=stromscore::composition::AlternativeStatus::unavailable;
+        InterpretationView view;
+        if(interpretationRestore.read(view)){
+            if(view.automatic==settings.automaticDevelopment&&generator.interpretationAllowed(view.idea,settings,true))generator.useInterpretationAtStart(view.idea);
+            else if(view.idea.valid)alternatives.status=stromscore::composition::AlternativeStatus::unavailable;
             restoredRevision.store(restore,std::memory_order_release);
         }
     }
@@ -638,7 +639,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     }
     meterNum.store (settings.meterNum); meterDen.store (settings.meterDen);
     const bool withPreview = pPreview->load() >= 0.5f;
-    if(previewRunning&&(t.playing||!withPreview)&&generator.interpretationAllowed(previewGenerator.activeInterpretation(),settings))generator.useInterpretationAtStart(previewGenerator.activeInterpretation());
+    if(previewRunning&&(t.playing||!withPreview)){InterpretationView view;
+        if(interpretationView.read(view)&&view.automatic==settings.automaticDevelopment&&generator.interpretationAllowed(view.idea,settings,true))generator.useInterpretationAtStart(view.idea);}
     auto requestTransport=t;
     if(withPreview&&!t.playing){requestTransport.playing=true;requestTransport.ppq=previewPpq;requestTransport.bpm=hostBpm.load()>1.?hostBpm.load():120.;}
     const bool ready=t.playing?generator.interpretationContextReady(settings,t):withPreview?previewGenerator.interpretationContextReady(settings,requestTransport):true;
@@ -650,7 +652,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     if(t.playing||!withPreview)alternatives.after(generator,t,audio.getNumSamples());
     if(t.playing||!withPreview){
         alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
-        interpretationView.publish(generator.activeInterpretation());
+        interpretationView.publish({generator.activeInterpretation(),settings.automaticDevelopment});
     }
     if (events.overflow)
     {
@@ -680,7 +682,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         previewGenerator.process (own, settings, audio.getNumSamples(), previewEvents);
         alternatives.after(previewGenerator,own,audio.getNumSamples());
         alternativeStatus.store(static_cast<int>(alternatives.status));alternativeHistory.store(alternatives.historySize);
-        interpretationView.publish(previewGenerator.activeInterpretation());
+        interpretationView.publish({previewGenerator.activeInterpretation(),settings.automaticDevelopment});
         previewPpq += (double) audio.getNumSamples() / (own.sampleRate * 60.0 / own.bpm);
         publish (previewGenerator, true);
         wendung.store (previewGenerator.wendung());
@@ -943,6 +945,7 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
     state.setProperty("styleSchema",4,nullptr);
+    state.setProperty("automaticMaterial",automaticMaterial.load(),nullptr);
     auto oldIdea=state.getChildWithName("INTERPRETATION");if(oldIdea.isValid())state.removeChild(oldIdea,nullptr);
     stromscore::composition::Interpretation idea;
     if(currentInterpretation(idea)&&idea.valid)state.addChild(interpretationState(idea),-1,nullptr);
@@ -976,6 +979,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
+            automaticMaterial.store(static_cast<bool>(state.getProperty("automaticMaterial",true)));
             // 3.0 had two independent controls. Import their actual musical context once.
             if(static_cast<int>(state.getProperty("styleSchema",0))<4)
             {
@@ -1015,7 +1019,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             driveGeneration.fetch_add (1); driveArrived.store (false); driveOutcome.store (0);
             handOverPending.store (false);
             inHandOver.store (false);
-            interpretationRestore.publish(interpretationFromState(state.getChildWithName("INTERPRETATION")));
+            interpretationRestore.publish({interpretationFromState(state.getChildWithName("INTERPRETATION")),automaticMaterial.load()});
             restoreRevision.fetch_add(1,std::memory_order_release);
             flushPending.store (true);
         }

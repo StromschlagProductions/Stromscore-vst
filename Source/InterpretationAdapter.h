@@ -1,7 +1,7 @@
 // Included inside Generator. Uses its existing planners and ownership only.
 bool interpretationContextReady(const Settings& s,const Transport& t)const{
     if(!running||!t.playing||!hasWendung()||!previousSettings||lastProfile!=s.profile||genre!=s.genre||wasCustom!=s.custom
-        ||previousSettings->key!=s.key||previousSettings->meterNum!=s.meterNum||previousSettings->meterDen!=s.meterDen
+        ||previousSettings->automaticDevelopment!=s.automaticDevelopment||previousSettings->key!=s.key||previousSettings->meterNum!=s.meterNum||previousSettings->meterDen!=s.meterDen
         ||(s.custom&&customInterpretationContent(*previousSettings)!=customInterpretationContent(s)))return false;
     if(!std::isfinite(t.ppq)||!std::isfinite(t.bpm)||!std::isfinite(t.sampleRate)||t.bpm<=0||t.sampleRate<=0)return false;
     const auto tolerance=std::max(t.bpm/(t.sampleRate*60.),8*std::numeric_limits<double>::epsilon()*std::max(1.,std::abs(t.ppq)));
@@ -11,7 +11,7 @@ static bool sameInterpretationInputs(const Settings& a,const Settings& b){return
 static uint64_t customInterpretationContent(const Settings& s){composition::MaterialHash hash;
     for(const auto& chord:s.customChords){hash.add(chord.rootAbs);hash.add(chord.type);hash.add(chord.bars);}return hash.value;}
 // Pure catalog/value validation: no engine state or planner, also usable off-thread.
-static bool interpretationAllowed(const composition::Interpretation& idea,const Settings& s)
+static bool interpretationAllowed(const composition::Interpretation& idea,const Settings& s,bool retaining=false)
 {
     if(!idea.valid||idea.profile!=s.profile||idea.genre!=s.genre||idea.custom!=s.custom)return false;
     if(s.custom&&idea.customContent!=customInterpretationContent(s))return false;
@@ -20,7 +20,8 @@ static bool interpretationAllowed(const composition::Interpretation& idea,const 
     const int index=wendungIndex(s.genre,id,s.profile);
     if(index<0)return false;
     if(!s.custom){const auto fit=weight(wendungAt(s.genre,index,s.profile),s);
-        if(!(fit>0.f)||fit<keepRatio(s)*bestWeight(s)-1e-9f)return false;}
+        const auto ratio=retaining&&s.automaticDevelopment?s.policy.material.movementRetention:keepRatio(s);
+        if(!(fit>0.f)||fit<ratio*bestWeight(s)-1e-9f)return false;}
     if((s.padPattern!=PadAuto&&idea.pad!=s.padPattern)||(s.bassPattern!=BassAuto&&idea.bass!=s.bassPattern)
         ||(s.arpFigure!=ArpAuto&&idea.arp!=s.arpFigure))return false;
     if(idea.group){bool found=false;for(int i=0;i<s.policy.layers.count;++i)found|=s.policy.layers.figures[i].group==idea.group;if(!found)return false;}
@@ -46,7 +47,7 @@ composition::Interpretation captureInterpretation(const Settings& s)
 // installed in the running engine, exported as an idea or saved in history.
 composition::Interpretation proposeInterpretation(Settings s,int selector,WendungId harmony,musicaltime::Tick time)
 {
-    s.variation=selector;cur=&s;interpretation={};pendingInterpretation={};
+    s.variation=selector;s.automaticDevelopment=false;cur=&s;interpretation={};pendingInterpretation={};
     const int selected=wendungIndex(s.genre,harmony,s.profile);if(selected<0){cur=nullptr;return {};}
     if(s.custom)style=selected;else {current=selected;chordBase=0;wendungTime=time;}
     phraseIndex=phraseOf(time);layerUses={};layerGroup=0;layerGroupEnd={};sequences={};bassHandover={};
@@ -70,9 +71,9 @@ musicaltime::Tick interpretationSpanEnd(musicaltime::Tick at)const{
 }
 bool interpretationFocus()const{return interpretationNeedsEntry||nowTime<interpretationHarmonyUntil;}
 int interpretationPick(const Settings& s,long long salt)const
-{return interpretation.valid&&interpretationFocus()&&interpretationAllowed(interpretation,s)?wendungIndex(s.genre,interpretation.harmony,s.profile):pick(s,salt);}
+{return interpretation.valid&&interpretationFocus()&&interpretationAllowed(interpretation,s,true)?wendungIndex(s.genre,interpretation.harmony,s.profile):developmentPick(s,salt);}
 int interpretationStyle(const Settings& s,long long salt)const
-{return interpretation.valid&&interpretationFocus()&&interpretationAllowed(interpretation,s)?wendungIndex(s.genre,interpretation.borrowed,s.profile):pick(s,salt);}
+{return interpretation.valid&&interpretationFocus()&&interpretationAllowed(interpretation,s,true)?wendungIndex(s.genre,interpretation.borrowed,s.profile):developmentPick(s,salt);}
 void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
 {
     if(!pendingInterpretation.valid||time<interpretationAt)return;

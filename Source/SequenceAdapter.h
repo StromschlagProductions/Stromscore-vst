@@ -136,7 +136,10 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
  if(best<0){
   for(int i=0;i<s.policy.sequences.eventCount;++i){const auto& source=s.policy.sequences.events[i];const float xyz[]={s.x,layerY(s,kAkzent),s.z};float distance=0;
    for(int d=0;d<3;++d){const float delta=xyz[d]-(source.domains[d][0]+source.domains[d][1])*.5f;distance+=delta*delta;}
-   const float score=source.preference*(1.f+.65f*(hashInt(1601+static_cast<unsigned>(ordinal),source.id)%100)/100.f)/(.12f+distance);
+   const auto content=s.automaticDevelopment?musicalContent(source):0;
+   const auto draw=s.automaticDevelopment?MaterialExperience::draw(s.seed,content,ordinal,1601u):static_cast<uint32_t>(hashInt(1601+static_cast<unsigned>(ordinal),source.id));
+   const float score=source.preference*(1.f+.65f*(draw%100)/100.f)/(.12f+distance)
+       *developmentPreference(MaterialKind::event,source.id,content,kAkzent,s);
    // A contextual event may complement an incompatible stored seed without
    // replacing its memory. Other strategies retain their isolated bell/question rule.
    // Once a seed exists, isolated bells/questions may complement it without
@@ -348,16 +351,19 @@ composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Se
    if(!domain)continue;
    const auto cycle=source.cycle();
    const auto origin=previous?(previous->source==&source?previous->origin:transitionOrigin(source,sceneTime,time,musicaltime::sixteenth*meter.len)):sceneTime;
-   SequenceUse candidate{&source,origin,0,s.key,s.variation};
+   SequenceUse candidate{&source,origin,0,s.key,selectionRevision(s)};
    const auto start=origin+cycle*std::max<int64_t>(0,(time-origin)/cycle);
    // Source pitch phase belongs to the scene, not the currently selected chord.
    const int anchor=(slot==0?36:slot==1?60:72)+s.key+((source.chordBound||source.blockTranspose)?c.root:0);
    bool fits=false;
    for(int shift:composition::figureOctaves){candidate.base=anchor+shift;if(sequenceFits(candidate,start,s,output)){fits=true;break;}}
    if(!fits)continue;
-   float score=1.f/(.1f+distance)*(1.f+.3f*(hashInt(1201+slot,source.id)%100)/100.f);
+   const auto content=s.automaticDevelopment?musicalContent(source):0;
+   const auto draw=s.automaticDevelopment?MaterialExperience::draw(s.seed,content,(time-sceneTime)/cycle,1201u+slot):static_cast<uint32_t>(hashInt(1201+slot,source.id));
+   float score=1.f/(.1f+distance)*(1.f+.3f*(draw%100)/100.f)
+       *developmentPreference(MaterialKind::sequence,source.id,content,kOutputLayer[output],s);
    // Joint admission of the documented onbeat/offbeat pair; not a collision-removal mask.
-   if(on[kArp]&&on[kGegenstimme]&&s.variation%3==0&&source.complement>0
+   if(on[kArp]&&on[kGegenstimme]&&(s.automaticDevelopment||s.variation%3==0)&&source.complement>0
      &&((slot==1&&source.id<source.complement)||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id)))score*=4.f;
    if(interpretation.valid&&interpretation.sequences[slot]==source.id)score*=10000.f;
    if(score>best){best=score;chosen=candidate;}
@@ -370,7 +376,7 @@ bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,E
  auto& state=bassHandover;auto& use=sequences[0];
  if(!s.policy.sequences.bassTransitions){cancelBassTransition(offset,out);return false;}
  const std::array<float,3> point{{s.x,layerY(s,kBass),s.z}};
- const std::array<int,10> controls{{s.key,s.variation,s.channel[OutBassLong],s.channel[OutBassShort],s.octave[kBass],int(s.rangeOn[kOutputRange[OutBassShort]]),s.rangeLo[kOutputRange[OutBassShort]],s.rangeHi[kOutputRange[OutBassShort]],s.meterNum,s.meterDen}};
+ const std::array<int,10> controls{{s.key,selectionRevision(s),s.channel[OutBassLong],s.channel[OutBassShort],s.octave[kBass],int(s.rangeOn[kOutputRange[OutBassShort]]),s.rangeLo[kOutputRange[OutBassShort]],s.rangeHi[kOutputRange[OutBassShort]],s.meterNum,s.meterDen}};
  const auto bar=musicaltime::sixteenth*meter.len;
  if(!state.observed||state.controls!=controls){
   const bool entry=state.reenter&&time>sceneTime;
@@ -431,7 +437,7 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
   }continue;}
   if(sequenceFreezeEnd[slot]>time&&!sequenceCanHold(sequenceLast[slot],output,time,sequenceFreezeEnd[slot],s)){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};}
   if(slot==0&&prepareBassTransition(time,s,offset,out))continue;
-  if(use.source&&use.tonic==s.key&&use.revision==s.variation){
+  if(use.source&&use.tonic==s.key&&use.revision==selectionRevision(s)){
    const float xyz[]={s.x,layerY(s,kOutputLayer[output]),s.z};bool domain=true;
    for(int d=0;d<3;++d)domain&=xyz[d]>=use.source->domains[d][0]&&xyz[d]<=use.source->domains[d][1]
       &&(d==0||(xyz[d]>=use.source->rhythmDomains[d][0]&&xyz[d]<=use.source->rhythmDomains[d][1]));

@@ -155,7 +155,9 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
   for(int j=0;j<s.policy.layers.count;++j){const auto& part=s.policy.layers.figures[j];if(part.group!=candidate.group)continue;
    const int output=static_cast<int>(part.part);if(!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
    const auto begin=sceneTime+part.period*std::max<int64_t>(0,(time-sceneTime)/part.period);fits&=layerFits(part,begin,s,output);}
-  rank*=1.f+.2f*(hashInt(candidate.group,(time-sceneTime)/candidate.period/4)%100)/100.f;
+  const auto content=s.automaticDevelopment?composition::musicalContent(candidate):0;
+  const auto draw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,content,(time-sceneTime)/candidate.period/4,1901u):static_cast<uint32_t>(hashInt(candidate.group,(time-sceneTime)/candidate.period/4));
+  rank*=1.f+.2f*(draw%100)/100.f;
   if(interpretation.valid&&interpretation.group==candidate.group)rank*=10000.f;
   if(fits&&rank>groupBest){groupBest=rank;group=candidate.group;}
  }
@@ -170,8 +172,12 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
    const auto begin=sceneTime+source.period*std::max<int64_t>(0,(time-sceneTime)/source.period);
    int placement=0;if(!layerFits(source,begin,s,output,&placement))continue;
    const float dy=layerY(s,kOutputLayer[output])-source.y,dz=s.z-source.z;const float distance=dy*dy+.64f*dz*dz;
-   const auto cycle=(time-sceneTime)/source.period;const float rank=std::exp(-distance/.06f)*(1.f+.25f*(hashInt(source.id+output,cycle/4)%100)/100.f);
-   const float preference=interpretation.valid&&interpretation.layers[output]==source.id?10000.f:1.f;
+   const auto cycle=(time-sceneTime)/source.period;
+   const auto materialDraw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,composition::musicalContent(source),cycle/4,static_cast<uint32_t>(output)):static_cast<uint32_t>(hashInt(source.id+output,cycle/4));
+   const float rank=std::exp(-distance/.06f)*(1.f+.25f*(materialDraw%100)/100.f);
+   const auto content=s.automaticDevelopment?composition::musicalContent(source):0;
+   const float preference=(interpretation.valid&&interpretation.layers[output]==source.id?10000.f:1.f)
+       *developmentPreference(composition::MaterialKind::layer,source.id,content,kOutputLayer[output],s);
    if(rank*preference>best){best=rank*preference;chosen={&source,sceneTime,id,placement};}
   }
   if(use.source!=chosen.source||use.placement!=chosen.placement)for(int a=0;a<numActive;)if(active[a].layerOwner&&!active[a].layerAnchor&&active[a].out==output)removeActive(a,offset,out);else ++a;

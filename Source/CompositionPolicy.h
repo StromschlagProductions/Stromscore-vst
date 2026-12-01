@@ -30,6 +30,13 @@ struct TexturePolicy
     } arpeggio;
     float start(TexturePart part)const { return activityStart[static_cast<size_t>(part)]; }
 };
+// Preferences only within the existing eligible vocabulary: no pitch/domain
+// authorization, forced rotation, or new performer clock.
+struct MaterialDevelopmentPolicy
+{
+    float leastReuseWeight=.82f,continuityWeight=1.12f;
+    float movementRetention=.5f; // Independent of the admission-pool breadth.
+};
 enum class MotifVariation { original, rhythm, fragment, sequence, augmentation };
 struct MotifRecurrencePolicy
 {
@@ -99,7 +106,7 @@ inline bool valid(const SequencePolicy& p)
     for(int i=0;i<p.leadCount;++i)if(!valid(p.leads[i])||p.leads[i].period+4*musicaltime::quarter>p.eventSpacing)return false;
     return true;
 }
-struct FreeCompositionPolicy { LayerPolicy layers; const AuthoredMotifSource* authoredSources=nullptr;int authoredCount=0; SequencePolicy sequences; PedalPolicy pedal; ArpeggioPhrasePolicy arpeggioPhrase; AutoAccompanimentPolicy accompaniment; TexturePolicy texture; PopRolePolicy popRoles; MotifRecurrencePolicy motif; HookPolicy popHooks; PassingPolicy passing; BassPhrasePolicy bass; RhythmCoordinationPolicy rhythm; ChordDispositionPolicy chords; };
+struct FreeCompositionPolicy { MaterialDevelopmentPolicy material; LayerPolicy layers; const AuthoredMotifSource* authoredSources=nullptr;int authoredCount=0; SequencePolicy sequences; PedalPolicy pedal; ArpeggioPhrasePolicy arpeggioPhrase; AutoAccompanimentPolicy accompaniment; TexturePolicy texture; PopRolePolicy popRoles; MotifRecurrencePolicy motif; HookPolicy popHooks; PassingPolicy passing; BassPhrasePolicy bass; RhythmCoordinationPolicy rhythm; ChordDispositionPolicy chords; };
 inline constexpr FreeCompositionPolicy neutralFreePolicy {};
 inline constexpr auto barryPolicy=[] {
     auto p=neutralFreePolicy;p.accompaniment.fieldAndOstinato=true;p.accompaniment.authoredCells=true;

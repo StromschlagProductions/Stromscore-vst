@@ -930,11 +930,16 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     backButton.onClick=[this]{processor.requestInterpretation(true);};
     expertVariationButton.onClick=[this]{
         juce::PopupMenu menu;menu.addSectionHeader("Experten-Variation (Diagnose)");
+        menu.addItem(100,u8("Automatische Materialentwicklung"),true,processor.automaticMaterial.load());
+        menu.addSeparator();
         const int selected=juce::roundToInt(variation.getValue());
-        for(int i=1;i<=16;++i)menu.addItem(i,"Variation "+juce::String(i),true,selected==i);
+        for(int i=1;i<=16;++i)menu.addItem(i,"Variation "+juce::String(i),true,!processor.automaticMaterial.load()&&selected==i);
         const juce::Component::SafePointer<StromscoreEditor> safe(this);
         menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(&expertVariationButton),[safe](int id){
-            if(safe&&id>0)safe->variation.setValue(id,juce::sendNotificationSync);
+            if(!safe||id<=0)return;
+            safe->processor.automaticMaterial.store(id==100);
+            if(id<=16)safe->variation.setValue(id,juce::sendNotificationSync);
+            safe->processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));
         });
     };
     alternativeButton.setTooltip(u8("Andere passende Materialwahl bei unverändertem Stil und XYZ. Die Prüfung wartet auf eine musikalische Grenze. Bei zu engem Spielraum bleibt die aktuelle Idee erhalten."));
@@ -1297,7 +1302,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     editButton.setTooltip (u8 ("Eigene Akkordfolge bearbeiten: bis zu acht Akkorde mit Grundton, Art und Länge."));
     keyBox.setTooltip (u8 ("Grundton der Tonart."));
     meterBox.setTooltip (u8 ("Taktart: vom Projekt übernehmen oder fest einstellen. Ungerade Takte bekommen eigene Betonungen."));
-    variation.setTooltip (u8 ("Sechzehn Kombinationen aus Wendungen und Figuren. Gleiche Nummer, gleiches Ergebnis."));
+    variation.setTooltip (u8 ("Expertenvergleich: Sechzehn bisherige Auswahlkombinationen. Die automatische Materialentwicklung ist im Menü wieder einschaltbar."));
     swing.setTooltip (u8 ("Verschiebt die Zwischen-Achtel nach hinten, bis zum Triolen-Gefühl."));
     previewButton.setTooltip (u8 ("Einfacher Testklang im Plugin. Spielt auch ohne Wiedergabe mit eigener Uhr (nur der Testklang, kein MIDI)."));
     chordDisplay.setTooltip (u8 ("Der klingende Akkord, darunter die Wendung (acht Takte) oder deine eigene Folge und ihre Akkorde. Unten Färbung, Intensität und Unruhe: Die Balken lassen sich mit der Maus ziehen. Ab 80 % Unruhe, wo der Riss einsetzt, wird der Balken rot."));
@@ -1338,7 +1343,7 @@ void StromscoreEditor::setDrumView(bool visible)
     using AS=stromscore::composition::AlternativeStatus;
     const auto alternativeState=static_cast<AS>(processor.alternativeStatus.load());
     const char* alternativeText=alternativeState==AS::searching?"Prüfung läuft":alternativeState==AS::waiting?"Wartet auf Einsatz":alternativeState==AS::applied?"Übernommen":alternativeState==AS::expired?"Prüfung zu spät":alternativeState==AS::unavailable?"Keine gefunden":alternativeState==AS::backUnavailable?"Rückkehr ungeeignet":alternativeState==AS::cancelled?"Auswahl abgebrochen":alternativeState==AS::stopped?"Wiedergabe starten":"SPIELART";
-    variationLabel.setText(u8(alternativeText),juce::dontSendNotification);
+    variationLabel.setText(u8(alternativeState==AS::ready?(processor.automaticMaterial.load()?"SPIELART · AUTO":"SPIELART · EXPERT"):alternativeText),juce::dontSendNotification);
     backButton.setEnabled(processor.alternativeHistory.load()>0);
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     if(visible){drumsView.refresh();drumsView.toFront(false);}

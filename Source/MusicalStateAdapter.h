@@ -84,6 +84,6 @@ struct AdmissionReceipt {
             :admitted?composition::AttemptResult::claimContinued:composition::AttemptResult::notAdmitted;
         state.lastAttempt={use,generator.nowTime,end,note,result,generator.lastProfile};
         if(admitted){++state.admissions;state.lastAdmission=state.lastAttempt;}
-        if(physical){++state.physicalAttacks;state.lastAttack=state.lastAttempt;}
+        if(physical){++state.physicalAttacks;state.lastAttack=state.lastAttempt;generator.developmentHeard(output,use);}
     }
 };

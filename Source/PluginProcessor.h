@@ -73,15 +73,19 @@ public:
     static constexpr const char* kAxisIds[3] = { "faerbung", "intensitaet", "unruhe" };
 
     juce::AudioProcessorValueTreeState apvts;
+    std::atomic<bool> automaticMaterial{true}; // Expert comparison mode, not a new creative parameter.
     void requestInterpretation(bool back=false) {
         const auto n=alternativeSerial.fetch_add(1,std::memory_order_relaxed)+1;
         alternativeRequest.store((n<<2)|(back?2u:1u),std::memory_order_release);
     }
     std::atomic<int> alternativeStatus{0},alternativeHistory{0};
     bool currentInterpretation(stromscore::composition::Interpretation& idea)const{
+        InterpretationView view;
         const bool available=restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire)
-            ?interpretationRestore.read(idea):interpretationView.read(idea);
-        return available&&(!idea.valid||stromscore::Generator::interpretationAllowed(idea,currentSettings()));
+            ?interpretationRestore.read(view):interpretationView.read(view);
+        const auto settings=currentSettings();
+        if(!available||view.automatic!=settings.automaticDevelopment)return false;
+        idea=view.idea;return !idea.valid||stromscore::Generator::interpretationAllowed(idea,settings,true);
     }
     bool interpretationSearchFinished()const{return alternatives.searchFinished();}
     DrumState drums;
@@ -166,8 +170,9 @@ private:
 
     stromscore::Generator generator;
     stromscore::AlternativeSession alternatives;
-    stromscore::composition::ValueMailbox<stromscore::composition::Interpretation> interpretationView;
-    stromscore::composition::ValueMailbox<stromscore::composition::Interpretation> interpretationRestore;
+    struct InterpretationView {stromscore::composition::Interpretation idea;bool automatic=true;};
+    stromscore::composition::ValueMailbox<InterpretationView> interpretationView;
+    stromscore::composition::ValueMailbox<InterpretationView> interpretationRestore;
     std::atomic<uint64_t> restoreRevision{0},restoredRevision{0};
     std::atomic<uint64_t> alternativeRequest{0},alternativeSerial{0};
     uint64_t alternativeConsumed=0;

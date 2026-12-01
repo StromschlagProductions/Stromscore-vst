@@ -36,6 +36,11 @@ static int testAlternativeProcessor(){
   other.playing=false;midi.clear();q->processBlock(audio,midi);collect(midi,check);for(auto e:midi)add(live,e.getMessage(),total/30);
   std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());CHECK(live==exported&&!live.empty());CHECK(!check.broken&&check.ons==check.offs);
   stream.reset();file.deleteFile();q->setPlayHead(nullptr);p->setPlayHead(nullptr);
+  CHECK(p->automaticMaterial.load()&&q->automaticMaterial.load());
+  p->automaticMaterial=false;CHECK(!p->currentInterpretation(restored)); // No stale auto recipe in an expert preset before the next audio block.
+  p->getStateInformation(state);q->setStateInformation(state.getData(),static_cast<int>(state.getSize()));
+  CHECK(!q->automaticMaterial.load()&&!q->currentSettings().automaticDevelopment);
+  q->automaticMaterial=true;CHECK(!q->currentInterpretation(restored));
   std::cout<<"Alternative actual processor style "<<style<<": "<<applied<<" decisions, unchanged parameters, state/live/export passed\n";
  }
  return 0;

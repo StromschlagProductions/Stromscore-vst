@@ -30,6 +30,7 @@
 #include "HarmonicPreferences.h"
 #include "DrivePath.h"
 #include "HarmonyRuntime.h"
+#include "MaterialDevelopment.h"
 
 namespace stromscore
 {
@@ -92,6 +93,7 @@ struct Settings
     int meterNum = 4, meterDen = 4;
     float swing = 0.0f;         // 0 ... 1 (1 = Triolen-Feeling)
     int variation = 1;          // 1 ... 16
+    bool automaticDevelopment=false; // Core diagnostics opt in; plugin defaults to automatic material selection.
     int change = ChangeBeat;    // Wechselpunkt fuer neue Wendungen
     bool mute[kNumLayers] = {};                               // Ebene stumm
     bool solo[kNumLayers] = {};                               // ist eine Ebene solo, spielen nur die Solo-Ebenen
@@ -289,13 +291,14 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
     composition::MusicalState musicalState()const;
 
     #include "InterpretationAdapter.h"
+    #include "DevelopmentAdapter.h"
 
     uint32_t unavailablePadPitchClasses() const { return unavailablePad; }
 
@@ -553,7 +556,7 @@ public:
         s.genre = std::clamp (s.genre, 0, kNumGenres - 1);
         if (s.custom != wasCustom || bars != phraseBars || s.genre != lastGenre || s.profile != lastProfile)   // Umschalten, neue Laenge oder anderes Genre: neue Phrase
         {
-            if(s.genre!=lastGenre||s.profile!=lastProfile){observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
+            if(s.genre!=lastGenre||s.profile!=lastProfile){materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
             preparedTime.reset();
             phraseIndex = -1; wasCustom = s.custom; phraseBars = bars; style = -1;
             genre = s.genre; lastGenre = s.genre;lastProfile=s.profile;
@@ -568,9 +571,14 @@ public:
             cancelInterpretation();running = false; curChord = -1; cur = nullptr; sceneBarNow = -1;
             return;
         }
-        if(interpretation.valid&&previousSettings&&(s.x!=previousSettings->x||s.y!=previousSettings->y||s.z!=previousSettings->z||s.variation!=previousSettings->variation||s.profile!=previousSettings->profile||s.custom!=previousSettings->custom||s.key!=previousSettings->key))interpretation={};
+        if(interpretation.valid&&previousSettings){const auto& old=*previousSettings;
+            const bool pointChanged=s.x!=old.x||s.y!=old.y||s.z!=old.z;
+            if((pointChanged&&(!s.automaticDevelopment||!interpretationAllowed(interpretation,s,true)))
+                ||s.automaticDevelopment!=old.automaticDevelopment||s.variation!=old.variation||s.profile!=old.profile||s.custom!=old.custom||s.key!=old.key)interpretation={};
+        }
+        if(previousSettings&&s.automaticDevelopment!=previousSettings->automaticDevelopment){materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};}
         const bool configurationChanged=!previousSettings||!sameSettings(*previousSettings,s);
-        if(configurationChanged&&interpretation.valid&&!interpretationAllowed(interpretation,s))interpretation={};
+        if(configurationChanged&&interpretation.valid&&!interpretationAllowed(interpretation,s,true))interpretation={};
         // A change of musical use must release the previous stock performer,
         // even when the destination currently admits no new figure.
         if(sequenceStrategy(s))for(int output:{OutBassShort,OutArp,OutCounter})
@@ -613,7 +621,7 @@ public:
             // Restart/loop before that entry must not wait for a future section.
             if(interpretation.valid&&(!running||destination<wendungTime)){current=-1;style=-1;chordBase=0;interpretationNeedsEntry=true;}
             if (! running) { manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; }
-            if (! running || destination<sceneTime) { sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; sceneTime=barDuration*floorDiv(destination.value,barDuration.value); driveLatched = false; drivePrev = false; driveSeen = false; }
+            if (! running || destination<sceneTime) { materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; sceneTime=barDuration*floorDiv(destination.value,barDuration.value); driveLatched = false; drivePrev = false; driveSeen = false; }
             running = true;
             phraseIndex = -1;
             for(auto& state:voices){state.note=-1;state.pendingAt.reset();} resetCc();
@@ -722,6 +730,8 @@ private:
             ||a.meterNum!=b.meterNum
             ||a.meterDen!=b.meterDen
             ||a.swing!=b.swing
+            ||a.automaticDevelopment!=b.automaticDevelopment
+            ||a.policy.material.leastReuseWeight!=b.policy.material.leastReuseWeight||a.policy.material.continuityWeight!=b.policy.material.continuityWeight||a.policy.material.movementRetention!=b.policy.material.movementRetention
             ||a.variation!=b.variation
             ||a.change!=b.change
             ||a.variety!=b.variety
@@ -1081,7 +1091,16 @@ private:
         static constexpr int rhythms[7][6] = { { 4, 0, 6, 8, 16, 0 }, { 5, 0, 4, 8, 12, 16 }, { 4, 0, 2, 4, 16, 0 }, { 5, 0, 8, 12, 14, 16 },
                                                { 4, 0, 12, 16, 24, 0 }, { 5, 0, 3, 4, 8, 16 }, { 3, 0, 8, 16, 0, 0 } };
         static constexpr int contours[6][4] = { { 1, 1, -1, -1 }, { 2, -1, -1, 1 }, { -1, 2, 1, -1 }, { 1, 2, -1, -2 }, { 1, -2, 1, 2 }, { -1, -1, 2, 1 } };
-        const uint32_t h = hash3 ((uint32_t) s.seed, (uint32_t) s.variation, 1409u);
+        uint32_t h = hash3 ((uint32_t) s.seed, (uint32_t) s.variation, 1409u);
+        if(s.automaticDevelopment){
+            if(!materialExperience.introductionChosen){
+                const auto context=hasWendung()?developmentHarmonyContent(W(),s):0;
+                const auto rhythm=composition::MaterialExperience::draw(s.seed,context,0,1409u)%7;
+                const auto contour=composition::MaterialExperience::draw(s.seed,context,0,1411u)%6;
+                const auto degree=composition::MaterialExperience::draw(s.seed,context,0,1417u)%3;
+                materialExperience.introduction=rhythm+7*contour+42*degree;materialExperience.introductionChosen=true;
+            }h=materialExperience.introduction;
+        }
         const int* r = rhythms[h % 7];
         const int* c = contours[(h / 7) % 6];
         const int q = (int) (((phrase - phraseOf(sceneTime)) % 4 + 4) % 4);
@@ -1578,7 +1597,8 @@ private:
             // cannot splice another template into it.
             float rank=score;
             if(williams&&!recorded.vocabularyId){
-                const auto draw=composition::randomKey(static_cast<uint32_t>(s.seed),static_cast<uint32_t>(s.variation),
+                const auto draw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,composition::musicalContent(source),p.phrase-phraseOf(sceneTime),static_cast<uint32_t>(output)):
+                    composition::randomKey(static_cast<uint32_t>(s.seed),static_cast<uint32_t>(s.variation),
                     static_cast<uint32_t>(source.id+output*65536),composition::RandomDomain::motif,static_cast<uint32_t>(p.phrase-phraseOf(sceneTime)));
                 rank=static_cast<float>(-std::log((static_cast<double>(draw)+1.)/4294967297.)*std::exp(score/.025f));
             }
@@ -2014,11 +2034,11 @@ private:
         if (still || time == p.phraseStartTime || ! isChangePoint (p, s)) return false;
         if (current == kCustomWendung)   // eigene Folge: nur der geliehene Stil wechselt, die Akkorde bleiben
         {
-            if (style < 0 || weight (wendungAt (genre, style,lastProfile), s) < std::min (kKeepRatio, keepRatio (s)) * bestWeight (s)) style = interpretationStyle(s,k*7+3);
+            if (style < 0 || weight (wendungAt (genre, style,lastProfile), s) < movementRetention(s) * bestWeight (s)) style = interpretationStyle(s,k*7+3);
             return false;
         }
         if (s.custom) return false;
-        if (weight (wendungAt (genre, current,lastProfile), s) >= std::min (kKeepRatio, keepRatio (s)) * bestWeight (s)) return false;
+        if (weight (wendungAt (genre, current,lastProfile), s) >= movementRetention(s) * bestWeight (s)) return false;
         const int previous=current;
         current = interpretationPick(s,k*7+3);
         if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony)chordBase=0;
@@ -2088,7 +2108,7 @@ private:
         if(interpretation.valid&&interpretation.arp>ArpAuto)return interpretation.arp;
         // Barry's three-quarter movement is a circling ostinato, not a new meter.
         if(fieldAccompaniment(s)&&s.meterNum==3&&s.meterDen==4&&s.z>=.4f)return ArpCircle;
-        return SW().arp[hashInt (31u, phrase) % 2];
+        return developmentStock(0,SW().arp[0],SW().arp[1],phrase,s);
     }
     int rawBassPattern (const Settings& s, long long phrase) const
     {
@@ -2106,7 +2126,7 @@ private:
         }
         if (y < 0.15f) return BassHeld;                       // ganz duenn: lange Toene
         if (y > 0.92f) return BassEighth;                     // ganz dicht: Achtel nageln
-        int pref = SW().bass[hashInt (47u, phrase) % 2];
+        int pref = developmentStock(1,SW().bass[0],SW().bass[1],phrase,s);
         if (y < 0.3f && pref != BassHeld && pref != BassPedal) pref = BassHalf;   // ausduennen
         if (y > 0.8f && (pref == BassHeld || pref == BassHalf || pref == BassQuarter || pref == BassPedal)) return BassEighth;
         return pref;
@@ -2185,13 +2205,29 @@ private:
                 }
             }
             if(!eligible)continue;
-            weights[candidateIndex]=std::exp(-distance/.035f);total+=weights[candidateIndex];
+            const auto content=s.automaticDevelopment?musicalContent(cell):0;
+            const float reuse=.5f*(developmentPreference(MaterialKind::rhythm,cell.rhythm,content,kFlaeche,s)
+                +developmentPreference(MaterialKind::rhythm,cell.bassId,content,kBass,s));
+            weights[candidateIndex]=std::exp(-distance/.035f)*reuse;total+=weights[candidateIndex];
         }
-        const float draw=(hashInt(1447u,p.phrase)%100000)/100000.f*total;
-        float sum=.35f; // Existing accompaniment remains an explicit musical option.
-        if(draw<sum)return {};
-        for(size_t i=0;i<sizeof(williamsRhythms)/sizeof(williamsRhythms[0]);++i)
-        {sum+=weights[i];if(draw<sum){selected=&williamsRhythms[i];break;}}
+        if(s.automaticDevelopment){
+            const auto bar=musicaltime::sixteenth*meter.len;
+            const auto cell=(p.time-sceneTime)/(2*bar);
+            composition::MaterialHash key;key.add(s.seed);key.add(static_cast<int>(W().id));key.add(cell);
+            auto& cache=materialExperience.stock[2];
+            if(cache.key!=key.value||cache.selected>=0&&weights[cache.selected]<=0){
+                const float draw=static_cast<float>(composition::MaterialExperience::unit(s.seed,developmentHarmonyContent(W(),s),cell,1447u))*total;
+                float sum=.35f;cache.selected=-1;
+                for(size_t i=0;draw>=sum&&i<std::size(williamsRhythms);++i){sum+=weights[i];if(draw<sum){cache.selected=static_cast<int>(i);break;}}
+                cache.key=key.value;
+            }
+            if(cache.selected>=0)selected=&williamsRhythms[static_cast<size_t>(cache.selected)];
+        }else{
+            const float draw=(hashInt(1447u,p.phrase)%100000)/100000.f*total;
+            float sum=.35f;
+            if(draw<sum)return {};
+            for(size_t i=0;i<std::size(williamsRhythms);++i){sum+=weights[i];if(draw<sum){selected=&williamsRhythms[i];break;}}
+        }
         if(!selected)return {};
         auto plan=planRoleRhythm(*selected,p.bar-floorDiv(sceneTime.value,(16*musicaltime::sixteenth).value));
         const auto catalog=outputCatalog(s);
