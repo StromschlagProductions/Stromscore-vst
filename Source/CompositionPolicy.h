@@ -81,6 +81,7 @@ struct PedalPolicy { bool enabled=false; int lifetimeBars=16; };
 inline bool valid(const PedalPolicy& p){return p.lifetimeBars>=1&&p.lifetimeBars<=64;}
 struct SequencePolicy {
     bool enabled=false,chordPulse=false,independentHarmony=false;
+    bool bassTransitions=false;
     const SequenceSource* events=nullptr;int eventCount=0;const SequenceSource* leads=nullptr;int leadCount=0;bool development=false;
     const SequenceSource* sources=nullptr;int count=0;
     const FigureHarmonyBinding* harmonies=nullptr;int harmonyCount=0;
@@ -115,6 +116,7 @@ inline constexpr auto herrmannPolicy=[] {auto p=neutralFreePolicy;
     p.motif.adaptChordTones=false;for(auto& v:p.motif.variations)v=MotifVariation::original;p.motif.variations[5]=MotifVariation::rhythm;
     return p;}();
 inline constexpr auto carpenterPolicy=[] {auto p=neutralFreePolicy;p.sequences.enabled=true;p.sequences.chordPulse=true;
+    p.sequences.bassTransitions=true;
     p.sequences.sources=darkSynth::sources;p.sequences.count=static_cast<int>(std::size(darkSynth::sources));
     p.sequences.leads=darkSynth::leads;p.sequences.leadCount=static_cast<int>(std::size(darkSynth::leads));
     p.sequences.independentHarmony=true;p.sequences.events=darkSynth::events;p.sequences.eventCount=static_cast<int>(std::size(darkSynth::events));p.sequences.development=true;p.sequences.eventSpacing=20*musicaltime::quarter;

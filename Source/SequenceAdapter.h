@@ -181,7 +181,7 @@ bool sequenceEligible(int output,const Settings& s)const
 bool sequenceOwns(int output,const Settings& s)const
 {
  if(!sequenceEligible(output,s))return false;
- if(output==OutBassShort)return sequences[0].source!=nullptr;
+ if(output==OutBassShort)return sequences[0].source!=nullptr||bassHandover.plan.pending;
  if(output==OutArp)return sequences[1].source!=nullptr;
  return true;
 }
@@ -279,7 +279,7 @@ bool sequencePitch(const composition::SequenceSource& source,int tone,const Chor
  }
  return (function=='U'||function=='F')&&base%12==(s.key+c.root)%12&&(source.major?c.type==Maj:c.type==Min);
 }
-bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,const Settings& s,int output)const
+bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,const Settings& s,int output,musicaltime::Tick untilTime={})const
 {
  using namespace composition;const auto& source=*use.source;auto track=outputDescription(s,output).track;
  if(source.outputs&&!(source.outputs&(1u<<output)))return false;
@@ -288,7 +288,7 @@ bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,co
  for(int n=0;n<source.tones;++n){const int pitch=use.base+source.pitch(n,begin,use.origin)+12*octaveOf(output);lo=std::min(lo,pitch);hi=std::max(hi,pitch);}
  for(int i=0;i<source.count;++i){min=std::min(min,source.attack(i,begin,use.origin).duration);max=std::max(max,source.attack(i,begin,use.origin).duration);}
  need.range={lo,hi};need.minDuration=min;need.maxDuration=max;if(!suitable(track,need))return false;
- const auto end=begin+source.cycle();
+ const auto end=untilTime>begin?untilTime:begin+source.cycle();
  for(auto at=use.next(begin);at<end;at=use.next(at+musicaltime::Tick{1})){
   const int i=use.index(at),tone=use.tone(at,i);auto until=at+source.attack(i,at,use.origin).duration;
   auto realized=source;realized.pitches[tone]=source.pitch(tone,at,use.origin);
@@ -297,6 +297,7 @@ bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,co
    const int target=use.tone(next,index);if(std::abs(source.pitch(target,next,use.origin)-realized.pitches[tone])>2||source.functions[target]!='A')return false;
    if(!sequencePitch(source,target,chordFor(locate(next),kOutputLayer[output],s),s,use.base,next))return false;
   }
+  if(untilTime>begin)until=std::min(until,end);
   auto cursor=at;
   while(cursor<until){const auto p=locate(cursor);const auto c=chordFor(p,kOutputLayer[output],s);
    if(!sequencePitch(realized,tone,c,s,use.base,cursor))return false;
@@ -306,25 +307,30 @@ bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,co
  }
  return true;
 }
-void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+// Test only the still-to-be-played continuation, plus the actual sounding claim.
+// A failure in a past part of a cycle must not masquerade as a present conflict.
+bool bassContinuationFits(const composition::SequenceUse& use,musicaltime::Tick time,musicaltime::Tick until,const Settings& s)const
 {
- using namespace composition;
- const int outputs[]={OutBassShort,OutArp,OutCounter};
- if(!sequenceStrategy(s)){for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(outputs[slot],offset,out);sequences={};return;}
- for(int slot=0;slot<3;++slot){auto& use=sequences[slot];const int output=outputs[slot];
-  if(!sequenceEligible(output,s)||!sequenceRoute(output,s)||!on[kOutputLayer[output]]||still||sceneEnded||(slot==0&&sequenceBassless(s))){if(use.source)releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};continue;}
-  const auto c=chordFor(locate(time),kOutputLayer[output],s);
-  if(sequenceFreezeEnd[slot]>time&&!sequenceCanHold(sequenceLast[slot],output,time,sequenceFreezeEnd[slot],s)){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};}
-  if(use.source&&use.tonic==s.key&&use.revision==s.variation){
-   const float xyz[]={s.x,layerY(s,kOutputLayer[output]),s.z};bool domain=true;
-   for(int d=0;d<3;++d)domain&=xyz[d]>=use.source->domains[d][0]&&xyz[d]<=use.source->domains[d][1]
-      &&(d==0||(xyz[d]>=use.source->rhythmDomains[d][0]&&xyz[d]<=use.source->rhythmDomains[d][1]));
-   const auto cycle=use.source->cycle();const auto start=use.origin+cycle*std::max<int64_t>(0,(time-use.origin)/cycle);
-   if(sequenceFits(use,start,s,output)&&(domain||(time-use.origin)%cycle!=musicaltime::Tick{}))continue;
-   releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};
+ if(!use.source)return true;
+ if(until>time&&!sequenceFits(use,time,s,OutBassShort,until))return false;
+ for(int i=0;i<numActive;++i){const auto& a=active[i];if(a.out!=OutBassShort)continue;
+  auto cursor=time;const auto end=std::min(a.endTime,until);
+  while(cursor<end){const auto p=locate(cursor);const auto chord=chordFor(p,kBass,s);bool allowed=false;
+   for(int tone=0;tone<use.source->tones;++tone)
+    if(use.base+use.source->pitch(tone,cursor,use.origin)+12*s.octave[kBass]==a.note)
+     allowed|=sequencePitch(*use.source,tone,chord,s,use.base,cursor);
+   if(chord.bass>=0&&!independentPedal.contains(cursor)&&a.note%12!=(s.key+chord.bass)%12)allowed=false;
+   if(!allowed||p.chordEndTime<=cursor)return false;cursor=std::min(end,p.chordEndTime);
   }
-  if(use.source){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};}
-  // Admission is checked on whole source cycles. XYZ never truncates an eligible cell.
+ }
+ return true;
+}
+// One vocabulary/weighting/registration path for both steady playback and
+// planned entries. Only the optional entry origin changes for a handover.
+composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Settings& s,const composition::SequenceUse* previous=nullptr)const
+{
+ using namespace composition;const int output=slot==0?OutBassShort:slot==1?OutArp:OutCounter;
+ const auto c=chordFor(locate(time),kOutputLayer[output],s);
   float best=-1;SequenceUse chosen;
   for(int material=0;material<s.policy.sequences.count;++material){const auto& source=s.policy.sequences.sources[material];
    if(source.bass!=(slot==0)||(source.outputs&&!(source.outputs&(1u<<output))))continue;
@@ -334,8 +340,10 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
     if(d>0&&(coords[d]<source.rhythmDomains[d][0]||coords[d]>source.rhythmDomains[d][1]))domain=false;
     float delta=coords[d]-(source.domains[d][0]+source.domains[d][1])*.5f;distance+=delta*delta;}
    if(!domain)continue;
-   const auto cycle=source.cycle();SequenceUse candidate{&source,sceneTime,0,s.key,s.variation};
-   const auto start=sceneTime+cycle*std::max<int64_t>(0,(time-sceneTime)/cycle);
+   const auto cycle=source.cycle();
+   const auto origin=previous?(previous->source==&source?previous->origin:transitionOrigin(source,sceneTime,time,musicaltime::sixteenth*meter.len)):sceneTime;
+   SequenceUse candidate{&source,origin,0,s.key,s.variation};
+   const auto start=origin+cycle*std::max<int64_t>(0,(time-origin)/cycle);
    // Source pitch phase belongs to the scene, not the currently selected chord.
    const int anchor=(slot==0?36:slot==1?60:72)+s.key+((source.chordBound||source.blockTranspose)?c.root:0);
    bool fits=false;
@@ -347,6 +355,66 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
      &&((slot==1&&source.id<source.complement)||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id)))score*=4.f;
    if(score>best){best=score;chosen=candidate;}
   }
+ return chosen;
+}
+bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+{
+ using namespace composition;using musicaltime::Tick;
+ auto& state=bassHandover;auto& use=sequences[0];
+ if(!s.policy.sequences.bassTransitions){state={};return false;}
+ const std::array<float,3> point{{s.x,layerY(s,kBass),s.z}};
+ const std::array<int,10> controls{{s.key,s.variation,s.channel[OutBassLong],s.channel[OutBassShort],s.octave[kBass],int(s.rangeOn[kOutputRange[OutBassShort]]),s.rangeLo[kOutputRange[OutBassShort]],s.rangeHi[kOutputRange[OutBassShort]],s.meterNum,s.meterDen}};
+ const auto bar=musicaltime::sixteenth*meter.len;
+ if(!state.observed||state.controls!=controls){state={};state.observed=true;state.point=point;state.controls=controls;return false;}
+ float delta=0;for(int d=0;d<3;++d)delta=std::max(delta,std::abs(point[d]-state.point[d]));
+ state.point=point;if(delta>0)state.movingUntil=time+bar;
+ if(!state.plan.pending&&time>=state.movingUntil)return false;
+ bool domain=use.source!=nullptr;
+ if(use.source)for(int d=0;d<3;++d)domain&=point[d]>=use.source->domains[d][0]&&point[d]<=use.source->domains[d][1]
+   &&(d==0||(point[d]>=use.source->rhythmDomains[d][0]&&point[d]<=use.source->rhythmDomains[d][1]));
+ const auto cycle=use.source?use.source->cycle():Tick{};
+ const auto cycleStart=use.source?use.origin+cycle*std::max<int64_t>(0,(time-use.origin)/cycle):time;
+ const bool wholeFit=use.source&&sequenceFits(use,cycleStart,s,OutBassShort);
+ if(domain&&wholeFit){state.plan.pending=false;return true;} // reversal back to the current idea
+ const bool urgent=delta>.3f||(state.plan.pending&&state.plan.urgency!=TransitionUrgency::finishCell);
+ auto at=transitionBoundary(time,use.origin,cycle,bar,urgent);
+ if(state.plan.pending)at=std::min(at,state.plan.at); // a stream of updates cannot postpone forever
+ const bool continuation=bassContinuationFits(use,time,std::max(time+Tick{1},at),s);
+ const auto previous=use.source?use:(state.plan.pending?state.plan.previous:use);
+ if(!continuation){releaseSequence(OutBassShort,offset,out);sequenceFreezeEnd[0]={};use={};at=transitionBoundary(time,{},Tick{},bar,true);}
+ // Select the same authored vocabulary/weights, now at the intended entry.
+ // Revalidate at every update/commit: a pending handover never holds stale XYZ.
+ const auto chosen=selectSequence(0,at,s,&previous);
+ if(!previous.source&&!chosen.source){state.plan.pending=false;return false;}
+ if(use.source&&chosen.source==use.source&&chosen.base==use.base&&chosen.origin==use.origin){state.plan.pending=false;return true;}
+ const auto requested=state.plan.pending?state.plan.requested:time;
+ state.plan={previous,chosen,requested,at,wholeFit?TransitionReason::preference:TransitionReason::harmonicContext,
+   !continuation?TransitionUrgency::conflict:urgent?TransitionUrgency::nextAccent:TransitionUrgency::finishCell,true};
+ if(time<at)return true;
+ // Existing ownership emits the note-off only when its last physical claim ends.
+ releaseSequence(OutBassShort,offset,out);sequenceFreezeEnd[0]={};use=chosen;state.plan.pending=false;
+ if(!use.source&&!bassRest)sustained(locate(time),s,offset,out,false,2u);
+ return true;
+}
+void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+{
+ using namespace composition;
+ const int outputs[]={OutBassShort,OutArp,OutCounter};
+ if(!sequenceStrategy(s)){for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(outputs[slot],offset,out);sequences={};bassHandover={};return;}
+ for(int slot=0;slot<3;++slot){auto& use=sequences[slot];const int output=outputs[slot];
+  if(!sequenceEligible(output,s)||!sequenceRoute(output,s)||!on[kOutputLayer[output]]||still||sceneEnded||(slot==0&&sequenceBassless(s))){if(use.source)releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};if(slot==0)bassHandover={};continue;}
+  if(sequenceFreezeEnd[slot]>time&&!sequenceCanHold(sequenceLast[slot],output,time,sequenceFreezeEnd[slot],s)){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};}
+  if(slot==0&&prepareBassTransition(time,s,offset,out))continue;
+  if(use.source&&use.tonic==s.key&&use.revision==s.variation){
+   const float xyz[]={s.x,layerY(s,kOutputLayer[output]),s.z};bool domain=true;
+   for(int d=0;d<3;++d)domain&=xyz[d]>=use.source->domains[d][0]&&xyz[d]<=use.source->domains[d][1]
+      &&(d==0||(xyz[d]>=use.source->rhythmDomains[d][0]&&xyz[d]<=use.source->rhythmDomains[d][1]));
+   const auto cycle=use.source->cycle();const auto start=use.origin+cycle*std::max<int64_t>(0,(time-use.origin)/cycle);
+   if(sequenceFits(use,start,s,output)&&(domain||(time-use.origin)%cycle!=musicaltime::Tick{}))continue;
+   releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};
+  }
+  if(use.source){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};}
+  const auto chosen=selectSequence(slot,time,s);
   if(chosen.source)releaseSequence(output,offset,out); // acquire this output without an older stock claim
   use=chosen;
  }

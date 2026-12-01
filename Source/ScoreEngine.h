@@ -23,6 +23,7 @@
 #include "BassPhrase.h"
 #include "PedalPlan.h"
 #include "FigureEvent.h"
+#include "MusicalTransition.h"
 #include "WendungId.h"
 #include "HarmonicPreferences.h"
 #include "DrivePath.h"
@@ -286,7 +287,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     uint32_t unavailablePadPitchClasses() const { return unavailablePad; }
@@ -487,6 +488,7 @@ public:
     {
         while (numActive > 0) removeActive (numActive - 1, offset, out);
         independentPedal={};
+        bassHandover={};
     }
 
     void process (const Transport& t, const Settings& sIn, int numSamples, EventList& out)
@@ -589,6 +591,10 @@ public:
             // Szenenstart: Wiedergabebeginn, auf den Taktanfang gerundet. Ein Sprung nach vorn (oder ein Loop, der nicht
             // vor den Start zurueckspringt) laeuft in derselben Szene weiter, ein Sprung davor beginnt eine neue.
             const auto destination=execution::floorTime(t.ppq);
+            // A warm backward jump before a newly planned bass entry cannot
+            // retain that future performer and wait silently for its origin.
+            // Re-admit at the destination using the existing chase, not replay.
+            if(s.policy.sequences.bassTransitions&&sequences[0].origin>destination)sequences[0]={};
             const auto barDuration=musicaltime::sixteenth*meter.len;
             if (! running) { manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; }
             if (! running || destination<sceneTime) { sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; sceneTime=barDuration*floorDiv(destination.value,barDuration.value); driveLatched = false; drivePrev = false; driveSeen = false; }
@@ -682,7 +688,7 @@ private:
         if(a.policy.layers.quietBoundBass!=b.policy.layers.quietBoundBass||a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
             ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount)return false;
-        if(a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
+        if(a.policy.sequences.bassTransitions!=b.policy.sequences.bassTransitions||a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
             ||a.policy.sequences.count!=b.policy.sequences.count
             ||a.policy.sequences.independentHarmony!=b.policy.sequences.independentHarmony
             ||a.policy.sequences.events!=b.policy.sequences.events||a.policy.sequences.eventCount!=b.policy.sequences.eventCount
@@ -3176,6 +3182,7 @@ private:
         consider(barBegin+musicaltime::sixteenth*(meter.len/2));
         for(int i=0;i<meter.numGroups;++i)consider(barBegin+musicaltime::fromGridStep(meter.groupStart[i]));
         if(sceneEndTime)consider(*sceneEndTime);if(manualEndTime)consider(*manualEndTime);
+        if(bassHandover.plan.pending)consider(bassHandover.plan.at);
         return best;
     }
     void renderRhythmAt(musicaltime::Tick time,int offset,const Settings& s,EventList& out)
@@ -4153,6 +4160,11 @@ private:
     }
 
     std::array<composition::SequenceUse,3> sequences {};
+    struct BassHandover {
+        composition::SequenceTransition plan;
+        std::array<float,3> point{};std::array<int,10> controls{};
+        musicaltime::Tick movingUntil{};bool observed=false;
+    } bassHandover;
     composition::FigureEventPlan figureEvent,leadEvent;
     std::array<int,3> sequenceLast{{-1,-1,-1}};std::array<musicaltime::Tick,3> sequenceFreezeEnd{};int64_t figureEventSlot=-1,leadEventSlot=-1;composition::FigureHistory figureHistory;
     bool sequenceEmission=false;
