@@ -66,7 +66,7 @@ namespace stromscore {struct ExecutionTestAccess {
 };}
 using Row=std::tuple<int64_t,int,int,int,int,int>;
 struct Result {std::vector<Row> midi;std::vector<std::pair<int64_t,int>> commits;int success=0,history=0,unavailable=0;uint64_t lastHarmony=0;};
-static Result render(int profile,int block,float x=.45f,float y=.75f,float z=.65f,bool commands=true,bool back=true,int key=0,int numerator=4,int denominator=4,int restriction=0,double bpm=100.,float swing=0.f){
+static Result render(int profile,int block,float x=.45f,float y=.75f,float z=.65f,bool commands=true,bool back=true,int key=0,int numerator=4,int denominator=4,int restriction=0,double bpm=100.,float swing=0.f,int transportMode=0){
  auto g=std::make_unique<Generator>();g->reset();auto session=std::make_unique<AlternativeSession>();
  Settings s;selectStyle(s,static_cast<ProfileId>(profile));s.x=x;s.y=y;s.z=z;s.key=key;s.variety=.6f;s.scene=false;s.melody=true;
  s.meterNum=numerator;s.meterDen=denominator;s.swing=swing;
@@ -83,7 +83,9 @@ static Result render(int profile,int block,float x=.45f,float y=.75f,float z=.65
  for(int64_t at=0;at<total;){int n=static_cast<int>(std::min<int64_t>(block,total-at));
   // Control changes have identical sample positions, independent of host blocks.
   for(auto q:requests)if(q>at)n=static_cast<int>(std::min<int64_t>(n,q-at));
-  t.ppq=at/samplesPerQuarter;
+  if(transportMode)for(int64_t event:{28*28800LL,32*28800LL})if(event>at)n=static_cast<int>(std::min<int64_t>(n,event-at));
+  const double physical=at/samplesPerQuarter;t.playing=!(transportMode==3&&physical>=28.&&physical<32.);
+  t.ppq=transportMode==1&&physical>=28.?physical-8.:transportMode==2&&physical>=28.?physical+16.:transportMode==3&&physical>=32.?physical-32.:transportMode==3&&physical>=28.?28.:physical;
   AlternativeCommand command=AlternativeCommand::none;
   if(commands&&(at==requests[0]||at==requests[1]))command=AlternativeCommand::alternative;
   if(commands&&back&&at==requests[2])command=AlternativeCommand::back;

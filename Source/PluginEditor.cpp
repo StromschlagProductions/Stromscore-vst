@@ -932,7 +932,8 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         juce::PopupMenu menu;menu.addSectionHeader("Experten-Variation (Diagnose)");
         const int selected=juce::roundToInt(variation.getValue());
         for(int i=1;i<=16;++i)menu.addItem(i,"Variation "+juce::String(i),true,selected==i);
-        menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(&expertVariationButton),[safe=juce::Component::SafePointer<StromscoreEditor>(this)](int id){
+        const juce::Component::SafePointer<StromscoreEditor> safe(this);
+        menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(&expertVariationButton),[safe](int id){
             if(safe&&id>0)safe->variation.setValue(id,juce::sendNotificationSync);
         });
     };
