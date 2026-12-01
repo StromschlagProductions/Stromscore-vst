@@ -128,6 +128,11 @@ static void constraints(){for(int profile=0;profile<8;++profile)for(int kind=1;k
 }
 static void lifecycle(){
  ExecutionTestAccess::proof();ExecutionTestAccess::heldForeground();ExecutionTestAccess::admittedCellMayDevelop();ExecutionTestAccess::unspecifiedSourcesContinue();
+ for(int profile=0;profile<8;++profile)for(int mode=1;mode<=3;++mode){
+  const auto a=render(profile,128,.45,.75,.65,true,true,2,4,4,0,100.,.65f,mode);
+  const auto b=render(profile,1024,.45,.75,.65,true,true,2,4,4,0,100.,.65f,mode);
+  CHECK(a.midi==b.midi&&a.commits==b.commits);
+ }
  struct Message {uint64_t value=0,inverse=~uint64_t{};};ValueMailbox<Message> mailbox;CHECK(mailbox.publish({0,~uint64_t{}}));
  std::atomic<bool> done{false};
  auto read=[&]{while(!done.load()){Message m;if(mailbox.read(m))CHECK(m.inverse==~m.value);}};

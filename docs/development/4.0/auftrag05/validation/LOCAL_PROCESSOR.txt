@@ -1,0 +1,57 @@
+Test project /workspace/work/stromscore-4-build
+      Start 106: ProcessorProductionStress
+      Start  92: ProcessorAlternatives
+ 1/26 Test  #92: ProcessorAlternatives ............   Passed    4.49 sec
+      Start  93: ProcessorAlternativesGui
+ 2/26 Test  #93: ProcessorAlternativesGui .........   Passed    3.32 sec
+      Start  94: ProcessorBassTransitions
+ 3/26 Test  #94: ProcessorBassTransitions .........   Passed    4.33 sec
+      Start  88: ProcessorStylesV4
+ 4/26 Test  #88: ProcessorStylesV4 ................   Passed    1.59 sec
+ 5/26 Test #106: ProcessorProductionStress ........   Passed   71.58 sec
+      Start  96: ProcessorHerrmannActivity
+ 6/26 Test  #96: ProcessorHerrmannActivity ........   Passed   26.11 sec
+      Start  98: ProcessorGoldsmith
+ 7/26 Test  #98: ProcessorGoldsmith ...............   Passed   15.48 sec
+      Start 100: ProcessorHerrmannArQuiet
+ 8/26 Test #100: ProcessorHerrmannArQuiet .........   Passed   15.13 sec
+      Start 102: ProcessorStichModes
+ 9/26 Test #102: ProcessorStichModes ..............   Passed   14.32 sec
+      Start 104: ProcessorDrumGui
+10/26 Test #104: ProcessorDrumGui .................   Passed   10.51 sec
+      Start  95: ProcessorHerrmann
+11/26 Test  #95: ProcessorHerrmann ................   Passed    9.56 sec
+      Start  86: Processor
+12/26 Test  #86: Processor ........................   Passed   13.39 sec
+      Start  87: ProcessorProfileSwitch
+13/26 Test  #87: ProcessorProfileSwitch ...........   Passed    6.33 sec
+      Start 103: ProcessorDrums
+14/26 Test #103: ProcessorDrums ...................   Passed    6.14 sec
+      Start  89: ProcessorPedals
+15/26 Test  #89: ProcessorPedals ..................   Passed    4.42 sec
+      Start  99: ProcessorDarkSynth
+16/26 Test  #99: ProcessorDarkSynth ...............   Passed    4.52 sec
+      Start  83: ProcessorNativeRouting
+17/26 Test  #83: ProcessorNativeRouting ...........   Passed    5.95 sec
+      Start  85: ProcessorProductionReadiness
+18/26 Test  #85: ProcessorProductionReadiness .....   Passed    5.68 sec
+      Start  91: ProcessorCarpenter
+19/26 Test  #91: ProcessorCarpenter ...............   Passed    4.12 sec
+      Start 101: ProcessorWilliamsMotifs
+20/26 Test #101: ProcessorWilliamsMotifs ..........   Passed    3.93 sec
+      Start  84: ProcessorState
+21/26 Test  #84: ProcessorState ...................   Passed    3.15 sec
+      Start  90: ProcessorMorricone
+22/26 Test  #90: ProcessorMorricone ...............   Passed    2.56 sec
+      Start  82: ProcessorChannels
+23/26 Test  #82: ProcessorChannels ................   Passed    5.24 sec
+      Start  97: ProcessorCcOutput
+24/26 Test  #97: ProcessorCcOutput ................   Passed    2.68 sec
+      Start 105: ProcessorCallout
+25/26 Test #105: ProcessorCallout .................   Passed    1.17 sec
+      Start  81: ProcessorOwnership
+26/26 Test  #81: ProcessorOwnership ...............   Passed    0.38 sec
+
+100% tests passed out of 26
+
+Total Test time (real) = 232.38 sec
