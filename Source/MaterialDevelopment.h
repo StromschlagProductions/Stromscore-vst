@@ -26,7 +26,8 @@ inline uint64_t musicalContent(const AuthoredMotifSource& source)
 {
     MaterialHash h;h.add(source.count);h.add(source.steps);h.add(source.num);h.add(source.den);
     for(int i=0;i<source.count;++i){h.add(source.pitches[i]-source.pitches[0]);h.add(source.at[i]);
-        h.add(source.lengths[i]);h.add(source.functions[i]);h.add(source.targets[i]-source.pitches[0]);}
+        h.add(source.lengths[i]);h.add(source.functions[i]);
+        h.add(source.functions[i]=='V'?source.targets[i]-source.pitches[0]:0);}
     return h.value;
 }
 struct MaterialExperience

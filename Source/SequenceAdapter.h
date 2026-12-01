@@ -363,8 +363,12 @@ composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Se
    float score=1.f/(.1f+distance)*(1.f+.3f*(draw%100)/100.f)
        *developmentPreference(MaterialKind::sequence,source.id,content,kOutputLayer[output],s);
    // Joint admission of the documented onbeat/offbeat pair; not a collision-removal mask.
-   if(on[kArp]&&on[kGegenstimme]&&(s.automaticDevelopment||s.variation%3==0)&&source.complement>0
-     &&((slot==1&&source.id<source.complement)||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id)))score*=4.f;
+   const bool joined=s.automaticDevelopment
+     ?((slot==1&&sequences[2].source&&sequences[2].source->complement==source.id)
+       ||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id))
+     :(s.variation%3==0&&((slot==1&&source.id<source.complement)
+       ||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id)));
+   if(on[kArp]&&on[kGegenstimme]&&source.complement>0&&joined)score*=4.f;
    if(interpretation.valid&&interpretation.sequences[slot]==source.id)score*=10000.f;
    if(score>best){best=score;chosen=candidate;}
   }

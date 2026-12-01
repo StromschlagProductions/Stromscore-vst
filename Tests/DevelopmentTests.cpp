@@ -45,6 +45,9 @@ static void memory()
  CHECK(m.preference(first,2,p)==1);m.observe(first,2,{},1);CHECK(m.clock==1&&m.preference(alias,2,p)<1&&m.preference(other,2,p)==1);
  m.observe(alias,2,{},1);CHECK(m.clock==1);m.observe(alias,2,musicaltime::quarter,1);CHECK(m.clock==2);
  CHECK(m.preference(alias,2,p)>=p.leastReuseWeight);CHECK(m.preference(alias,4,p)==1);
+ AuthoredMotifSource source{};source.count=2;source.steps=16;source.num=source.den=4;source.pitches[1]=4;source.at[1]=8;source.lengths[0]=source.lengths[1]=4;
+ auto transposed=source;transposed.id=999;for(int i=0;i<2;++i)transposed.pitches[i]+=12;
+ CHECK(musicalContent(source)==musicalContent(transposed)); // Unused target=0 is not a pitch/register fact.
  for(int i=0;i<1000;++i)m.observe({MaterialKind::sequence,static_cast<uint32_t>(i),static_cast<uint64_t>(i+2000)},2,musicaltime::quarter*i,1);
  CHECK(m.preference(first,2,p)==1); // Eviction is not a permanent catalog exclusion.
  for(int style=0;style<8;++style){CHECK(render(style,512,0,2,4,4,0,3).heard==0);CHECK(render(style,512).heard>0);}
