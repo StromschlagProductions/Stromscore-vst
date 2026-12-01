@@ -35,6 +35,7 @@ int main(int argc,char** argv){
  if(restrict==1||restrict==9){s.padPattern=PadStabs;s.bassPattern=BassQuarter;s.arpFigure=ArpDown;s.arpRate=RateEighth;}
  if(restrict==7||restrict==9){s.melody=false;s.mute[kGegenstimme]=true;}
  if(restrict==8){s.motif=false;s.melodyMotif=false;}
+ if(restrict==10)s.melody=false;
  if(restrict==9)s.mute[kAkzent]=true;
  auto g=std::make_unique<Generator>();g->reset();auto ctl=std::make_unique<AlternativeSession>();
  Transport t;t.playing=true;t.sampleRate=48000;t.bpm=100;EventList out;std::array<uint64_t,9> attacks{};int lastStatus=-1;uint64_t lastHarmony=0;

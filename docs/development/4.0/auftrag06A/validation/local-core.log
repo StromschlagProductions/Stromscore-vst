@@ -1,0 +1,21 @@
+Test project /workspace/work/stromscore-4-build
+    Start 18: Alternatives_constraints
+    Start 22: Development_constraints
+1/8 Test #22: Development_constraints ..........   Passed   18.00 sec
+    Start 17: Alternatives_decisions
+2/8 Test #17: Alternatives_decisions ...........   Passed   33.65 sec
+    Start 21: Development_determinism
+3/8 Test #21: Development_determinism ..........   Passed   26.76 sec
+    Start 23: Development_lifecycle
+4/8 Test #23: Development_lifecycle ............   Passed    8.99 sec
+    Start 16: Alternatives_baseline
+5/8 Test #16: Alternatives_baseline ............   Passed    3.53 sec
+    Start 20: Development_memory
+6/8 Test #20: Development_memory ...............   Passed    1.29 sec
+    Start 19: Alternatives_lifecycle
+7/8 Test #19: Alternatives_lifecycle ...........   Passed   33.00 sec
+8/8 Test #18: Alternatives_constraints .........   Passed  147.01 sec
+
+100% tests passed out of 8
+
+Total Test time (real) = 147.03 sec

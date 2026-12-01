@@ -51,6 +51,17 @@ static void memory()
  for(int i=0;i<1000;++i)m.observe({MaterialKind::sequence,static_cast<uint32_t>(i),static_cast<uint64_t>(i+2000)},2,musicaltime::quarter*i,1);
  CHECK(m.preference(first,2,p)==1); // Eviction is not a permanent catalog exclusion.
  for(int style=0;style<8;++style){CHECK(render(style,512,0,2,4,4,0,3).heard==0);CHECK(render(style,512).heard>0);}
+ // Same real starting state and future controls; forgetting only actual-use
+ // history must affect at least one later eligible material decision.
+ Settings settings;settings.automaticDevelopment=true;settings.x=.45f;settings.y=.75f;settings.z=.65f;settings.variety=.5f;
+ auto played=std::make_unique<Generator>();played->reset();Transport t;t.playing=true;t.bpm=100;EventList events;
+ for(int sample=0;sample<115200;sample+=128){t.ppq=sample/28800.;events.clear();played->process(t,settings,128,events);}
+ CHECK(played->materialDevelopment().clock>0);bool affected=false;
+ for(int phrase=1;phrase<=128&&!affected;++phrase){auto used=std::make_unique<Generator>(*played),fresh=std::make_unique<Generator>(*played);
+  const_cast<MaterialExperience&>(fresh->materialDevelopment()).heard={};
+  t.ppq=phrase*32.;events.clear();used->process(t,settings,128,events);events.clear();fresh->process(t,settings,128,events);
+  affected=used->wendung()!=fresh->wendung();}
+ CHECK(affected);
 }
 static void determinism(){for(int style=0;style<8;++style)for(int path=0;path<3;++path){auto a=render(style,128,path),b=render(style,1024,path);CHECK(a.events==b.events&&a.heard==b.heard);}}
 static void constraints(){for(int style=0;style<8;++style)for(int key=0;key<12;++key){const auto a=render(style,512,0,key);CHECK(a.heard>0);}

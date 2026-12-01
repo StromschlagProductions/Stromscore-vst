@@ -1,0 +1,16 @@
+[ 10%] Built target StromscoreAssets
+[ 10%] Checking validated static harmony data
+[ 15%] Built target Stromscore_vst3_helper
+Goldsmith: 63 harmonies, 58 rhythm/bass consumers, 12 ordered figures, 15 Tupfer, 16 leads, 3 short memory sources
+DS registered 236 harmony 64 sequences 43 TU 29
+Herrmann P1: 54 harmonic sources, 54 role figures, 22 motifs; deferred {'HE-H54': 'Full canonical bass requires C2+C1 simultaneously; no unverified bass-polyphony or silent omission.'}
+Carpenter P1: 30 harmonies, 36 sequencer cells, 30 bass cells; complete source events
+48 Williams motifs reviewed; 32 exact monophonic ground forms registered, 16 deferred
+Canonical Barry R/M data valid and up to date
+Harmony sources valid; generated static catalog up to date
+[ 15%] Built target ValidateHarmonyData
+[ 75%] Built target Stromscore
+[ 75%] Linking CXX shared module Stromscore_artefacts/Release/VST3/Stromscore.vst3/Contents/x86_64-linux/Stromscore.so
+removing moduleinfo.json
+creating /workspace/work/stromscore-4-build/Stromscore_artefacts/Release/VST3/Stromscore.vst3
+[100%] Built target Stromscore_VST3

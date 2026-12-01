@@ -1,0 +1,46 @@
+{
+  "status": "Runtime material path frozen at110c378; supplemental GUI fix in final local verification",
+  "musical_product": "110c3783a9b82ad673139d7b4249257b19d06dd9",
+  "source_tree_before_gui": "cf322157e0a7f43d3dd2b14d8563c411848c4262",
+  "reference": "aa93e9c",
+  "windows_pre_gui": {
+    "run": 46683439553,
+    "tests": 88,
+    "passed": true,
+    "pluginval_strictness": 8,
+    "package_passed": true,
+    "superseded_for_delivery": true
+  },
+  "linux_before_gui": {
+    "run": 46683429247,
+    "processor_release": 26,
+    "processor_asan": "pending",
+    "core_asan": "pending"
+  },
+  "local": {
+    "core_and_alternative": {
+      "passed": 8
+    },
+    "processor": {
+      "passed": 26
+    },
+    "diagnostic_regression": {
+      "passed": 736,
+      "automatic_mode": false
+    },
+    "manual_same_midi_controls": 8,
+    "musical_renderings": 256,
+    "expert_reference_renderings": 128
+  },
+  "limits": [
+    "Not a complete Variation/Variety replacement; expert access transient only",
+    "No hard realtime guarantee at64/128 samples",
+    "No subjective musical approval claimed"
+  ],
+  "pending": [
+    "Final GUI/state/test commit",
+    "Neutral8percent no-HM studies",
+    "Final CI artifact after GUI correction",
+    "Sanitizer inventory verification"
+  ]
+}

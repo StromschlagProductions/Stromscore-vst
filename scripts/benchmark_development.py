@@ -20,8 +20,8 @@ for style in range(8):
   for mode in [0,1]:
    _,data=run(a.after if mode else a.before,style,1,128,mode,128)
    records.append({'style':style,'repeat':repeat,'path':1,'bars':128,'mode':'auto06'if mode else'reference05',**data})
- old,_=run(a.before,style,1,16,0,128,9,False,'0');new,_=run(a.after,style,1,16,1,128,9,False,'0')
- equal.append({'style':style,'same_music_manual':old==new,'before_sha256':hashlib.sha256(old).hexdigest(),'after_sha256':hashlib.sha256(new).hexdigest()})
+ old,before=run(a.before,style,1,16,0,128,9,False,'0');new,after=run(a.after,style,1,16,1,128,9,False,'0')
+ equal.append({'style':style,'same_music_manual':old==new,'before_performance':before,'after_performance':after,'before_sha256':hashlib.sha256(old).hexdigest(),'after_sha256':hashlib.sha256(new).hexdigest()})
  # Branch/infrastructure comparison with musical equality proven independently.
  for mode,binary,label in [(0,a.before,'reference05'),(0,a.after,'diagnostic06')]:
   _,data=run(binary,style,1,32,mode,128)

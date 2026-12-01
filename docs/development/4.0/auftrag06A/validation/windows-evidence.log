@@ -1,0 +1,222 @@
+2026-12-01T15:48:15.6693053Z  * [new branch]      develop/stromscore-4.0 -> origin/develop/stromscore-4.0
+2026-12-01T15:48:15.6744580Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/develop/stromscore-4.0
+2026-12-01T15:48:15.7112774Z   origin/develop/stromscore-4.0
+2026-12-01T15:48:15.7153846Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/develop/stromscore-4.0
+2026-12-01T15:48:15.7449650Z 110c3783a9b82ad673139d7b4249257b19d06dd9
+2026-12-01T15:48:15.8160560Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B develop/stromscore-4.0 refs/remotes/origin/develop/stromscore-4.0
+2026-12-01T15:48:16.2927693Z Switched to a new branch 'develop/stromscore-4.0'
+2026-12-01T15:48:16.2981255Z branch 'develop/stromscore-4.0' set up to track 'origin/develop/stromscore-4.0'.
+2026-12-01T15:48:16.3713209Z 110c3783a9b82ad673139d7b4249257b19d06dd9
+2026-12-01T15:48:16.4075625Z "ZIP_NAME=Stromscore-v$v-Windows-VST3.zip" >> $env:GITHUB_ENV
+2026-12-01T15:48:16.8568324Z   STROMSCORE_VERSION: 4.0
+2026-12-01T15:48:16.8568483Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T15:48:17.2709531Z   STROMSCORE_VERSION: 4.0
+2026-12-01T15:48:17.2709686Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T15:48:34.0271491Z DS registered 236 harmony 64 sequences 43 TU 29
+2026-12-01T15:48:35.6640055Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+2026-12-01T15:50:16.8062050Z   STROMSCORE_VERSION: 4.0
+2026-12-01T15:50:16.8062221Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T15:54:54.0305445Z   PedalTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\PedalTests.exe
+2026-12-01T15:55:34.0330879Z       see declaration of 'stromscore::Generator::boost'
+2026-12-01T15:55:34.0889673Z   
+2026-12-01T15:56:34.0109743Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+2026-12-01T15:56:54.0616104Z   WilliamsMotifTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\WilliamsMotifTests.exe
+2026-12-01T15:57:34.2252072Z if (-not $match.Success -or $match.Groups[1].Value -notmatch $allowed) { throw "VST3-Metadaten passen nicht zu VERSION" }
+2026-12-01T15:57:34.2313307Z   STROMSCORE_VERSION: 4.0
+2026-12-01T15:57:34.2313517Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T15:57:34.5635775Z VST3 und Windows-Binaerdatei entsprechen 4.0
+2026-12-01T15:57:34.6233268Z ##[group]Run ctest --test-dir build -C Release --output-on-failure
+2026-12-01T15:57:34.6233680Z ctest --test-dir build -C Release --output-on-failure
+2026-12-01T15:57:34.6288582Z   STROMSCORE_VERSION: 4.0
+2026-12-01T15:57:34.6288858Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T15:57:55.2500458Z  1/88 Test  #1: HarmonyColoration ................   Passed   19.74 sec
+2026-12-01T15:57:55.2794355Z  2/88 Test  #2: MusicalTime ......................   Passed    0.02 sec
+2026-12-01T15:57:55.3350171Z  3/88 Test  #3: MotifTime ........................   Passed    0.05 sec
+2026-12-01T15:57:55.4898398Z  4/88 Test  #4: PlanningTime .....................   Passed    0.15 sec
+2026-12-01T15:57:56.2555840Z  5/88 Test  #5: MorriconeTransitions .............   Passed    0.76 sec
+2026-12-01T15:57:58.9568362Z  6/88 Test  #6: Goldsmith ........................   Passed    2.70 sec
+2026-12-01T15:57:59.6200546Z  7/88 Test  #7: GoldsmithData ....................   Passed    0.66 sec
+2026-12-01T15:58:00.5892624Z  8/88 Test  #8: DarkSynth ........................   Passed    0.97 sec
+2026-12-01T15:58:00.9235885Z  9/88 Test  #9: DarkSynthData ....................   Passed    0.33 sec
+2026-12-01T15:58:00.9594083Z 10/88 Test #10: RealtimeNeutrality ...............   Passed    0.03 sec
+2026-12-01T15:58:03.1431179Z 11/88 Test #11: Stich ............................   Passed    2.18 sec
+2026-12-01T15:58:03.1840906Z 12/88 Test #12: Drums ............................   Passed    0.04 sec
+2026-12-01T15:58:03.8380927Z 13/88 Test #13: IndependentSequences .............   Passed    0.65 sec
+2026-12-01T15:58:05.6016071Z 14/88 Test #14: BassTransitions ..................   Passed    1.76 sec
+2026-12-01T15:58:06.7459082Z 15/88 Test #15: Alternatives_baseline ............   Passed    1.14 sec
+2026-12-01T15:58:17.4785610Z 16/88 Test #16: Alternatives_decisions ...........   Passed   10.73 sec
+2026-12-01T15:58:54.9389008Z 17/88 Test #17: Alternatives_constraints .........   Passed   37.46 sec
+2026-12-01T15:59:04.9382740Z 18/88 Test #18: Alternatives_lifecycle ...........   Passed   10.00 sec
+2026-12-01T15:59:05.2948513Z 19/88 Test #19: Development_memory ...............   Passed    0.36 sec
+2026-12-01T15:59:09.6576149Z 20/88 Test #20: Development_determinism ..........   Passed    4.36 sec
+2026-12-01T15:59:16.9378745Z 21/88 Test #21: Development_constraints ..........   Passed    7.27 sec
+2026-12-01T15:59:19.8116268Z 22/88 Test #22: Development_lifecycle ............   Passed    2.89 sec
+2026-12-01T15:59:22.2859029Z 23/88 Test #23: MusicalState .....................   Passed    2.47 sec
+2026-12-01T15:59:32.8240972Z 24/88 Test #24: HarmonicLayers ...................   Passed   10.54 sec
+2026-12-01T15:59:33.1202910Z 25/88 Test #25: HerrmannData .....................   Passed    0.30 sec
+2026-12-01T15:59:34.0451721Z 26/88 Test #26: IndependentPedals ................   Passed    0.92 sec
+2026-12-01T15:59:34.0458567Z       Start 27: Execution
+2026-12-01T15:59:36.7301972Z 27/88 Test #27: Execution ........................   Passed    2.68 sec
+2026-12-01T15:59:36.7406198Z 28/88 Test #28: ScoreRealization .................   Passed    0.01 sec
+2026-12-01T15:59:36.7496976Z 29/88 Test #29: MotifConsistency .................   Passed    0.01 sec
+2026-12-01T15:59:37.4515221Z 30/88 Test #30: Octatonic ........................   Passed    0.70 sec
+2026-12-01T15:59:38.8033804Z 31/88 Test #31: WilliamsMotifs ...................   Passed    1.35 sec
+2026-12-01T15:59:40.2709933Z 32/88 Test #32: WilliamsMotifData ................   Passed    1.47 sec
+2026-12-01T15:59:49.7631728Z 33/88 Test #33: Williams .........................   Passed    9.49 sec
+2026-12-01T15:59:49.7820231Z 34/88 Test #34: MotifReprise .....................   Passed    0.02 sec
+2026-12-01T15:59:52.9043034Z 35/88 Test #35: PopRoles .........................   Passed    3.12 sec
+2026-12-01T16:00:00.5609401Z 36/88 Test #36: RoleCoordination .................   Passed    7.66 sec
+2026-12-01T16:00:00.7473219Z 37/88 Test #37: RoleRegressionValidation .........   Passed    0.19 sec
+2026-12-01T16:00:00.7902581Z 38/88 Test #38: ChordDefinitions .................   Passed    0.04 sec
+2026-12-01T16:00:00.9417894Z 39/88 Test #39: HarmonyImport ....................   Passed    0.15 sec
+2026-12-01T16:00:00.9519724Z 40/88 Test #40: HarmonyCatalog ...................   Passed    0.01 sec
+2026-12-01T16:00:15.5036442Z 41/88 Test #41: HarmonyDataValidation ............   Passed   14.55 sec
+2026-12-01T16:00:15.7028320Z 42/88 Test #42: ChordDisposition .................   Passed    0.20 sec
+2026-12-01T16:00:15.7133248Z 43/88 Test #43: RhythmPlan .......................   Passed    0.01 sec
+2026-12-01T16:00:15.7340967Z 44/88 Test #44: BassPhrases ......................   Passed    0.02 sec
+2026-12-01T16:00:15.7578347Z 45/88 Test #45: ModalPassing .....................   Passed    0.02 sec
+2026-12-01T16:00:15.7839163Z 46/88 Test #46: HookDevelopment ..................   Passed    0.03 sec
+2026-12-01T16:00:17.1127419Z 47/88 Test #47: PopMemory ........................   Passed    1.33 sec
+2026-12-01T16:00:17.1484809Z 48/88 Test #48: CompositionCore ..................   Passed    0.03 sec
+2026-12-01T16:00:19.4249177Z 49/88 Test #49: Barry ............................   Passed    2.28 sec
+2026-12-01T16:00:19.7051566Z 50/88 Test #50: BarryAccompaniment ...............   Passed    0.28 sec
+2026-12-01T16:00:40.7006588Z 51/88 Test #51: ProfileSwitch ....................   Passed   20.99 sec
+2026-12-01T16:00:46.1028973Z 52/88 Test #52: BarryVocabulary ..................   Passed    5.40 sec
+2026-12-01T16:00:46.1552803Z 53/88 Test #53: BarryVocabularyData ..............   Passed    0.05 sec
+2026-12-01T16:00:46.2286553Z 54/88 Test #54: HarmonicProfiles .................   Passed    0.07 sec
+2026-12-01T16:00:46.2380403Z 55/88 Test #55: WendungIds .......................   Passed    0.01 sec
+2026-12-01T16:00:46.3005618Z 56/88 Test #56: WendungInventory .................   Passed    0.06 sec
+2026-12-01T16:00:46.3279046Z 57/88 Test #57: Policy ...........................   Passed    0.03 sec
+2026-12-01T16:00:49.7014683Z 58/88 Test #58: Engine ...........................   Passed    3.37 sec
+2026-12-01T16:00:51.7956107Z 59/88 Test #59: VoiceLeading .....................   Passed    2.09 sec
+2026-12-01T16:00:51.8682669Z 60/88 Test #60: WendungTransitions ...............   Passed    0.07 sec
+2026-12-01T16:00:51.8849639Z 61/88 Test #61: MotifDevelopment .................   Passed    0.02 sec
+2026-12-01T16:01:03.2845674Z 62/88 Test #62: MotifDevelopmentComparison .......   Passed   11.40 sec
+2026-12-01T16:01:03.6972252Z 63/88 Test #63: ProcessorOwnership ...............   Passed    0.41 sec
+2026-12-01T16:01:09.0760828Z 64/88 Test #64: ProcessorChannels ................   Passed    5.38 sec
+2026-12-01T16:01:15.1791098Z 65/88 Test #65: ProcessorNativeRouting ...........   Passed    6.10 sec
+2026-12-01T16:01:17.2731318Z 66/88 Test #66: ProcessorState ...................   Passed    2.09 sec
+2026-12-01T16:01:22.2027661Z 67/88 Test #67: ProcessorProductionReadiness .....   Passed    4.93 sec
+2026-12-01T16:01:33.9370305Z 68/88 Test #68: Processor ........................   Passed   11.73 sec
+2026-12-01T16:01:39.9230835Z 69/88 Test #69: ProcessorProfileSwitch ...........   Passed    5.98 sec
+2026-12-01T16:01:41.2310663Z 70/88 Test #70: ProcessorStylesV4 ................   Passed    1.31 sec
+2026-12-01T16:01:44.9739300Z 71/88 Test #71: ProcessorPedals ..................   Passed    3.74 sec
+2026-12-01T16:01:46.9496799Z 72/88 Test #72: ProcessorMorricone ...............   Passed    1.97 sec
+2026-12-01T16:01:49.8007130Z 73/88 Test #73: ProcessorCarpenter ...............   Passed    2.85 sec
+2026-12-01T16:01:51.1314921Z 74/88 Test #74: ProcessorAlternatives ............   Passed    1.33 sec
+2026-12-01T16:01:51.5373630Z 75/88 Test #75: ProcessorAlternativesGui .........   Passed    0.40 sec
+2026-12-01T16:01:52.3534671Z 76/88 Test #76: ProcessorBassTransitions .........   Passed    0.82 sec
+2026-12-01T16:02:00.5233538Z 77/88 Test #77: ProcessorHerrmann ................   Passed    8.17 sec
+2026-12-01T16:02:20.7069731Z 78/88 Test #78: ProcessorHerrmannActivity ........   Passed   20.18 sec
+2026-12-01T16:02:22.8029085Z 79/88 Test #79: ProcessorCcOutput ................   Passed    2.09 sec
+2026-12-01T16:02:38.6921351Z 80/88 Test #80: ProcessorGoldsmith ...............   Passed   15.89 sec
+2026-12-01T16:02:42.5091788Z 81/88 Test #81: ProcessorDarkSynth ...............   Passed    3.82 sec
+2026-12-01T16:02:55.6924946Z 82/88 Test #82: ProcessorHerrmannArQuiet .........   Passed   13.18 sec
+2026-12-01T16:02:58.7133706Z 83/88 Test #83: ProcessorWilliamsMotifs ..........   Passed    3.02 sec
+2026-12-01T16:03:12.9623754Z 84/88 Test #84: ProcessorStichModes ..............   Passed   14.25 sec
+2026-12-01T16:03:20.3328893Z 85/88 Test #85: ProcessorDrums ...................   Passed    7.37 sec
+2026-12-01T16:03:28.5474679Z 86/88 Test #86: ProcessorDrumGui .................   Passed    8.21 sec
+2026-12-01T16:03:29.1519890Z 87/88 Test #87: ProcessorCallout .................   Passed    0.60 sec
+2026-12-01T16:03:56.2675713Z 88/88 Test #88: ProcessorProductionStress ........   Passed   27.11 sec
+2026-12-01T16:03:56.2687679Z 100% tests passed out of 88
+2026-12-01T16:03:56.3894214Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:03:56.3894637Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:03:57.0845766Z SHA256 digest of uploaded artifact zip is 62b96e3629d50a2d6ee061e5b771f548e545742d34b626691518a9901707f172
+2026-12-01T16:03:57.4988376Z Artifact Stromscore-VoiceLeading-Comparisons.zip successfully finalized. Artifact ID 15508996621
+2026-12-01T16:03:57.4989497Z Artifact Stromscore-VoiceLeading-Comparisons has been successfully uploaded! Final size is 12686 bytes. Artifact ID is 15508996621
+2026-12-01T16:03:57.5293899Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:03:57.5294118Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:03:58.8241505Z SHA256 digest of uploaded artifact zip is cd04daed63b260958f522bc341d7fb8fdc5cdc1289f172fb2ec6cdfe518db4d6
+2026-12-01T16:03:59.2357751Z Artifact Stromscore-VST3-Windows.zip successfully finalized. Artifact ID 15509091559
+2026-12-01T16:03:59.2359782Z Artifact Stromscore-VST3-Windows has been successfully uploaded! Final size is 3321793 bytes. Artifact ID is 15509091559
+2026-12-01T16:03:59.2973303Z ##[group]Run curl.exe -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip
+2026-12-01T16:03:59.2974166Z curl.exe -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip
+2026-12-01T16:03:59.2974593Z Expand-Archive pluginval.zip -DestinationPath pluginval
+2026-12-01T16:03:59.2974912Z $logDir = Join-Path (Get-Location) "pluginval-logs"
+2026-12-01T16:03:59.2976544Z $arguments = @("--strictness-level", "8", "--output-dir", ('"' + $logDir + '"'), "--validate", ('"' + $bundle + '"'))
+2026-12-01T16:03:59.2977708Z $process = Start-Process -FilePath (Resolve-Path "pluginval/pluginval.exe").Path -ArgumentList $arguments -Wait -PassThru -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr
+2026-12-01T16:03:59.2979845Z if ($process.ExitCode -ne 0) { throw "pluginval Exitcode $($process.ExitCode)" }
+2026-12-01T16:03:59.2980308Z if ($combined -match '(?m)(FAILED!!|^\s*\*{3} FAILED|^\s*FAILURE\s*$|!!! Test \d+ failed)') { throw "pluginval meldet fehlgeschlagene Tests" }
+2026-12-01T16:03:59.2980825Z if ($combined -notmatch '(?m)^SUCCESS\s*$') { throw "pluginval hat keinen vollstaendigen Erfolg gemeldet" }
+2026-12-01T16:03:59.3034896Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:03:59.3035110Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:17.3747114Z Strictness level: 8
+2026-12-01T16:04:17.3748110Z Starting tests in: pluginval / Scan for plugins located in: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3...
+2026-12-01T16:04:17.3749589Z Stromschlag Audio: Stromscore v4.0
+2026-12-01T16:04:17.3750235Z Completed tests in pluginval / Scan for plugins located in: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3
+2026-12-01T16:04:17.3750956Z Starting tests in: pluginval / Open plugin (cold)...
+2026-12-01T16:04:17.3751206Z Completed tests in pluginval / Open plugin (cold)
+2026-12-01T16:04:17.3754149Z Starting tests in: pluginval / Open plugin (warm)...
+2026-12-01T16:04:17.3754899Z Completed tests in pluginval / Open plugin (warm)
+2026-12-01T16:04:17.3755421Z Starting tests in: pluginval / Plugin info...
+2026-12-01T16:04:17.3756526Z Completed tests in pluginval / Plugin info
+2026-12-01T16:04:17.3757014Z Starting tests in: pluginval / Plugin programs...
+2026-12-01T16:04:17.3757522Z Completed tests in pluginval / Plugin programs
+2026-12-01T16:04:17.3757981Z Starting tests in: pluginval / Editor...
+2026-12-01T16:04:17.3758171Z Completed tests in pluginval / Editor
+2026-12-01T16:04:17.3758690Z Starting tests in: pluginval / Open editor whilst processing...
+2026-12-01T16:04:17.3758967Z Completed tests in pluginval / Open editor whilst processing
+2026-12-01T16:04:17.3759434Z Starting tests in: pluginval / Audio processing...
+2026-12-01T16:04:17.3764261Z Completed tests in pluginval / Audio processing
+2026-12-01T16:04:17.3766358Z Starting tests in: pluginval / Non-releasing audio processing...
+2026-12-01T16:04:17.3770808Z Completed tests in pluginval / Non-releasing audio processing
+2026-12-01T16:04:17.3771243Z Starting tests in: pluginval / Plugin state...
+2026-12-01T16:04:17.3771434Z Completed tests in pluginval / Plugin state
+2026-12-01T16:04:17.3771851Z Starting tests in: pluginval / Plugin state restoration...
+2026-12-01T16:04:17.3772076Z Completed tests in pluginval / Plugin state restoration
+2026-12-01T16:04:17.3772497Z Starting tests in: pluginval / Automation...
+2026-12-01T16:04:17.3777151Z Completed tests in pluginval / Automation
+2026-12-01T16:04:17.3777586Z Starting tests in: pluginval / Editor Automation...
+2026-12-01T16:04:17.3777793Z Completed tests in pluginval / Editor Automation
+2026-12-01T16:04:17.3778237Z Starting tests in: pluginval / Automatable Parameters...
+2026-12-01T16:04:17.3778464Z Completed tests in pluginval / Automatable Parameters
+2026-12-01T16:04:17.3778880Z Starting tests in: pluginval / Parameters...
+2026-12-01T16:04:17.3779092Z Completed tests in pluginval / Parameters
+2026-12-01T16:04:17.3779842Z Starting tests in: pluginval / Background thread state...
+2026-12-01T16:04:17.3780070Z Completed tests in pluginval / Background thread state
+2026-12-01T16:04:17.3780638Z Starting tests in: pluginval / Parameter thread safety...
+2026-12-01T16:04:17.3780948Z Completed tests in pluginval / Parameter thread safety
+2026-12-01T16:04:17.3781362Z Starting tests in: pluginval / auval...
+2026-12-01T16:04:17.3781539Z Completed tests in pluginval / auval
+2026-12-01T16:04:17.3781936Z Starting tests in: pluginval / vst3 validator...
+2026-12-01T16:04:17.3782396Z Completed tests in pluginval / vst3 validator
+2026-12-01T16:04:17.3782807Z Starting tests in: pluginval / Basic bus...
+2026-12-01T16:04:17.3782988Z Completed tests in pluginval / Basic bus
+2026-12-01T16:04:17.3783416Z Starting tests in: pluginval / Listing available buses...
+2026-12-01T16:04:17.3784829Z Completed tests in pluginval / Listing available buses
+2026-12-01T16:04:17.3785253Z Starting tests in: pluginval / Enabling all buses...
+2026-12-01T16:04:17.3785459Z Completed tests in pluginval / Enabling all buses
+2026-12-01T16:04:17.3785890Z Starting tests in: pluginval / Disabling non-main busses...
+2026-12-01T16:04:17.3786118Z Completed tests in pluginval / Disabling non-main busses
+2026-12-01T16:04:17.3786552Z Starting tests in: pluginval / Restoring default layout...
+2026-12-01T16:04:17.3787096Z Completed tests in pluginval / Restoring default layout
+2026-12-01T16:04:17.3787511Z Starting tests in: pluginval / Fuzz parameters...
+2026-12-01T16:04:17.3787708Z Completed tests in pluginval / Fuzz parameters
+2026-12-01T16:04:17.3787873Z SUCCESS
+2026-12-01T16:04:17.4754659Z   name: Stromscore-pluginval-logs
+2026-12-01T16:04:17.4754837Z   path: pluginval-logs
+2026-12-01T16:04:17.4757232Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:04:17.4758590Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:18.1484503Z SHA256 digest of uploaded artifact zip is babf3676fe52f2e8227f18a5b8c69c292222726861a4f70df561f6ef8435178d
+2026-12-01T16:04:18.5685675Z Artifact Stromscore-pluginval-logs.zip successfully finalized. Artifact ID 15508407369
+2026-12-01T16:04:18.5686368Z Artifact Stromscore-pluginval-logs has been successfully uploaded! Final size is 2404 bytes. Artifact ID is 15508407369
+2026-12-01T16:04:18.6004495Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:04:18.6004668Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:20.6608870Z ##[group]Run Compress-Archive -Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3" -DestinationPath "$env:ZIP_NAME"
+2026-12-01T16:04:20.6609473Z Compress-Archive -Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3" -DestinationPath "$env:ZIP_NAME"
+2026-12-01T16:04:20.6663391Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:04:20.6663666Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:21.4232453Z ##[group]Run python scripts/validate_release.py "Stromscore-v4.0-Windows-VST3.zip" "4.0"
+2026-12-01T16:04:21.4232914Z python scripts/validate_release.py "Stromscore-v4.0-Windows-VST3.zip" "4.0"
+2026-12-01T16:04:21.4284061Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:04:21.4284237Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:21.8134964Z ZIP structure, CRC, Windows x64 identity and version verified.
+2026-12-01T16:04:21.8135383Z 3e244fa45c8d184833b18a5b5cfd26907499311e338100396dbc88097c455b4f  Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:21.9123653Z   name: Stromscore-4.0-Testbuild-Windows
+2026-12-01T16:04:21.9123969Z   path: Stromscore-v4.0-Windows-VST3.zip
+Stromscore-v4.0-Windows-VST3.zip.sha256
+2026-12-01T16:04:21.9125221Z   STROMSCORE_VERSION: 4.0
+2026-12-01T16:04:21.9125392Z   ZIP_NAME: Stromscore-v4.0-Windows-VST3.zip
+2026-12-01T16:04:23.1131001Z SHA256 digest of uploaded artifact zip is bab5cfca5d1374ba74c2877ebe382259003bb35f33c62668a5205854f6ed85b5
+2026-12-01T16:04:23.6182673Z Artifact Stromscore-4.0-Testbuild-Windows.zip successfully finalized. Artifact ID 15509141573
+2026-12-01T16:04:23.6183789Z Artifact Stromscore-4.0-Testbuild-Windows has been successfully uploaded! Final size is 3334049 bytes. Artifact ID is 15509141573

@@ -37,6 +37,9 @@ def analyze(raw,err,bars):
   for role,item in enumerate(f['sources']):
    kind,identity,content,count,hk,hi,hc=item
    if count>last[role]:
+    # A physical harmonic-anchor attack can be resolved from this same
+    # coherent frame. Do not assign a later harmony to an older attack.
+    if not int(hc)and hk==13 and hi==f['harmony']:hc=f['content']
     if int(hc):heard[role].add((hk,hc))
     elif hk in (1,2,3):stock[role].add((hk,hi))
     else:unknown[role].add((hk,hi))
