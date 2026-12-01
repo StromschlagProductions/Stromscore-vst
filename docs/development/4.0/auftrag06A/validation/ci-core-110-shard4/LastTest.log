@@ -1,0 +1,924 @@
+Start testing: Dec 01 15:58 UTC
+----------------------------------------------------------
+4/84 Testing: MotifTime
+4/84 Test: MotifTime
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/MotifTimeTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MotifTime" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+meter=3/8 genre=0 identity=12631549848520695373 returns=12
+meter=3/8 genre=1 identity=8402214849967027577 returns=11
+meter=5/8 genre=0 identity=1287046444462412973 returns=12
+meter=5/8 genre=1 identity=8402214849967027577 returns=12
+meter=7/8 genre=0 identity=12164289199399772221 returns=12
+meter=7/8 genre=1 identity=8402214849967027577 returns=12
+Common motif PPQ identity, capture, transformations, odd-meter recurrence and answer tests passed
+<end of output>
+Test time =   0.55 sec
+----------------------------------------------------------
+Test Passed.
+"MotifTime" end time: Dec 01 15:58 UTC
+"MotifTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/84 Testing: GoldsmithData
+8/84 Test: GoldsmithData
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/GoldsmithDataTests.py"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"GoldsmithData" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+.Goldsmith: 63 harmonies, 58 rhythm/bass consumers, 12 ordered figures, 15 Tupfer, 16 leads, 3 short memory sources
+..
+----------------------------------------------------------------------
+Ran 3 tests in 0.512s
+
+OK
+<end of output>
+Test time =   0.58 sec
+----------------------------------------------------------
+Test Passed.
+"GoldsmithData" end time: Dec 01 15:58 UTC
+"GoldsmithData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/84 Testing: Alternatives_baseline
+16/84 Test: Alternatives_baseline
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/AlternativeTests" "baseline"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Alternatives_baseline" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+Alternative baseline passed; no audio allocations, balanced ownership
+<end of output>
+Test time =   8.21 sec
+----------------------------------------------------------
+Test Passed.
+"Alternatives_baseline" end time: Dec 01 15:58 UTC
+"Alternatives_baseline" time elapsed: 00:00:08
+----------------------------------------------------------
+
+20/84 Testing: Development_memory
+20/84 Test: Development_memory
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/DevelopmentTests" "memory"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Development_memory" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+Material development memory passed; no callback allocation, balanced MIDI
+<end of output>
+Test time =   2.95 sec
+----------------------------------------------------------
+Test Passed.
+"Development_memory" end time: Dec 01 15:58 UTC
+"Development_memory" time elapsed: 00:00:02
+----------------------------------------------------------
+
+12/84 Testing: Stich
+12/84 Test: Stich
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/StichTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Stich" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+Stich core: tonal/fixed modes, twelve keys, register eligibility and note balance passed
+<end of output>
+Test time =  19.68 sec
+----------------------------------------------------------
+Test Passed.
+"Stich" end time: Dec 01 15:58 UTC
+"Stich" time elapsed: 00:00:19
+----------------------------------------------------------
+
+24/84 Testing: MusicalState
+24/84 Test: MusicalState
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/MusicalStateTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MusicalState" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+Musical identity: content, independent voices, proposals vs actual MIDI, held claims, restart/seek/loop epochs, all eight styles and observation neutrality passed; snapshot bytes=22184
+<end of output>
+Test time =  18.97 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalState" end time: Dec 01 15:58 UTC
+"MusicalState" time elapsed: 00:00:18
+----------------------------------------------------------
+
+32/84 Testing: WilliamsMotifs
+32/84 Test: WilliamsMotifs
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/WilliamsMotifTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"WilliamsMotifs" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+Williams authored source use=10240 returns=198 variant notes=54 distinct=4; 32 sources x 12 transpositions, immutable material, no allocations
+<end of output>
+Test time =   9.66 sec
+----------------------------------------------------------
+Test Passed.
+"WilliamsMotifs" end time: Dec 01 15:58 UTC
+"WilliamsMotifs" time elapsed: 00:00:09
+----------------------------------------------------------
+
+28/84 Testing: Execution
+28/84 Test: Execution
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ExecutionTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Execution" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+Independent nominal/groove/deadline execution, fine releases and shared claims passed
+<end of output>
+Test time =  30.84 sec
+----------------------------------------------------------
+Test Passed.
+"Execution" end time: Dec 01 15:59 UTC
+"Execution" time elapsed: 00:00:30
+----------------------------------------------------------
+
+36/84 Testing: MotifWindowRegression
+36/84 Test: MotifWindowRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_motif_windows.py" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/motif-window-regression"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MotifWindowRegression" start time: Dec 01 15:58 UTC
+Output:
+----------------------------------------------------------
+g0-p0-xyz0-v1 Arp - 64 + 0 protected 2458
+g0-p0-xyz1-v1 Arp - 288 + 0 protected 8598
+g0-p0-xyz3-v1 Arp - 64 + 0 protected 6356
+g0-p0-xyz6-v1 Arp - 198 + 0 protected 6074
+g0-p0-xyz7-v1 Arp - 84 + 0 protected 6734
+g0-p1-xyz0-v1 Arp - 5 + 0 protected 1060
+g0-p1-xyz1-v1 Arp - 8 + 0 protected 2630
+g0-p1-xyz3-v1 Arp - 8 + 0 protected 5626
+g0-p1-xyz6-v1 Arp - 10 + 18 protected 5504
+g0-p1-xyz7-v1 Arp - 26 + 18 protected 5850
+g1-p0-xyz0-v1 Arp - 0 + 0 protected 2234
+g1-p0-xyz1-v1 Arp - 0 + 0 protected 8598
+g1-p0-xyz3-v1 Arp - 0 + 0 protected 7450
+g1-p0-xyz6-v1 Arp - 0 + 0 protected 7114
+g1-p0-xyz7-v1 Arp - 0 + 16 protected 7622
+g0-p0-xyz3-v3 Arp - 64 + 0 protected 5250
+g0-p0-xyz1-v1-manualArp Arp - 0 + 0 protected 8598
+g0-p0-xyz6-v1-manualArp Arp - 0 + 0 protected 6074
+g0-p1-xyz1-v1-manualArp Arp - 0 + 0 protected 2630
+g0-p1-xyz6-v1-manualArp Arp - 0 + 0 protected 5504
+g1-p0-xyz1-v1-manualArp Arp - 0 + 0 protected 8598
+g1-p0-xyz6-v1-manualArp Arp - 0 + 0 protected 7114
+Every changed Arp attack explained by the actual existing reservation condition; pad/bass/accents/CC unchanged.
+<end of output>
+Test time =  39.27 sec
+----------------------------------------------------------
+Test Passed.
+"MotifWindowRegression" end time: Dec 01 15:59 UTC
+"MotifWindowRegression" time elapsed: 00:00:39
+----------------------------------------------------------
+
+40/84 Testing: PopRoleCatalog
+40/84 Test: PopRoleCatalog
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_roles.py" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/pop-role-catalog"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"PopRoleCatalog" start time: Dec 01 15:59 UTC
+Output:
+----------------------------------------------------------
+1001 0 0 20 20
+1001 0 1 25 25
+1001 1 0 20 20
+1001 1 1 25 25
+1001 2 0 20 20
+1001 2 1 25 25
+1002 0 0 23 23
+1002 0 1 24 24
+1002 1 0 23 23
+1002 1 1 24 24
+1002 2 0 23 23
+1002 2 1 24 24
+1003 0 0 0 0
+1003 0 1 0 0
+1003 1 0 0 0
+1003 1 1 0 0
+1003 2 0 0 0
+1003 2 1 0 0
+1004 0 0 13 13
+1004 0 1 17 17
+1004 1 0 13 13
+1004 1 1 17 17
+1004 2 0 13 13
+1004 2 1 17 17
+1005 0 0 19 19
+1005 0 1 21 21
+1005 1 0 19 19
+1005 1 1 21 21
+1005 2 0 19 19
+1005 2 1 21 21
+1006 0 0 24 24
+1006 0 1 29 29
+1006 1 0 24 24
+1006 1 1 29 29
+1006 2 0 24 24
+1006 2 1 29 29
+1007 0 0 22 22
+1007 0 1 25 25
+1007 1 0 22 22
+1007 1 1 25 25
+1007 2 0 22 22
+1007 2 1 25 25
+1008 0 0 19 19
+1008 0 1 32 32
+1008 1 0 19 19
+1008 1 1 32 32
+1008 2 0 19 19
+1008 2 1 32 32
+1009 0 0 18 18
+1009 0 1 21 21
+1009 1 0 18 18
+1009 1 1 21 21
+1009 2 0 18 18
+1009 2 1 21 21
+1010 0 0 20 20
+1010 0 1 25 25
+1010 1 0 20 20
+1010 1 1 25 25
+1010 2 0 20 20
+1010 2 1 25 25
+1011 0 0 24 24
+1011 0 1 29 29
+1011 1 0 24 24
+1011 1 1 29 29
+1011 2 0 24 24
+1011 2 1 29 29
+1012 0 0 44 44
+1012 0 1 69 69
+1012 1 0 44 44
+1012 1 1 69 69
+1012 2 0 44 44
+1012 2 1 69 69
+1013 0 0 44 44
+1013 0 1 69 69
+1013 1 0 44 44
+1013 1 1 69 69
+1013 2 0 44 44
+1013 2 1 69 69
+1014 0 0 52 52
+1014 0 1 85 85
+1014 1 0 52 52
+1014 1 1 85 85
+1014 2 0 52 52
+1014 2 1 85 85
+1015 0 0 44 44
+1015 0 1 69 69
+1015 1 0 44 44
+1015 1 1 69 69
+1015 2 0 44 44
+1015 2 1 69 69
+1016 0 0 52 52
+1016 0 1 85 85
+1016 1 0 52 52
+1016 1 1 85 85
+1016 2 0 52 52
+1016 2 1 85 85
+1017 0 0 40 40
+1017 0 1 61 61
+1017 1 0 40 40
+1017 1 1 61 61
+1017 2 0 40 40
+1017 2 1 61 61
+1018 0 0 28 28
+1018 0 1 37 37
+1018 1 0 28 28
+1018 1 1 37 37
+1018 2 0 28 28
+1018 2 1 37 37
+1019 0 0 18 18
+1019 0 1 21 21
+1019 1 0 18 18
+1019 1 1 21 21
+1019 2 0 18 18
+1019 2 1 21 21
+1020 0 0 18 18
+1020 0 1 21 21
+1020 1 0 18 18
+1020 1 1 21 21
+1020 2 0 18 18
+1020 2 1 21 21
+1021 0 0 17 17
+1021 0 1 21 21
+1021 1 0 17 17
+1021 1 1 21 21
+1021 2 0 17 17
+1021 2 1 21 21
+1022 0 0 40 40
+1022 0 1 61 61
+1022 1 0 40 40
+1022 1 1 61 61
+1022 2 0 40 40
+1022 2 1 61 61
+1023 0 0 33 33
+1023 0 1 37 37
+1023 1 0 33 33
+1023 1 1 37 37
+1023 2 0 33 33
+1023 2 1 37 37
+1024 0 0 18 18
+1024 0 1 21 21
+1024 1 0 18 18
+1024 1 1 21 21
+1024 2 0 18 18
+1024 2 1 21 21
+1025 0 0 24 24
+1025 0 1 29 29
+1025 1 0 24 24
+1025 1 1 29 29
+1025 2 0 24 24
+1025 2 1 29 29
+1026 0 0 28 28
+1026 0 1 37 37
+1026 1 0 28 28
+1026 1 1 37 37
+1026 2 0 28 28
+1026 2 1 37 37
+1027 0 0 20 20
+1027 0 1 25 25
+1027 1 0 20 20
+1027 1 1 25 25
+1027 2 0 20 20
+1027 2 1 25 25
+1028 0 0 18 18
+1028 0 1 21 21
+1028 1 0 18 18
+1028 1 1 21 21
+1028 2 0 18 18
+1028 2 1 21 21
+1029 0 0 17 17
+1029 0 1 21 21
+1029 1 0 17 17
+1029 1 1 21 21
+1029 2 0 17 17
+1029 2 1 21 21
+1030 0 0 18 18
+1030 0 1 21 21
+1030 1 0 18 18
+1030 1 1 21 21
+1030 2 0 18 18
+1030 2 1 21 21
+1031 0 0 17 17
+1031 0 1 21 21
+1031 1 0 17 17
+1031 1 1 21 21
+1031 2 0 17 17
+1031 2 1 21 21
+1032 0 0 17 17
+1032 0 1 21 21
+1032 1 0 17 17
+1032 1 1 21 21
+1032 2 0 17 17
+1032 2 1 21 21
+1033 0 0 17 17
+1033 0 1 21 21
+1033 1 0 17 17
+1033 1 1 21 21
+1033 2 0 17 17
+1033 2 1 21 21
+1034 0 0 13 13
+1034 0 1 17 17
+1034 1 0 13 13
+1034 1 1 17 17
+1034 2 0 13 13
+1034 2 1 17 17
+1035 0 0 13 13
+1035 0 1 17 17
+1035 1 0 13 13
+1035 1 1 17 17
+1035 2 0 13 13
+1035 2 1 17 17
+1036 0 0 18 18
+1036 0 1 25 25
+1036 1 0 18 18
+1036 1 1 25 25
+1036 2 0 18 18
+1036 2 1 25 25
+1037 0 0 17 17
+1037 0 1 21 21
+1037 1 0 17 17
+1037 1 1 21 21
+1037 2 0 17 17
+1037 2 1 21 21
+1038 0 0 13 13
+1038 0 1 17 17
+1038 1 0 13 13
+1038 1 1 17 17
+1038 2 0 13 13
+1038 2 1 17 17
+1039 0 0 17 17
+1039 0 1 21 21
+1039 1 0 17 17
+1039 1 1 21 21
+1039 2 0 17 17
+1039 2 1 21 21
+1040 0 0 28 28
+1040 0 1 29 29
+1040 1 0 28 28
+1040 1 1 29 29
+1040 2 0 28 28
+1040 2 1 29 29
+1041 0 0 22 22
+1041 0 1 25 25
+1041 1 0 22 22
+1041 1 1 25 25
+1041 2 0 22 22
+1041 2 1 25 25
+1042 0 0 28 28
+1042 0 1 37 37
+1042 1 0 28 28
+1042 1 1 37 37
+1042 2 0 28 28
+1042 2 1 37 37
+1043 0 0 18 18
+1043 0 1 21 21
+1043 1 0 18 18
+1043 1 1 21 21
+1043 2 0 18 18
+1043 2 1 21 21
+1044 0 0 22 22
+1044 0 1 25 25
+1044 1 0 22 22
+1044 1 1 25 25
+1044 2 0 22 22
+1044 2 1 25 25
+1045 0 0 49 49
+1045 0 1 69 69
+1045 1 0 49 49
+1045 1 1 69 69
+1045 2 0 49 49
+1045 2 1 69 69
+1046 0 0 40 40
+1046 0 1 61 61
+1046 1 0 40 40
+1046 1 1 61 61
+1046 2 0 40 40
+1046 2 1 61 61
+1047 0 0 40 40
+1047 0 1 61 61
+1047 1 0 40 40
+1047 1 1 61 61
+1047 2 0 40 40
+1047 2 1 61 61
+1048 0 0 40 40
+1048 0 1 61 61
+1048 1 0 40 40
+1048 1 1 61 61
+1048 2 0 40 40
+1048 2 1 61 61
+2001 0 0 256 120
+2001 0 1 258 147
+2001 1 0 256 120
+2001 1 1 258 147
+2001 2 0 256 120
+2001 2 1 258 147
+2002 0 0 128 54
+2002 0 1 130 66
+2002 1 0 128 54
+2002 1 1 130 66
+2002 2 0 128 54
+2002 2 1 130 66
+2003 0 0 128 64
+2003 0 1 130 75
+2003 1 0 128 64
+2003 1 1 130 75
+2003 2 0 128 64
+2003 2 1 130 75
+2004 0 0 256 122
+2004 0 1 257 148
+2004 1 0 256 122
+2004 1 1 257 148
+2004 2 0 256 122
+2004 2 1 257 148
+2005 0 0 128 56
+2005 0 1 130 67
+2005 1 0 128 56
+2005 1 1 130 67
+2005 2 0 128 56
+2005 2 1 130 67
+2006 0 0 256 170
+2006 0 1 258 164
+2006 1 0 256 170
+2006 1 1 258 164
+2006 2 0 256 170
+2006 2 1 258 164
+2007 0 0 256 170
+2007 0 1 258 164
+2007 1 0 256 170
+2007 1 1 258 164
+2007 2 0 256 170
+2007 2 1 258 164
+2008 0 0 256 170
+2008 0 1 258 164
+2008 1 0 256 170
+2008 1 1 258 164
+2008 2 0 256 170
+2008 2 1 258 164
+2009 0 0 256 122
+2009 0 1 258 148
+2009 1 0 256 122
+2009 1 1 258 148
+2009 2 0 256 122
+2009 2 1 258 148
+2010 0 0 256 122
+2010 0 1 258 148
+2010 1 0 256 122
+2010 1 1 258 148
+2010 2 0 256 122
+2010 2 1 258 148
+2011 0 0 256 122
+2011 0 1 258 148
+2011 1 0 256 122
+2011 1 1 258 148
+2011 2 0 256 122
+2011 2 1 258 148
+2012 0 0 256 122
+2012 0 1 258 148
+2012 1 0 256 122
+2012 1 1 258 148
+2012 2 0 256 122
+2012 2 1 258 148
+2013 0 0 256 122
+2013 0 1 258 148
+2013 1 0 256 122
+2013 1 1 258 148
+2013 2 0 256 122
+2013 2 1 258 148
+2014 0 0 256 122
+2014 0 1 258 148
+2014 1 0 256 122
+2014 1 1 258 148
+2014 2 0 256 122
+2014 2 1 258 148
+2015 0 0 256 122
+2015 0 1 258 148
+2015 1 0 256 122
+2015 1 1 258 148
+2015 2 0 256 122
+2015 2 1 258 148
+2016 0 0 128 56
+2016 0 1 130 67
+2016 1 0 128 56
+2016 1 1 130 67
+2016 2 0 128 56
+2016 2 1 130 67
+2017 0 0 256 122
+2017 0 1 258 148
+2017 1 0 256 122
+2017 1 1 258 148
+2017 2 0 256 122
+2017 2 1 258 148
+2018 0 0 256 120
+2018 0 1 258 147
+2018 1 0 256 120
+2018 1 1 258 147
+2018 2 0 256 120
+2018 2 1 258 147
+2019 0 0 256 122
+2019 0 1 258 148
+2019 1 0 256 122
+2019 1 1 258 148
+2019 2 0 256 122
+2019 2 1 258 148
+2020 0 0 256 122
+2020 0 1 258 148
+2020 1 0 256 122
+2020 1 1 258 148
+2020 2 0 256 122
+2020 2 1 258 148
+2021 0 0 256 170
+2021 0 1 258 164
+2021 1 0 256 170
+2021 1 1 258 164
+2021 2 0 256 170
+2021 2 1 258 164
+2022 0 0 256 122
+2022 0 1 258 148
+2022 1 0 256 122
+2022 1 1 258 148
+2022 2 0 256 122
+2022 2 1 258 148
+2023 0 0 256 120
+2023 0 1 258 147
+2023 1 0 256 120
+2023 1 1 258 147
+2023 2 0 256 120
+2023 2 1 258 147
+2024 0 0 128 54
+2024 0 1 130 66
+2024 1 0 128 54
+2024 1 1 130 66
+2024 2 0 128 54
+2024 2 1 130 66
+2025 0 0 256 122
+2025 0 1 258 148
+2025 1 0 256 122
+2025 1 1 258 148
+2025 2 0 256 122
+2025 2 1 258 148
+2026 0 0 256 120
+2026 0 1 258 147
+2026 1 0 256 120
+2026 1 1 258 147
+2026 2 0 256 120
+2026 2 1 258 147
+2027 0 0 256 122
+2027 0 1 258 148
+2027 1 0 256 122
+2027 1 1 258 148
+2027 2 0 256 122
+2027 2 1 258 148
+2028 0 0 128 66
+2028 0 1 130 76
+2028 1 0 128 66
+2028 1 1 130 76
+2028 2 0 128 66
+2028 2 1 130 76
+2029 0 0 11 19
+2029 0 1 17 15
+2029 1 0 11 19
+2029 1 1 17 15
+2029 2 0 11 19
+2029 2 1 17 15
+2030 0 0 7 13
+2030 0 1 11 10
+2030 1 0 7 13
+2030 1 1 11 10
+2030 2 0 7 13
+2030 2 1 11 10
+2031 0 0 64 38
+2031 0 1 64 40
+2031 1 0 64 38
+2031 1 1 64 40
+2031 2 0 64 38
+2031 2 1 64 40
+2032 0 0 96 52
+2032 0 1 98 58
+2032 1 0 96 52
+2032 1 1 98 58
+2032 2 0 96 52
+2032 2 1 98 58
+2033 0 0 96 52
+2033 0 1 97 58
+2033 1 0 96 52
+2033 1 1 97 58
+2033 2 0 96 52
+2033 2 1 97 58
+2034 0 0 22 25
+2034 0 1 30 27
+2034 1 0 22 25
+2034 1 1 30 27
+2034 2 0 22 25
+2034 2 1 30 27
+2035 0 0 15 18
+2035 0 1 21 18
+2035 1 0 15 18
+2035 1 1 21 18
+2035 2 0 15 18
+2035 2 1 21 18
+2036 0 0 11 17
+2036 0 1 17 14
+2036 1 0 11 17
+2036 1 1 17 14
+2036 2 0 11 17
+2036 2 1 17 14
+2037 0 0 256 120
+2037 0 1 258 147
+2037 1 0 256 120
+2037 1 1 258 147
+2037 2 0 256 120
+2037 2 1 258 147
+2038 0 0 256 120
+2038 0 1 258 147
+2038 1 0 256 120
+2038 1 1 258 147
+2038 2 0 256 120
+2038 2 1 258 147
+2039 0 0 256 122
+2039 0 1 258 148
+2039 1 0 256 122
+2039 1 1 258 148
+2039 2 0 256 122
+2039 2 1 258 148
+<end of output>
+Test time =  64.84 sec
+----------------------------------------------------------
+Test Passed.
+"PopRoleCatalog" end time: Dec 01 16:00 UTC
+"PopRoleCatalog" time elapsed: 00:01:04
+----------------------------------------------------------
+
+48/84 Testing: HarmonyDataValidation
+48/84 Test: HarmonyDataValidation
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyDataTests.py"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HarmonyDataValidation" start time: Dec 01 16:00 UTC
+Output:
+----------------------------------------------------------
+............
+----------------------------------------------------------------------
+Ran 12 tests in 8.591s
+
+OK
+<end of output>
+Test time =   8.68 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonyDataValidation" end time: Dec 01 16:00 UTC
+"HarmonyDataValidation" time elapsed: 00:00:08
+----------------------------------------------------------
+
+52/84 Testing: ModalPassing
+52/84 Test: ModalPassing
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ModalTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ModalPassing" start time: Dec 01 16:00 UTC
+Output:
+----------------------------------------------------------
+Modal and passing tests passed
+<end of output>
+Test time =   0.16 sec
+----------------------------------------------------------
+Test Passed.
+"ModalPassing" end time: Dec 01 16:00 UTC
+"ModalPassing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/84 Testing: Barry
+56/84 Test: Barry
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/BarryTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Barry" start time: Dec 01 16:00 UTC
+Output:
+----------------------------------------------------------
+1104 authored-colour renders; policy, controls, independent roles, MIDI ledger and transport passed
+<end of output>
+Test time =  20.72 sec
+----------------------------------------------------------
+Test Passed.
+"Barry" end time: Dec 01 16:00 UTC
+"Barry" time elapsed: 00:00:20
+----------------------------------------------------------
+
+60/84 Testing: BarryVocabularyData
+60/84 Test: BarryVocabularyData
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/build_barry_vocabulary.py" "--check"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"BarryVocabularyData" start time: Dec 01 16:00 UTC
+Output:
+----------------------------------------------------------
+Canonical Barry R/M data valid and up to date
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"BarryVocabularyData" end time: Dec 01 16:00 UTC
+"BarryVocabularyData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/84 Testing: Policy
+64/84 Test: Policy
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/PolicyTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"Policy" start time: Dec 01 16:00 UTC
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.18 sec
+----------------------------------------------------------
+Test Passed.
+"Policy" end time: Dec 01 16:00 UTC
+"Policy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/84 Testing: HookDevelopmentComparison
+68/84 Test: HookDevelopmentComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_hook_development.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HookDevelopmentProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/hook-development"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"HookDevelopmentComparison" start time: Dec 01 16:00 UTC
+Output:
+----------------------------------------------------------
+24 128-bar A/B cases, 48 block comparisons passed; 9 sequences
+<end of output>
+Test time =  82.23 sec
+----------------------------------------------------------
+Test Passed.
+"HookDevelopmentComparison" end time: Dec 01 16:02 UTC
+"HookDevelopmentComparison" time elapsed: 00:01:22
+----------------------------------------------------------
+
+72/84 Testing: ChordDispositionComparison
+72/84 Test: ChordDispositionComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_disposition.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/ChordDispositionProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/chord-disposition"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"ChordDispositionComparison" start time: Dec 01 16:02 UTC
+Output:
+----------------------------------------------------------
+243 128-bar A/B cases; 486 block comparisons; 72 transposed adapter renderings; 198 changed cases; 44781 open realizations; 21834 realizations with omissions
+<end of output>
+Test time = 718.78 sec
+----------------------------------------------------------
+Test Passed.
+"ChordDispositionComparison" end time: Dec 01 16:14 UTC
+"ChordDispositionComparison" time elapsed: 00:11:58
+----------------------------------------------------------
+
+76/84 Testing: MotifDevelopment
+76/84 Test: MotifDevelopment
+Command: "/home/runner/work/Stromscore-vst/Stromscore-vst/build/MotifDevelopmentTests"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MotifDevelopment" start time: Dec 01 16:14 UTC
+Output:
+----------------------------------------------------------
+Motif development tests passed
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"MotifDevelopment" end time: Dec 01 16:14 UTC
+"MotifDevelopment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+80/84 Testing: DensityComparison
+80/84 Test: DensityComparison
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_density.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/DensityProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/density-comparison"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"DensityComparison" start time: Dec 01 16:14 UTC
+Output:
+----------------------------------------------------------
+63 baseline/control comparisons and 126 alternate-block comparisons passed.
+high-steady 1126 1126 1126 0 0
+high-build 973 962 981 19 196
+low-build 199 204 205 1 40
+manual-build 1661 1639 1677 38 339
+auto-fade 575 537 555 18 155
+manual-fade 1015 999 1035 36 325
+open-end 762 734 734 0 0
+hard-end 762 734 734 0 0
+pop-steady 1789 1789 1789 0 0
+pop-build 1578 1570 1590 20 265
+pop-fade 895 881 915 34 351
+protected-motif 6 6 6 0 3
+melody-build 1023 976 1007 31 234
+seek-loop 1492 1456 1508 52 622
+restart 1492 1460 1512 52 618
+manual-fade-request 435 415 439 24 47
+low-steady 252 252 252 0 0
+catalog-steady 964 964 964 0 0
+catalog-build 825 819 833 14 149
+passing-fade 1004 999 1032 33 326
+velocity-fade 1015 999 1035 36 325
+<end of output>
+Test time =  37.80 sec
+----------------------------------------------------------
+Test Passed.
+"DensityComparison" end time: Dec 01 16:14 UTC
+"DensityComparison" time elapsed: 00:00:37
+----------------------------------------------------------
+
+84/84 Testing: MusicalStateRegression
+84/84 Test: MusicalStateRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/StyleRegressionProbe" "--compiler" "/usr/bin/c++" "--reference" "4c63314" "--strict" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/musical-state-regression"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MusicalStateRegression" start time: Dec 01 16:14 UTC
+Output:
+----------------------------------------------------------
+Exact style comparisons 100 / 672
+Exact style comparisons 200 / 672
+Exact style comparisons 300 / 672
+Exact style comparisons 400 / 672
+Exact style comparisons 500 / 672
+Exact style comparisons 600 / 672
+All 736 MIDI comparisons passed; 736 byte-identical; 0 intentional bass-only handovers
+<end of output>
+Test time = 236.11 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalStateRegression" end time: Dec 01 16:18 UTC
+"MusicalStateRegression" time elapsed: 00:03:56
+----------------------------------------------------------
+
+44/84 Testing: MusicalExecutionRegression
+44/84 Test: MusicalExecutionRegression
+Command: "/usr/bin/python3.14" "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_execution_time.py" "--completion" "--probe" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/HarmonyImportProbe" "--compiler" "/usr/bin/c++" "--output" "/home/runner/work/Stromscore-vst/Stromscore-vst/build/musical-execution"
+Directory: /home/runner/work/Stromscore-vst/Stromscore-vst/build
+"MusicalExecutionRegression" start time: Dec 01 15:59 UTC
+Output:
+----------------------------------------------------------
+1217 comparisons; 1119 byte-identical; 98 documented swing/chase corrections; 1985 block comparisons
+1313 comparisons; 408 byte-identical; 905 documented transport/chase corrections; 2177 block comparisons
+<end of output>
+Test time = 1720.10 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalExecutionRegression" end time: Dec 01 16:28 UTC
+"MusicalExecutionRegression" time elapsed: 00:28:40
+----------------------------------------------------------
+
+End testing: Dec 01 16:28 UTC
