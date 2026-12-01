@@ -1,0 +1,25 @@
+Initial sanitizer run 46610999056; source 2492ea76ba405716977237b674b869636b31ec79.
+The legacy test demanded unchanged moving Dark Synth bass output. No runtime change was made in response.
+2026-12-01T09:09:19.8017368Z 18/19 Test #74: StyleArchitectureRegression ......***Failed  147.61 sec
+2026-12-01T09:09:19.8018042Z Exact style comparisons 100 / 672
+2026-12-01T09:09:19.8018496Z Exact style comparisons 200 / 672
+2026-12-01T09:09:19.8018953Z Exact style comparisons 300 / 672
+2026-12-01T09:09:19.8019426Z Exact style comparisons 400 / 672
+2026-12-01T09:09:19.8019911Z Traceback (most recent call last):
+2026-12-01T09:09:19.8021254Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 17, in <module>
+2026-12-01T09:09:19.8022097Z     (out/'before.csv').write_bytes(old);(out/'after.csv').write_bytes(new);raise AssertionError(('MIDI changed',args))
+2026-12-01T09:09:19.8022713Z                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-01T09:09:19.8023165Z AssertionError: ('MIDI changed', [5, 0, 1, 0, 4, 4, 9, 512])
+2026-12-01T09:09:19.8023431Z 
+2026-12-01T09:10:47.0731176Z 19/19 Test #62: RhythmComparison .................   Passed  458.06 sec
+2026-12-01T09:10:47.0733192Z 
+2026-12-01T09:10:47.0733497Z 95% tests passed, 1 tests failed out of 19
+2026-12-01T09:10:47.0733905Z 
+2026-12-01T09:10:47.0734247Z Total Test time (real) = 655.39 sec
+2026-12-01T09:10:47.0734868Z 
+2026-12-01T09:10:47.0735256Z The following tests FAILED:
+2026-12-01T09:10:47.0736005Z 	 74 - StyleArchitectureRegression (Failed)
+2026-12-01T09:10:47.0740855Z Errors while running CTest
+2026-12-01T09:10:47.0763272Z ##[error]Process completed with exit code 8.
+2026-12-01T09:10:47.0846612Z ##[group]Run actions/upload-artifact@v4
+2026-12-01T09:10:47.0846935Z with:

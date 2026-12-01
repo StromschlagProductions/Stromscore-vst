@@ -1,56 +1,56 @@
-2026-12-01T08:53:03.5939646Z 2492ea76ba405716977237b674b869636b31ec79
-2026-12-01T08:53:03.9753387Z 2492ea76ba405716977237b674b869636b31ec79
-2026-12-01T08:56:18.3607917Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
-2026-12-01T08:56:18.3989411Z       Start 75: ProcessorOwnership
-2026-12-01T08:56:18.3997390Z       Start 82: ProcessorStylesV4
-2026-12-01T08:56:18.4505265Z  1/24 Test #75: ProcessorOwnership ...............   Passed    0.05 sec
-2026-12-01T08:56:18.4509880Z       Start 76: ProcessorChannels
-2026-12-01T08:56:18.4864582Z  2/24 Test #82: ProcessorStylesV4 ................   Passed    0.09 sec
-2026-12-01T08:56:18.4865325Z       Start 86: ProcessorBassTransitions
-2026-12-01T08:56:19.2470513Z  3/24 Test #86: ProcessorBassTransitions .........   Passed    0.76 sec
-2026-12-01T08:56:19.2516537Z  4/24 Test #76: ProcessorChannels ................   Passed    0.80 sec
-2026-12-01T08:56:19.2517259Z       Start 77: ProcessorNativeRouting
-2026-12-01T08:56:21.9068787Z  5/24 Test #77: ProcessorNativeRouting ...........   Passed    2.65 sec
-2026-12-01T08:56:21.9069335Z       Start 78: ProcessorState
-2026-12-01T08:56:23.0599330Z  6/24 Test #78: ProcessorState ...................   Passed    1.15 sec
-2026-12-01T08:56:23.0599829Z       Start 79: ProcessorProductionReadiness
-2026-12-01T08:56:25.2111224Z  7/24 Test #79: ProcessorProductionReadiness .....   Passed    2.15 sec
-2026-12-01T08:56:25.2111787Z       Start 80: Processor
-2026-12-01T08:56:31.1357670Z  8/24 Test #80: Processor ........................   Passed    5.92 sec
-2026-12-01T08:56:31.1361308Z       Start 81: ProcessorProfileSwitch
-2026-12-01T08:56:36.8500651Z  9/24 Test #81: ProcessorProfileSwitch ...........   Passed    5.71 sec
-2026-12-01T08:56:36.8501231Z       Start 83: ProcessorPedals
-2026-12-01T08:56:40.1665534Z 10/24 Test #83: ProcessorPedals ..................   Passed    3.32 sec
-2026-12-01T08:56:40.1666031Z       Start 84: ProcessorMorricone
-2026-12-01T08:56:42.0205203Z 11/24 Test #84: ProcessorMorricone ...............   Passed    1.85 sec
-2026-12-01T08:56:42.0205665Z       Start 85: ProcessorCarpenter
-2026-12-01T08:56:44.8004582Z 12/24 Test #85: ProcessorCarpenter ...............   Passed    2.78 sec
-2026-12-01T08:56:44.8005052Z       Start 87: ProcessorHerrmann
-2026-12-01T08:56:52.9717657Z 13/24 Test #87: ProcessorHerrmann ................   Passed    8.17 sec
-2026-12-01T08:56:52.9719719Z       Start 88: ProcessorHerrmannActivity
-2026-12-01T08:57:14.8792207Z 14/24 Test #88: ProcessorHerrmannActivity ........   Passed   21.91 sec
-2026-12-01T08:57:14.8793119Z       Start 89: ProcessorCcOutput
-2026-12-01T08:57:15.3855975Z 15/24 Test #89: ProcessorCcOutput ................   Passed    0.51 sec
-2026-12-01T08:57:15.3856614Z       Start 90: ProcessorGoldsmith
-2026-12-01T08:57:26.0706271Z 16/24 Test #90: ProcessorGoldsmith ...............   Passed   10.68 sec
-2026-12-01T08:57:26.0708168Z       Start 91: ProcessorDarkSynth
-2026-12-01T08:57:29.5741712Z 17/24 Test #91: ProcessorDarkSynth ...............   Passed    3.50 sec
-2026-12-01T08:57:29.5742260Z       Start 92: ProcessorHerrmannArQuiet
-2026-12-01T08:57:40.2828635Z 18/24 Test #92: ProcessorHerrmannArQuiet .........   Passed   10.71 sec
-2026-12-01T08:57:40.2829175Z       Start 93: ProcessorWilliamsMotifs
-2026-12-01T08:57:42.6165280Z 19/24 Test #93: ProcessorWilliamsMotifs ..........   Passed    2.33 sec
-2026-12-01T08:57:42.6165815Z       Start 94: ProcessorStichModes
-2026-12-01T08:57:51.0544833Z 20/24 Test #94: ProcessorStichModes ..............   Passed    8.44 sec
-2026-12-01T08:57:51.0545500Z       Start 95: ProcessorDrums
-2026-12-01T08:57:54.7702825Z 21/24 Test #95: ProcessorDrums ...................   Passed    3.72 sec
-2026-12-01T08:57:54.7703352Z       Start 96: ProcessorDrumGui
-2026-12-01T08:58:03.3031689Z 22/24 Test #96: ProcessorDrumGui .................   Passed    8.53 sec
-2026-12-01T08:58:03.3032395Z       Start 97: ProcessorCallout
-2026-12-01T08:58:03.6414885Z 23/24 Test #97: ProcessorCallout .................   Passed    0.34 sec
-2026-12-01T08:58:03.6415523Z       Start 98: ProcessorProductionStress
-2026-12-01T08:58:26.4975809Z 24/24 Test #98: ProcessorProductionStress ........   Passed   22.86 sec
-2026-12-01T08:58:26.5467440Z 100% tests passed out of 24
-2026-12-01T08:58:26.5467728Z Total Test time (real) = 128.19 sec
-2026-12-01T08:58:26.9575589Z   name: Processor-results-Release-2492ea76ba405716977237b674b869636b31ec79
-2026-12-01T08:58:28.9876125Z Artifact Processor-results-Release-2492ea76ba405716977237b674b869636b31ec79.zip successfully finalized. Artifact ID 15469121820
-2026-12-01T08:58:28.9877018Z Artifact Processor-results-Release-2492ea76ba405716977237b674b869636b31ec79 has been successfully uploaded! Final size is 2329849 bytes. Artifact ID is 15469121820
+2026-12-01T09:17:42.1130278Z 9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:17:42.3538618Z 9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:21:33.2439035Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+2026-12-01T09:21:33.2869583Z       Start 75: ProcessorOwnership
+2026-12-01T09:21:33.2878695Z       Start 82: ProcessorStylesV4
+2026-12-01T09:21:33.3372701Z  1/24 Test #75: ProcessorOwnership ...............   Passed    0.05 sec
+2026-12-01T09:21:33.3380335Z       Start 76: ProcessorChannels
+2026-12-01T09:21:33.3817111Z  2/24 Test #82: ProcessorStylesV4 ................   Passed    0.09 sec
+2026-12-01T09:21:33.3817557Z       Start 86: ProcessorBassTransitions
+2026-12-01T09:21:33.8086744Z  3/24 Test #86: ProcessorBassTransitions .........   Passed    0.43 sec
+2026-12-01T09:21:34.0883620Z  4/24 Test #76: ProcessorChannels ................   Passed    0.75 sec
+2026-12-01T09:21:34.0884054Z       Start 77: ProcessorNativeRouting
+2026-12-01T09:21:36.4004172Z  5/24 Test #77: ProcessorNativeRouting ...........   Passed    2.31 sec
+2026-12-01T09:21:36.4004622Z       Start 78: ProcessorState
+2026-12-01T09:21:40.1482384Z  6/24 Test #78: ProcessorState ...................   Passed    3.75 sec
+2026-12-01T09:21:40.1482832Z       Start 79: ProcessorProductionReadiness
+2026-12-01T09:21:42.0341530Z  7/24 Test #79: ProcessorProductionReadiness .....   Passed    1.89 sec
+2026-12-01T09:21:42.0341892Z       Start 80: Processor
+2026-12-01T09:21:46.9452030Z  8/24 Test #80: Processor ........................   Passed    4.91 sec
+2026-12-01T09:21:46.9452591Z       Start 81: ProcessorProfileSwitch
+2026-12-01T09:21:52.6595833Z  9/24 Test #81: ProcessorProfileSwitch ...........   Passed    5.71 sec
+2026-12-01T09:21:52.6596408Z       Start 83: ProcessorPedals
+2026-12-01T09:21:55.3592489Z 10/24 Test #83: ProcessorPedals ..................   Passed    2.70 sec
+2026-12-01T09:21:55.3592905Z       Start 84: ProcessorMorricone
+2026-12-01T09:21:56.7402167Z 11/24 Test #84: ProcessorMorricone ...............   Passed    1.38 sec
+2026-12-01T09:21:56.7402648Z       Start 85: ProcessorCarpenter
+2026-12-01T09:21:58.8918062Z 12/24 Test #85: ProcessorCarpenter ...............   Passed    2.15 sec
+2026-12-01T09:21:58.8918473Z       Start 87: ProcessorHerrmann
+2026-12-01T09:22:04.9164900Z 13/24 Test #87: ProcessorHerrmann ................   Passed    6.02 sec
+2026-12-01T09:22:04.9165435Z       Start 88: ProcessorHerrmannActivity
+2026-12-01T09:22:20.2590813Z 14/24 Test #88: ProcessorHerrmannActivity ........   Passed   15.34 sec
+2026-12-01T09:22:20.2591276Z       Start 89: ProcessorCcOutput
+2026-12-01T09:22:20.7729770Z 15/24 Test #89: ProcessorCcOutput ................   Passed    0.51 sec
+2026-12-01T09:22:20.7730430Z       Start 90: ProcessorGoldsmith
+2026-12-01T09:22:29.2253959Z 16/24 Test #90: ProcessorGoldsmith ...............   Passed    8.45 sec
+2026-12-01T09:22:29.2254387Z       Start 91: ProcessorDarkSynth
+2026-12-01T09:22:31.7448213Z 17/24 Test #91: ProcessorDarkSynth ...............   Passed    2.52 sec
+2026-12-01T09:22:31.7448940Z       Start 92: ProcessorHerrmannArQuiet
+2026-12-01T09:22:39.8253724Z 18/24 Test #92: ProcessorHerrmannArQuiet .........   Passed    8.08 sec
+2026-12-01T09:22:39.8254563Z       Start 93: ProcessorWilliamsMotifs
+2026-12-01T09:22:41.6950252Z 19/24 Test #93: ProcessorWilliamsMotifs ..........   Passed    1.87 sec
+2026-12-01T09:22:41.6950724Z       Start 94: ProcessorStichModes
+2026-12-01T09:22:48.1493650Z 20/24 Test #94: ProcessorStichModes ..............   Passed    6.45 sec
+2026-12-01T09:22:48.1494159Z       Start 95: ProcessorDrums
+2026-12-01T09:22:50.8331980Z 21/24 Test #95: ProcessorDrums ...................   Passed    2.68 sec
+2026-12-01T09:22:50.8332382Z       Start 96: ProcessorDrumGui
+2026-12-01T09:22:59.4152689Z 22/24 Test #96: ProcessorDrumGui .................   Passed    8.58 sec
+2026-12-01T09:22:59.4153370Z       Start 97: ProcessorCallout
+2026-12-01T09:22:59.7643557Z 23/24 Test #97: ProcessorCallout .................   Passed    0.35 sec
+2026-12-01T09:22:59.7644158Z       Start 98: ProcessorProductionStress
+2026-12-01T09:23:22.1659222Z 24/24 Test #98: ProcessorProductionStress ........   Passed   22.40 sec
+2026-12-01T09:23:22.1660681Z 100% tests passed out of 24
+2026-12-01T09:23:22.1661269Z Total Test time (real) = 108.92 sec
+2026-12-01T09:23:22.2072118Z   name: Processor-results-Release-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:23:24.6418809Z Artifact Processor-results-Release-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f.zip successfully finalized. Artifact ID 15469713876
+2026-12-01T09:23:24.6419626Z Artifact Processor-results-Release-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f has been successfully uploaded! Final size is 2329258 bytes. Artifact ID is 15469713876

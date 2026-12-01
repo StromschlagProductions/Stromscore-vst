@@ -1,0 +1,51 @@
+2026-12-01T09:25:38.6686484Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules origin +9b53a2ef9ea2dbb867dde98c82dc141407c7f77f:refs/remotes/origin/develop/stromscore-4.0
+2026-12-01T09:25:38.7535886Z  + 72bc98e...9b53a2e 9b53a2ef9ea2dbb867dde98c82dc141407c7f77f -> origin/develop/stromscore-4.0  (forced update)
+2026-12-01T09:25:39.2781662Z 9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:25:39.3001534Z   name: Sanitizer-runtime-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:25:39.5347843Z - Sanitizer-runtime-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f (ID: 15470502245, Size: 82138584, Expected Digest: sha256:bb0b0992a7b771c030b8751ba3f5223dfb293b9adbb70f911305c98d222b4a60)
+2026-12-01T09:25:40.9119313Z [36;1mprint('Exact disjoint test shard:',expected)[0m
+2026-12-01T09:25:46.4167148Z Exact disjoint test shard: ['ChordDefinitionRegression', 'MorriconeTransitions', 'DarkSynthData', 'IndependentSequences', 'IndependentPedals', 'Octatonic', 'MotifReprise', 'PopRoles', 'RoleRegressionValidation', 'HarmonyCatalog', 'BassPhrases', 'CompositionCore', 'BarryVocabulary', 'WendungInventory', 'PopMemoryRegression', 'RhythmComparison', 'TransitionComparison', 'PhraseComparison', 'StyleArchitectureRegression']
+2026-12-01T09:25:46.4342622Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+2026-12-01T09:25:46.4702542Z       Start  2: ChordDefinitionRegression
+2026-12-01T09:25:46.4710177Z       Start  6: MorriconeTransitions
+2026-12-01T09:25:54.3594805Z  1/19 Test  #6: MorriconeTransitions .............   Passed    7.89 sec
+2026-12-01T09:25:54.3600951Z       Start 10: DarkSynthData
+2026-12-01T09:25:54.8617684Z  2/19 Test #10: DarkSynthData ....................   Passed    0.50 sec
+2026-12-01T09:25:54.8619336Z       Start 14: IndependentSequences
+2026-12-01T09:26:00.5174386Z  3/19 Test #14: IndependentSequences .............   Passed    5.66 sec
+2026-12-01T09:26:00.5175597Z       Start 18: IndependentPedals
+2026-12-01T09:26:06.4508148Z  4/19 Test #18: IndependentPedals ................   Passed    5.93 sec
+2026-12-01T09:26:06.4509012Z       Start 22: Octatonic
+2026-12-01T09:26:11.0069272Z  5/19 Test #22: Octatonic ........................   Passed    4.56 sec
+2026-12-01T09:26:11.0087622Z       Start 26: MotifReprise
+2026-12-01T09:26:11.1338983Z  6/19 Test #26: MotifReprise .....................   Passed    0.13 sec
+2026-12-01T09:26:11.1339873Z       Start 30: PopRoles
+2026-12-01T09:26:37.6856514Z  7/19 Test #30: PopRoles .........................   Passed   26.55 sec
+2026-12-01T09:26:37.6857100Z       Start 34: RoleRegressionValidation
+2026-12-01T09:26:37.7438877Z  8/19 Test #34: RoleRegressionValidation .........   Passed    0.06 sec
+2026-12-01T09:26:37.7442497Z       Start 38: HarmonyCatalog
+2026-12-01T09:26:37.7701639Z  9/19 Test #38: HarmonyCatalog ...................   Passed    0.03 sec
+2026-12-01T09:26:37.7702534Z       Start 42: BassPhrases
+2026-12-01T09:26:37.8854297Z 10/19 Test #42: BassPhrases ......................   Passed    0.11 sec
+2026-12-01T09:26:37.8855008Z       Start 46: CompositionCore
+2026-12-01T09:26:38.1909928Z 11/19 Test #46: CompositionCore ..................   Passed    0.31 sec
+2026-12-01T09:26:38.1916435Z       Start 50: BarryVocabulary
+2026-12-01T09:27:26.9944849Z 12/19 Test #50: BarryVocabulary ..................   Passed   48.80 sec
+2026-12-01T09:27:26.9945648Z       Start 54: WendungInventory
+2026-12-01T09:27:27.0620146Z 13/19 Test #54: WendungInventory .................   Passed    0.07 sec
+2026-12-01T09:27:27.0621254Z       Start 58: PopMemoryRegression
+2026-12-01T09:28:15.5578661Z 14/19 Test #58: PopMemoryRegression ..............   Passed   48.50 sec
+2026-12-01T09:28:15.5605877Z       Start 62: RhythmComparison
+2026-12-01T09:28:16.0198501Z 15/19 Test  #2: ChordDefinitionRegression ........   Passed  149.55 sec
+2026-12-01T09:28:16.0199044Z       Start 66: TransitionComparison
+2026-12-01T09:30:25.4869280Z 16/19 Test #66: TransitionComparison .............   Passed  129.47 sec
+2026-12-01T09:30:25.4869920Z       Start 70: PhraseComparison
+2026-12-01T09:31:02.9113671Z 17/19 Test #70: PhraseComparison .................   Passed   37.42 sec
+2026-12-01T09:31:02.9116452Z       Start 74: StyleArchitectureRegression
+2026-12-01T09:34:12.5794447Z 18/19 Test #62: RhythmComparison .................   Passed  357.02 sec
+2026-12-01T09:34:30.5218325Z 19/19 Test #74: StyleArchitectureRegression ......   Passed  207.61 sec
+2026-12-01T09:34:30.5223713Z 100% tests passed out of 19
+2026-12-01T09:34:30.5224211Z Total Test time (real) = 524.09 sec
+2026-12-01T09:34:30.5295854Z   name: Sanitizer-results-2-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f
+2026-12-01T09:34:31.2505551Z Artifact Sanitizer-results-2-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f.zip successfully finalized. Artifact ID 15471186971
+2026-12-01T09:34:31.2507007Z Artifact Sanitizer-results-2-9b53a2ef9ea2dbb867dde98c82dc141407c7f77f has been successfully uploaded! Final size is 6159 bytes. Artifact ID is 15471186971

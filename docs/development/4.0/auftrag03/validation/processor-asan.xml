@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="24"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="runnervm3lb7s"
+	time="818"
+	timestamp="2026-12-01T09:22:34"
+	>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.408836" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorChannels" classname="ProcessorChannels" time="3.76653" status="run">
+		<properties/>
+		<system-out>Production routing/CC: 224 native configurations, all 16 channels, rerouting and stopped custom CC reset passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorNativeRouting" classname="ProcessorNativeRouting" time="16.5533" status="run">
+		<properties/>
+		<system-out>Native automatic routing: 224 complete event translations across all 16 channels, 7 styles and both genres passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorState" classname="ProcessorState" time="15.159" status="run">
+		<properties/>
+		<system-out>Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorProductionReadiness" classname="ProcessorProductionReadiness" time="18.2294" status="run">
+		<properties/>
+		<system-out>Production readiness: 64 all-channel bass/profile/drum/CC/state cases passed
+</system-out>
+	</testcase>
+	<testcase name="Processor" classname="Processor" time="49.3195" status="run">
+		<properties/>
+		<system-out>Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Large block: 845 on, 845 off, broken=0
+</system-out>
+	</testcase>
+	<testcase name="ProcessorProfileSwitch" classname="ProcessorProfileSwitch" time="14.9075" status="run">
+		<properties/>
+		<system-out>Real processor/editor: 8 live/stopped profile scenarios, 56 GUI states, harmony progression, preview and transport passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorStylesV4" classname="ProcessorStylesV4" time="0.754624" status="run">
+		<properties/>
+		<system-out>4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+</system-out>
+	</testcase>
+	<testcase name="ProcessorPedals" classname="ProcessorPedals" time="22.0212" status="run">
+		<properties/>
+		<system-out>Williams pedals real processor live/export: 12 cases, no hanging notes or process allocations
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMorricone" classname="ProcessorMorricone" time="12.8693" status="run">
+		<properties/>
+		<system-out>Morricone P1 real processor live/export: 16 cases, no hanging notes or process allocations
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCarpenter" classname="ProcessorCarpenter" time="20.616" status="run">
+		<properties/>
+		<system-out>Carpenter P1 real processor live/export: 20 cases, no hanging notes or process allocations
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBassTransitions" classname="ProcessorBassTransitions" time="4.24923" status="run">
+		<properties/>
+		<system-out>Auto bass transitions: 12 real processor drive/live/export cases passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHerrmann" classname="ProcessorHerrmann" time="49.7983" status="run">
+		<properties/>
+		<system-out>Herrmann P1 real processor live/export: 28 cases, no hanging notes or process allocations
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHerrmannActivity" classname="ProcessorHerrmannActivity" time="117.554" status="run">
+		<properties/>
+		<system-out>Herrmann normal processor activity/live-export: 60 cases passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="5.01773" status="run">
+		<properties/>
+		<system-out>CC output: 32 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorGoldsmith" classname="ProcessorGoldsmith" time="85.3564" status="run">
+		<properties/>
+		<system-out>Goldsmith P1 real processor: 96 automatic cases, balanced live/export; AR note-ons 26069
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDarkSynth" classname="ProcessorDarkSynth" time="24.1523" status="run">
+		<properties/>
+		<system-out>Dark Synth P2 real processor: 38 automatic cases, balanced live/export; AR note-ons 12811
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHerrmannArQuiet" classname="ProcessorHerrmannArQuiet" time="68.3953" status="run">
+		<properties/>
+		<system-out>Herrmann AR/quiet real processor: 176 automatic cases, balanced live/export; AR note-ons 9941
+</system-out>
+	</testcase>
+	<testcase name="ProcessorWilliamsMotifs" classname="ProcessorWilliamsMotifs" time="15.1837" status="run">
+		<properties/>
+		<system-out>Williams P3 real processor live/export: 8 cases, no hanging notes or process allocations
+</system-out>
+	</testcase>
+	<testcase name="ProcessorStichModes" classname="ProcessorStichModes" time="51.2873" status="run">
+		<properties/>
+		<system-out>Stich real processor: 216 static cases, both modes, twelve keys, live/export and note ledger checked
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrums" classname="ProcessorDrums" time="22.7974" status="run">
+		<properties/>
+		<system-out>Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrumGui" classname="ProcessorDrumGui" time="17.2259" status="run">
+		<properties/>
+		<system-out>Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCallout" classname="ProcessorCallout" time="3.41639" status="run">
+		<properties/>
+		<system-out>Range panel after editor destruction: released
+Range panel after editor destruction: released
+Range panel after editor destruction: released
+Editor/callout/processor destruction ordering passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorProductionStress" classname="ProcessorProductionStress" time="184.499" status="run">
+		<properties/>
+		<system-out>Production stress cycle 0: MIDI balanced
+Production stress cycle 1: MIDI balanced
+Production stress cycle 2: MIDI balanced
+Production GUI/audio/state stress: 1356558336 accelerated samples, 264615 physical note-ons, 9 processor lifetimes passed
+</system-out>
+	</testcase>
+</testsuite>
