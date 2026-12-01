@@ -1,3 +1,11 @@
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 03
+
+Produktquellstand `3b0a793` auf `develop/stromscore-4.0`, zu GitHub gepusht. Gemeinsame begrenzte Bassübergabsicht, zunächst nur Dark Synth Auto-Bass. Vorhandene Bibliothek/Harmonieauswahl, andere Rollen und andere Stile geschützt. Statische/andere Stil-MIDI-Regression: 135/135 unverändert; drei vollständige 64-Takt-A/B-Spuren unter `docs/development/4.0/auftrag03`. Gezielte Bass-/Prozessorprüfungen 2/2 sowie gezielter ASan/UBSan-Lauf bestanden. Langbassbindung und ausdrücklich erlaubter Zweischichtbass sind erhalten.
+
+Vollständige Qualifikation läuft: Windows `46605060127`, Linux/Sanitizer `46605064797`, beide auf genau `3b0a793`. Vorläufe `46603077942`/`46603083406` absichtlich durch diesen korrigierten Stand ersetzt. Noch KEIN freigegebener Download; alle Ergebnisse und Artefakt nach Abschluss verifizieren. Lokale vollständige Prozessorregression ebenfalls gestartet. Dokumentation und Prüfstatus: `docs/development/4.0/IMPLEMENTATION_03.md`, `auftrag03/QUALIFICATION.json`. Nur Dokumentations-/Prüfnachweise danach ergänzen, sofern keine relevante Prüfung einen tatsächlichen Fehler zeigt. Version ausschließlich 4.0 DEV; kein Release, kein Tag. Anschließend praktische musikalische Hörabnahme, keine Folgepakete implementieren.
+
+---
+
 # STROMSCORE 4.0 DEV – Auftrag 01
 
 Entwicklung ausschließlich auf `develop/stromscore-4.0`. Referenz v3.0/fd8df90, main und 3.0-Release unverändert. Achtteilige Stilauswahl implementiert, bisherige Genre-Buttons entfernt. Die vollständige Pop/Rock-Strategie wird über Stil-ID 7 aufgerufen. Alte IDs 0–6 bleiben erhalten; 3.0-State wird einmalig migriert. Alte Host-Automationsspuren erfordern gegebenenfalls manuelle Zuordnung; Details unter docs/development/4.0/IMPLEMENTATION_01.md.

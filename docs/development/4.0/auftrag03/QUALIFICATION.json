@@ -1,0 +1,16 @@
+{
+  "product_commit": "3b0a793cc16637492b806ea9a26b06635d869fd2",
+  "source_tree": "45292fc8b10bf88d480546e2fe926eaf25304168",
+  "status": "CI in progress; no qualified artifact yet",
+  "local_target_tests": "2/2 passed",
+  "local_target_asan_ubsan": "passed",
+  "unchanged_midi_comparisons": 135,
+  "dark_synth_ab_paths": 3,
+  "windows_run": 46605060127,
+  "linux_sanitizer_run": 46605064797,
+  "superseded_cancelled_runs": [
+    46603077942,
+    46603083406
+  ],
+  "release": false
+}
