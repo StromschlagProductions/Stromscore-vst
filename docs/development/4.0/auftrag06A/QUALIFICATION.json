@@ -181,6 +181,11 @@
       "passed": 26,
       "total": 26,
       "artifact_id": 15511571723
+    },
+    "processor_asan_ubsan": {
+      "passed": 26,
+      "total": 26,
+      "artifact_id": 15512807471
     }
   }
 }
