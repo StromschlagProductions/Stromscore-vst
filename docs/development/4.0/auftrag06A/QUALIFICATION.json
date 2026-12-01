@@ -1,5 +1,5 @@
 {
-  "status": "Runtime material path frozen at110c378; supplemental GUI fix in final local verification",
+  "status": "qualified_functional_intermediate",
   "musical_product": "110c3783a9b82ad673139d7b4249257b19d06dd9",
   "source_tree_before_gui": "cf322157e0a7f43d3dd2b14d8563c411848c4262",
   "reference": "aa93e9c",
@@ -38,9 +38,7 @@
     "No hard realtime guarantee at64/128 samples",
     "No subjective musical approval claimed"
   ],
-  "pending": [
-    "Final Linux/sanitizer inventory verification"
-  ],
+  "pending": [],
   "scope_clarification": "8 percent was incidental, no preference or target. Completed observations archived only; no further single-value special investigation or tuning.",
   "product_commit": "1182adfcdd988aaab5ecaf9020115b6969f406a9",
   "source_tree": "b40bf4c8931dd6d97dc89099259a0b312b0c1993",
@@ -176,7 +174,7 @@
     "run": 46691604695,
     "test_commit": "fe2d8cbe71ecdc84770af51e4c654bfd0cb27844",
     "source_tree": "b40bf4c8931dd6d97dc89099259a0b312b0c1993",
-    "status": "in progress",
+    "status": "redundant_remaining_core_repeat_cancelled_on_user_instruction",
     "processor_release": {
       "passed": 26,
       "total": 26,
@@ -198,6 +196,30 @@
         "passed": 21,
         "artifact_id": 15514401335
       }
-    ]
+    ],
+    "cancellation_requested": true,
+    "completed_unique_core_cases": 42,
+    "omission_note": "No claim of a completed84-case repeat. The unchanged musical core uses the previously completed84/84 ASan-UBSan run46683429247; final GUI uses26/26 Release and26/26 ASan-UBSan on run46691604695. Supplemental history test passed localASan/UBSan and finalWindows. Remaining duplicate core comparisons intentionally stopped under revised development rhythm."
+  },
+  "full_variation_variety_replacement_complete": false,
+  "musical_hearing_acceptance": "pending",
+  "development_rhythm": {
+    "user_override_date": "2026-12-01",
+    "targeted_tests_and_git_checkpoints": true,
+    "full_ci_per_work_package": false,
+    "windows_package_per_work_package": false,
+    "milestone_full_checks_only_on_explicit_request": true
+  },
+  "core_reuse_proof": {
+    "reference_commit": "110c378",
+    "final_product_commit": "1182adf",
+    "source_diff": [
+      "Source/PluginEditor.cpp",
+      "Source/PluginEditor.h"
+    ],
+    "unmodified_engine_core": true,
+    "reference_full_core_run": 46683429247,
+    "reference_unique_core_passes": 84,
+    "supplemental_actual_history_test": "local Release andASan/UBSan passed; final Windows88/88 includes extended test"
   }
 }

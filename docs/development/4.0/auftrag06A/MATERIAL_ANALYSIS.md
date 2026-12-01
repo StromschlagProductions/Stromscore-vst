@@ -1,21 +1,21 @@
-# Auftrag06A – tatsächliche Materialien und natürliche Entwicklung
+# Auftrag 06A – tatsächliche Materialien und natürliche Entwicklung
 
-Referenz `aa93e9c`/`359f73c`; Produkt `110c378`. D,100BPM,4/4,48kHz,unbegrenzter Modus ohne Fahrt/Aufbau,Variation1,Abwechslung10%. Hauptmelodie und Dialog aktiviert; Hauptmelodie-Motiv EIN, Dialog-Motiv AUS (freie Dialoglinie). Der tatsächliche Plugin-Prozessor wird separat mit seinen Motivschaltern geprüft; die bereits abgeschlossene Neutral-Einzelbeobachtung ohne Hauptmelodie verwendet ebenfalls freie Dialoglinien. Alle Zahlen beschreiben Generator-MIDI, keine unbekannten externen Patches und keine bestandene musikalische Hörabnahme.
+Referenz `aa93e9c`/`359f73c`; Produkt `110c378`. D,100 BPM,4/4,48 kHz, unbegrenzter Modus ohne Fahrt/Aufbau, Variation1, Abwechslung10%. Hauptmelodie und Dialog aktiviert; Hauptmelodie-Motiv EIN, Dialog-Motiv AUS (freie Dialoglinie). Der tatsächliche Plugin-Prozessor wird separat mit seinen Motivschaltern geprüft; die bereits abgeschlossene Neutral-Einzelbeobachtung ohne Hauptmelodie verwendet ebenfalls freie Dialoglinien. Alle Zahlen beschreiben Generator-MIDI, keine unbekannten externen Patches und keine bestandene musikalische Hörabnahme.
 
 ## Vergleichsumfang
 
--64 kurze A/B-Paare à8Takte: je Stil drei feste Innenpositionen,zwei ruhige Randpositionen,langsame/schnelle XYZ-Fahrt und wiederholte Rückkehr zur selben Stimmung.
--48 lange A/B-Paare à128Takte: je Stil drei feste Positionen,langsam/schnell und Rückkehr.
--8 A/B-Paare à64Takte mit drei ALT- und zwei BACK-Anforderungen.
--Zusätzlich8 A/B-Paare à32Takte bei50% Abwechslung.
--128 Referenzläufe über je16Takte:16 Expertenvariationen am mittleren XYZ pro Stil.
--64 zusätzliche kurze Renderings mit neuem Code im expliziten Diagnosemodus bytegleich zur Referenz. Separater vollständiger736-Fall-Vergleich ebenfalls bytegleich.
+- 64 kurze A/B-Paare à8 Takte: je Stil drei feste Innenpositionen, zwei ruhige Randpositionen, langsame/schnelle XYZ-Fahrt und wiederholte Rückkehr zur selben Stimmung.
+- 48 lange A/B-Paare à128 Takte: je Stil drei feste Positionen, langsam/schnell und Rückkehr.
+- 8 A/B-Paare à64 Takte mit drei ALT- und zwei BACK-Anforderungen.
+- Zusätzlich8 A/B-Paare à32 Takte bei 50% Abwechslung.
+- 128 Referenzläufe über je 16 Takte:16 Expertenvariationen am mittleren XYZ pro Stil.
+- 64 zusätzliche kurze Renderings mit neuem Code im expliziten Diagnosemodus bytegleich zur Referenz. Separater vollständiger736-Fall-Vergleich ebenfalls bytegleich.
 
-Lange XYZ-Fahrten verwenden .5+.43·sin(Phase),Intensität mit0,8rad und Unruhe mit2rad Versatz; Perioden64 beziehungsweise8Takte. Wiederholtes Anfahren: mittlere Stimmung,achtTakte hohe Stimmung,wieder mittlere Stimmung. Kontrollwerte haben feste10ms-Zeitpunkte, unabhängig von Audioblockgrenzen.
+Lange XYZ-Fahrten verwenden .5+.43·sin(Phase), Intensität mit0,8rad und Unruhe mit2rad Versatz; Perioden64 beziehungsweise8 Takte. Wiederholtes Anfahren: mittlere Stimmung, achtTakte hohe Stimmung, wieder mittlere Stimmung. Kontrollwerte haben feste10ms-Zeitpunkte, unabhängig von Audioblockgrenzen.
 
 ## Tatsächlich beigetragene Inhalte und Spielweisen
 
-Die Vereinigung unten umfasst dieselben sechs128-Takt-Kontexte pro Modus. Inhalt = kanonische Referenz,deren physische Angriffe im jeweiligen Rollenkanal nachgewiesen wurden; kein Beweis,dass jede Note einer Quelle vollständig gespielt wurde. Stock-Figurfamilien besitzen eigene semantische Musterkennungen und werden separat geführt. Unaufgelöste Referenzen zählen ausdrücklich nicht als bekannte Inhaltsvielfalt. Harmonieanker werden nur bei passender Quellen-ID aus demselben kohärenten Beobachtungsframe aufgelöst.
+Die Vereinigung unten umfasst dieselben sechs128-Takt-Kontexte pro Modus. Inhalt = kanonische Referenz, deren physische Angriffe im jeweiligen Rollenkanal nachgewiesen wurden; kein Beweis, dass jede Note einer Quelle vollständig gespielt wurde. Stock-Figurfamilien besitzen eigene semantische Musterkennungen und werden separat geführt. Unaufgelöste Referenzen zählen ausdrücklich nicht als bekannte Inhaltsvielfalt. Harmonieanker werden nur bei passender Quellen-ID aus demselben kohärenten Beobachtungsframe aufgelöst.
 
 | Stil | Bekannte Beitragsinhalte A/B | Stock-Figurfamilien A/B | Neue Inhalte in B gegenüber A | Geänderte kurze A/B-Paare /8 |
 |---|---:|---:|---:|---:|
@@ -28,11 +28,11 @@ Die Vereinigung unten umfasst dieselben sechs128-Takt-Kontexte pro Modus. Inhalt
 |Goldsmith|66/75|2/2|16|6|
 |80s Pop-Rock|4/6|22/23|6|3|
 
-Kein Optimierungsziel einer möglichst hohen Zahl. Unterschiedliche neue Entscheidungen können sich auch in weniger verschiedenen Figuren äußern. Stille beziehungsweise unveränderte Ergebnisse in ruhigen oder engen Situationen sind gültig. Konkrete Intervalle,Einsatz- und Dauerwerte stehen in den vollständigen CSV-/MIDI-Dateien; die Rohdaten enthalten auch die tatsächlichen Quellenbeiträge.
+Kein Optimierungsziel einer möglichst hohen Zahl. Unterschiedliche neue Entscheidungen können sich auch in weniger verschiedenen Figuren äußern. Stille beziehungsweise unveränderte Ergebnisse in ruhigen oder engen Situationen sind gültig. Konkrete Intervalle, Einsatz- und Dauerwerte stehen in den vollständigen CSV-/MIDI-Dateien; die Rohdaten enthalten auch die tatsächlichen Quellenbeiträge.
 
-## Erschließbarkeit gegenüber den bisherigen16Variationen
+## Erschließbarkeit gegenüber den bisherigen16 Variationen
 
-Bewusst enger Vergleich am selben mittleren XYZ: Auto128Takte gegenüber16 Referenzvariationen je16Takte (=256Takte). Unterschiedliche Laufzeiten und Vorgeschichten erlauben **keine Vollständigkeitsquote**. Die Mengen geben konkrete noch nicht belegte Zugriffe an; sie beweisen keine prinzipielle Nichterreichbarkeit.
+Bewusst enger Vergleich am selben mittleren XYZ: Auto128 Takte gegenüber16 Referenzvariationen je 16 Takte (=256 Takte). Unterschiedliche Laufzeiten und Vorgeschichten erlauben **keine Vollständigkeitsquote**. Die Mengen geben konkrete noch nicht belegte Zugriffe an; sie beweisen keine prinzipielle Nichterreichbarkeit.
 
 | Stil | Auto-Beitragsinhalte | Referenz16-Vereinigung | Davon nicht in Auto-Stichprobe | Stock-Familien Auto/Referenz16 |
 |---|---:|---:|---:|---:|
@@ -45,11 +45,11 @@ Bewusst enger Vergleich am selben mittleren XYZ: Auto128Takte gegenüber16 Refer
 |Goldsmith|21|21|10|2/2|
 |80s Pop-Rock|1|14|14|4/4|
 
-Insbesondere die erste Motivoriginalwahl und manche freien Hook-/Linienmöglichkeiten werden hier nicht vollständig ersetzt. Das bestehende Motivgedächtnis bindet reale Originale und wird nicht für statistische Vielfalt umgeräumt. Deshalb bleiben die alten Expertenzugriffe verfügbar. ABWECHSLUNG bleibt als musikalischer Eignungsbereich erhalten; die125-Punkte-Kandidatenanalyse aus Auftrag02 bei10/50/100% ist weiterhin gültig,weil Pool und XYZ-Gewichte unverändert sind. Keine größere Kandidatenmenge als Ersatz einer musikalischen Strategie eingeführt.
+Insbesondere die erste Motivoriginalwahl und manche freien Hook-/Linienmöglichkeiten werden hier nicht vollständig ersetzt. Das bestehende Motivgedächtnis bindet reale Originale und wird nicht für statistische Vielfalt umgeräumt. Deshalb bleiben die alten Expertenzugriffe verfügbar. ABWECHSLUNG bleibt als musikalischer Eignungsbereich erhalten; die125-Punkte-Kandidatenanalyse aus Auftrag02 bei 10/50/100% ist weiterhin gültig, weil Pool und XYZ-Gewichte unverändert sind. Keine größere Kandidatenmenge als Ersatz einer musikalischen Strategie eingeführt.
 
 ## Dauer harmonischer Pläne bei statischem XYZ
 
-Diese Tabelle beschreibt ausgewählte **harmonische Planabschnitte**,nicht die vollständige musikalische Identität oder lückenlos gehörte Akkorde. Gleichzeitige Motive,Schichten und Figuren können ihre Lebensdauer über Planwechsel hinweg behalten. Drei feste Innenpositionen,je128Takte.
+Diese Tabelle beschreibt ausgewählte **harmonische Planabschnitte**, nicht die vollständige musikalische Identität oder lückenlos gehörte Akkorde. Gleichzeitige Motive, Schichten und Figuren können ihre Lebensdauer über Planwechsel hinweg behalten. Drei feste Innenpositionen, je 128 Takte.
 
 |Stil|Planwechsel A/B (je Position)|Planabschnittsdauer B: Minimum/Median/Maximum in Takten|
 |---|---|---|
@@ -62,11 +62,11 @@ Diese Tabelle beschreibt ausgewählte **harmonische Planabschnitte**,nicht die v
 |Goldsmith|0/0; 19/25; 0/0|2/4/128|
 |80s Pop-Rock|10/9; 0/0; 0/0|8/16/128|
 
-Eine dauerhafte harmonische Stasis kommt weiterhin vor. Normale Wendungs-/Phrasengrenzen bleiben bestehen; es gibt keinen neuen Timer,der nachN Takten eine vollständige Interpretation ersetzt. Die Daten allein beweisen weder subjektive Zusammengehörigkeit noch eine vollständige neue Langform. Rollenfenster,Motivwiederkehr,Schichtzyklen und unabhängige Sequencer bleiben die vorhandenen Entwicklungsverfahren.
+Eine dauerhafte harmonische Stasis kommt weiterhin vor. Normale Wendungs-/Phrasengrenzen bleiben bestehen; es gibt keinen neuen Timer, der nachN Takten eine vollständige Interpretation ersetzt. Die Daten allein beweisen weder subjektive Zusammengehörigkeit noch eine vollständige neue Langform. Rollenfenster, Motivwiederkehr, Schichtzyklen und unabhängige Sequencer bleiben die vorhandenen Entwicklungsverfahren.
 
 ## Alternative und Rückkehr
 
-Statisches mittleres XYZ,64Takte,ALT nach8/16/40 und BACK nach24/48. Reaktionen werden über tatsächliche Übernahmezustände gezählt; keine Mindestquote.
+Statisches mittleres XYZ,64 Takte, ALT nach8/16/40 und BACK nach24/48. Reaktionen werden über tatsächliche Übernahmezustände gezählt; keine Mindestquote.
 
 |Stil|ALT A/B angenommen /3|BACK A/B angenommen /2|
 |---|---:|---:|
@@ -79,14 +79,14 @@ Statisches mittleres XYZ,64Takte,ALT nach8/16/40 und BACK nach24/48. Reaktionen 
 |Goldsmith|3/3|2/2|
 |80s Pop-Rock|2/1|2/1|
 
-A und B enthalten verschiedene natürliche Materialentscheidungen. Die Erfolgszahlen sind deshalb kein isolierter Beweis der BACK-Korrektur. Deren gezielte Annahme-/Ablehnungstests vergleichen denselben gespeicherten Plan: gültig zugelassene Pause/Äquivalenz akzeptiert,unpassende Quellen weiterhin abgelehnt. Die tatsächlichen Pluginprüfungen decken den gemeinsamen neuen Pfad einschließlich State und Live/Export ab.
+A und B enthalten verschiedene natürliche Materialentscheidungen. Die Erfolgszahlen sind deshalb kein isolierter Beweis der BACK-Korrektur. Deren gezielte Annahme-/Ablehnungstests vergleichen denselben gespeicherten Plan: gültig zugelassene Pause/Äquivalenz akzeptiert, unpassende Quellen weiterhin abgelehnt. Die tatsächlichen Pluginprüfungen decken den gemeinsamen neuen Pfad einschließlich State und Live/Export ab.
 
 ## Offene musikalische Bewertung
 
 - Keine vollständige Abdeckung aller Stimmen-/Template-Kombinationen nachgewiesen; keine Materialien gelöscht oder allein an ALTERNATIVE gebunden.
 - Automatische Themenablösung und vollständige freie Hook-/Voicing-/Liniensteuerung bleiben offen.
 - Die bestehende harmonische Phrasenorganisation ist noch keine vollständig eigenständige Identitäts-/Langformentscheidung.
-- Ob Wiederverwendungspräferenz und vorhandene Grenzen musikalisch besser zusammenwirken,muss der Anwender hören. Intervall-/Rhythmusfiguren,Quellenbeiträge und Notenbilanzen sind überprüfbare Befunde,keine endgültige Qualitätsnote.
+- Ob Wiederverwendungspräferenz und vorhandene Grenzen musikalisch besser zusammenwirken, muss der Anwender hören. Intervall-/Rhythmusfiguren, Quellenbeiträge und Notenbilanzen sind überprüfbare Befunde, keine endgültige Qualitätsnote.
 
 ## Entwicklung innerhalb eines statischen Kontexts
 

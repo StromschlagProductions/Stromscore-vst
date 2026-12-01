@@ -1,3 +1,7 @@
+## Verbindlicher Entwicklungsrhythmus ab 1. Dezember 2026
+
+[Anwenderentscheidung](DEVELOPMENT_RHYTHM.md): Funktionen umsetzen, geänderte Bereiche gezielt lokal prüfen und Git-Zwischenstände sichern. Umfassende CI-/Sanitizer-Zyklen und Windows-Testbuilds nur an ausdrücklich beauftragten gemeinsamen Meilensteinen. Frühere obligatorische Abschlussvorgaben sind insoweit ersetzt. Musikalische und technische Qualitätsanforderungen bleiben bestehen. Nach dem gesicherten06A-Abschluss unmittelbar06B umsetzen.
+
 # STROMSCORE 4.0 – Entwicklungsfahrplan
 
 Stand: 01.12.2026. Leitprinzip: **Mehr musikalische Intelligenz, mehr musikalische Tiefe und gleichzeitig weniger notwendige Bedienhandlungen.** STROMSCORE bleibt ein Underscoring-Instrument für Hörspiele; spätere Live-Begleitung ist ein zusätzliches Ziel.
@@ -144,3 +148,5 @@ Gemeinsame automatische Auswahl verwendet tatsächliche gehörte kanonische Mate
 Vollständige Ablösung von VARIATION/ABWECHSLUNG **noch offen**: harmonische Auswahlbreite, bestimmte Ausführungs-/Voicing-/Linien-/Hookentscheidungen und begründete Ablösung etablierter Motivoriginale sind noch nicht vollständig autonom ersetzt. Deshalb vorläufige Diagnose-/Expertenzugriffe erhalten. Sie sind keine Dauerlösung: Nach erfolgreicher musikalischer Ablösung beide einschließlich versteckter nummerierter Wahl vollständig aus der GUI entfernen. ABWECHSLUNG-Fläche für spätere PRÄSENZ reserviert, noch keine Implementierung. Der zufällige 8-%-Momentanwert ist ausdrücklich keine Präferenz und kein Optimierungsziel; keine weiteren Sonderuntersuchungen dazu.
 
 Keine allgemeine Form-/Orchestrierungsengine und keine konstante Sucharbeit im normalen Ablauf. Bereits bekannte, teils nicht reproduzierbare Verarbeitungsspitzen bleiben ohne harte 64-/128-Sample-Garantie dokumentiert. Die endgültige musikalische Kohärenz und Zurückhaltung muss der Anwender hören; keine Qualitätsabnahme aus Material- oder Notenzahlen ableiten. Keine Umsetzung von Harmony Lock, Präsenz, Expression, Merken, Custom Builder oder Remote. Nach technischer Übergabe Entwicklungsstopp zur Hörabnahme.
+
+06A ist nach dem geänderten Entwicklungsrhythmus abgeschlossen: unveränderter musikalischer Kern84/84 ASan/UBSan; finaler Prozessor26/26 regulär+26/26 ASan/UBSan; lokal26/26 und LinuxVST3; Windows88/88, pluginval8 und Paketprüfung. Wiederholung des unveränderten Kerns nach42/42 fertigen Fällen auf ausdrückliche neue Vorgabe beendet, nicht als vollständiger zusätzlicher Erfolg gezählt. Prüfmanifest und Windows-Link inauftrag06A. Die vollständige musikalische Ablösung der bisherigen Bedienregler bleibt Gegenstand von06B, das anschließend ohne weitere Rückfrage beginnt.
