@@ -6,6 +6,12 @@ und daraus begründete Modellanforderungen. **Noch keine Änderung der Ausdrucks
 Der vollständige ursprüngliche Auftrag 11 liegt in diesem Arbeitsstand nicht vor;
 seine übrigen Anforderungen dürfen nicht durch Annahmen ersetzt werden.
 
+> Nachtrag: Dies ist der unveränderte Forschungsbefund des gesicherten
+> Forschungscommits `5fbb591`. Inzwischen liegt [REQUEST.md](REQUEST.md) vollständig
+> vor; Runtime-Umsetzung und neue Nachweise stehen in [README.md](README.md)
+> und im Abschlussbericht `../IMPLEMENTATION_11.md`. Die folgenden Angaben
+> „noch keine Änderung“ beschreiben ausschließlich den Forschungszeitpunkt.
+
 ## 1. Quellen und Verfügbarkeit
 
 - [Sonuscore: Demos & MIDI Files](https://www.sonuscore.com/demos-and-midifiles/):

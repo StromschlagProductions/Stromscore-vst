@@ -1,0 +1,39 @@
+Test project /workspace/work/stromscore-4-build
+      Start  22: MusicalExpression
+ 1/17 Test  #22: MusicalExpression ................   Passed    9.42 sec
+      Start  23: CustomIdentity
+ 2/17 Test  #23: CustomIdentity ...................   Passed    5.61 sec
+      Start  24: CompositionDensity
+ 3/17 Test  #24: CompositionDensity ...............   Passed   19.33 sec
+      Start  25: CompositionDensityMaximum
+ 4/17 Test  #25: CompositionDensityMaximum ........   Passed    1.76 sec
+      Start  91: ProcessorOwnership
+ 5/17 Test  #91: ProcessorOwnership ...............   Passed    0.23 sec
+      Start  94: ProcessorState
+ 6/17 Test  #94: ProcessorState ...................   Passed    4.92 sec
+      Start  98: ProcessorStylesV4
+ 7/17 Test  #98: ProcessorStylesV4 ................   Passed    0.96 sec
+      Start 102: ProcessorCustomStyle
+ 8/17 Test #102: ProcessorCustomStyle .............   Passed    8.36 sec
+      Start 103: ProcessorDensity
+ 9/17 Test #103: ProcessorDensity .................   Passed    1.60 sec
+      Start 104: ProcessorHarmonyLock
+10/17 Test #104: ProcessorHarmonyLock .............   Passed    0.83 sec
+      Start 105: ProcessorAlternatives
+11/17 Test #105: ProcessorAlternatives ............   Passed    2.00 sec
+      Start 106: ProcessorAlternativesGui
+12/17 Test #106: ProcessorAlternativesGui .........   Passed    3.06 sec
+      Start 107: ProcessorBassTransitions
+13/17 Test #107: ProcessorBassTransitions .........   Passed    1.64 sec
+      Start 111: ProcessorLive
+14/17 Test #111: ProcessorLive ....................   Passed    2.00 sec
+      Start 112: ProcessorExpression
+15/17 Test #112: ProcessorExpression ..............   Passed    1.30 sec
+      Start 113: ProcessorCcOutput
+16/17 Test #113: ProcessorCcOutput ................   Passed    2.58 sec
+      Start 121: ProcessorCallout
+17/17 Test #121: ProcessorCallout .................   Passed    0.94 sec
+
+100% tests passed out of 17
+
+Total Test time (real) =  66.56 sec

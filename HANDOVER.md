@@ -1,36 +1,31 @@
-# Aktuell: Auftrag 11 – CC-Forschungsergänzung gesichert
+# Aktuell: Auftrag 11 – Umsetzung gesichert, gezielte Abnahme läuft
 
-Pluginreferenz weiterhin `74e7db5`, Dokumentations-/Buildnachweis bis `1dea57b`.
-Ausschließlich develop/stromscore-4.0. Source/Daten/GUI unverändert.
-Der vollständige ursprüngliche Auftrag 11 fehlt im aktuellen Kontext/Repository;
-Nutzer nach den zusätzlichen Anforderungen gefragt. Keine unbekannten Vorgaben
-annehmen, keine vollständige Auftrag-11-Implementierung behaupten.
+Vollständiger Auftrag: docs/development/4.0/auftrag11/REQUEST.md.
+Forschung 5fbb591; Runtime-/GUI-Zwischenstand 498ca4d; Branch develop/stromscore-4.0.
+Referenz 74e7db5. Kein Release/Tag, keine vollständige Linux-/Sanitizer-Abnahme.
 
-Echte Quellen-MIDI-Forschung abgeschlossen: 9 Sonuscore-MIDIs plus 1 tatsächlich
-verlinktes Spitfire-MIDI, 226 Spur/Kanal-Ziele, 18.492 rohe Note-ons,
-215.672 CC1- und 62.824 CC11-Ereignisse. 17.227 analysierte Notenpaare nach
-konservativem Tiefnoten-/Keyswitchfilter. CC11 bei Fehlen niemals ergänzen.
-Tempokarte, Ereignisreihenfolge, unbekannte Anfangswerte und Container-Nachläufe
-berücksichtigt. Herstellerstandards verifiziert; tatsächliche gespeicherte
-Patch-Mappings und akustische Lautstärke aus MIDI nicht bekannt.
+Umgesetzt: musikalisch geplante CC-Stützpunkte für sechs Gesten, getrennte Energie/
+Phrase/Artikulation, tatsächliche Einsatzvorbereitung und kontinuierliche gebundene
+Fortsetzung; CC-Callout bleibt bei Kanal-Popup erhalten; Custom-Dragentwurf bleibt
+über Timer stabil, ID-basierte Merkliste, größere ZURÜCK-Schaltfläche und UTF-8.
+Keine Änderung des musikalischen Notenmaterials, der Dichte oder LIVE-Schnittstelle.
 
-Bericht/Modellableitung: docs/development/4.0/auftrag11/CC_EXPRESSION_RESEARCH.md.
-Messungen, volle zeitliche CC-Kurven als PDF/SVG/PNG und Original-URL-/Hashmanifest
-unter auftrag11/research/. Original-MIDIs nicht im Git-Repository; Cache aktuell
-/tmp/stromscore-cc-references. Reproduzierbare Skripte analyze_cc_references.py und
-plot_cc_reference_study.py; mido1.3.3, Matplotlib3.10.8. Sieben gezielte Analysetests
-bestanden. Kein Pluginbuild/CI/Sanitizer für diese Forschung.
+32/32 exakte Notenregressionen gegen 74e7db5; acht A/B-MIDI-Paare und 19 vollständige
+Rollenkurven unter docs/development/4.0/auftrag11/validation. 17/17 lokale gezielte
+Funktionsprüfungen bestanden. Expression-Kerntests einschließlich Allocation-Guard,
+3/8,5/8,7/8, Transport, Blockgrößen, Kanäle/Bereiche bestanden. Keine umfassende
+Prüfung wiederholen. Forschungsdaten und Methoden stehen unverändert separat.
 
-Wesentliche Befunde: CC1/CC11 werden je nach Vorlage unterschiedlich kombiniert;
-keine universelle gemeinsame/verschobene Welle. Kurze Noten benötigen nicht
-zwangsläufig einen CC-Bogen; Legato kann über Notenanschläge hinweg fortgeführt
-werden. Gegenwärtige normalen CC1-Zielwerte beginnen bei ~84/127; normale CC11-
-Zielkurven ohne Szenenblende etwa113–124/127. Eigene Modellableitung trennt
-Grunddynamik, musikalische Phrasenziele und Artikulation mit weichen begrenzten
-Stützpunkten. Keine neuen Runtimekonstanten festgelegt.
+Aktuell: tatsächlicher OS-Maus-GUItest für 16 Kanal-Popups, zwei Themes/Skalierungen
+und Custom-Drop über mehrere Timer. JUCE-Menüauswahl erst nach 250 ms zulässig;
+Testintervall deshalb350 ms. Lokaler Xvfb :99 benötigt laufende xfwm4-Testumgebung
+mit beschreibbarem XDG_CONFIG_HOME/XDG_CACHE_HOME. Das ist Testumgebung, kein Produktfix.
+Danach echter LIVE-Ende-zu-Ende-Test, abschließende Dokumentation/Commit, gemeinsamer
+gezielter Windows-DEV-Workflow einschließlich pluginval8/Paketvalidierung und Push.
+Workflow-Guard von 74e7db5 auf finalen geprüften Runtime-/Tests-Commit ändern,
+ProcessorRevision11Gui zum Filter hinzufügen (29Gruppen), TESTBUILD_11 verwenden.
+Abschluss nicht behaupten, bevor diese Schritte tatsächlich bestanden sind.
 
-Vor Implementierungsfortsetzung den ursprünglichen vollständigen Auftrag11 lesen.
-Keine separate Architekturuntersuchung, neue GUI oder separaten Build beginnen.
 Die folgenden Abschnitte sind historische Übergaben.
 
 ---

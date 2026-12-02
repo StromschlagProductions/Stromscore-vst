@@ -1,0 +1,26 @@
+{
+  "reference": "74e7db5",
+  "checked_files": [
+    "Source/CustomStyleEditor.h",
+    "Source/CustomStyleLibrary.h",
+    "Source/CustomStyleProcessor.inc",
+    "Source/LiveBridge.cpp",
+    "Source/LiveBridge.h",
+    "Source/LiveObservation.h",
+    "Source/LiveProcessor.inc",
+    "data/barry/vocabulary.json",
+    "data/carpenter/vocabulary.json",
+    "data/goldsmith/vocabulary.json",
+    "data/harmony/arrangements.json",
+    "data/harmony/catalog.json",
+    "data/harmony/chord_types.json",
+    "data/harmony/notes.json",
+    "data/harmony/profiles.json",
+    "data/herrmann/vocabulary.json",
+    "data/williams/motifs.json"
+  ],
+  "changed_files": [
+    "Source/CustomStyleEditor.h"
+  ],
+  "comment": "CustomStyleEditor.h is the requested UI-only editor; stored Custom identities, file codec, musical data and LIVE protocol remain unchanged."
+}

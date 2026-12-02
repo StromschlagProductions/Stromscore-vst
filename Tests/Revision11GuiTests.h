@@ -72,13 +72,14 @@ static int testRevision11Gui(const char* directory){
     steps.push_back([this]{mouse.button(false);});
     steps.push_back([this]{const auto l=p->customLibrary();const auto& point=l.fields[l.active].points[0];CHECK(std::abs(point.x-.73f)<.006f&&std::abs(point.y-.31f)<.006f&&point.manual);CHECK(point.material.id==before.fields[before.active].points[0].material.id);
      CHECK(l.fields[l.active].points.size()==before.fields[before.active].points.size());for(size_t i=1;i<l.fields[l.active].points.size();++i){const auto& a=l.fields[l.active].points[i];const auto& b=before.fields[before.active].points[i];CHECK(a.x==b.x&&a.y==b.y&&a.material.id==b.material.id&&a.name==b.name);}
-     auto* name=dynamic_cast<juce::TextEditor*>(find("custom-point-name"));auto* origin=dynamic_cast<juce::Label*>(find("custom-point-origin"));CHECK(name&&origin&&name->getHeight()>=48&&!origin->getText().isEmpty()&&!name->getTooltip().isEmpty());shot(*editor,"custom-builder");
+     auto* name=dynamic_cast<juce::TextEditor*>(find("custom-point-name"));auto* origin=dynamic_cast<juce::Label*>(find("custom-point-origin"));CHECK(name&&origin&&name->getHeight()>=48&&!origin->getText().isEmpty()&&!name->getTooltip().isEmpty());auto* status=dynamic_cast<juce::Label*>(find("custom-status"));CHECK(status&&status->getText()==juce::String::fromUTF8("Feld gespeichert · CUSTOM in der Stilauswahl spielen"));shot(*editor,"custom-builder");
      auto* add=dynamic_cast<juce::TextButton*>(find("custom-add"));CHECK(add&&add->getButtonText()==juce::String::fromUTF8("HINZUFÜGEN"));mouse.click(*add);
     });
     steps.push_back([this]{auto l=p->customLibrary();CHECK(l.fields[l.active].points.back().material.id==chosen);auto* forget=dynamic_cast<juce::TextButton*>(find("custom-forget"));CHECK(forget);mouse.click(*forget);});
     steps.push_back([this]{auto l=p->customLibrary();CHECK(std::none_of(l.favorites.begin(),l.favorites.end(),[this](const auto& f){return f.material.id==chosen;}));CHECK(l.fields[l.active].points.back().material.id==chosen);editor.reset();p.reset();});
    }
-   startTimer(150);
+   // JUCE popup menus deliberately ignore release within 250 ms of creation.
+   startTimer(350);
   }
   ~Check()override{mouse.button(false);}
   juce::Component* find(const juce::String& id){return drumFind(*editor,id);}

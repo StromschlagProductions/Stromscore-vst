@@ -28,3 +28,8 @@ gezielte Prozessor-/LIVE-Tests, vollständige A/B-Kurven und MIDI-Notenregressio
 Tests/Revision11GuiTests.h verwendet echte OS-Mausereignisse (XTest/Windows user32).
 Windows-Testbuild inklusive gezielter Tests und pluginval8 ausdrücklich beauftragt.
 Keine komplette Linux-/Sanitizer-Abnahme. Kein Release/Tag.
+
+Nachtrag: 17/17 lokale Funktionsprüfungen, kompletter OS-GUItest (alle16Kanäle,
+zwei Themes/Skalierungen, mehrsekündiger Drag/Drop/ID-Stabilität) und9/9 echte
+LIVE-Ende-zu-Ende-Gruppen bestanden. Die abschließende Bildkontrolle korrigiert
+noch UTF-8 im Speicherstatustext und helle Checkboxfarbe. Windows-Abschluss offen.

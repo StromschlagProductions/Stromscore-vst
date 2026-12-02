@@ -34,7 +34,7 @@ class CustomStyleEditor : public juce::Component,private juce::Timer,private juc
     static juce::String utf(const char* s){return juce::String::fromUTF8(s);}
 public:
     explicit CustomStyleEditor(StromscoreProcessor& p):processor(p),favorites("Gemerkte Spielarten",this){
-        setComponentID("custom-builder");
+        setComponentID("custom-builder");status.setComponentID("custom-status");
         for(auto* c:std::initializer_list<juce::Component*>{&fields,&fieldName,&newField,&removeField,&save,&load,&close,&favorites,&recent,&rememberRecent,&add,&forget,&pointName,&origin,&remove,&distribute,&preserve,&pinned,&status,&canvas,&favoritesLabel,&recentLabel,&pointLabel,&fieldLabel})addAndMakeVisible(c);
         fields.setName("Custom-Feld");fields.setComponentID("custom-fields");favorites.setComponentID("custom-favorites");recent.setComponentID("custom-recent");
         favorites.setRowHeight(34);favorites.setMultipleSelectionEnabled(false);favorites.setOutlineThickness(1);
@@ -87,7 +87,7 @@ public:
         favorites.setColour(juce::ListBox::backgroundColourId,p);favorites.setColour(juce::ListBox::outlineColourId,ln);
         for(auto* l:{&favoritesLabel,&recentLabel,&pointLabel,&fieldLabel,&status,&origin})l->setColour(juce::Label::textColourId,t);
         for(auto* e:{&fieldName,&pointName}){e->setColour(juce::TextEditor::backgroundColourId,p);e->setColour(juce::TextEditor::textColourId,t);e->setColour(juce::TextEditor::outlineColourId,ln);e->applyColourToAllText(t,true);}
-        preserve.setColour(juce::ToggleButton::textColourId,t);pinned.setColour(juce::ToggleButton::textColourId,t);repaint();
+        for(auto* toggle:{&preserve,&pinned}){toggle->setColour(juce::ToggleButton::textColourId,t);toggle->setColour(juce::ToggleButton::tickColourId,t);toggle->setColour(juce::ToggleButton::tickDisabledColourId,t.withAlpha(.4f));}repaint();
     }
     void paint(juce::Graphics& g)override{g.fillAll(bg);g.setColour(text.withAlpha(.7f));g.setFont(juce::FontOptions(13));
         g.drawFittedText(utf("XY = Bedienadresse, nicht Klangveränderung. Ganze Spielarten wechseln an musikalischen Grenzen.\nUNRUHE und DICHTE bleiben live. HARMONIE HALTEN hält im CUSTOM-Feld die aktuelle Spielart.\nLeeres Feld: keine automatische Musik. Manuelle Spielweisen und Instrumentengrenzen gelten weiterhin."),20,getHeight()-76,getWidth()-40,60,juce::Justification::topLeft,3);}
@@ -116,7 +116,7 @@ private:
     void selectedRowsChanged(int row)override{if(refreshing)return;if(row>=0&&row<getNumRows())selectedFavorite=displayedFavorites[row].material.id;add.setEnabled(row>=0);forget.setEnabled(row>=0);}
     juce::String getTooltipForRow(int row)override{return row>=0&&row<getNumRows()?displayedFavorites[row].name+"\n"+stromscore::customstyle::materialName(displayedFavorites[row].material):juce::String{};}
     void show(const juce::String& s){status.setText(s,juce::dontSendNotification);}
-    void commit(stromscore::customstyle::Library l,std::optional<uint64_t> expected={}){juce::String error;if(!processor.replaceCustomLibrary(std::move(l),error,expected))show(error);else show("Feld gespeichert · CUSTOM in der Stilauswahl spielen");refresh();}
+    void commit(stromscore::customstyle::Library l,std::optional<uint64_t> expected={}){juce::String error;if(!processor.replaceCustomLibrary(std::move(l),error,expected))show(error);else show(utf("Feld gespeichert · CUSTOM in der Stilauswahl spielen"));refresh();}
     void renameField(){if(refreshing||canvas.isDragging())return;auto l=processor.customLibrary();const auto name=fieldName.getText().trim();if(name.isNotEmpty()&&l.fields[l.active].name!=name){l.fields[l.active].name=name;commit(std::move(l));}}
     void renamePoint(){if(refreshing||canvas.isDragging())return;auto l=processor.customLibrary();auto& points=l.fields[l.active].points;const int i=canvas.selected;const auto name=pointName.getText().trim();if(i>=0&&i<static_cast<int>(points.size())&&name.isNotEmpty()&&points[i].name!=name){points[i].name=name;commit(std::move(l));}}
     void selectPoint(int i){const bool valid=i>=0&&i<static_cast<int>(canvas.field.points.size());pointName.setEnabled(valid);remove.setEnabled(valid);pinned.setEnabled(valid);
