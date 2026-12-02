@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-02",
+  "branch": "develop/stromscore-4.0",
+  "version": "4.0 DEV",
+  "base": "475328166c4b2cf2ef448eadbcaef08cb606df6e",
+  "runtime_commit": "9ee958e28950e77e9877ed40607c6a3d2f11e692",
+  "source_tree": "4356d49c2976fe41bfbe044a8032936a65630ebd",
+  "data_tree_unchanged": "9154f980e3fb5b03d6aa70e3c12fec7278131f6d",
+  "protocol": "stromscore.live/1",
+  "targeted_groups": [
+    {
+      "name": "ProcessorState",
+      "passed": true,
+      "seconds": 2.55081
+    },
+    {
+      "name": "ProcessorStylesV4",
+      "passed": true,
+      "seconds": 1.23892
+    },
+    {
+      "name": "ProcessorCustomStyle",
+      "passed": true,
+      "seconds": 3.5142
+    },
+    {
+      "name": "ProcessorDensity",
+      "passed": true,
+      "seconds": 1.35462
+    },
+    {
+      "name": "ProcessorHarmonyLock",
+      "passed": true,
+      "seconds": 0.694101
+    },
+    {
+      "name": "ProcessorAlternatives",
+      "passed": true,
+      "seconds": 1.33093
+    },
+    {
+      "name": "ProcessorAlternativesGui",
+      "passed": true,
+      "seconds": 3.20521
+    },
+    {
+      "name": "ProcessorBassTransitions",
+      "passed": true,
+      "seconds": 0.948365
+    },
+    {
+      "name": "ProcessorLive",
+      "passed": true,
+      "seconds": 1.24027
+    },
+    {
+      "name": "ProcessorExpression",
+      "passed": true,
+      "seconds": 0.821669
+    },
+    {
+      "name": "ProcessorCcOutput",
+      "passed": true,
+      "seconds": 2.49376
+    }
+  ],
+  "node_integration": {
+    "passed": true,
+    "groups": 9,
+    "evidence": "NODE_RESULTS.json",
+    "real_processor": true,
+    "instances": 2,
+    "simulated_music": false
+  },
+  "midi_regression": {
+    "passed": true,
+    "cases": 32,
+    "bars_per_case": 40,
+    "events": 100333,
+    "evidence": "MIDI_REGRESSION.json"
+  },
+  "connected_processor_neutrality": {
+    "passed": true,
+    "styles": 8,
+    "bars_per_pair": 16,
+    "notes_and_cc": true,
+    "authenticated_observer": true,
+    "loop_stop": true,
+    "c_and_cpp_callback_heap_guards": true,
+    "evidence": "TARGETED_RESULTS.xml: ProcessorLive"
+  },
+  "partner": {
+    "repository": "StromschlagProductions/Stromschlag-Live",
+    "branch": "dev/prototype-0.1",
+    "reviewed_commit": "3a24b6bf9e733f6c04eb6a50c4cd21c6d260f51a",
+    "modified": false
+  },
+  "not_performed": [
+    "full CI",
+    "Windows build/test/package",
+    "sanitizers",
+    "Studio One / iPad end-user acceptance",
+    "partner application integration"
+  ],
+  "release": false,
+  "tag": false,
+  "actual_state_examples": {
+    "normal": "STATE_EXAMPLE.json",
+    "custom": "CUSTOM_STATE_EXAMPLE.json",
+    "actual_processor": true,
+    "graceful_host_exit_and_note_balance": true
+  }
+}

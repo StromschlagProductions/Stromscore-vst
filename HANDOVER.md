@@ -1,3 +1,39 @@
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 10 abgeschlossen
+
+Ausschließlich `develop/stromscore-4.0`, Basis `4753281`. Runtime-Commits `ba94f4c`
+und **`9ee958e`**, Source-Baum `4356d49c2976fe41bfbe044a8032936a65630ebd`.
+Datenkatalog unverändert. Die folgenden Abschnitte sind historische Übergaben.
+
+Optionale echte bidirektionale LIVE-Pluginverbindung: Loopback-TCP/NDJSON
+`stromscore.live/1`, Standard AUS, Freigabe/Instanzinfo im bestehenden MIDI/CC-Menü.
+Pro Instanz eigener Port/Token, neue Sitzung je Verbindung, monotone Befehle,
+TTL 750 ms, begrenzte Warteschlangen, kein Offline-Replay. APVTS und bestehende
+ALT/BACK-/Custom-Wege; keine musikalischen Entscheidungsänderungen. Audio nur
+fester read-only Snapshot in bestehender ValueMailbox; Netzwerk/JSON außerhalb.
+Aktuelle Bedieneingaben, tatsächliche Audioübernahme und pending-Pläne getrennt;
+exakte vorhandene Custom-Voronoi-Polygone, kohärente Dokumentrevisionen und
+nachweisliche Feldherkunft. Keine erfundenen Regions-/Musikdaten.
+
+Abschließend 9/9 Node-Ende-zu-Ende-Gruppen mit zwei tatsächlichen Prozessoren/Editor,
+11/11 gezielte Prozessorgruppen, 8/8 vollständige MIDI-/CC-Neutralitätspaare mit
+authentifiziertem Beobachter und Callback-Heapwächtern bestanden. 32/32 bytegleiche
+40-Takt-Vergleiche zu Auftrag 09, insgesamt 100.333 Ereignisse. State/GUI/MIDI,
+Custom-Geometrie/Feld-Umsortieren/Hold, ALT/BACK, TTL, Abbruch/Reconnect ohne Replay,
+Instanztrennung, Stop/Seek/Loop und Notenbilanz erfasst.
+
+Vertrag: `docs/development/4.0/LIVE_INTERFACE.md`; Bericht: `IMPLEMENTATION_10.md`
+im selben Verzeichnis; Nachweise: `auftrag10/QUALIFICATION.json` und Einzeldateien.
+Funktionsfähiger Node-Testclient: `tools/live/stromscore-client.mjs` mit README.
+Partnerrepository nur gelesen (Commit `3a24b6bf9e733f6c04eb6a50c4cd21c6d260f51a`).
+Dessen Adapter-/iPadintegration erfolgt dort separat; kein Simulatorfallback im
+realen Betrieb. Reale Windows-/Studio-One-/iPad-Abnahme noch offen.
+
+Kein vollständiger CI-/Windows-/Sanitizerzyklus, kein Installationspaket, kein
+Release/Tag/Main-/Homepage-/Bundle-Eingriff. Version bleibt 4.0 DEV.
+Auftrag 10 beenden; keine weiteren Entwicklungsaufträge eigenständig beginnen.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 09 abgeschlossen
 
 Ausschließlich `/workspace/work/stromscore-final`, `develop/stromscore-4.0`.
