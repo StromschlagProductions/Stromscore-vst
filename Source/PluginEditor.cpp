@@ -1472,12 +1472,17 @@ void StromscoreEditor::showCcMenu()
         for (int cc : outCommon) sub.addItem (5000 + 1000 * o + cc, "CC " + juce::String (cc), true, now == cc);
         menu.addSubMenu (u8 (outName[o]) + " (" + (now > 0 ? "CC " + juce::String (now) : juce::String ("aus")) + ")", sub, dyn);
     }
+    menu.addSeparator();
+    menu.addItem(8100,u8("STROMSCHLAG LIVE zulassen"),true,processor.liveEnabled());
+    menu.addItem(8101,u8("LIVE-Verbindungsdaten …"));
     menu.showMenuAsync (juce::PopupMenu::Options().withTargetComponent (&ccButton), [safe = juce::Component::SafePointer<StromscoreEditor> (this)] (int r)
     {
         if (safe == nullptr) return;
         auto& processor = safe->processor;
         if (r == 0) return;
         if (r == 9999) { processor.ccNumber[0].store (11); processor.ccNumber[1].store (1); processor.ccNumber[2].store (74); }
+        else if(r==8100){processor.setLiveEnabled(!processor.liveEnabled());return;}
+        else if(r==8101){juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::InfoIcon,"STROMSCHLAG LIVE",processor.liveConnectionInfo());return;}
         else if (r == 8002) { safe->showOutputCcRanges(); return; }
         else if (r == 8001)
         {

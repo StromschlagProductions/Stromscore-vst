@@ -202,6 +202,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "HerrmannActivityProcessorTests.h"
 #include "CcOutputProcessorTests.h"
 #include "ExpressionProcessorTests.h"
+#include "LiveProcessorTests.h"
 #include "HerrmannArQuietProcessorTests.h"
 #include "DarkSynthProcessorTests.h"
 #include "StichProcessorTests.h"
@@ -220,6 +221,8 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==3&&std::string(argv[1])=="--live-host")return runLiveHost(argv[2]);
+    if(argc==2&&std::string(argv[1])=="--live")return testLiveNeutrality();
     if(argc>=2&&std::string(argv[1])=="--custom")return testCustomStyleProcessor(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--density")return testDensityProcessor();
     if(argc==2&&std::string(argv[1])=="--alternatives")return testAlternativeProcessor();

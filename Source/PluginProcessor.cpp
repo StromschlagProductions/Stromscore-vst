@@ -325,17 +325,17 @@ void StromscoreProcessor::reset()
     flushPending.store (true);
 }
 
-stromscore::Settings StromscoreProcessor::currentSettings() const
+stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64_t* pointIdentity) const
 {
-    stromscore::Settings s;
+    stromscore::Settings s;if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;
     const int requestedProfile=juce::roundToInt(pProfile->load());
     const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,requestedProfile);
     stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
     s.customField=requestedProfile==8;
-    if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];
+    if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];if(fieldIndex)*fieldIndex=document.value->active;
         const bool driven=pDrive->load()>=.5f&&customInUse.load()&&sceneBar.load()>=0&&(hostPlaying.load()||pPreview->load()>=.5f);
         const int point=stromscore::customstyle::nearest(field,driven?pointX.load():axisLive[0].load(),driven?pointY.load():axisLive[1].load());
-        if(point>=0){s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}else s.customSelectionAvailable=false;}
+        if(point>=0){if(pointIdentity)*pointIdentity=field.points[point].material.id;s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}else s.customSelectionAvailable=false;}
     if(s.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto actual=customMaterialInUse();if(actual.valid())stromscore::selectStyle(s,actual.idea.profile);}
     s.key = juce::roundToInt (pKey->load());
     s.x = axisLive[0].load(); s.y = axisLive[1].load(); s.z = axisLive[2].load();
@@ -614,7 +614,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     midi.clear();
     if (shouldFlush) flushSounding (midi, false);
     hostPlaying.store (t.playing);
-    const auto settings = currentSettings();
+    int liveField=-1;uint64_t livePoint=0;
+    const auto settings = currentSettings(&liveField,&livePoint);
     const auto restore=restoreRevision.load(std::memory_order_acquire);
     if((shouldFlush||resumedBypass)&&restore==restoredRevision.load(std::memory_order_relaxed)){
         InterpretationView retained;
@@ -722,6 +723,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     wasPlaying = t.playing;
     finishAdditionalSlice(midi);
     finishDrumSlice(t,audio.getNumSamples(),midi);
+    if(liveCapture.load(std::memory_order_relaxed))publishLive(previewRunning?previewGenerator:generator,settings,previewRunning,liveField,livePoint);
 }
 
 void StromscoreProcessor::finishAdditionalSlice(juce::MidiBuffer& midi)
@@ -823,7 +825,7 @@ void StromscoreProcessor::passThrough (const juce::MidiBuffer& incoming, juce::M
 
 StromscoreProcessor::~StromscoreProcessor()
 {
-    stopTimer();
+    stopTimer();setLiveEnabled(false);
     apvts.removeParameterListener ("fahrt", this);
     apvts.removeParameterListener ("fahrtX", this); apvts.removeParameterListener ("fahrtY", this);
     for (auto* id : kAxisIds) apvts.removeParameterListener (id, this);
@@ -955,6 +957,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
         finishDrumSlice(stopped,audio.getNumSamples(),output,true);
         if (&output != &midi) midi.addEvents(output,0,-1,0);
     }
+    if(liveCapture.load(std::memory_order_relaxed)){auto stopped=liveAudio;stopped.playing=stopped.preview=false;stopped.bypassed=true;stopped.sequence=++liveSequence;for(auto& r:stopped.roles)r.claims=0;liveView.publish(stopped);}
 }
 
 void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
@@ -1180,3 +1183,5 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
 
 
 #include "CustomStyleProcessor.inc"
+
+#include "LiveProcessor.inc"

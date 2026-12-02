@@ -20,6 +20,7 @@
 #include "RoleRhythm.h"
 #include "MusicalExecution.h"
 #include "MusicalExpression.h"
+#include "LiveObservation.h"
 #include "MidiEvents.h"
 #include "BassPhrase.h"
 #include "PedalPlan.h"
@@ -303,6 +304,16 @@ public:
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
     composition::MusicalState musicalState()const;
+    live::Observation liveObservation()const {
+        live::Observation r;r.observed=true;r.playing=running;r.harmonicValid=hasWendung();r.style=static_cast<int>(lastProfile);
+        r.harmony=r.harmonicValid?static_cast<int>(W().id):0;r.chord=curChord;r.root=curRoot;r.type=curType;r.nextRoot=curNextRoot;r.nextType=curNextType;
+        r.at=musicaltime::fromQuarters(lastPpqEnd);r.x=curX;r.y=curY;r.customIdentity=activeFavorite.id;r.locked=locked.valid;
+        r.customPending=favoriteSwitchAt.has_value();if(favoriteSwitchAt)r.customAt=*favoriteSwitchAt;
+        r.alternativePending=pendingInterpretation.valid;r.alternativeAt=interpretationAt;r.adopted=interpretation;r.requested=pendingInterpretation;
+        for(int o=0;o<9;++o){const auto& source=realization[o];r.roles[o].attacks=source.physicalAttacks;r.roles[o].planned=source.plan.selected.material;r.roles[o].heard=source.lastAttack.use.material;r.roles[o].lastAttack=source.lastAttack.at;}
+        for(int i=0;i<numActive;++i)++r.roles[active[i].out].claims;
+        return r;
+    }
 
     #include "InterpretationAdapter.h"
     #include "DevelopmentAdapter.h"

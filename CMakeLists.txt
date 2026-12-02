@@ -676,6 +676,7 @@ juce_add_plugin(Stromscore
 add_dependencies(Stromscore ValidateHarmonyData)
 target_sources(Stromscore PRIVATE
     Source/PluginProcessor.cpp
+    Source/LiveBridge.cpp
     Source/PluginEditor.cpp
     Source/DrumEditor.cpp)
 
@@ -734,6 +735,8 @@ if(BUILD_TESTING)
     add_test(NAME ProcessorBassTransitions COMMAND ProcessorTests --bass-transitions)
     add_test(NAME ProcessorHerrmann COMMAND ProcessorTests --herrmann)
     add_test(NAME ProcessorHerrmannActivity COMMAND ProcessorTests --herrmann-activity)
+    target_compile_definitions(ProcessorTests PRIVATE STROMSCORE_TEST_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}")
+    add_test(NAME ProcessorLive COMMAND ProcessorTests --live)
     add_test(NAME ProcessorExpression COMMAND ProcessorTests --expression)
     add_test(NAME ProcessorCcOutput COMMAND ProcessorTests --cc-output)
     add_test(NAME ProcessorGoldsmith COMMAND ProcessorTests --goldsmith)

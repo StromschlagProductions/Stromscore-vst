@@ -5,6 +5,7 @@
 #include "DrumState.h"
 #include "DrumMidiMerge.h"
 #include "CustomStyleLibrary.h"
+#include "LiveBridge.h"
 #include <bitset>
 
 class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
@@ -108,7 +109,14 @@ public:
     std::atomic<int> drumPlayhead{-1};
     std::atomic<float> drumActivity{0.0f};
     bool drumOutputAudible() const;
-    stromscore::Settings currentSettings() const;
+    stromscore::Settings currentSettings(int* fieldIndex=nullptr,uint64_t* pointIdentity=nullptr) const;
+    // Message-thread configuration and integration seam; no musical parameter.
+    void setLiveEnabled(bool,const juce::File& directory={});
+    bool liveEnabled()const{return liveCapture.load();}
+    juce::String liveConnectionInfo()const;
+    juce::File liveDescriptor()const;
+    juce::var liveState();
+    void serviceLive();
     std::atomic<int> uiTheme { 0 }, uiWidth { kUiWidth };
     // MIDI-CC-Nummern fuer Faerbung, Intensitaet, Unruhe (0 = aus); Vorgabe: Nuances-Fader 11, 1, 74
     std::atomic<int> ccNumber[3] { { 11 }, { 1 }, { 74 } };
@@ -163,7 +171,19 @@ private:
     mutable juce::CriticalSection customErrorLock;juce::String customErrorText;
     void observeCustom(const stromscore::Generator&,const stromscore::Settings&);
     void parameterChanged (const juce::String& id, float value) override;
-    void timerCallback() override { serviceDrive(); }
+    void timerCallback() override { serviceDrive();serviceLive(); }
+    std::unique_ptr<stromscore::live::Bridge> liveBridge;
+    std::atomic<bool> liveCapture{false};
+    std::atomic<uint64_t> liveGeneration{0};
+    stromscore::composition::ValueMailbox<stromscore::live::Observation> liveView;
+    stromscore::live::Observation liveAudio;
+    uint64_t liveSequence=0,liveStateRevision=0,liveGeometryRevision=UINT64_MAX;
+    int liveGeometryField=-1;
+    juce::var liveGeometry,livePerformedField;
+    uint64_t livePerformedRevision=UINT64_MAX;
+    int livePerformedIndex=-1;
+    void publishLive(const stromscore::Generator&,const stromscore::Settings&,bool preview,int fieldIndex,uint64_t pointIdentity);
+    juce::String applyLiveCommand(const juce::var&);
     void handOver();   // aktuelle Position des klingenden Punkts wird zu A, Fahrt aus
     std::atomic<bool> handOverPending { false };
     std::atomic<bool> inHandOver { false };
