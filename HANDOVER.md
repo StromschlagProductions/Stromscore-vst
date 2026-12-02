@@ -1,3 +1,21 @@
+# Aktuell: Auftrag 12 – lokale Prüfung bestanden, Windows-Qualifikation vorbereitet
+
+Runtime-/Daten-/Teststand b64c6b4 auf develop/stromscore-4.0, Basis49cb06e.
+Vollständiger Auftrag: docs/development/4.0/auftrag12/REQUEST.md.
+Bericht: IMPLEMENTATION_12.md; Anleitung: TESTBUILD_12.md im selben4.0-Verzeichnis.
+Y-/Energieeingang entfernt, zwölf quellbelegte Gesten, Note/Phrase getrennt,
+kein Abschwächen bei Verlängerung, keine Akkord-Neueinblendungen, echte Pedale stabil.
+Notenmaterial unverändert:32/32+48/48 Vergleiche, zehn stationäre32-Takt-A/B-Paare.
+Kern-/Allokationsprüfungen,8/8 lokale CTests, nativer GUI-Test und9/9 LIVE bestanden.
+Kurven mit tatsächlichen Notengates und ausgewählten Referenzen dauerhaft unter
+auftrag12/validation. Beide Themes visuell geprüft. Kein neues Fremdnotenmaterial.
+Offen: vorhandenen Windows-Workflow gezielt ausführen,30Tests/pluginval8/Paket,
+Artefakt bestätigen und Ergebnis dauerhaft dokumentieren. Kein kompletter Linux-
+oder Sanitizer-Zyklus. Danach Entwicklungsstopp zur Anwender-Hörabnahme.
+Kein Release/Tag, keine weitere Funktion. Version4.0DEV.
+
+Die folgenden Abschnitte sind historische Übergaben.
+
 # Aktuell: Auftrag 11 abgeschlossen – Windows-Hörabnahme
 
 Branch develop/stromscore-4.0. Forschung5fbb591; Produkt-Sourcebe024c1,

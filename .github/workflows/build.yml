@@ -128,7 +128,7 @@ jobs:
         if: env.TARGETED_DEV != 'true'
         run: ctest --test-dir build -C Release --output-on-failure
 
-      - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 11
+      - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 12
         id: dev_tests
         if: env.TARGETED_DEV == 'true'
         # A DEV listening artifact may be inspected despite a failed regression.
@@ -136,16 +136,16 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live|Revision11Gui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|ExpressionReferenceData|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live|Revision11Gui))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 29) { throw "Erwartet: genau 29 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 30) { throw "Erwartet: genau 30 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
-          git diff --exit-code 0f1f580 -- Source data Tests tools CMakeLists.txt VERSION
-          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem gesicherten Auftrag-11-Stand 0f1f580 entsprechen" }
-          Copy-Item docs/development/4.0/TESTBUILD_11.md dev-validation/
+          git diff --exit-code b64c6b4 -- Source data Tests tools CMakeLists.txt VERSION
+          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem gesicherten Auftrag-12-Stand b64c6b4 entsprechen" }
+          Copy-Item docs/development/4.0/TESTBUILD_12.md dev-validation/
           Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
           ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
           if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }

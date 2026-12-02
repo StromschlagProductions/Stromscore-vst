@@ -33,7 +33,8 @@ abschließende Fassung nach letzten Detailkorrekturen noch erneut gezielt prüfe
 Vorläufige Plots werden durch die finalen Renderings ersetzt, nicht als endgültige
 Hörabnahme interpretieren. Erst nach funktionalem Kurvennachweis Windows-Build.
 
-Offen: finale Kerntests/Kurvenprüfung, echter Prozessor/GUI/Live-Export,
-Dokumentation, Windows-DEV-Workflow30gezielteGruppen/pluginval8/Paket,
-Commit/Push/Download. Keine vollständige Linux-/Sanitizer-Abnahme.
-Version4.0DEV, kein Release/Tag. Keine weiteren Funktionen beginnen.
+Abschluss der lokalen Prüfung: finale Kerntests, Kurvenprüfung, 8/8 gezielte CTests,
+nativer GUI-Test beider Themes und 9/9 echte LIVE-Gruppen bestanden. Bericht
+IMPLEMENTATION_12.md und Anleitung TESTBUILD_12.md erstellt. Runtime/Teststand b64c6b4
+ist eingefroren. Offen: Windows-DEV-Workflow mit30 gezielten Tests, pluginval8 und
+Paketprüfung; Ergebnis/Download dokumentieren. Keine weiteren Runtime-Änderungen.
