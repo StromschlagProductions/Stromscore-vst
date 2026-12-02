@@ -143,8 +143,8 @@ jobs:
           $inventory | Set-Content dev-validation/tests.json
           if (($inventory | ConvertFrom-Json).tests.Count -ne 29) { throw "Erwartet: genau 29 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
-          git diff --exit-code be024c1 -- Source data Tests tools CMakeLists.txt VERSION
-          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem gesicherten Auftrag-11-Stand be024c1 entsprechen" }
+          git diff --exit-code 0f1f580 -- Source data Tests tools CMakeLists.txt VERSION
+          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem gesicherten Auftrag-11-Stand 0f1f580 entsprechen" }
           Copy-Item docs/development/4.0/TESTBUILD_11.md dev-validation/
           Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
           ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
