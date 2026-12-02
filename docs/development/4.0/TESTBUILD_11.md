@@ -1,6 +1,6 @@
 # STROMSCORE 4.0 DEV – gemeinsamer Hörtest nach Auftrag 11
 
-Branch `develop/stromscore-4.0`. Auftrag 01–10 bleibt enthalten; neu:
+Quell-/Teststand **be024c1**, Branch `develop/stromscore-4.0`. Auftrag 01–10 bleibt enthalten; neu:
 überarbeitete CC-Ausdrucksgestaltung, korrigierte CC-Kanalauswahl und Custom-Bedienung.
 Version **4.0 DEV**. Kein Release, kein Tag. Windows-Prüfung/Download wird nach
 abgeschlossenem Workflow ergänzt; ein erzeugtes Artefakt allein ist keine Abnahme.
