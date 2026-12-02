@@ -9,14 +9,14 @@ void StromscoreProcessor::observeCustom(const stromscore::Generator& g,const str
 }
 stromscore::composition::CustomHistory StromscoreProcessor::recentIdeas()const
 {stromscore::composition::CustomHistory result;heardView.read(result);return result;}
-stromscore::customstyle::Library StromscoreProcessor::customLibrary()const
-{return customStore.copy();}
-bool StromscoreProcessor::replaceCustomLibrary(stromscore::customstyle::Library library,juce::String& error)
+stromscore::customstyle::Library StromscoreProcessor::customLibrary(uint64_t* revision)const
+{return customStore.copy(revision);}
+bool StromscoreProcessor::replaceCustomLibrary(stromscore::customstyle::Library library,juce::String& error,std::optional<uint64_t> expectedRevision)
 {
     // Validate off-thread through exactly the same persistent path as import.
     stromscore::customstyle::Library checked;
     if(!stromscore::customstyle::libraryFromState(stromscore::customstyle::libraryState(library),checked,error))return false;
-    if(!customStore.replace(std::move(checked))){error="Feld wird gerade gelesen. Bitte erneut versuchen.";return false;}
+    if(!customStore.replace(std::move(checked),expectedRevision)){error="Feld wird gerade gelesen. Bitte erneut versuchen.";return false;}
     customStateUnavailable.store(false,std::memory_order_release);
     {const juce::ScopedLock lock(customErrorLock);customErrorText.clear();}
     customRevision.fetch_add(1,std::memory_order_release);updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));return true;
@@ -50,10 +50,11 @@ bool StromscoreProcessor::loadCustomField(const juce::File& file,juce::String& e
     library.active=static_cast<int>(library.fields.size());for(auto& f:imported.fields)library.fields.push_back(std::move(f));
     return replaceCustomLibrary(std::move(library),error);
 }
-juce::String StromscoreProcessor::customFieldDescription()const
+juce::String StromscoreProcessor::customFieldDescription()const{return customFieldDescription(customLibrary());}
+juce::String StromscoreProcessor::customFieldDescription(const stromscore::customstyle::Library& library)const
 {
     using namespace stromscore::customstyle;
-    const auto library=customLibrary();const auto& field=library.fields[library.active];
+    const auto& field=library.fields[library.active];
     juce::DynamicObject::Ptr root=new juce::DynamicObject;root->setProperty("schema","stromscore.custom-field.live/1");root->setProperty("name",field.name);
     juce::Array<juce::var> points;
     for(int i=0;i<static_cast<int>(field.points.size());++i){const auto& p=field.points[i];juce::DynamicObject::Ptr point=new juce::DynamicObject;

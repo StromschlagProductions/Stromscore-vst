@@ -311,7 +311,7 @@ public:
         r.customPending=favoriteSwitchAt.has_value();if(favoriteSwitchAt)r.customAt=*favoriteSwitchAt;
         r.alternativePending=pendingInterpretation.valid;r.alternativeAt=interpretationAt;r.adopted=interpretation;r.requested=pendingInterpretation;
         for(int o=0;o<9;++o){const auto& source=realization[o];r.roles[o].attacks=source.physicalAttacks;r.roles[o].planned=source.plan.selected.material;r.roles[o].heard=source.lastAttack.use.material;r.roles[o].lastAttack=source.lastAttack.at;}
-        for(int i=0;i<numActive;++i)++r.roles[active[i].out].claims;
+        for(int i=0;i<numActive;++i){auto& role=r.roles[active[i].out];++role.claims;role.channels|=1u<<(active[i].channel-1);}
         return r;
     }
 

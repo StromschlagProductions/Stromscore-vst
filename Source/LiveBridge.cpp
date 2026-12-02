@@ -16,6 +16,12 @@ bool nonblocking(juce::StreamingSocket& socket){
  return flags>=0&&fcntl(handle,F_SETFL,flags|O_NONBLOCK)==0;
  #endif
 }
+bool boundedJson(const std::string& raw){
+ int depth=0;bool quoted=false,escaped=false;
+ for(char c:raw){if(quoted){if(escaped)escaped=false;else if(c=='\\')escaped=true;else if(c=='"')quoted=false;}
+  else if(c=='"')quoted=true;else if(c=='{'||c=='['){if(++depth>16)return false;}else if(c=='}'||c==']'){if(--depth<0)return false;}}
+ return depth==0&&!quoted;
+}
 bool pendingWrite(){
  #if JUCE_WINDOWS
  return WSAGetLastError()==WSAEWOULDBLOCK;
@@ -93,7 +99,7 @@ void Bridge::serve(juce::StreamingSocket& peer){
    while((newline=input.find('\n'))!=std::string::npos){
     if(newline>8192)return;
     const auto raw=input.substr(0,newline);input.erase(0,newline+1);
-    if(raw.find('\0')!=std::string::npos||!juce::CharPointer_UTF8::isValidString(raw.c_str(),static_cast<int>(raw.size())))return;
+    if(!boundedJson(raw)||raw.find('\0')!=std::string::npos||!juce::CharPointer_UTF8::isValidString(raw.c_str(),static_cast<int>(raw.size())))return;
     const auto line=juce::String::fromUTF8(raw.data(),static_cast<int>(raw.size()));
     const auto m=juce::JSON::parse(line);auto* object=m.getDynamicObject();
     if(!object||m["schema"].toString()!=schema||m["instanceId"].toString()!=instance||m["session"].toString()!=session)return;

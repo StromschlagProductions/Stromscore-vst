@@ -325,14 +325,14 @@ void StromscoreProcessor::reset()
     flushPending.store (true);
 }
 
-stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64_t* pointIdentity) const
+stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64_t* pointIdentity,uint64_t* fieldRevision) const
 {
-    stromscore::Settings s;if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;
+    stromscore::Settings s;if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;if(fieldRevision)*fieldRevision=0;
     const int requestedProfile=juce::roundToInt(pProfile->load());
     const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,requestedProfile);
     stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
     s.customField=requestedProfile==8;
-    if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];if(fieldIndex)*fieldIndex=document.value->active;
+    if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];if(fieldIndex)*fieldIndex=document.value->active;if(fieldRevision)*fieldRevision=document.revision;
         const bool driven=pDrive->load()>=.5f&&customInUse.load()&&sceneBar.load()>=0&&(hostPlaying.load()||pPreview->load()>=.5f);
         const int point=stromscore::customstyle::nearest(field,driven?pointX.load():axisLive[0].load(),driven?pointY.load():axisLive[1].load());
         if(point>=0){if(pointIdentity)*pointIdentity=field.points[point].material.id;s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}else s.customSelectionAvailable=false;}
@@ -614,8 +614,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     midi.clear();
     if (shouldFlush) flushSounding (midi, false);
     hostPlaying.store (t.playing);
-    int liveField=-1;uint64_t livePoint=0;
-    const auto settings = currentSettings(&liveField,&livePoint);
+    int liveField=-1;uint64_t livePoint=0,liveFieldRevision=0;
+    const auto settings = currentSettings(&liveField,&livePoint,&liveFieldRevision);
     const auto restore=restoreRevision.load(std::memory_order_acquire);
     if((shouldFlush||resumedBypass)&&restore==restoredRevision.load(std::memory_order_relaxed)){
         InterpretationView retained;
@@ -723,7 +723,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     wasPlaying = t.playing;
     finishAdditionalSlice(midi);
     finishDrumSlice(t,audio.getNumSamples(),midi);
-    if(liveCapture.load(std::memory_order_relaxed))publishLive(previewRunning?previewGenerator:generator,settings,previewRunning,liveField,livePoint);
+    if(liveCapture.load(std::memory_order_relaxed))publishLive(previewRunning?previewGenerator:generator,settings,previewRunning,liveField,livePoint,liveFieldRevision);
 }
 
 void StromscoreProcessor::finishAdditionalSlice(juce::MidiBuffer& midi)

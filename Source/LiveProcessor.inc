@@ -30,9 +30,9 @@ void StromscoreProcessor::setLiveEnabled(bool enabled,const juce::File& director
 }
 juce::String StromscoreProcessor::liveConnectionInfo()const{return liveBridge?liveBridge->id()+"\n"+liveBridge->status()+"\n"+liveBridge->descriptor().getFullPathName():"STROMSCHLAG LIVE ist deaktiviert";}
 juce::File StromscoreProcessor::liveDescriptor()const{return liveBridge?liveBridge->descriptor():juce::File{};}
-void StromscoreProcessor::publishLive(const stromscore::Generator& g,const stromscore::Settings& s,bool preview,int field,uint64_t pointer){
+void StromscoreProcessor::publishLive(const stromscore::Generator& g,const stromscore::Settings& s,bool preview,int field,uint64_t pointer,uint64_t fieldRevision){
  auto next=g.liveObservation();next.preview=preview;next.key=s.key;next.z=s.z;next.density=s.density;
- next.requestedField=field;next.fieldRevision=customRevision.load();next.sequence=++liveSequence;next.generation=liveGeneration.load();
+ next.requestedField=field;next.fieldRevision=fieldRevision;next.sequence=++liveSequence;next.generation=liveGeneration.load();
  next.performedField=liveAudio.performedField;next.performedFieldRevision=liveAudio.performedFieldRevision;
  if(!next.customIdentity){next.performedField=-1;next.performedFieldRevision=0;}
  else if(next.customIdentity==pointer&&(!s.harmonyLock||next.customIdentity!=liveAudio.customIdentity||next.performedField<0)){
@@ -56,10 +56,10 @@ juce::String StromscoreProcessor::applyLiveCommand(const juce::var& m){
  if(op=="selectField"){
   const auto i=m["index"],version=m["libraryRevision"];
   if(!(i.isInt()||i.isInt64())||!(version.isInt()||version.isInt64()))return "invalid_field_reference";
-  if(static_cast<juce::int64>(version)!=static_cast<juce::int64>(customRevision.load()))return "stale_library";
-  auto library=customLibrary();if(juce::int64(i)<0||juce::int64(i)>=static_cast<juce::int64>(library.fields.size()))return "unknown_field";
+  uint64_t revision=0;auto library=customLibrary(&revision);
+  if(static_cast<juce::int64>(version)!=static_cast<juce::int64>(revision))return "stale_library";if(juce::int64(i)<0||juce::int64(i)>=static_cast<juce::int64>(library.fields.size()))return "unknown_field";
   if(library.active==int(i))return {};
-  library.active=int(i);juce::String error;return replaceCustomLibrary(std::move(library),error)?juce::String{}:"field_busy";
+  library.active=int(i);juce::String error;return replaceCustomLibrary(std::move(library),error,revision)?juce::String{}:"field_busy_or_stale";
  }
  if(op=="alternative"||op=="back"){requestInterpretation(op=="back");return {};}
  if(op=="snapshot")return {};
@@ -102,16 +102,24 @@ juce::var StromscoreProcessor::liveState(){
  stromscore::live::Observation observed;liveView.read(observed);if(observed.generation!=liveGeneration.load())observed={};
  const auto settings=currentSettings();const int style=juce::roundToInt(pProfile->load());
  const auto controls=liveObject({{"x",settings.x},{"y",settings.y},{"z",settings.z},{"density",settings.density},{"style",style},{"harmonyLock",settings.harmonyLock}});
- const auto library=customLibrary();const auto revision=customRevision.load();
- if(liveGeometryRevision!=revision||liveGeometryField!=library.active){liveGeometry=juce::JSON::parse(customFieldDescription());liveGeometryRevision=revision;liveGeometryField=library.active;}
+ uint64_t revision=0;const auto library=customLibrary(&revision);
+ if(liveGeometryRevision!=revision||liveGeometryField!=library.active){liveGeometry=juce::JSON::parse(customFieldDescription(library));liveGeometryRevision=revision;liveGeometryField=library.active;}
  auto* geometry=liveGeometry.getDynamicObject();auto field=geometry?juce::var(geometry->clone().release()):juce::var{};
+ uint64_t requestedIdentity=0;
+ if(style==8){
+  if(settings.harmonyLock&&observed.customIdentity)requestedIdentity=observed.customIdentity;
+  else{const bool drive=settings.drive&&observed.playing;const auto& active=library.fields[library.active];
+   const int point=stromscore::customstyle::nearest(active,drive?observed.x:settings.x,drive?observed.y:settings.y);
+   if(point>=0)requestedIdentity=active.points[point].material.id;}
+ }
  juce::Array<juce::var> styles;const auto names=profileNames();for(int index=0;index<names.size();++index)styles.add(liveObject({{"id",index},{"name",names[index]}}));
  juce::Array<juce::var> fields;for(int f=0;f<int(library.fields.size());++f)fields.add(liveObject({{"index",f},{"name",library.fields[f].name}}));
+ const auto roleNames=outputNames();
  juce::Array<juce::var> roles;const char* codes[]={"LF","KF","LB","KB","AR","TU","ST","GS","HM"};
- for(int o=0;o<9;++o){const auto& r=observed.roles[o];roles.add(liveObject({{"output",codes[o]},{"channel",settings.channel[o]},{"claims",r.claims},{"active",r.claims>0},{"attacks",juce::int64(r.attacks)},{"lastAttackTick",juce::int64(r.lastAttack.value)},{"planned",liveMaterial(r.planned)},{"heard",liveMaterial(r.heard)}}));}
+ for(int o=0;o<9;++o){const auto& r=observed.roles[o];roles.add(liveObject({{"output",codes[o]},{"name",roleNames[o]},{"channel",settings.channel[o]},{"activeChannelMask",int(r.channels)},{"claims",r.claims},{"active",r.claims>0},{"attacks",juce::int64(r.attacks)},{"lastAttackTick",juce::int64(r.lastAttack.value)},{"planned",liveMaterial(r.planned)},{"heard",liveMaterial(r.heard)}}));}
  if(auto* f=field.getDynamicObject()){
   f->setProperty("index",library.active);f->setProperty("revision",juce::int64(revision));
-  f->setProperty("activeIdentity",stromscore::customstyle::hex(observed.customIdentity));f->setProperty("targetIdentity",stromscore::customstyle::hex(settings.favorite.id));
+  f->setProperty("activeIdentity",stromscore::customstyle::hex(observed.customIdentity));f->setProperty("targetIdentity",stromscore::customstyle::hex(requestedIdentity));
   f->setProperty("playing",observed.playing);f->setProperty("x",settings.x);f->setProperty("y",settings.y);f->setProperty("z",settings.z);f->setProperty("density",settings.density);f->setProperty("harmonyLock",settings.harmonyLock);f->setProperty("roles",roles);
  }
  // A field index is meaningful only in its observed library revision.
@@ -132,13 +140,16 @@ juce::var StromscoreProcessor::liveState(){
  juce::String harmonyName;
  if(observed.harmonicValid){if(const auto* source=stromscore::findHarmonyTemplate(static_cast<stromscore::WendungId>(observed.harmony)))harmonyName=juce::String::fromUTF8(source->name);else if(observed.harmony==int(stromscore::WendungId::custom))harmonyName="Eigene Akkordfolge";}
  juce::String performedLabel=harmonyName;
- if(auto* f=actualField.getDynamicObject())if(const auto* points=f->getProperty("points").getArray())for(const auto& point:*points)if(point["identity"].toString()==stromscore::customstyle::hex(observed.customIdentity)){performedLabel=point["name"].toString();break;}
+ if(auto* f=actualField.getDynamicObject())if(const auto* points=f->getProperty("points").getArray()){
+  juce::String label;int matches=0;for(const auto& point:*points)if(point["identity"].toString()==stromscore::customstyle::hex(observed.customIdentity)){label=point["name"].toString();++matches;}
+  if(matches==1)performedLabel=label; // Identical aliases do not prove a unique point name.
+ }
  const char* statuses[]={"ready","searching","waiting","applied","unavailable","back_unavailable","cancelled","stopped","expired"};
  const int status=juce::jlimit(0,8,alternativeStatus.load());
  return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version","4.0 DEV"},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},
   {"library",liveObject({{"revision",juce::int64(revision)},{"activeIndex",library.active},{"fields",fields}})},
   {"customField",field},{"performedCustomField",actualField},
-  {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(settings.favorite.id)},{"resolved",observed.requested.valid||(style==8&&settings.favorite.valid())},{"interpretation",liveInterpretation(observed.requested)}})},
+  {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(requestedIdentity)},{"resolved",observed.requested.valid||(style==8&&requestedIdentity!=0)},{"interpretation",liveInterpretation(observed.requested)}})},
   {"performed",liveObject({{"observed",observed.observed},{"sequence",juce::int64(observed.sequence)},{"atTick",juce::int64(observed.at.value)},{"sourceStyle",observed.style},{"label",performedLabel},{"customIdentity",stromscore::customstyle::hex(observed.customIdentity)},{"x",observed.x},{"y",observed.y},{"z",observed.z},{"density",observed.density},{"key",observed.key},{"harmonyLocked",observed.locked},{"interpretation",liveInterpretation(observed.adopted)}})},
   {"transition",liveObject({{"customPending",observed.customPending},{"customAtTick",juce::int64(observed.customAt.value)},{"alternativePending",observed.alternativePending},{"alternativeAtTick",juce::int64(observed.alternativeAt.value)}})},
   {"harmony",liveObject({{"valid",observed.harmonicValid&&observed.chord>=0},{"templateId",observed.harmony},{"templateName",harmonyName},{"chordIndex",observed.chord},{"rootRelative",observed.root},{"type",observed.type},{"name",chordName},{"key",observed.key}})},

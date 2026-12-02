@@ -137,26 +137,26 @@ inline void distribute(Field& field,bool preserveManual){
 // (including strings/vectors) occur exclusively on the non-audio writer.
 class Store {
     static constexpr unsigned writing=1u<<31;
-    struct Slot {std::atomic<unsigned> readers{0};std::unique_ptr<Library> document;};
+    struct Slot {std::atomic<unsigned> readers{0};std::unique_ptr<Library> document;uint64_t revision=0;};
     mutable std::array<Slot,3> slots;
-    std::atomic<int> active{0};mutable std::mutex writer;
+    std::atomic<int> active{0};mutable std::mutex writer;uint64_t serial=0;
 public:
-    struct Read {const Library* value=nullptr;std::atomic<unsigned>* readers=nullptr;
+    struct Read {const Library* value=nullptr;std::atomic<unsigned>* readers=nullptr;uint64_t revision=0;
         Read()=default;Read(const Read&)=delete;Read& operator=(const Read&)=delete;
-        Read(Read&& other)noexcept:value(other.value),readers(other.readers){other.readers=nullptr;}
+        Read(Read&& other)noexcept:value(other.value),readers(other.readers),revision(other.revision){other.readers=nullptr;}
         ~Read(){if(readers)readers->fetch_sub(1,std::memory_order_release);}};
     Store(){slots[0].document=std::make_unique<Library>();}
     Read read()const{
         Read r;for(int attempt=0;attempt<6;++attempt){const int index=active.load(std::memory_order_acquire);auto& slot=slots[index];auto count=slot.readers.load(std::memory_order_acquire);
             if(count&writing)continue;if(!slot.readers.compare_exchange_weak(count,count+1,std::memory_order_acquire))continue;
-            if(active.load(std::memory_order_acquire)==index){r.value=slot.document.get();r.readers=&slot.readers;return r;}slot.readers.fetch_sub(1,std::memory_order_release);
+            if(active.load(std::memory_order_acquire)==index){r.value=slot.document.get();r.readers=&slot.readers;r.revision=slot.revision;return r;}slot.readers.fetch_sub(1,std::memory_order_release);
         }return r;
     }
-    Library copy()const{std::lock_guard<std::mutex> lock(writer);return *slots[active.load(std::memory_order_acquire)].document;}
-    bool replace(Library document){
-        std::lock_guard<std::mutex> lock(writer);for(int i=0;i<3;++i)if(i!=active.load(std::memory_order_acquire)){unsigned expected=0;
+    Library copy(uint64_t* revision=nullptr)const{std::lock_guard<std::mutex> lock(writer);const auto& slot=slots[active.load(std::memory_order_acquire)];if(revision)*revision=slot.revision;return *slot.document;}
+    bool replace(Library document,std::optional<uint64_t> expected={}){
+        std::lock_guard<std::mutex> lock(writer);if(expected&&slots[active.load(std::memory_order_acquire)].revision!=*expected)return false;for(int i=0;i<3;++i)if(i!=active.load(std::memory_order_acquire)){unsigned expected=0;
             if(!slots[i].readers.compare_exchange_strong(expected,writing,std::memory_order_acquire))continue;
-            slots[i].document=std::make_unique<Library>(std::move(document));slots[i].readers.store(0,std::memory_order_release);active.store(i,std::memory_order_release);return true;}return false;
+            slots[i].document=std::make_unique<Library>(std::move(document));slots[i].revision=++serial;slots[i].readers.store(0,std::memory_order_release);active.store(i,std::memory_order_release);return true;}return false;
     }
 };
 }

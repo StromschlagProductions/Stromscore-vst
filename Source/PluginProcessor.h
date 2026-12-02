@@ -93,14 +93,15 @@ public:
     }
     bool interpretationSearchFinished()const{return alternatives.searchFinished();}
     // Message-thread document operations. Audio sees immutable published values only.
-    stromscore::customstyle::Library customLibrary()const;
-    bool replaceCustomLibrary(stromscore::customstyle::Library,juce::String& error);
+    stromscore::customstyle::Library customLibrary(uint64_t* revision=nullptr)const;
+    bool replaceCustomLibrary(stromscore::customstyle::Library,juce::String& error,std::optional<uint64_t> expectedRevision={});
     bool rememberCurrent(int recentIndex=0);
     bool rememberMaterial(const stromscore::composition::CustomIdentity&);
     stromscore::composition::CustomHistory recentIdeas()const;
     bool saveCustomField(const juce::File&,juce::String& error)const;
     bool loadCustomField(const juce::File&,juce::String& error);
     juce::String customFieldDescription()const;
+    juce::String customFieldDescription(const stromscore::customstyle::Library&)const;
     std::atomic<uint64_t> customInUse{0},customRevision{0};
     stromscore::composition::CustomIdentity customMaterialInUse()const{stromscore::composition::CustomIdentity f;if(restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire))customHeldRestore.read(f);else customPlayedView.read(f);return f;}
     std::atomic<int> customRoleActivity[9]{};
@@ -109,7 +110,7 @@ public:
     std::atomic<int> drumPlayhead{-1};
     std::atomic<float> drumActivity{0.0f};
     bool drumOutputAudible() const;
-    stromscore::Settings currentSettings(int* fieldIndex=nullptr,uint64_t* pointIdentity=nullptr) const;
+    stromscore::Settings currentSettings(int* fieldIndex=nullptr,uint64_t* pointIdentity=nullptr,uint64_t* fieldRevision=nullptr) const;
     // Message-thread configuration and integration seam; no musical parameter.
     void setLiveEnabled(bool,const juce::File& directory={});
     bool liveEnabled()const{return liveCapture.load();}
@@ -182,7 +183,7 @@ private:
     juce::var liveGeometry,livePerformedField;
     uint64_t livePerformedRevision=UINT64_MAX;
     int livePerformedIndex=-1;
-    void publishLive(const stromscore::Generator&,const stromscore::Settings&,bool preview,int fieldIndex,uint64_t pointIdentity);
+    void publishLive(const stromscore::Generator&,const stromscore::Settings&,bool preview,int fieldIndex,uint64_t pointIdentity,uint64_t fieldRevision);
     juce::String applyLiveCommand(const juce::var&);
     void handOver();   // aktuelle Position des klingenden Punkts wird zu A, Fahrt aus
     std::atomic<bool> handOverPending { false };
