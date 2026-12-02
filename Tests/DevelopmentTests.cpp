@@ -70,8 +70,20 @@ static void constraints(){for(int style=0;style<8;++style)for(int key=0;key<12;+
 static void lifecycle(){for(int style=0;style<8;++style)for(int jump=1;jump<=3;++jump){auto a=render(style,128,0,2,4,4,.65f,0,jump),b=render(style,1024,0,2,4,4,.65f,0,jump);CHECK(a.events==b.events&&a.heard==b.heard);}
  // The current explicit decision may survive a small mood move; admission of
  // an unrelated new decision still uses the stricter candidate pool.
- Settings s;s.automaticDevelopment=true;s.variety=.1f;s.x=.45f;s.y=.75f;s.z=.65f;Generator g;g.reset();Transport t;t.playing=true;EventList out;
- g.process(t,s,128,out);const auto idea=g.captureInterpretation(s);CHECK(idea.valid);g.useInterpretationAtStart(idea);s.x+=.001f;t.ppq=128/24000.;out.clear();g.process(t,s,128,out);CHECK(g.activeInterpretation().valid);
+ bool retained=false,rejected=false;
+ for(int seed=0;seed<32;++seed){
+  Settings s;s.automaticDevelopment=true;s.seed=seed;s.x=.45f;s.y=.75f;s.z=.65f;
+  auto g=std::make_unique<Generator>();g->reset();Transport t;t.playing=true;EventList out;
+  g->process(t,s,128,out);const auto idea=g->captureInterpretation(s);CHECK(idea.valid);
+  g->useInterpretationAtStart(idea);s.x+=.001f;
+  // Automatic admission can be wider than movement retention. A capture is
+  // not automatically eligible for pinning; exercise both real outcomes.
+  const bool eligible=g->interpretationAllowed(idea,s,true);
+  t.ppq=128/24000.;out.clear();g->process(t,s,128,out);
+  CHECK(g->activeInterpretation().valid==eligible);
+  retained|=eligible;rejected|=!eligible;
+ }
+ CHECK(retained&&rejected);
 }
 int main(int argc,char** argv){const std::string mode=argc>1?argv[1]:"all";
  if(mode=="memory"||mode=="all")memory();if(mode=="determinism"||mode=="all")determinism();if(mode=="constraints"||mode=="all")constraints();if(mode=="lifecycle"||mode=="all")lifecycle();

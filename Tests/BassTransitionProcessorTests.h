@@ -11,9 +11,14 @@ static int testBassTransitionProcessor()
   std::vector<Row> live,exported;auto add=[](auto& rows,const juce::MidiMessage& m,long long tick){
    if(m.isNoteOnOrOff())rows.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);
    else if(m.isController()&&!m.isAllNotesOff())rows.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};
+  juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer messages;messages.ensureSize(65536);Counts ledger;
+  // The host tempo is delivered by processBlock, not setPlayHead. Prime a
+  // stopped block so export and live playback both use the requested 100 BPM.
+  host.playing=false;q.processBlock(audio,messages);
+  for(auto event:messages)CHECK(!event.getMessage().isNoteOn());
+  host.playing=true;
   auto file=q.renderMidiFile(40);auto stream=file.createInputStream();juce::MidiFile midi;CHECK(stream&&midi.readFrom(*stream));
   for(int tr=0;tr<midi.getNumTracks();++tr)for(int i=0;i<midi.getTrack(tr)->getNumEvents();++i){const auto& m=midi.getTrack(tr)->getEventPointer(i)->message;add(exported,m,std::llround(m.getTimeStamp()));}
-  juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer messages;messages.ensureSize(65536);Counts ledger;
   const int end=40*115200;
   for(int at=0;at<end;at+=512){host.ppq=at/28800.;messages.clear();{NoAllocations cpp;NoCHeap heap;q.processBlock(audio,messages);}collect(messages,ledger);
    for(auto event:messages)add(live,event.getMessage(),std::llround((at+event.samplePosition)/30.));}

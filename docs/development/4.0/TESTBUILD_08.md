@@ -78,3 +78,23 @@ Plugin-Zustand/Notenbesitz; außerdem pluginval Strictness 8, Paketprüfer-Tests
 Windows-AMD64-/Versions-/ZIP-Prüfung und SHA-256. Die endgültigen Ergebnisse stehen
 im zugehörigen GitHub-Actions-Lauf und dessen Prüfartefakten. Dies ist keine erneute
 vollständige Linux-/Sanitizer-Abnahme und noch keine musikalische Anwenderabnahme.
+
+### Korrigierte Prüfaufbauten beim ersten Windows-Lauf
+
+Lauf `46810169803`: Plugin gebaut, 22/24 Funktionstests bestanden. Die beiden
+fehlgeschlagenen Prüfaufbauten wurden ohne Änderung an `Source/` oder `data/`
+korrigiert:
+
+- `Development_lifecycle` setzte voraus, dass jede automatisch ausgewählte
+  Wendung anschließend auch als explizit gebundene Interpretation zulässig sei.
+  Am bisherigen Prüfpunkt besitzt die gewählte ID 1012 das Verhältnis
+  0,270766 / 0,602601 = 0,449 gegenüber der besten XYZ-Passung; die bestehende
+  Haltezulassung verlangt 0,5. Der Test prüft jetzt über 32 Seeds sowohl das
+  tatsächliche Beibehalten geeigneter als auch das Verwerfen ungeeigneter Werte.
+- `ProcessorBassTransitions` exportierte vor der ersten Host-Abfrage mit dem
+  initialen Prozessortempo 120 BPM und verglich danach mit 100 BPM Live-Tempo.
+  Ein gestoppter Hostblock übermittelt jetzt zuerst das gewünschte Tempo.
+  Der vollständige Noten-/Controllervergleich und die Notenbilanz bleiben bestehen.
+
+Diese Änderungen betreffen ausschließlich Tests. Sie korrigieren kein
+musikalisches Verhalten des angeforderten Entwicklungsstands.
