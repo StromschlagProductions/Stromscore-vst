@@ -9,8 +9,8 @@ Notenmaterial unverändert:32/32+48/48 Vergleiche, zehn stationäre32-Takt-A/B-P
 Kern-/Allokationsprüfungen,8/8 lokale CTests, nativer GUI-Test und9/9 LIVE bestanden.
 Kurven mit tatsächlichen Notengates und ausgewählten Referenzen dauerhaft unter
 auftrag12/validation. Beide Themes visuell geprüft. Kein neues Fremdnotenmaterial.
-Offen: vorhandenen Windows-Workflow gezielt ausführen,30Tests/pluginval8/Paket,
-Artefakt bestätigen und Ergebnis dauerhaft dokumentieren. Kein kompletter Linux-
+Windows-Lauf46985410299 auf Buildcommit e68c412 gestartet; Status zuletzt in_progress.
+Offen:30Tests/pluginval8/Paket auswerten, Artefakt bestätigen und Ergebnis dauerhaft dokumentieren. Kein kompletter Linux-
 oder Sanitizer-Zyklus. Danach Entwicklungsstopp zur Anwender-Hörabnahme.
 Kein Release/Tag, keine weitere Funktion. Version4.0DEV.
 
