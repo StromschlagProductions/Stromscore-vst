@@ -18,6 +18,11 @@ on:
         description: "Release mit ZIP veroeffentlichen (nur auf main)"
         type: boolean
         default: false
+      test_scope:
+        description: "Pruefumfang (dev_targeted nur fuer DEV-Testbuilds)"
+        type: choice
+        options: [full, dev_targeted]
+        default: full
 
 concurrency:
   group: >-
@@ -34,6 +39,7 @@ jobs:
     timeout-minutes: 90
     env:
       RELEASE_COMMIT: ${{ github.event.head_commit.message }}
+      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && inputs.test_scope == 'dev_targeted' && !inputs.publish && github.ref != 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,7 +51,12 @@ jobs:
           $v = (Get-Content VERSION -TotalCount 1).Trim()
           if ($v -notmatch '^(0|[1-9][0-9]*)\.[0-9]$') { throw "VERSION muss dem Schema 1.0 ... 1.9, 2.0 ... folgen" }
           "STROMSCORE_VERSION=$v" >> $env:GITHUB_ENV
-          "ZIP_NAME=Stromscore-v$v-Windows-VST3.zip" >> $env:GITHUB_ENV
+          if ($env:TARGETED_DEV -eq "true") {
+            $short = "${{ github.sha }}".Substring(0, 7)
+            "ZIP_NAME=Stromscore-v$v-DEV-$short-Windows-VST3.zip" >> $env:GITHUB_ENV
+          } else {
+            "ZIP_NAME=Stromscore-v$v-Windows-VST3.zip" >> $env:GITHUB_ENV
+          }
           if (-not (Test-Path "docs/releases/$v.md")) { throw "Release-Hinweise fuer $v fehlen" }
 
       # Schnell scheitern, bevor die Bauminuten verbraucht werden
@@ -88,7 +99,16 @@ jobs:
         run: cmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL"
 
       - name: Bauen
+        if: env.TARGETED_DEV != 'true'
         run: cmake --build build --config Release --parallel
+
+      - name: DEV-Plugin und gezielte Funktionstests bauen
+        if: env.TARGETED_DEV == 'true'
+        run: >-
+          cmake --build build --config Release --parallel 2 --target
+          Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
+          HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
+          MusicalStateTests BassTransitionTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -105,9 +125,37 @@ jobs:
           Write-Host "VST3 und Windows-Binaerdatei entsprechen $env:STROMSCORE_VERSION"
 
       - name: Regressionstests
+        if: env.TARGETED_DEV != 'true'
         run: ctest --test-dir build -C Release --output-on-failure
 
+      - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 08
+        if: env.TARGETED_DEV == 'true'
+        shell: pwsh
+        run: |
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions))$'
+          New-Item -ItemType Directory -Force dev-validation | Out-Null
+          $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
+          if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
+          $inventory | Set-Content dev-validation/tests.json
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 24) { throw "Erwartet: genau 24 gezielte Funktionstests" }
+          ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
+          if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen" }
+          git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
+          Copy-Item docs/development/4.0/TESTBUILD_08.md dev-validation/
+
+      - name: DEV-Pruefergebnisse sichern
+        if: always() && env.TARGETED_DEV == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Stromscore-4.0-DEV-Targeted-Checks
+          path: |
+            dev-validation
+            build/Testing/Temporary/LastTest.log
+          if-no-files-found: warn
+          retention-days: 30
+
       - name: Stimmfuehrungs-Vergleich sichern
+        if: env.TARGETED_DEV != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: Stromscore-VoiceLeading-Comparisons
