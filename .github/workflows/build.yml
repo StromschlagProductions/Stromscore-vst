@@ -108,7 +108,7 @@ jobs:
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
-          MusicalStateTests BassTransitionTests
+          MusicalStateTests BassTransitionTests ExpressionTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -128,7 +128,7 @@ jobs:
         if: env.TARGETED_DEV != 'true'
         run: ctest --test-dir build -C Release --output-on-failure
 
-      - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 08
+      - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 10
         id: dev_tests
         if: env.TARGETED_DEV == 'true'
         # A DEV listening artifact may be inspected despite a failed regression.
@@ -136,16 +136,36 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 24) { throw "Erwartet: genau 24 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 28) { throw "Erwartet: genau 28 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
-          Copy-Item docs/development/4.0/TESTBUILD_08.md dev-validation/
+          git diff --exit-code 74e7db5 -- Source data Tests tools CMakeLists.txt VERSION
+          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem beauftragten Stand 74e7db5 entsprechen" }
+          Copy-Item docs/development/4.0/TESTBUILD_10.md dev-validation/
+          Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
           ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
           if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }
+
+      - name: Node fuer echten LIVE-Verbindungstest bereitstellen
+        if: env.TARGETED_DEV == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: LIVE bidirektional mit zwei echten Plugininstanzen pruefen
+        id: dev_live
+        if: env.TARGETED_DEV == 'true'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          node Tests/live10.integration.mjs "build/ProcessorTests_artefacts/Release/ProcessorTests.exe" > dev-validation/live-results.json 2> dev-validation/live-stderr.txt
+          if ($LASTEXITCODE -ne 0) { throw "LIVE-Ende-zu-Ende-Pruefung fehlgeschlagen" }
+          $result = Get-Content dev-validation/live-results.json -Raw | ConvertFrom-Json
+          if (-not $result.passed -or $result.groups.Count -ne 9) { throw "Erwartet: neun bestandene echte LIVE-Pruefgruppen" }
 
       - name: DEV-Pruefergebnisse sichern
         if: always() && env.TARGETED_DEV == 'true'
@@ -227,9 +247,9 @@ jobs:
           retention-days: 30
 
       - name: Offene DEV-Funktionsbefunde sichtbar halten
-        if: always() && env.TARGETED_DEV == 'true' && steps.dev_tests.outcome == 'failure'
+        if: always() && env.TARGETED_DEV == 'true' && (steps.dev_tests.outcome != 'success' || steps.dev_live.outcome != 'success')
         shell: pwsh
-        run: throw "DEV-Artefakt nur mit offenem Funktionsbefund; gezielte Tests nicht vollstaendig bestanden. Siehe Stromscore-4.0-DEV-Targeted-Checks."
+        run: throw "DEV-Artefakt nur mit offenem Funktionsbefund; gezielte CTest- oder LIVE-Pruefung nicht vollstaendig bestanden. Siehe Stromscore-4.0-DEV-Targeted-Checks."
 
       - name: Linux-Abnahme desselben Commits abwarten
         if: >-
