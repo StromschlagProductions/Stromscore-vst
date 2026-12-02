@@ -61,7 +61,7 @@ static int testRevision11Gui(const char* directory){
     });
     steps.push_back([this]{auto* list=dynamic_cast<juce::ListBox*>(find("custom-favorites"));CHECK(list&&list->getHeight()/list->getRowHeight()>=5);CHECK(list->getModel()->getNumRows()==7);
      chosen=p->customLibrary().favorites[p->customLibrary().favorites.size()-3].material.id;mouse.click(*list,list->getRowPosition(2,true).getCentre());
-     auto* close=dynamic_cast<juce::TextButton*>(find("custom-close"));CHECK(close&&close->getButtonText()==juce::String::fromUTF8("ZURÜCK")&&close->getWidth()>=160&&close->getHeight()>=32);
+     auto* close=dynamic_cast<juce::TextButton*>(find("custom-close"));CHECK(close&&close->getButtonText()==juce::String::fromUTF8("ZURÜCK")&&close->getWidth()>=130&&close->getWidth()<=150&&close->getHeight()>=32);auto* load=findText(*editor,"LADEN");auto* save=findText(*editor,"SPEICHERN");CHECK(load&&save&&close->getY()==load->getY()&&close->getY()==save->getY()&&close->getX()>=load->getRight()+12&&close->getHeight()>load->getHeight());auto* canvas=dynamic_cast<CustomFieldCanvas*>(find("custom-canvas"));CHECK(canvas&&close->findColour(juce::TextButton::textColourOffId)==canvas->accent&&close->findColour(juce::TextButton::buttonColourId)==canvas->bg);
     });
     steps.push_back([this]{CHECK(p->rememberMaterial(extra.material));});
     for(int n=0;n<5;++n)steps.push_back([]{});

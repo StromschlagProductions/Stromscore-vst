@@ -2513,6 +2513,7 @@ private:
     {
         const auto a = active[(size_t) i];
         active[(size_t) i] = active[(size_t) --numActive];
+        if(a.out==OutPadLong&&!outputSounding(a.out))expressionGestures[a.out].released(dispatchIdentity);
         if(a.out==OutBassLong&&bassHandover.boundLong){
             bool remains=false;for(int j=0;j<numActive;++j)remains|=active[j].out==OutBassLong;
             if(!remains)bassHandover.boundLong=false;
@@ -2682,6 +2683,7 @@ private:
                     removeActive(i,offset,out);
                 else ++i;
         }
+        const bool expressionWasSounding=outputSounding(o);
         int own = -1; bool existing = false, sameStep = false, heldPedal=pedalOwner;
         for (int i = 0; i < numActive; ++i)
         {
@@ -2736,7 +2738,12 @@ private:
         const auto attackTime=musicaltime::fromQuarters(performed(nowTime,currentTiming));
         const auto gateEnd=musicaltime::fromQuarters(performed(expressionEnd,currentTiming));
         const bool joined=sameStep||extendOnly||heldPedal||(melodic&&cur&&(o==OutMelody?cur->melodyLegato:cur->legato));
-        expressionGestures[o].attack(attackTime,gateEnd,velocity,joined);
+        expressionGestures[o].role(o);
+        // A channel-wide fader cannot re-attack just the new chord member
+        // while other long-pad notes are still sounding. Their phrase continues.
+        const bool continuousPad=o==OutPadLong&&(expressionWasSounding||expressionGestures[o].releasedAt(dispatchIdentity));
+        const bool expressionJoined=joined||continuousPad;
+        expressionGestures[o].attack(attackTime,gateEnd,velocity,expressionJoined,receipt.physical,!expressionWasSounding&&!continuousPad);
         if(melodic&&voice(o).recurrence.plan.active)
             expressionGestures[o].begin=musicaltime::fromQuarters(performed(voice(o).recurrence.plan.begin,currentTiming));
         if(o==OutMelody&&leadEvent.ready)
@@ -2748,7 +2755,7 @@ private:
         else if(o==OutPadLong){auto colour=[](int type){const auto& shape=kShapes[type];int colour=0;for(int n=0;n<shape.n;++n){const int iv=shape.iv[n]%12;colour+=iv==1||iv==6||iv==11?2:iv==2||iv==10?1:0;}return colour;};contour=colour(curNextType)-colour(curType);}
         if(melodic&&voice(o).recurrence.plan.active){const auto& plan=voice(o).recurrence.plan;expressionGestures[o].phrase(musicaltime::fromQuarters(performed(plan.begin,currentTiming)),musicaltime::fromQuarters(performed(plan.end,currentTiming)),contour);}
         else if(o==OutMelody&&leadEvent.ready)expressionGestures[o].phrase(musicaltime::fromQuarters(performed(leadEvent.begin,currentTiming)),musicaltime::fromQuarters(performed(leadEvent.end(),currentTiming)),contour);
-        else if(o==OutPadLong){auto& gesture=expressionGestures[o];gesture.phrase(std::max(gesture.begin,locate(nowTime).phraseStartTime),gateEnd,contour);}
+        else if(o==OutPadLong||o==OutBassLong){const auto pos=locate(nowTime);expressionGestures[o].phrase(pos.phraseStartTime,musicaltime::fromQuarters(performed(pos.phraseEndTime,currentTiming)),contour);}
         else expressionGestures[o].intention(contour);
         expressionDirty=true;
         receipt.admitted=true;receipt.note=note;
@@ -4186,16 +4193,14 @@ private:
             for(int o=0;o<kNumOutputs;++o)if(s.channel[o]==channel&&outputSounding(o)){
                 const int layer=kOutputLayer[o];const bool melodic=o==OutCounter||o==OutMelody;
                 const bool sustained=o==OutPadLong||o==OutBassLong;
-                bool staticTone=o==OutBassLong;
-                for(int n=0;n<numActive;++n)if(active[n].out==o)staticTone|=active[n].pedalOwner||active[n].layerAnchor;
-                auto target=expressionGestures[o].target(time,s.drive?std::clamp(curY+s.layerIntensity[layer],0.f,1.f):layerY(s,layer),sustained,melodic,staticTone);
-                // A small timbral preference from the already valid harmonic
-                // colour, never an alteration of its pitches or a loudness ramp.
-                const auto chord=chordFor(locate(time),layer,s);float tension=0;
-                const auto& shape=kShapes[chord.type];
-                for(int n=0;n<shape.n;++n){const int interval=shape.iv[n]%12;
-                    tension=std::max(tension,interval==1||interval==6||interval==11?1.f:interval==10?.5f:interval==2?.25f:0.f);}
-                target[0]=std::min(1.f,target[0]+.02f*tension);
+                // A held chord/common-tone anchor is still an expressive player.
+                // Only an explicitly independent/manual pedal requests stable CC.
+                bool pedal=o==OutBassLong&&s.bassPattern==BassPedal;
+                if(o==OutBassLong)if(const auto* binding=layerBinding(s))pedal|=binding->pedal>=0;
+                bool allPedal=true;int claims=0;
+                for(int n=0;n<numActive;++n)if(active[n].out==o){allPedal&=active[n].pedalOwner;++claims;}
+                pedal|=claims>0&&allPedal;
+                auto target=expressionGestures[o].target(time,sustained,melodic,pedal);
                 const float weight=melodic?2.f:1.f;
                 for(int kind=0;kind<2;++kind)sum[kind]+=target[kind]*weight;
                 weights+=weight;envelope=std::max(envelope,gain[layer]);representative=o;

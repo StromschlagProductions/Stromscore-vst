@@ -83,7 +83,7 @@ public:
         if(canvas.selected>=static_cast<int>(canvas.field.points.size()))canvas.selected=-1;selectPoint(canvas.selected);refreshing=false;canvas.repaint();const auto error=processor.customError();if(error.isNotEmpty())show(error);
     }
     void setPalette(juce::Colour b,juce::Colour p,juce::Colour ln,juce::Colour a,juce::Colour t,juce::Colour){
-        bg=b;text=t;canvas.bg=p;canvas.line=ln;canvas.accent=a;canvas.text=t;
+        bg=b;text=t;close.setColour(juce::TextButton::textColourOffId,a);close.setColour(juce::TextButton::textColourOnId,a);close.setColour(juce::TextButton::buttonColourId,p);close.setColour(juce::TextButton::buttonOnColourId,p);canvas.bg=p;canvas.line=ln;canvas.accent=a;canvas.text=t;
         favorites.setColour(juce::ListBox::backgroundColourId,p);favorites.setColour(juce::ListBox::outlineColourId,ln);
         for(auto* l:{&favoritesLabel,&recentLabel,&pointLabel,&fieldLabel,&status,&origin})l->setColour(juce::Label::textColourId,t);
         for(auto* e:{&fieldName,&pointName}){e->setColour(juce::TextEditor::backgroundColourId,p);e->setColour(juce::TextEditor::textColourId,t);e->setColour(juce::TextEditor::outlineColourId,ln);e->applyColourToAllText(t,true);}
@@ -92,7 +92,7 @@ public:
     void paint(juce::Graphics& g)override{g.fillAll(bg);g.setColour(text.withAlpha(.7f));g.setFont(juce::FontOptions(13));
         g.drawFittedText(utf("XY = Bedienadresse, nicht Klangveränderung. Ganze Spielarten wechseln an musikalischen Grenzen.\nUNRUHE und DICHTE bleiben live. HARMONIE HALTEN hält im CUSTOM-Feld die aktuelle Spielart.\nLeeres Feld: keine automatische Musik. Manuelle Spielweisen und Instrumentengrenzen gelten weiterhin."),20,getHeight()-76,getWidth()-40,60,juce::Justification::topLeft,3);}
     void resized()override{
-        fieldLabel.setBounds(20,6,350,24);close.setBounds(getWidth()-188,6,168,34);
+        fieldLabel.setBounds(20,6,350,24);close.setBounds(getWidth()-160,44,140,34);
         fields.setBounds(20,44,220,26);fieldName.setBounds(250,44,280,26);
         newField.setBounds(540,44,116,26);removeField.setBounds(664,44,146,26);save.setBounds(820,44,106,26);load.setBounds(934,44,90,26);
         const int square=std::min(430,getHeight()-178);canvas.setBounds(350,88,square,square);
