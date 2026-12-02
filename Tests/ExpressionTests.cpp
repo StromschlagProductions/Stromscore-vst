@@ -34,7 +34,18 @@ int main(){using namespace composition;using namespace musicaltime;
  auto shortA=longTone.target({},.8f,false,false,false),shortB=longTone.target(2*quarter,.8f,false,false,false);CHECK(shortA==shortB);
  longTone.attack(quarter,5*quarter,75,true);CHECK(longTone.begin==Tick{}&&longTone.end==5*quarter);
  longTone.attack(quarter,2*quarter,70,false);CHECK(longTone.begin==quarter&&longTone.end==2*quarter);
- ExpressionChannel channel;auto a=channel.approach({.6f,.9f},{});auto b=channel.approach({1.f,.4f},expressionPulse);CHECK(b[0]-a[0]<=.018f&&a[1]-b[1]<=.026f);
+ ExpressionChannel channel;auto a=channel.approach({.6f,.9f},{});auto b=channel.approach({1.f,.4f},expressionPulse);CHECK(b[0]-a[0]<=ExpressionChannel::maxRate[0]*float(expressionPulse.value)/960+.00001f&&a[1]-b[1]<=ExpressionChannel::maxRate[1]*float(expressionPulse.value)/960+.00001f);
+ // Six musically grounded shapes, strong/quiet separation, no per-hit short swell.
+ std::set<ExpressionShape> kinds;
+ for(int kind=0;kind<6;++kind){ExpressionGesture g;const auto duration=(kind==5?12:4)*quarter;g.attack({},duration,kind==4?110:80,false);g.intention(kind==1?1:kind==2?-1:0);
+  auto initial=g.target({},.5f,kind!=4,kind==4,kind==0);kinds.insert(g.shape);
+  for(Tick t{};t<=duration;t+=Tick{30}){const auto v=g.target(t,.5f,kind!=4,kind==4,kind==0);for(float x:v)CHECK(std::isfinite(x)&&x>=0&&x<=1);if(kind==0)CHECK(v==initial);}
+ }
+ CHECK(kinds.size()==6);
+ {ExpressionGesture g;g.attack({},4*quarter,80,false);const auto quiet=g.target(quarter,.1f,true,false,false),strong=g.target(quarter,.95f,true,false,false);CHECK(strong[0]-quiet[0]>.5f);}
+ {ExpressionGesture g;g.attack({},4*quarter,80,false);const auto before=g.target(2*quarter,.7f,true,false,false);g.attack(2*quarter,8*quarter,80,true);const auto after=g.target(2*quarter,.7f,true,false,false);CHECK(before==after);}
+ {ExpressionGesture g;g.attack({},quarter,80,false);g.phrase({},4*quarter,1);const auto before=g.target(2*quarter,.7f,true,false,false);g.attack(2*quarter,3*quarter,80,false);g.phrase({},4*quarter,1);CHECK(g.target(2*quarter,.7f,true,false,false)==before);}
+ {ExpressionGesture g;g.attack({},4*quarter,80,false);const auto before=g.target(4*quarter,.7f,true,false,false);g.attack(4*quarter,8*quarter,80,true);g.phrase(4*quarter,8*quarter,1);CHECK(g.target(4*quarter,.7f,true,false,false)==before);}
  for(int style=0;style<8;++style){
   for(bool drive:{false,true}){auto off=render(style,false,128,false,drive),on=render(style,true,128,false,drive);CHECK(off.cc.empty()&&!on.cc.empty());if(off.notes!=on.notes){std::cerr<<"note mismatch style="<<style<<" drive="<<drive<<" off="<<off.notes.size()<<" on="<<on.notes.size()<<"\n";auto pair=std::mismatch(off.notes.begin(),off.notes.end(),on.notes.begin(),on.notes.end());auto print=[](Row r){std::cerr<<std::get<0>(r)<<","<<std::get<1>(r)<<","<<std::get<2>(r)<<","<<std::get<3>(r)<<"\n";};if(pair.first!=off.notes.end())print(*pair.first);if(pair.second!=on.notes.end())print(*pair.second);}CHECK(off.notes==on.notes);auto other=render(style,true,1024,false,drive);CHECK(on.notes==other.notes&&on.cc==other.cc);}
   auto shared=render(style,true,256,true);CHECK(!shared.cc.empty());

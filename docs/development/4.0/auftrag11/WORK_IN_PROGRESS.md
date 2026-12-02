@@ -1,0 +1,30 @@
+# Auftrag 11 – gesicherter Arbeitsstand
+
+Vollständiger Auftrag liegt unter REQUEST.md; keine erneute Grundlagenforschung.
+Basis74e7db5, Forschungscommit5fbb591. Nur develop/stromscore-4.0.
+
+Umgesetzt, noch in gezielter Prüfung:
+- CallOut-Timer behält modal gestapelten Eltern-Callout bei ComboBox-Popup.
+- Custom-Dragentwurf wird während gedrückter Maus nicht vom Timer ersetzt;
+  Drop schreibt nur den gewählten Punkt und prüft den Dokumentzustand.
+- Scrollbare umgekehrt chronologische Merkliste mit Auswahl nach Material-ID,
+  größere ZURÜCK-Schaltfläche, Namens-/Herkunftsanzeige, Raster und UTF-8-Texte.
+- Neue getrennte Energie-/Phrasen-/Artikulationsziele, feste musikalische
+  Hermite-Stützpunkte für sechs Gesten, stabile Pedal-/Kurzartikulationen.
+  Geplante Motiv-/Linienfenster und harmonische Phrasengrenzen weiterverwendet;
+  gebundene Fortsetzung ohne Phasenneunormierung. CC am tatsächlichen Einsatz.
+- Ausgabeinitialisierung vor Note-on erst nach allen musikalischen Verbrauchern
+  ordnen, damit Pop-Motivaufnahme keine verschobenen Ereignisindizes liest.
+
+32/32 Vorher-/Nachher-Renderings: geordnete Noten, Notenenden, Velocity und
+Ausgänge exakt gleich. Acht MIDI-A/B-Paare und 19 vollständige Rollenkurven
+archiviert. Neue CC-Ausgabe tickgleich über 128/512 Samples; zwei bereits im
+Referenzstand bestehende Sample-Rundungen von höchstens einem Sample dokumentiert.
+
+Neuer Kerntest bestand bereits für acht Stile, Notenneutralität, Blockgrößen,
+Transport und sechs Gestentypen. Aktueller abschließender Build läuft; danach
+OS-Maus-GUItest (alle16 Kanäle/echte Popups/mehrere Timer während Drag), bestehende
+gezielte Prozessor-/LIVE-Tests, vollständige A/B-Kurven und MIDI-Notenregressionen.
+Tests/Revision11GuiTests.h verwendet echte OS-Mausereignisse (XTest/Windows user32).
+Windows-Testbuild inklusive gezielter Tests und pluginval8 ausdrücklich beauftragt.
+Keine komplette Linux-/Sanitizer-Abnahme. Kein Release/Tag.

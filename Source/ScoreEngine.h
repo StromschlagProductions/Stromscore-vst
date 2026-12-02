@@ -299,7 +299,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteRetireEnds={};favoriteChanged=favoriteKeepHarmony=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteRetireEnds={};favoriteChanged=favoriteKeepHarmony=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -783,7 +783,7 @@ public:
             }
             releaseAt(when,offset,out);
             capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
-            if(expressionEvent){dynamicsCc(expressionAt,locate(expressionAt),s,offset,out);expressionCursor=expressionAt+musicaltime::Tick{1};}
+            if(expressionEvent||(s.dynamics&&expressionDirty)){const auto ccTime=musicaltime::fromQuarters(when);dynamicsCc(ccTime,locate(ccTime),s,offset,out);if(expressionEvent)expressionCursor=expressionAt+musicaltime::Tick{1};}
             // State changes may register future sources, never retroactive ones.
             auto nominalFloor=execution::floorTime(when);
             while(musicaltime::toQuarters(nominalFloor)<=when+1e-12)nominalFloor+=musicaltime::Tick{1};
@@ -793,6 +793,7 @@ public:
             rhythmCursor=std::max(rhythmCursor,grooveFloor);
         }
         capturePerformance(samplePpq,ppqEnd,samplesPerQuarter,s,out);
+        if(s.dynamics)orderExpressionAtAttacks(out,eventBegin);
         lastPpqEnd = ppqEnd;
         cur = nullptr;
     }
@@ -2740,6 +2741,16 @@ private:
             expressionGestures[o].begin=musicaltime::fromQuarters(performed(voice(o).recurrence.plan.begin,currentTiming));
         if(o==OutMelody&&leadEvent.ready)
             expressionGestures[o].begin=musicaltime::fromQuarters(performed(leadEvent.begin,currentTiming));
+        int contour=0;
+        if(melodic&&voice(o).recurrence.plan.active){const auto& figure=voice(o).recurrence.plan.figure;if(figure.count>1)contour=figure.notes[figure.count-1].interval-figure.notes[0].interval;}
+        else if(o==OutMelody&&leadEvent.ready&&leadEvent.figure.tones>1)contour=leadEvent.figure.pitches[leadEvent.figure.tones-1]-leadEvent.figure.pitches[0];
+        else if(melodic&&voice(o).note>=0)contour=note-sounding(o,voice(o).note);
+        else if(o==OutPadLong){auto colour=[](int type){const auto& shape=kShapes[type];int colour=0;for(int n=0;n<shape.n;++n){const int iv=shape.iv[n]%12;colour+=iv==1||iv==6||iv==11?2:iv==2||iv==10?1:0;}return colour;};contour=colour(curNextType)-colour(curType);}
+        if(melodic&&voice(o).recurrence.plan.active){const auto& plan=voice(o).recurrence.plan;expressionGestures[o].phrase(musicaltime::fromQuarters(performed(plan.begin,currentTiming)),musicaltime::fromQuarters(performed(plan.end,currentTiming)),contour);}
+        else if(o==OutMelody&&leadEvent.ready)expressionGestures[o].phrase(musicaltime::fromQuarters(performed(leadEvent.begin,currentTiming)),musicaltime::fromQuarters(performed(leadEvent.end(),currentTiming)),contour);
+        else if(o==OutPadLong){auto& gesture=expressionGestures[o];gesture.phrase(std::max(gesture.begin,locate(nowTime).phraseStartTime),gateEnd,contour);}
+        else expressionGestures[o].intention(contour);
+        expressionDirty=true;
         receipt.admitted=true;receipt.note=note;
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
     }
@@ -4152,11 +4163,22 @@ private:
         else counterLine (time, p, s, offset, chordStart || enterNow[kGegenstimme], out);
     }
 
+    static void orderExpressionAtAttacks(EventList& out,int first){
+        // All musical consumers (notably Pop hook recording) finish before this
+        // output-only permutation. Stable note order and equal-offset groups only.
+        for(int i=first;i<out.size;++i)if(out.events[static_cast<size_t>(i)].type){
+            const auto value=out.events[static_cast<size_t>(i)];int begin=i;
+            while(begin>first&&out.events[static_cast<size_t>(begin-1)].offset==value.offset)--begin;
+            int at=i;for(int n=begin;n<i;++n)if(!out.events[static_cast<size_t>(n)].type&&out.events[static_cast<size_t>(n)].velocity){at=n;break;}
+            if(at<i){for(int n=i;n>at;--n)out.events[static_cast<size_t>(n)]=out.events[static_cast<size_t>(n-1)];out.events[static_cast<size_t>(at)]=value;}
+        }
+    }
     void resetCc() { lastDynamicsId = lastExpressionId = -1; for (auto& v : lastCc) v = -1; for (auto& v : lastExpr) v = -1; }
     bool outputSounding (int output) const
     {for(int i=0;i<numActive;++i)if(active[i].out==output)return true;return false;}
     void dynamicsCc(musicaltime::Tick time,const Pos&,const Settings& s,int offset,EventList& out)
     {
+        expressionDirty=false;
         if(lastDynamicsId!=s.ccDynamics||lastExpressionId!=s.ccExpression)
         {resetCc();lastDynamicsId=s.ccDynamics;lastExpressionId=s.ccExpression;}
         for(int channel=1;channel<=16;++channel){
@@ -4411,8 +4433,8 @@ private:
             noteOn(OutCounter,n.pitch,static_cast<int>(50+35*layerY(s,kGegenstimme))+(i==0&&s.z>=.5f?6:0),n.end,offset,out);
             if(outputSounding(OutCounter)){
                 auto& gesture=expressionGestures[OutCounter];
-                gesture.begin=musicaltime::fromQuarters(performed(plan.begin,execution::Timing::groove));
-                gesture.end=musicaltime::fromQuarters(performed(plan.breath,execution::Timing::groove));
+                gesture.phrase(musicaltime::fromQuarters(performed(plan.begin,execution::Timing::groove)),
+                    musicaltime::fromQuarters(performed(plan.breath,execution::Timing::groove)),plan.goal-plan.notes[0].pitch);
             }
             if(!chase)releaseOthers(OutCounter,n.pitch,offset,out);
             voice(OutCounter).note=n.pitch;
@@ -4551,6 +4573,7 @@ private:
     musicaltime::Tick exitStep[kNumLayers] {}, exitUntil[kNumLayers] {};
     bool ccWasEnabled = false;
     int lastDynamicsId = -1, lastExpressionId = -1;
+    bool expressionDirty=false;
     std::array<composition::ExpressionGesture,kNumOutputs> expressionGestures{};
     std::array<composition::ExpressionChannel,16> expressionChannels{};
     int lastCc[17] {}, lastExpr[17] {};   // je MIDI-Kanal (1 ... 16)

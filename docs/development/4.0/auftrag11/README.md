@@ -1,21 +1,20 @@
-# Auftrag 11 – vorliegende Forschungsergänzung
+# Auftrag 11 – Ausdruck und Custom-Bedienung
 
-[CC_EXPRESSION_RESEARCH.md](CC_EXPRESSION_RESEARCH.md) enthält den Quellenabgleich,
-Messverfahren, vollständige Daten-/Kurvennachweise, konkrete Enginegrenzen und
-abgeleitete musikalische/mathematische Regeln.
+Der vollständige Auftrag ist unter [REQUEST.md](REQUEST.md) archiviert.
+Die abgeschlossene Forschung aus Commit `5fbb591` wurde für die Umsetzung
+verwendet und nicht erneut durchgeführt.
 
-Diese Arbeit basiert auf der nach Auftrag 10 vorliegenden Windows-geprüften
-Pluginreferenz `74e7db5`. Der vollständige ursprüngliche Auftrag 11 ist im aktuellen
-Chat-/Repositorybestand nicht enthalten. Die Nutzerergänzung verlangt ausdrücklich,
-dessen weitere Anforderungen unverändert zu erhalten; deshalb hier keine unbekannten
-weiteren Anforderungen oder fertige Gesamtimplementierung behaupten.
+- [Forschungsbericht](CC_EXPRESSION_RESEARCH.md): echte Aufführungsdaten,
+  Quellen, getrennte Messwerte und musikalische Modellannahmen.
+- [Referenzkurven](research/REFERENCE_CC_CURVES.pdf).
+- [Vollständige Engine-A/B-Kurven](validation/EXPRESSION11_FULL_CURVES.pdf),
+  zugehörige rohe Ereignis-CSV und `FULL_CURVE_METRICS.json`.
+- [MIDI-A/B-Hörbeispiele](validation/EXPRESSION11_MIDI_AB.zip).
+- `validation/ENGINE_REGRESSION.json`: 32 exakte Notenregressionen gegen
+  `74e7db5`, neue CC-Verläufe bei verschiedenen Blockgrößen.
+- [Gesicherter Zwischenstand](WORK_IN_PROGRESS.md); Abschlussbericht und
+  Windows-Prüfergebnisse werden nach den tatsächlichen Prüfungen ergänzt.
 
-Abgeschlossen: echte frei verfügbare MIDI-Dateien herunterladen und auswerten,
-Library-Standardzuordnungen prüfen, fehlende Controller unbekannt lassen,
-Grunddynamik/Phrase/Artikulation auseinanderhalten, gegenwärtige Kurven vergleichen,
-weiche musikalische Stützpunkte und konkrete Abnahmekriterien ableiten.
-
-Noch offen: vollständigen Auftrag 11 ergänzen, dann erst integrierte Runtime-
-Überarbeitung und deren gezielte musikalische/technische Prüfung abschließen.
-Keine neue GUI, keine neue Kompositionsfunktion, kein separater Pluginbuild.
-Original-MIDIs verbleiben im lokalen Cache; URLs und SHA-256 im Manifest.
+Originale fremde MIDI-Dateien verbleiben im lokalen Cache; URLs und SHA-256
+stehen im Forschungsmanifest. Keine Änderung des Custom-Dateiformats,
+der LIVE-Schnittstelle oder des musikalischen Notenmaterials.

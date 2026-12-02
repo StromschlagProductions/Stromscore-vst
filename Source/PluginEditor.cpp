@@ -630,6 +630,7 @@ class CcRangePanel final : public juce::Component
 public:
     CcRangePanel (StromscoreProcessor& p, int initial) : processor (p)
     {
+        setComponentID("cc-range-panel"); channel.setComponentID("cc-range-channel");
         setSize (500, 286);
         addAndMakeVisible (channel); for (int ch = 1; ch <= 16; ++ch) channel.addItem (p.ccChannelDescription (ch), ch);
         addAndMakeVisible (enabled); enabled.setButtonText (u8 ("CC-Ausgabe für alle Kanäle"));
@@ -642,7 +643,7 @@ public:
             addAndMakeVisible (labels[i]); addAndMakeVisible (values[i]);
             labels[i].setText (i == 0 ? "Dynamik von" : i == 1 ? "bis" : i == 2 ? "Ausdruck von" : "bis", juce::dontSendNotification);
             values[i].setSliderStyle (juce::Slider::LinearHorizontal); values[i].setTextBoxStyle (juce::Slider::TextBoxRight, false, 44, 24);
-            values[i].setRange (0, 127, 1);
+            values[i].setRange (0, 127, 1);values[i].setComponentID("cc-range-value-"+juce::String(i));
         }
         channel.onChange = [this] { attach(); };
         channel.setSelectedId (juce::jlimit (1, 16, initial), juce::dontSendNotification); attach();
@@ -1503,7 +1504,9 @@ void StromscoreEditor::timerCallback()
     if(pad.customField!=isCustom||customUiRevision!=processor.customRevision.load()){
         pad.customField=isCustom;const auto l=processor.customLibrary();pad.customPoints=l.fields[l.active];customUiRevision=processor.customRevision.load();pad.repaint();
     }
-    if(calloutWindow&&!calloutWindow->isCurrentlyModal())closeOwnedCallout();
+    // A child ComboBox popup temporarily owns the foreground modal slot.
+    // Keep our owned parent alive until it actually leaves the modal stack.
+    if(calloutWindow&&!calloutWindow->isCurrentlyModal(false))closeOwnedCallout();
     updateInterpretationStatus();
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     const float drumPulse=processor.drumActivity.exchange(0.0f);
