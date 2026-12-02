@@ -1,0 +1,347 @@
+build	Gebaute VST3-Version pruefen	﻿2026-12-02T08:22:24.2807586Z ##[group]Run $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2808276Z $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2808799Z $metadata = Get-Content "$bundle/Contents/Resources/moduleinfo.json" -Raw
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2809278Z $match = [regex]::Match($metadata, '"Version"\s*:\s*"([^"]+)"')
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2809685Z $allowed = '^' + [regex]::Escape($env:STROMSCORE_VERSION) + '(\.0){0,2}$'
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2810244Z if (-not $match.Success -or $match.Groups[1].Value -notmatch $allowed) { throw "VST3-Metadaten passen nicht zu VERSION" }
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2810868Z $native = (Get-Item "$bundle/Contents/x86_64-win/Stromscore.vst3").VersionInfo
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2811324Z foreach ($value in @($native.FileVersion, $native.ProductVersion)) {
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2811845Z   if ($value -notmatch $allowed) { throw "Windows-Binaerversion $value passt nicht zu VERSION" }
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2812325Z }
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2812677Z Write-Host "VST3 und Windows-Binaerdatei entsprechen $env:STROMSCORE_VERSION"
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2873225Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2873622Z env:
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2873861Z   RELEASE_COMMIT: 
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2874084Z   TARGETED_DEV: true
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2874292Z   STROMSCORE_VERSION: 4.0
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2874648Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.2874983Z ##[endgroup]
+build	Gebaute VST3-Version pruefen	2026-12-02T08:22:24.6135794Z VST3 und Windows-Binaerdatei entsprechen 4.0
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	﻿2026-12-02T08:22:24.6679688Z ##[group]Run $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live))$'
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6682200Z $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live))$'
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6683557Z New-Item -ItemType Directory -Force dev-validation | Out-Null
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6684061Z $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6684611Z if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6685006Z $inventory | Set-Content dev-validation/tests.json
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6685484Z if (($inventory | ConvertFrom-Json).tests.Count -ne 28) { throw "Erwartet: genau 28 gezielte Funktionstests" }
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6686050Z git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6686550Z git diff --exit-code 74e7db5 -- Source data Tests tools CMakeLists.txt VERSION
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6687161Z if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem beauftragten Stand 74e7db5 entsprechen" }
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6687704Z Copy-Item docs/development/4.0/TESTBUILD_10.md dev-validation/
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6688126Z Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6689014Z ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "D:\a\Stromscore-vst\Stromscore-vst/dev-validation/results.xml"
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6689764Z if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6748027Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6748375Z env:
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6748584Z   RELEASE_COMMIT: 
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6748804Z   TARGETED_DEV: true
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6749400Z   STROMSCORE_VERSION: 4.0
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6749698Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:24.6750005Z ##[endgroup]
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:25.7090153Z Test project D:/a/Stromscore-vst/Stromscore-vst/build
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:25.7169550Z       Start 14: BassTransitions
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:28.3696663Z  1/28 Test #14: BassTransitions ..................   Passed    2.65 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:28.3751563Z       Start 15: Alternatives_baseline
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:29.9261025Z  2/28 Test #15: Alternatives_baseline ............   Passed    1.55 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:29.9265788Z       Start 16: Alternatives_decisions
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:41.6024782Z  3/28 Test #16: Alternatives_decisions ...........   Passed   11.67 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:22:41.6030118Z       Start 17: Alternatives_constraints
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:24.0169329Z  4/28 Test #17: Alternatives_constraints .........   Passed   42.41 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:24.0175954Z       Start 18: Alternatives_lifecycle
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:35.3241849Z  5/28 Test #18: Alternatives_lifecycle ...........   Passed   11.31 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:35.3246901Z       Start 19: AutonomousSelection
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:36.6691800Z  6/28 Test #19: AutonomousSelection ..............   Passed    1.34 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:36.6696736Z       Start 20: HarmonyLock
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:57.5239674Z  7/28 Test #20: HarmonyLock ......................   Passed   20.85 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:23:57.5245851Z       Start 21: MusicalExpression
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:06.9540225Z  8/28 Test #21: MusicalExpression ................   Passed    9.43 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:06.9545027Z       Start 22: CustomIdentity
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:13.0774810Z  9/28 Test #22: CustomIdentity ...................   Passed    6.12 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:13.0780766Z       Start 23: CompositionDensity
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:31.7799716Z 10/28 Test #23: CompositionDensity ...............   Passed   18.70 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:31.7806199Z       Start 24: CompositionDensityMaximum
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:32.5804690Z 11/28 Test #24: CompositionDensityMaximum ........   Passed    0.80 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:32.5809221Z       Start 25: Development_memory
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:33.1319805Z 12/28 Test #25: Development_memory ...............   Passed    0.55 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:33.1324171Z       Start 26: Development_determinism
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:39.6815459Z 13/28 Test #26: Development_determinism ..........   Passed    6.55 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:39.6820122Z       Start 27: Development_constraints
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:50.4778478Z 14/28 Test #27: Development_constraints ..........   Passed   10.80 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:50.4785160Z       Start 28: Development_lifecycle
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:55.2440660Z 15/28 Test #28: Development_lifecycle ............   Passed    4.76 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:55.2445241Z       Start 29: MusicalState
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:58.6333788Z 16/28 Test #29: MusicalState .....................   Passed    3.39 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:58.6338501Z       Start 69: ProcessorOwnership
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:59.0477484Z 17/28 Test #69: ProcessorOwnership ...............   Passed    0.41 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:24:59.0482057Z       Start 72: ProcessorState
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:01.3884065Z 18/28 Test #72: ProcessorState ...................   Passed    2.34 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:01.3889323Z       Start 76: ProcessorStylesV4
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:02.6933391Z 19/28 Test #76: ProcessorStylesV4 ................   Passed    1.30 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:02.6938536Z       Start 80: ProcessorCustomStyle
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:05.8364944Z 20/28 Test #80: ProcessorCustomStyle .............   Passed    3.14 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:05.8370097Z       Start 81: ProcessorDensity
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:07.3257397Z 21/28 Test #81: ProcessorDensity .................   Passed    1.49 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:07.3262180Z       Start 82: ProcessorHarmonyLock
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:08.0930802Z 22/28 Test #82: ProcessorHarmonyLock .............   Passed    0.77 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:08.0935811Z       Start 83: ProcessorAlternatives
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:09.5246250Z 23/28 Test #83: ProcessorAlternatives ............   Passed    1.43 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:09.5251419Z       Start 84: ProcessorAlternativesGui
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:12.5522377Z 24/28 Test #84: ProcessorAlternativesGui .........   Passed    3.03 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:12.5527127Z       Start 85: ProcessorBassTransitions
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:13.5136888Z 25/28 Test #85: ProcessorBassTransitions .........   Passed    0.96 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:13.5141528Z       Start 88: ProcessorLive
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:15.0831898Z 26/28 Test #88: ProcessorLive ....................   Passed    1.57 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:15.0836500Z       Start 89: ProcessorExpression
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:15.9907521Z 27/28 Test #89: ProcessorExpression ..............   Passed    0.91 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:15.9912335Z       Start 90: ProcessorCcOutput
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:18.1990880Z 28/28 Test #90: ProcessorCcOutput ................   Passed    2.21 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:18.2002686Z 
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:18.2002911Z 100% tests passed out of 28
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:18.2003127Z 
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 10	2026-12-02T08:25:18.2003285Z Total Test time (real) = 172.48 sec
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	﻿2026-12-02T08:25:24.7127998Z ##[group]Run node Tests/live10.integration.mjs "build/ProcessorTests_artefacts/Release/ProcessorTests.exe" > dev-validation/live-results.json 2> dev-validation/live-stderr.txt
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7129610Z node Tests/live10.integration.mjs "build/ProcessorTests_artefacts/Release/ProcessorTests.exe" > dev-validation/live-results.json 2> dev-validation/live-stderr.txt
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7130401Z if ($LASTEXITCODE -ne 0) { throw "LIVE-Ende-zu-Ende-Pruefung fehlgeschlagen" }
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7130903Z $result = Get-Content dev-validation/live-results.json -Raw | ConvertFrom-Json
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7131484Z if (-not $result.passed -or $result.groups.Count -ne 9) { throw "Erwartet: neun bestandene echte LIVE-Pruefgruppen" }
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7197175Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7197521Z env:
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7197728Z   RELEASE_COMMIT: 
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7197944Z   TARGETED_DEV: true
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7198240Z   STROMSCORE_VERSION: 4.0
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7198533Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-02T08:25:24.7198850Z ##[endgroup]
+build	Stabilitaetstest (pluginval)	﻿2026-12-02T08:25:37.7231121Z ##[group]Run curl.exe -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7231955Z curl.exe -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7232493Z Expand-Archive pluginval.zip -DestinationPath pluginval
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7232817Z $logDir = Join-Path (Get-Location) "pluginval-logs"
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7233136Z New-Item -ItemType Directory -Force $logDir | Out-Null
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7233422Z $stdout = Join-Path $logDir "stdout.txt"
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7233680Z $stderr = Join-Path $logDir "stderr.txt"
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7234042Z $bundle = (Resolve-Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3").Path
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7234554Z $arguments = @("--strictness-level", "8", "--output-dir", ('"' + $logDir + '"'), "--validate", ('"' + $bundle + '"'))
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7235340Z # Windows-GUI-Programme muessen explizit abgewartet werden. Ein gestarteter Prozess ist kein Testergebnis.
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7236179Z $process = Start-Process -FilePath (Resolve-Path "pluginval/pluginval.exe").Path -ArgumentList $arguments -Wait -PassThru -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7237035Z $output = (Get-Content $stdout -Raw -ErrorAction SilentlyContinue) + "`n" + (Get-Content $stderr -Raw -ErrorAction SilentlyContinue)
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7237472Z Write-Output $output
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7237818Z $reports = Get-ChildItem $logDir -Filter *.txt | ForEach-Object { Get-Content $_.FullName -Raw }
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7238215Z $combined = $output + "`n" + ($reports -join "`n")
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7238579Z if ($process.ExitCode -ne 0) { throw "pluginval Exitcode $($process.ExitCode)" }
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7239114Z if ($combined -match '(?m)(FAILED!!|^\s*\*{3} FAILED|^\s*FAILURE\s*$|!!! Test \d+ failed)') { throw "pluginval meldet fehlgeschlagene Tests" }
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7239700Z if ($combined -notmatch '(?m)^SUCCESS\s*$') { throw "pluginval hat keinen vollstaendigen Erfolg gemeldet" }
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7294390Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7294675Z env:
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7294833Z   RELEASE_COMMIT: 
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7294999Z   TARGETED_DEV: true
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7295172Z   STROMSCORE_VERSION: 4.0
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7295413Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:37.7295663Z ##[endgroup]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8484685Z Started validating: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8485885Z Random seed: 0x10071a2
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8486162Z Validation started
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8486656Z Strictness level: 8
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8487100Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8488319Z Starting tests in: pluginval / Scan for plugins located in: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8489126Z Num plugins found: 1
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8489292Z 
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8489501Z Testing plugin: VST3-Stromscore-3936c440-bcf66020
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8489876Z Stromschlag Audio: Stromscore v4.0
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8490697Z Completed tests in pluginval / Scan for plugins located in: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8491539Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8492045Z Starting tests in: pluginval / Open plugin (cold)...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8492807Z Completed tests in pluginval / Open plugin (cold)
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8493348Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8495819Z Starting tests in: pluginval / Open plugin (warm)...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8496216Z Running tests 1 times
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8496605Z Completed tests in pluginval / Open plugin (warm)
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8497140Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8497567Z Starting tests in: pluginval / Plugin info...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8497739Z 
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8497840Z Plugin name: Stromscore
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8498047Z Alternative names: Stromscore
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8498264Z SupportsDoublePrecision: no
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8498474Z Reported latency: 0
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8498651Z Reported taillength: 0.3
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8498889Z Completed tests in pluginval / Plugin info
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8499193Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8499789Z Starting tests in: pluginval / Plugin programs...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8500157Z Num programs: 0
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8500699Z All program names checked
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8501087Z Completed tests in pluginval / Plugin programs
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8501572Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8502024Z Starting tests in: pluginval / Editor...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8502410Z Completed tests in pluginval / Editor
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8502875Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8503440Z Starting tests in: pluginval / Open editor whilst processing...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8504020Z Completed tests in pluginval / Open editor whilst processing
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8504552Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8505038Z Starting tests in: pluginval / Audio processing...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8505534Z Testing with sample rate [44100] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8506031Z Testing with sample rate [44100] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8506537Z Testing with sample rate [44100] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8507040Z Testing with sample rate [44100] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8507555Z Testing with sample rate [44100] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8508047Z Testing with sample rate [48000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8508567Z Testing with sample rate [48000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8509061Z Testing with sample rate [48000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8509585Z Testing with sample rate [48000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8510104Z Testing with sample rate [48000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8510610Z Testing with sample rate [96000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8511103Z Testing with sample rate [96000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8511606Z Testing with sample rate [96000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8512084Z Testing with sample rate [96000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8512879Z Testing with sample rate [96000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8513395Z Completed tests in pluginval / Audio processing
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8513896Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8514470Z Starting tests in: pluginval / Non-releasing audio processing...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8514983Z Testing with sample rate [44100] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8515445Z Testing with sample rate [44100] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8515926Z Testing with sample rate [44100] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8516413Z Testing with sample rate [44100] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8516897Z Testing with sample rate [44100] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8517394Z Testing with sample rate [48000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8517860Z Testing with sample rate [48000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8518355Z Testing with sample rate [48000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8518832Z Testing with sample rate [48000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8520272Z Testing with sample rate [48000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8520790Z Testing with sample rate [96000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8521289Z Testing with sample rate [96000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8521789Z Testing with sample rate [96000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8522275Z Testing with sample rate [96000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8522783Z Testing with sample rate [96000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8523354Z Completed tests in pluginval / Non-releasing audio processing
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8523957Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8524484Z Starting tests in: pluginval / Plugin state...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8524952Z Completed tests in pluginval / Plugin state
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8525461Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8526043Z Starting tests in: pluginval / Plugin state restoration...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8526830Z Completed tests in pluginval / Plugin state restoration
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8527376Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8527882Z Starting tests in: pluginval / Automation...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8528483Z Testing with sample rate [44100] and block size [64] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8529221Z Testing with sample rate [44100] and block size [128] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8529940Z Testing with sample rate [44100] and block size [256] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8530649Z Testing with sample rate [44100] and block size [512] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8531359Z Testing with sample rate [44100] and block size [1024] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8532059Z Testing with sample rate [48000] and block size [64] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8533068Z Testing with sample rate [48000] and block size [128] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8533799Z Testing with sample rate [48000] and block size [256] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8534467Z Testing with sample rate [48000] and block size [512] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8535152Z Testing with sample rate [48000] and block size [1024] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8535870Z Testing with sample rate [96000] and block size [64] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8536438Z Testing with sample rate [96000] and block size [128] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8536843Z Testing with sample rate [96000] and block size [256] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8537234Z Testing with sample rate [96000] and block size [512] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8537635Z Testing with sample rate [96000] and block size [1024] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8537962Z Completed tests in pluginval / Automation
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8538269Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8538603Z Starting tests in: pluginval / Editor Automation...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8538940Z Completed tests in pluginval / Editor Automation
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8539255Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8539591Z Starting tests in: pluginval / Automatable Parameters...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8539910Z Completed tests in pluginval / Automatable Parameters
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8540227Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8540515Z Starting tests in: pluginval / Parameters...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8540776Z Completed tests in pluginval / Parameters
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8541064Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8541384Z Starting tests in: pluginval / Background thread state...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8541720Z Completed tests in pluginval / Background thread state
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8542033Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8542547Z Starting tests in: pluginval / Parameter thread safety...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8542859Z Completed tests in pluginval / Parameter thread safety
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8543168Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8543441Z Starting tests in: pluginval / auval...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8543692Z Completed tests in pluginval / auval
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8543969Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8544255Z Starting tests in: pluginval / vst3 validator...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8544605Z INFO: Skipping vst3 validator as validator path hasn't been set
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8544953Z Completed tests in pluginval / vst3 validator
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8545272Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8545559Z Starting tests in: pluginval / Basic bus...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8545821Z Completed tests in pluginval / Basic bus
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8546208Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8546527Z Starting tests in: pluginval / Listing available buses...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8546768Z Inputs:
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8546931Z 	Named layouts: None
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8547110Z 	Discrete layouts: None
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8547285Z Outputs:
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8547448Z 	Named layouts: Mono, Stereo
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8547653Z 	Discrete layouts: Discrete #1
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8547900Z Main bus num input channels: 0
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8548118Z Main bus num output channels: 2
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8548388Z Completed tests in pluginval / Listing available buses
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8548712Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8549015Z Starting tests in: pluginval / Enabling all buses...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8549317Z Completed tests in pluginval / Enabling all buses
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8549623Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8549953Z Starting tests in: pluginval / Disabling non-main busses...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8550293Z Completed tests in pluginval / Disabling non-main busses
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8550611Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8550938Z Starting tests in: pluginval / Restoring default layout...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8551210Z Main bus num input channels: 0
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8551423Z Main bus num output channels: 2
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8551687Z Completed tests in pluginval / Restoring default layout
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8552003Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8552295Z Starting tests in: pluginval / Fuzz parameters...
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8552591Z Completed tests in pluginval / Fuzz parameters
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8552812Z SUCCESS
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8552897Z 
+build	Stabilitaetstest (pluginval)	2026-12-02T08:25:55.8552903Z 
+build	Release-Pruefer testen	﻿2026-12-02T08:25:57.2374838Z ##[group]Run python Tests/ReleaseTests.py
+build	Release-Pruefer testen	2026-12-02T08:25:57.2375190Z python Tests/ReleaseTests.py
+build	Release-Pruefer testen	2026-12-02T08:25:57.2428579Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Release-Pruefer testen	2026-12-02T08:25:57.2428879Z env:
+build	Release-Pruefer testen	2026-12-02T08:25:57.2429038Z   RELEASE_COMMIT: 
+build	Release-Pruefer testen	2026-12-02T08:25:57.2429223Z   TARGETED_DEV: true
+build	Release-Pruefer testen	2026-12-02T08:25:57.2429410Z   STROMSCORE_VERSION: 4.0
+build	Release-Pruefer testen	2026-12-02T08:25:57.2429665Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Release-Pruefer testen	2026-12-02T08:25:57.2429922Z ##[endgroup]
+build	Release-Pruefer testen	2026-12-02T08:26:00.7702785Z .......
+build	Release-Pruefer testen	2026-12-02T08:26:00.7703218Z ----------------------------------------------------------------------
+build	Release-Pruefer testen	2026-12-02T08:26:00.7703555Z Ran 7 tests in 0.036s
+build	Release-Pruefer testen	2026-12-02T08:26:00.7703716Z 
+build	Release-Pruefer testen	2026-12-02T08:26:00.7703789Z OK
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	﻿2026-12-02T08:26:01.7680035Z ##[group]Run python scripts/validate_release.py "Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip" "4.0"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7681017Z python scripts/validate_release.py "Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip" "4.0"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7770452Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7770894Z env:
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7771162Z   RELEASE_COMMIT: 
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7771413Z   TARGETED_DEV: true
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7771691Z   STROMSCORE_VERSION: 4.0
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7772074Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:01.7772476Z ##[endgroup]
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:02.1605971Z ZIP structure, CRC, Windows x64 identity and version verified.
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-02T08:26:02.1606658Z 5d8664c4d6caabcc555e939b779c90b1dac6b9fb2ee76cab95fc1ef725864124  Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Geprueften Testbuild bereitstellen	﻿2026-12-02T08:26:02.2623870Z ##[group]Run actions/upload-artifact@v4
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2624190Z with:
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2624378Z   name: Stromscore-4.0-Testbuild-Windows
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2624820Z   path: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Geprueften Testbuild bereitstellen	Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip.sha256
+build	Geprueften Testbuild bereitstellen	
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2625242Z   if-no-files-found: error
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2625464Z   retention-days: 30
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2625638Z   compression-level: 6
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2625817Z   overwrite: false
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2625986Z   include-hidden-files: false
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2626191Z env:
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2626342Z   RELEASE_COMMIT: 
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2626502Z   TARGETED_DEV: true
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2626679Z   STROMSCORE_VERSION: 4.0
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2626915Z   ZIP_NAME: Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.2627183Z ##[endgroup]
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4187734Z (node:5752) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4188455Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4235770Z Multiple search paths detected. Calculating the least common ancestor of all paths
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4238476Z The least common ancestor is D:\a\Stromscore-vst\Stromscore-vst. This will be the root directory of the artifact
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4239473Z With the provided path, there will be 2 files uploaded
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4242733Z Artifact name is valid!
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.4244073Z Root directory input is valid!
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.8023308Z Beginning upload of artifact content to blob storage
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:02.9163769Z (node:5752) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:03.9492222Z Uploaded bytes 3463600
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:04.0267689Z Finished uploading artifact content to blob storage!
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:04.0268508Z SHA256 digest of uploaded artifact zip is f76da4c781c556d8b94c8496824b300603ece96b37445a63166cffa91521fd83
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:04.0270558Z Finalizing artifact upload
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:04.4613341Z Artifact Stromscore-4.0-Testbuild-Windows.zip successfully finalized. Artifact ID 15583833267
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:04.4614329Z Artifact Stromscore-4.0-Testbuild-Windows has been successfully uploaded! Final size is 3463600 bytes. Artifact ID is 15583833267
+build	Geprueften Testbuild bereitstellen	2026-12-02T08:26:04.4624990Z Artifact download URL: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46839548319/artifacts/15583833267

@@ -1,3 +1,35 @@
+# Aktuell: STROMSCORE 4.0 DEV – gemeinsamer Windows-Testbuild 01–10
+
+Entwicklungsstand `74e7db5` einschließlich Aufträge 01–10 bereitgestellt.
+Windows-Buildcommit `8e496c0` verändert ausschließlich Workflow/Anleitung;
+Source/Daten/Tests/Tools/CMake/VERSION sind exakt unverändert zu `74e7db5`.
+Ausschließlich `develop/stromscore-4.0`. Keine Runtime-Korrektur nötig.
+
+Windows-Lauf **46839548319 erfolgreich**: 28/28 gezielte CTest-Prüfungen,
+9/9 tatsächliche Node↔Plugin-LIVE-Gruppen mit zwei Instanzen, pluginval Strictness 8,
+7/7 Paketprüfer-Tests und Paketvalidierung. Der unverändert strenge vollständige
+Swing-/Live-/Export-Vergleich ProcessorBassTransitions besteht jetzt auch Windows;
+CC-Ausdruck und LIVE-Neutralität/Bedienung ebenfalls geprüft.
+
+Download: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46839548319/artifacts/15583833267
+Inneres ZIP: `Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip`.
+SHA-256: `5d8664c4d6caabcc555e939b779c90b1dac6b9fb2ee76cab95fc1ef725864124`.
+Artefakt bis 2027-01-01. Windows hat Struktur/CRC/AMD64/Version/Prüfsumme vor Upload
+geprüft. Zusätzlicher lokaler Artefaktdownload durch Proxy-HTTP-CONNECT-403 zum
+Azure-Blob-Host blockiert; keine zweite lokale ZIP-Nachprüfung behaupten.
+CI-Protokolle und bestätigte API-Metadaten erfolgreich ausgelesen/archiviert.
+
+Anleitung: `docs/development/4.0/TESTBUILD_10.md`; Qualifikation/Prüfprotokolle:
+`docs/development/4.0/testbuild10/`. LIVE Standard AUS; MIDI/CC-Menü zur Freigabe.
+Partner-/iPad-Integration weiterhin separat; Vertrag und Client aus Auftrag 10.
+
+Version 4.0 DEV. Kein Release, kein Tag, keine Main-/Homepage-/Bundle-Eingriffe.
+Keine neue Funktion, Architekturuntersuchung oder vollständige Linux-/Sanitizer-
+Wiederholung. Nach Bereitstellung Entwicklungsstopp auf nächsten Auftrag warten.
+Die folgenden Abschnitte sind historische Übergaben.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 10 abgeschlossen
 
 Ausschließlich `develop/stromscore-4.0`, Basis `4753281`. Runtime-Commits `ba94f4c`

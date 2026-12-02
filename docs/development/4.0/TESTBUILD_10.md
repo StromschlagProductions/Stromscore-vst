@@ -5,6 +5,42 @@ Die ergänzende Workflow-/Dokumentationsänderung verändert weder `Source/` und
 `data/` noch die bestehenden Tests, Werkzeuge, CMake-Konfiguration und Version.
 Version bleibt **4.0 DEV**. Kein Release, kein Tag.
 
+## Ergebnis und Download
+
+[Windows-x64-VST3-DEV-Testpaket herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46839548319/artifacts/15583833267)
+
+GitHub-Anmeldung erforderlich; verfügbar bis **1. Januar 2027**. Im Artefakt liegen
+`Stromscore-v4.0-DEV-8e496c0-Windows-VST3.zip` und die SHA-256-Datei.
+Buildcommit **8e496c0**, vollständiger musikalischer und technischer Quellstand
+weiterhin exakt **74e7db5**. Der zusätzliche Commit betrifft nur Workflow/Anleitung.
+
+**Windows vollständig grün:** 28/28 gezielte CTest-Prüfungen, 9/9 echte
+LIVE-Verbindungstestgruppen, pluginval Strictness 8, 7/7 Paketprüfer-Tests und
+Paketvalidierung. Der frühere Swing-/Export-Befund ist in diesem Windows-Lauf
+mit dem vollständigen `ProcessorBassTransitions`-Vergleich bestanden.
+CC-Ausdruck ist durch `MusicalExpression`, `ProcessorExpression` und
+`ProcessorCcOutput` geprüft; die LIVE-Verbindung durch `ProcessorLive` und den
+tatsächlichen Node-Verbindungstest mit zwei Instanzen.
+
+SHA-256 des **inneren Installations-ZIP**:
+
+```text
+5d8664c4d6caabcc555e939b779c90b1dac6b9fb2ee76cab95fc1ef725864124
+```
+
+[CI-Lauf](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46839548319),
+[originale gezielte Prüfartefakte](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46839548319/artifacts/15584885905),
+[pluginval-Protokolle](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46839548319/artifacts/15584471290).
+Dauerhafte Nachweise: [testbuild10/QUALIFICATION.json](testbuild10/QUALIFICATION.json)
+und ausgelesene abgeschlossene CI-Protokolle im selben Verzeichnis.
+
+ZIP-Struktur, CRC, AMD64, VST3-/Windows-Version und Prüfsumme wurden unter Windows
+vor dem Upload geprüft. Ein zusätzlicher Download in die Entwicklungsumgebung
+scheiterte an deren Proxy-Sperre für den Azure-Blob-Artefakthost (HTTP CONNECT 403).
+Deshalb keine Behauptung einer zweiten lokalen ZIP-Nachprüfung. Erfolgreicher
+CI-Lauf, Artefakt-ID, Upload-Digest und nicht abgelaufene Bereitstellung sind über
+die GitHub-API bestätigt. Kein Release und kein Tag.
+
 ## Installation
 
 Studio One schließen. Das innere `Stromscore-v4.0-DEV-…-Windows-VST3.zip` entpacken
@@ -58,5 +94,5 @@ Authentifizierung, TTL und Wiederverbindung ohne Replay.
 
 Dazu Windows-x64-VST3-Build, pluginval Strictness 8, sieben Paketprüfer-Tests,
 Paket-/Versionsprüfung und SHA-256. Die endgültigen Ergebnisse und der Download
-werden nach Abschluss dieses Laufs hier dokumentiert. Ein erzeugtes Artefakt allein
-gilt nicht als bestandene Prüfung. Keine vollständige Linux-/Sanitizer-Abnahme.
+stehen oben. Ein erzeugtes Artefakt allein gilt nicht als bestandene Prüfung.
+Keine vollständige Linux-/Sanitizer-Abnahme.
