@@ -1,3 +1,40 @@
+# Aktuell: Auftrag 11 – CC-Forschungsergänzung gesichert
+
+Pluginreferenz weiterhin `74e7db5`, Dokumentations-/Buildnachweis bis `1dea57b`.
+Ausschließlich develop/stromscore-4.0. Source/Daten/GUI unverändert.
+Der vollständige ursprüngliche Auftrag 11 fehlt im aktuellen Kontext/Repository;
+Nutzer nach den zusätzlichen Anforderungen gefragt. Keine unbekannten Vorgaben
+annehmen, keine vollständige Auftrag-11-Implementierung behaupten.
+
+Echte Quellen-MIDI-Forschung abgeschlossen: 9 Sonuscore-MIDIs plus 1 tatsächlich
+verlinktes Spitfire-MIDI, 226 Spur/Kanal-Ziele, 18.492 rohe Note-ons,
+215.672 CC1- und 62.824 CC11-Ereignisse. 17.227 analysierte Notenpaare nach
+konservativem Tiefnoten-/Keyswitchfilter. CC11 bei Fehlen niemals ergänzen.
+Tempokarte, Ereignisreihenfolge, unbekannte Anfangswerte und Container-Nachläufe
+berücksichtigt. Herstellerstandards verifiziert; tatsächliche gespeicherte
+Patch-Mappings und akustische Lautstärke aus MIDI nicht bekannt.
+
+Bericht/Modellableitung: docs/development/4.0/auftrag11/CC_EXPRESSION_RESEARCH.md.
+Messungen, volle zeitliche CC-Kurven als PDF/SVG/PNG und Original-URL-/Hashmanifest
+unter auftrag11/research/. Original-MIDIs nicht im Git-Repository; Cache aktuell
+/tmp/stromscore-cc-references. Reproduzierbare Skripte analyze_cc_references.py und
+plot_cc_reference_study.py; mido1.3.3, Matplotlib3.10.8. Sieben gezielte Analysetests
+bestanden. Kein Pluginbuild/CI/Sanitizer für diese Forschung.
+
+Wesentliche Befunde: CC1/CC11 werden je nach Vorlage unterschiedlich kombiniert;
+keine universelle gemeinsame/verschobene Welle. Kurze Noten benötigen nicht
+zwangsläufig einen CC-Bogen; Legato kann über Notenanschläge hinweg fortgeführt
+werden. Gegenwärtige normalen CC1-Zielwerte beginnen bei ~84/127; normale CC11-
+Zielkurven ohne Szenenblende etwa113–124/127. Eigene Modellableitung trennt
+Grunddynamik, musikalische Phrasenziele und Artikulation mit weichen begrenzten
+Stützpunkten. Keine neuen Runtimekonstanten festgelegt.
+
+Vor Implementierungsfortsetzung den ursprünglichen vollständigen Auftrag11 lesen.
+Keine separate Architekturuntersuchung, neue GUI oder separaten Build beginnen.
+Die folgenden Abschnitte sind historische Übergaben.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – gemeinsamer Windows-Testbuild 01–10
 
 Entwicklungsstand `74e7db5` einschließlich Aufträge 01–10 bereitgestellt.

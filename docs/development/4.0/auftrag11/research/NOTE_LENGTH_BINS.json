@@ -1,0 +1,94 @@
+{
+  "under_0.5q": {
+    "notes": 13532,
+    "cc1_sampled_within_note_spread": {
+      "n": 6937,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p95": 2.0,
+      "max": 127.0
+    },
+    "cc11_sampled_within_note_spread": {
+      "n": 3502,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p95": 2.0,
+      "max": 22.0
+    }
+  },
+  "0.5_to_2q": {
+    "notes": 2764,
+    "cc1_sampled_within_note_spread": {
+      "n": 2294,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 1.0,
+      "p75": 7.0,
+      "p95": 56.0,
+      "max": 127.0
+    },
+    "cc11_sampled_within_note_spread": {
+      "n": 1462,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p95": 9.95,
+      "max": 103.0
+    }
+  },
+  "2_to_8q": {
+    "notes": 819,
+    "cc1_sampled_within_note_spread": {
+      "n": 607,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 3.0,
+      "median": 12.0,
+      "p75": 31.0,
+      "p95": 75.0,
+      "max": 126.0
+    },
+    "cc11_sampled_within_note_spread": {
+      "n": 352,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 0.0,
+      "median": 3.0,
+      "p75": 26.25,
+      "p95": 89.0,
+      "max": 123.0
+    }
+  },
+  "8q_plus": {
+    "notes": 112,
+    "cc1_sampled_within_note_spread": {
+      "n": 103,
+      "min": 0.0,
+      "p05": 1.0,
+      "p25": 23.0,
+      "median": 39.0,
+      "p75": 53.0,
+      "p95": 83.0,
+      "max": 107.0
+    },
+    "cc11_sampled_within_note_spread": {
+      "n": 81,
+      "min": 0.0,
+      "p05": 0.0,
+      "p25": 29.0,
+      "median": 39.0,
+      "p75": 69.0,
+      "p95": 85.0,
+      "max": 116.0
+    }
+  }
+}
