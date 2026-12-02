@@ -2,7 +2,8 @@
 
 Stand: 2. Dezember 2026. Version **4.0 DEV**, Branch `develop/stromscore-4.0`.
 Referenz: musikalisch geprüfter Stand `74e7db5`; Forschung separat `5fbb591`;
-Umsetzungszwischenstand `498ca4d`. Gemeinsamer Windows-Abschluss noch in Prüfung.
+Umsetzung `498ca4d`/`be024c1`, finale Tests `0f1f580`, Windows-Build **f981bfa**.
+Gezielte lokale und gemeinsame Windows-Abnahme sind abgeschlossen.
 Kein Release und kein Tag.
 
 ## Musikalischer Ausdruck
@@ -124,7 +125,20 @@ unterstützt. Gespeichertes Dateiformat und LIVE-Feldgeometrie sind unverändert
   erfolgreichen GUI-Lauf ebenfalls geprüft.
 - Echter LIVE-Test mit zwei Instanzen: 9/9 Gruppen bestanden, unveränderte
   Schnittstelle, Custom-Geometrie und unabhängige Instanzen.
-- Gemeinsamer Windows-Testbuild: **noch nicht abgeschlossen**; Ergebnisse folgen.
+- Gemeinsamer Windows-Testbuild **f981bfa** vollständig bestanden:29/29 gezielte
+  CTest-Gruppen,9/9 echte LIVE-Gruppen, pluginval Strictness8,7/7 Paketprüfer-Tests,
+  Paketstruktur/CRC/x64/Version. Nativer GUI-Test95,77 Sekunden; gesamte gezielte
+  CTest-Abnahme306,28 Sekunden. [Windows-Ergebnis](auftrag11/validation/WINDOWS_RESULT.json)
+  und [vollständiges Originalprotokoll](auftrag11/validation/WINDOWS_LOG.txt).
+- Produkt-Source und Daten sind identisch zum gesicherten Stand; spätere Commits
+  ergänzen nur Nachweise/Dokumentation. Ein vorheriger Windows-Versuch46962789380
+  wurde für die Korrektur des Testtreibers vorzeitig abgebrochen, nicht als Erfolg gewertet.
+
+[Download und kurze Hörtestanleitung](TESTBUILD_11.md). Der zusätzliche lokale
+Cloud-Rückdownload ist vom signierten Artefaktspeicher mit „Forbidden“ abgewiesen;
+Paketprüfung im Windows-Runner und tatsächlicher Upload sind unabhängig bestätigt.
+Die praktische musikalische Abnahme bleibt beim Anwender. Keine weiteren Funktionen
+begonnen; Entwicklungsstopp auf diesem Stand.
 
 Keine allgemeine Architekturuntersuchung, kein vollständiger Linux-/Sanitizerzyklus.
 Keine Änderung von Notenmaterial, Dichteentscheidungen, Harmonien, Profilvokabular,

@@ -1,31 +1,39 @@
-# Aktuell: Auftrag 11 – lokal abgeschlossen, Windows-Abschluss ausstehend
+# Aktuell: Auftrag 11 abgeschlossen – Windows-Hörabnahme
 
-Branch develop/stromscore-4.0; Forschung5fbb591, Umsetzung498ca4d, finale Produkt-
-Source be024c1 (Source56c79682603c0a5239e59ce4e3af0ba63d624ef7; Daten unverändert).
-Vollständiger Auftrag: docs/development/4.0/auftrag11/REQUEST.md.
-Bericht/Anleitung: IMPLEMENTATION_11.md und TESTBUILD_11.md unter docs/development/4.0.
+Branch develop/stromscore-4.0. Forschung5fbb591; Produkt-Sourcebe024c1,
+Source-Tree56c79682603c0a5239e59ce4e3af0ba63d624ef7; Tests0f1f580.
+Windows-Buildf981bfa: vollständiger Erfolg im Lauf46964661771.
+Download: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46964661771/artifacts/15654671372
+Inneres ZIP: Stromscore-v4.0-DEV-f981bfa-Windows-VST3.zip
+SHA256: 66750c23f39e5735afcbddbe5b98485c9cc0e356abef8d767abc2bc58031f698
 
-32/32 exakte Notenregressionen gegen74e7db5, acht tatsächliche MIDI-A/B-Paare,
-19 vollständige Rollenkurven; zusätzlich8/8 gespeicherte A/B-Notenströme direkt
-verglichen. 17/17 lokale Funktionsprüfungen,9/9 echte LIVE-Gruppen und vollständiger
-OS-Maus-GUItest in beiden Themes/Skalierungen bestanden (alle16 Kanäle, Zustand,
-mehrsekündiger Drag, exakter Drop/Identität, sichtbare Liste). Finale Bildkontrolle
-inklusive UTF-8-Status und heller Checkboxen abgeschlossen.
+29/29 gezielte Windows-CTests,9/9 echte LIVE-Gruppen, pluginval Strictness8,
+7/7 Paketprüfer, ZIP-Struktur/CRC/x64/Version bestanden. Nativer OS-GUItest mit
+allen16 Kanal-Popups, Zustand, zwei Themes/Skalierungen und mehrsekündigem Custom-
+Drag/Drop95,77s bestanden. Lokal17/17 Funktionsgruppen plus finaler nativer GUItest
+und9/9 LIVE-Gruppen bestanden. 32/32 exakte Notenregressionen gegen74e7db5,
+8 identische A/B-Notenströme und19 vollständige Rollenkurven archiviert.
 
-Nur der Testtreiber brauchte zusätzliche Aktivierung/Fokus und menschliche Klickdauer:
-JUCE-Menüschutz250ms, 350-ms-Schrittintervall, Bewegung50ms vor Druck,120ms gehalten.
-Keine Produktänderung dafür. Windows-Lauf46962789380 vor Abschluss abgebrochen;
-abschließender neuer Windows-Lauf46964661771 fürf981bfa läuft bereits:
-29 gezielte Gruppen, LIVE, pluginval8 und Paketprüfung. Guard prüft0f1f580.
-Lokal ist der stabilisierte vollständige GUI-Lauf ebenfalls bestanden.
-GitHub-GET-Status gegebenenfalls mit einmaligem ?fresh=<timestamp>-Query abrufen,
-da wiederholte identische API-URLs hier veraltete Antworten geliefert haben.
+Auftrag: docs/development/4.0/auftrag11/REQUEST.md.
+Bericht: docs/development/4.0/IMPLEMENTATION_11.md.
+Download/Installation/Höranleitung: docs/development/4.0/TESTBUILD_11.md.
+Dauerhafte Originalprotokolle/Job-/Artefaktmetadaten und eigene Ergebnisdatei unter
+auftrag11/validation/WINDOWS_*. Kein erneuter Grundlagen-/Architekturauftrag offen.
+Paket ist im Windows-Runner geprüft, tatsächlicher Upload API-bestätigt. Zusätzliches
+Cloud-Readback wurde vom signierten Artefaktspeicher mitForbidden abgewiesen;
+kein zweiter lokaler Paket-Readback behauptet. GitHub-GET-Status nötigenfalls mit
+?fresh=<timestamp> abrufen (sonst in dieser Cloud teilweise veraltete Cacheantworten).
 
-Keine allgemeine Linux-/Sanitizer-Abnahme, kein Release/Tag, keine neuen Funktionen.
-Source-Musik unverändert außer beauftragter CC-Gestaltung. Dichte, Custom-Dateiformat,
-Identitäten, LIVE-Vertrag und Partnerrepository unverändert. Nach grünem Windows-Lauf:
-Prüfprotokolle/Artefakt-Metadaten dokumentieren, direkten ZIP-Artefaktlink melden,
-Dokumentation committen/pushen und Entwicklungsstopp. Keine erneute Forschung.
+Umgesetzt: musikalisch geplante CC-Stützpunkte statt enger Standardwelle,
+getrennte Energie/Phrase/Artikulation, stabile Pedale/kurze Artikulationen,
+gebundene Fortsetzung, Controller am tatsächlichen Einsatz. Bestehende eigene
+Controller/Reset/Bereiche und gemeinsame Kanäle bleiben erhalten. CC-Callout bei
+Kanal-Popup korrekt, Custom-Drag stabil, ID-basierte Merkliste, größere ZURÜCK-
+Schaltfläche, Raster und UTF-8/Theme-Kontrast. Dichte, Noten, Harmonik, Vokabular,
+Custom-Dateiformat/Identitäten und LIVE-Vertrag unverändert. Kein Partnerrepo geändert.
+
+Version4.0 DEV. Kein Release/Tag, keine vollständige Linux-/Sanitizer-Abnahme.
+Keine weiteren Funktionen beginnen. Entwicklungsstopp für Anwender-Hörabnahme.
 
 Die folgenden Abschnitte sind historische Übergaben.
 

@@ -1,0 +1,145 @@
+{
+  "passed": true,
+  "build_commit": "f981bfaf026578576a09498f0a14ed8341132494",
+  "source_tests_commit": "0f1f580",
+  "source_product_commit": "be024c1",
+  "windows_x64_vst3": true,
+  "targeted_tests": [
+    {
+      "name": "BassTransitions",
+      "seconds": 3.47
+    },
+    {
+      "name": "Alternatives_baseline",
+      "seconds": 1.93
+    },
+    {
+      "name": "Alternatives_decisions",
+      "seconds": 13.44
+    },
+    {
+      "name": "Alternatives_constraints",
+      "seconds": 48.51
+    },
+    {
+      "name": "Alternatives_lifecycle",
+      "seconds": 12.99
+    },
+    {
+      "name": "AutonomousSelection",
+      "seconds": 1.72
+    },
+    {
+      "name": "HarmonyLock",
+      "seconds": 26.61
+    },
+    {
+      "name": "MusicalExpression",
+      "seconds": 12.34
+    },
+    {
+      "name": "CustomIdentity",
+      "seconds": 7.79
+    },
+    {
+      "name": "CompositionDensity",
+      "seconds": 24.2
+    },
+    {
+      "name": "CompositionDensityMaximum",
+      "seconds": 1.02
+    },
+    {
+      "name": "Development_memory",
+      "seconds": 0.75
+    },
+    {
+      "name": "Development_determinism",
+      "seconds": 8.57
+    },
+    {
+      "name": "Development_constraints",
+      "seconds": 14.11
+    },
+    {
+      "name": "Development_lifecycle",
+      "seconds": 6.2
+    },
+    {
+      "name": "MusicalState",
+      "seconds": 4.46
+    },
+    {
+      "name": "ProcessorOwnership",
+      "seconds": 0.42
+    },
+    {
+      "name": "ProcessorState",
+      "seconds": 3.14
+    },
+    {
+      "name": "ProcessorStylesV4",
+      "seconds": 1.31
+    },
+    {
+      "name": "ProcessorCustomStyle",
+      "seconds": 3.93
+    },
+    {
+      "name": "ProcessorDensity",
+      "seconds": 1.6
+    },
+    {
+      "name": "ProcessorHarmonyLock",
+      "seconds": 0.85
+    },
+    {
+      "name": "ProcessorAlternatives",
+      "seconds": 1.64
+    },
+    {
+      "name": "ProcessorAlternativesGui",
+      "seconds": 3.03
+    },
+    {
+      "name": "ProcessorBassTransitions",
+      "seconds": 1.19
+    },
+    {
+      "name": "ProcessorRevision11Gui",
+      "seconds": 95.77
+    },
+    {
+      "name": "ProcessorLive",
+      "seconds": 1.83
+    },
+    {
+      "name": "ProcessorExpression",
+      "seconds": 1.06
+    },
+    {
+      "name": "ProcessorCcOutput",
+      "seconds": 2.34
+    }
+  ],
+  "test_seconds": 306.28,
+  "live_groups": 9,
+  "pluginval_strictness": 8,
+  "package_checker_tests": 7,
+  "zip_structure_crc_x64_version_verified": true,
+  "zip": "Stromscore-v4.0-DEV-f981bfa-Windows-VST3.zip",
+  "inner_zip_sha256": "66750c23f39e5735afcbddbe5b98485c9cc0e356abef8d767abc2bc58031f698",
+  "github_artifact_digest": "sha256:d56219e5028b9faa6820ceaf53594773254119a9c8d3867771a54102c2b1cfc0",
+  "artifact_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46964661771/artifacts/15654671372",
+  "artifact_bytes": 3467940,
+  "expires_at": "2027-01-01T20:50:26Z",
+  "cloud_extra_download": "Forbidden from signed artifact storage; no second local readback claimed. Windows runner validated package before upload; artifact confirmed via API.",
+  "previous_attempt": {
+    "run": 46962789380,
+    "conclusion": "cancelled",
+    "reason": "Native GUI test driver timing/focus stabilization; no musical Source change."
+  },
+  "full_linux_sanitizer_cycle": false,
+  "release": false,
+  "tag": false
+}

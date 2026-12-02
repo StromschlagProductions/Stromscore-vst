@@ -12,8 +12,10 @@ verwendet und nicht erneut durchgeführt.
 - [MIDI-A/B-Hörbeispiele](validation/EXPRESSION11_MIDI_AB.zip).
 - `validation/ENGINE_REGRESSION.json`: 32 exakte Notenregressionen gegen
   `74e7db5`, neue CC-Verläufe bei verschiedenen Blockgrößen.
-- [Gesicherter Zwischenstand](WORK_IN_PROGRESS.md); Abschlussbericht und
-  Windows-Prüfergebnisse werden nach den tatsächlichen Prüfungen ergänzt.
+- [Abschlussbericht](../IMPLEMENTATION_11.md),
+  [Windows-Download/Hörtestanleitung](../TESTBUILD_11.md) und
+  [Windows-Prüfergebnis](validation/WINDOWS_RESULT.json).
+- [Historische Zwischenstände und Abschluss](WORK_IN_PROGRESS.md).
 
 Originale fremde MIDI-Dateien verbleiben im lokalen Cache; URLs und SHA-256
 stehen im Forschungsmanifest. Keine Änderung des Custom-Dateiformats,

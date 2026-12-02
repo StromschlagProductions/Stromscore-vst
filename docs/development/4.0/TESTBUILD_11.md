@@ -2,8 +2,34 @@
 
 Quell-/Teststand **0f1f580** (Produkt-Source identisch mit `be024c1`), Branch `develop/stromscore-4.0`. Auftrag 01–10 bleibt enthalten; neu:
 überarbeitete CC-Ausdrucksgestaltung, korrigierte CC-Kanalauswahl und Custom-Bedienung.
-Version **4.0 DEV**. Kein Release, kein Tag. Windows-Prüfung/Download wird nach
-abgeschlossenem Workflow ergänzt; ein erzeugtes Artefakt allein ist keine Abnahme.
+Version **4.0 DEV**. Kein Release, kein Tag.
+
+## Ergebnis und Download
+
+[Windows-x64-VST3-DEV-ZIP herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46964661771/artifacts/15654671372)
+
+GitHub-Anmeldung erforderlich; Artefakt verfügbar bis **1. Januar 2027**.
+Enthalten: `Stromscore-v4.0-DEV-f981bfa-Windows-VST3.zip` und Prüfsummendatei.
+Buildcommit **f981bfa**, Produkt-Source identisch mit **be024c1**,
+gezielt qualifizierter Tests-/Source-Stand **0f1f580**.
+
+**Windows vollständig grün:** 29/29 gezielte CTest-Prüfungen (306,28 Sekunden),
+9/9 echte LIVE-Gruppen, pluginval Strictness 8, 7/7 Paketprüfer-Tests sowie
+ZIP-Struktur, CRC, Windows-x64-Identität und Version. Der echte Maus-/Dropdown-/
+Dragtest bestand unter Windows in95,77 Sekunden für beide Themes/Skalierungen.
+
+SHA-256 des **inneren Installations-ZIP**:
+
+```text
+66750c23f39e5735afcbddbe5b98485c9cc0e356abef8d767abc2bc58031f698
+```
+
+[CI-Lauf](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46964661771),
+[gezielte Originalprüfungen einschließlich GUI-Bilder](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46964661771/artifacts/15651997832),
+[pluginval-Protokolle](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46964661771/artifacts/15654372201).
+Dauerhaft archiviert: [Prüfergebnis](auftrag11/validation/WINDOWS_RESULT.json),
+[vollständiges CI-Protokoll](auftrag11/validation/WINDOWS_LOG.txt), Job-/Artefaktmetadaten.
+
 
 ## Installation
 
@@ -44,10 +70,16 @@ Kanäle1–9: LF, KF, LB, KB, AR, TU, ST, GS, HM. Keine fremden Original-MIDIs e
 
 Gezielte lokale Funktions-/GUI-Tests und gemeinsamer Windows-x64-Build mit29
 gezielten CTest-Gruppen, echtem LIVE-Ende-zu-Ende-Test, pluginval Strictness8,
-sieben Paketprüfer-Tests, Paketvalidierung und SHA-256 sind vorgesehen.
+sieben Paketprüfer-Tests, Paketvalidierung und SHA-256 sind bestanden.
 Keine komplette erneute Linux-/Sanitizer-Abnahme. LIVE-Schnittstelle und Custom-
 Dateiformat bleiben unverändert; [LIVE-Aktivierung](LIVE_INTERFACE.md) wie bisher.
 
 Noten, Velocity, Dauern, Harmonie, Vokabular und Dichte sind unverändert.
 Klangliche Qualität und passende CC-Bereiche hängen vom externen Patch ab;
 Daten-/GUI-Tests ersetzen die praktische musikalische Hörabnahme nicht.
+
+Das Paket wurde im Windows-Runner vor dem Upload geprüft und der tatsächliche
+Upload anschließend über die GitHub-API bestätigt. Der zusätzliche Rückdownload
+in diese Cloud scheitert an „Forbidden“ vom signierten Artefaktspeicher; deshalb
+wird kein zweiter lokaler Readback behauptet. Der obige reguläre GitHub-Link ist
+für die Anwender-Hörabnahme vorgesehen.

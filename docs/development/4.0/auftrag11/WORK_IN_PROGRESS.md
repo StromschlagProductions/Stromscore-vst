@@ -1,4 +1,4 @@
-# Auftrag 11 – gesicherter Arbeitsstand
+# Auftrag 11 – gesicherte Zwischenstände; abgeschlossen
 
 Vollständiger Auftrag liegt unter REQUEST.md; keine erneute Grundlagenforschung.
 Basis74e7db5, Forschungscommit5fbb591. Nur develop/stromscore-4.0.
@@ -44,3 +44,13 @@ Ausstehend: neuer gemeinsamer Windows-Lauf, Protokolle/Artefaktlink und Schlussc
 Gesicherter Tests-/Source-Stand0f1f580; Windows-Buildcommitf981bfa gepusht.
 Abschließender Windows-Lauf46964661771 läuft (publish=false,dev_targeted).
 Kein weiterer Runtime-Eingriff. Native-GUI-Prüfung mit finalem Treiber bestanden.
+
+## Abschluss
+
+Windows-Lauf46964661771 fürf981bfa vollständig erfolgreich:29/29 CTests,
+9/9 LIVE-Gruppen, pluginval8,7/7 Paketprüfer und ZIP-Struktur/CRC/x64/Version.
+Artefakt15654671372 vorhanden. Dauerhafte Originalprotokolle/Metadaten und
+Ergebnis untervalidation/WINDOWS_*. Anleitung/Download in../TESTBUILD_11.md.
+Zusätzlicher Cloud-Rückdownload: signierter Artefaktspeicher meldetForbidden;
+keine zweite lokale Paketprüfung behauptet. CI-Paketprüfung und Upload bestätigt.
+Keine weiteren musikalischen/GUI-Funktionen. Entwicklung beendet für Hörabnahme.
