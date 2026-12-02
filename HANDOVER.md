@@ -1,18 +1,26 @@
-# Aktuell: Auftrag 12 – lokale Prüfung bestanden, Windows-Qualifikation vorbereitet
+# Aktuell: Auftrag 12 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 
-Runtime-/Daten-/Teststand b64c6b4 auf develop/stromscore-4.0, Basis49cb06e.
-Vollständiger Auftrag: docs/development/4.0/auftrag12/REQUEST.md.
-Bericht: IMPLEMENTATION_12.md; Anleitung: TESTBUILD_12.md im selben4.0-Verzeichnis.
-Y-/Energieeingang entfernt, zwölf quellbelegte Gesten, Note/Phrase getrennt,
-kein Abschwächen bei Verlängerung, keine Akkord-Neueinblendungen, echte Pedale stabil.
-Notenmaterial unverändert:32/32+48/48 Vergleiche, zehn stationäre32-Takt-A/B-Paare.
-Kern-/Allokationsprüfungen,8/8 lokale CTests, nativer GUI-Test und9/9 LIVE bestanden.
-Kurven mit tatsächlichen Notengates und ausgewählten Referenzen dauerhaft unter
-auftrag12/validation. Beide Themes visuell geprüft. Kein neues Fremdnotenmaterial.
-Windows-Lauf46985410299 auf Buildcommit e68c412 gestartet; Status zuletzt in_progress.
-Offen:30Tests/pluginval8/Paket auswerten, Artefakt bestätigen und Ergebnis dauerhaft dokumentieren. Kein kompletter Linux-
-oder Sanitizer-Zyklus. Danach Entwicklungsstopp zur Anwender-Hörabnahme.
-Kein Release/Tag, keine weitere Funktion. Version4.0DEV.
+Branch develop/stromscore-4.0. Runtime-/Daten-/Teststand b64c6b4,
+Windows-Build e68c412, erfolgreicher Lauf46985410299.
+Download: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299/artifacts/15664096640
+Inneres ZIP: Stromscore-v4.0-DEV-e68c412-Windows-VST3.zip
+SHA256: 479129acb52b09845e7464e5a28a9f8088e1a714235f2d364c391ccb061f42d3
+
+Keine direkte Y-/Energie-/Velocity-CC-Grundwertkopplung; zwölf quellbelegte Gesten,
+Noten/Phrasen getrennt, gebundene Fortführung ohne Amplitudenverlust, keine
+unnötigen Akkord-Neueinblendungen; echte Pedale/kurze Artikulationen dürfen stabil bleiben.
+Custom-ZURÜCK rechts in derselben Zeile, schmaler, orange Schrift/neutrales Panel.
+32/32+48/48 exakte Notenregressionen, zehn echte stationäre32-Takt-A/B-Paare,
+Kern-/Allokationsprüfung,8/8 gezielte lokale CTests, nativer GUI-Test und9/9 LIVE.
+Windows30/30 gezielte CTests,9/9 LIVE,pluginval8 SUCCESS,7/7 Paketprüfer und
+ZIP/CRC/x64/Version bestanden. Upload/API bestätigt. Extra Cloud-Rückdownload
+Forbidden; keine lokale Zweitprüfung behauptet. Keine komplette Linux-/Sanitizer-Abnahme.
+
+Bericht docs/development/4.0/IMPLEMENTATION_12.md, Download/Anleitung TESTBUILD_12.md.
+Kurven, Notengates, ausgewählte Referenzen, Messbasis, MIDI-A/B und vollständige
+CI-Protokolle unterauftrag12/validation. Source/Tests/Daten seit b64c6b4 unverändert.
+Klangliche Anwenderabnahme steht aus. Keine weiteren Funktionen beginnen.
+Version4.0DEV, kein Release/Tag, kein Main-/Homepage-/Bundle-Eingriff.
 
 Die folgenden Abschnitte sind historische Übergaben.
 

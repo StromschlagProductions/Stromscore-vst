@@ -50,7 +50,7 @@ Custom-ZURÜCK sitzt rechts auf derselben Oberkante wie FELD ENTFERNEN/SPEICHERN
 - Weitere 48/48 Notenvergleiche: Neutral/Williams × zwölf Tonarten × 70/140 BPM. Zehn vollständige stationäre A/B-MIDI-Paare mit identischen Noten/Velocity/Dauern.
 - Kernprüfungen einschließlich Legato/Verlängerung, tatsächlichen Enden, Pedalen/Ankern, kurzen Spielweisen, Bereichen, geteilten Kanälen, Dichte, Fahrt, 3/8, 5/8, 7/8, Seek/Loop und Allokationswächter bestanden.
 
-Originalprotokolle und JSON/XML unter `auftrag12/validation`. Kein kompletter Linux-/Sanitizer-Zyklus. Der Windows-DEV-Qualifikationsstand wird in [TESTBUILD_12.md](TESTBUILD_12.md) ergänzt.
+Originalprotokolle und JSON/XML unter `auftrag12/validation`. Kein kompletter Linux-/Sanitizer-Zyklus. Windows-Build **e68c412**, Lauf **46985410299** vollständig erfolgreich: **30/30** gezielte CTests (275,31s), **9/9** echte LIVE-Gruppen, **pluginval Strictness8 SUCCESS**, **7/7** Paketprüfer-Tests sowie ZIP-/CRC-/x64-/Versionsprüfung. Nativer GUI-Test beider Themes/Skalierungen94,10s. Produkt/Testdateien exakt wie b64c6b4. [Download und Installation](TESTBUILD_12.md), [maschinenlesbarer Abschluss](auftrag12/validation/WINDOWS_RESULT.json), [vollständiges Windows-Protokoll](auftrag12/validation/WINDOWS_LOG.txt). Upload über API bestätigt; zusätzlicher Cloud-Rückdownload durch Artefaktspeicher blockiert, keine lokale Zweitprüfung behauptet.
 
 ## Grenzen und Hörabnahme
 

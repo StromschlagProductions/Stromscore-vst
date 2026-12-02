@@ -1,0 +1,218 @@
+{
+  "passed": true,
+  "run_id": 46985410299,
+  "run_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299",
+  "build_commit": "e68c41204952164a15877592809f696086e1ec00",
+  "runtime_tests_commit": "b64c6b4cfec0f029be30850c5240c4e4c48e878a",
+  "source_tree": "91403bd3f3a1714124b6e82deaee398738f37c5e",
+  "version": "4.0 DEV",
+  "scope": "targeted, no full Linux or sanitizer cycle",
+  "ctests_passed": 30,
+  "ctest_total_seconds": 275.31,
+  "ctests": [
+    {
+      "number": 14,
+      "name": "BassTransitions",
+      "seconds": 2.66,
+      "passed": true
+    },
+    {
+      "number": 15,
+      "name": "Alternatives_baseline",
+      "seconds": 1.53,
+      "passed": true
+    },
+    {
+      "number": 16,
+      "name": "Alternatives_decisions",
+      "seconds": 11.82,
+      "passed": true
+    },
+    {
+      "number": 17,
+      "name": "Alternatives_constraints",
+      "seconds": 42.73,
+      "passed": true
+    },
+    {
+      "number": 18,
+      "name": "Alternatives_lifecycle",
+      "seconds": 11.12,
+      "passed": true
+    },
+    {
+      "number": 19,
+      "name": "AutonomousSelection",
+      "seconds": 1.38,
+      "passed": true
+    },
+    {
+      "number": 20,
+      "name": "HarmonyLock",
+      "seconds": 21.12,
+      "passed": true
+    },
+    {
+      "number": 21,
+      "name": "MusicalExpression",
+      "seconds": 9.62,
+      "passed": true
+    },
+    {
+      "number": 22,
+      "name": "ExpressionReferenceData",
+      "seconds": 3.96,
+      "passed": true
+    },
+    {
+      "number": 23,
+      "name": "CustomIdentity",
+      "seconds": 6.63,
+      "passed": true
+    },
+    {
+      "number": 24,
+      "name": "CompositionDensity",
+      "seconds": 19.82,
+      "passed": true
+    },
+    {
+      "number": 25,
+      "name": "CompositionDensityMaximum",
+      "seconds": 0.82,
+      "passed": true
+    },
+    {
+      "number": 26,
+      "name": "Development_memory",
+      "seconds": 0.65,
+      "passed": true
+    },
+    {
+      "number": 27,
+      "name": "Development_determinism",
+      "seconds": 7.13,
+      "passed": true
+    },
+    {
+      "number": 28,
+      "name": "Development_constraints",
+      "seconds": 11.05,
+      "passed": true
+    },
+    {
+      "number": 29,
+      "name": "Development_lifecycle",
+      "seconds": 4.87,
+      "passed": true
+    },
+    {
+      "number": 30,
+      "name": "MusicalState",
+      "seconds": 3.47,
+      "passed": true
+    },
+    {
+      "number": 70,
+      "name": "ProcessorOwnership",
+      "seconds": 0.41,
+      "passed": true
+    },
+    {
+      "number": 73,
+      "name": "ProcessorState",
+      "seconds": 2.97,
+      "passed": true
+    },
+    {
+      "number": 77,
+      "name": "ProcessorStylesV4",
+      "seconds": 1.31,
+      "passed": true
+    },
+    {
+      "number": 81,
+      "name": "ProcessorCustomStyle",
+      "seconds": 3.24,
+      "passed": true
+    },
+    {
+      "number": 82,
+      "name": "ProcessorDensity",
+      "seconds": 1.52,
+      "passed": true
+    },
+    {
+      "number": 83,
+      "name": "ProcessorHarmonyLock",
+      "seconds": 0.92,
+      "passed": true
+    },
+    {
+      "number": 84,
+      "name": "ProcessorAlternatives",
+      "seconds": 1.52,
+      "passed": true
+    },
+    {
+      "number": 85,
+      "name": "ProcessorAlternativesGui",
+      "seconds": 3.02,
+      "passed": true
+    },
+    {
+      "number": 86,
+      "name": "ProcessorBassTransitions",
+      "seconds": 1.13,
+      "passed": true
+    },
+    {
+      "number": 89,
+      "name": "ProcessorRevision11Gui",
+      "seconds": 94.1,
+      "passed": true
+    },
+    {
+      "number": 90,
+      "name": "ProcessorLive",
+      "seconds": 1.62,
+      "passed": true
+    },
+    {
+      "number": 91,
+      "name": "ProcessorExpression",
+      "seconds": 0.96,
+      "passed": true
+    },
+    {
+      "number": 92,
+      "name": "ProcessorCcOutput",
+      "seconds": 2.18,
+      "passed": true
+    }
+  ],
+  "ctest_result_source": "complete Windows workflow stdout; original JUnit/inventory in Targeted-Checks artifact",
+  "native_gui_seconds": 94.1,
+  "live_groups_passed": 9,
+  "pluginval_strictness": 8,
+  "pluginval_success": true,
+  "package_tests_passed": 7,
+  "package_validation": [
+    "ZIP structure",
+    "CRC",
+    "PE x64",
+    "VST3/moduleinfo and native version 4.0",
+    "SHA-256"
+  ],
+  "artifact_id": 15664096640,
+  "artifact_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299/artifacts/15664096640",
+  "artifact_size_bytes": 3470891,
+  "expires_at": "2027-01-01T22:41:58Z",
+  "inner_zip": "Stromscore-v4.0-DEV-e68c412-Windows-VST3.zip",
+  "inner_zip_sha256": "479129acb52b09845e7464e5a28a9f8088e1a714235f2d364c391ccb061f42d3",
+  "local_artifact_readback": false,
+  "readback_note": "One extra cloud download attempt rejected by signed artifact storage with Forbidden. Package validated in Windows runner before upload, successful upload and metadata verified via API.",
+  "musical_hearing": "pending user hearing",
+  "release": false,
+  "tag": false
+}

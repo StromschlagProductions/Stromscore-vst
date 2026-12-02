@@ -4,7 +4,24 @@ Qualifizierter Runtime-/Teststand `b64c6b4` auf `develop/stromscore-4.0`. Alle b
 
 ## Download und Prüfung
 
-Windows-Workflow wird nach bestandenem lokalem Funktionsnachweis ausgeführt. Der direkte Artefaktlink und die endgültigen Windows-Ergebnisse werden nach Abschluss hier ergänzt.
+[Windows-x64-VST3-DEV-Testbuild herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299/artifacts/15664096640)
+
+Buildcommit **e68c412**, Runtime-/Teststand **b64c6b4**, Version **4.0 DEV**.
+GitHub-Anmeldung erforderlich; Artefakt bis **1. Januar 2027** verfügbar.
+Enthalten: `Stromscore-v4.0-DEV-e68c412-Windows-VST3.zip` und Prüfsummendatei.
+
+**Windows bestanden:** 30/30 gezielte CTests (275,31s), 9/9 echte bidirektionale LIVE-Gruppen, pluginval Strictness8 SUCCESS, 7/7 Paketprüfer-Tests sowie ZIP-Struktur/CRC/x64/Version. Der echte GUI-Test bestand in94,10s einschließlich beider Themes und Skalierungen.
+
+SHA-256 des **inneren Installations-ZIP**:
+
+```text
+479129acb52b09845e7464e5a28a9f8088e1a714235f2d364c391ccb061f42d3
+```
+
+[Workflow](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299) · [Originalprüfungen und GUI-Bilder](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299/artifacts/15664062124) · [pluginval-Protokolle](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46985410299/artifacts/15661907879).
+Dauerhaft im Repository: [Ergebnis](auftrag12/validation/WINDOWS_RESULT.json), [vollständiges CI-Protokoll](auftrag12/validation/WINDOWS_LOG.txt), Run-/Job-/Artefaktmetadaten.
+
+Das Paket wurde im Windows-Runner vor Upload geprüft und sein tatsächlicher Upload über die GitHub-API bestätigt. Ein zusätzlicher Rückdownload in diese Cloud wurde vom signierten Artefaktspeicher mit „Forbidden“ abgelehnt; kein zweiter lokaler Paket-Readback wird behauptet. Der reguläre GitHub-Artefaktlink oben ist für den Anwender bestimmt.
 
 ## Installation
 
