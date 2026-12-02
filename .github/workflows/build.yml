@@ -129,7 +129,11 @@ jobs:
         run: ctest --test-dir build -C Release --output-on-failure
 
       - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 08
+        id: dev_tests
         if: env.TARGETED_DEV == 'true'
+        # A DEV listening artifact may be inspected despite a failed regression.
+        # The final gate keeps the run RED; failures are never reported as passed.
+        continue-on-error: true
         shell: pwsh
         run: |
           $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|Processor(StylesV4|CustomStyle|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions))$'
@@ -138,10 +142,10 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
           if (($inventory | ConvertFrom-Json).tests.Count -ne 24) { throw "Erwartet: genau 24 gezielte Funktionstests" }
-          ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
-          if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           Copy-Item docs/development/4.0/TESTBUILD_08.md dev-validation/
+          ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
+          if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }
 
       - name: DEV-Pruefergebnisse sichern
         if: always() && env.TARGETED_DEV == 'true'
@@ -221,6 +225,11 @@ jobs:
             ${{ env.ZIP_NAME }}.sha256
           if-no-files-found: error
           retention-days: 30
+
+      - name: Offene DEV-Funktionsbefunde sichtbar halten
+        if: always() && env.TARGETED_DEV == 'true' && steps.dev_tests.outcome == 'failure'
+        shell: pwsh
+        run: throw "DEV-Artefakt nur mit offenem Funktionsbefund; gezielte Tests nicht vollstaendig bestanden. Siehe Stromscore-4.0-DEV-Targeted-Checks."
 
       - name: Linux-Abnahme desselben Commits abwarten
         if: >-

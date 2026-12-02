@@ -23,7 +23,14 @@ static int testBassTransitionProcessor()
   for(int at=0;at<end;at+=512){host.ppq=at/28800.;messages.clear();{NoAllocations cpp;NoCHeap heap;q.processBlock(audio,messages);}collect(messages,ledger);
    for(auto event:messages)add(live,event.getMessage(),std::llround((at+event.samplePosition)/30.));}
   host.playing=false;messages.clear();q.processBlock(audio,messages);collect(messages,ledger);for(auto event:messages)add(live,event.getMessage(),end/30);
-  std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());CHECK(live==exported&&!live.empty());CHECK(!ledger.broken&&ledger.ons==ledger.offs);
+  std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());
+  if(live!=exported){
+   std::cerr<<"Bass transition mismatch key="<<key<<" swing="<<swing<<" reverse="<<reverse<<" live="<<live.size()<<" export="<<exported.size()<<"\n";
+   const auto at=std::mismatch(live.begin(),live.end(),exported.begin(),exported.end());
+   auto print=[](const char* label,const Row& row){std::cerr<<label<<" tick="<<std::get<0>(row)<<" type="<<std::get<1>(row)<<" channel="<<std::get<2>(row)<<" note="<<std::get<3>(row)<<" value="<<std::get<4>(row)<<"\n";};
+   if(at.first!=live.end())print("live",*at.first);if(at.second!=exported.end())print("export",*at.second);
+  }
+  CHECK(live==exported&&!live.empty());CHECK(!ledger.broken&&ledger.ons==ledger.offs);
   q.setPlayHead(nullptr);stream.reset();file.deleteFile();
  }
  std::cout<<"Auto bass transitions: 12 real processor drive/live/export cases passed\n";return 0;

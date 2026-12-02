@@ -1,7 +1,8 @@
 # STROMSCORE 4.0 DEV – gemeinsamer Hörtest nach Auftrag 08
 
 Musikalischer Quellstand: **18e4438** auf `develop/stromscore-4.0`.
-Der zusätzliche Build-Commit verändert ausschließlich Workflow und diese Anleitung.
+Die zusätzlichen Build-Commits betreffen ausschließlich Workflow, Prüfaufbauten
+und diese Anleitung. `Source/` und `data/` bleiben vollständig unverändert.
 Version bleibt **4.0 DEV**. Kein Release, kein Tag.
 
 ## Installation in Studio One
@@ -98,3 +99,18 @@ korrigiert:
 
 Diese Änderungen betreffen ausschließlich Tests. Sie korrigieren kein
 musikalisches Verhalten des angeforderten Entwicklungsstands.
+
+### Offener Live-/Export-Befund bei Swing
+
+Nach Angleichung des Hosttempos bleibt im bestehenden vollständigen
+`ProcessorBassTransitions`-Vergleich eine Abweichung: Dark Synth, C, 100 BPM,
+40 Takte, Fahrt von Y=18 % nach 90 %, Swing 60 %, 512 Samples Live gegenüber
+480 Samples Export. Lokal 1598 statt 1596 Ereignisse; der erste Unterschied ist
+auf Kanal 6 (Tupfer) bei Tick 134976. Dieser Gesamtvergleich bleibt ausdrücklich
+fehlgeschlagen. Daraus wird keine bestandene allgemeine Live-/Export-Abnahme
+abgeleitet. Die Ursache wird in diesem Buildauftrag nicht musikalisch korrigiert.
+
+Der DEV-Workflow darf bei einem solchen Regressionsergebnis ein mit pluginval und
+Paketprüfung geprüftes Hörtestartefakt sichern, bleibt aber abschließend **rot**.
+Die vollständigen CTest-Ergebnisse werden separat mitgeliefert. Ein vorhandenes
+Artefakt ist daher keine Behauptung, dass sämtliche Funktionstests bestanden seien.
