@@ -5,6 +5,23 @@ Die zusätzlichen Build-Commits betreffen ausschließlich Workflow, Prüfaufbaut
 und diese Anleitung. `Source/` und `data/` bleiben vollständig unverändert.
 Version bleibt **4.0 DEV**. Kein Release, kein Tag.
 
+## Ergebnis dieses Builds
+
+[Windows-DEV-Testpaket herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46813097652/artifacts/15572177025)
+(GitHub-Anmeldung erforderlich; Artefaktaufbewahrung 30 Tage).
+
+Build `093cb2f`: musikalischer Quellstand weiterhin exakt `18e4438`.
+Windows-x64-Build, pluginval Strictness 8, sieben Paketprüfer-Tests und die
+Paketvalidierung bestanden; Download und Prüfsumme nachkontrolliert.
+**23/24 gezielte Funktionstests bestanden.** Der vollständige
+`ProcessorBassTransitions`-Live-/Export-Vergleich mit Swing bleibt fehlgeschlagen;
+Details unten. Der CI-Lauf bleibt deshalb rot. Dies ist ein DEV-Hörtestpaket,
+keine vollständig bestandene Funktionsabnahme.
+
+[Maschinenlesbarer Ergebnisnachweis](TESTBUILD_08_RESULT.json),
+[vollständiger gezielter Windows-Testbericht](testbuild08/windows-results.xml),
+[pluginval-Protokoll](testbuild08/pluginval-stdout.txt).
+
 ## Installation in Studio One
 
 1. Projekt sichern und Studio One schließen. Vorhandenes STROMSCORE-Plugin sichern.

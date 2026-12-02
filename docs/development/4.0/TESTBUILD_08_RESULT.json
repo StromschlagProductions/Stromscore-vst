@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-02",
+  "version": "4.0 DEV",
+  "branch": "develop/stromscore-4.0",
+  "requested_source": "18e4438ac468764ace900166466a9f2f59103bf9",
+  "build_commit": "093cb2fa2f4ee158f69eedd9f39be3a6be2158ef",
+  "source_tree": "c968dd4a5a0b8b93431a96730f6ec396c121d5a5",
+  "data_tree": "9154f980e3fb5b03d6aa70e3c12fec7278131f6d",
+  "runtime_unchanged": true,
+  "workflow_run": 46813097652,
+  "run_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46813097652",
+  "ci_conclusion": "failure",
+  "ci_failure_reason": "Explicit final DEV gate: one failed functional regression remains visible; not a fully passed qualification.",
+  "windows_x64_vst3_build": "passed",
+  "native_and_module_versions": "4.0",
+  "targeted_windows_tests": {
+    "total": 24,
+    "passed": 23,
+    "failed": [
+      "ProcessorBassTransitions"
+    ],
+    "report": "testbuild08/windows-results.xml"
+  },
+  "pluginval": {
+    "strictness": 8,
+    "result": "SUCCESS",
+    "report": "testbuild08/pluginval-stdout.txt"
+  },
+  "package_validator_fixture_tests": {
+    "total": 7,
+    "passed": 7
+  },
+  "package_validation": {
+    "crc": true,
+    "safe_paths": true,
+    "bundle_only": true,
+    "windows_amd64": true,
+    "version": true,
+    "downloaded_artifact_rechecked": true
+  },
+  "artifact_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/46813097652/artifacts/15572177025",
+  "artifact_name": "Stromscore-4.0-Testbuild-Windows",
+  "package_file": "Stromscore-v4.0-DEV-093cb2f-Windows-VST3.zip",
+  "package_sha256": "3f4e3a8141f28f06b3bcd7fd15deecbad2dab12f7d5ad0979782d305f52fe1ca",
+  "artifact_sha256": "091407e1b17db70b06b1a5e6aed34d78b9fe5de960359015deefb56aa73341be",
+  "known_finding": {
+    "profile": "Dark Synth",
+    "key": "C",
+    "bpm": 100,
+    "bars": 40,
+    "swing": 0.6,
+    "drive_y": [
+      0.18,
+      0.9
+    ],
+    "live_block": 512,
+    "export_block": 480,
+    "live_events": 1598,
+    "export_events": 1596,
+    "first_differing_live_event": {
+      "tick": 134976,
+      "channel": 6,
+      "note": 115,
+      "velocity": 50,
+      "kind": "note-on"
+    },
+    "runtime_fix": "not performed; outside unchanged-source build request"
+  },
+  "test_only_corrections": [
+    "Development lifecycle now tests eligible retention and ineligible rejection separately.",
+    "Bass transition fixture receives actual 100 BPM host tempo before exporting; residual difference is still a failure, not suppressed."
+  ],
+  "not_run": [
+    "full Linux suite",
+    "full ASan/UBSan suite",
+    "full Windows suite"
+  ],
+  "release": false,
+  "tag": false,
+  "earlier_runs": [
+    {
+      "id": 46810169803,
+      "result": "22/24; two invalid test preconditions identified"
+    },
+    {
+      "id": 46812631414,
+      "result": "cancelled after residual local failure; no completed qualification claimed"
+    }
+  ]
+}
