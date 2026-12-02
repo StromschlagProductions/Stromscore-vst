@@ -131,3 +131,11 @@ Der DEV-Workflow darf bei einem solchen Regressionsergebnis ein mit pluginval un
 Paketprüfung geprüftes Hörtestartefakt sichern, bleibt aber abschließend **rot**.
 Die vollständigen CTest-Ergebnisse werden separat mitgeliefert. Ein vorhandenes
 Artefakt ist daher keine Behauptung, dass sämtliche Funktionstests bestanden seien.
+
+### Nachtrag: gezielte Korrektur in Auftrag 09
+
+Der oben dokumentierte Befund ist im nachfolgenden Entwicklungsstand
+`3d5cf2b` behoben und lokal mit dem unverändert strengen vollständigen
+Prozessorvergleich geprüft. Ursache und Messwerte: [IMPLEMENTATION_09.md](IMPLEMENTATION_09.md).
+Das hier beschriebene Windows-Artefakt und dessen damaliger roter CI-Status bleiben
+unverändert. Für Auftrag09 wurde kein neuer Windows-/Installationsbuild erstellt.

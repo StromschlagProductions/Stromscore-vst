@@ -1,0 +1,857 @@
+[
+  {
+    "name": "Neutral_Liegeklang",
+    "style": 0,
+    "bars": 40,
+    "bpm": 100,
+    "key": "C",
+    "swing": 0.6,
+    "cc_range": [
+      0,
+      127
+    ],
+    "held": true,
+    "versions": {
+      "A_bisher": {
+        "file": "Neutral_Liegeklang_A_bisher.mid",
+        "sha256": "6a0697e0641fc16edc32dec2c7b996de0bf130b7b72f1ba96359053503ee49b1",
+        "note_ons": 728,
+        "controls": [
+          {
+            "channel": 1,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 9
+          },
+          {
+            "channel": 1,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 2,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 2,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 3,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 9
+          },
+          {
+            "channel": 3,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 4,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 4,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 5,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 5,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 6,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 6,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 7,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 7,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 8,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 9
+          },
+          {
+            "channel": 8,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 9,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 9,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          }
+        ]
+      },
+      "B_Ausdruck09": {
+        "file": "Neutral_Liegeklang_B_Ausdruck09.mid",
+        "sha256": "70738a18454b4f2c3506b78593843edab63d468a7c94395e55ba29f9c481e74e",
+        "note_ons": 728,
+        "controls": [
+          {
+            "channel": 1,
+            "controller": 1,
+            "events": 146,
+            "low": 98,
+            "high": 112,
+            "distinct_values": 15
+          },
+          {
+            "channel": 1,
+            "controller": 11,
+            "events": 112,
+            "low": 113,
+            "high": 120,
+            "distinct_values": 8
+          },
+          {
+            "channel": 3,
+            "controller": 1,
+            "events": 129,
+            "low": 101,
+            "high": 106,
+            "distinct_values": 6
+          },
+          {
+            "channel": 3,
+            "controller": 11,
+            "events": 122,
+            "low": 116,
+            "high": 120,
+            "distinct_values": 5
+          },
+          {
+            "channel": 5,
+            "controller": 1,
+            "events": 490,
+            "low": 97,
+            "high": 104,
+            "distinct_values": 8
+          },
+          {
+            "channel": 5,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 6,
+            "controller": 1,
+            "events": 4,
+            "low": 98,
+            "high": 99,
+            "distinct_values": 2
+          },
+          {
+            "channel": 6,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 7,
+            "controller": 1,
+            "events": 11,
+            "low": 105,
+            "high": 108,
+            "distinct_values": 4
+          },
+          {
+            "channel": 7,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 8,
+            "controller": 1,
+            "events": 339,
+            "low": 98,
+            "high": 123,
+            "distinct_values": 26
+          },
+          {
+            "channel": 8,
+            "controller": 11,
+            "events": 159,
+            "low": 116,
+            "high": 124,
+            "distinct_values": 9
+          },
+          {
+            "channel": 9,
+            "controller": 1,
+            "events": 163,
+            "low": 102,
+            "high": 123,
+            "distinct_values": 22
+          },
+          {
+            "channel": 9,
+            "controller": 11,
+            "events": 73,
+            "low": 116,
+            "high": 124,
+            "distinct_values": 9
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Williams_Phrasen",
+    "style": 3,
+    "bars": 40,
+    "bpm": 100,
+    "key": "C",
+    "swing": 0.6,
+    "cc_range": [
+      0,
+      127
+    ],
+    "held": true,
+    "versions": {
+      "A_bisher": {
+        "file": "Williams_Phrasen_A_bisher.mid",
+        "sha256": "1738bcb9170e6081519ba2d94c2d44bf518db9ebaab5e7d84e6c88bf1479ff72",
+        "note_ons": 645,
+        "controls": [
+          {
+            "channel": 1,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 9
+          },
+          {
+            "channel": 1,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 2,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 2,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 3,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 9
+          },
+          {
+            "channel": 3,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 4,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 4,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 5,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 5,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 6,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 6,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 7,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 7,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 8,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 9
+          },
+          {
+            "channel": 8,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          },
+          {
+            "channel": 9,
+            "controller": 1,
+            "events": 640,
+            "low": 86,
+            "high": 112,
+            "distinct_values": 5
+          },
+          {
+            "channel": 9,
+            "controller": 11,
+            "events": 1,
+            "low": 95,
+            "high": 95,
+            "distinct_values": 1
+          }
+        ]
+      },
+      "B_Ausdruck09": {
+        "file": "Williams_Phrasen_B_Ausdruck09.mid",
+        "sha256": "0a6cfccbbeaf83287d991a4db9250b8e54593008c1e4a30962abf13d11d3a89c",
+        "note_ons": 645,
+        "controls": [
+          {
+            "channel": 1,
+            "controller": 1,
+            "events": 150,
+            "low": 98,
+            "high": 112,
+            "distinct_values": 15
+          },
+          {
+            "channel": 1,
+            "controller": 11,
+            "events": 126,
+            "low": 113,
+            "high": 120,
+            "distinct_values": 8
+          },
+          {
+            "channel": 3,
+            "controller": 1,
+            "events": 163,
+            "low": 101,
+            "high": 104,
+            "distinct_values": 4
+          },
+          {
+            "channel": 3,
+            "controller": 11,
+            "events": 173,
+            "low": 116,
+            "high": 120,
+            "distinct_values": 5
+          },
+          {
+            "channel": 5,
+            "controller": 1,
+            "events": 406,
+            "low": 97,
+            "high": 102,
+            "distinct_values": 6
+          },
+          {
+            "channel": 5,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 6,
+            "controller": 1,
+            "events": 1,
+            "low": 98,
+            "high": 98,
+            "distinct_values": 1
+          },
+          {
+            "channel": 6,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 7,
+            "controller": 1,
+            "events": 10,
+            "low": 105,
+            "high": 107,
+            "distinct_values": 2
+          },
+          {
+            "channel": 7,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 8,
+            "controller": 1,
+            "events": 141,
+            "low": 98,
+            "high": 122,
+            "distinct_values": 25
+          },
+          {
+            "channel": 8,
+            "controller": 11,
+            "events": 71,
+            "low": 116,
+            "high": 124,
+            "distinct_values": 9
+          },
+          {
+            "channel": 9,
+            "controller": 1,
+            "events": 160,
+            "low": 102,
+            "high": 122,
+            "distinct_values": 21
+          },
+          {
+            "channel": 9,
+            "controller": 11,
+            "events": 66,
+            "low": 116,
+            "high": 124,
+            "distinct_values": 9
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Dark_Synth_Fahrt",
+    "style": 5,
+    "bars": 40,
+    "bpm": 100,
+    "key": "C",
+    "swing": 0.6,
+    "cc_range": [
+      0,
+      127
+    ],
+    "held": false,
+    "versions": {
+      "A_bisher": {
+        "file": "Dark_Synth_Fahrt_A_bisher.mid",
+        "sha256": "4cf425944127fbb7f06a72cb54d7e3d677d049783dbf0b42145f66e14dfac344",
+        "note_ons": 799,
+        "controls": [
+          {
+            "channel": 1,
+            "controller": 1,
+            "events": 611,
+            "low": 25,
+            "high": 127,
+            "distinct_values": 101
+          },
+          {
+            "channel": 1,
+            "controller": 11,
+            "events": 92,
+            "low": 23,
+            "high": 114,
+            "distinct_values": 92
+          },
+          {
+            "channel": 2,
+            "controller": 1,
+            "events": 661,
+            "low": 25,
+            "high": 127,
+            "distinct_values": 102
+          },
+          {
+            "channel": 2,
+            "controller": 11,
+            "events": 92,
+            "low": 23,
+            "high": 114,
+            "distinct_values": 92
+          },
+          {
+            "channel": 3,
+            "controller": 1,
+            "events": 611,
+            "low": 25,
+            "high": 127,
+            "distinct_values": 101
+          },
+          {
+            "channel": 3,
+            "controller": 11,
+            "events": 92,
+            "low": 23,
+            "high": 114,
+            "distinct_values": 92
+          },
+          {
+            "channel": 4,
+            "controller": 1,
+            "events": 661,
+            "low": 25,
+            "high": 127,
+            "distinct_values": 102
+          },
+          {
+            "channel": 4,
+            "controller": 11,
+            "events": 92,
+            "low": 23,
+            "high": 114,
+            "distinct_values": 92
+          },
+          {
+            "channel": 5,
+            "controller": 1,
+            "events": 645,
+            "low": 27,
+            "high": 127,
+            "distinct_values": 100
+          },
+          {
+            "channel": 5,
+            "controller": 11,
+            "events": 89,
+            "low": 26,
+            "high": 114,
+            "distinct_values": 89
+          },
+          {
+            "channel": 6,
+            "controller": 1,
+            "events": 661,
+            "low": 25,
+            "high": 127,
+            "distinct_values": 102
+          },
+          {
+            "channel": 6,
+            "controller": 11,
+            "events": 92,
+            "low": 23,
+            "high": 114,
+            "distinct_values": 92
+          },
+          {
+            "channel": 7,
+            "controller": 1,
+            "events": 661,
+            "low": 25,
+            "high": 127,
+            "distinct_values": 102
+          },
+          {
+            "channel": 7,
+            "controller": 11,
+            "events": 92,
+            "low": 23,
+            "high": 114,
+            "distinct_values": 92
+          },
+          {
+            "channel": 8,
+            "controller": 1,
+            "events": 544,
+            "low": 34,
+            "high": 127,
+            "distinct_values": 89
+          },
+          {
+            "channel": 8,
+            "controller": 11,
+            "events": 81,
+            "low": 34,
+            "high": 114,
+            "distinct_values": 81
+          }
+        ]
+      },
+      "B_Ausdruck09": {
+        "file": "Dark_Synth_Fahrt_B_Ausdruck09.mid",
+        "sha256": "e838f1bb0bfd1d842c289e600c6ce471202b75fbd965b23f40c4f139e4bc23aa",
+        "note_ons": 799,
+        "controls": [
+          {
+            "channel": 1,
+            "controller": 1,
+            "events": 124,
+            "low": 87,
+            "high": 104,
+            "distinct_values": 18
+          },
+          {
+            "channel": 1,
+            "controller": 11,
+            "events": 82,
+            "low": 113,
+            "high": 120,
+            "distinct_values": 8
+          },
+          {
+            "channel": 2,
+            "controller": 1,
+            "events": 8,
+            "low": 94,
+            "high": 102,
+            "distinct_values": 7
+          },
+          {
+            "channel": 2,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 3,
+            "controller": 1,
+            "events": 6,
+            "low": 91,
+            "high": 96,
+            "distinct_values": 6
+          },
+          {
+            "channel": 3,
+            "controller": 11,
+            "events": 5,
+            "low": 116,
+            "high": 120,
+            "distinct_values": 5
+          },
+          {
+            "channel": 4,
+            "controller": 1,
+            "events": 39,
+            "low": 90,
+            "high": 108,
+            "distinct_values": 17
+          },
+          {
+            "channel": 4,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 5,
+            "controller": 1,
+            "events": 71,
+            "low": 91,
+            "high": 106,
+            "distinct_values": 13
+          },
+          {
+            "channel": 5,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 6,
+            "controller": 1,
+            "events": 13,
+            "low": 87,
+            "high": 105,
+            "distinct_values": 8
+          },
+          {
+            "channel": 6,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 7,
+            "controller": 1,
+            "events": 11,
+            "low": 101,
+            "high": 110,
+            "distinct_values": 8
+          },
+          {
+            "channel": 7,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          },
+          {
+            "channel": 8,
+            "controller": 1,
+            "events": 21,
+            "low": 94,
+            "high": 103,
+            "distinct_values": 10
+          },
+          {
+            "channel": 8,
+            "controller": 11,
+            "events": 1,
+            "low": 116,
+            "high": 116,
+            "distinct_values": 1
+          }
+        ]
+      }
+    }
+  }
+]

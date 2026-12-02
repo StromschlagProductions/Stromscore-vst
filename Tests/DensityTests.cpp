@@ -105,9 +105,13 @@ int main(int argc,char** argv){
   CHECK(render(style,.25f,128,7).midi==render(style,.25f,1024,7).midi);
   CHECK(render(style,.35f,128,4).midi==render(style,.35f,1024,4).midi);
   CHECK(render(style,1.f,128,1).midi==render(style,1.f,1024,1).midi);
-  // CC curves are independent of extent, not a density-dependent volume mask.
-  auto cc=[](const Result& r){std::vector<Row> rows;for(auto e:r.midi)if(std::get<5>(e))rows.push_back(e);return rows;};const auto lockedFull=render(style,1.f,512,6),lockedSparse=render(style,0.f,512,6);CHECK(lockedFull.harmony==lockedSparse.harmony);CHECK(cc(lockedFull)==cc(lockedSparse));
-  std::cout<<"Style "<<style<<": full="<<full.ons<<", zero="<<sparse.ons<<"; block/loop/stop, explicit choices, custom lock, unchanged CC passed\n";
+  // Expression follows actual performed thoughts, not a global density volume.
+  // If a channel's complete performance is unchanged, its CCs must also stay
+  // unchanged. Omitted thoughts legitimately omit their own expression frames.
+  const auto lockedFull=render(style,1.f,512,6),lockedSparse=render(style,0.f,512,6);CHECK(lockedFull.harmony==lockedSparse.harmony);
+  auto channelRows=[](const Result& r,int ch,bool cc){std::vector<Row> rows;for(auto e:r.midi)if(std::get<2>(e)==ch&&bool(std::get<5>(e))==cc)rows.push_back(e);return rows;};
+  for(int ch=1;ch<=16;++ch){auto notes=channelRows(lockedFull,ch,false);if(!notes.empty()&&notes==channelRows(lockedSparse,ch,false))CHECK(channelRows(lockedFull,ch,true)==channelRows(lockedSparse,ch,true));}
+  std::cout<<"Style "<<style<<": full="<<full.ons<<", zero="<<sparse.ons<<"; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed\n";
  }
  for(int meter:{3,5,7})CHECK(render(0,.3f,128,1,meter,8).midi==render(0,.3f,1024,1,meter,8).midi);
  std::cout<<"Unit latching, explicit priority, eight styles and odd meters passed\n";

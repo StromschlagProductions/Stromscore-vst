@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-02",
+  "branch": "develop/stromscore-4.0",
+  "version": "4.0 DEV",
+  "base": "aa1c7d3",
+  "runtime_commit": "3d5cf2b0dc15fb691017f6847a3103e4c2161031",
+  "source_tree": "ef3e847e750a6d22734826f4f7d80b664c418edf",
+  "data_tree_unchanged": "9154f980e3fb5b03d6aa70e3c12fec7278131f6d",
+  "targeted_groups": {
+    "MusicalExpression": {
+      "passed": true,
+      "seconds": 8.56323,
+      "report": "CORE_RESULTS.xml"
+    },
+    "ProcessorState": {
+      "passed": true,
+      "seconds": 2.76828,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorStylesV4": {
+      "passed": true,
+      "seconds": 1.23734,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorCustomStyle": {
+      "passed": true,
+      "seconds": 3.65595,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorDensity": {
+      "passed": true,
+      "seconds": 1.33424,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorHarmonyLock": {
+      "passed": true,
+      "seconds": 0.692851,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorAlternatives": {
+      "passed": true,
+      "seconds": 1.32936,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorBassTransitions": {
+      "passed": true,
+      "seconds": 0.993628,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorExpression": {
+      "passed": true,
+      "seconds": 0.843021,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "ProcessorCcOutput": {
+      "passed": true,
+      "seconds": 2.47588,
+      "report": "TARGETED_RESULTS.xml"
+    },
+    "CompositionDensity": {
+      "passed": true,
+      "seconds": 17.504,
+      "report": "CORE_RESULTS.xml"
+    },
+    "CompositionDensityMaximum": {
+      "passed": true,
+      "seconds": 0.752941,
+      "report": "CORE_RESULTS.xml"
+    }
+  },
+  "cc_off_byte_exact_regressions": 16,
+  "regression_bars_per_case": 40,
+  "swing_echo_restored_events": 2,
+  "strict_bass_transition_processor_cases": 12,
+  "actual_notes_cc_export_styles": 8,
+  "midi_examples": 6,
+  "note_balance_verified": true,
+  "not_run": [
+    "full Linux suite",
+    "Windows CI",
+    "ASan/UBSan full suite",
+    "VST3 installer/package"
+  ],
+  "musical_hearing_acceptance": "pending",
+  "release": false,
+  "tag": false
+}

@@ -1,3 +1,37 @@
+# Aktuell: STROMSCORE 4.0 DEV – Auftrag 09 abgeschlossen
+
+Ausschließlich `/workspace/work/stromscore-final`, `develop/stromscore-4.0`.
+Basis `aa1c7d3`; Runtime-Commit **`3d5cf2b`**, Source-Baum
+`ef3e847e750a6d22734826f4f7d80b664c418edf`. Datenkatalog unverändert.
+Die nachfolgenden Abschnitte sind historische Übergaben.
+
+Die vorhandene CC-Automatik durch gespielte Rollen-/Noten-/Phrasengesten ersetzt:
+unterschiedliche Dynamik-/Ausdrucksfunktionen, statische Pedale, kurze Artikulationen,
+Legato, harmonischer Farbhinweis, Kanalaggregation und begrenzte Änderungen.
+Keine periodischen/globalen Y-Kurven, kein Dichte-Lautstärkefaktor. Eigenständige
+CC-Abtastung ohne zusätzliche Notenplanung; die alte CC-Raster-Sonderbedingung entfällt.
+CC-Konfiguration, Projektformat, Benutzerbereiche, Ein-/Ausschalter und Anzeige erhalten.
+Einmaliger Reset auf127 merkt alle bisherigen eigenen IDs/Kanäle, auch nach Umbelegung;
+keine fremden IDs/CC121 und danach keine automatische CC-Ausgabe im ausgeschalteten Zustand.
+
+Der konkrete 08-Swing-/Echo-Lebensdauerfehler ist behoben: nominales Figurenende durfte
+nicht vor ihrem geswingten ersten Ton den Plan löschen. Vollständiger unveränderter
+ProcessorBassTransitions-Vergleich jetzt12/12Fälle bestanden. 480/512 Samples liefern
+beide1598statt zuvor1596/1598 Ereignisse; fehlendes Tupfer-Note-on/off-Paar wiederhergestellt.
+
+12/12 unterschiedliche gezielte Prüfgruppen bestanden.16/16 bytegleiche CC-AUS-
+Referenzfassungen (acht Stile, statisch/Fahrt, je40Takte); actual notes+CC Live-/Export,
+CUSTOM, State/Instanzen, Zuordnungen/Bereiche/Reset, geteilte Kanäle, Dichte/Hold/ALT/BACK,
+3/8/5/8/7/8, Stop/Loop und Heapwächter erfasst. Kein Vollzyklus/Windows-/Sanitizerpaket.
+Sechs zurückgelesene A/B-SMFs aus echter Engineausgabe. Bericht
+`docs/development/4.0/IMPLEMENTATION_09.md`, Nachweise/MIDIs unter `auftrag09/`.
+Musikalische Anwenderabnahme offen; Patchantwort und tatsächliche Klangbalance hören.
+
+Version4.0DEV; kein Release/Tag/Main-/Homepage-Eingriff. Keine neuen Funktionen oder
+weiteren Entwicklungsaufträge beginnen. Auftrag10 – STROMSCHLAG LIVE bleibt separat.
+
+---
+
 # Aktuell: STROMSCORE 4.0 DEV – Auftrag 08 abgeschlossen
 
 Ausschließlich `/workspace/work/stromscore-final`, `develop/stromscore-4.0`. Basis `d6d4e29`, Runtime-Commits `12a1aba`, `27215c2`, abschließend **`79bd7ea`**. Source-Baum **`c968dd4a5a0b8b93431a96730f6ec396c121d5a5`**. Die nachfolgenden Abschnitte sind historische Übergaben; maßgeblich ist dieser oberste Abschnitt.

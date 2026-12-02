@@ -13,6 +13,8 @@ int main(int argc,char** argv){
  if(argc>5)s.swing=std::atof(argv[5]);
  if(argc>6)s.key=std::atoi(argv[6]);
  if(argc>7)s.density=std::atof(argv[7]);
+ s.ccRange=true;for(int kind=0;kind<2;++kind)for(int ch=0;ch<16;++ch){s.ccLo[kind][ch]=0;s.ccHi[kind][ch]=127;}
+ if(argc>8&&std::atoi(argv[8])){s.padPattern=PadHeld;s.bassPattern=BassHeld;s.drive=false;s.y=.75f;s.z=.2f;s.melody=true;s.melodyMotif=true;}
  auto g=std::make_unique<Generator>();g->reset();Transport t;t.playing=true;t.bpm=100;EventList out;
  for(int at=0;at<40*115200;at+=block){const int n=std::min(block,40*115200-at);t.ppq=at/28800.;out.clear();g->process(t,s,n,out);
   for(int i=0;i<out.size;++i){auto e=out.events[i];std::cout<<std::llround((at+e.offset)/30.)<<','<<int(e.type)<<','<<int(e.channel)<<','<<int(e.note)<<','<<int(e.velocity)<<'\n';}}

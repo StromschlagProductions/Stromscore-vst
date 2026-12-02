@@ -757,7 +757,7 @@ if(BUILD_TESTING)
     # These processes export SMFs through the same temporary filename namespace.
     # Keep complete export/read/delete transactions apart when ctest uses -j.
     set_tests_properties(Processor ProcessorProfileSwitch ProcessorPedals ProcessorMorricone
-        ProcessorCarpenter ProcessorHerrmann ProcessorHerrmannActivity ProcessorCcOutput
+        ProcessorCarpenter ProcessorHerrmann ProcessorHerrmannActivity ProcessorCcOutput ProcessorExpression
         ProcessorGoldsmith ProcessorDarkSynth ProcessorHerrmannArQuiet ProcessorWilliamsMotifs ProcessorStichModes ProcessorDrums ProcessorDrumGui ProcessorProductionReadiness ProcessorOwnership ProcessorChannels ProcessorNativeRouting ProcessorState ProcessorCallout ProcessorProductionStress
         PROPERTIES RESOURCE_LOCK stromscore_midi_export)
 endif()
