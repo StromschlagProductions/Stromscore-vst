@@ -43,7 +43,9 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
  using namespace composition;
  if(!sequenceStrategy(s)||!s.policy.sequences.events)return;
  auto& memory=voice(OutTupfer).motif;
- if(figureEvent.ready&&time>=figureEvent.end()){
+ // The plan owns a performed, possibly swung figure. Its nominal end can
+ // precede its first audible note; host block boundaries must not retire it.
+ if(figureEvent.ready&&currentPerformanceQuarter>=performed(figureEvent.end(),execution::Timing::groove)-1.e-12){
   if(figureEvent.record){if(memory.draft.count==figureEvent.figure.count){memory.draft.vocabularyId=figureEvent.figure.id;memory.finish(motifCatalog);}else memory.clear();}
   figureEvent.ready=false;
  }
@@ -54,7 +56,7 @@ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,Even
  const auto ordinal=std::max<int64_t>(0,(time-sceneTime)/window);
  if(figureEventSlot==ordinal)return;
  if(figureEvent.replyTo>=0&&time<figureEvent.replyEnd)return;
- if(figureEvent.ready&&time<figureEvent.end())return;
+ if(figureEvent.ready)return;
  const bool contextual=s.policy.sequences.contextualEvents;
  const auto position=locate(time);
  if(contextual&&time!=position.chordStartTime&&time!=sceneTime)return;

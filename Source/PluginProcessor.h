@@ -222,8 +222,7 @@ private:
     bool wasPlaying = false;
     // Last active output assignment, independent of transport/preview and preset flushes.
     bool ccOutputWasEnabled = false;
-    int ccResetDynamics = 1, ccResetExpression = 11;
-    uint32_t ccResetChannels = 0;
+    std::array<std::bitset<128>,16> expressionControllers{};
 
     std::atomic<float> axisLive[3] { { 0.5f }, { 0.1f }, { 0.0f } };
     std::atomic<float> pendingMidiAxis[3] { { -1.0f }, { -1.0f }, { -1.0f } };

@@ -631,24 +631,20 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     const bool drumSolo=pDrumSolo->load()>=.5f;
     drumAudible=drumSettings.enabled&&((stromscore::hasSolo(settings)||drumSolo)?drumSolo:pDrumMute->load()<.5f);
     if(!drumAudible)drumActivity.store(0.0f,std::memory_order_relaxed);
-    uint32_t configuredCcChannels = 0;
-    for (int channel : settings.channel) configuredCcChannels |= 1u << (channel - 1);
-    if (ccOutputWasEnabled && ! settings.dynamics)
-    {
-        // Restore only our two last active controller assignments. No CC121,
-        // range mapping, parameter writes or reset of unrelated controllers.
-        const auto destinations = configuredCcChannels | ccResetChannels;
-        for (int channel = 1; channel <= 16; ++channel) if (destinations & (1u << (channel - 1)))
-        {
-            if (ccResetDynamics > 0) midi.addEvent (juce::MidiMessage::controllerEvent (channel, ccResetDynamics, 127), 0);
-            if (ccResetExpression > 0 && ccResetExpression != ccResetDynamics) midi.addEvent (juce::MidiMessage::controllerEvent (channel, ccResetExpression, 127), 0);
+    if(ccOutputWasEnabled&&!settings.dynamics){
+        // Own only the assignments enabled by this instance, including mappings
+        // changed earlier in the session. Ranges never restrict this neutral reset.
+        for(int channel=1;channel<=16;++channel){
+            auto& owned=expressionControllers[channel-1];
+            for(int controller=1;controller<120;++controller)if(owned.test(controller))
+                midi.addEvent(juce::MidiMessage::controllerEvent(channel,controller,127),0);
+            owned.reset();
         }
     }
-    ccOutputWasEnabled = settings.dynamics;
-    if (settings.dynamics)
-    {
-        ccResetDynamics = settings.ccDynamics; ccResetExpression = settings.ccExpression;
-        ccResetChannels = configuredCcChannels;
+    ccOutputWasEnabled=settings.dynamics;
+    if(settings.dynamics)for(int channel:settings.channel){
+        if(settings.ccDynamics>0)expressionControllers[channel-1].set(settings.ccDynamics);
+        if(settings.ccExpression>0)expressionControllers[channel-1].set(settings.ccExpression);
     }
     meterNum.store (settings.meterNum); meterDen.store (settings.meterDen);
     const bool withPreview = pPreview->load() >= 0.5f;
