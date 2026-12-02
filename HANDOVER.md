@@ -15,8 +15,9 @@ inklusive UTF-8-Status und heller Checkboxen abgeschlossen.
 Nur der Testtreiber brauchte zusätzliche Aktivierung/Fokus und menschliche Klickdauer:
 JUCE-Menüschutz250ms, 350-ms-Schrittintervall, Bewegung50ms vor Druck,120ms gehalten.
 Keine Produktänderung dafür. Windows-Lauf46962789380 vor Abschluss abgebrochen;
-abschließenden neuen gemeinsamen Workflow mit29 gezielten Gruppen, LIVE, pluginval8
-und Paketprüfung starten/abwarten. Guard an finalen Tests-Commit anpassen.
+abschließender neuer Windows-Lauf46964661771 fürf981bfa läuft bereits:
+29 gezielte Gruppen, LIVE, pluginval8 und Paketprüfung. Guard prüft0f1f580.
+Lokal ist der stabilisierte vollständige GUI-Lauf ebenfalls bestanden.
 GitHub-GET-Status gegebenenfalls mit einmaligem ?fresh=<timestamp>-Query abrufen,
 da wiederholte identische API-URLs hier veraltete Antworten geliefert haben.
 

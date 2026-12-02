@@ -40,3 +40,7 @@ Testlauf46962789380 deshalb vor Abschluss abgebrochen, kein Produktregressionsbe
 Finale Screenshots zeigen korrekten UTF-8-Mittelpunkt und helle Checkboxen.
 Alle8 gespeicherten A/B-Notenströme nochmals direkt aus ihren CSVs identisch geprüft.
 Ausstehend: neuer gemeinsamer Windows-Lauf, Protokolle/Artefaktlink und Schlusscommit.
+
+Gesicherter Tests-/Source-Stand0f1f580; Windows-Buildcommitf981bfa gepusht.
+Abschließender Windows-Lauf46964661771 läuft (publish=false,dev_targeted).
+Kein weiterer Runtime-Eingriff. Native-GUI-Prüfung mit finalem Treiber bestanden.
