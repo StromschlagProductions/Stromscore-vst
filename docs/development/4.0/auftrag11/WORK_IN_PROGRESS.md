@@ -33,3 +33,10 @@ Nachtrag: 17/17 lokale Funktionsprüfungen, kompletter OS-GUItest (alle16Kanäle
 zwei Themes/Skalierungen, mehrsekündiger Drag/Drop/ID-Stabilität) und9/9 echte
 LIVE-Ende-zu-Ende-Gruppen bestanden. Die abschließende Bildkontrolle korrigiert
 noch UTF-8 im Speicherstatustext und helle Checkboxfarbe. Windows-Abschluss offen.
+
+Abschließender lokaler GUI-Lauf bestanden: Fokus explizit setzen, native Bewegung
+50 ms vor Druck, 120-ms-Klickdauer und JUCE-250-ms-Menüschutz beachten. Ursprünglicher
+Testlauf46962789380 deshalb vor Abschluss abgebrochen, kein Produktregressionsbefund.
+Finale Screenshots zeigen korrekten UTF-8-Mittelpunkt und helle Checkboxen.
+Alle8 gespeicherten A/B-Notenströme nochmals direkt aus ihren CSVs identisch geprüft.
+Ausstehend: neuer gemeinsamer Windows-Lauf, Protokolle/Artefaktlink und Schlusscommit.

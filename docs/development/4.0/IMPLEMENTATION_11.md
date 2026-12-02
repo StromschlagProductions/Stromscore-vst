@@ -60,7 +60,8 @@ der externen Instrumenten, Dynamikschichten und CC-Kurven erst im Hörtest zu be
 ## Tatsächliche zeitliche A/B-Verläufe
 
 [Vollständige Kurven mit Noten-Gates](auftrag11/validation/EXPRESSION11_FULL_CURVES.pdf),
-19 Rollenkontexte; [acht zusammenhängende MIDI-A/B-Paare](auftrag11/validation/EXPRESSION11_MIDI_AB.zip).
+19 Rollenkontexte; [konkrete zeitliche Wertfolgen](auftrag11/validation/TIMELINE_EXAMPLES.md)
+und [acht zusammenhängende MIDI-A/B-Paare](auftrag11/validation/EXPRESSION11_MIDI_AB.zip).
 Rohdaten, einzelne SVG-Kurven, Start-/Endwerte und Notenfenster stehen unter
 `auftrag11/validation/`. Beide Fassungen jeder Studie besitzen identische Noten,
 Velocity, Dauern und Ausgänge; nur die automatische CC-Gestaltung unterscheidet sich.
@@ -119,7 +120,8 @@ unterstützt. Gespeichertes Dateiformat und LIVE-Feldgeometrie sind unverändert
   Projektwiederherstellung, zwei Themes/Skalierungen, stabiler Dragentwurf über
   mehr als vier 2-Hz-Timerperioden, exakter Drop und unveränderte andere Punkte.
   Die Bildkontrolle ergab zusätzlich einen UTF-8-Mittelpunkt und Checkbox-Kontrast
-  im hellen Theme; diese beiden Darstellungsdetails werden abschließend mitgeprüft.
+  im hellen Theme; diese beiden Darstellungsdetails sind korrigiert und im abschließenden
+  erfolgreichen GUI-Lauf ebenfalls geprüft.
 - Echter LIVE-Test mit zwei Instanzen: 9/9 Gruppen bestanden, unveränderte
   Schnittstelle, Custom-Geometrie und unabhängige Instanzen.
 - Gemeinsamer Windows-Testbuild: **noch nicht abgeschlossen**; Ergebnisse folgen.

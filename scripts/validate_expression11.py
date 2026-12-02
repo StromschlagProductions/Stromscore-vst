@@ -45,8 +45,12 @@ stats=[]
 with zipfile.ZipFile(a.output/'EXPRESSION11_MIDI_AB.zip','w',zipfile.ZIP_DEFLATED) as z:
  for name,args in examples:
   stats.append(dict(name=name,args=args,outputs={}))
+  reference_notes=None
   for label,exe in [('before',a.before),('after',a.after)]:
-   raw=run(exe,args);(a.output/(name+'-'+label+'.csv')).write_bytes(b'sample,type,channel,number,value,output\n'+raw);z.writestr(name+'-'+label+'.mid',midi(raw));rows=parse(raw)
+   raw=run(exe,args)
+   if label=='before':reference_notes=notes(raw)
+   else:assert notes(raw)==reference_notes,('A/B example note regression',name)
+   (a.output/(name+'-'+label+'.csv')).write_bytes(b'sample,type,channel,number,value,output\n'+raw);z.writestr(name+'-'+label+'.mid',midi(raw));rows=parse(raw)
    for output in range(9):
     controls={cc:[r[4] for r in rows if r[1]==1 and r[5]==output and r[3]==cc] for cc in (1,11)}
     ons=[r for r in rows if r[1]==0 and r[4]>0 and r[5]==output]

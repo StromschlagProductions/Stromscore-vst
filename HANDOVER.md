@@ -1,30 +1,30 @@
-# Aktuell: Auftrag 11 – Umsetzung gesichert, gezielte Abnahme läuft
+# Aktuell: Auftrag 11 – lokal abgeschlossen, Windows-Abschluss ausstehend
 
+Branch develop/stromscore-4.0; Forschung5fbb591, Umsetzung498ca4d, finale Produkt-
+Source be024c1 (Source56c79682603c0a5239e59ce4e3af0ba63d624ef7; Daten unverändert).
 Vollständiger Auftrag: docs/development/4.0/auftrag11/REQUEST.md.
-Forschung 5fbb591; Runtime-/GUI-Zwischenstand 498ca4d; Branch develop/stromscore-4.0.
-Referenz 74e7db5. Kein Release/Tag, keine vollständige Linux-/Sanitizer-Abnahme.
+Bericht/Anleitung: IMPLEMENTATION_11.md und TESTBUILD_11.md unter docs/development/4.0.
 
-Umgesetzt: musikalisch geplante CC-Stützpunkte für sechs Gesten, getrennte Energie/
-Phrase/Artikulation, tatsächliche Einsatzvorbereitung und kontinuierliche gebundene
-Fortsetzung; CC-Callout bleibt bei Kanal-Popup erhalten; Custom-Dragentwurf bleibt
-über Timer stabil, ID-basierte Merkliste, größere ZURÜCK-Schaltfläche und UTF-8.
-Keine Änderung des musikalischen Notenmaterials, der Dichte oder LIVE-Schnittstelle.
+32/32 exakte Notenregressionen gegen74e7db5, acht tatsächliche MIDI-A/B-Paare,
+19 vollständige Rollenkurven; zusätzlich8/8 gespeicherte A/B-Notenströme direkt
+verglichen. 17/17 lokale Funktionsprüfungen,9/9 echte LIVE-Gruppen und vollständiger
+OS-Maus-GUItest in beiden Themes/Skalierungen bestanden (alle16 Kanäle, Zustand,
+mehrsekündiger Drag, exakter Drop/Identität, sichtbare Liste). Finale Bildkontrolle
+inklusive UTF-8-Status und heller Checkboxen abgeschlossen.
 
-32/32 exakte Notenregressionen gegen 74e7db5; acht A/B-MIDI-Paare und 19 vollständige
-Rollenkurven unter docs/development/4.0/auftrag11/validation. 17/17 lokale gezielte
-Funktionsprüfungen bestanden. Expression-Kerntests einschließlich Allocation-Guard,
-3/8,5/8,7/8, Transport, Blockgrößen, Kanäle/Bereiche bestanden. Keine umfassende
-Prüfung wiederholen. Forschungsdaten und Methoden stehen unverändert separat.
+Nur der Testtreiber brauchte zusätzliche Aktivierung/Fokus und menschliche Klickdauer:
+JUCE-Menüschutz250ms, 350-ms-Schrittintervall, Bewegung50ms vor Druck,120ms gehalten.
+Keine Produktänderung dafür. Windows-Lauf46962789380 vor Abschluss abgebrochen;
+abschließenden neuen gemeinsamen Workflow mit29 gezielten Gruppen, LIVE, pluginval8
+und Paketprüfung starten/abwarten. Guard an finalen Tests-Commit anpassen.
+GitHub-GET-Status gegebenenfalls mit einmaligem ?fresh=<timestamp>-Query abrufen,
+da wiederholte identische API-URLs hier veraltete Antworten geliefert haben.
 
-Aktuell: tatsächlicher OS-Maus-GUItest für 16 Kanal-Popups, zwei Themes/Skalierungen
-und Custom-Drop über mehrere Timer. JUCE-Menüauswahl erst nach 250 ms zulässig;
-Testintervall deshalb350 ms. Lokaler Xvfb :99 benötigt laufende xfwm4-Testumgebung
-mit beschreibbarem XDG_CONFIG_HOME/XDG_CACHE_HOME. Das ist Testumgebung, kein Produktfix.
-Danach echter LIVE-Ende-zu-Ende-Test, abschließende Dokumentation/Commit, gemeinsamer
-gezielter Windows-DEV-Workflow einschließlich pluginval8/Paketvalidierung und Push.
-Workflow-Guard von 74e7db5 auf finalen geprüften Runtime-/Tests-Commit ändern,
-ProcessorRevision11Gui zum Filter hinzufügen (29Gruppen), TESTBUILD_11 verwenden.
-Abschluss nicht behaupten, bevor diese Schritte tatsächlich bestanden sind.
+Keine allgemeine Linux-/Sanitizer-Abnahme, kein Release/Tag, keine neuen Funktionen.
+Source-Musik unverändert außer beauftragter CC-Gestaltung. Dichte, Custom-Dateiformat,
+Identitäten, LIVE-Vertrag und Partnerrepository unverändert. Nach grünem Windows-Lauf:
+Prüfprotokolle/Artefakt-Metadaten dokumentieren, direkten ZIP-Artefaktlink melden,
+Dokumentation committen/pushen und Entwicklungsstopp. Keine erneute Forschung.
 
 Die folgenden Abschnitte sind historische Übergaben.
 

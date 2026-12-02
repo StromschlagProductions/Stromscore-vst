@@ -15,7 +15,7 @@ public:
  void button(bool down){using Fn=int(*)(void*,unsigned int,int,unsigned long);auto f=reinterpret_cast<Fn>(test.getFunction("XTestFakeButtonEvent"));CHECK(f);CHECK(f(display,1,down?1:0,0));flush();}
 #endif
 public:
- void click(juce::Component& c,juce::Point<int> local){const auto at=c.localPointToGlobal(local);std::cout<<"Native click "<<c.getComponentID()<<" "<<at.x<<","<<at.y<<std::endl;move(at);button(true);juce::Timer::callAfterDelay(35,[this]{button(false);});}
+ void click(juce::Component& c,juce::Point<int> local){const auto at=c.localPointToGlobal(local);std::cout<<"Native click "<<c.getComponentID()<<" "<<at.x<<","<<at.y<<std::endl;move(at);juce::Timer::callAfterDelay(50,[this]{button(true);});juce::Timer::callAfterDelay(170,[this]{button(false);});}
  void click(juce::Component& c){click(c,c.getLocalBounds().getCentre());}
 };
 static int testRevision11Gui(const char* directory){
@@ -31,10 +31,12 @@ static int testRevision11Gui(const char* directory){
      for(int ch=1;ch<=16;++ch){setParam(*p,("cc0Lo"+juce::String(ch)).toRawUTF8(),float(ch));setParam(*p,("cc0Hi"+juce::String(ch)).toRawUTF8(),float(100+ch));setParam(*p,("cc1Lo"+juce::String(ch)).toRawUTF8(),float(20+ch));setParam(*p,("cc1Hi"+juce::String(ch)).toRawUTF8(),float(127-ch));}
      juce::String error;CHECK(p->loadCustomField(juce::File(STROMSCORE_TEST_SOURCE_DIR).getChildFile("docs/development/4.0/auftrag08/validation/BEST_OF_TEST.stromscore-field"),error));
      auto l=p->customLibrary();CHECK(l.favorites.size()==8);extra=l.favorites.back();l.favorites.pop_back();CHECK(p->replaceCustomLibrary(l,error));setParam(*p,"komponist",8);
-     editor.reset(dynamic_cast<StromscoreEditor*>(p->createEditor()));CHECK(editor);editor->addToDesktop(0);editor->setTopLeftPosition(8,8);editor->setSize(mode?1000:960,mode?547:525);editor->setVisible(true);editor->toFront(true);
+     editor.reset(dynamic_cast<StromscoreEditor*>(p->createEditor()));CHECK(editor);editor->addToDesktop(0);editor->setTopLeftPosition(8,8);editor->setSize(mode?1000:960,mode?547:525);editor->setVisible(true);editor->toFront(true);editor->getPeer()->grabFocus();mouse.button(false);
     });
+    steps.push_back([]{});steps.push_back([]{});
     // Open the existing MIDI/CC menu and its real range command with the OS pointer.
     steps.push_back([this]{auto* cc=findText(*editor,"MIDI / CC");CHECK(cc);shot(*editor,"initial");mouse.click(*cc);});
+    steps.push_back([]{});
     steps.push_back([this]{auto* menu=juce::ModalComponentManager::getInstance()->getModalComponent(0);CHECK(menu);auto* item=findAccessible(*menu,juce::String::fromUTF8("Ausgang: CC-Bereiche …"));CHECK(item);shot(*menu,"cc-menu");mouse.click(*item);});
     steps.push_back([]{});steps.push_back([]{});
     steps.push_back([this]{panel=find("cc-range-panel");CHECK(panel&&panel->isShowing());});

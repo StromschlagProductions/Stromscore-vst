@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "pairs": [
+    {
+      "name": "barry-held",
+      "ordered_note_events": 40,
+      "identical": true
+    },
+    {
+      "name": "dark-synth-auto",
+      "ordered_note_events": 1952,
+      "identical": true
+    },
+    {
+      "name": "neutral-auto-drive",
+      "ordered_note_events": 1366,
+      "identical": true
+    },
+    {
+      "name": "neutral-held-intense",
+      "ordered_note_events": 316,
+      "identical": true
+    },
+    {
+      "name": "neutral-held-quiet",
+      "ordered_note_events": 98,
+      "identical": true
+    },
+    {
+      "name": "neutral-pedal",
+      "ordered_note_events": 372,
+      "identical": true
+    },
+    {
+      "name": "neutral-shorts",
+      "ordered_note_events": 1960,
+      "identical": true
+    },
+    {
+      "name": "williams-melodic",
+      "ordered_note_events": 68,
+      "identical": true
+    }
+  ]
+}
