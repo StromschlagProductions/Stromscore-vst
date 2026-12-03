@@ -31,6 +31,15 @@ try {
   await wait(() => first.state?.performed.observed && second.state?.performed.observed);
   assert.equal(first.state.simulated, false); assert.equal(first.state.roles.length, 9); assert.equal(first.state.styles.length, 9);
   assert(first.state.roles.some(r => r.attacks > 0));
+  assert.equal(first.state.capabilities.customUnrest, true);
+  const normalZ = first.state.parameters.z;
+  let extraAck = await first.command({ op: 'set', values: { customUnrest: .6 } }); assert.equal(extraAck.status, 'accepted');
+  await wait(() => Math.abs(first.state?.parameters.customUnrest - .6) < 1e-5);
+  assert.equal(first.state.parameters.z, normalZ); assert.equal(second.state.parameters.customUnrest, 0);
+  extraAck = await first.command({ op: 'set', values: { customUnrest: 2, z: .1 } }); assert.equal(extraAck.status, 'rejected');
+  await sleep(100);assert.equal(first.state.parameters.z, normalZ);
+  await first.command({ op: 'set', values: { customUnrest: 0 } });
+  await wait(() => first.state?.parameters.customUnrest === 0);
   const initialSecond = { ...second.state.parameters };
   let ack = await first.command({ op: 'set', values: { x: .25, y: .8, z: .7, density: .4, harmonyLock: true } }); assert.equal(ack.status, 'accepted');
   await wait(() => Math.abs(first.state?.parameters.density - .4) < 1e-5 && first.state.performed.harmonyLocked);

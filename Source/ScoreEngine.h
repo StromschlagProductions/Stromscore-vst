@@ -95,6 +95,7 @@ struct Settings
     int key = 9;                // 0 = C ... 9 = A ... 11 = H
     float x = 0.3f;             // Faerbung: 0 dunkel ... 1 hell
     float y = 0.3f;             // Intensitaet: 0 ruhig ... 1 aufgewuehlt
+    float customUnrest = 0.f; // Additive CUSTOM performance tension, never a material-selection coordinate.
     float z = 0.0f;             // Unruhe: 0 sauber ... 1 kratzig
     int meterNum = 4, meterDen = 4;
     float swing = 0.0f;         // 0 ... 1 (1 = Triolen-Feeling)
@@ -820,6 +821,7 @@ private:
             ||a.x!=b.x
             ||a.y!=b.y
             ||a.z!=b.z
+            ||(a.customField&&a.customUnrest!=b.customUnrest)
             ||a.meterNum!=b.meterNum
             ||a.meterDen!=b.meterDen
             ||a.swing!=b.swing
@@ -3124,11 +3126,14 @@ private:
     // Riss (ab 1.4): ganz oben in der Unruhe kurze, harte Stoesse aus zwei Toenen im Halbtonabstand hoch ueber dem Satz,
     // auf dem Kanal der kurzen Flaeche (Staccato-Streicher), wie die Streicher in Herrmanns "Psycho". Er waechst mit der
     // Unruhe: bei 80 % selten und leiser, bei 100 % haeufig, laut und doppelt; ganz oben kommt ein dritter Reibungston dazu.
+    static float extraCustomUnrest(const Settings& s){return s.customField&&s.favorite.valid()&&std::isfinite(s.customUnrest)?std::clamp(s.customUnrest,0.f,1.f):0.f;}
+    static float rissLevel(const Settings& s){return std::max(s.z>=kRissStart?(s.z-kRissStart)/(1.f-kRissStart):0.f,extraCustomUnrest(s));}
+    bool rissAvailable(const Settings& s)const{return (s.z>=kRissStart||extraCustomUnrest(s)>0.f)&&(!protectedColoration()||extraCustomUnrest(s)>0.f);}
     void riss (musicaltime::Tick time, const Pos& p, const Settings& s, int offset, EventList& out)
     {
         const auto k=p.k;
-        if (protectedColoration() || s.z < kRissStart || ! muteSoloOk (s, kFlaeche)) return;
-        const float r = std::clamp ((s.z - kRissStart) / (1.0f - kRissStart), 0.0f, 1.0f);
+        if (!rissAvailable(s) || ! muteSoloOk (s, kFlaeche)) return;
+        const float r = std::clamp (rissLevel(s), 0.0f, 1.0f);
         const int half = std::max (2, meter.len / 2);                     // je halben Takt hoechstens ein Riss
         const long long w = floorDiv (k, half);
         const int inW = (int) (k - w * half);
@@ -3137,11 +3142,18 @@ private:
         const bool second = r >= 0.5f && inW == slot + 1;
         if (inW != slot && ! second) return;
         const Chord c = chordFor (p, kFlaeche, s);
-        const int t = place (s.key + c.root + (hashInt (719u, w) % 2 == 0 ? 0 : 7), 84);
+        int t = place (s.key + c.root + (hashInt (719u, w) % 2 == 0 ? 0 : 7), 84);
+        if(protectedColoration()){
+            // Same existing short chromatic cell, only when BOTH tones already
+            // belong to the protected chord. Never authorise a new foreign tone.
+            int best=-1,distance=1000;
+            for(int n=72;n<108;++n)if(authoredPitch(c,n,s)&&authoredPitch(c,n+1,s)&&std::abs(n-t)<distance){best=n;distance=std::abs(n-t);}
+            if(best<0)return;t=best;
+        }
         const int v = (int) (72 + 48 * r) - (second ? 10 : 0);
         noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
         noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
-        if (r >= 0.75f) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
+        if (r >= 0.75f && (!protectedColoration()||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
     }
 
     // Preserve the existing accent vocabulary's quantised middle symbol.
@@ -3168,8 +3180,10 @@ private:
         const bool phraseEnd = lastBar && time==musicaltime::sixteenth*(p.bar*meter.len+lastGroup) && lastGroup > 0;    // Schlusspunkt der Phrase
         const bool both = phraseEnd && ya >= 0.8f;
 
-        if (s.z >= s.policy.texture.accentUnrest && time == accentMiddle(p))
-            foreignTone (p, s, offset, out);
+        if ((s.z >= s.policy.texture.accentUnrest || extraCustomUnrest(s)>0.f) && time == accentMiddle(p)){
+            auto accentSettings=s; if(extraCustomUnrest(s)>0.f)accentSettings.z=std::max(s.z,kRissStart+(1.f-kRissStart)*extraCustomUnrest(s));
+            foreignTone (p, accentSettings, offset, out);
+        }
         else if (both || (symbol&&tupferAt (k, s)))
             tupfer (p, s, offset, ya > 0.7f ? 1 : 2, both ? 10 : 0, out);
 
@@ -3353,11 +3367,11 @@ private:
                 (s.genre==GenrePopRock&&slot%8==6)||prepStich||
                 (entryTime[kAkzent]&&p.time==*entryTime[kAkzent]))return true;
         }
-        if(on[kFlaeche]&&!protectedColoration()&&s.z>=kRissStart)
+        if(on[kFlaeche]&&rissAvailable(s))
         {
             const int half=std::max(2,meter.len/2);const auto window=floorDiv(k,half);
             const int in=static_cast<int>(k-window*half),target=2*(hashInt(701u,window)%std::max(1,half/2));
-            if(in==target||(s.z>=.9f&&in==target+1))return true;
+            if(in==target||(rissLevel(s)>=.5f&&in==target+1))return true;
         }
         if(on[kGegenstimme]&&(!on[kMelodie]||popMelodicRoles(s))&&s.genre==GenrePopRock&&
             !(phrasedHook(s)&&voice(OutCounter).motif.material(motifCatalog).complete&&(!popMelodicRoles(s)||s.motif)))
@@ -3400,7 +3414,7 @@ private:
                 consider(anchor+execution::atOrAfter(at-anchor,arpeggioPeriod(s,p.phrase)));
             }
         }
-        if(on[kAkzent]){consider(p.chordStartTime);if(s.z>=s.policy.texture.accentUnrest)consider(accentMiddle(p));if(entryTime[kAkzent])consider(*entryTime[kAkzent]);}
+        if(on[kAkzent]){consider(p.chordStartTime);if(s.z>=s.policy.texture.accentUnrest||extraCustomUnrest(s)>0.f)consider(accentMiddle(p));if(entryTime[kAkzent])consider(*entryTime[kAkzent]);}
         const int bass=chooseBass(s,p.phrase);
         if(on[kBass]&&s.follow[kBass]&&(s.z>=.3f||bass==BassFunk)&&
             (bass==BassHalf||bass==BassQuarter||bass==BassAlternating||bass==BassFunk))consider(p.chordEndTime-2*musicaltime::sixteenth);

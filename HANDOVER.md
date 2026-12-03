@@ -1,3 +1,11 @@
+# Aktuell: Auftrag13 CUSTOM JAM in Implementierung/gezielter Prüfung
+
+Basis f7ab04f; Auftrag12 durch Anwender musikalisch positiv abgenommen.
+Ausdrucksautomatik unverändert lassen. Request/WIP unter docs/development/4.0/auftrag13.
+EDIT/JAM und unabhängige Custom-Unruhe implementiert, Prüfung noch nicht fertig.
+Keine volle Linux-/Sanitizer-Abnahme; am Ende ein gemeinsamer Windows-DEV-Testbuild.
+Version4.0DEV; kein Release/Tag. Keine weiteren Folgefunktionen.
+
 # Aktuell: Auftrag 12 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 
 Branch develop/stromscore-4.0. Runtime-/Daten-/Teststand b64c6b4,

@@ -896,13 +896,14 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         axisAttachment[a] = std::make_unique<juce::ParameterAttachment> (*processor.apvts.getParameter (StromscoreProcessor::kAxisIds[a]),
             [this, a] (float v)
             {
-                (a == 0 ? pad.x : a == 1 ? pad.y : pad.z) = v;
+                if(a!=2||!processor.currentSettings().customField)(a == 0 ? pad.x : a == 1 ? pad.y : pad.z) = v;
                 pad.repaint();
             }, nullptr);
+    customUnrestAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("customUnruhe"),[this](float v){if(processor.currentSettings().customField){pad.z=v;pad.repaint();}},nullptr);
     pad.onDragStart = [this] { processor.beginManualPosition(); axisAttachment[0]->beginGesture(); axisAttachment[1]->beginGesture(); };
     pad.onDrag = [this] (float nx, float ny) { axisAttachment[0]->setValueAsPartOfGesture (nx); axisAttachment[1]->setValueAsPartOfGesture (ny); };
     pad.onDragEnd = [this] { axisAttachment[0]->endGesture(); axisAttachment[1]->endGesture(); };
-    pad.onWheel = [this] (float dz) { axisAttachment[2]->setValueAsCompleteGesture (juce::jlimit (0.0f, 1.0f, pad.z + dz)); };
+    pad.onWheel = [this] (float dz) { expressionAxis(2)->setValueAsCompleteGesture (juce::jlimit (0.0f, 1.0f, pad.z + dz)); };
     pad.onHover = [this] (float hx, float hy)
     {
         auto st = processor.currentSettings();
@@ -1023,9 +1024,9 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     previewAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "preview", previewButton);
     content.addAndMakeVisible (chordDisplay);
     // Balken in der Akkord-Anzeige: ziehen wie im Stimmungsfeld
-    chordDisplay.onBarStart = [this] (int axis) { if (axis < 2) processor.beginManualPosition(); axisAttachment[axis]->beginGesture(); };
-    chordDisplay.onBar = [this] (int axis, float v) { axisAttachment[axis]->setValueAsPartOfGesture (v); };
-    chordDisplay.onBarEnd = [this] (int axis) { axisAttachment[axis]->endGesture(); };
+    chordDisplay.onBarStart = [this] (int axis) { if (axis < 2) processor.beginManualPosition(); expressionAxis(axis)->beginGesture(); };
+    chordDisplay.onBar = [this] (int axis, float v) { expressionAxis(axis)->setValueAsPartOfGesture (v); };
+    chordDisplay.onBarEnd = [this] (int axis) { expressionAxis(axis)->endGesture(); };
 
     // Ebenen
     static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody };
@@ -1500,7 +1501,8 @@ void StromscoreEditor::showCcMenu()
 void StromscoreEditor::timerCallback()
 {
     if(rememberFeedback>0&&--rememberFeedback==0)rememberButton.setToggleState(false,juce::dontSendNotification);
-    const bool isCustom=profileBox.getSelectedId()==9;
+    const bool isCustom=juce::roundToInt(processor.apvts.getRawParameterValue("komponist")->load())==8;
+    const float displayedUnrest=processor.apvts.getRawParameterValue(isCustom?"customUnruhe":"unruhe")->load();if(pad.z!=displayedUnrest){pad.z=displayedUnrest;pad.repaint();}
     if(pad.customField!=isCustom||customUiRevision!=processor.customRevision.load()){
         pad.customField=isCustom;const auto l=processor.customLibrary();pad.customPoints=l.fields[l.active];customUiRevision=processor.customRevision.load();pad.repaint();
     }

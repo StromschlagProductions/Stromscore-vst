@@ -8,7 +8,7 @@ juce::String liveSetError(const juce::var& values){
   const auto key=value.name.toString();const auto& v=value.value;
   if(key=="harmonyLock"){if(!v.isBool())return "invalid_harmony_lock";}
   else if(key=="style"){if(!(v.isInt()||v.isInt64())||juce::int64(v)<0||juce::int64(v)>8)return "invalid_style";}
-  else if(key=="x"||key=="y"||key=="z"||key=="density"){if(!liveNumber(v)||double(v)<0||double(v)>1)return "invalid_unit_value";}
+  else if(key=="x"||key=="y"||key=="z"||key=="density"||key=="customUnrest"){if(!liveNumber(v)||double(v)<0||double(v)>1)return "invalid_unit_value";}
   else return "unknown_parameter";
  }
  return {};
@@ -46,7 +46,7 @@ juce::String StromscoreProcessor::applyLiveCommand(const juce::var& m){
   const auto values=m["values"];const auto error=liveSetError(values);if(error.isNotEmpty())return error;
   bool position=false;for(auto key:{"x","y"})if(values.hasProperty(key))position|=std::abs(double(values[key])-double(axisLive[key[0]=='x'?0:1].load()))>1.e-7;
   if(position)beginManualPosition();
-  const std::pair<const char*,const char*> ids[]={{"style","komponist"},{"x","faerbung"},{"y","intensitaet"},{"z","unruhe"},{"density","dichte"},{"harmonyLock","harmonyLock"}};
+  const std::pair<const char*,const char*> ids[]={{"style","komponist"},{"x","faerbung"},{"y","intensitaet"},{"z","unruhe"},{"density","dichte"},{"customUnrest","customUnruhe"},{"harmonyLock","harmonyLock"}};
   for(const auto& id:ids)if(values.hasProperty(id.first)){
    auto* parameter=apvts.getParameter(id.second);const auto value=parameter->convertTo0to1(static_cast<float>(static_cast<double>(values[id.first])));
    if(std::abs(value-parameter->getValue())>1.e-7f){parameter->beginChangeGesture();parameter->setValueNotifyingHost(value);parameter->endChangeGesture();}
@@ -101,7 +101,7 @@ juce::var StromscoreProcessor::liveState(){
  jassert(juce::MessageManager::existsAndIsCurrentThread());
  stromscore::live::Observation observed;liveView.read(observed);if(observed.generation!=liveGeneration.load())observed={};
  const auto settings=currentSettings();const int style=juce::roundToInt(pProfile->load());
- const auto controls=liveObject({{"x",settings.x},{"y",settings.y},{"z",settings.z},{"density",settings.density},{"style",style},{"harmonyLock",settings.harmonyLock}});
+ const auto controls=liveObject({{"x",settings.x},{"y",settings.y},{"z",settings.z},{"customUnrest",settings.customUnrest},{"density",settings.density},{"style",style},{"harmonyLock",settings.harmonyLock}});
  uint64_t revision=0;const auto library=customLibrary(&revision);
  if(liveGeometryRevision!=revision||liveGeometryField!=library.active){liveGeometry=juce::JSON::parse(customFieldDescription(library));liveGeometryRevision=revision;liveGeometryField=library.active;}
  auto* geometry=liveGeometry.getDynamicObject();auto field=geometry?juce::var(geometry->clone().release()):juce::var{};
@@ -146,7 +146,7 @@ juce::var StromscoreProcessor::liveState(){
  }
  const char* statuses[]={"ready","searching","waiting","applied","unavailable","back_unavailable","cancelled","stopped","expired"};
  const int status=juce::jlimit(0,8,alternativeStatus.load());
- return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version","4.0 DEV"},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},
+ return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version","4.0 DEV"},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},{"capabilities",liveObject({{"customUnrest",true}})},
   {"library",liveObject({{"revision",juce::int64(revision)},{"activeIndex",library.active},{"fields",fields}})},
   {"customField",field},{"performedCustomField",actualField},
   {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(requestedIdentity)},{"resolved",observed.requested.valid||(style==8&&requestedIdentity!=0)},{"interpretation",liveInterpretation(observed.requested)}})},

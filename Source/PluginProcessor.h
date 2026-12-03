@@ -102,6 +102,7 @@ public:
     bool loadCustomField(const juce::File&,juce::String& error);
     juce::String customFieldDescription()const;
     juce::String customFieldDescription(const stromscore::customstyle::Library&)const;
+    std::atomic<bool> customJam{false}; // UI performance mode; never controls transport.
     std::atomic<uint64_t> customInUse{0},customRevision{0};
     stromscore::composition::CustomIdentity customMaterialInUse()const{stromscore::composition::CustomIdentity f;if(restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire))customHeldRestore.read(f);else customPlayedView.read(f);return f;}
     std::atomic<int> customRoleActivity[9]{};
@@ -250,6 +251,7 @@ private:
     std::atomic<float>* pProfile = nullptr;
     std::atomic<float>* pKey = nullptr; std::atomic<float>* pAxis[3] {}; std::atomic<float>* pMeter = nullptr;
     std::atomic<float>* pDensity=nullptr;
+    std::atomic<float>* pCustomUnrest=nullptr;
     std::atomic<float>* pSwing = nullptr; std::atomic<float>* pPreview = nullptr;
     std::atomic<float>* pMute[stromscore::kNumLayers] {}; std::atomic<float>* pSolo[stromscore::kNumLayers] {};
     std::atomic<float>* pLayerIntensity[stromscore::kNumLayers] {}; std::atomic<float>* pHarmonyLock = nullptr; std::atomic<float>* pDynamics = nullptr; std::atomic<float>* pFollow[3] {};
