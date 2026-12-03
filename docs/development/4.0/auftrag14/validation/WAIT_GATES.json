@@ -1,0 +1,542 @@
+[
+  {
+    "case": "c01-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 10.8,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 0.3000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "KB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "AR": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "GS": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      }
+    }
+  },
+  {
+    "case": "c02-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 10.8,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 0.3000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "AR": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "GS": {
+        "sounding_seconds": 0.11999999999999922,
+        "longest_silence_seconds": 0.1800000000000015
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      }
+    }
+  },
+  {
+    "case": "c02-g3",
+    "request_seconds": 10.5,
+    "adoption_seconds": 28.8,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 18.299999999999997,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 18.3,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 18.3
+      },
+      "LB": {
+        "sounding_seconds": 18.3,
+        "longest_silence_seconds": 0
+      },
+      "KB": {
+        "sounding_seconds": 5.3999999999999915,
+        "longest_silence_seconds": 0.3100000000000023
+      },
+      "AR": {
+        "sounding_seconds": 5.054999999999945,
+        "longest_silence_seconds": 0.39750000000000085
+      },
+      "TU": {
+        "sounding_seconds": 2.400000000000002,
+        "longest_silence_seconds": 10.799999999999999
+      },
+      "ST": {
+        "sounding_seconds": 0.8999999999999986,
+        "longest_silence_seconds": 7.949999999999999
+      },
+      "GS": {
+        "sounding_seconds": 5.174999999999944,
+        "longest_silence_seconds": 0.39750000000000085
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 18.3
+      }
+    }
+  },
+  {
+    "case": "c03-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 10.8,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 0.3000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KB": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "AR": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "TU": {
+        "sounding_seconds": 0.15000000000000036,
+        "longest_silence_seconds": 0.15000000000000036
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "GS": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      }
+    }
+  },
+  {
+    "case": "c05-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 10.8,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 0.3000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "AR": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      },
+      "GS": {
+        "sounding_seconds": 0.3000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 0.3000000000000007
+      }
+    }
+  },
+  {
+    "case": "c06-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 19.2,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 8.7,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 8.7,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 8.7
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 8.7
+      },
+      "KB": {
+        "sounding_seconds": 0.29999999999999893,
+        "longest_silence_seconds": 7.649999999999999
+      },
+      "AR": {
+        "sounding_seconds": 1.5,
+        "longest_silence_seconds": 7.199999999999999
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 8.7
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 8.7
+      },
+      "GS": {
+        "sounding_seconds": 8.100000000000001,
+        "longest_silence_seconds": 0.5999999999999979
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 8.7
+      }
+    }
+  },
+  {
+    "case": "c06-g0-melody",
+    "request_seconds": 10.5,
+    "adoption_seconds": 14.4,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 3.9000000000000004,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 3.9000000000000004,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "KB": {
+        "sounding_seconds": 0.29999999999999893,
+        "longest_silence_seconds": 2.8499999999999996
+      },
+      "AR": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "GS": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "HM": {
+        "sounding_seconds": 3.9000000000000004,
+        "longest_silence_seconds": 0
+      }
+    }
+  },
+  {
+    "case": "c07-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 14.4,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 3.9000000000000004,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "KF": {
+        "sounding_seconds": 1.049999999999999,
+        "longest_silence_seconds": 0.75
+      },
+      "LB": {
+        "sounding_seconds": 3.9000000000000004,
+        "longest_silence_seconds": 0
+      },
+      "KB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "AR": {
+        "sounding_seconds": 0.9000000000000004,
+        "longest_silence_seconds": 3.0
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "GS": {
+        "sounding_seconds": 0.9000000000000004,
+        "longest_silence_seconds": 3.0
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      }
+    }
+  },
+  {
+    "case": "c08-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 14.4,
+    "all_roles_longest_silent_gap_wait_seconds": 0.5999999999999996,
+    "gate_union_wait_seconds": 3.3000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "KF": {
+        "sounding_seconds": 0.45000000000000107,
+        "longest_silence_seconds": 2.5500000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "KB": {
+        "sounding_seconds": 1.049999999999999,
+        "longest_silence_seconds": 2.5500000000000007
+      },
+      "AR": {
+        "sounding_seconds": 1.5,
+        "longest_silence_seconds": 2.4000000000000004
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "GS": {
+        "sounding_seconds": 3.3000000000000007,
+        "longest_silence_seconds": 0.5999999999999996
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      }
+    }
+  },
+  {
+    "case": "c09-g0",
+    "request_seconds": 10.5,
+    "adoption_seconds": 14.4,
+    "all_roles_longest_silent_gap_wait_seconds": 0.15000000000000036,
+    "gate_union_wait_seconds": 3.5999999999999996,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "KF": {
+        "sounding_seconds": 1.049999999999999,
+        "longest_silence_seconds": 2.5500000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "KB": {
+        "sounding_seconds": 3.5999999999999996,
+        "longest_silence_seconds": 0.15000000000000036
+      },
+      "AR": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      },
+      "GS": {
+        "sounding_seconds": 0.9000000000000004,
+        "longest_silence_seconds": 3.0
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 3.9000000000000004
+      }
+    }
+  },
+  {
+    "case": "c11-g0",
+    "request_seconds": 12.6,
+    "adoption_seconds": 14.4,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 1.8000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 1.8000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "KB": {
+        "sounding_seconds": 1.3500000000000014,
+        "longest_silence_seconds": 0.15000000000000036
+      },
+      "AR": {
+        "sounding_seconds": 1.8000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "GS": {
+        "sounding_seconds": 1.200000000000001,
+        "longest_silence_seconds": 0.5999999999999996
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      }
+    }
+  },
+  {
+    "case": "c17-g0",
+    "request_seconds": 12.6,
+    "adoption_seconds": 14.4,
+    "all_roles_longest_silent_gap_wait_seconds": 0,
+    "gate_union_wait_seconds": 1.8000000000000007,
+    "roles": {
+      "LF": {
+        "sounding_seconds": 1.8000000000000007,
+        "longest_silence_seconds": 0
+      },
+      "KF": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "LB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "KB": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "AR": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "TU": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "ST": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      },
+      "GS": {
+        "sounding_seconds": 1.200000000000001,
+        "longest_silence_seconds": 0.5999999999999996
+      },
+      "HM": {
+        "sounding_seconds": 0,
+        "longest_silence_seconds": 1.8000000000000007
+      }
+    }
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "case": "c06-g0",
+    "ordered_event_bytes_equal": true,
+    "sha256": "0f7e145e662ac0d4f8e0c189fc211685c0173b4d02977476b122505f140c0161",
+    "entered_units": [
+      [
+        "3",
+        16.0,
+        20.0
+      ],
+      [
+        "4",
+        16.0,
+        20.0
+      ],
+      [
+        "7",
+        16.0,
+        32.0
+      ]
+    ]
+  },
+  {
+    "case": "c06-g0-melody",
+    "ordered_event_bytes_equal": true,
+    "sha256": "4bbdfe88d9c63594d16ab256069a5d2379b0f2798d2e81f0e3eee77001553912",
+    "entered_units": [
+      [
+        "3",
+        16.0,
+        20.0
+      ],
+      [
+        "8",
+        16.0,
+        24.0
+      ]
+    ]
+  },
+  {
+    "case": "c07-g0",
+    "ordered_event_bytes_equal": true,
+    "sha256": "4987d4270606ff7a741fea2bf7e7635b586938a2e52eb26e924d1fc496caa84e",
+    "entered_units": [
+      [
+        "1",
+        16.0,
+        24.0
+      ],
+      [
+        "4",
+        16.0,
+        20.0
+      ],
+      [
+        "7",
+        16.0,
+        20.0
+      ]
+    ]
+  },
+  {
+    "case": "c08-g0",
+    "ordered_event_bytes_equal": true,
+    "sha256": "0a9ba58aad6d303765970540d06dff0610a2ba775e8ed4d92f74f83032f89dea",
+    "entered_units": [
+      [
+        "1",
+        16.0,
+        20.0
+      ],
+      [
+        "3",
+        16.0,
+        20.0
+      ],
+      [
+        "4",
+        16.0,
+        20.0
+      ],
+      [
+        "7",
+        16.0,
+        24.0
+      ]
+    ]
+  },
+  {
+    "case": "c09-g0",
+    "ordered_event_bytes_equal": true,
+    "sha256": "47dd4d3d8168314cf90758608e945710d549c9e8c197820a80c595f49dc63f14",
+    "entered_units": [
+      [
+        "1",
+        16.0,
+        20.0
+      ],
+      [
+        "3",
+        16.0,
+        24.0
+      ],
+      [
+        "7",
+        16.0,
+        20.0
+      ],
+      [
+        "6",
+        16.0,
+        20.0
+      ]
+    ]
+  }
+]

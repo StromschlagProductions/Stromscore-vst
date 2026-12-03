@@ -1,0 +1,23 @@
+{
+  "base": "47ac36e",
+  "renders": 75,
+  "bars": 1800,
+  "balanced_physical_ledgers": 75,
+  "custom_grid_identical_scenarios": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    17
+  ],
+  "raw_csv_count": 375,
+  "zip_crc_valid": true,
+  "smf_matches_rounded_production_events": 16,
+  "maximum_sample_difference_480_127": 0,
+  "product_paths_unmodified": true,
+  "scope": "Research artifacts only; no new product/host/Windows/ASan/export qualification."
+}

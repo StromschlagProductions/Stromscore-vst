@@ -1,0 +1,313 @@
+[
+  {
+    "case": "c05-g0",
+    "adopt_sample": 518400,
+    "lf_controllers": {
+      "1": {
+        "last_before": {
+          "sample": 507600,
+          "type": 1,
+          "channel": 1,
+          "note": 1,
+          "value": 38,
+          "output": 0
+        },
+        "first_half_second": []
+      },
+      "11": {
+        "last_before": {
+          "sample": 14400,
+          "type": 1,
+          "channel": 1,
+          "note": 11,
+          "value": 127,
+          "output": 0
+        },
+        "first_half_second": []
+      }
+    }
+  },
+  {
+    "case": "c06-g0",
+    "adopt_sample": 921600,
+    "lf_controllers": {
+      "1": {
+        "last_before": {
+          "sample": 898200,
+          "type": 1,
+          "channel": 1,
+          "note": 1,
+          "value": 47,
+          "output": 0
+        },
+        "first_half_second": [
+          {
+            "sample": 921600,
+            "type": 1,
+            "channel": 1,
+            "note": 1,
+            "value": 42,
+            "output": 0
+          },
+          {
+            "sample": 923400,
+            "type": 1,
+            "channel": 1,
+            "note": 1,
+            "value": 37,
+            "output": 0
+          },
+          {
+            "sample": 925200,
+            "type": 1,
+            "channel": 1,
+            "note": 1,
+            "value": 32,
+            "output": 0
+          },
+          {
+            "sample": 927000,
+            "type": 1,
+            "channel": 1,
+            "note": 1,
+            "value": 26,
+            "output": 0
+          },
+          {
+            "sample": 934200,
+            "type": 1,
+            "channel": 1,
+            "note": 1,
+            "value": 27,
+            "output": 0
+          },
+          {
+            "sample": 941400,
+            "type": 1,
+            "channel": 1,
+            "note": 1,
+            "value": 28,
+            "output": 0
+          }
+        ]
+      },
+      "11": {
+        "last_before": {
+          "sample": 14400,
+          "type": 1,
+          "channel": 1,
+          "note": 11,
+          "value": 127,
+          "output": 0
+        },
+        "first_half_second": [
+          {
+            "sample": 921600,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 120,
+            "output": 0
+          },
+          {
+            "sample": 923400,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 114,
+            "output": 0
+          },
+          {
+            "sample": 925200,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 107,
+            "output": 0
+          },
+          {
+            "sample": 927000,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 100,
+            "output": 0
+          },
+          {
+            "sample": 928800,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 93,
+            "output": 0
+          },
+          {
+            "sample": 930600,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 87,
+            "output": 0
+          },
+          {
+            "sample": 932400,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 80,
+            "output": 0
+          },
+          {
+            "sample": 934200,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 73,
+            "output": 0
+          },
+          {
+            "sample": 936000,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 66,
+            "output": 0
+          },
+          {
+            "sample": 937800,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 60,
+            "output": 0
+          },
+          {
+            "sample": 939600,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 53,
+            "output": 0
+          },
+          {
+            "sample": 941400,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 50,
+            "output": 0
+          },
+          {
+            "sample": 943200,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 51,
+            "output": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "case": "c06-g0-melody",
+    "adopt_sample": 691200,
+    "lf_controllers": {
+      "1": {
+        "last_before": {
+          "sample": 358200,
+          "type": 1,
+          "channel": 1,
+          "note": 1,
+          "value": 38,
+          "output": 0
+        },
+        "first_half_second": []
+      },
+      "11": {
+        "last_before": {
+          "sample": 14400,
+          "type": 1,
+          "channel": 1,
+          "note": 11,
+          "value": 127,
+          "output": 0
+        },
+        "first_half_second": [
+          {
+            "sample": 691200,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 120,
+            "output": 0
+          },
+          {
+            "sample": 693000,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 114,
+            "output": 0
+          },
+          {
+            "sample": 694800,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 107,
+            "output": 0
+          },
+          {
+            "sample": 696600,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 100,
+            "output": 0
+          },
+          {
+            "sample": 698400,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 107,
+            "output": 0
+          },
+          {
+            "sample": 700200,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 113,
+            "output": 0
+          },
+          {
+            "sample": 702000,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 120,
+            "output": 0
+          },
+          {
+            "sample": 703800,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 124,
+            "output": 0
+          },
+          {
+            "sample": 705600,
+            "type": 1,
+            "channel": 1,
+            "note": 11,
+            "value": 127,
+            "output": 0
+          }
+        ]
+      }
+    }
+  }
+]
