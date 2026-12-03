@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="2"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="16"
+	timestamp="2026-12-03T21:06:51"
+	>
+	<testcase name="ProcessorCustomJam" classname="ProcessorCustomJam" time="1.28645" status="run">
+		<properties/>
+		<system-out>Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 4/8, block/ownership, state, additive LIVE and actual export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJamGui" classname="ProcessorCustomJamGui" time="15.2029" status="run">
+		<properties/>
+		<system-out>Native click custom-view-button 150,80
+Native click custom-jam 544,74
+Native click custom-close 896,104
+Native click custom-view-button 150,80
+Native click custom-edit 478,74
+Native click custom-close 896,104
+Native click custom-view-button 156,83
+Native click custom-jam 566,77
+Native click custom-close 933,108
+Native click custom-view-button 156,83
+Native click custom-edit 498,77
+Native click custom-close 933,108
+Custom Jam GUI: native EDIT/JAM/XY drag, wheel/knob, immutability, main-view position and normal z, two themes/scales passed
+</system-out>
+	</testcase>
+</testsuite>

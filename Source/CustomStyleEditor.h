@@ -68,7 +68,7 @@ public:
         unrest.textFromValueFunction=[](double v){return v<=0?juce::String("AUS"):v>=1?juce::String("MAX"):juce::String(juce::roundToInt(v*100));};
         unrest.valueFromTextFunction=[](const juce::String& v){return v.equalsIgnoreCase("AUS")?0.:v.equalsIgnoreCase("MAX")?1.:v.getDoubleValue()/100.;};
         unrestLabel.setText("UNRUHE",juce::dontSendNotification);unrestLabel.setJustificationType(juce::Justification::centred);
-        unrest.setTooltip("Zusätzliche Custom-Spannung innerhalb der gespeicherten Spielart. AUS erhält deren Eigenschaften. Kein normaler Z-Wert.");
+        unrest.setTooltip(utf("Zusätzliche Custom-Spannung innerhalb der gespeicherten Spielart. AUS erhält deren Eigenschaften. Kein normaler Z-Wert."));
         unrestAttachment=std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(processor.apvts,"customUnruhe",unrest);
         for(int a=0;a<2;++a)position[a]=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter(a?"intensitaet":"faerbung"),[this,a](float v){(a?canvas.playY:canvas.playX)=v;canvas.repaint();},nullptr);
         canvas.onPlayStart=[this]{processor.beginManualPosition();for(auto& a:position)a->beginGesture();};
@@ -121,7 +121,7 @@ public:
         displayedActive=l.active;displayedField=l.fields[l.active];canvas.field=displayedField;
         if(canvas.selected>=static_cast<int>(canvas.field.points.size()))canvas.selected=-1;selectPoint(canvas.selected);refreshing=false;
         for(auto* c:std::initializer_list<juce::Component*>{&fieldName,&newField,&removeField,&load,&add,&forget,&rememberRecent,&pointName,&remove,&distribute,&preserve,&pinned})if(jam)c->setEnabled(false);else if(c!=&pointName&&c!=&remove&&c!=&pinned&&c!=&add&&c!=&forget)c->setEnabled(true);
-        if(jam){const int target=canvas.target();juce::String targetName=target>=0?canvas.field.points[target].name:"Leeres Feld";juce::String heard="—";
+        if(jam){const int target=canvas.target();juce::String targetName=target>=0?canvas.field.points[target].name:"Leeres Feld";juce::String heard=canvas.playing&&processor.customMaterialInUse().valid()?stromscore::customstyle::materialName(processor.customMaterialInUse()):juce::String("keine");
             for(const auto& point:canvas.field.points)if(canvas.playing&&point.material.id==canvas.sounding){heard=point.name;break;}
             status.setText("Ziel: "+targetName+"\n"+juce::String(canvas.playing?"Klingt: ":"Transport gestoppt: ")+heard,juce::dontSendNotification);
         }
@@ -175,7 +175,7 @@ private:
         if(isShowing()){
             canvas.unrest=processor.apvts.getRawParameterValue("customUnruhe")->load();canvas.playing=(processor.hostPlaying.load()||processor.apvts.getRawParameterValue("preview")->load()>=.5f)&&processor.currentSettings().customField;
             canvas.sounding=canvas.playing?processor.customInUse.load():0;
-            if(canvas.jam){const int i=canvas.target();juce::String heard="—";for(const auto& p:canvas.field.points)if(canvas.playing&&p.material.id==canvas.sounding){heard=p.name;break;}
+            if(canvas.jam){const int i=canvas.target();juce::String heard=canvas.playing&&processor.customMaterialInUse().valid()?stromscore::customstyle::materialName(processor.customMaterialInUse()):juce::String("keine");for(const auto& p:canvas.field.points)if(canvas.playing&&p.material.id==canvas.sounding){heard=p.name;break;}
                 show("Ziel: "+(i>=0?canvas.field.points[i].name:juce::String("Leeres Feld"))+"\n"+(canvas.playing?"Klingt: ":"Transport gestoppt: ")+heard);canvas.repaint();}
         }
         if(++refreshTicks%10)return;

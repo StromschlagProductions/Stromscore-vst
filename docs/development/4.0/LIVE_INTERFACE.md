@@ -353,3 +353,19 @@ Beobachter sowie Callback-C/C++-Heapwächter. Befunde im Auftragsbericht.
 Keine Veränderung des Partnerrepositories, keine Behauptung einer bereits erfolgten
 iPad-/Studio-One-/Windows-Hardwareabnahme. Kein vollständiger CI-/Windows-/Sanitizerlauf
 und kein neues Installationspaket. Diese Plattformabnahme folgt am beauftragten Meilenstein.
+
+## Additive Erweiterung Auftrag 13: Custom-Unruhe
+
+`state.capabilities.customUnrest:true` kennzeichnet die Unterstützung. Der neue
+Performanceparameter `state.parameters.customUnrest` besitzt den Bereich0–1
+(Default0/AUS). Er wird mit `op:"set", values:{"customUnrest":0.6}` gesetzt,
+atomar wie die übrigen Set-Werte validiert und unabhängig pro Instanz/Projekt
+verwaltet. Keine Änderung am Schema-Umschlag `stromscore.live/1`.
+
+`z` behält vollständig seine bisherige Bedeutung und ist **kein Alias** für die
+Zusatzspannung. Normale Stile ignorieren `customUnrest` musikalisch. Im CUSTOM-
+Modus steuern Builder-Regler/Mausrad und Hauptansichts-Unruhe den zusätzlichen
+Wert; normale MIDI-/LIVE-Z-Nachrichten bleiben Z-Nachrichten. Die Spielart-ID
+wird durch `customUnrest` nicht verändert. Ein empfangener Wert garantiert
+kein Riss-Ereignis: harmonische Eignung, Rollenbesitz und Instrumentenregeln
+bleiben maßgeblich. Das LIVE-Partnerrepository wurde nicht geändert.

@@ -1,0 +1,21 @@
+Test project /workspace/work/stromscore-4-build
+    Start  22: MusicalExpression
+1/8 Test  #22: MusicalExpression ................   Passed    9.23 sec
+    Start  23: ExpressionReferenceData
+2/8 Test  #23: ExpressionReferenceData ..........   Passed    0.19 sec
+    Start  95: ProcessorState
+3/8 Test  #95: ProcessorState ...................   Passed    2.36 sec
+    Start 103: ProcessorCustomStyle
+4/8 Test #103: ProcessorCustomStyle .............   Passed    3.20 sec
+    Start 113: ProcessorRevision11Gui
+5/8 Test #113: ProcessorRevision11Gui ...........   Passed   94.30 sec
+    Start 114: ProcessorLive
+6/8 Test #114: ProcessorLive ....................   Passed    1.22 sec
+    Start 115: ProcessorExpression
+7/8 Test #115: ProcessorExpression ..............   Passed    0.83 sec
+    Start 116: ProcessorCcOutput
+8/8 Test #116: ProcessorCcOutput ................   Passed    2.17 sec
+
+100% tests passed out of 8
+
+Total Test time (real) = 113.51 sec

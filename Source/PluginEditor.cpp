@@ -1024,9 +1024,9 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     previewAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "preview", previewButton);
     content.addAndMakeVisible (chordDisplay);
     // Balken in der Akkord-Anzeige: ziehen wie im Stimmungsfeld
-    chordDisplay.onBarStart = [this] (int axis) { if (axis < 2) processor.beginManualPosition(); expressionAxis(axis)->beginGesture(); };
-    chordDisplay.onBar = [this] (int axis, float v) { expressionAxis(axis)->setValueAsPartOfGesture (v); };
-    chordDisplay.onBarEnd = [this] (int axis) { expressionAxis(axis)->endGesture(); };
+    chordDisplay.onBarStart = [this] (int axis) { if (axis < 2) processor.beginManualPosition(); barAxisGesture=expressionAxis(axis);barAxisGesture->beginGesture(); };
+    chordDisplay.onBar = [this] (int axis, float v) { (barAxisGesture?barAxisGesture:expressionAxis(axis))->setValueAsPartOfGesture (v); };
+    chordDisplay.onBarEnd = [this] (int axis) { if(barAxisGesture){barAxisGesture->endGesture();barAxisGesture=nullptr;} };
 
     // Ebenen
     static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody };

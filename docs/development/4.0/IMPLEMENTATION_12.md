@@ -57,3 +57,7 @@ Originalprotokolle und JSON/XML unter `auftrag12/validation`. Kein kompletter Li
 Der Generator kennt keinen extern geladenen Patch, seine Sample-Hüllkurven oder reale CC-Wirkung. CC1/CC11 müssen zum Instrument passen. Ein Kanal besitzt einen gemeinsamen Faderverlauf, keine unabhängige Bogensteuerung für jedes Akkordmitglied. Bestehende Phrasengrenzen werden wiederverwendet; keine neue Langformgrammatik. Bei kaltem Seek bleibt fehlende musikalische Vorgeschichte eine bestehende Grenze.
 
 Harmonie, Vokabular, Noten, Velocity, Dauern, Dichte, Materialentwicklung, Custom-Identitäten/-Geometrie und LIVE wurden nicht erweitert. Die Daten belegen bewegte, quellenbezogene Ausdrucksverläufe bei stationärem XYZ, aber noch keine erfolgreiche musikalische Anwenderabnahme. Keine weiteren Funktionen; nach dem Windows-Testbuild Entwicklungsstopp.
+
+## Anwenderabnahme vor Auftrag 13
+
+Der Anwender hat die Ausdrucksautomatik aus Auftrag12 ausdrücklich positiv beurteilt: Sie funktioniert grundsätzlich wie gewünscht. Der Standf7ab04f/Windows e68c412 ist damit musikalisch akzeptierte Grundlage. Keine weitere Ausdrucksoptimierung in Auftrag13.

@@ -461,6 +461,7 @@ private:
 
     MoodPad pad;
     std::unique_ptr<juce::ParameterAttachment> axisAttachment[3],customUnrestAttachment;
+    juce::ParameterAttachment* barAxisGesture=nullptr; // Finish the parameter actually grabbed even if style automation changes mid-drag.
     juce::ParameterAttachment* expressionAxis(int axis){return axis==2&&processor.currentSettings().customField?customUnrestAttachment.get():axisAttachment[axis].get();}
 
     juce::Label padLabel, profileLabel, keyLabel, meterLabel, variationLabel, swingLabel, chordLabel, changeLabel, customLabel;

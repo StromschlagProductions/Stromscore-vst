@@ -14,3 +14,19 @@ finaler Build laufen. Noch NICHT als qualifiziert oder musikalisch abgenommen we
 Offen: gezielte Prozessor-/GUI-/Transport-/MIDI-Regression, Dokumentation,
 Windows-DEV-Testbuild, Commit/Push/Link. Keine volle Linux-/Sanitizer-Abnahme.
 Kein Release/Tag; keine weiteren Folgefunktionen implementieren.
+
+Lokale Zwischenprüfung:32/32 Engine-Vergleiche zu f7ab04f bytegleich,16 weitere
+normale Stile mit ZusatzparameterMAX unverändert. Acht Custom-AUS/MAX-Paare,
+keine Identitätswechsel, zusätzliche Figuren nur in geeigneten Fällen.
+8/8 gezielte vorhandene CTests einschließlich echtem GUI-Regressionstest und
+9/9 echte LIVE-Gruppen bestanden. Zusatztest Transport/Loop/Seek/Mute/Solo und
+Register bestanden; erste Registertest-Konfiguration nutzte irrtümlich Bass-
+statt Flächenbereich, korrigiert, keine Runtime-Sicherheitsregel verändert.
+AUS/MAX-Textdarstellung korrigiert und getestet. Letzte GUI-Prüfung mit echter
+Prozessorwiedergabe und ausstehendem Übergang wird gerade gebaut.
+
+Finale lokale Zusatzprüfung2/2 bestanden: tatsächlicher Plugin-Prozessor mit
+Register/Transport/Seek/Loop/Mute/Solo/Export sowie nativer GUI-Test mit laufender
+Wiedergabe, sichtbarem ausstehenden Übergang, Feldwahl, EDIT-Rückkehr, Bar-Geste
+über Stilautomation hinweg, beiden Themes/Skalierungen. Screenshots final ersetzt.
+Source/Tests jetzt für Windows einfrieren; noch offen Windows-DEV-Qualifikation.

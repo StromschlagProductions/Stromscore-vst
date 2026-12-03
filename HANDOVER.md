@@ -1,10 +1,16 @@
-# Aktuell: Auftrag13 CUSTOM JAM in Implementierung/gezielter Prüfung
+# Aktuell: Auftrag 13 lokal bestanden – Windows-Qualifikation vorbereiten
 
-Basis f7ab04f; Auftrag12 durch Anwender musikalisch positiv abgenommen.
-Ausdrucksautomatik unverändert lassen. Request/WIP unter docs/development/4.0/auftrag13.
-EDIT/JAM und unabhängige Custom-Unruhe implementiert, Prüfung noch nicht fertig.
-Keine volle Linux-/Sanitizer-Abnahme; am Ende ein gemeinsamer Windows-DEV-Testbuild.
-Version4.0DEV; kein Release/Tag. Keine weiteren Folgefunktionen.
+Branch develop/stromscore-4.0, Basis f7ab04f; Auftrag12 durch Anwender positiv abgenommen.
+CUSTOM JAM im vorhandenen Builder und getrennte Custom-Unruhe implementiert.
+CC-Ausdrucksautomatik und normale Stile unverändert. Request/Bericht/Nachweise:
+docs/development/4.0/auftrag13 und IMPLEMENTATION_13.md, TESTBUILD_13.md.
+32/32 vollständige Engine-Regressionen +16 positive Normalstil-Regressionsfälle,
+8/8 gezielte vorhandene CTests,9/9 LIVE und2/2 neue finale Prozess-/GUI-Tests bestanden.
+Native GUI mit echter Prozessorwiedergabe, ausstehendem Übergang, EDIT-Rückkehr,
+Feldwahl, Mausrad-/Reglerkopplung, beide Themes/Skalierungen; finale Bilder archiviert.
+Offen: gezielter Windows-DEV-Build mit32Tests, pluginval8 und Paketprüfung;
+Download/Ergebnis sichern, committen/pushen, danach Entwicklungsstopp.
+Keine komplette Linux-/Sanitizer-Abnahme, kein Release/Tag, keine Folgefunktionen.
 
 # Aktuell: Auftrag 12 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 
