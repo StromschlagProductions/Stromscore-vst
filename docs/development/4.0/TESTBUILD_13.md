@@ -1,8 +1,30 @@
 # STROMSCORE 4.0 DEV – CUSTOM JAM testen
 
 Basis f7ab04f, Runtime `0f2e78d`, qualifizierter Produkt-/Teststand `e068db0`. Auftrag 12 ist vom Anwender positiv abgenommen; keine weitere
-Ausdrucksoptimierung. Windows-Download und endgültige Testergebnisse folgen
-nach Abschluss des gezielten gemeinsamen Windows-DEV-Workflows.
+Ausdrucksoptimierung. **[Windows-x64-VST3-DEV-Testbuild herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15768303237)**
+
+Buildcommit **f52f55f**, qualifizierter Produkt-/Teststand **e068db0**.
+GitHub-Anmeldung erforderlich; Artefakt verfügbar bis **2. Januar 2027**.
+Enthalten: `Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip` und Prüfsummendatei.
+
+Windows vollständig bestanden: **32/32 gezielte CTests** (251,93s), **9/9 echte LIVE-Gruppen**,
+**pluginval Strictness 8 SUCCESS**, **7/7 Paketprüfer-Tests**, ZIP-Struktur/CRC/x64/Version.
+Der neue native CUSTOM-JAM-Test bestand mit laufender Prozessorwiedergabe in 15,15s,
+der bestehende GUI-/Dropdown-/Dragtest in 94,13s, jeweils beide Themes/Skalierungen.
+
+SHA-256 des **inneren Installations-ZIP**:
+
+```text
+b594ce6296a429a481b7954159f6cd9682e3cf785ea4c5fdf8443afe4b1f7243
+```
+
+[CI-Lauf](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231) · [Originaltests und GUI-Bilder](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15769431248) · [pluginval-Protokolle](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15769001975).
+Dauerhaft: [Ergebnis](auftrag13/validation/WINDOWS_RESULT.json), [vollständiges CI-Protokoll](auftrag13/validation/WINDOWS_LOG.txt), Run-/Job-/Artefaktmetadaten.
+
+Das ZIP wurde im Windows-Runner vor dem Upload geprüft und der tatsächliche Upload anschließend
+über die GitHub-API bestätigt. Der zusätzliche Rückdownload in diese Cloud wurde vom signierten
+Artefaktspeicher mit „Forbidden“ abgelehnt; keine zweite lokale Paketprüfung wird behauptet.
+Für den Anwender gilt der reguläre GitHub-Downloadlink oben.
 
 ## Installation
 

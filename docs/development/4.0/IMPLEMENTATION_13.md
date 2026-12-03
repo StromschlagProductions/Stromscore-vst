@@ -54,4 +54,8 @@ ZURÜCK behält Breite 140 und orange Schrift auf neutralem Hintergrund. Ober-/U
 
 Es gibt keine garantierte Zusatzfigur bei jeder Reglerstellung oder in jedem Material: Harmonischer Schutz, Mute/Solo, Dichte, Register und schon belegte Rollen haben Vorrang. Ein Custom-Punkt erhält keine neue harmonische Identität. Die bekannte fehlende Vorgeschichte bei kaltem Seek wird nicht neu rekonstruiert. Die CC-Ausdrucksautomatik bleibt unverändert; durch tatsächlich zusätzliche Noten dürfen bestehende Ausgaberegeln wie bisher reagieren.
 
-Windows-Ergebnis und Download werden nach erfolgreichem Abschluss in [TESTBUILD_13.md](TESTBUILD_13.md) eingetragen. Technische Funktionsprüfung ersetzt die praktische musikalische Anwenderabnahme nicht. Kein Release, kein Tag. Anschließend Entwicklungsstopp.
+## Windows-Abschluss
+
+Build **f52f55f**, Runtime **0f2e78d**, Produkt-/Teststand **e068db0**: Lauf **47192820231** erfolgreich. **32/32** gezielte CTests (251,93s), **9/9** echte LIVE-Gruppen mit Zusatzparameter-/Instanz-/Ablehnungsprüfung, **pluginval Strictness8 SUCCESS**, **7/7** Paketprüfer-Tests sowie ZIP-Struktur/CRC/Windows-x64/Version bestanden. Neuer nativer JAM-Test 15,15s, bisheriger GUI-Test 94,13s. Originalprotokolle und maschinenlesbarer Abschluss unter `auftrag13/validation/WINDOWS_*`.
+
+[Download und Installation](TESTBUILD_13.md). Upload/API bestätigt; der zusätzliche Cloud-Rückdownload wird vom Artefaktspeicher blockiert. Keine lokale Zweitprüfung behauptet. Alle Produkt-/Testdateien entsprechen dem Windows-Build. Kein vollständiger wiederholter Linux-/Sanitizer-Zyklus. Technische Funktionsprüfung ersetzt die praktische musikalische Anwenderabnahme nicht. Kein Release, kein Tag. Anschließend Entwicklungsstopp.

@@ -30,3 +30,12 @@ Register/Transport/Seek/Loop/Mute/Solo/Export sowie nativer GUI-Test mit laufend
 Wiedergabe, sichtbarem ausstehenden Übergang, Feldwahl, EDIT-Rückkehr, Bar-Geste
 über Stilautomation hinweg, beiden Themes/Skalierungen. Screenshots final ersetzt.
 Source/Tests jetzt für Windows einfrieren; noch offen Windows-DEV-Qualifikation.
+
+## Technischer Abschluss
+
+Windows-Lauf47192820231 auf f52f55f vollständig erfolgreich:32/32 gezielte Tests,
+9/9 LIVE, pluginval Strictness8 SUCCESS,7/7 Paketprüfer, ZIP/CRC/x64/Version.
+Upload/API bestätigt; optionaler Cloud-Rückdownload Forbidden, keine lokale
+Zweitprüfung behauptet. Laufzeit-/Testquellen unverändert gegenübere068db0.
+Download und Anleitung TESTBUILD_13.md, Ergebnis WINDOWS_RESULT.json.
+Entwicklungsstopp für praktische Anwenderabnahme. Kein Release/Tag.

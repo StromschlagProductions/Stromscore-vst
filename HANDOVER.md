@@ -1,17 +1,31 @@
-# Aktuell: Auftrag 13 lokal bestanden – Windows-Qualifikation vorbereiten
+# Aktuell: Auftrag 13 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 
-Branch develop/stromscore-4.0, Basis f7ab04f; Auftrag12 durch Anwender positiv abgenommen.
-CUSTOM JAM im vorhandenen Builder und getrennte Custom-Unruhe implementiert.
-CC-Ausdrucksautomatik und normale Stile unverändert. Request/Bericht/Nachweise:
-docs/development/4.0/auftrag13 und IMPLEMENTATION_13.md, TESTBUILD_13.md.
-32/32 vollständige Engine-Regressionen +16 positive Normalstil-Regressionsfälle,
-8/8 gezielte vorhandene CTests,9/9 LIVE und2/2 neue finale Prozess-/GUI-Tests bestanden.
-Native GUI mit echter Prozessorwiedergabe, ausstehendem Übergang, EDIT-Rückkehr,
-Feldwahl, Mausrad-/Reglerkopplung, beide Themes/Skalierungen; finale Bilder archiviert.
-Windows-Lauf47192820231 auf f52f55f gestartet; Runtime0f2e78d/Teststande068db0.
-Offen: gezielten Windows-DEV-Build mit32Tests, pluginval8 und Paketprüfung auswerten;
-Download/Ergebnis sichern, committen/pushen, danach Entwicklungsstopp.
-Keine komplette Linux-/Sanitizer-Abnahme, kein Release/Tag, keine Folgefunktionen.
+Branch develop/stromscore-4.0. Basis f7ab04f; Auftrag12 durch Anwender positiv abgenommen.
+Runtime0f2e78d, qualifizierter Produkt-/Teststande068db0, Windows-Buildf52f55f.
+Erfolgreicher Lauf47192820231.
+Download: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15768303237
+Inneres ZIP: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+SHA256: b594ce6296a429a481b7954159f6cd9682e3cf785ea4c5fdf8443afe4b1f7243
+
+CUSTOM JAM im vorhandenen Builder, geschützte EDIT-Bearbeitung, gleicher XY-
+Produktionspfad, unabhängiger Parameter customUnruhe, eigene LIVE-Erweiterung
+customUnrest (z unverändert), synchronisierte Hauptansicht. Zusätzliche Riss-/
+Reibungsakzente nur geeignet und sicher; keine Materialidentitätswechsel.
+ZURÜCK jetzt26 hoch/bündig, Breite140/orange Schrift/neutraler Hintergrund erhalten.
+
+32/32+48/48 bytegleiche MIDI-Vergleiche zu f7ab04f,16 weitere normale Stile mit
+ZusatzMAX unverändert.8/8 gezielte vorhandene lokale CTests,9/9 LIVE,2/2 finale
+JAM-Prozessor-/GUI-Tests mit echter Wiedergabe/Übergang, beiden Themes/Skalierungen,
+Register/Mute/Solo/Seek/Loop/Note-on/off, Zustand und tatsächlichem Export bestanden.
+Windows32/32,9/9 LIVE,pluginval8 SUCCESS,7/7 Paketprüfer und ZIP/CRC/x64/Version.
+Neuer nativer GUI-Test15,15s, vorhandener94,13s. Upload/API bestätigt; extra Cloud-
+Rückdownload Forbidden. Keine lokale Zweitprüfung und keine komplette Linux-/
+Sanitizer-Abnahme behauptet. Runtime/Tests/Daten/Tools identisch zum Windows-Build.
+
+Bericht docs/development/4.0/IMPLEMENTATION_13.md; Download/Anleitung TESTBUILD_13.md.
+Vollständige Nachweise unterauftrag13/validation. Keine weitere Entwicklung, kein
+Release/Tag, kein Main-/Homepage-/Bundle-Eingriff. Version4.0DEV. Praktische
+Anwenderabnahme von Auftrag13 steht aus; Ausdrucksautomatik aus Auftrag12 erhalten.
 
 # Aktuell: Auftrag 12 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 

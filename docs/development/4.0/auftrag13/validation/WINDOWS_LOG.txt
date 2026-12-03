@@ -1,0 +1,1279 @@
+build	Set up job	﻿2026-12-03T20:09:15.2842591Z Current runner version: '2.338.2'
+build	Set up job	2026-12-03T20:09:15.2878889Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-03T20:09:15.2879471Z Hosted Compute Agent
+build	Set up job	2026-12-03T20:09:15.2879804Z Version: 20261111.635
+build	Set up job	2026-12-03T20:09:15.2880180Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-03T20:09:15.2880606Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-03T20:09:15.2881046Z Worker ID: {73e30f34-e26a-4844-9f44-a861661a1222}
+build	Set up job	2026-12-03T20:09:15.2881540Z Region: eastus2
+build	Set up job	2026-12-03T20:09:15.2881888Z Cloud: Azure
+build	Set up job	2026-12-03T20:09:15.2882227Z ##[endgroup]
+build	Set up job	2026-12-03T20:09:15.2883003Z ##[group]Operating System
+build	Set up job	2026-12-03T20:09:15.2883373Z Microsoft Windows Server 2025
+build	Set up job	2026-12-03T20:09:15.2883727Z 10.0.26100
+build	Set up job	2026-12-03T20:09:15.2884052Z Datacenter
+build	Set up job	2026-12-03T20:09:15.2884425Z ##[endgroup]
+build	Set up job	2026-12-03T20:09:15.2884801Z ##[group]Runner Image
+build	Set up job	2026-12-03T20:09:15.2885180Z Image: windows-2025-vs2026
+build	Set up job	2026-12-03T20:09:15.2885593Z Version: 20261123.321.1
+build	Set up job	2026-12-03T20:09:15.2886243Z Included Software: https://github.com/actions/runner-images/blob/win25-vs2026/20261123.321/images/windows/Windows2025-VS2026-Readme.md
+build	Set up job	2026-12-03T20:09:15.2887768Z Image Release: https://github.com/actions/runner-images/releases/tag/win25-vs2026%2F20261123.321
+build	Set up job	2026-12-03T20:09:15.2888341Z ##[endgroup]
+build	Set up job	2026-12-03T20:09:15.2889374Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-03T20:09:15.2890700Z Actions: read
+build	Set up job	2026-12-03T20:09:15.2891032Z Contents: write
+build	Set up job	2026-12-03T20:09:15.2891343Z Metadata: read
+build	Set up job	2026-12-03T20:09:15.2891684Z ##[endgroup]
+build	Set up job	2026-12-03T20:09:15.2893019Z Secret source: Actions
+build	Set up job	2026-12-03T20:09:15.2893554Z Cache mode: write
+build	Set up job	2026-12-03T20:09:15.2893962Z Prepare workflow directory
+build	Set up job	2026-12-03T20:09:15.3261869Z Prepare all required actions
+build	Set up job	2026-12-03T20:09:15.3311907Z Getting action download info
+build	Set up job	2026-12-03T20:09:15.6135815Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-12-03T20:09:15.6931848Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+build	Set up job	2026-12-03T20:09:15.8032485Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+build	Set up job	2026-12-03T20:09:15.9808641Z Download action repository 'actions/github-script@v7' (SHA:f28e40c7f34bde8b3046d885e986cb6290c5673b)
+build	Set up job	2026-12-03T20:09:16.1454508Z Download action repository 'softprops/action-gh-release@v2' (SHA:3bb12739c298aeb8a4eeaf626c5b8d85266b0e65)
+build	Set up job	2026-12-03T20:09:16.3603335Z Complete job name: build
+build	Run actions/checkout@v4	﻿2026-12-03T20:09:16.4657309Z ##[group]Run actions/checkout@v4
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4658065Z with:
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4658285Z   fetch-depth: 0
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4658815Z   repository: StromschlagProductions/Stromscore-vst
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4661064Z   token: ***
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4661285Z   ssh-strict: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4661509Z   ssh-user: git
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4661738Z   persist-credentials: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4661994Z   clean: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4662224Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4662520Z   fetch-tags: false
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4662750Z   show-progress: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4662977Z   lfs: false
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4663189Z   submodules: false
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4663419Z   set-safe-directory: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4663690Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4664059Z env:
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4664261Z   RELEASE_COMMIT: 
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4664481Z   TARGETED_DEV: true
+build	Run actions/checkout@v4	2026-12-03T20:09:16.4664705Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:16.5914163Z Syncing repository: StromschlagProductions/Stromscore-vst
+build	Run actions/checkout@v4	2026-12-03T20:09:16.5915320Z ##[group]Getting Git version info
+build	Run actions/checkout@v4	2026-12-03T20:09:16.5915686Z Working directory is 'D:\a\Stromscore-vst\Stromscore-vst'
+build	Run actions/checkout@v4	2026-12-03T20:09:16.6351190Z [command]"C:\Program Files\Git\bin\git.exe" version
+build	Run actions/checkout@v4	2026-12-03T20:09:16.8991634Z git version 2.56.1.windows.1
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9030069Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9045154Z Temporarily overriding HOME='D:\a\_temp\516489f7-d9a5-47d7-899c-2b0ccc964133' before making global git config changes
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9047813Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9053213Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\Stromscore-vst\Stromscore-vst
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9615738Z Deleting the contents of 'D:\a\Stromscore-vst\Stromscore-vst'
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9620659Z ##[group]Initializing the repository
+build	Run actions/checkout@v4	2026-12-03T20:09:16.9628075Z [command]"C:\Program Files\Git\bin\git.exe" init D:\a\Stromscore-vst\Stromscore-vst
+build	Run actions/checkout@v4	2026-12-03T20:09:17.0235481Z Initialized empty Git repository in D:/a/Stromscore-vst/Stromscore-vst/.git/
+build	Run actions/checkout@v4	2026-12-03T20:09:17.0276184Z [command]"C:\Program Files\Git\bin\git.exe" remote add origin https://github.com/StromschlagProductions/Stromscore-vst
+build	Run actions/checkout@v4	2026-12-03T20:09:17.0865893Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:17.0866995Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@v4	2026-12-03T20:09:17.0872489Z [command]"C:\Program Files\Git\bin\git.exe" config --local gc.auto 0
+build	Run actions/checkout@v4	2026-12-03T20:09:17.1160531Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:17.1161496Z ##[group]Setting up auth
+build	Run actions/checkout@v4	2026-12-03T20:09:17.1170091Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@v4	2026-12-03T20:09:17.1459463Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+build	Run actions/checkout@v4	2026-12-03T20:09:18.3480236Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@v4	2026-12-03T20:09:18.3767546Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+build	Run actions/checkout@v4	2026-12-03T20:09:18.7736619Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@v4	2026-12-03T20:09:18.8004205Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+build	Run actions/checkout@v4	2026-12-03T20:09:19.2470488Z [command]"C:\Program Files\Git\bin\git.exe" config --local http.https://github.com/.extraheader "AUTHORIZATION: basic ***"
+build	Run actions/checkout@v4	2026-12-03T20:09:19.2751820Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:19.2752277Z ##[group]Fetching the repository
+build	Run actions/checkout@v4	2026-12-03T20:09:19.2760737Z [command]"C:\Program Files\Git\bin\git.exe" -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2169582Z From https://github.com/StromschlagProductions/Stromscore-vst
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2170639Z  * [new branch]      develop/composition-core-prototype -> origin/develop/composition-core-prototype
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2171183Z  * [new branch]      develop/stromscore-4.0 -> origin/develop/stromscore-4.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2171694Z  * [new branch]      develop/voice-leading-v1.9 -> origin/develop/voice-leading-v1.9
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2172390Z  * [new branch]      main                   -> origin/main
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2173145Z  * [new branch]      production/stromscore-3.0-final -> origin/production/stromscore-3.0-final
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2174233Z  * [new branch]      rescue/stromscore-3.0-20261129 -> origin/rescue/stromscore-3.0-20261129
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2174677Z  * [new tag]         v0.1                   -> v0.1
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2175141Z  * [new tag]         v0.2                   -> v0.2
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2175423Z  * [new tag]         v0.3                   -> v0.3
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2175682Z  * [new tag]         v0.4                   -> v0.4
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2176384Z  * [new tag]         v0.5                   -> v0.5
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2176890Z  * [new tag]         v0.6                   -> v0.6
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2177136Z  * [new tag]         v0.7                   -> v0.7
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2179155Z  * [new tag]         v0.8                   -> v0.8
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2179408Z  * [new tag]         v0.9                   -> v0.9
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2179985Z  * [new tag]         v1.0                   -> v1.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2180280Z  * [new tag]         v1.1                   -> v1.1
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2180576Z  * [new tag]         v1.2                   -> v1.2
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2180847Z  * [new tag]         v1.3                   -> v1.3
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2181494Z  * [new tag]         v1.4                   -> v1.4
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2182167Z  * [new tag]         v1.5                   -> v1.5
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2182517Z  * [new tag]         v1.6                   -> v1.6
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2182835Z  * [new tag]         v1.7                   -> v1.7
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2183156Z  * [new tag]         v1.8                   -> v1.8
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2183478Z  * [new tag]         v1.9                   -> v1.9
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2183804Z  * [new tag]         v2.0                   -> v2.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2184134Z  * [new tag]         v2.1                   -> v2.1
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2184454Z  * [new tag]         v3.0                   -> v3.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2253566Z [command]"C:\Program Files\Git\bin\git.exe" branch --list --remote origin/develop/stromscore-4.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2630254Z   origin/develop/stromscore-4.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2669864Z [command]"C:\Program Files\Git\bin\git.exe" rev-parse refs/remotes/origin/develop/stromscore-4.0
+build	Run actions/checkout@v4	2026-12-03T20:09:22.2984250Z f52f55f0ded3355a581e2829cdab2115491b3479
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3013857Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3014202Z ##[group]Determining the checkout info
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3015837Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3023395Z [command]"C:\Program Files\Git\bin\git.exe" sparse-checkout disable
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3453011Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3743871Z ##[group]Checking out the ref
+build	Run actions/checkout@v4	2026-12-03T20:09:22.3744574Z [command]"C:\Program Files\Git\bin\git.exe" checkout --progress --force -B develop/stromscore-4.0 refs/remotes/origin/develop/stromscore-4.0
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4187230Z Updating files:  84% (1398/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4243970Z Updating files:  85% (1409/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4346507Z Updating files:  86% (1426/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4428545Z Updating files:  87% (1442/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4602961Z Updating files:  88% (1459/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4679490Z Updating files:  89% (1475/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4892445Z Updating files:  90% (1492/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4916502Z Updating files:  91% (1508/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4940489Z Updating files:  92% (1525/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4960554Z Updating files:  93% (1542/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.4981352Z Updating files:  94% (1558/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5000759Z Updating files:  95% (1575/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5023764Z Updating files:  96% (1591/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5045109Z Updating files:  97% (1608/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5064858Z Updating files:  98% (1624/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5084178Z Updating files:  99% (1641/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5084632Z Updating files: 100% (1657/1657)
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5084801Z Updating files: 100% (1657/1657), done.
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5194753Z Switched to a new branch 'develop/stromscore-4.0'
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5243002Z branch 'develop/stromscore-4.0' set up to track 'origin/develop/stromscore-4.0'.
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5345520Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-03T20:09:23.5893017Z [command]"C:\Program Files\Git\bin\git.exe" log -1 --format=%H
+build	Run actions/checkout@v4	2026-12-03T20:09:23.6155561Z f52f55f0ded3355a581e2829cdab2115491b3479
+build	Version lesen	﻿2026-12-03T20:09:23.6502811Z ##[group]Run $v = (Get-Content VERSION -TotalCount 1).Trim()
+build	Version lesen	2026-12-03T20:09:23.6503259Z [36;1m$v = (Get-Content VERSION -TotalCount 1).Trim()[0m
+build	Version lesen	2026-12-03T20:09:23.6503638Z [36;1mif ($v -notmatch '^(0|[1-9][0-9]*)\.[0-9]$') { throw "VERSION muss dem Schema 1.0 ... 1.9, 2.0 ... folgen" }[0m
+build	Version lesen	2026-12-03T20:09:23.6504147Z [36;1m"STROMSCORE_VERSION=$v" >> $env:GITHUB_ENV[0m
+build	Version lesen	2026-12-03T20:09:23.6504333Z [36;1mif ($env:TARGETED_DEV -eq "true") {[0m
+build	Version lesen	2026-12-03T20:09:23.6504556Z [36;1m  $short = "f52f55f0ded3355a581e2829cdab2115491b3479".Substring(0, 7)[0m
+build	Version lesen	2026-12-03T20:09:23.6504841Z [36;1m  "ZIP_NAME=Stromscore-v$v-DEV-$short-Windows-VST3.zip" >> $env:GITHUB_ENV[0m
+build	Version lesen	2026-12-03T20:09:23.6505191Z [36;1m} else {[0m
+build	Version lesen	2026-12-03T20:09:23.6505352Z [36;1m  "ZIP_NAME=Stromscore-v$v-Windows-VST3.zip" >> $env:GITHUB_ENV[0m
+build	Version lesen	2026-12-03T20:09:23.6505541Z [36;1m}[0m
+build	Version lesen	2026-12-03T20:09:23.6505741Z [36;1mif (-not (Test-Path "docs/releases/$v.md")) { throw "Release-Hinweise fuer $v fehlen" }[0m
+build	Version lesen	2026-12-03T20:09:23.6995530Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Version lesen	2026-12-03T20:09:23.6995794Z env:
+build	Version lesen	2026-12-03T20:09:23.6995923Z   RELEASE_COMMIT: 
+build	Version lesen	2026-12-03T20:09:23.6996040Z   TARGETED_DEV: true
+build	Version lesen	2026-12-03T20:09:23.6996153Z ##[endgroup]
+build	Herstelleridentitaet pruefen	﻿2026-12-03T20:09:24.0860991Z ##[group]Run $cmake = Get-Content CMakeLists.txt -Raw
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0861326Z [36;1m$cmake = Get-Content CMakeLists.txt -Raw[0m
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0861633Z [36;1mif ($cmake -notmatch 'COMPANY_NAME\s+"Stromschlag Audio"') { throw "Hersteller muss Stromschlag Audio sein" }[0m
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0862039Z [36;1mif ($cmake -match '(?i)COMPANY_NAME\s+"[^"]*(Claude|Anthropic)') { throw "Falscher Plugin-Hersteller" }[0m
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0912472Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0912685Z env:
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0912797Z   RELEASE_COMMIT: 
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0912914Z   TARGETED_DEV: true
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0913056Z   STROMSCORE_VERSION: 4.0
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0913228Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Herstelleridentitaet pruefen	2026-12-03T20:09:24.0913411Z ##[endgroup]
+build	Konfigurieren	﻿2026-12-03T20:09:24.6370652Z ##[group]Run cmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL"
+build	Konfigurieren	2026-12-03T20:09:24.6371124Z [36;1mcmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL"[0m
+build	Konfigurieren	2026-12-03T20:09:24.6422085Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Konfigurieren	2026-12-03T20:09:24.6422302Z env:
+build	Konfigurieren	2026-12-03T20:09:24.6422425Z   RELEASE_COMMIT: 
+build	Konfigurieren	2026-12-03T20:09:24.6422538Z   TARGETED_DEV: true
+build	Konfigurieren	2026-12-03T20:09:24.6422656Z   STROMSCORE_VERSION: 4.0
+build	Konfigurieren	2026-12-03T20:09:24.6422825Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Konfigurieren	2026-12-03T20:09:24.6423014Z   STROMSCORE_BUILD_LABEL: DEV
+build	Konfigurieren	2026-12-03T20:09:24.6423146Z ##[endgroup]
+build	Konfigurieren	2026-12-03T20:09:34.5692466Z -- Building for: Visual Studio 18 2026
+build	Konfigurieren	2026-12-03T20:09:34.5692987Z -- The C compiler identification is MSVC 19.52.37029.0
+build	Konfigurieren	2026-12-03T20:09:35.9183803Z -- The CXX compiler identification is MSVC 19.52.37029.0
+build	Konfigurieren	2026-12-03T20:09:36.0201932Z -- Detecting C compiler ABI info
+build	Konfigurieren	2026-12-03T20:09:36.9114521Z -- Detecting C compiler ABI info - done
+build	Konfigurieren	2026-12-03T20:09:36.9365734Z -- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+build	Konfigurieren	2026-12-03T20:09:36.9377208Z -- Detecting C compile features
+build	Konfigurieren	2026-12-03T20:09:36.9428016Z -- Detecting C compile features - done
+build	Konfigurieren	2026-12-03T20:09:36.9948628Z -- Detecting CXX compiler ABI info
+build	Konfigurieren	2026-12-03T20:09:37.5125497Z -- Detecting CXX compiler ABI info - done
+build	Konfigurieren	2026-12-03T20:09:37.5256245Z -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
+build	Konfigurieren	2026-12-03T20:09:37.5260413Z -- Detecting CXX compile features
+build	Konfigurieren	2026-12-03T20:09:37.5266408Z -- Detecting CXX compile features - done
+build	Konfigurieren	2026-12-03T20:09:38.7250800Z -- Found Python3: C:/hostedtoolcache/windows/Python/3.15.2/x64/python3.exe (found version "3.15.2") found components: Interpreter
+build	Konfigurieren	2026-12-03T20:09:39.4361978Z Canonical Barry R/M data valid and up to date
+build	Konfigurieren	2026-12-03T20:09:39.6420939Z 48 Williams motifs reviewed; 32 exact monophonic ground forms registered, 16 deferred
+build	Konfigurieren	2026-12-03T20:09:39.6992032Z Carpenter P1: 30 harmonies, 36 sequencer cells, 30 bass cells; complete source events
+build	Konfigurieren	2026-12-03T20:09:39.7611926Z Herrmann P1: 54 harmonic sources, 54 role figures, 22 motifs; deferred {'HE-H54': 'Full canonical bass requires C2+C1 simultaneously; no unverified bass-polyphony or silent omission.'}
+build	Konfigurieren	2026-12-03T20:09:39.9336459Z DS registered 236 harmony 64 sequences 43 TU 29
+build	Konfigurieren	2026-12-03T20:09:40.2971303Z Goldsmith: 63 harmonies, 58 rhythm/bass consumers, 12 ordered figures, 15 Tupfer, 16 leads, 3 short memory sources
+build	Konfigurieren	2026-12-03T20:09:40.7472413Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+build	Konfigurieren	2026-12-03T20:09:41.5765395Z -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+build	Konfigurieren	2026-12-03T20:09:41.5765859Z -- Looking for pthread_create in pthreads
+build	Konfigurieren	2026-12-03T20:09:42.0066624Z -- Looking for pthread_create in pthreads - not found
+build	Konfigurieren	2026-12-03T20:09:42.0067066Z -- Looking for pthread_create in pthread
+build	Konfigurieren	2026-12-03T20:09:42.4048443Z -- Looking for pthread_create in pthread - not found
+build	Konfigurieren	2026-12-03T20:09:42.4056933Z -- Found Threads: TRUE
+build	Konfigurieren	2026-12-03T20:09:49.7932365Z -- Configuring juceaide
+build	Konfigurieren	2026-12-03T20:09:52.7343109Z -- Building juceaide
+build	Konfigurieren	2026-12-03T20:11:05.9743059Z -- Exporting juceaide
+build	Konfigurieren	2026-12-03T20:11:05.9747930Z -- Testing juceaide
+build	Konfigurieren	2026-12-03T20:11:06.0026894Z -- Finished setting up juceaide
+build	Konfigurieren	2026-12-03T20:11:06.0083893Z CMake Warning at build/_deps/juce-src/extras/Build/CMake/JUCEUtils.cmake:1721 (message):
+build	Konfigurieren	2026-12-03T20:11:06.0084471Z   Target Stromscore has JUCE_BUNDLE_ID 'com.Stromschlag Audio.Stromscore',
+build	Konfigurieren	2026-12-03T20:11:06.0084931Z   which contains spaces.  Use the BUNDLE_ID option to specify a valid ID.
+build	Konfigurieren	2026-12-03T20:11:06.0085290Z Call Stack (most recent call first):
+build	Konfigurieren	2026-12-03T20:11:06.0085700Z   build/_deps/juce-src/extras/Build/CMake/JUCEUtils.cmake:2107 (_juce_set_fallback_properties)
+build	Konfigurieren	2026-12-03T20:11:06.0086220Z   build/_deps/juce-src/extras/Build/CMake/JUCEUtils.cmake:2190 (_juce_initialise_target)
+build	Konfigurieren	2026-12-03T20:11:06.0088334Z   CMakeLists.txt:669 (juce_add_plugin)
+build	Konfigurieren	2026-12-03T20:11:06.0088497Z 
+build	Konfigurieren	2026-12-03T20:11:06.0088519Z 
+build	Konfigurieren	2026-12-03T20:11:06.0290638Z -- Configuring done (100.6s)
+build	Konfigurieren	2026-12-03T20:11:06.7731099Z -- Generating done (0.7s)
+build	Konfigurieren	2026-12-03T20:11:06.7738018Z -- Build files have been written to: D:/a/Stromscore-vst/Stromscore-vst/build
+build	DEV-Plugin und gezielte Funktionstests bauen	﻿2026-12-03T20:11:06.8707100Z ##[group]Run cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests MusicalStateTests BassTransitionTests ExpressionTests
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8708172Z [36;1mcmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests MusicalStateTests BassTransitionTests ExpressionTests[0m
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8757902Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8758115Z env:
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8758236Z   RELEASE_COMMIT: 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8758353Z   TARGETED_DEV: true
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8758496Z   STROMSCORE_VERSION: 4.0
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8758672Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:06.8758867Z ##[endgroup]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.1540584Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.1871430Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.3244402Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.4643718Z   1>Checking Build System
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.6263541Z   Generating Stromscore_artefacts/JuceLibraryCode/Stromscore_resources.rc
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.6437386Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.8289732Z   Stromscore_rc_lib.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_rc_lib.dir\Release\Stromscore_rc_lib.lib
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.9326761Z   Generating juce_binarydata_StromscoreAssets/JuceLibraryCode/BinaryData1.cpp, juce_binarydata_StromscoreAssets/JuceLibraryCode/BinaryData.h
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.9608629Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:07.9783215Z   Checking validated static harmony data
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.0616001Z   BinaryData1.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.0893079Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.1554520Z   juce_VST3ManifestHelper.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.2122430Z   StromscoreAssets.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\StromscoreAssets.lib
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.3604318Z   Goldsmith: 63 harmonies, 58 rhythm/bass consumers, 12 ordered figures, 15 Tupfer, 16 leads, 3 short memory sources
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.5115700Z   DS registered 236 harmony 64 sequences 43 TU 29
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.6120395Z   Herrmann P1: 54 harmonic sources, 54 role figures, 22 motifs; deferred {'HE-H54': 'Full canonical bass requires C2+C1 simultaneously; no unverified bass-polyphony or silent omission.'}
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.6813273Z   Carpenter P1: 30 harmonies, 36 sequencer cells, 30 bass cells; complete source events
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.8232052Z   48 Williams motifs reviewed; 32 exact monophonic ground forms registered, 16 deferred
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:08.9370690Z   Canonical Barry R/M data valid and up to date
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.0313488Z   Harmony sources valid; generated static catalog up to date
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.0436156Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.1147470Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.2416787Z   PluginProcessor.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.2417304Z   LiveBridge.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.2417492Z   PluginEditor.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:09.2417665Z   DrumEditor.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:12.5541541Z   juce_audio_processors.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:13.5033758Z   Stromscore_vst3_helper.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\Stromscore_vst3_helper.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.4602586Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(30,65): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.4900259Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.4945344Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5211908Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(30,65): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5222243Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5278895Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5551335Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(31,71): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5611147Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5869260Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5873733Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(31,71): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.5950114Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6185565Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6205807Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(32,68): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6288827Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6510395Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6527421Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(32,68): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6531113Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6612769Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6843157Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(33,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6849343Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6861966Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.6943417Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(33,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7180332Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7284079Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7429678Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(34,69): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7431377Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7432536Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7434327Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(34,69): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7435879Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7498639Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7519386Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(35,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7617972Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7837103Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7838344Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(35,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7857866Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.7961760Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8157402Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(30,65): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8176380Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8180096Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8295205Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(31,71): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8511877Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8651825Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8858521Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(32,68): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8926532Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.8990156Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9008689Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(33,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9186802Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9308886Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9324207Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(34,69): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9343645Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9522449Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9639170Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(35,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9657341Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9677422Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9861060Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(1911,20): warning C4458: declaration of 'active' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9974079Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:16.9978297Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4562,36):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0024972Z       see declaration of 'stromscore::Generator::active'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0202638Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0297516Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(1911,20): warning C4458: declaration of 'active' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0316852Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0355498Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4562,36):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0539119Z       see declaration of 'stromscore::Generator::active'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0635978Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0654311Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(1911,20): warning C4458: declaration of 'active' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0695583Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0874785Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4562,36):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0973171Z       see declaration of 'stromscore::Generator::active'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.0992665Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1033885Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3091,82): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1213960Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1307027Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1326864Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1373016Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1546760Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3119,81): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1654966Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1663455Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1721240Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1880906Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.1982017Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3091,82): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2001766Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2048437Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2187478Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2192836Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2195279Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3119,81): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2196890Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2198087Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2199206Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2258402Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2324887Z D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(276,30): warning C4456: declaration of 'pc' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2337537Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2368899Z       D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(271,12):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2371746Z       see declaration of 'pc'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2372389Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2374183Z D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(276,30): warning C4456: declaration of 'pc' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2375852Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2377756Z       D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(271,12):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2378205Z       see declaration of 'pc'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2379243Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2380399Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(58,56): warning C4458: declaration of 'voices' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2382631Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2383370Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4548,30):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2385145Z       see declaration of 'stromscore::Generator::voices'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2385675Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2387261Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(59,82): warning C4458: declaration of 'current' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2388844Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2389738Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4582,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2390343Z       see declaration of 'stromscore::Generator::current'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2391366Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2393014Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(105,9): warning C4456: declaration of 'cursor' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2395358Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2400216Z       D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(101,100):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2401532Z       see declaration of 'cursor'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2402947Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2404107Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(58,56): warning C4458: declaration of 'voices' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2405736Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2406434Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4548,30):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2407346Z       see declaration of 'stromscore::Generator::voices'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2408360Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2409944Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(59,82): warning C4458: declaration of 'current' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2411295Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2412259Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4582,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2413195Z       see declaration of 'stromscore::Generator::current'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2413563Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2414613Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(105,9): warning C4456: declaration of 'cursor' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2415470Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2415863Z       D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(101,100):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2416206Z       see declaration of 'cursor'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2417462Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2418334Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3091,82): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2419066Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2419435Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2419816Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2420081Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2420688Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3119,81): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2421401Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2421739Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2422081Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2422327Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2422925Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3352,24): warning C4456: declaration of 'local' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2423711Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2424046Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3325,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2424369Z       see declaration of 'local'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2424579Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2425199Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3352,24): warning C4456: declaration of 'local' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2425991Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2426376Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3325,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2426680Z       see declaration of 'local'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2426875Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2427489Z D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(276,30): warning C4456: declaration of 'pc' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2428921Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2429271Z       D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(271,12):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2429591Z       see declaration of 'pc'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2429775Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2430382Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3881,46): warning C4456: declaration of 'period' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2431129Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2431476Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3848,20):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2431796Z       see declaration of 'period'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2432002Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2432608Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3881,46): warning C4456: declaration of 'period' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2433709Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2435043Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3848,20):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2435411Z       see declaration of 'period'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2435626Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2436221Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(58,56): warning C4458: declaration of 'voices' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2437929Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2438321Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4548,30):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2438908Z       see declaration of 'stromscore::Generator::voices'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2439172Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2440052Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(59,82): warning C4458: declaration of 'current' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2441493Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2441849Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4582,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2442213Z       see declaration of 'stromscore::Generator::current'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2442458Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2442894Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(105,9): warning C4456: declaration of 'cursor' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2443357Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2443590Z       D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(101,100):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2443815Z       see declaration of 'cursor'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2443956Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2444360Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3352,24): warning C4456: declaration of 'local' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2444974Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2445202Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3325,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2445410Z       see declaration of 'local'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2445544Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2445938Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3881,46): warning C4456: declaration of 'period' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2446401Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2446621Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3848,20):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2446830Z       see declaration of 'period'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.2446964Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.4598513Z D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(157,217): warning C4457: declaration of 'expected' hides function parameter [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.4662383Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.4721566Z       D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(156,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.4903211Z       see declaration of 'expected'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.4963718Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5001331Z D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(157,217): warning C4457: declaration of 'expected' hides function parameter [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5059682Z   (compiling source file '../Source/DrumEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5239958Z       D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(156,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5287183Z       see declaration of 'expected'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5325374Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5386867Z D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(157,217): warning C4457: declaration of 'expected' hides function parameter [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5578589Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5623794Z       D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(156,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5673461Z       see declaration of 'expected'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5726857Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5916009Z D:\a\Stromscore-vst\Stromscore-vst\Source\DrumEditor.cpp(71,59): warning C4458: declaration of 'length' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5956583Z       D:\a\Stromscore-vst\Stromscore-vst\Source\DrumEditor.h(24,72):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.5998384Z       see declaration of 'DrumEditor::length'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.6060436Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.6589192Z D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.h(203,20): warning C4458: declaration of 'accent' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.6666985Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.6727328Z       D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.h(186,31):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.6909623Z       see declaration of 'LayerView::accent'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.6924854Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.7249421Z D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.h(203,20): warning C4458: declaration of 'accent' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.7360622Z   (compiling source file '../Source/PluginEditor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.7570560Z       D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.h(186,31):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.7590313Z       see declaration of 'LayerView::accent'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.7630522Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.8605398Z D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.cpp(1029,122): warning C4100: 'axis': unreferenced parameter [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.9733104Z D:\a\Stromscore-vst\Stromscore-vst\Source\PluginProcessor.cpp(1114,10): warning C4458: declaration of 'events' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.9879282Z       D:\a\Stromscore-vst\Stromscore-vst\Source\PluginProcessor.h(237,27):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:17.9967134Z       see declaration of 'StromscoreProcessor::events'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0058889Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0157759Z D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.cpp(1708,16): warning C4189: 'drive': local variable is initialized but not referenced [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0218379Z D:\a\Stromscore-vst\Stromscore-vst\Source\LiveProcessor.inc(33,105): warning C4458: declaration of 'preview' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0397601Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0493729Z       D:\a\Stromscore-vst\Stromscore-vst\Source\PluginProcessor.h(236,25):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0554340Z       see declaration of 'StromscoreProcessor::preview'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.0632532Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.3713505Z C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\memory(3670,56): warning C4244: 'argument': conversion from '_Ty' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.3851299Z C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\memory(3670,56): warning C4244:         with [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.3852865Z C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\memory(3670,56): warning C4244:         [ [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4038714Z C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\memory(3670,56): warning C4244:             _Ty=int [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4168711Z C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\memory(3670,56): warning C4244:         ] [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4174799Z   (compiling source file '../Source/PluginProcessor.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4188072Z       C:\Program Files\Microsoft Visual Studio\18\Enterprise\VC\Tools\MSVC\14.52.37025\include\memory(3670,56):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4365697Z       the template instantiation context (the oldest one first) is
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4501540Z           D:\a\Stromscore-vst\Stromscore-vst\Source\PluginProcessor.cpp(221,26):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4510043Z           see reference to function template instantiation or specialization 'std::unique_ptr<juce::AudioParameterFloat,std::default_delete<juce::AudioParameterFloat>> std::make_unique<juce::AudioParameterFloat,juce::ParameterID,juce::String,juce::NormalisableRange<float>,int,0>(juce::ParameterID &&,juce::String &&,juce::NormalisableRange<float> &&,int &&)' being compiled
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:18.4546100Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:19.2819718Z   juce_audio_processors_ara.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:19.3040077Z   juce_audio_processors_lv2_libs.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:19.3265769Z   juce_gui_extra.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:19.3800745Z   juce_gui_basics.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:20.1829817Z   juce_graphics.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:20.2163833Z   juce_graphics_Harfbuzz.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:21.9402481Z D:\a\Stromscore-vst\Stromscore-vst\build\_deps\juce-src\modules\juce_gui_basics\juce_gui_basics.cpp(61): warning : This version of JUCE does not use the splash screen, the flag JUCE_DISPLAY_SPLASH_SCREEN is ignored [D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:23.8995615Z   juce_events.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:26.3156267Z   juce_core.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:28.2466589Z   juce_core_CompilationTime.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:28.2685883Z   juce_data_structures.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:29.7655504Z   juce_audio_basics.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:29.9201482Z   juce_audio_utils.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:30.1002171Z   juce_audio_formats.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:31.8894403Z   juce_audio_devices.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:35.5170368Z   juce_graphics_Sheenbidi.c
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:37.9203549Z   Stromscore.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\Stromscore_SharedCode.lib
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:37.9647715Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0514968Z   juce_audio_plugin_client_AAX.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0516204Z   juce_audio_plugin_client_AAX_utils.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0520329Z   juce_audio_plugin_client_ARA.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0520900Z   juce_audio_plugin_client_LV2.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0881046Z   juce_audio_plugin_client_Standalone.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0881584Z   juce_audio_plugin_client_Unity.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0881943Z   juce_audio_plugin_client_VST2.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:38.0882756Z   juce_audio_plugin_client_VST3.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:43.7959118Z      Creating library D:/a/Stromscore-vst/Stromscore-vst/build/Stromscore_artefacts/Release/VST3/Stromscore.lib and object D:/a/Stromscore-vst/Stromscore-vst/build/Stromscore_artefacts/Release/VST3/Stromscore.exp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:11:43.8404605Z   Generating code
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:00.1677919Z   Finished generating code
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.1658018Z   Stromscore_VST3.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3\Contents\x86_64-win\Stromscore.vst3
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.2075033Z   removing moduleinfo.json
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.2394163Z   creating D:/a/Stromscore-vst/Stromscore-vst/build/Stromscore_artefacts/Release/VST3/Stromscore.vst3
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.3588943Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.3853103Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.5231712Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.6548842Z   Generating ProcessorTests_artefacts/JuceLibraryCode/ProcessorTests_resources.rc
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.6747863Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.7913983Z   ProcessorTests_rc_lib.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests_rc_lib.dir\Release\ProcessorTests_rc_lib.lib
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.9067192Z   Checking validated static harmony data
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:01.9343758Z   StromscoreAssets.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\StromscoreAssets.lib
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.2243390Z   Goldsmith: 63 harmonies, 58 rhythm/bass consumers, 12 ordered figures, 15 Tupfer, 16 leads, 3 short memory sources
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.3638774Z   DS registered 236 harmony 64 sequences 43 TU 29
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.4474459Z   Herrmann P1: 54 harmonic sources, 54 role figures, 22 motifs; deferred {'HE-H54': 'Full canonical bass requires C2+C1 simultaneously; no unverified bass-polyphony or silent omission.'}
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.5027582Z   Carpenter P1: 30 harmonies, 36 sequencer cells, 30 bass cells; complete source events
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.6322805Z   48 Williams motifs reviewed; 32 exact monophonic ground forms registered, 16 deferred
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.7414196Z   Canonical Barry R/M data valid and up to date
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.8273971Z   Harmony sources valid; generated static catalog up to date
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.9022854Z   Stromscore.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\Stromscore_SharedCode.lib
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:02.9827770Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:03.0498888Z   ProcessorTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4359771Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(30,65): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4374440Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4374894Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4375723Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(31,71): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4377489Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4378037Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4378553Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(32,68): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4379095Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4379323Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4379785Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(33,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4381497Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4381727Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4382179Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(34,69): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4382672Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4382830Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4383237Z D:\a\Stromscore-vst\Stromscore-vst\Source\HarmonyProfilePools.generated.h(35,70): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4383727Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.4383888Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7236336Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(1911,20): warning C4458: declaration of 'active' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7244203Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7244667Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4562,36):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7245084Z       see declaration of 'stromscore::Generator::active'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7245351Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7787244Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3091,82): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7787780Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7788015Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7788566Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7788738Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7792268Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3119,81): warning C4458: declaration of 'boost' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7793001Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7793326Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4612,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7793670Z       see declaration of 'stromscore::Generator::boost'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.7793912Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8043329Z D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(276,30): warning C4456: declaration of 'pc' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8043911Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8044193Z       D:\a\Stromscore-vst\Stromscore-vst\Source\SequenceAdapter.h(271,12):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8044411Z       see declaration of 'pc'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8044552Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8177604Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(58,56): warning C4458: declaration of 'voices' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8178129Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8178360Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4548,30):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8178638Z       see declaration of 'stromscore::Generator::voices'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8178805Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8182004Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(59,82): warning C4458: declaration of 'current' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8182537Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8182763Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(4582,9):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8182983Z       see declaration of 'stromscore::Generator::current'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8183146Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8217387Z D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(105,9): warning C4456: declaration of 'cursor' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8218236Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8218463Z       D:\a\Stromscore-vst\Stromscore-vst\Source\LayerAdapter.h(101,100):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8218670Z       see declaration of 'cursor'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8218798Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8376240Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3352,24): warning C4456: declaration of 'local' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8377100Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8377490Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3325,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8377809Z       see declaration of 'local'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8378024Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8583493Z D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3881,46): warning C4456: declaration of 'period' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8584113Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8584345Z       D:\a\Stromscore-vst\Stromscore-vst\Source\ScoreEngine.h(3848,20):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8584559Z       see declaration of 'period'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:06.8584698Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.0710364Z D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(157,217): warning C4457: declaration of 'expected' hides function parameter [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.0711238Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.0711918Z       D:\a\Stromscore-vst\Stromscore-vst\Source\CustomStyleLibrary.h(156,59):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.0712223Z       see declaration of 'expected'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.0712500Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2012790Z D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.h(203,20): warning C4458: declaration of 'accent' hides class member [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2013775Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2014199Z       D:\a\Stromscore-vst\Stromscore-vst\Source\PluginEditor.h(186,31):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2014633Z       see declaration of 'LayerView::accent'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2014896Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2821345Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProfileSwitchProcessorTests.h(21,28): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2822091Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2822310Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2822798Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProfileSwitchProcessorTests.h(21,58): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2823401Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2823588Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2852008Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProfileSwitchProcessorTests.h(28,74): warning C4459: declaration of 'allocations' hides global declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2853049Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2853483Z       D:\a\Stromscore-vst\Stromscore-vst\Tests\TestSupport.h(8,25):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2853868Z       see declaration of 'allocations'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2854176Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2883984Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProfileSwitchProcessorTests.h(35,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2885393Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2885736Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2887613Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProfileSwitchProcessorTests.h(48,51): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2888557Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2888872Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2889871Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProfileSwitchProcessorTests.h(48,130): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2890823Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.2891152Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3952316Z D:\a\Stromscore-vst\Stromscore-vst\Tests\LiveProcessorTests.h(52,128): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3953023Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3953251Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3974542Z D:\a\Stromscore-vst\Stromscore-vst\Tests\LiveProcessorTests.h(57,91): warning C4456: declaration of 'b' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3975821Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3976260Z       D:\a\Stromscore-vst\Stromscore-vst\Tests\LiveProcessorTests.h(51,47):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3976697Z       see declaration of 'b'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.3976966Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.4412817Z D:\a\Stromscore-vst\Stromscore-vst\Tests\StichProcessorTests.h(26,69): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.4413498Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.4413757Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.4414235Z D:\a\Stromscore-vst\Stromscore-vst\Tests\StichProcessorTests.h(26,115): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.4414796Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.4415009Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6006145Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProductionReadinessTests.h(44,43): warning C4459: declaration of 'allocations' hides global declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6006753Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6007052Z       D:\a\Stromscore-vst\Stromscore-vst\Tests\TestSupport.h(8,25):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6007297Z       see declaration of 'allocations'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6007502Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6564259Z D:\a\Stromscore-vst\Stromscore-vst\Tests\StyleArchitectureProcessorTests.h(7,65): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6564989Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6565230Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6593123Z D:\a\Stromscore-vst\Stromscore-vst\Tests\StyleArchitectureProcessorTests.h(15,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6594015Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.6594309Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7218393Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyLockProcessorTests.h(5,107): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7220028Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7220494Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7220976Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyLockProcessorTests.h(9,152): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7221497Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7221688Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7222269Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyLockProcessorTests.h(9,204): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7222809Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7223012Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7223445Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyLockProcessorTests.h(9,253): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7223954Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7224147Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7446782Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomStyleProcessorTests.h(15,27): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7447415Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7447629Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7799447Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomStyleProcessorTests.h(69,304): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7801602Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7801798Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7802234Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomStyleProcessorTests.h(72,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7802784Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7802987Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7803404Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomStyleProcessorTests.h(72,77): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7803864Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7804014Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7804400Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomStyleProcessorTests.h(73,52): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7804859Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7805018Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7805410Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomStyleProcessorTests.h(73,106): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7805870Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.7806021Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.8550998Z D:\a\Stromscore-vst\Stromscore-vst\Tests\Revision11GuiTests.h(62,149): warning C4996: 'juce::ListBox::getModel': The name of this function is ambiguous if derived classes supply their own models, use getListBoxModel instead [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.8551682Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.8551864Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.8916728Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomJamProcessorTests.h(11,103): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.8917595Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.8917769Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.9028822Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomJamProcessorTests.h(32,95): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.9029329Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.9029501Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.9029923Z D:\a\Stromscore-vst\Stromscore-vst\Tests\CustomJamProcessorTests.h(32,143): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.9030429Z   (compiling source file '../Tests/ProcessorTests.cpp')
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:07.9030593Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:08.1621872Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProcessorTests.cpp(1258,45): warning C4456: declaration of 'host' hides previous local declaration [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:08.1622513Z       D:\a\Stromscore-vst\Stromscore-vst\Tests\ProcessorTests.cpp(266,14):
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:08.1622736Z       see declaration of 'host'
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:08.1622877Z   
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:08.1850882Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ProcessorTests.cpp(1277,34): warning C4996: 'getenv': This function or variable may be unsafe. Consider using _dupenv_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests.vcxproj]
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:13:11.0741775Z   Generating code
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:26.8004604Z   Finished generating code
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:27.8040519Z   ProcessorTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\ProcessorTests_artefacts\Release\ProcessorTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:27.8917361Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:27.9169094Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:28.0341678Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:28.1947119Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:28.2914230Z   AlternativeTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:35.8044881Z   AlternativeTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\AlternativeTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:35.9081672Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:35.9328620Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:36.0489589Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:36.2044785Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:36.2992737Z   AutonomyTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:42.9386964Z   AutonomyTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\AutonomyTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:43.0432180Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:43.0678328Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:43.1829565Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:43.3374219Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:43.4333231Z   HarmonyLockTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:50.3538762Z   HarmonyLockTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\HarmonyLockTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:50.4610888Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:50.4868955Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:50.6108604Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:50.7723315Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:50.8694967Z   DensityTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:58.2875911Z   DensityTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\DensityTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:58.4009641Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:58.4287858Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:58.5534706Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:58.7169931Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:14:58.8156088Z   CustomIdentityTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:05.8183035Z   CustomIdentityTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\CustomIdentityTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:05.9289289Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:05.9553335Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:06.0846403Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:06.2472881Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:06.3475367Z   DevelopmentTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:13.4155922Z   DevelopmentTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\DevelopmentTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:13.5220477Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:13.5465095Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:13.6606241Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:13.8248510Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:13.9209947Z   MusicalStateTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:20.5898686Z   MusicalStateTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\MusicalStateTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:20.6927995Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:20.7160912Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:20.8228547Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:20.9736403Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:21.0632949Z   BassTransitionTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:27.5912268Z   BassTransitionTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\BassTransitionTests.exe
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:27.6935412Z MSBuild version 18.12.3-1.26559.12+8df097b6f for .NET Framework
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:27.7172928Z 
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:27.8295778Z   Checking File Globs
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:27.9851617Z   Building Custom Rule D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:28.0777535Z   ExpressionTests.cpp
+build	DEV-Plugin und gezielte Funktionstests bauen	2026-12-03T20:15:35.1250697Z   ExpressionTests.vcxproj -> D:\a\Stromscore-vst\Stromscore-vst\build\Release\ExpressionTests.exe
+build	Gebaute VST3-Version pruefen	﻿2026-12-03T20:15:35.2686982Z ##[group]Run $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2687448Z [36;1m$bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2687807Z [36;1m$metadata = Get-Content "$bundle/Contents/Resources/moduleinfo.json" -Raw[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2688129Z [36;1m$match = [regex]::Match($metadata, '"Version"\s*:\s*"([^"]+)"')[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2688424Z [36;1m$allowed = '^' + [regex]::Escape($env:STROMSCORE_VERSION) + '(\.0){0,2}$'[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2688830Z [36;1mif (-not $match.Success -or $match.Groups[1].Value -notmatch $allowed) { throw "VST3-Metadaten passen nicht zu VERSION" }[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2689255Z [36;1m$native = (Get-Item "$bundle/Contents/x86_64-win/Stromscore.vst3").VersionInfo[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2689662Z [36;1mforeach ($value in @($native.FileVersion, $native.ProductVersion)) {[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2690033Z [36;1m  if ($value -notmatch $allowed) { throw "Windows-Binaerversion $value passt nicht zu VERSION" }[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2690432Z [36;1m}[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2690675Z [36;1mWrite-Host "VST3 und Windows-Binaerdatei entsprechen $env:STROMSCORE_VERSION"[0m
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2743068Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2743341Z env:
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2743508Z   RELEASE_COMMIT: 
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2743672Z   TARGETED_DEV: true
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2743846Z   STROMSCORE_VERSION: 4.0
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2744070Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.2744618Z ##[endgroup]
+build	Gebaute VST3-Version pruefen	2026-12-03T20:15:35.5617818Z VST3 und Windows-Binaerdatei entsprechen 4.0
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	﻿2026-12-03T20:15:35.6169209Z ##[group]Run $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|ExpressionReferenceData|Processor(StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live|Revision11Gui))$'
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6171384Z [36;1m$filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MusicalExpression|ExpressionReferenceData|Processor(StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live|Revision11Gui))$'[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6172540Z [36;1mNew-Item -ItemType Directory -Force dev-validation | Out-Null[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6172968Z [36;1m$inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6173319Z [36;1mif ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6173614Z [36;1m$inventory | Set-Content dev-validation/tests.json[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6173985Z [36;1mif (($inventory | ConvertFrom-Json).tests.Count -ne 32) { throw "Erwartet: genau 32 gezielte Funktionstests" }[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6174576Z [36;1mgit rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6175125Z [36;1mgit diff --exit-code e068db0 -- Source data Tests tools CMakeLists.txt VERSION[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6176062Z [36;1mif ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen exakt dem gesicherten Auftrag-13-Stand e068db0 entsprechen" }[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6176688Z [36;1mCopy-Item docs/development/4.0/TESTBUILD_13.md dev-validation/[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6177284Z [36;1mCopy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6178005Z [36;1mctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "D:\a\Stromscore-vst\Stromscore-vst/dev-validation/results.xml"[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6178827Z [36;1mif ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }[0m
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6233778Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6234055Z env:
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6234223Z   RELEASE_COMMIT: 
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6234417Z   TARGETED_DEV: true
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6234615Z   STROMSCORE_VERSION: 4.0
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6234946Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:35.6235214Z ##[endgroup]
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:36.5324958Z Test project D:/a/Stromscore-vst/Stromscore-vst/build
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:36.5388748Z       Start 14: BassTransitions
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:38.5872720Z  1/32 Test #14: BassTransitions ..................   Passed    2.05 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:38.5928127Z       Start 15: Alternatives_baseline
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:39.7913154Z  2/32 Test #15: Alternatives_baseline ............   Passed    1.20 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:39.7916950Z       Start 16: Alternatives_decisions
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:50.5201666Z  3/32 Test #16: Alternatives_decisions ...........   Passed   10.73 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:15:50.5206061Z       Start 17: Alternatives_constraints
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:28.1014185Z  4/32 Test #17: Alternatives_constraints .........   Passed   37.58 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:28.1017906Z       Start 18: Alternatives_lifecycle
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:38.1776993Z  5/32 Test #18: Alternatives_lifecycle ...........   Passed   10.08 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:38.1782905Z       Start 19: AutonomousSelection
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:39.1469911Z  6/32 Test #19: AutonomousSelection ..............   Passed    0.97 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:39.1473218Z       Start 20: HarmonyLock
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:54.5857071Z  7/32 Test #20: HarmonyLock ......................   Passed   15.44 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:16:54.5861176Z       Start 21: MusicalExpression
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:01.7525983Z  8/32 Test #21: MusicalExpression ................   Passed    7.17 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:01.7530265Z       Start 22: ExpressionReferenceData
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:01.9631590Z  9/32 Test #22: ExpressionReferenceData ..........   Passed    0.21 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:01.9634951Z       Start 23: CustomIdentity
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:06.2756552Z 10/32 Test #23: CustomIdentity ...................   Passed    4.31 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:06.2760167Z       Start 24: CompositionDensity
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:20.3488454Z 11/32 Test #24: CompositionDensity ...............   Passed   14.07 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:20.3491812Z       Start 25: CompositionDensityMaximum
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:20.9295552Z 12/32 Test #25: CompositionDensityMaximum ........   Passed    0.58 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:20.9298815Z       Start 26: Development_memory
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:21.3346405Z 13/32 Test #26: Development_memory ...............   Passed    0.40 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:21.3349406Z       Start 27: Development_determinism
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:26.3742392Z 14/32 Test #27: Development_determinism ..........   Passed    5.04 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:26.3746129Z       Start 28: Development_constraints
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:34.5219787Z 15/32 Test #28: Development_constraints ..........   Passed    8.15 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:34.5223565Z       Start 29: Development_lifecycle
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:38.1743967Z 16/32 Test #29: Development_lifecycle ............   Passed    3.65 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:38.1747751Z       Start 30: MusicalState
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:40.8163511Z 17/32 Test #30: MusicalState .....................   Passed    2.64 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:40.8167020Z       Start 70: ProcessorOwnership
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:41.2179399Z 18/32 Test #70: ProcessorOwnership ...............   Passed    0.40 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:41.2182902Z       Start 73: ProcessorState
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:43.2536794Z 19/32 Test #73: ProcessorState ...................   Passed    2.03 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:43.2541050Z       Start 77: ProcessorStylesV4
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:44.5421940Z 20/32 Test #77: ProcessorStylesV4 ................   Passed    1.29 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:44.5426045Z       Start 81: ProcessorCustomStyle
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:47.1877251Z 21/32 Test #81: ProcessorCustomStyle .............   Passed    2.64 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:47.1881163Z       Start 82: ProcessorDensity
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:48.3737112Z 22/32 Test #82: ProcessorDensity .................   Passed    1.19 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:48.3740773Z       Start 83: ProcessorHarmonyLock
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:49.0850715Z 23/32 Test #83: ProcessorHarmonyLock .............   Passed    0.71 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:49.0854105Z       Start 84: ProcessorAlternatives
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:50.3686186Z 24/32 Test #84: ProcessorAlternatives ............   Passed    1.28 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:50.3689407Z       Start 85: ProcessorAlternativesGui
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:53.3199196Z 25/32 Test #85: ProcessorAlternativesGui .........   Passed    2.95 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:53.3202995Z       Start 86: ProcessorBassTransitions
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:54.1458473Z 26/32 Test #86: ProcessorBassTransitions .........   Passed    0.83 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:54.1462702Z       Start 89: ProcessorCustomJam
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:54.9661031Z 27/32 Test #89: ProcessorCustomJam ...............   Passed    0.82 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:17:54.9664006Z       Start 90: ProcessorCustomJamGui
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:18:10.1179882Z 28/32 Test #90: ProcessorCustomJamGui ............   Passed   15.15 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:18:10.1184034Z       Start 91: ProcessorRevision11Gui
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:44.2515226Z 29/32 Test #91: ProcessorRevision11Gui ...........   Passed   94.13 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:44.2519965Z       Start 92: ProcessorLive
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:45.6229594Z 30/32 Test #92: ProcessorLive ....................   Passed    1.37 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:45.6232676Z       Start 93: ProcessorExpression
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:46.4015529Z 31/32 Test #93: ProcessorExpression ..............   Passed    0.78 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:46.4019944Z       Start 94: ProcessorCcOutput
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:48.4705097Z 32/32 Test #94: ProcessorCcOutput ................   Passed    2.07 sec
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:48.4714406Z 
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:48.4714572Z 100% tests passed out of 32
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:48.4717011Z 
+build	Gezielte DEV-Funktionspruefung Auftraege 01 bis 13	2026-12-03T20:19:48.4717277Z Total Test time (real) = 251.93 sec
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	﻿2026-12-03T20:19:48.5195267Z ##[group]Run actions/setup-node@v4
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5195536Z with:
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5195706Z   node-version: 22
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5195896Z   always-auth: false
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5196065Z   check-latest: false
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5197510Z   token: ***
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5197671Z env:
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5197822Z   RELEASE_COMMIT: 
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5197987Z   TARGETED_DEV: true
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5198161Z   STROMSCORE_VERSION: 4.0
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5198406Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.5198646Z ##[endgroup]
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.6437493Z Found in cache @ C:\hostedtoolcache\windows\node\22.23.5\x64
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.6443407Z (node:7108) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.6443958Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:48.6445885Z ##[group]Environment details
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:52.4425192Z node: v22.23.5
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:52.4426141Z npm: 10.9.9
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:52.4426399Z yarn: 1.22.22
+build	Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:19:52.4427005Z ##[endgroup]
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	﻿2026-12-03T20:19:52.4664403Z ##[group]Run node Tests/live10.integration.mjs "build/ProcessorTests_artefacts/Release/ProcessorTests.exe" > dev-validation/live-results.json 2> dev-validation/live-stderr.txt
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4665268Z [36;1mnode Tests/live10.integration.mjs "build/ProcessorTests_artefacts/Release/ProcessorTests.exe" > dev-validation/live-results.json 2> dev-validation/live-stderr.txt[0m
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4665815Z [36;1mif ($LASTEXITCODE -ne 0) { throw "LIVE-Ende-zu-Ende-Pruefung fehlgeschlagen" }[0m
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4666352Z [36;1m$result = Get-Content dev-validation/live-results.json -Raw | ConvertFrom-Json[0m
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4666816Z [36;1mif (-not $result.passed -or $result.groups.Count -ne 9) { throw "Erwartet: neun bestandene echte LIVE-Pruefgruppen" }[0m
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4725425Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4725705Z env:
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4725869Z   RELEASE_COMMIT: 
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4726065Z   TARGETED_DEV: true
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4726334Z   STROMSCORE_VERSION: 4.0
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4726586Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	LIVE bidirektional mit zwei echten Plugininstanzen pruefen	2026-12-03T20:19:52.4726840Z ##[endgroup]
+build	DEV-Pruefergebnisse sichern	﻿2026-12-03T20:20:01.9138364Z ##[group]Run actions/upload-artifact@v4
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9138776Z with:
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9138967Z   name: Stromscore-4.0-DEV-Targeted-Checks
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9139419Z   path: dev-validation
+build	DEV-Pruefergebnisse sichern	build/Testing/Temporary/LastTest.log
+build	DEV-Pruefergebnisse sichern	build/revision11-gui
+build	DEV-Pruefergebnisse sichern	build/custom13-gui
+build	DEV-Pruefergebnisse sichern	
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9139760Z   if-no-files-found: warn
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9139940Z   retention-days: 30
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9140112Z   compression-level: 6
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9140280Z   overwrite: false
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9140454Z   include-hidden-files: false
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9140660Z env:
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9140808Z   RELEASE_COMMIT: 
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9140965Z   TARGETED_DEV: true
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9141131Z   STROMSCORE_VERSION: 4.0
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9141351Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:01.9141585Z ##[endgroup]
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0433080Z (node:8352) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0434044Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0509820Z Multiple search paths detected. Calculating the least common ancestor of all paths
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0512040Z The least common ancestor is D:\a\Stromscore-vst\Stromscore-vst. This will be the root directory of the artifact
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0512668Z With the provided path, there will be 20 files uploaded
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0534506Z Artifact name is valid!
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.0534923Z Root directory input is valid!
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.2632278Z Beginning upload of artifact content to blob storage
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.3192325Z (node:8352) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.6388856Z Uploaded bytes 747201
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.6513841Z Finished uploading artifact content to blob storage!
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.6514669Z SHA256 digest of uploaded artifact zip is d3b779654305b76135abfffe11b3cbbe5d6401377d63f11bdde44ff1de966f3c
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:02.6516292Z Finalizing artifact upload
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:03.0273674Z Artifact Stromscore-4.0-DEV-Targeted-Checks.zip successfully finalized. Artifact ID 15769431248
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:03.0274332Z Artifact Stromscore-4.0-DEV-Targeted-Checks has been successfully uploaded! Final size is 747201 bytes. Artifact ID is 15769431248
+build	DEV-Pruefergebnisse sichern	2026-12-03T20:20:03.0282634Z Artifact download URL: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15769431248
+build	Plugin bereitstellen	﻿2026-12-03T20:20:03.0541032Z ##[group]Run actions/upload-artifact@v4
+build	Plugin bereitstellen	2026-12-03T20:20:03.0541284Z with:
+build	Plugin bereitstellen	2026-12-03T20:20:03.0541410Z   name: Stromscore-VST3-Windows
+build	Plugin bereitstellen	2026-12-03T20:20:03.0541582Z   path: build/Stromscore_artefacts/Release/VST3
+build	Plugin bereitstellen	2026-12-03T20:20:03.0541758Z   if-no-files-found: error
+build	Plugin bereitstellen	2026-12-03T20:20:03.0541896Z   retention-days: 14
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542020Z   compression-level: 6
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542141Z   overwrite: false
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542276Z   include-hidden-files: false
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542409Z env:
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542509Z   RELEASE_COMMIT: 
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542787Z   TARGETED_DEV: true
+build	Plugin bereitstellen	2026-12-03T20:20:03.0542902Z   STROMSCORE_VERSION: 4.0
+build	Plugin bereitstellen	2026-12-03T20:20:03.0543066Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Plugin bereitstellen	2026-12-03T20:20:03.0543246Z ##[endgroup]
+build	Plugin bereitstellen	2026-12-03T20:20:03.1923249Z (node:6980) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Plugin bereitstellen	2026-12-03T20:20:03.1923786Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Plugin bereitstellen	2026-12-03T20:20:03.1995538Z With the provided path, there will be 4 files uploaded
+build	Plugin bereitstellen	2026-12-03T20:20:03.1998721Z Artifact name is valid!
+build	Plugin bereitstellen	2026-12-03T20:20:03.1999537Z Root directory input is valid!
+build	Plugin bereitstellen	2026-12-03T20:20:03.3968390Z Beginning upload of artifact content to blob storage
+build	Plugin bereitstellen	2026-12-03T20:20:03.5880872Z (node:6980) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Plugin bereitstellen	2026-12-03T20:20:03.6761165Z Uploaded bytes 3470599
+build	Plugin bereitstellen	2026-12-03T20:20:03.6935808Z Finished uploading artifact content to blob storage!
+build	Plugin bereitstellen	2026-12-03T20:20:03.6936779Z SHA256 digest of uploaded artifact zip is 3f99b89b958c4ee43ad731475d866d72fe30d13bcd12f77cab276756cbf5c14f
+build	Plugin bereitstellen	2026-12-03T20:20:03.6938444Z Finalizing artifact upload
+build	Plugin bereitstellen	2026-12-03T20:20:04.1217953Z Artifact Stromscore-VST3-Windows.zip successfully finalized. Artifact ID 15768942048
+build	Plugin bereitstellen	2026-12-03T20:20:04.1218590Z Artifact Stromscore-VST3-Windows has been successfully uploaded! Final size is 3470599 bytes. Artifact ID is 15768942048
+build	Plugin bereitstellen	2026-12-03T20:20:04.1225965Z Artifact download URL: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15768942048
+build	Stabilitaetstest (pluginval)	﻿2026-12-03T20:20:04.1474779Z ##[group]Run curl.exe -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1475376Z [36;1mcurl.exe -sSL -o pluginval.zip https://github.com/Tracktion/pluginval/releases/latest/download/pluginval_Windows.zip[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1475761Z [36;1mExpand-Archive pluginval.zip -DestinationPath pluginval[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1476001Z [36;1m$logDir = Join-Path (Get-Location) "pluginval-logs"[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1476240Z [36;1mNew-Item -ItemType Directory -Force $logDir | Out-Null[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1476444Z [36;1m$stdout = Join-Path $logDir "stdout.txt"[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1476628Z [36;1m$stderr = Join-Path $logDir "stderr.txt"[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1476888Z [36;1m$bundle = (Resolve-Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3").Path[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1477262Z [36;1m$arguments = @("--strictness-level", "8", "--output-dir", ('"' + $logDir + '"'), "--validate", ('"' + $bundle + '"'))[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1477706Z [36;1m# Windows-GUI-Programme muessen explizit abgewartet werden. Ein gestarteter Prozess ist kein Testergebnis.[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1478318Z [36;1m$process = Start-Process -FilePath (Resolve-Path "pluginval/pluginval.exe").Path -ArgumentList $arguments -Wait -PassThru -NoNewWindow -RedirectStandardOutput $stdout -RedirectStandardError $stderr[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1478962Z [36;1m$output = (Get-Content $stdout -Raw -ErrorAction SilentlyContinue) + "`n" + (Get-Content $stderr -Raw -ErrorAction SilentlyContinue)[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1479290Z [36;1mWrite-Output $output[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1479547Z [36;1m$reports = Get-ChildItem $logDir -Filter *.txt | ForEach-Object { Get-Content $_.FullName -Raw }[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1479836Z [36;1m$combined = $output + "`n" + ($reports -join "`n")[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1480103Z [36;1mif ($process.ExitCode -ne 0) { throw "pluginval Exitcode $($process.ExitCode)" }[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1480503Z [36;1mif ($combined -match '(?m)(FAILED!!|^\s*\*{3} FAILED|^\s*FAILURE\s*$|!!! Test \d+ failed)') { throw "pluginval meldet fehlgeschlagene Tests" }[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1480949Z [36;1mif ($combined -notmatch '(?m)^SUCCESS\s*$') { throw "pluginval hat keinen vollstaendigen Erfolg gemeldet" }[0m
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1528421Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1528623Z env:
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1528734Z   RELEASE_COMMIT: 
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1528855Z   TARGETED_DEV: true
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1528974Z   STROMSCORE_VERSION: 4.0
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1529149Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:04.1529332Z ##[endgroup]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6887061Z Started validating: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6887740Z Random seed: 0x790aaed
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6887952Z Validation started
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6888141Z Strictness level: 8
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6888472Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6889274Z Starting tests in: pluginval / Scan for plugins located in: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6890299Z Num plugins found: 1
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6890427Z 
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6890589Z Testing plugin: VST3-Stromscore-3936c440-bcf66020
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6890918Z Stromschlag Audio: Stromscore v4.0
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6891375Z Completed tests in pluginval / Scan for plugins located in: D:\a\Stromscore-vst\Stromscore-vst\build\Stromscore_artefacts\Release\VST3\Stromscore.vst3
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6891798Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6892041Z Starting tests in: pluginval / Open plugin (cold)...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6892286Z Completed tests in pluginval / Open plugin (cold)
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6892516Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6894602Z Starting tests in: pluginval / Open plugin (warm)...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6894791Z Running tests 1 times
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6894967Z Completed tests in pluginval / Open plugin (warm)
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6895192Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6895420Z Starting tests in: pluginval / Plugin info...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6895537Z 
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6895605Z Plugin name: Stromscore
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6895753Z Alternative names: Stromscore
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6895912Z SupportsDoublePrecision: no
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6896057Z Reported latency: 0
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6896191Z Reported taillength: 0.3
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6896364Z Completed tests in pluginval / Plugin info
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6896588Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6896866Z Starting tests in: pluginval / Plugin programs...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6897043Z Num programs: 0
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6897173Z All program names checked
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6897356Z Completed tests in pluginval / Plugin programs
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6897586Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6897795Z Starting tests in: pluginval / Editor...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6897991Z Completed tests in pluginval / Editor
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6898199Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6898455Z Starting tests in: pluginval / Open editor whilst processing...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6898720Z Completed tests in pluginval / Open editor whilst processing
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6898965Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6899187Z Starting tests in: pluginval / Audio processing...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6899407Z Testing with sample rate [44100] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6899630Z Testing with sample rate [44100] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6899847Z Testing with sample rate [44100] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6900074Z Testing with sample rate [44100] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6900291Z Testing with sample rate [44100] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6900511Z Testing with sample rate [48000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6900886Z Testing with sample rate [48000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6901103Z Testing with sample rate [48000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6901314Z Testing with sample rate [48000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6901535Z Testing with sample rate [48000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6901746Z Testing with sample rate [96000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6901956Z Testing with sample rate [96000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6902168Z Testing with sample rate [96000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6902379Z Testing with sample rate [96000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6902594Z Testing with sample rate [96000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6902810Z Completed tests in pluginval / Audio processing
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6903041Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6903312Z Starting tests in: pluginval / Non-releasing audio processing...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6903563Z Testing with sample rate [44100] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6903776Z Testing with sample rate [44100] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6903988Z Testing with sample rate [44100] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6904203Z Testing with sample rate [44100] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6904419Z Testing with sample rate [44100] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6904635Z Testing with sample rate [48000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6904874Z Testing with sample rate [48000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6905088Z Testing with sample rate [48000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6905295Z Testing with sample rate [48000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6905854Z Testing with sample rate [48000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6906067Z Testing with sample rate [96000] and block size [64]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6906279Z Testing with sample rate [96000] and block size [128]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6906493Z Testing with sample rate [96000] and block size [256]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6906735Z Testing with sample rate [96000] and block size [512]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6906982Z Testing with sample rate [96000] and block size [1024]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6907228Z Completed tests in pluginval / Non-releasing audio processing
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6907474Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6907693Z Starting tests in: pluginval / Plugin state...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6907894Z Completed tests in pluginval / Plugin state
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6908116Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6908354Z Starting tests in: pluginval / Plugin state restoration...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6908603Z Completed tests in pluginval / Plugin state restoration
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6908837Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6909047Z Starting tests in: pluginval / Automation...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6909303Z Testing with sample rate [44100] and block size [64] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6909610Z Testing with sample rate [44100] and block size [128] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6909917Z Testing with sample rate [44100] and block size [256] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6910211Z Testing with sample rate [44100] and block size [512] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6910513Z Testing with sample rate [44100] and block size [1024] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6910813Z Testing with sample rate [48000] and block size [64] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6911113Z Testing with sample rate [48000] and block size [128] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6911408Z Testing with sample rate [48000] and block size [256] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6911701Z Testing with sample rate [48000] and block size [512] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6911996Z Testing with sample rate [48000] and block size [1024] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6912373Z Testing with sample rate [96000] and block size [64] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6912668Z Testing with sample rate [96000] and block size [128] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6912963Z Testing with sample rate [96000] and block size [256] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6913257Z Testing with sample rate [96000] and block size [512] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6913556Z Testing with sample rate [96000] and block size [1024] and sub-block size [32]
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6913795Z Completed tests in pluginval / Automation
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6914239Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6914509Z Starting tests in: pluginval / Editor Automation...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6914781Z Completed tests in pluginval / Editor Automation
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6915084Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6915379Z Starting tests in: pluginval / Automatable Parameters...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6915689Z Completed tests in pluginval / Automatable Parameters
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6915969Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6916267Z Starting tests in: pluginval / Parameters...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6916513Z Completed tests in pluginval / Parameters
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6916802Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6917094Z Starting tests in: pluginval / Background thread state...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6917404Z Completed tests in pluginval / Background thread state
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6917692Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6918049Z Starting tests in: pluginval / Parameter thread safety...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6918361Z Completed tests in pluginval / Parameter thread safety
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6918644Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6918925Z Starting tests in: pluginval / auval...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6919158Z Completed tests in pluginval / auval
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6919434Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6919704Z Starting tests in: pluginval / vst3 validator...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6920037Z INFO: Skipping vst3 validator as validator path hasn't been set
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6920321Z Completed tests in pluginval / vst3 validator
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6920613Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6920873Z Starting tests in: pluginval / Basic bus...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6921132Z Completed tests in pluginval / Basic bus
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6921392Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6921677Z Starting tests in: pluginval / Listing available buses...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6921933Z Inputs:
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6922098Z 	Named layouts: None
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6922302Z 	Discrete layouts: None
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6922478Z Outputs:
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6922661Z 	Named layouts: Mono, Stereo
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6922864Z 	Discrete layouts: Discrete #1
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6923114Z Main bus num input channels: 0
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6923331Z Main bus num output channels: 2
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6923597Z Completed tests in pluginval / Listing available buses
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6923879Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6924189Z Starting tests in: pluginval / Enabling all buses...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6924457Z Completed tests in pluginval / Enabling all buses
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6924760Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6925057Z Starting tests in: pluginval / Disabling non-main busses...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6925380Z Completed tests in pluginval / Disabling non-main busses
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6925667Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6926055Z Starting tests in: pluginval / Restoring default layout...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6926318Z Main bus num input channels: 0
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6926552Z Main bus num output channels: 2
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6926800Z Completed tests in pluginval / Restoring default layout
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6927087Z -----------------------------------------------------------------
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6927385Z Starting tests in: pluginval / Fuzz parameters...
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6927650Z Completed tests in pluginval / Fuzz parameters
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6927883Z SUCCESS
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6927978Z 
+build	Stabilitaetstest (pluginval)	2026-12-03T20:20:21.6927983Z 
+build	pluginval-Protokolle sichern	﻿2026-12-03T20:20:21.7336354Z ##[group]Run actions/upload-artifact@v4
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7336643Z with:
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7336840Z   name: Stromscore-pluginval-logs
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7337051Z   path: pluginval-logs
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7337235Z   if-no-files-found: ignore
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7337451Z   retention-days: 14
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7337632Z   compression-level: 6
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7337805Z   overwrite: false
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7338002Z   include-hidden-files: false
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7338186Z env:
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7338362Z   RELEASE_COMMIT: 
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7338527Z   TARGETED_DEV: true
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7338702Z   STROMSCORE_VERSION: 4.0
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7338949Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.7339194Z ##[endgroup]
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.8630165Z (node:7720) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.8631014Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.8674064Z With the provided path, there will be 3 files uploaded
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.8677159Z Artifact name is valid!
+build	pluginval-Protokolle sichern	2026-12-03T20:20:21.8678103Z Root directory input is valid!
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.0790058Z Beginning upload of artifact content to blob storage
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.0932955Z (node:7720) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.1161310Z Uploaded bytes 2403
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.1279740Z Finished uploading artifact content to blob storage!
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.1280656Z SHA256 digest of uploaded artifact zip is d2f5f1f9dbf3e4de24ea4afe1e419e57c1d0cd27f9105994ba5a4dd9426fc23b
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.1281985Z Finalizing artifact upload
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.4821099Z Artifact Stromscore-pluginval-logs.zip successfully finalized. Artifact ID 15769001975
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.4821772Z Artifact Stromscore-pluginval-logs has been successfully uploaded! Final size is 2403 bytes. Artifact ID is 15769001975
+build	pluginval-Protokolle sichern	2026-12-03T20:20:22.4828061Z Artifact download URL: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15769001975
+build	Release-Pruefer testen	﻿2026-12-03T20:20:22.5054314Z ##[group]Run python Tests/ReleaseTests.py
+build	Release-Pruefer testen	2026-12-03T20:20:22.5054610Z [36;1mpython Tests/ReleaseTests.py[0m
+build	Release-Pruefer testen	2026-12-03T20:20:22.5104373Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Release-Pruefer testen	2026-12-03T20:20:22.5104593Z env:
+build	Release-Pruefer testen	2026-12-03T20:20:22.5104714Z   RELEASE_COMMIT: 
+build	Release-Pruefer testen	2026-12-03T20:20:22.5104841Z   TARGETED_DEV: true
+build	Release-Pruefer testen	2026-12-03T20:20:22.5104977Z   STROMSCORE_VERSION: 4.0
+build	Release-Pruefer testen	2026-12-03T20:20:22.5105304Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Release-Pruefer testen	2026-12-03T20:20:22.5105501Z ##[endgroup]
+build	Release-Pruefer testen	2026-12-03T20:20:23.9401587Z .......
+build	Release-Pruefer testen	2026-12-03T20:20:23.9401939Z ----------------------------------------------------------------------
+build	Release-Pruefer testen	2026-12-03T20:20:23.9402197Z Ran 7 tests in 0.030s
+build	Release-Pruefer testen	2026-12-03T20:20:23.9402295Z 
+build	Release-Pruefer testen	2026-12-03T20:20:23.9402345Z OK
+build	ZIP packen	﻿2026-12-03T20:20:24.0410152Z ##[group]Run Compress-Archive -Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3" -DestinationPath "$env:ZIP_NAME"
+build	ZIP packen	2026-12-03T20:20:24.0410733Z [36;1mCompress-Archive -Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3" -DestinationPath "$env:ZIP_NAME"[0m
+build	ZIP packen	2026-12-03T20:20:24.0459454Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	ZIP packen	2026-12-03T20:20:24.0459670Z env:
+build	ZIP packen	2026-12-03T20:20:24.0459789Z   RELEASE_COMMIT: 
+build	ZIP packen	2026-12-03T20:20:24.0459910Z   TARGETED_DEV: true
+build	ZIP packen	2026-12-03T20:20:24.0460042Z   STROMSCORE_VERSION: 4.0
+build	ZIP packen	2026-12-03T20:20:24.0460222Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	ZIP packen	2026-12-03T20:20:24.0460419Z ##[endgroup]
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	﻿2026-12-03T20:20:24.7022115Z ##[group]Run python scripts/validate_release.py "Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip" "4.0"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7022613Z [36;1mpython scripts/validate_release.py "Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip" "4.0"[0m
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7069382Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7069599Z env:
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7069710Z   RELEASE_COMMIT: 
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7069835Z   TARGETED_DEV: true
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7069962Z   STROMSCORE_VERSION: 4.0
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7070160Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.7070353Z ##[endgroup]
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.9998504Z ZIP structure, CRC, Windows x64 identity and version verified.
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-03T20:20:24.9999873Z b594ce6296a429a481b7954159f6cd9682e3cf785ea4c5fdf8443afe4b1f7243  Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Geprueften Testbuild bereitstellen	﻿2026-12-03T20:20:25.0884467Z ##[group]Run actions/upload-artifact@v4
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0884685Z with:
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0884823Z   name: Stromscore-4.0-Testbuild-Windows
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0885142Z   path: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Geprueften Testbuild bereitstellen	Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip.sha256
+build	Geprueften Testbuild bereitstellen	
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0885453Z   if-no-files-found: error
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0885592Z   retention-days: 30
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0885723Z   compression-level: 6
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0885847Z   overwrite: false
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0885969Z   include-hidden-files: false
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0886109Z env:
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0886214Z   RELEASE_COMMIT: 
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0886347Z   TARGETED_DEV: true
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0886468Z   STROMSCORE_VERSION: 4.0
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0886646Z   ZIP_NAME: Stromscore-v4.0-DEV-f52f55f-Windows-VST3.zip
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.0886831Z ##[endgroup]
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2174959Z (node:7984) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2176064Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2221095Z Multiple search paths detected. Calculating the least common ancestor of all paths
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2223375Z The least common ancestor is D:\a\Stromscore-vst\Stromscore-vst. This will be the root directory of the artifact
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2224445Z With the provided path, there will be 2 files uploaded
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2227652Z Artifact name is valid!
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.2228128Z Root directory input is valid!
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.4123692Z Beginning upload of artifact content to blob storage
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.5032456Z (node:7984) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.5752171Z Uploaded bytes 3486030
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.5869122Z Finished uploading artifact content to blob storage!
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.5871088Z SHA256 digest of uploaded artifact zip is 1d3af2ee09c53efd6b47ea6b38605b3b9be6ef77ea13f62dd3c3ec0f486e8d59
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.5872768Z Finalizing artifact upload
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.9351071Z Artifact Stromscore-4.0-Testbuild-Windows.zip successfully finalized. Artifact ID 15768303237
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.9351909Z Artifact Stromscore-4.0-Testbuild-Windows has been successfully uploaded! Final size is 3486030 bytes. Artifact ID is 15768303237
+build	Geprueften Testbuild bereitstellen	2026-12-03T20:20:25.9360110Z Artifact download URL: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47192820231/artifacts/15768303237
+build	Post Node fuer echten LIVE-Verbindungstest bereitstellen	﻿2026-12-03T20:20:25.9669884Z Post job cleanup.
+build	Post Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:20:26.0681731Z (node:8200) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Post Node fuer echten LIVE-Verbindungstest bereitstellen	2026-12-03T20:20:26.0682241Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Post Run actions/checkout@v4	﻿2026-12-03T20:20:26.0925627Z Post job cleanup.
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2030347Z [command]"C:\Program Files\Git\bin\git.exe" version
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2289493Z git version 2.56.1.windows.1
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2340435Z Temporarily overriding HOME='D:\a\_temp\47a74b00-6661-447d-b2a7-80b9889625a0' before making global git config changes
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2341268Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2347625Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\Stromscore-vst\Stromscore-vst
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2629851Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.2897763Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.6829502Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.7081084Z http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.7114312Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset-all http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-03T20:20:26.7384553Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+build	Post Run actions/checkout@v4	2026-12-03T20:20:27.1895980Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@v4	2026-12-03T20:20:27.2174106Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+build	Complete job	﻿2026-12-03T20:20:27.6474403Z Cleaning up orphan processes
+build	Complete job	2026-12-03T20:20:27.6698972Z Terminate orphan process: pid (7008) (vctip)
+build	Complete job	2026-12-03T20:20:27.6727632Z Terminate orphan process: pid (6228) (MSBuild)
+build	Complete job	2026-12-03T20:20:27.6767441Z Terminate orphan process: pid (2416) (conhost)
+build	Complete job	2026-12-03T20:20:27.6845993Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
