@@ -38,6 +38,7 @@ Additive Erweiterung innerhalb `stromscore.live/1`:
 ## Gezielte Nachweise
 
 - **32/32** geordnete vollständige Engine-MIDI-Vergleiche zu `f7ab04f` bytegleich: acht normale Stile sowie acht daraus tatsächlich aufgenommene Custom-Quellen, jeweils zwei Transpositionen, 32 Takte inklusive Controller.
+- **48/48** weitere bytegleiche Vergleiche an den bisherigen Riss-Grenzwerten Z=0,8/0,9/1,0: normale Stile und CUSTOM mit Zusatz AUS; keine Runtime-Korrektur dafür erforderlich. Reproduzierbarer Probequelltext und Ergebnisse unter `auftrag13/validation/BOUNDARY_*`.
 - **16** zusätzliche Vergleiche mit Custom-Unruhe MAX bei normalen Stilen unverändert.
 - Acht Custom-AUS/MAX-Paare, tatsächlicher automatischer Produktionspfad. IDs bleiben konstant; keine erzwungenen Katalogindizes. In vier der acht hier aufgenommenen Spielarten entstehen zusätzliche kurze Rissfiguren. Die übrigen Fälle bleiben durch musikalische Eignung oder Rollenbesitz begrenzt.
 - Beispielaufnahmen über32 Takte: Neutral KF 0→84 Note-ons, Barry 640→904, Morricone 0→78, Pop/Rock 512→724. Dies sind konkrete Testfälle, keine Aktivitätsquote oder Qualitätsvorgabe. Die Noten anderer Rollen außerhalb KF/TU bleiben in allen acht Beispielen identisch.
