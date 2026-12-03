@@ -1,6 +1,6 @@
 # Auftrag 13 – CUSTOM JAM
 
-Basis `f7ab04f` auf `develop/stromscore-4.0`, Version **4.0 DEV**. Die praktische Abnahme der Ausdrucksautomatik aus Auftrag12 ist ausdrücklich positiv; deren Implementation und Gestendaten bleiben unverändert.
+Basis `f7ab04f` auf `develop/stromscore-4.0`, Version **4.0 DEV**. Die praktische Abnahme der Ausdrucksautomatik aus Auftrag 12 ist ausdrücklich positiv; deren Implementation und Gestendaten bleiben unverändert.
 
 ## Bedienung und gemeinsamer Produktionspfad
 
@@ -12,7 +12,7 @@ Orange eckige Markierung und hervorgehobene Region zeigen das angezielte Materia
 
 ## Zusätzliche Custom-Unruhe
 
-Neuer eigenständiger Hostparameter **`customUnruhe`**, Werte0–1, Default0; Reglerdarstellung **AUS – MAX**. Wert und EDIT/JAM-Zustand werden im Projekt gespeichert. Der Performancewert gehört weder zur gespeicherten Spielart noch zur Feldgeometrie oder Materialidentität. Ältere Projekte ohne den Parameter laden ihn mit0.
+Neuer eigenständiger Hostparameter **`customUnruhe`**, Werte 0–1, Default 0; Reglerdarstellung **AUS – MAX**. Wert und EDIT/JAM-Zustand werden im Projekt gespeichert. Der Performancewert gehört weder zur gespeicherten Spielart noch zur Feldgeometrie oder Materialidentität. Ältere Projekte ohne den Parameter laden ihn mit0.
 
 Der Regler und das Mausrad im großen JAM-Feld wirken auf denselben Parameter. Die Hauptansicht verwendet im CUSTOM-Modus beim Mausrad/Unruhe-Balken ebenfalls diesen Wert. Beim Rückwechsel zu normalen Stilen erscheint und wirkt wieder der separat erhaltene normale Z-Wert. Bestehende normale MIDI-/LIVE-Z-Befehle werden nicht umgedeutet.
 
@@ -33,14 +33,14 @@ Additive Erweiterung innerhalb `stromscore.live/1`:
 {"op":"set","values":{"customUnrest":0.6}}
 ```
 
-`state.parameters.customUnrest` enthält den eigenen Performancewert, `state.capabilities.customUnrest:true` zeigt die Unterstützung. Bereich0–1; ungültige Werte werden mit dem gesamten Set-Befehl atomar abgelehnt. `z` bleibt der normale Z-Parameter. Der neue Wert ist ein gewünschter Parameterwert, keine Zusicherung eines tatsächlich spielbaren Riss-Ereignisses. Keine Änderung am Partnerrepository und kein stiller Bedeutungswechsel alter Nachrichten.
+`state.parameters.customUnrest` enthält den eigenen Performancewert, `state.capabilities.customUnrest:true` zeigt die Unterstützung. Bereich 0–1; ungültige Werte werden mit dem gesamten Set-Befehl atomar abgelehnt. `z` bleibt der normale Z-Parameter. Der neue Wert ist ein gewünschter Parameterwert, keine Zusicherung eines tatsächlich spielbaren Riss-Ereignisses. Keine Änderung am Partnerrepository und kein stiller Bedeutungswechsel alter Nachrichten.
 
 ## Gezielte Nachweise
 
-- **32/32** geordnete vollständige Engine-MIDI-Vergleiche zu `f7ab04f` bytegleich: acht normale Stile sowie acht daraus tatsächlich aufgenommene Custom-Quellen, jeweils zwei Transpositionen, 32Takte inklusive Controller.
+- **32/32** geordnete vollständige Engine-MIDI-Vergleiche zu `f7ab04f` bytegleich: acht normale Stile sowie acht daraus tatsächlich aufgenommene Custom-Quellen, jeweils zwei Transpositionen, 32 Takte inklusive Controller.
 - **16** zusätzliche Vergleiche mit Custom-Unruhe MAX bei normalen Stilen unverändert.
 - Acht Custom-AUS/MAX-Paare, tatsächlicher automatischer Produktionspfad. IDs bleiben konstant; keine erzwungenen Katalogindizes. In vier der acht hier aufgenommenen Spielarten entstehen zusätzliche kurze Rissfiguren. Die übrigen Fälle bleiben durch musikalische Eignung oder Rollenbesitz begrenzt.
-- Beispielaufnahmen über32Takte: Neutral KF0→84 Note-ons, Barry640→904, Morricone0→78, Pop/Rock512→724. Dies sind konkrete Testfälle, keine Aktivitätsquote oder Qualitätsvorgabe. Die Noten anderer Rollen außerhalb KF/TU bleiben in allen acht Beispielen identisch.
+- Beispielaufnahmen über32 Takte: Neutral KF 0→84 Note-ons, Barry 640→904, Morricone 0→78, Pop/Rock 512→724. Dies sind konkrete Testfälle, keine Aktivitätsquote oder Qualitätsvorgabe. Die Noten anderer Rollen außerhalb KF/TU bleiben in allen acht Beispielen identisch.
 - Gezielter Prozessortest: acht normale Stile ohne Änderung einschließlich CC, acht unveränderliche Custom-Quellen, unterschiedliche Blockgrößen, Note-on/off-Bilanz, Projektzustand, unabhängiger Z-Wert und tatsächlicher MIDI-Export.
 - GUI: native EDIT/JAM-Klicks und XY-Züge, Mausrad-/Reglerkopplung, Feldwahl, geschützte Bearbeitung, Rückkehr zur Hauptansicht, beide Themes/Skalierungen und unveränderte gespeicherte Punkte.
 - Bestehende Custom-, State-, Ausdrucks-, CC- und LIVE-Prüfungen gezielt wiederverwendet. Kein vollständiger wiederholter Linux-/Sanitizer-Zyklus.
@@ -49,7 +49,7 @@ Nachweise: [Regression](auftrag13/validation/REGRESSION.json), [Rollenwirkung](a
 
 ## ZURÜCK und Grenzen
 
-ZURÜCK behält Breite140 und orange Schrift auf neutralem Hintergrund. Ober-/Unterkante und Höhe26 stimmen nun mit SPEICHERN/LADEN/FELD ENTFERNEN überein.
+ZURÜCK behält Breite 140 und orange Schrift auf neutralem Hintergrund. Ober-/Unterkante und Höhe 26 stimmen nun mit SPEICHERN/LADEN/FELD ENTFERNEN überein.
 
 Es gibt keine garantierte Zusatzfigur bei jeder Reglerstellung oder in jedem Material: Harmonischer Schutz, Mute/Solo, Dichte, Register und schon belegte Rollen haben Vorrang. Ein Custom-Punkt erhält keine neue harmonische Identität. Die bekannte fehlende Vorgeschichte bei kaltem Seek wird nicht neu rekonstruiert. Die CC-Ausdrucksautomatik bleibt unverändert; durch tatsächlich zusätzliche Noten dürfen bestehende Ausgaberegeln wie bisher reagieren.
 

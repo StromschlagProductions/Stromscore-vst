@@ -357,8 +357,8 @@ und kein neues Installationspaket. Diese Plattformabnahme folgt am beauftragten 
 ## Additive Erweiterung Auftrag 13: Custom-Unruhe
 
 `state.capabilities.customUnrest:true` kennzeichnet die Unterstützung. Der neue
-Performanceparameter `state.parameters.customUnrest` besitzt den Bereich0–1
-(Default0/AUS). Er wird mit `op:"set", values:{"customUnrest":0.6}` gesetzt,
+Performanceparameter `state.parameters.customUnrest` besitzt den Bereich 0–1
+(Default 0/AUS). Er wird mit `op:"set", values:{"customUnrest":0.6}` gesetzt,
 atomar wie die übrigen Set-Werte validiert und unabhängig pro Instanz/Projekt
 verwaltet. Keine Änderung am Schema-Umschlag `stromscore.live/1`.
 

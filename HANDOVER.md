@@ -8,7 +8,8 @@ docs/development/4.0/auftrag13 und IMPLEMENTATION_13.md, TESTBUILD_13.md.
 8/8 gezielte vorhandene CTests,9/9 LIVE und2/2 neue finale Prozess-/GUI-Tests bestanden.
 Native GUI mit echter Prozessorwiedergabe, ausstehendem Übergang, EDIT-Rückkehr,
 Feldwahl, Mausrad-/Reglerkopplung, beide Themes/Skalierungen; finale Bilder archiviert.
-Offen: gezielter Windows-DEV-Build mit32Tests, pluginval8 und Paketprüfung;
+Windows-Lauf47192820231 auf f52f55f gestartet; Runtime0f2e78d/Teststande068db0.
+Offen: gezielten Windows-DEV-Build mit32Tests, pluginval8 und Paketprüfung auswerten;
 Download/Ergebnis sichern, committen/pushen, danach Entwicklungsstopp.
 Keine komplette Linux-/Sanitizer-Abnahme, kein Release/Tag, keine Folgefunktionen.
 

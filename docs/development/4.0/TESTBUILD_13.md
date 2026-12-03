@@ -1,6 +1,6 @@
 # STROMSCORE 4.0 DEV – CUSTOM JAM testen
 
-Basis f7ab04f, Runtime0f2e78d, qualifizierter Produkt-/Teststande068db0. Auftrag12 ist vom Anwender positiv abgenommen; keine weitere
+Basis f7ab04f, Runtime `0f2e78d`, qualifizierter Produkt-/Teststand `e068db0`. Auftrag 12 ist vom Anwender positiv abgenommen; keine weitere
 Ausdrucksoptimierung. Windows-Download und endgültige Testergebnisse folgen
 nach Abschluss des gezielten gemeinsamen Windows-DEV-Workflows.
 
@@ -34,5 +34,5 @@ Studio One starten, gegebenenfalls Plugins neu durchsuchen. Projekte zuvor siche
 Der neue Parameter ist `customUnruhe`; die additive LIVE-Steuerung heißt `customUnrest`.
 Bestehende LIVE-Z-Befehle bleiben unverändert. [LIVE-Schnittstelle](LIVE_INTERFACE.md).
 
-[Bericht](IMPLEMENTATION_13.md) mit Nachweisen und Grenzen. Version4.0DEV,
+[Bericht](IMPLEMENTATION_13.md) mit Nachweisen und Grenzen. Version 4.0 DEV,
 kein Release/Tag. Nach dem Build Entwicklungsstopp zur praktischen Hörabnahme.
