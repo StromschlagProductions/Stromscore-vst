@@ -1,6 +1,6 @@
 # STROMSCORE 4.0 DEV – CUSTOM JAM testen
 
-Basis f7ab04f. Auftrag12 ist vom Anwender positiv abgenommen; keine weitere
+Basis f7ab04f, Runtime0f2e78d, qualifizierter Produkt-/Teststande068db0. Auftrag12 ist vom Anwender positiv abgenommen; keine weitere
 Ausdrucksoptimierung. Windows-Download und endgültige Testergebnisse folgen
 nach Abschluss des gezielten gemeinsamen Windows-DEV-Workflows.
 
