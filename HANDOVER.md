@@ -1,4 +1,23 @@
-# Aktuell: harmonische Reaktionsfähigkeit Schritt 1 – fertig zur Hörabnahme
+# Aktuell: Windows-DEV-Hörtest der harmonischen und Rollen-Korrekturen
+
+4.12.2026. Branch `develop/stromscore-4.0` wurde ohne Merge-/Musikänderung auf
+den gesicherten Korrekturstand vorgezogen und gepusht. Runtime-Korrektur770b274,
+Bericht4c5ad62, Windows-Buildcommit **9c4022c**. Ausschließlich CI ergänzt:
+37 gezielte Windows-Tests einschließlich RoleReentry/ProcessorRoleReentry;
+9 LIVE-Gruppen, Paketprüfung, pluginval Strictness8. Kein Release, kein Tag.
+
+Lauf https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47412995646
+Status dieses Zwischenstands: Kompilierung läuft. Noch kein als geprüft
+freigegebener Download. Nach Abschluss Artefakt zurückladen, SHA256/CRC/x64/
+Version/DEV und tatsächliche Testberichte kontrollieren.
+
+Keine weiteren Änderungen an CUSTOM-Motivik, Tonbindungen, Sequencern oder
+Profilen. Das bestehende offizielle Release bleibt unangetastet.
+Bericht docs/development/4.0/ROLE_DROPOUT_AUDIT.md
+Höranleitung docs/development/4.0/TESTBUILD_ROLE_REENTRY.md
+Danach Entwicklungsstopp zur Studio-One-Hörabnahme.
+
+# Historisch: harmonische Reaktionsfähigkeit Schritt 1
 
 4.12.2026. Branch `develop/musical-responsiveness-step1`. A separat `ba1a059`,
 A+B qualifizierter Produkt-/Teststand `e407a07`, Messdaten-Zwischenstand `876e635`.
