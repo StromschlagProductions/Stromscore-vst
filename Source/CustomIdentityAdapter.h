@@ -134,7 +134,8 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
     if(desired.id!=activeFavorite.id){
         const auto at=validTime?execution::floorTime(t.ppq):musicaltime::Tick{};
         if(validTime&&running&&!transportJump&&t.playing&&!favoriteSwitchAt){
-            favoriteSwitchAt=changeDeadline(at,s);
+            auto requested=at;if(musicaltime::toQuarters(requested)<t.ppq-1.e-12)requested+=musicaltime::Tick{1};
+            favoriteSwitchAt=changeDeadline(requested,s);
             favoriteHandover={};favoriteHandover.requested=at;
             for(auto& role:favoriteHandover.roles)role.retireAt=at;
             // End entered cells at an available boundary within the user's
@@ -153,6 +154,17 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
             for(int i=0;i<3;++i){const auto& voiceState=voices[i];const int output=i==0?OutCounter:i==1?OutMelody:OutTupfer;
                 if(voiceState.recurrence.started&&voiceState.recurrence.plan.active&&voiceState.recurrence.plan.end>at)
                     favoriteHandover.roles[output].retireAt=std::min(*favoriteSwitchAt,voiceState.recurrence.plan.end);}
+            // If a whole melodic thought does not fit, prefer its already
+            // sounding note's natural release and leave a breath. Do not start
+            // another fragment of the old line just to fill the remaining time.
+            // Independent GS sequencers retain their full rhythmic cell contract.
+            for(int output:{OutCounter,OutMelody}){
+                const auto& occurrence=voice(output).recurrence;
+                if(output==OutCounter&&sequences[2].source)continue;
+                if(occurrence.started&&occurrence.plan.active&&occurrence.plan.end<=*favoriteSwitchAt)continue;
+                auto end=at;for(int i=0;i<numActive;++i)if(active[i].out==output)end=std::max(end,active[i].endTime);
+                if(end>at)favoriteHandover.roles[output].retireAt=std::min(*favoriteSwitchAt,end);
+            }
             // Long harmonic carriers continue; they are reconciled against the
             // actual destination, not transposed or licensed by shared pitch class.
             favoriteHandover.roles[OutPadLong].retireAt=*favoriteSwitchAt;

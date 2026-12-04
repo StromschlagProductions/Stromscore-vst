@@ -300,7 +300,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -552,6 +552,14 @@ public:
         ObservationBoundary observation{*this,out};
         const double samplePpq=std::isfinite(eventOrigin)?eventOrigin:t.ppq;
         captureRead=eventBegin;
+        // The nearest host sample may lie fractionally after a nominal handover.
+        // Dispatch that boundary on this sample instead of skipping its onsets.
+        if(favoriteSwitchAt&&running&&t.playing&&std::isfinite(t.ppq)&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0){
+            const double boundary=musicaltime::toQuarters(*favoriteSwitchAt),spq=t.sampleRate*60./t.bpm;
+            if(t.ppq>boundary+1.e-12&&t.ppq-boundary<=.5/spq+1.e-12){
+                auto aligned=t;aligned.ppq=boundary;process(aligned,sIn,numSamples,out,eventBegin,musicalEnd,samplePpq);return;
+            }
+        }
         Settings s = sIn;
         resolveFavoriteInput(s,t,out);
         if(favoriteSwitchAt&&t.playing&&std::isfinite(t.ppq)&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0){
@@ -570,6 +578,11 @@ public:
                     return;
                 }
                 if(first==0){auto aligned=t;aligned.ppq=boundary;process(aligned,sIn,numSamples,out,eventBegin,musicalEnd,samplePpq);return;}
+                if(first==numSamples){
+                    // This block ends at the boundary's rounded sample. Do not
+                    // clamp an old-material event onto its last earlier sample.
+                    process(t,sIn,numSamples,out,eventBegin,boundary,samplePpq);return;
+                }
             }
         }
         if(s.profile==composition::ProfileId::popRock80s)s.genre=GenrePopRock;
@@ -623,6 +636,7 @@ public:
         s.genre = std::clamp (s.genre, 0, kNumGenres - 1);
         if (s.custom != wasCustom || bars != phraseBars || s.genre != lastGenre || s.profile != lastProfile)   // Umschalten, neue Laenge oder anderes Genre: neue Phrase
         {
+            sourceMovementObserved=sourceHarmonicMove=false;
             if(s.genre!=lastGenre||s.profile!=lastProfile){densityMemory={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){if(!favoriteReconciling)allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
             preparedTime.reset();
             phraseIndex = -1; wasCustom = s.custom; phraseBars = bars; style = -1;
@@ -928,6 +942,8 @@ private:
     static long long floorDiv (long long a, long long b) { return a >= 0 ? a / b : -((-a + b - 1) / b); }
 
     composition::ProfileId lastProfile=composition::ProfileId::neutral;
+    bool sourceMovementObserved=false,sourceHarmonicMove=false;
+    std::array<float,3> sourceMovementPoint{};
     LockedHarmony locked;
     Wendung lockedProjection{};
 public:
@@ -2194,9 +2210,10 @@ private:
         if(locked.valid)return false;
         if(!still&&sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=musicaltime::sixteenth*meter.len*W().ch[i].bars;
-            if(time>=wendungTime+duration){const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
+            if(time>=wendungTime+duration){sourceHarmonicMove=false;const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
         }
-        if (still || (time == p.phraseStartTime && !(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony)) || ! isChangePoint (p, s)) return false;
+        if (still || (time == p.phraseStartTime && !(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony&&sourceHarmonicMove)) || ! isChangePoint (p, s)) return false;
+        sourceHarmonicMove=false;
         if (current == kCustomWendung)   // eigene Folge: nur der geliehene Stil wechselt, die Akkorde bleiben
         {
             if (style < 0 || weight (wendungAt (genre, style,lastProfile), s) < movementRetention(s) * bestWeight (s)) style = interpretationStyle(s,k*7+3);
@@ -2549,6 +2566,10 @@ private:
         {
             const auto& claim=active[static_cast<size_t>(i)];const double due=performed(claim.endTime,claim.timing);
             const bool reconcile=claim.transitionCarry||claim.out==OutPadLong||(claim.out==OutBassLong&&bassHandover.boundLong);
+            // A rounded host sample can be just after the nominal adoption tick.
+            // A transition candidate belongs to this first planning event even
+            // then; only the destination reconciliation may retire it.
+            if(deferPadBoundary&&favoriteReconciling&&claim.transitionCarry){++i;continue;}
             if(due<=quarter+1e-12&&!(deferPadBoundary&&reconcile&&execution::coincides(due,quarter)))removeActive(i,offset,out);
             else ++i;
         }
@@ -3620,6 +3641,13 @@ private:
     {
         observationDirty=true;
         nowTime=time;const long long phrase = phraseOf (time);
+        // A live request may cross a nominal phrase boundary; a stationary
+        // long source must retain its authored development and selection rules.
+        if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony&&!s.customField){
+            const std::array<float,3> point{{s.x,s.y,s.z}};
+            if(sourceMovementObserved&&point!=sourceMovementPoint)sourceHarmonicMove=true;
+            sourceMovementPoint=point;sourceMovementObserved=true;
+        }else sourceMovementObserved=sourceHarmonicMove=false;
         applyInterpretation(time,s,offset,out);
         ensurePhrase (phrase, s);
         if(favoriteReconciling&&s.genre==GenreScore&&!s.custom
