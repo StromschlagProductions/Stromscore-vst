@@ -1,0 +1,178 @@
+[
+  {
+    "file": "01_Neutral_UNRUHE_75_100_A.mid",
+    "archive": "unrest-s0_RAW.zip",
+    "case": "s0-seed0-sc0-z0.75-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "1fe7be081464d04e408589e9001976d80d69c28bd37143bc3f142a32a2d36e51",
+    "midi_sha256": "853824672515d7b109cfaadff55bac930585476509aaf511c115c18ca4965a88",
+    "ppq": 960,
+    "note_ons": 1274,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "01_Neutral_UNRUHE_75_100_B.mid",
+    "archive": "unrest-s0_RAW.zip",
+    "case": "s0-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "75d691092894f72e8a7d46af81d13efe7ef0cedb10c1033dfcf4766fb49b377f",
+    "midi_sha256": "b00dea257fff747d9e13c5281b2256772f9ed47c9bb72c7faf3ded41a84a57d7",
+    "ppq": 960,
+    "note_ons": 2410,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "02_Barry_Vorlagenschutz_A.mid",
+    "archive": "unrest-s1_RAW.zip",
+    "case": "s1-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "d60bff68a0dcb257f867ad4b50bbad984fd0751557f5ce71eb065a16a032993e",
+    "midi_sha256": "1a80629e5608ef600765cf02b822f236648fe76e97673a69c8add717ff5cd326",
+    "ppq": 960,
+    "note_ons": 776,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "02_Barry_Vorlagenschutz_B.mid",
+    "archive": "templates-open-s1_RAW.zip",
+    "case": "s1-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "cecbe594bb40a080a8f111f314bacb9b1928c7c501800d4d7b2c44e12fcf0b70",
+    "midi_sha256": "2c157df66332b4961c903eadaa3c3acea15f296720af5b8034bda126efe9fa53",
+    "ppq": 960,
+    "note_ons": 1389,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "03_Williams_Vorlagenschutz_A.mid",
+    "archive": "unrest-s3_RAW.zip",
+    "case": "s3-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "685d88a75dd195530782e51acb37179e5197c66932e3678e362bf7a6b33e0ad6",
+    "midi_sha256": "ea3d50173b5e5c2ded08b27dbf509d2cb3c979bbc4149b3f3b70aa95588a8494",
+    "ppq": 960,
+    "note_ons": 2340,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "03_Williams_Vorlagenschutz_B.mid",
+    "archive": "templates-open-s3_RAW.zip",
+    "case": "s3-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "5561a12bb6197bf26fdbfb0f0c2e044b388e841dd2f5ede1541461e299f22926",
+    "midi_sha256": "921d27c5edb7ca59a5584a834f06d38e8e6c5571ccc50b4b40c5eded135ee474",
+    "ppq": 960,
+    "note_ons": 3245,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "04_Herrmann_Vorlagenschutz_A.mid",
+    "archive": "unrest-s2_RAW.zip",
+    "case": "s2-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "4a95c09c5abe0de93a79b464f8f0460fed52e17c8b347a94b5675bec068bbf51",
+    "midi_sha256": "b376b2b362724d0d8cfc60cd04325b5ff66056694a68d5c45fe34810aae88cfb",
+    "ppq": 960,
+    "note_ons": 1571,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "04_Herrmann_Vorlagenschutz_B.mid",
+    "archive": "templates-open-s2_RAW.zip",
+    "case": "s2-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "raw_sha256": "1a5cf68dd748ddb2c7e39618bc8e29562f10240fb8dc79bb7152ede5102ab566",
+    "midi_sha256": "4b1c9a872b08c7a62ef1622b30cf55f6d4c94cb8aec0353b7dfedd435648c30f",
+    "ppq": 960,
+    "note_ons": 1745,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "05_CUSTOM_Williams_100_A.mid",
+    "archive": "unrest-custom-s3_RAW.zip",
+    "case": "s3-seed0-sc0-z0.5-x0.7-y0.7-custom100.csv",
+    "raw_sha256": "8e5695d6f2a549b4a2bcf553c45fe859dbddd95ba749d091c5f40143eabc49bc",
+    "midi_sha256": "f111a102497819b429c281f4909b2c0cff51447cb4ea4eb5fcc79daf84e9e801",
+    "ppq": 960,
+    "note_ons": 2274,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "05_CUSTOM_Williams_100_B.mid",
+    "archive": "templates-custom-open-s3_RAW.zip",
+    "case": "s3-seed0-sc0-z0.5-x0.7-y0.7-custom100.csv",
+    "raw_sha256": "9ebf764e5c7583d19a2a5d2dcd141f8e487c720aca879b22cd4ecb1bffaad1c8",
+    "midi_sha256": "055ed6e3233357d602cdcb6d6cee043e97cffe68afcb125f603584dda8f54904",
+    "ppq": 960,
+    "note_ons": 3265,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "06_Williams_untere_Diagonale_A.mid",
+    "archive": "trajectories-s3_RAW.zip",
+    "case": "style3-seed0-scenario3-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "raw_sha256": "84cfbec03da808018dad442636f12eedff2625c1de7b2ceda50909f93911d8d3",
+    "midi_sha256": "ef751a8f6680ff4989f43421b783511a2be9bd1076b4ca3b07dc0c6360f6683e",
+    "ppq": 960,
+    "note_ons": 121,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "06_Williams_untere_Diagonale_B.mid",
+    "archive": "diagnostic-s3_RAW.zip",
+    "case": "style3-seed0-scenario3-grid0-z0-bars64-variant1-x0-y0-leg16.csv",
+    "raw_sha256": "dfc138fada8d9b62e11222dce541c77cd75f0b50c2ff449beba41f2cbebcad9d",
+    "midi_sha256": "03020b11ad0ccde2558799bdf8961ce28a13140dca9e5ee4f1d3d5f46b8922bf",
+    "ppq": 960,
+    "note_ons": 166,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "07_Barry_breite_Oeffnung_A.mid",
+    "archive": "trajectories-s1_RAW.zip",
+    "case": "style1-seed0-scenario3-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "raw_sha256": "062294df273eded92c2609ef0c67afec922c986213becdf565c4625c424e4d36",
+    "midi_sha256": "2be9d90534303f34ad11abe4b6580dbbeeda6b4f7ce11d0ecd5013cea9f5b6cc",
+    "ppq": 960,
+    "note_ons": 29,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "07_Barry_breite_Oeffnung_B.mid",
+    "archive": "active-open-s1_RAW.zip",
+    "case": "s1-seed0-sc3-x0-y0.csv",
+    "raw_sha256": "ebf5285260a09490e2c642a8958da3f595bacb481987af6b31c0f64bf25f5535",
+    "midi_sha256": "fd50bfbb5c419ec76077e23073ec5f3bee8ba49c021b79106c2ee55f5ade44fc",
+    "ppq": 960,
+    "note_ons": 46,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "08_Goldsmith_breite_Oeffnung_A.mid",
+    "archive": "trajectories-s6_RAW.zip",
+    "case": "style6-seed0-scenario3-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "raw_sha256": "8246e72465d959e44861ef2639023bba506e8cb5461ff8e5c744abd2bdb847dc",
+    "midi_sha256": "702471a9335a1c71e51cc590ab209e372be68a678c8aacf19ac69305c7aa0925",
+    "ppq": 960,
+    "note_ons": 60,
+    "readback_matches": true,
+    "balanced": true
+  },
+  {
+    "file": "08_Goldsmith_breite_Oeffnung_B.mid",
+    "archive": "active-open-s6_RAW.zip",
+    "case": "s6-seed0-sc3-x0-y0.csv",
+    "raw_sha256": "3c3a78beb65af22b6353c2b819594a9d535aa15d84d82d736f10148db696cb67",
+    "midi_sha256": "6d846cf7f36841e247697b57fa49dfd77bdab03fb69168fe660394e40edca4b3",
+    "ppq": 960,
+    "note_ons": 64,
+    "readback_matches": true,
+    "balanced": true
+  }
+]

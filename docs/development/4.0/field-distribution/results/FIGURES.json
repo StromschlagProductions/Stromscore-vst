@@ -1,0 +1,94 @@
+[
+  {
+    "file": "01_anchors.png",
+    "title": "Tatsächliche Kataloganker – Punktgröße: Dauer des ersten Akkordslots"
+  },
+  {
+    "file": "02_candidates.png",
+    "title": "Zulässige Auswahlkandidaten bei Unruhe 0 – 1-%-Raster unten links"
+  },
+  {
+    "file": "03_dominant_ids.png",
+    "title": "Dominierende Kaltstart-ID bei Unruhe 0 – 32 Seeds je Position; Farben kennzeichnen IDs"
+  },
+  {
+    "file": "04_dominance.png",
+    "title": "Anteil der häufigsten Kaltstart-ID in 32 Seeds – keine Live-Reaktionsmessung"
+  },
+  {
+    "file": "05_retention.png",
+    "title": "Geometrische Beibehaltung der Ursprungswahl: relative Passung ≥ 0,5 (ohne Ruhemodus)"
+  },
+  {
+    "file": "06_actual_chords.png",
+    "title": "Tatsächlich geplante Akkordfarben in 16 Takten – Kaltstart, Unruhe 0"
+  },
+  {
+    "file": "07_sounding_colours.png",
+    "title": "Tatsächlich klingende LF/KF-Tonklassensätze in 16 Takten (≥ 150 ms kumuliert)"
+  },
+  {
+    "file": "08_opening_slot.png",
+    "title": "Verweildauer im ersten Akkordslot – Kaltstart, 16 Takte, Unruhe 0"
+  },
+  {
+    "file": "09_still.png",
+    "title": "Anteil im gemeinsamen Ruhemodus – Kaltstart, 16 Takte, Unruhe 0"
+  },
+  {
+    "file": "10_role_Harmonie.png",
+    "title": "Physisch klingender Zeitanteil Harmonie – Kaltstart, Unruhe 0, keine Qualitätsquote"
+  },
+  {
+    "file": "10_role_Bass.png",
+    "title": "Physisch klingender Zeitanteil Bass – Kaltstart, Unruhe 0, keine Qualitätsquote"
+  },
+  {
+    "file": "10_role_AR.png",
+    "title": "Physisch klingender Zeitanteil AR – Kaltstart, Unruhe 0, keine Qualitätsquote"
+  },
+  {
+    "file": "10_role_GS.png",
+    "title": "Physisch klingender Zeitanteil GS – Kaltstart, Unruhe 0, keine Qualitätsquote"
+  },
+  {
+    "file": "10_role_HM.png",
+    "title": "Physisch klingender Zeitanteil HM – Kaltstart, Unruhe 0, keine Qualitätsquote"
+  },
+  {
+    "file": "11_history.png",
+    "title": "Pfadabhängigkeit unten links – gleiche Zielposition, andere musikalische Vorgeschichte"
+  },
+  {
+    "file": "12_low_diagonal.png",
+    "title": "Langsam von 0/0 nach 20/20 – 64 Takte, Unruhe 0, Schlagraster, Seed 0"
+  },
+  {
+    "file": "13_riss.png",
+    "title": "Tatsächlich erzeugte Noten des vorhandenen Riss-Mechanismus – 64 Takte, Median 3 Seeds"
+  },
+  {
+    "file": "14_intervals.png",
+    "title": "Zeitgewichteter Anteil dissonanter Tonklassenpaare (1/2/6 HT) – keine Atonalitätsbewertung"
+  },
+  {
+    "file": "15_unrest_gates.png",
+    "title": "Kontrollierte Gegenproben: vorhandener Riss bei X/Y=.5, Z=1 – keine freigegebene Produktänderung"
+  },
+  {
+    "file": "16_custom.png",
+    "title": "CUSTOM: unverändertes aufgenommenes Material, Extra-Unruhe 80–100 – Median 3 Seeds"
+  },
+  {
+    "file": "17_absolute_distance.png",
+    "title": "Absolute gewichtete XYZ-Entfernung zum nächsten geeigneten Anker – Unruhe 0"
+  },
+  {
+    "file": "18_distinct_harmonies.png",
+    "title": "Musikalisch verschiedene harmonische Inhalte im zulässigen Pool – Unruhe 0"
+  },
+  {
+    "file": "19_distinct_recipes.png",
+    "title": "Verschiedene Harmonie-/Begleitrezepte im zulässigen Pool – Unruhe 0"
+  }
+]

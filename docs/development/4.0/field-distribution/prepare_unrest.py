@@ -1,7 +1,7 @@
 """Offline observation/ablation headers. Never modifies Source or a plugin build."""
 from pathlib import Path
 import argparse,subprocess,json
-p=argparse.ArgumentParser();p.add_argument('destination',type=Path);p.add_argument('--variant',choices=['observed','open_riss_guard','neutral_riss_cell','no_field_entry'],default='observed');a=p.parse_args();repo=Path(__file__).resolve().parents[4]
+p=argparse.ArgumentParser();p.add_argument('destination',type=Path);p.add_argument('--variant',choices=['observed','open_riss_guard','neutral_riss_cell','no_field_entry','templates_open','templates_custom_open','active_open'],default='observed');a=p.parse_args();repo=Path(__file__).resolve().parents[4]
 subprocess.run(['python3',str(repo/'Tests/ExecutionFixtures.py'),str(a.destination)],check=True)
 f=a.destination/'ScoreEngine.h';s=f.read_text();s='#define STROMSCORE_DIAGNOSTIC_EVENTS 1\n#define STROMSCORE_FIELD_AUDIT_COUNTS 1\n'+s
 s=s.replace('friend struct ExecutionTestAccess;\npublic:','friend struct ExecutionTestAccess;\npublic:\n    std::array<unsigned long long,8> auditCounts{};',1)
@@ -25,4 +25,12 @@ r=r.replace('    {\n','    {\n        ++auditCounts[5];'+scope+'        AuditSco
 r=r.replace('        noteOn (OutTupfer, note,','        ++auditCounts[6];\n        noteOn (OutTupfer, note,',1);s=s[:start]+r+s[end:]
 if a.variant=='no_field_entry':
  old='const auto entry=liveMovement?harmonicEntranceOffset';assert s.count(old)==1;s=s.replace(old,'const auto entry=false&&liveMovement?harmonicEntranceOffset')
+if a.variant in ('templates_open','templates_custom_open','active_open'):
+ runtime=a.destination/'HarmonyRuntime.h';data=runtime.read_text();assert 'w.coloration=h.coloration' in data;runtime.write_text(data.replace('w.coloration=h.coloration','w.coloration=ChordColoration::flexible'))
+ pools=a.destination/'HarmonyProfilePools.generated.h';pools.write_text(pools.read_text().replace('.coloration=ChordColoration::protectedColor','.coloration=ChordColoration::flexible'))
+if a.variant in ('templates_custom_open','active_open'):
+ old='lockedProjection.coloration=ChordColoration::protectedColor;';assert s.count(old)==1;s=s.replace(old,'lockedProjection.coloration=activeFavorite.valid()?original.coloration:ChordColoration::protectedColor;')
+if a.variant=='active_open':
+ start=s.index('    bool maybeSwitch (');end=s.index('    const Wendung& SW()',start);part=s[start:end];assert part.count('movementRetention(s)')==2
+ part=part.replace('movementRetention(s)','(liveMovement?1.f:movementRetention(s))');s=s[:start]+part+s[end:]
 f.write_text(s);(a.destination/'OFFLINE_VARIANT.json').write_text(json.dumps({'variant':a.variant,'product_changed':False,'counts':['riss_calls','riss_available','riss_slot_pass','riss_pitch_pass','riss_physical_notes','foreign_calls','foreign_guard_pass','foreign_physical_notes']},indent=2)+'\n')
