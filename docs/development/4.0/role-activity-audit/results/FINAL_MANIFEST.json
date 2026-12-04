@@ -1,0 +1,1099 @@
+{
+  "base": "e407a07",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "headers": {
+    "Interpretation.h": "ef776cb2725b42f58846dc68ccf93b7e37d27cdae10dddb96a27626f958673cd",
+    "HarmonicPreferences.h": "225fcd69dc372023950e5bf2fac175fbedaa82b9fadaaf7fa98c5d8f4f429b54",
+    "ScoreEngine.h": "ab026b4fab94d20abc281b334af1d8fd5f3789e222f3f27d4f0f67feeeff368e",
+    "GoldsmithVocabulary.generated.h": "73f7b5e54c9121a658b1841fbcddf115d00566395ccacc5027423934f5fa9bd1",
+    "InterpretationAdapter.h": "9885c32dda77683d5fd03638d8d39338791d3a86c475d4b3227a615fe1ede1b5",
+    "DrumMidiMerge.h": "aa0d6f6d9ebcfc7255604c8a5e921c87eaf9a57e806f6b08299009ddced40852",
+    "MusicalStateAdapter.h": "77f993ca3188371d092bcab1db38c915aed86cc437540066e611b467aaa164ab",
+    "BassPhrase.h": "7d12aa417a4abcdce8814c76c0e590a2e43a185585b7b543b252340485ab0129",
+    "WilliamsMotifs.generated.h": "f2525eee4d0d32de77269af40cdafe8cdc556e9b425689e75f28214f228e8076",
+    "HarmonyLockState.h": "32febdbd1215f0d91751cf7446f0bcc8698487a31c3495f496746f66b78f8d49",
+    "CustomIdentity.h": "0c0a6d8089820b1f2bff2fa2bdd7b1ca6f0add7837c80c8529fa2912b3b11c2b",
+    "DrumSequencer.h": "d164db351972e8889ee37edb11f21c3b292e38f9c98788fdfbb5a820dc4cb2ad",
+    "MusicalExecution.h": "efd451133e6cc2fc84917cfab38abc42698b12e837575ec400093b844d73510c",
+    "DrumEditor.h": "4ee5e0dad486f97f98a22de95950f795fc25799f7a20375690e7fae7ee88ca96",
+    "RhythmPlan.h": "02624fbcace8ee605e26d3854cd6a33dcf3b9e20b0621108b0f956447303d474",
+    "LayerPlan.h": "0643bb355a8918d65b494b2e6cb04554fefe800a56bf66e21e92f7f79705f3e2",
+    "SequencePlan.h": "8ba2ccdc9e77df146377c082b775c3c518f264851b3d171ac9b15bb4b6f6a655",
+    "HarmonyRuntime.h": "b470df3003579f567bcc980f7f1c13b0de0bfb3d103f462f3f42c14651e815c9",
+    "VoiceLeading.h": "2ce686a65a32482bee0320dd8ec3232991138d1207e69d542103982c4995f69a",
+    "MusicalState.h": "0424e6f5a599149938ad56360fffe1869be73a70f8558dfeb7ee18e54caf97dd",
+    "AlternativeSearch.h": "fde04f47cee05cf4b101242eea2da81c15954d2171adacc53790d609f5f02e70",
+    "ModalContext.h": "1b6d20a80aa501965902685932cfe824706ea80d1899912b4aa0788c55c8ebd0",
+    "RoleRhythm.h": "72d9e8ada04aa726dd74323b984a2733a5f4865ccdf0348b53bcdeedd1a7275a",
+    "HarmonyTypes.h": "78c5a7bba3807395b8a0e26eb6c214b982f94cf464e7b4fdc0c833ce6a5640f0",
+    "ChordTypes.generated.h": "64de96c6de4aba780af194aa0c5b0d1304e4980b93de850ffac76fe50afda951",
+    "SequenceAdapter.h": "539625aa5a7a83ec52ac80b139bf05b4d954261d6042f58bcc079e2e55a46fae",
+    "LiveObservation.h": "02a7110cf42c94e70f59293a20639aca6e1102490d08914443e172f570808e6d",
+    "ArrangementTypes.h": "99d9200ef7b1a03d2a2299e3057dfc5d4a0af58071929d9715a0256077c0bac2",
+    "BarryVocabulary.generated.h": "ddc4edf4a97e3cc95785e4d121c8debb350a3832435cb093899d1c4f190eaee0",
+    "AuthoredMotifSource.h": "1c6023d458c7b5d7158b1aa2d459760a5c4b851d0b29f9be1e83f586e5219153",
+    "InterpretationState.h": "9f7cf43944768a4d3669a0d8c6b0a91693259029c2eacb6948fb0d192cb1faae",
+    "HarmonyCatalog.generated.h": "040f0defd59b10ad909a65dcd55803aced09524a3ac49cfb0209b76b137443ca",
+    "MusicalStateSnapshot.h": "1639bac98679d78e6714f322ca8776236e36dfe6399572a4551497a8b9323175",
+    "PluginProcessor.h": "a77adeaf2a5f7f8da25fdca3c2e5ba880e6aad978c60c2da24c5302a22df2aaf",
+    "WilliamsVocabulary.generated.h": "c25a6a594e0e737b333834a3c38a880dcb1cee51a88fb97e4767bf1a03f1950f",
+    "CustomIdentityAdapter.h": "6fc2cc37c4751ef12729810cf72f0592ce01695705d08337eb6fba33d6c39d08",
+    "DensityAdapter.h": "3f63887897597f516e8cd34ed12ebf7acbdf3f8f60aede084f87bf32db004d6f",
+    "AlternativeSession.h": "fdd4f0f912b3f859daae86a4f28d8f67de4b0fcddf5654c242b27a0cab9a9f37",
+    "ProfileIdentity.generated.h": "8ef6525526de97d5febd01e25d52b9f1d9df3673d0378fc51d06794eb39c92ba",
+    "ChordDisposition.h": "9c8150756f7fbbccd97090a021d9be2fa7596e31f2ea3b95f75fcacc7cd7b84d",
+    "HarmonyLimits.generated.h": "ac0b8bffa33a4d36456ab66a0683f3063bd73cc6e7a446812988f4d9d0dffc93",
+    "ExpressionGestures.generated.h": "9b45fdb0ece23669c5469e6f7307cc886896983d23b2a7929c003f9e08a225c7",
+    "DrivePath.h": "243525c53b7f6f0df1026894295698cdd95898f4182d072a456ddb3c587a2be4",
+    "DrumState.h": "3fc7cb8b8a43a0fe1359a8b91056cc578edeec93b76fbef7a3dcda01b2bbf848",
+    "ArpeggioPhrase.h": "e3008914a606c3417f3f598e588c1981c610ddd2f73c9e651170da39f998729d",
+    "CarpenterVocabulary.generated.h": "b59c1ca04bada3327dccc2dcb1bc496883c66d11c549e95f3cd2c1803b40cf81",
+    "MusicalTime.h": "5164b3e2b3a92d9c85a395d32388872879115309925e9604ef3c44a88395284b",
+    "CustomStyleLibrary.h": "a964a6b9aff65a1ed508ffadb376470245baa1213603206dbc2eb69cfae13f37",
+    "CustomStyleEditor.h": "920f8d6d7e95baf54278f4c69340b32f3d644b61dfcac5adf3d9cd33d328b0ed",
+    "DarkSynthVocabulary.generated.h": "6c3f4d589214cb9708c792e6cd53c594d050d1bbe9a6584f9174a9714c627961",
+    "CompositionPolicy.h": "40d2889424e99cb1e37406c45791062113e4c81f7e88a8076ebb978519e8d0ba",
+    "MusicalTransition.h": "d7cc226168e9ef87a99d6a618c15308d257f60083e9d04764c4aaf015967fe66",
+    "LiveBridge.h": "eb99c16f83725eb7babdeebcf194eb82a71e16b7dd56b68e7b2898ec01c7e502",
+    "FigureEvent.h": "20ef08d4e671a553e1f52a569324f58f1d7b1514becc32b13a57a8a094b22919",
+    "HerrmannVocabulary.generated.h": "b1838f6b3f5104cc15d9665580b4799ca8949066557b80f8dd24f7e28fcce899",
+    "CompositionCore.h": "4eeb15ff970d3e0af6d4252026cc6ecf7d631c27ed53a17fd315a884e1e3584e",
+    "HarmonyPreferences.generated.h": "9439c400d83544ba1573cdc1f5ad698957f6a0aa7c7e0613d4353b37e5d1b0f3",
+    "WendungId.h": "cf6a0b25015fade323c86c729e8b96d85f4241d0b392a5a85cc58d19b580135e",
+    "LayerAdapter.h": "2334fa9cb24318c3b3a3fb2bcbbd79341bc264341221c5a6075f207a0163f53d",
+    "BarryVocabulary.h": "2acf2caf2453784dba801a7db9126662398af6ef124fea045fc13fba0d124e9c",
+    "WendungInfo.h": "8df7dd29919799ac79c6e1f0639fe2eecc8102268e9cc9c7627a76e73a2cf6bb",
+    "HarmonyProfilePools.generated.h": "485a3afcec7cf1e003fb59a3abb2e3e17dabaa55e2699e38eb7a291475bf03fc",
+    "HarmonyLock.h": "8494b8123a7096d813e8cd351f1c20a9c96366ca6a0bd6f55b5f4db216e45fe4",
+    "HarmonyStrategies.generated.h": "ae1bc00d46825b27368062224b5cbe30765726c34307350d833ba934cb084d95",
+    "DevelopmentAdapter.h": "996114c86b4b4ac4762a6417c7f356d10cd342953deeca83ceeea18bec0c5534",
+    "MidiEvents.h": "dfc0d3e887c6891ad2aa32ea6b701d904c83b84333c2958aa97c30ea9bd81d68",
+    "CompositionDensity.h": "771723c847930327c034c459538def88e3d7d4a6eb063def98ba8be943805edb",
+    "PluginEditor.h": "3585804f34647180254d7a6e1b0a083f912dceb92c4514a35178aa22487d7fde",
+    "MaterialDevelopment.h": "ced12fe2abf92f51dcf1becf06b156059f8965c4765c55b4e9df84fa983bb7c6",
+    "PedalPlan.h": "8d536a7526ebfbf4aa973ea7f36c034f1970fd0712838836debe35ffa3202567",
+    "MusicalExpression.h": "22586e361fa30d84576d436b4a1112b1ac708f7f6a91d7044e6b2e593219a508"
+  },
+  "cases": [
+    {
+      "kind": "normal",
+      "case": "s0-r0-c6-g0-m0.csv",
+      "args": [
+        0,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "0744e6f964a50b6de7806797aaa49dc49a302990a499703f0cc6a98d4321cd87"
+    },
+    {
+      "kind": "normal",
+      "case": "s0-r0-c11-g0-m0.csv",
+      "args": [
+        0,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "9ec839353b91f381772f03dad1113c685b5bb1cf379d246e79c3a1b9ba2e752d"
+    },
+    {
+      "kind": "normal",
+      "case": "s0-r7-c6-g0-m0.csv",
+      "args": [
+        0,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "e2d539a7d9236fa6ce6d5290fbbfebc265e4b55dd6f7103ef240187f25c0e37c"
+    },
+    {
+      "kind": "normal",
+      "case": "s0-r7-c11-g0-m0.csv",
+      "args": [
+        0,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "4c8b779f931d270ca925b9579ac5e9601571d707d3006234355fd99978b38f6b"
+    },
+    {
+      "kind": "normal",
+      "case": "s0-r23-c6-g0-m0.csv",
+      "args": [
+        0,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "386e66da73e142c539dc6069633df3952d9f8b192245cc02e1cf1fe11ec92177"
+    },
+    {
+      "kind": "normal",
+      "case": "s0-r23-c11-g0-m0.csv",
+      "args": [
+        0,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "fd8ce9e7733f2c3221c0445dd5bc215ed4a3f372df79aa6d846e12cd81ca4920"
+    },
+    {
+      "kind": "normal",
+      "case": "s0-r0-c0-g0-m0.csv",
+      "args": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "0485cada9d5e1455a0db01e96f4b8e8dbcfdda55cdcdc9a82fe2d1feb20d4815"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r0-c6-g0-m0.csv",
+      "args": [
+        1,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "ff62d54d0cdcea937875d100ffa527ea01cd3da7556acf86f92ee055cb43b0dd"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r0-c11-g0-m0.csv",
+      "args": [
+        1,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "3173aba4ea374b2c1d1eed81816ef4dc6b13fecec190ac4673649bfaabd821ff"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r7-c6-g0-m0.csv",
+      "args": [
+        1,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "bb446ab8d6bea274336c07a82128d47135a08aa58187fc7ac3f3ea42e12df890"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r7-c11-g0-m0.csv",
+      "args": [
+        1,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "e5198bbfb10272c8e99a8930b1b52645c6414514df4be848680395949bdcd13c"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r23-c6-g0-m0.csv",
+      "args": [
+        1,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "388933f4f65024806987aeb58ddc10aa80864f4faeb0f4643aa08de212bbcad6"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r23-c11-g0-m0.csv",
+      "args": [
+        1,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "7c2a665c7b17c2a72e84517b8da98cd691344d3f35a4436628d0b54317eb30d7"
+    },
+    {
+      "kind": "normal",
+      "case": "s1-r0-c0-g0-m0.csv",
+      "args": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "073388ba2a032610f519a88dcd146d19d1332a8b221fb24a4be9c15acef795a7"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r0-c6-g0-m0.csv",
+      "args": [
+        2,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "1afcbc4a2339e5b54c84468b6686955c2cc459c2a06defe1ee00bed5e9d50ebf"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r0-c11-g0-m0.csv",
+      "args": [
+        2,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "8cd39cf7bc9412288daeeedeb1654efc5f8c18f3d6f0f196aa0ae4717b497e48"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r7-c6-g0-m0.csv",
+      "args": [
+        2,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "d9e8f4b82e6fc3e424141f682ed829b081df7f2192f9009650be7afe9ca7fa51"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r7-c11-g0-m0.csv",
+      "args": [
+        2,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "e6b9c4db25258d439555a3f797051881bcdd184455d84d8f571691f7d76e1a38"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r23-c6-g0-m0.csv",
+      "args": [
+        2,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "5fbaafa8d3d747307992a0cc5dd46c54786c7265e22ecee8a575af6b8e73b25e"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r23-c11-g0-m0.csv",
+      "args": [
+        2,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "f2bd45b864d5dc0734b75f52d7c0557493d2f70ed217a2dc620a0f9de768fc50"
+    },
+    {
+      "kind": "normal",
+      "case": "s2-r0-c0-g0-m0.csv",
+      "args": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "8accc237a4091ff6202a71b03474c54a16c60953a0c4211ecfcc4869218bfbcb"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r0-c6-g0-m0.csv",
+      "args": [
+        3,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "824b815077c6b9e9953e3e54cb70a1157dd89afc2b90cc4b8827c5c3d15e2e1d"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r0-c11-g0-m0.csv",
+      "args": [
+        3,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "0fd596b8d47422e711e6ac4f6600a6b14b70c1ba1609a4d6dd03ddffa3545377"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r7-c6-g0-m0.csv",
+      "args": [
+        3,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "2ade1eae07936886ad3aead3fd0f147a67010c13b95a7eee0f98a30b998f3f96"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r7-c11-g0-m0.csv",
+      "args": [
+        3,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "14eb09c724967e5c4e4c83db5a466113b10a9bc2e805e5ae89df04cef43d3817"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r23-c6-g0-m0.csv",
+      "args": [
+        3,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "e2a7b2bddb2437269710c5de70d9f92b5dc67f26ca74c8fcac94e8e85794d8fd"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r23-c11-g0-m0.csv",
+      "args": [
+        3,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "4767e2059b5b934963f2b45af7d7e5ca65276fac0b41c7f87d70e20ff7305e7b"
+    },
+    {
+      "kind": "normal",
+      "case": "s3-r0-c0-g0-m0.csv",
+      "args": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "232d3a7d808b7bea1de547be500402109d6c7c11b91bba9d562cdef8b2792455"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r0-c6-g0-m0.csv",
+      "args": [
+        4,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "07c2c6fb6597884a446e717f6f3378012547d7833a2b6f38ebd8823544501d1d"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r0-c11-g0-m0.csv",
+      "args": [
+        4,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "dabfb2d12d218e49e4048f6478c73300cfe65cb266f1e83e8a39991ba299f494"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r7-c6-g0-m0.csv",
+      "args": [
+        4,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "8af50cf612c52d7531d19b067c2d3b3fc26eda38f387bfce2e865e597a70b8f9"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r7-c11-g0-m0.csv",
+      "args": [
+        4,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "048ffe2bb50ad38ead232cfe26bdbf45be18815fd3183130ccedceb45ba9df5c"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r23-c6-g0-m0.csv",
+      "args": [
+        4,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "39136828b0a5e7cf0ca18cc77ba51e2b2799dd86eecd62ca0b0f177f1cd240ac"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r23-c11-g0-m0.csv",
+      "args": [
+        4,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "2fb53eb7cd84d72aec5d94d37a9154a5c616fde6b39f56006c54570ca07354b8"
+    },
+    {
+      "kind": "normal",
+      "case": "s4-r0-c0-g0-m0.csv",
+      "args": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "f9f0bf73cddbc05ec2c54c01ba9872d7cc1dacf404e41c79083550e650edae4d"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r0-c6-g0-m0.csv",
+      "args": [
+        5,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "8dd1d68acbfe1bad1fe83f7bbe6e594713deb2913a11bd4c4320b48151109eff"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r0-c11-g0-m0.csv",
+      "args": [
+        5,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "ee174566fa040e7587a33865d6699e7f45c366f9e02c7350a66bae53d6e59692"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r7-c6-g0-m0.csv",
+      "args": [
+        5,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "70ac288eea8d9f7b9994378325822ea830ae2494f2b6b4dba22260d0ffc36ce0"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r7-c11-g0-m0.csv",
+      "args": [
+        5,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "402aa53a5376b2b0db66123ee2066c2fe621c59922d22b66c1607fef581b00d0"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r23-c6-g0-m0.csv",
+      "args": [
+        5,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "8bdfc95c7aa3932bf9449c73c8ad0e89b2d32a8f056d046ed201ee51d11e685c"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r23-c11-g0-m0.csv",
+      "args": [
+        5,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "86b5ff8cf69449fcf1fc8781e9f7e1ef57d3533451eebbf325649beacd82b6c5"
+    },
+    {
+      "kind": "normal",
+      "case": "s5-r0-c0-g0-m0.csv",
+      "args": [
+        5,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "0f43fa38c149444a5dc65053bdf0c246f584b6f47ac6addb3e99e0bf2cd8ae87"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r0-c6-g0-m0.csv",
+      "args": [
+        6,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "601d5b4d01d1d14e0c4d3418a7d36bdeae8d129bd2fcaba461a31414e9e8c4cf"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r0-c11-g0-m0.csv",
+      "args": [
+        6,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "f3e40fb30f8fbfe761dc0e2fd9de6ba180da24c985b66c3e4ffd8ef4b380aaf7"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r7-c6-g0-m0.csv",
+      "args": [
+        6,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "3cbb8cb903beb602652e2886eae86e5b295d1d498033a16cb322f21564914ba6"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r7-c11-g0-m0.csv",
+      "args": [
+        6,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "4407a420f650c12b10b3aafc00235f182f99fd01ea2cab7b52464bb88ca3e768"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r23-c6-g0-m0.csv",
+      "args": [
+        6,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "dbd902f0d44f3704bea5751e36864e40dd9ae0b387245ce792fbd1edb9608a05"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r23-c11-g0-m0.csv",
+      "args": [
+        6,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "4369824c8c6f02515dba2128a81403c40c8e922ba64ae7724b2e21c083209737"
+    },
+    {
+      "kind": "normal",
+      "case": "s6-r0-c0-g0-m0.csv",
+      "args": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "cb5468fb14726daa86ce9271b2a4e392ef9d05657d34a97ea886d9ba15805990"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r0-c6-g0-m0.csv",
+      "args": [
+        7,
+        0,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "75c2360c1e919226fc8bf6962299b2570e92ce3038c6105397112f81e1ba83d1"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r0-c11-g0-m0.csv",
+      "args": [
+        7,
+        0,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "d82abf21331951696c92e6422f49111de48449d1124ac5886c24be028e86f03d"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r7-c6-g0-m0.csv",
+      "args": [
+        7,
+        7,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "7b84691117ee794af076f15b786a296501d7939e30b20766ad861ebef1ce9041"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r7-c11-g0-m0.csv",
+      "args": [
+        7,
+        7,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "3e550e4c73db5bf3c273cbde4292bdeeacce167c4a89a7e376c56811a809fee5"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r23-c6-g0-m0.csv",
+      "args": [
+        7,
+        23,
+        6,
+        0,
+        0,
+        64
+      ],
+      "sha256": "b3f9e44f88a85fea36c10214f4530e5c442be970426408742d8442a3e4f0f5db"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r23-c11-g0-m0.csv",
+      "args": [
+        7,
+        23,
+        11,
+        0,
+        0,
+        64
+      ],
+      "sha256": "415c596f05a9dd90764beb8c6df021040b3573a6d1630d3e1bf1ba4ef9d7baff"
+    },
+    {
+      "kind": "normal",
+      "case": "s7-r0-c0-g0-m0.csv",
+      "args": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        64
+      ],
+      "sha256": "bdb516e372a366635617d07e3e3043f59f05a3f88b9628cf80a7fb5771c47fca"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed0-z0.15-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        0,
+        0,
+        0.15,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "af0f3c72bc0b2e30ca3211f95614ae85aa884be31f400ad5fcd6394580418021"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed0-z0.85-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        0,
+        0,
+        0.85,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "cb8ea946ba4f3393b0db9a7e881c93f6cf180e593ee3171600686b89bafaf1d6"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g1-seed0-z0.15-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        1,
+        0,
+        0.15,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "1dc384f6633649c2babdb1a0db954c65a192c1268443437be34b1ae954ec8378"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g1-seed0-z0.85-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        1,
+        0,
+        0.85,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "b176d9f06a11c8b1d50410a8dd4c50ef2aad0329e1a5096b9153cc326a02fd41"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g3-seed0-z0.15-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        3,
+        0,
+        0.15,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "b01c4f8fa5a42a9c002724ab79c07b506804f51c6767b437a9c90969fee749e4"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g3-seed0-z0.85-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        3,
+        0,
+        0.85,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "92cefd000772e589b9a6c23bb518e6c76f608af9b5c54785b69de4a15e748c29"
+    },
+    {
+      "kind": "pair",
+      "case": "s0-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        0,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "e7a3a26e3de5158fdffa4478842cf1a5209fdb8a31dda072ff8883b36b51c808"
+    },
+    {
+      "kind": "pair",
+      "case": "s2-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        2,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "fc196f6c7bf83b09dc672f05c0a12e343fac1afdc13c8cf7a506b2b2dc0bbf03"
+    },
+    {
+      "kind": "pair",
+      "case": "s3-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        3,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "4155ef129bd669efd3421b3f1eaf821e71ffcadfea8598da2ca55a733b2d79e7"
+    },
+    {
+      "kind": "pair",
+      "case": "s4-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        4,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "e3637324f6a3247778ee7f2964a030e0df767b67c0d8bf5cacfbaa0de62ca7a8"
+    },
+    {
+      "kind": "pair",
+      "case": "s5-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        5,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "a9063d9fd5a78729d253d2a773a0debacaa60d3e5fe5a08e414d087df887db87"
+    },
+    {
+      "kind": "pair",
+      "case": "s6-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        6,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "5f538b34d14fedff4b8c2cc192d1f0d3035bb571ba8ad7265f45d9d5d22674d4"
+    },
+    {
+      "kind": "pair",
+      "case": "s7-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        7,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "561ef187e3a548369a8b5db0b0db472a161d73d43f84cda9ad1c5699754189a4"
+    },
+    {
+      "kind": "pair",
+      "case": "s8-g0-seed0-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        8,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "4977ce355bfb504a3fa74edbc37667547050e52b270978f622066ded76a19295"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed0-z0.6-cc1-bars32-detail1-controls1.csv",
+      "args": [
+        1,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        1
+      ],
+      "sha256": "1e50993f29989266d8ecf93f1c5a39c68163767ef8585cd2558481c56ff91ed0"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed0-z0.6-cc1-bars32-detail1-controls2.csv",
+      "args": [
+        1,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        2
+      ],
+      "sha256": "3f9a9ce10719477a9a053b0eebcd606263e624f4047368867dbf9f1d4452787f"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed0-z0.6-cc1-bars32-detail1-controls4.csv",
+      "args": [
+        1,
+        0,
+        0,
+        0.6,
+        1,
+        32,
+        1,
+        4
+      ],
+      "sha256": "f133bfd17d1c9f848229b303bb460a13e9b74b7be76ebabdc59adfc6b78600b2"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed7-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        0,
+        7,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "11a0e37cd0185133393bd821691d562225a823a1a0d9482d95ebbdc5f9fdd4c3"
+    },
+    {
+      "kind": "pair",
+      "case": "s1-g0-seed23-z0.6-cc1-bars32-detail1-controls0.csv",
+      "args": [
+        1,
+        0,
+        23,
+        0.6,
+        1,
+        32,
+        1,
+        0
+      ],
+      "sha256": "2c1143e2c2ca88f761dc94fa80108b83ba1430ca5910c9856687b5d8ca4625ab"
+    }
+  ],
+  "headers_match_final_working_copy": true,
+  "source_commit": "770b274ea3b9041629e8d6814b5b0dc8c44dbb58",
+  "tests_passed": 8,
+  "smf_readback_passed": 8,
+  "release_changed": false,
+  "pushed": false,
+  "vst3_package_built": false
+}

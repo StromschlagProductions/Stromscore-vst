@@ -1,0 +1,25 @@
+Gezielte lokale Prüfung des Korrekturstands, 4. Dezember 2026
+
+Test project /workspace/work/stromscore-4-build
+    Start  16: MaterialHandovers
+1/8 Test  #16: MaterialHandovers .................   Passed    2.59 sec
+    Start  17: RoleReentry
+2/8 Test  #17: RoleReentry .......................   Passed    0.35 sec
+    Start  18: HarmonicResponsiveness
+3/8 Test  #18: HarmonicResponsiveness ............   Passed   34.16 sec
+    Start  95: ProcessorOwnership
+4/8 Test  #95: ProcessorOwnership ................   Passed    0.39 sec
+    Start 106: ProcessorCustomStyle
+5/8 Test #106: ProcessorCustomStyle ..............   Passed    4.44 sec
+    Start 112: ProcessorRoleReentry
+6/8 Test #112: ProcessorRoleReentry ..............   Passed    0.19 sec
+    Start 113: ProcessorHarmonicResponsiveness
+7/8 Test #113: ProcessorHarmonicResponsiveness ...   Passed    0.96 sec
+    Start 121: ProcessorCcOutput
+8/8 Test #121: ProcessorCcOutput .................   Passed    2.18 sec
+
+100% tests passed out of 8
+
+Total Test time (real) =  45.27 sec
+
+Kein Windows-/VST3-Paket, kein CI- oder Sanitizer-Gesamtzyklus.

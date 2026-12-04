@@ -18,6 +18,14 @@ Der Anwender hat die systematische Suche nach gleichartigen Fehlern und deren ge
 
 CC aktiv, CC1/CC11 jeweils 60–127, D, 4/4, 100 BPM, Dichte 100 %, unbegrenzte Wiedergabe. Tatsächlich gespielte und anschließend aufgenommene Vorlagen 90065/40014/90018/90074/40010. Keine erzwungenen Katalogindizes. Die exakte gespeicherte Palette des Anwenders liegt nicht vor; ihre zusätzlichen Rhythmus-/Motiv-/Ausführungsreferenzen lassen sich aus den Harmonienamen allein nicht rekonstruieren.
 
-## Noch offen
+## Abgeschlossener Korrekturstand
+
+Die nachgewiesenen gehaltenen Wiedereinstiegsfehler, einschließlich Kontroll-/Profilwechseln und gleicher CUSTOM-Harmonik mit geändertem Träger, wurden korrigiert. Die Standard-Sperre für noch gültige wartende Begleitung wurde eingegrenzt. Keine zusätzlichen Auffüllereignisse. 8/8 gezielte Tests bestanden, einschließlich realem Prozessor, CC und Live-/SMF-Vergleich. Finale Renderings: 56 normale 64-Takt-Fälle, 19 rekonstruierte 32-Takt-CUSTOM-Fälle; acht statische MIDI-Kontrollen exakt gleich. Bericht: ../ROLE_DROPOUT_AUDIT.md.
+
+## Ursprünglich offene Punkte (historischer Zwischenstand)
 
 Systematische Wiedereinstiegsprüfung, gezielte Produktkorrekturen samt Regressionstests, kontrollierte Vergleichsmatrix, abschließender deutschsprachiger Ursachenbericht und MIDI-Hörbeispiele. Bisher keine Produktänderungen, kein Push, kein Build. Historische und diagnostische Laufzeitkopien liegen ausschließlich im temporären Verzeichnis; Rohdaten und Messwerkzeuge sind hier gesichert.
+
+## Verbleibend
+
+Praktische musikalische Hörabnahme der Korrekturen und gegebenenfalls exakte Anwenderpalette. Weitergehende CUSTOM-Motivkontinuität bleibt ein ausdrücklich dokumentierter Entscheidungspunkt, keine stillschweigend implementierte neue Funktion. Kein Push, kein neues Installationspaket, offizielles Release unverändert.

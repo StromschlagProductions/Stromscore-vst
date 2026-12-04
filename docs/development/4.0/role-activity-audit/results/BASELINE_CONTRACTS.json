@@ -1,0 +1,22 @@
+[
+  {
+    "case": "same-harmony",
+    "baseline_exit": 1,
+    "output": "/tmp/roles-audit/BaselineContracts.cpp:109: ExecutionTestAccess::claims(*r.g,OutPadLong)>0\n"
+  },
+  {
+    "case": "profile-entry",
+    "baseline_exit": 1,
+    "output": "/tmp/roles-audit/BaselineContracts.cpp:117: ExecutionTestAccess::claims(*r.g,OutPadLong)>0\n"
+  },
+  {
+    "case": "waiting-accompaniment",
+    "baseline_exit": 1,
+    "output": "/tmp/roles-audit/BaselineContracts.cpp:87: attacked\n"
+  },
+  {
+    "case": "unchanged-carrier",
+    "baseline_exit": 0,
+    "output": ""
+  }
+]

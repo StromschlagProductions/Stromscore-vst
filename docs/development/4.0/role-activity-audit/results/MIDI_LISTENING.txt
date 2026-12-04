@@ -1,0 +1,20 @@
+STROMSCORE – Rollenübergaben / 4.12.2026
+
+Tatsächliche Generatorausgabe, keine erfundenen Reparaturnoten.
+4/4, D, 100 BPM, 960 PPQ, neun getrennte MIDI-Kanäle/Rollen:
+LF1 KF2 LB3 KB4 AR5 TU6 ST7 GS8 HM9. Gleiche Patches und Pegel je Paar.
+A=e407a07, B=gezielte Korrekturen dieses Arbeitsbranches.
+01/02: 64 Takte, schnelle Rechteckfahrt, ohne CC; Stich tonal.
+03/04: 32 Takte, echte automatisch gespielte Aufnahmen der vom Anwender
+genannten Harmonien; CC1/11 EIN, 60–127, Stich fester Trigger.
+03: JG-H-065 → JW-H14, Wunsch bei q17,5=10,5s, Übernahme q18=10,8s.
+04: derselbe einzelne Zielwechsel, aber Wechselraster vier Takte;
+Übernahme bei q32=19,2s. Die Begleitung bleibt bis dahin gültig.
+Diese Aufnahmen sind eine Rekonstruktion; die originale Anwenderpalette
+mit ihren gespeicherten Rhythmus-/Motivreferenzen liegt nicht vor.
+Bei 03 besonders LF an der Übernahme abhören. Der kurze Williams-Bass
+ist in dieser konkreten gespeicherten Interpretation eine rhythmische Figur.
+Pausen von AR/GS während der HM-Phrase sind kein automatischer Fehler.
+Die MIDI-Dateien enthalten CC-Automation, jedoch keine Instrumente/Audio.
+Die musikalische Bewertung erfolgt durch den Anwender; mehr Gate-Zeit
+ist kein Qualitätsziel. Offizielles Release 4.0 bleibt unverändert.
