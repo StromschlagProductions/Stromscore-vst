@@ -665,6 +665,18 @@ public:
         const bool lockedKeyChanged=locked.valid&&!locked.custom&&previousSettings&&previousSettings->key!=s.key;
         const int lockedKeyDelta=lockedKeyChanged?s.key-previousSettings->key:0;
         const bool configurationChanged=!previousSettings||!sameSettings(*previousSettings,s);
+        // A held performer has no intervening rhythmic onset. Re-enter it when
+        // an explicit pattern/routing edit replaces its former performer.
+        unsigned heldEntry=0;
+        if(running&&previousSettings){const auto& old=*previousSettings;
+            if(s.profile!=old.profile||s.genre!=old.genre||s.custom!=old.custom)heldEntry|=3u;
+            if(s.padPattern!=old.padPattern||s.channel[OutPadLong]!=old.channel[OutPadLong])heldEntry|=1u;
+            if(s.bassPattern!=old.bassPattern||s.channel[OutBassLong]!=old.channel[OutBassLong])heldEntry|=2u;
+            if(s.customField&&old.customField&&s.favorite.id!=old.favorite.id&&sameFavoriteHarmony(old.favorite,s.favorite)){
+                if(!sameFavoriteCarrier(OutPadLong,old.favorite,s.favorite))heldEntry|=1u;
+                if(!sameFavoriteCarrier(OutBassLong,old.favorite,s.favorite))heldEntry|=2u;
+            }
+        }
         if(configurationChanged&&interpretation.valid&&!interpretationAllowed(interpretation,s,true))interpretation={};
         // A change of musical use must release the previous stock performer,
         // even when the destination currently admits no new figure.
@@ -684,6 +696,7 @@ public:
         if(jumped)cancelInterpretation();
         if (! running || jumped)
         {
+            heldEntry=0; // Chase already reconstructs the destination.
             densityMemory={};densityUsed=s.density<1.f;densityFullUntil=musicaltime::Tick{INT64_MIN};
             ++observationEpoch;
             const auto retainedPedal=independentPedal;
@@ -774,7 +787,7 @@ public:
             {
                 currentTiming=execution::Timing::nominal;nowTime=nominal;
                 applyDrive(nominal,s,ax,ay);
-                prepareAt(nominal,offset,s,out);preparedTime=nominal;
+                prepareAt(nominal,offset,s,out,inputEvent?heldEntry:0u);preparedTime=nominal;
                 nominalCursor=nominal+musicaltime::Tick{1};inputEvent=false;
                 // A newly enabled voice or a completed capture can register a coincident
                 // onset. Re-query before releasing shared pad claims.
@@ -1154,7 +1167,7 @@ private:
             enterNow[l] = false;
             if (on[l] && ! prevOn[l])
             {
-                enterNow[l] = ! fresh && special;
+                enterNow[l] = ! fresh && (special || l==kFlaeche || l==kBass);
                 entryTime[l] = (s.scene || (s.inertia && ! fresh)) ? std::optional<musicaltime::Tick>{time} : std::nullopt;
             }
             if (! on[l] && prevOn[l] && ! fresh && special) cut (l, time, thinned[l] ? time + barDuration : time, offset, out);
@@ -3689,7 +3702,7 @@ private:
         if(s.dynamics)dynamicsCc(source,p,s,0,out);
     }
 
-    void prepareAt (musicaltime::Tick time, int offset, const Settings& s, EventList& out)
+    void prepareAt (musicaltime::Tick time, int offset, const Settings& s, EventList& out, unsigned heldEntry=0)
     {
         observationDirty=true;
         nowTime=time;const long long phrase = phraseOf (time);
@@ -3725,6 +3738,8 @@ private:
         }
         restartAt.reset();
         updateScene (time, p, s, false, offset, out);
+        enterNow[kFlaeche]|=on[kFlaeche]&&(heldEntry&1u);
+        enterNow[kBass]|=on[kBass]&&(heldEntry&2u);
         if (sceneEnded)
         {
             if (sceneEndTime && time==*sceneEndTime && (!manualEndTime || !manualHitSent))
@@ -4070,8 +4085,14 @@ private:
 
         if(layerStrategy(s))renderLayers(time,p,s,offset,out,structural);
         if(!structural&&sequenceStrategy(s))renderSequences(time,s,offset,out);
-        if (structural&&chordStart)
+        if (structural&&(chordStart||restart))
+        {
+            // A figure-only restart may leave the harmonic carrier untouched.
+            // Reconcile it, but never reattack an identical surviving bass key.
+            const bool saved=extendOnly;if(restart&&!chordStart)extendOnly=true;
             sustained (p, s, offset, out, restart, bassRest ? 1u : 3u);
+            extendOnly=saved;
+        }
         else if (structural&&(padGrow || peak || enterNow[kFlaeche] || enterNow[kBass]))   // Ebene setzt mitten im Akkord ein
         {
             unsigned mask = (enterNow[kFlaeche] || peak ? 1u : 0u) | (enterNow[kBass] || peak ? 2u : 0u);

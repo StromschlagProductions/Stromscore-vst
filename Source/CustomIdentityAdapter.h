@@ -134,6 +134,13 @@ static bool sameFavoriteHarmony(const composition::CustomIdentity& a,const compo
         if(x.root!=y.root||x.type!=y.type||x.bass!=y.bass||x.bars!=y.bars)return false;}
     return true;
 }
+static bool sameFavoriteCarrier(int output,const composition::CustomIdentity& a,const composition::CustomIdentity& b)
+{
+    if(output==OutPadLong)return a.idea.pad==b.idea.pad&&a.idea.layers[output]==b.idea.layers[output]
+        &&composition::sameMaterial(a.performed[output],b.performed[output]);
+    return a.idea.bass==b.idea.bass&&a.idea.sequences[0]==b.idea.sequences[0]&&a.idea.layers[output]==b.idea.layers[output]
+        &&composition::sameMaterial(a.performed[output],b.performed[output]);
+}
 std::array<bool,3> favoriteSequenceContinuations(const composition::CustomIdentity& desired,const Settings& input)const
 {
     std::array<bool,3> result{};
@@ -161,7 +168,13 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
             auto requested=at;if(musicaltime::toQuarters(requested)<t.ppq-1.e-12)requested+=musicaltime::Tick{1};
             favoriteSwitchAt=changeDeadline(requested,s);
             favoriteHandover={};favoriteHandover.requested=at;
-            for(auto& role:favoriteHandover.roles)role.retireAt=at;
+            // Until the agreed handover the current accompaniment is still
+            // valid, even if its present cell has not physically attacked yet.
+            // The explicit cell/foreground rules below may retire it earlier.
+            for(auto& role:favoriteHandover.roles)role.retireAt=*favoriteSwitchAt;
+            // A new foreground thought/echo still needs its whole existing
+            // window. No permission to start a late fragment merely to fill a gap.
+            for(int output:{OutCounter,OutMelody,OutTupfer})favoriteHandover.roles[output].retireAt=at;
             // End entered cells at an available boundary within the user's
             // budget. Never make a long density/module window the global clock.
             if(previousSettings&&hasWendung()){
@@ -233,8 +246,8 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
                 // Preserve an identical harmonic foundation and its current chord
                 // phase. Changed figures have completed their own cells above.
                 for(int i=0;i<numActive;){const int output=active[i].out;
-                    const bool pad=output==OutPadLong&&activeFavorite.idea.pad==desired.idea.pad&&activeFavorite.idea.layers[OutPadLong]==desired.idea.layers[OutPadLong]&&composition::sameMaterial(activeFavorite.performed[OutPadLong],desired.performed[OutPadLong]);
-                    const bool bass=output==OutBassLong&&activeFavorite.idea.bass==desired.idea.bass&&activeFavorite.idea.sequences[0]==desired.idea.sequences[0]&&activeFavorite.idea.layers[OutBassLong]==desired.idea.layers[OutBassLong]&&composition::sameMaterial(activeFavorite.performed[OutBassLong],desired.performed[OutBassLong]);
+                    const bool pad=output==OutPadLong&&sameFavoriteCarrier(output,activeFavorite,desired);
+                    const bool bass=output==OutBassLong&&sameFavoriteCarrier(output,activeFavorite,desired);
                     const int slot=output==OutBassShort?0:output==OutArp?1:output==OutCounter?2:-1;
                     const bool sequence=slot>=0&&favoriteSequenceCarry[slot]&&!active[i].layerOwner;
                     if(!pad&&!bass&&!sequence){if(active[i].pedalOwner)independentPedal={};removeActive(i,0,out);}else ++i;
