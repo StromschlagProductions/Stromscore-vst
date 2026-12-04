@@ -2224,6 +2224,9 @@ private:
         if (weight (wendungAt (genre, current,lastProfile), s) >= movementRetention(s) * bestWeight (s)) return false;
         const int previous=current;
         current = interpretationPick(s,k*7+3);
+        // A live re-selection is not a new performance of the same harmony.
+        // Complete autonomous periods and explicit starts have their own paths.
+        if(current==previous)return false;
         if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony)chordBase=0;
         rememberHarmonicEntry(time,previous,s);
         wendungTime = time;
