@@ -1,0 +1,194 @@
+[
+  {
+    "case": "s0-c5.csv",
+    "unintended_same_id_restarts": 1,
+    "events_unchanged": true,
+    "examples": [
+      {
+        "tick": 34560,
+        "quarter": 36.0,
+        "harmony": 1012
+      }
+    ]
+  },
+  {
+    "case": "s0-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s1-c5.csv",
+    "unintended_same_id_restarts": 1,
+    "events_unchanged": true,
+    "examples": [
+      {
+        "tick": 161280,
+        "quarter": 168.0,
+        "harmony": 30031
+      }
+    ]
+  },
+  {
+    "case": "s1-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s2-c5.csv",
+    "unintended_same_id_restarts": 3,
+    "events_unchanged": true,
+    "examples": [
+      {
+        "tick": 52800,
+        "quarter": 55.0,
+        "harmony": 70057
+      },
+      {
+        "tick": 60480,
+        "quarter": 63.0,
+        "harmony": 1042
+      },
+      {
+        "tick": 121920,
+        "quarter": 127.0,
+        "harmony": 1042
+      }
+    ]
+  },
+  {
+    "case": "s2-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s3-c5.csv",
+    "unintended_same_id_restarts": 1,
+    "events_unchanged": true,
+    "examples": [
+      {
+        "tick": 223680,
+        "quarter": 233.0,
+        "harmony": 40017
+      }
+    ]
+  },
+  {
+    "case": "s3-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s4-c5.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s4-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s5-c5.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s5-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s6-c5.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s6-c6.csv",
+    "unintended_same_id_restarts": 0,
+    "events_unchanged": true,
+    "examples": []
+  },
+  {
+    "case": "s7-c5.csv",
+    "unintended_same_id_restarts": 2,
+    "events_unchanged": true,
+    "examples": [
+      {
+        "tick": 176640,
+        "quarter": 184.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 238080,
+        "quarter": 248.0,
+        "harmony": 2017
+      }
+    ]
+  },
+  {
+    "case": "s7-c6.csv",
+    "unintended_same_id_restarts": 10,
+    "events_unchanged": true,
+    "examples": [
+      {
+        "tick": 24960,
+        "quarter": 26.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 38400,
+        "quarter": 40.0,
+        "harmony": 2034
+      },
+      {
+        "tick": 53760,
+        "quarter": 56.0,
+        "harmony": 2034
+      },
+      {
+        "tick": 71040,
+        "quarter": 74.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 101760,
+        "quarter": 106.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 117120,
+        "quarter": 122.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 132480,
+        "quarter": 138.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 147840,
+        "quarter": 154.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 209280,
+        "quarter": 218.0,
+        "harmony": 2017
+      },
+      {
+        "tick": 224640,
+        "quarter": 234.0,
+        "harmony": 2017
+      }
+    ]
+  }
+]

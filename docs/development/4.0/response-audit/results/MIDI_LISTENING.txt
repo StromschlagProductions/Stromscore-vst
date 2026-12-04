@@ -1,0 +1,30 @@
+STROMSCORE – Ursachenanalyse dynamische Spielbarkeit / 4.12.2026
+Keine Produktänderung und keine neue musikalische Abnahme.
+
+Alle Beispiele: tatsächliche Generatorausgabe, 64 Takte, 4/4, 100 BPM, D,
+48 kHz, Seed0, Dichte100, Melodie/Legato/Motiv EIN, Hold/Fahrt/Aufbau AUS.
+153,6 Sekunden. Direkte Sprünge/CUSTOM ab q17,5=10,5s, Rechteckfahrten
+ab q16=9,6s. Neun getrennte Rollenspuren/Kanäle.
+LF1 KF2 LB3 KB4 AR5 TU6 ST7 GS8 HM9. Gleiche Patches für beide Seiten verwenden.
+CC-Ausgabe bewusst AUS, damit Noten, Register und Artikulation getrennt hörbar
+bleiben. Stich in diesen Kernrenderings Akkordmodus; bei Bedarf ST stummschalten.
+Keine DAW-Instrumente und kein gerendertes Audio enthalten.
+
+01/02: gleiche Anfangslage (.1/.8/.5). A bleibt dort, B fährt X zwischen
+.1 und .9 hin und zurück, je vier Viertelnoten pro Strecke. Y=.8/Z=.5 konstant.
+03/04: gleiche schnelle Eingaben, tatsächlicher 3.0-Kern versus aktueller Kern.
+Hier Rechteck (.1/.25)→(.1/.9)→(.9/.9)→(.9/.25), vier Viertelnoten je Seite.
+05: nur Diagnosekopie mit erneut angeschlagenen LF-Noten. Keine Korrekturfreigabe,
+kein fertiger Lösungsvorschlag; vorgeschriebene Bindungen nicht pauschal lösen.
+06: nur Diagnosekopie ohne zusätzliche Eintrittsstimmführung, bestehende
+verfasste Voicings bleiben. Keine Rücknahme als Produktänderung.
+07: gleiche Eingaben, vor/nach Auftrag15. Bewusst identische positive Referenz;
+der jüngste CUSTOM-Patch erklärt diesen normalen Barry-Fall nicht.
+08: gleiche rasche Wünsche zwischen tatsächlich aufgenommenen Williams-
+Favoriten, vor/nach Auftrag15; vorher längere Warte-/Auslaufzeiten.
+09: identische CUSTOM-Zielfolge, aber WECHSEL Schlag versus vierTakte.
+In CUSTOM sind dies Zielregionenfolgen, keine interpolierten Stilparameter.
+
+Dateien mit DIAGNOSTIC sind ausschließlich kontrollierte Mechanismenvergleiche.
+Sie sind kein Testbuild und dürfen nicht als musikalisch fertige Reparatur
+bewertet werden. SMF960PPQ aus Sample-Ereignissen, maximal0,5Tick Rundung.
