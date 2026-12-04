@@ -108,7 +108,7 @@ jobs:
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
-          MusicalStateTests BassTransitionTests MaterialHandoverTests ExpressionTests
+          MusicalStateTests BassTransitionTests MaterialHandoverTests HarmonicResponsivenessTests ExpressionTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -128,7 +128,7 @@ jobs:
         if: env.TARGETED_DEV != 'true'
         run: ctest --test-dir build -C Release --output-on-failure
 
-      - name: Gezielte DEV-Funktionspruefung Auftraege 01 bis 15
+      - name: Gezielte DEV-Funktionspruefung und harmonische Reaktionsfaehigkeit
         id: dev_tests
         if: env.TARGETED_DEV == 'true'
         # A DEV listening artifact may be inspected despite a failed regression.
@@ -136,16 +136,17 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|MusicalExpression|ExpressionReferenceData|Processor(StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|Expression|CcOutput|Live|Revision11Gui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|HarmonicResponsiveness|MusicalExpression|ExpressionReferenceData|Processor(StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|HarmonicResponsiveness|Expression|CcOutput|Live|Revision11Gui))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 33) { throw "Erwartet: genau 33 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 35) { throw "Erwartet: genau 35 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
-          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten Auftrag-15-Commit entsprechen" }
+          if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }
           Copy-Item docs/development/4.0/IMPLEMENTATION_15.md dev-validation/
+          Copy-Item docs/development/4.0/HARMONIC_RESPONSIVENESS_STEP1.md dev-validation/
           Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
           ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
           if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }

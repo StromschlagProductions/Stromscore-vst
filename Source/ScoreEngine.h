@@ -2205,6 +2205,43 @@ private:
         return true;
     }
 
+    bool contextualEntrance(const Wendung& w,const Settings& s)const
+    {
+        // A composed held line, independent pedal or multi-component object
+        // must establish its own authored context, not inherit a partial prefix.
+        if(const auto* source=findHarmonyTemplate(w.id))
+            for(int i=0;i<source->count;++i)if(source->voicings[static_cast<size_t>(i)].heldCount)return false;
+        for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];
+            if(b.harmonyId==static_cast<int>(w.id)&&(b.pedal>=0||b.highPedal>=0||b.upperRoot>=0||b.stages))return false;}
+        for(int i=0;i<s.policy.sequences.harmonyCount;++i){const auto& b=s.policy.sequences.harmonies[i];
+            if(b.id==static_cast<int>(w.id)&&b.independentPedal)return false;}
+        return !(s.profile==composition::ProfileId::johnWilliams&&s.policy.pedal.enabled&&williamsPedalSource(w.id));
+    }
+    composition::HarmonicEntrance harmonicEntranceOffset(musicaltime::Tick time,const Pos& oldPosition,
+                                            const Wendung& target,const Settings& s)const
+    {
+        const auto& previous=W();
+        if(oldPosition.passing
+            ||previous.ch[0].root!=target.ch[0].root||bassRoot(previous.ch[0])!=bassRoot(target.ch[0])
+            ||!contextualEntrance(previous,s)||!contextualEntrance(target,s))return {};
+        const auto& chord=previous.ch[oldPosition.chordIdx];
+        auto same=[&](const Chord& candidate){return candidate.root==chord.root
+            &&bassRoot(candidate)==bassRoot(chord);};
+        auto elapsed=time-oldPosition.chordStartTime;
+        const auto bar=musicaltime::sixteenth*meter.len;
+        // Consecutive equal slots are one harmonic field even if articulated.
+        // Never credit a prior functional passing harmony as that same field.
+        for(int i=oldPosition.chordIdx-1;i>=chordBase;--i){
+            if(!same(previous.ch[i])||(s.y>=.6f&&allowsPassingHarmony(s,i)))break;
+            elapsed+=bar*previous.ch[i].bars;
+        }
+        composition::ChordTimeline timeline;timeline.count=target.n;
+        std::array<bool,kCatalogChordSlots> matching{};
+        for(int i=0;i<target.n;++i){timeline.durations[static_cast<size_t>(i)]=bar*target.ch[i].bars;
+            matching[static_cast<size_t>(i)]=same(target.ch[i]);}
+        return composition::harmonicFieldEntry(timeline,matching,elapsed);
+    }
+
     bool maybeSwitch (musicaltime::Tick time, const Pos& p, const Settings& s)
     {
         const auto k=p.k;
@@ -2214,6 +2251,7 @@ private:
             if(time>=wendungTime+duration){sourceHarmonicMove=false;const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
         }
         if (still || (time == p.phraseStartTime && !(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony&&sourceHarmonicMove)) || ! isChangePoint (p, s)) return false;
+        const bool liveMovement=sourceHarmonicMove;
         sourceHarmonicMove=false;
         if (current == kCustomWendung)   // eigene Folge: nur der geliehene Stil wechselt, die Akkorde bleiben
         {
@@ -2223,13 +2261,14 @@ private:
         if (s.custom) return false;
         if (weight (wendungAt (genre, current,lastProfile), s) >= movementRetention(s) * bestWeight (s)) return false;
         const int previous=current;
-        current = interpretationPick(s,k*7+3);
+        const int chosen=interpretationPick(s,k*7+3);
         // A live re-selection is not a new performance of the same harmony.
         // Complete autonomous periods and explicit starts have their own paths.
-        if(current==previous)return false;
-        if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony)chordBase=0;
-        rememberHarmonicEntry(time,previous,s);
-        wendungTime = time;
+        if(chosen==previous)return false;
+        const auto entry=liveMovement?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(genre,chosen,lastProfile),s):composition::HarmonicEntrance{};
+        current=chosen;chordBase=entry.first;
+        wendungTime=time-entry.elapsed;
+        rememberHarmonicEntry(time,previous,s,locate(time).chordIdx);
         return true;
     }
 
@@ -2837,19 +2876,26 @@ private:
     bool harmonicChase=false;
     void clearHarmonicEntries()
     {heardHarmony={};harmonicEntries={};harmonicEntryNext=0;}
-    void rememberHarmonicEntry(musicaltime::Tick begin,int previous,const Settings& s)
+    void rememberHarmonicEntry(musicaltime::Tick begin,int previous,const Settings& s,int chord=-1)
     {
         if(harmonicChase||s.genre!=GenreScore||s.custom||previous<0||previous==current)return;
         for(const auto& entry:harmonicEntries)if(entry.begin==begin&&entry.target==current)return;
-        harmonicEntries[harmonicEntryNext++%harmonicEntries.size()]={begin,current,heardHarmony};
+        harmonicEntries[harmonicEntryNext++%harmonicEntries.size()]={begin,current,heardHarmony,chord};
         planValid=false;
     }
     const HarmonicEntryRecord* harmonicEntryAt(const Pos& p,const Settings& s)const
     {
         if(s.genre!=GenreScore||s.custom)return nullptr;
         const auto begin=std::max(p.phraseStartTime,wendungTime);
-        for(const auto& entry:harmonicEntries)if(entry.begin==begin&&entry.target==current)return &entry;
-        return nullptr;
+        // CUSTOM's separate handover keeps its existing phase/exact entry rule.
+        if(s.customField){
+            for(const auto& entry:harmonicEntries)if(entry.begin==begin&&entry.target==current)return &entry;
+            return nullptr;
+        }
+        const HarmonicEntryRecord* result=nullptr;
+        for(const auto& entry:harmonicEntries)if(entry.target==current&&entry.begin>=begin&&entry.begin<=p.time
+            &&(!result||entry.begin>result->begin))result=&entry;
+        return result;
     }
     // The ordinary cyclic plan is unchanged. Only the entry chord can use performed context.
     void prepareVoicingPlan (const Pos& p, const Settings& s)
@@ -3649,7 +3695,7 @@ private:
         nowTime=time;const long long phrase = phraseOf (time);
         // A live request may cross a nominal phrase boundary; a stationary
         // long source must retain its authored development and selection rules.
-        if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony&&!s.customField){
+        if(!s.customField){
             const std::array<float,3> point{{s.x,s.y,s.z}};
             if(sourceMovementObserved&&point!=sourceMovementPoint)sourceHarmonicMove=true;
             sourceMovementPoint=point;sourceMovementObserved=true;

@@ -804,6 +804,22 @@ struct ChordTimeline
     bool held=false,cyclicFromFirst=false;
 };
 struct ChordPosition { int index=0; musicaltime::Tick begin{},end{}; };
+// Enter through an established harmonic field, not by copying a slot number.
+// A field is supplied by the adapter (root function and inversion bass). Its
+// already performed age counts once; unheard contrasting successors keep their
+// own durations. No matching field means the target establishes its own opening.
+struct HarmonicEntrance { int first=0;musicaltime::Tick elapsed{}; };
+inline HarmonicEntrance harmonicFieldEntry(const ChordTimeline& target,
+    const std::array<bool,kCatalogChordSlots>& matching,musicaltime::Tick elapsed)
+{
+    if(target.count<1||target.count>kCatalogChordSlots||elapsed<musicaltime::Tick{})return {};
+    musicaltime::Tick field{};int first=0;
+    for(;first<target.count&&!matching[static_cast<size_t>(first)];++first){}
+    if(first==target.count)return {};
+    for(int i=first;i<target.count&&matching[static_cast<size_t>(i)];++i)
+        field+=target.durations[static_cast<size_t>(i)];
+    return {first,std::min(elapsed,field)};
+}
 inline ChordPosition locateChord (const ChordTimeline& t,musicaltime::Tick at)
 {
     ChordPosition p;
