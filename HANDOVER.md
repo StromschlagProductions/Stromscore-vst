@@ -7,9 +7,13 @@ Bericht4c5ad62, Windows-Buildcommit **9c4022c**. Ausschließlich CI ergänzt:
 9 LIVE-Gruppen, Paketprüfung, pluginval Strictness8. Kein Release, kein Tag.
 
 Lauf https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47412995646
-Status dieses Zwischenstands: Kompilierung läuft. Noch kein als geprüft
-freigegebener Download. Nach Abschluss Artefakt zurückladen, SHA256/CRC/x64/
-Version/DEV und tatsächliche Testberichte kontrollieren.
+Status: **SUCCESS**. 37/37 gezielte Windows-Tests,9/9LIVE,7/7Paketprüfer,
+pluginvalStrictness8 bestanden. Tatsächliches Artefakt zurückgeladen und
+Prüfsumme/CRC/WindowsAMD64/VST3-Version/DEV sowie Source-/Datenbäume geprüft.
+Download https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47412995646/artifacts/15884425738
+Inneres ZIP Stromscore-v4.0-DEV-9c4022c-Windows-VST3.zip
+SHA256 2a188ef0b531196b9ec1a4020b3758f4d8406e809de696d9e7590c1501c0d8ad
+Originalnachweise docs/development/4.0/role-activity-audit/results/windows/
 
 Keine weiteren Änderungen an CUSTOM-Motivik, Tonbindungen, Sequencern oder
 Profilen. Das bestehende offizielle Release bleibt unangetastet.

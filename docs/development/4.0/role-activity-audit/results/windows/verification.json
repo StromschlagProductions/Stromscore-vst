@@ -1,0 +1,29 @@
+{
+  "build_commit": "9c4022c8ad35b89f8880366f41c42ef946633e46",
+  "source_tree": "c5989a0f33f88efee53a826c8357b57e575f7903",
+  "data_tree": "6cf815d42fa7f3a27e29eed43520d9abf84c97ed",
+  "windows_tests": 37,
+  "new_role_tests": [
+    "RoleReentry",
+    "ProcessorRoleReentry"
+  ],
+  "live_groups": 9,
+  "pluginval": "SUCCESS, Strictness 8 (workflow)",
+  "package": "Stromscore-v4.0-DEV-9c4022c-Windows-VST3.zip",
+  "sha256": "2a188ef0b531196b9ec1a4020b3758f4d8406e809de696d9e7590c1501c0d8ad",
+  "zip_entries": [
+    "Stromscore.vst3/Contents/",
+    "Stromscore.vst3/Contents/Resources/moduleinfo.json",
+    "Stromscore.vst3/Contents/x86_64-win/Stromscore.vst3"
+  ],
+  "package_bytes": 3492792,
+  "dev_label": true,
+  "crc_x64_version_valid": true,
+  "run_id": 47412995646,
+  "run_conclusion": "success",
+  "package_tests": 7,
+  "artifact_id": 15884425738,
+  "artifact_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47412995646/artifacts/15884425738",
+  "release_changed": false,
+  "tags_created": false
+}

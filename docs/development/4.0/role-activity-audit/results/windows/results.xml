@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Win32-MSBuild"
+	tests="37"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="runnervmadfh8"
+	time="297"
+	timestamp="2026-12-04T20:00:47"
+	>
+	<testcase name="BassTransitions" classname="BassTransitions" time="2.04729" status="run">
+		<properties/>
+		<system-out>Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed
+</system-out>
+	</testcase>
+	<testcase name="MaterialHandovers" classname="MaterialHandovers" time="1.97102" status="run">
+		<properties/>
+		<system-out>Material handover: metric deadlines, physical ties, finite polyphony, twelve keys, odd meters, swing, blocks, controls, stop/seek and eight styles passed
+</system-out>
+	</testcase>
+	<testcase name="RoleReentry" classname="RoleReentry" time="0.248057" status="run">
+		<properties/>
+		<system-out>Held reentry: all eight styles, Mute/Solo, routing, manual patterns, mid-chord CUSTOM, chase/loop/restart, no allocations and continued pending accompaniment passed
+</system-out>
+	</testcase>
+	<testcase name="HarmonicResponsiveness" classname="HarmonicResponsiveness" time="28.695" status="run">
+		<properties/>
+		<system-out>Harmonic responsiveness: musical entries, autonomous/restart, eight styles, twelve keys, odd meters, swing, seek/loop, balanced ownership, allocation-free blocks and partition invariance passed
+</system-out>
+	</testcase>
+	<testcase name="Alternatives_baseline" classname="Alternatives_baseline" time="1.16496" status="run">
+		<properties/>
+		<system-out>Alternative baseline passed; no audio allocations, balanced ownership
+</system-out>
+	</testcase>
+	<testcase name="Alternatives_decisions" classname="Alternatives_decisions" time="10.8972" status="run">
+		<properties/>
+		<system-out>style=0 xyz=0.08,0.02,0 decisions=0 history=0
+style=0 xyz=0.95,0.02,0.95 decisions=0 history=0
+style=0 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=0 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=0 xyz=0.8,0.9,0.9 decisions=3 history=1
+style=1 xyz=0.08,0.02,0 decisions=3 history=1
+style=1 xyz=0.95,0.02,0.95 decisions=3 history=1
+style=1 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=1 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=1 xyz=0.8,0.9,0.9 decisions=3 history=1
+style=2 xyz=0.08,0.02,0 decisions=3 history=1
+style=2 xyz=0.95,0.02,0.95 decisions=3 history=1
+style=2 xyz=0.2,0.4,0.3 decisions=1 history=1
+style=2 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=2 xyz=0.8,0.9,0.9 decisions=3 history=1
+style=3 xyz=0.08,0.02,0 decisions=0 history=0
+style=3 xyz=0.95,0.02,0.95 decisions=3 history=1
+style=3 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=3 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=3 xyz=0.8,0.9,0.9 decisions=3 history=1
+style=4 xyz=0.08,0.02,0 decisions=0 history=0
+style=4 xyz=0.95,0.02,0.95 decisio...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="Alternatives_constraints" classname="Alternatives_constraints" time="38.3522" status="run">
+		<properties/>
+		<system-out>Alternative constraints passed; no audio allocations, balanced ownership
+</system-out>
+	</testcase>
+	<testcase name="Alternatives_lifecycle" classname="Alternatives_lifecycle" time="10.3643" status="run">
+		<properties/>
+		<system-out>Alternative lifecycle passed; no audio allocations, balanced ownership
+</system-out>
+	</testcase>
+	<testcase name="AutonomousSelection" classname="AutonomousSelection" time="1.0475" status="run">
+		<properties/>
+		<system-out>0: all 48 anchors accessible; all three obsolete controls irrelevant; block invariant
+1: all 46 anchors accessible; all three obsolete controls irrelevant; block invariant
+2: all 54 anchors accessible; all three obsolete controls irrelevant; block invariant
+3: all 49 anchors accessible; all three obsolete controls irrelevant; block invariant
+4: all 14 anchors accessible; all three obsolete controls irrelevant; block invariant
+5: all 94 anchors accessible; all three obsolete controls irrelevant; block invariant
+6: all 63 anchors accessible; all three obsolete controls irrelevant; block invariant
+7: all 39 anchors accessible; all three obsolete controls irrelevant; block invariant
+</system-out>
+	</testcase>
+	<testcase name="HarmonyLock" classname="HarmonyLock" time="16.0679" status="run">
+		<properties/>
+		<system-out>8 styles x12 keys: frozen actual harmony under full XYZ movement, full component identity, balanced MIDI, no callback allocations, fresh restore/unlock passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalExpression" classname="MusicalExpression" time="7.54161" status="run">
+		<properties/>
+		<system-out>Expression: measured gestures, no energy input, non-decaying continuations, articulations, eight styles, shared channels, ranges, density, drive, eighth meters, note identity and allocation/block determinism passed
+</system-out>
+	</testcase>
+	<testcase name="ExpressionReferenceData" classname="ExpressionReferenceData" time="5.56957" status="run">
+		<properties/>
+		<system-out>........
+----------------------------------------------------------------------
+Ran 8 tests in 0.029s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="CustomIdentity" classname="CustomIdentity" time="5.0848" status="run">
+		<properties/>
+		<system-out>Custom transition 4/4 bpm 97: 2181 events, 6 sample roundings, max 1
+Custom transition 3/8 bpm 97: 689 events, 1 sample roundings, max 1
+Custom transition 5/8 bpm 97: 1143 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 97: 1519 events, 4 sample roundings, max 1
+Custom transition 4/4 bpm 120: 2181 events, 0 sample roundings, max 0
+Custom transition 3/8 bpm 120: 689 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 120: 1143 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 120: 1519 events, 0 sample roundings, max 0
+Custom transition 4/4 bpm 143.5: 2181 events, 5 sample roundings, max 1
+Custom transition 3/8 bpm 143.5: 689 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 143.5: 1143 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 143.5: 1519 events, 0 sample roundings, max 0
+Custom pending backward seek: no old motif deadline, requested identity adopted, balanced note ownership
+CustomIdentity: eight heard styles, relocation, block sizes, density, twelve k...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="CompositionDensity" classname="CompositionDensity" time="15.9949" status="run">
+		<properties/>
+		<system-out>Seek uses current density; no stale full-density continuation window
+Actual automatically selected polychord: complete LF/AR harmonic components unchanged at zero density
+2 actual complete zero-density motif returns; immutable original 12141351452132690542
+Style 0: full=822, zero=281; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 1: full=576, zero=436; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 2: full=342, zero=120; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 3: full=753, zero=341; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 4: full=399, zero=166; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 5: full=408, zero=203; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 6: full=365, zero=125; block/loop/stop, explicit choices, custom lock, ...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="CompositionDensityMaximum" classname="CompositionDensityMaximum" time="0.688863" status="run">
+		<properties/>
+		<system-out>Style 0: Y=100%, Z=100%, D=0%, 145 note-ons, balanced release/no allocation passed
+Style 1: Y=100%, Z=100%, D=0%, 423 note-ons, balanced release/no allocation passed
+Style 2: Y=100%, Z=100%, D=0%, 120 note-ons, balanced release/no allocation passed
+Style 3: Y=100%, Z=100%, D=0%, 234 note-ons, balanced release/no allocation passed
+Style 4: Y=100%, Z=100%, D=0%, 153 note-ons, balanced release/no allocation passed
+Style 5: Y=100%, Z=100%, D=0%, 119 note-ons, balanced release/no allocation passed
+Style 6: Y=100%, Z=100%, D=0%, 130 note-ons, balanced release/no allocation passed
+Style 7: Y=100%, Z=100%, D=0%, 170 note-ons, balanced release/no allocation passed
+</system-out>
+	</testcase>
+	<testcase name="Development_memory" classname="Development_memory" time="0.468617" status="run">
+		<properties/>
+		<system-out>Material development memory passed; no callback allocation, balanced MIDI
+</system-out>
+	</testcase>
+	<testcase name="Development_determinism" classname="Development_determinism" time="5.39896" status="run">
+		<properties/>
+		<system-out>Material development determinism passed; no callback allocation, balanced MIDI
+</system-out>
+	</testcase>
+	<testcase name="Development_constraints" classname="Development_constraints" time="8.63992" status="run">
+		<properties/>
+		<system-out>Material development constraints passed; no callback allocation, balanced MIDI
+</system-out>
+	</testcase>
+	<testcase name="Development_lifecycle" classname="Development_lifecycle" time="3.80755" status="run">
+		<properties/>
+		<system-out>Material development lifecycle passed; no callback allocation, balanced MIDI
+</system-out>
+	</testcase>
+	<testcase name="MusicalState" classname="MusicalState" time="2.83066" status="run">
+		<properties/>
+		<system-out>Musical identity: content, independent voices, proposals vs actual MIDI, held claims, restart/seek/loop epochs, all eight styles and observation neutrality passed; snapshot bytes=22184
+</system-out>
+	</testcase>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.415562" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorState" classname="ProcessorState" time="2.29128" status="run">
+		<properties/>
+		<system-out>Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorStylesV4" classname="ProcessorStylesV4" time="1.3024" status="run">
+		<properties/>
+		<system-out>4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomStyle" classname="ProcessorCustomStyle" time="3.24397" status="run">
+		<properties/>
+		<system-out>CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDensity" classname="ProcessorDensity" time="1.21572" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHarmonyLock" classname="ProcessorHarmonyLock" time="0.735335" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorAlternatives" classname="ProcessorAlternatives" time="1.28966" status="run">
+		<properties/>
+		<system-out>Alternative actual processor style 0: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 1: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 2: 2 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 3: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 4: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 5: 2 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 6: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 7: 3 decisions, unchanged parameters, state/live/export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorAlternativesGui" classname="ProcessorAlternativesGui" time="2.96618" status="run">
+		<properties/>
+		<system-out>Alternative GUI: both themes, timer-driven status/history, compact controls, 208x208 XYZ, queued command passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBassTransitions" classname="ProcessorBassTransitions" time="0.898248" status="run">
+		<properties/>
+		<system-out>Auto bass transitions: 12 real processor drive/live/export cases passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorRoleReentry" classname="ProcessorRoleReentry" time="0.21394" status="run">
+		<properties/>
+		<system-out>Eight real processor Mute/Solo/channel/pattern reentries with CC passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHarmonicResponsiveness" classname="ProcessorHarmonicResponsiveness" time="0.93176" status="run">
+		<properties/>
+		<system-out>Harmonic responsiveness: four actual APVTS drive/live/export cases passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJam" classname="ProcessorCustomJam" time="0.841624" status="run">
+		<properties/>
+		<system-out>Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 4/8, block/ownership, state, additive LIVE and actual export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJamGui" classname="ProcessorCustomJamGui" time="15.4413" status="run">
+		<properties/>
+		<system-out>Native click custom-view-button 150,80
+Native click custom-jam 544,74
+Native click custom-close 896,104
+Native click custom-view-button 150,80
+Native click custom-edit 478,74
+Native click custom-close 896,104
+Native click custom-view-button 156,83
+Native click custom-jam 566,77
+Native click custom-close 933,108
+Native click custom-view-button 156,83
+Native click custom-edit 498,77
+Native click custom-close 933,108
+Custom Jam GUI: native EDIT/JAM/XY drag, wheel/knob, immutability, main-view position and normal z, two themes/scales passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorRevision11Gui" classname="ProcessorRevision11Gui" time="94.12" status="run">
+		<properties/>
+		<system-out>Native click  781,33
+Native click  825,186
+Native click cc-range-channel 932,77
+Native click  750,99
+Native click cc-range-channel 932,77
+Native click  750,118
+Native click cc-range-channel 932,77
+Native click  750,137
+Native click cc-range-channel 932,77
+Native click  750,156
+Native click cc-range-channel 932,77
+Native click  750,176
+Native click cc-range-channel 932,77
+Native click  750,195
+Native click cc-range-channel 932,77
+Native click  750,214
+Native click cc-range-channel 932,77
+Native click  750,233
+Native click cc-range-channel 932,77
+Native click  750,252
+Native click cc-range-channel 932,77
+Native click  750,272
+Native click cc-range-channel 932,77
+Native click  750,291
+Native click cc-range-channel 932,77
+Native click  750,310
+Native click cc-range-channel 932,77
+Native click  750,329
+Native click cc-range-channel 932,77
+Native click  750,348
+Native click cc-range-channel 932,77
+Native click  750,368
+Native click cc-range-channel 932,77
+Native click  750,387
+Native click custom-view-button 150,80...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="ProcessorLive" classname="ProcessorLive" time="1.41192" status="run">
+		<properties/>
+		<system-out>LIVE: eight full MIDI/CC neutrality renders, loop, stop, enabled observer, callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorExpression" classname="ProcessorExpression" time="0.847624" status="run">
+		<properties/>
+		<system-out>Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="2.17485" status="run">
+		<properties/>
+		<system-out>CC output: 32 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+</testsuite>

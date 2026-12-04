@@ -5,7 +5,17 @@ Enthält die harmonischen Korrekturen ba1a059/e407a07 und die rollenübergreifen
 
 Windows-Lauf: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47412995646
 
-Status bei Vorbereitung dieses Dokuments: Prüfung läuft. Ein Download wird erst nach abgeschlossener Validierung als geprüft bezeichnet.
+**Vollständig bestanden:** 37/37 gezielte Windows-Funktionstests einschließlich beider Wiedereinstiegssuiten, 9/9 echte LIVE-Prüfgruppen, 7/7 Paketprüfer und **pluginval Strictness 8 SUCCESS**. Keine übersprungenen Tests im gezielten Funktionsinventar. Kein zusätzlicher allgemeiner Linux-/Sanitizer-Zyklus.
+
+[Direkter Download des geprüften Windows-DEV-Artefakts](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47412995646/artifacts/15884425738).
+
+Inneres Installations-ZIP: `Stromscore-v4.0-DEV-9c4022c-Windows-VST3.zip`.
+SHA256: `2a188ef0b531196b9ec1a4020b3758f4d8406e809de696d9e7590c1501c0d8ad`.
+GitHub bewahrt dieses Testbuild-Artefakt gemäß Workflow bis zum 3. Januar 2027 auf.
+
+Das tatsächliche hochgeladene Paket wurde zurückgeladen und erneut auf SHA256, CRC, sichere ZIP-Struktur, Windows AMD64, VST3-Version 4.0 und DEV-Kennung im Binärbild geprüft. Der API-Digest des äußeren GitHub-Artefakts stimmt ebenfalls mit den heruntergeladenen Bytes überein. Source-/Datenbäume des Windows-Laufs entsprechen dem gepushten Buildcommit; Quell- und Testcode sind gegenüber 770b274 unverändert.
+
+Prüfprotokolle: [role-activity-audit/results/windows](role-activity-audit/results/windows). Nachfolgende Sicherungscommits betreffen ausschließlich Dokumentation und Nachweise. Keine Veröffentlichung, kein Tag.
 
 ## Installation in Studio One Pro 8
 
