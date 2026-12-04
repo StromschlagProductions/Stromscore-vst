@@ -1,0 +1,23 @@
+{
+  "product_commit": "e407a073b815294ec4fab7e4e4d9ea242c2d223b",
+  "run": 47383667139,
+  "job": 145218170243,
+  "artifact": 15868626468,
+  "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47383667139/artifacts/15868626468",
+  "package": "Stromscore-v4.0-DEV-e407a07-Windows-VST3.zip",
+  "sha256": "4d9fe39a744ab1ad659cd50aaab4250bf4815e7a5f3aa93938be774fb9d15a61",
+  "windows_tests": 35,
+  "failures": 0,
+  "live_groups": 9,
+  "package_tests": 7,
+  "pluginval_strictness": 8,
+  "pluginval": "SUCCESS",
+  "downloaded_artifact_crc": true,
+  "downloaded_package_crc": true,
+  "windows_x64": true,
+  "version": "4.0",
+  "development_label": "DEV",
+  "source_trees_verified": true,
+  "release_step": "skipped",
+  "development_label_verified_in_binary": true
+}

@@ -26,7 +26,7 @@
   "bpm": 100,
   "key": 2,
   "windows_run": 47383667139,
-  "windows_state": "in progress",
+  "windows_state": "success",
   "official_release_unchanged": true,
   "additional_grid_renders": 72,
   "tree_hashes": {
@@ -111,6 +111,127 @@
     "results/A_RAW.zip": {
       "bytes": 7413520,
       "sha256": "17b0b06bc8fcfcfd839b20580a04bd82ff5e9d526cab18c797d32501f77454f3"
+    }
+  },
+  "windows": {
+    "product_commit": "e407a073b815294ec4fab7e4e4d9ea242c2d223b",
+    "run": 47383667139,
+    "job": 145218170243,
+    "artifact": 15868626468,
+    "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47383667139/artifacts/15868626468",
+    "package": "Stromscore-v4.0-DEV-e407a07-Windows-VST3.zip",
+    "sha256": "4d9fe39a744ab1ad659cd50aaab4250bf4815e7a5f3aa93938be774fb9d15a61",
+    "windows_tests": 35,
+    "failures": 0,
+    "live_groups": 9,
+    "package_tests": 7,
+    "pluginval_strictness": 8,
+    "pluginval": "SUCCESS",
+    "downloaded_artifact_crc": true,
+    "downloaded_package_crc": true,
+    "windows_x64": true,
+    "version": "4.0",
+    "development_label": "DEV",
+    "source_trees_verified": true,
+    "release_step": "skipped",
+    "development_label_verified_in_binary": true
+  },
+  "validation_files": {
+    "validation/local/processor-results.xml": {
+      "bytes": 5079,
+      "sha256": "3081992e0890539d40bf8d4c72538695c7fb20735d38826e0b167c6af77e777c"
+    },
+    "validation/local/processor-tests.log": {
+      "bytes": 1453,
+      "sha256": "5184e477c6bee8b32fbb0aca604611ab64d032485a2d5c081cdd2d15731f5047"
+    },
+    "validation/local/phase-build.log.gz": {
+      "bytes": 171,
+      "sha256": "c844a1b5492b57a0fb63380f54064dcf8b2642247d505d10948f31a747a4ab7e"
+    },
+    "validation/local/processor-build.log.gz": {
+      "bytes": 188301,
+      "sha256": "150baabb5834f616197ad2e9b1968497b18466a77aa75af761890642b2d9f64f"
+    },
+    "validation/local/phase-tests.log": {
+      "bytes": 320,
+      "sha256": "b37a8749f42382707d537d49496eaf0fed9a14937f4df2f6432ed602a5ce5f9a"
+    },
+    "validation/local/core-tests.log": {
+      "bytes": 194,
+      "sha256": "a1e7bcd817aaa373e93f89efd2af263dd39e4adfddb2d8db8594c357615ef9b2"
+    },
+    "validation/local/phase-results.xml": {
+      "bytes": 819,
+      "sha256": "fb4f0bcc028665dad33f626ac4e6194aaeee8d0bf7b93b7e6093dd8cfb838b9a"
+    },
+    "validation/windows/tests.json": {
+      "bytes": 21535,
+      "sha256": "23a748b967e69066c29b42a7b6659bcdfa4def27421016513b1aff9e506ad05d"
+    },
+    "validation/windows/LastTest.log": {
+      "bytes": 37512,
+      "sha256": "b6cf481b3d7ac10797da524b1f14dc22c855febae266a8b7354387205bee1bd7"
+    },
+    "validation/windows/RUN.json": {
+      "bytes": 14269,
+      "sha256": "1918c4f801bb2d0809b04cbf7b386010e6b99d9d49b847d7111bfcdd9d31d164"
+    },
+    "validation/windows/WINDOWS_LOG.txt": {
+      "bytes": 124252,
+      "sha256": "30dd030949bff26aca5ee0ce49817c76bb2284e6d4821c4082ab09433581a9ae"
+    },
+    "validation/windows/TARGETED_CHECKS.zip": {
+      "bytes": 755586,
+      "sha256": "8b1488d9c52eef44588f2799cba25c2c7c5e285ec031b35de6af54e4f10ae161"
+    },
+    "validation/windows/INSTALL_ZIP_SHA256.txt": {
+      "bytes": 111,
+      "sha256": "fed4ddbe3fe4fda60cdf0ed7e8ac91cbba365b23db71c68b72da9f0234726237"
+    },
+    "validation/windows/source-trees.txt": {
+      "bytes": 126,
+      "sha256": "c7bebc98477b65e7db04ff68d48270a29f9515f10fcebdfba86a7758a48de0c0"
+    },
+    "validation/windows/live-results.json": {
+      "bytes": 846,
+      "sha256": "5a069832569da537333d0efeb024f33706382ac1543476ab0f12b854a375d3bc"
+    },
+    "validation/windows/results.xml": {
+      "bytes": 17264,
+      "sha256": "719e8d2c96a6c9d82e455c4ce30f10e3e8557359f34a20f62a6b02213db4eb7d"
+    },
+    "validation/windows/JOBS.json": {
+      "bytes": 6007,
+      "sha256": "2b48877786289df54c82545a51f3151cc65d6c2ec95201db101bc86559dad525"
+    },
+    "validation/windows/ARTIFACTS.json": {
+      "bytes": 3085,
+      "sha256": "92f610efd8a45cd76139155030a882fcb9777a0bc99238827a0d7f521d22d868"
+    },
+    "validation/windows/PLUGINVAL_LOGS.zip": {
+      "bytes": 2404,
+      "sha256": "c8cefe2c67861029c9b1f7df6ba28e8adf4d5590ffdc933a3bc89104c1332f11"
+    },
+    "validation/windows/pluginval-stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "validation/windows/INSTALL_ZIP_CONTENTS.txt": {
+      "bytes": 129,
+      "sha256": "4fa6f73530f2b3cc9617d16bbdfd2e743b799f57d44555a51f81eb8d7a56b007"
+    },
+    "validation/windows/pluginval-Stromscore.vst3_20261204T172539.925Z.txt": {
+      "bytes": 7868,
+      "sha256": "f91586ed9f92f976f606c64bc5689146fce7463f5cfd68432f5580cf3fb1e429"
+    },
+    "validation/windows/RESULT.json": {
+      "bytes": 790,
+      "sha256": "5db06d415d70380d36ce397a5e81abffd11e8c0c07ad5d3daf5498030806b515"
+    },
+    "validation/windows/pluginval-stdout.txt": {
+      "bytes": 8128,
+      "sha256": "ba70d71d0dbafaab96f362e56a4fb15249892bd8f918492a139a7c66d2b94805"
     }
   }
 }

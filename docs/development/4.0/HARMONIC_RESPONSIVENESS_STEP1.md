@@ -72,9 +72,8 @@ zeitgleich zugespielt. CC AUS; Stich für diesen Kernvergleich im Akkordmodus.
 
 Die abschließenden Rohdaten, Einzelmesswerte, Kontrollprüfungen und MIDI-Dateien
 stehen unter [responsiveness-step1](responsiveness-step1/README.md).
-Die Ergebnisse der endgültigen Serie und der Windows-Prüfung werden vor der
-Hörtestübergabe hier ergänzt. Dieser Zwischenstand behauptet noch keine
-abgeschlossene Windows-Qualifikation.
+Die endgültige Serie und die abgeschlossene Windows-Qualifikation sind unten
+ausgewiesen. Produkt-/Testquellstand des Hörbuilds ist **e407a07**.
 
 ## Verbleibende musikalische Grenzen
 
@@ -217,7 +216,28 @@ Zusätzlich bestehen die gezielten lokalen Bestandsprüfungen **IndependentSeque
 und **MaterialHandovers** (2/2), einschließlich unabhängiger Phasen und
 physischer Übergangsbindungen. Ein vollständiger Linux-/Sanitizer-Zyklus wurde
 nicht erneut ausgelöst.
-Windows-DEV-Workflow47383667139 prüft den Produkt-/Testquellstand e407a07 mit
-35 gezielten Tests, bestehender LIVE-Prüfung, Paketprüfung und pluginval8.
-Das endgültige Ergebnis wird nach Abschluss und tatsächlicher Artefaktprüfung
-ergänzt. Keine musikalische Freigabe durch technische Tests vorwegnehmen.
+Windows-DEV-Workflow47383667139 hat den Produkt-/Testquellstand e407a07
+erfolgreich geprüft. Keine musikalische Freigabe durch technische Tests vorwegnehmen.
+
+## Abgeschlossener Windows-Hörbuild
+
+[Windows-x64-VST3-DEV-Download](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47383667139/artifacts/15868626468)
+· [Workflow](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47383667139)
+· [Installation/Hörtest](TESTBUILD_HARMONIC_RESPONSIVENESS_STEP1.md).
+
+**35/35 gezielte Windows-Tests**, **9/9 echte LIVE-Prüfgruppen**, **7/7 Paketprüfer**
+und **pluginval Strictness 8 SUCCESS**. Keine übersprungenen Funktionstests.
+Das hochgeladene Artefakt wurde tatsächlich zurückgeladen: äußere und innere
+ZIP-CRC, bereitgestellte SHA256, PE-Identität Windows AMD64, VST3-Version4.0 und
+DEV-Kennung im Binärbild geprüft. Der protokollierte Source-/Datenbaum entspricht
+e407a07. Alle danach vorgenommenen Änderungen betreffen Dokumentation und
+Nachweise. Die Release-Schritte wurden im Workflow übersprungen.
+
+Inneres ZIP: `Stromscore-v4.0-DEV-e407a07-Windows-VST3.zip`.
+SHA256: `4d9fe39a744ab1ad659cd50aaab4250bf4815e7a5f3aa93938be774fb9d15a61`.
+Originale Testberichte, LIVE-Ergebnis, Paket-/pluginval-Protokolle, Prüfsummen,
+Job-/Artefaktmetadaten: `responsiveness-step1/validation/windows/`.
+GitHub bewahrt dieses DEV-Artefakt gemäß Workflow30Tage auf.
+
+**Entwicklungsstopp zur musikalischen Hörabnahme.** Keine weitere Änderung an
+Motivgedächtnis, Tonbindungen, Profilen oder dem offenen CUSTOM-Fall begonnen.

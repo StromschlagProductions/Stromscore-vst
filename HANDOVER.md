@@ -1,4 +1,43 @@
-# Aktuell: Auftrag 15 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
+# Aktuell: harmonische Reaktionsfähigkeit Schritt 1 – fertig zur Hörabnahme
+
+4.12.2026. Branch `develop/musical-responsiveness-step1`. A separat `ba1a059`,
+A+B qualifizierter Produkt-/Teststand `e407a07`, Messdaten-Zwischenstand `876e635`.
+Nachfolgende Änderungen ausschließlich Dokumentation/Nachweise. Release4.0,
+main, regulärer Releasezweig und Tags unberührt. Keine neue musikalische Funktion.
+
+A verhindert unbeabsichtigte Zeitneustarts bei derselben Wendung. B schließt
+neues Material über ein bereits etabliertes Grundton-/Bassfeld an, unter Nutzung
+des vorhandenen Eintrittsindex und der harmonischen Uhr. Keine zufälligen oder
+pauschal übernommenen Slots. Verfasste Bindungs-/Pedal-/Schichtobjekte behalten
+ihre Voraussetzungen; CUSTOM-Einzelfall separat unverändert. Motivkern,
+Stimmführungsverfahren, Sequencer, Profile, Instrumentengrenzen und GUI unverändert.
+
+1.080 neue64-Takt-Läufe A/B/AB plus360 gesicherte Ausgangsläufe,72 weitere
+Rasterkontrollen,24 CUSTOM-Streams exakt alt/neu,24 vollständige Produkt-Reproduktionen.
+B statisch192/192 bytegleich; AB statisch192/192 gleich A. A184/192 gleich alt,
+alle8 Änderungen mit realen identischen Fehlneustarts kausal dokumentiert.
+Schnelle X-Fahrt: Slot0 Median Barry98,83→89,84%, Williams93,75→71,88%;
+langsame Rechteckfahrt Barry93,75→69,14%, Williams83,98→68,75%.
+Keine Quotenvorgabe. Lange Anfangsfelder und komplexe geschützte Objekte bleiben
+teilweise beharrlich. Musikalische Qualität erst nach Anwender-Hörtest bewerten.
+
+Lokal: Kernprüfung alle8 Stile/12 Tonarten/ungerade Takte/Swing/Blöcke/Seek/Loop,
+12/12 tatsächliche Prozessorprüfungen einschließlich Live/Export,2/2 gezielte
+Sequencer-/Übergangsprüfungen. Keine neue vollständige Linux-/Sanitizer-Abnahme.
+Windows47383667139 für e407a07 SUCCESS:35/35 Tests,9/9LIVE,7/7Paket,pluginval8.
+Tatsächliches Artefakt zurückgeladen, SHA256/CRC/WindowsAMD64/Version/DEV geprüft.
+
+Download https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47383667139/artifacts/15868626468
+Inneres ZIP Stromscore-v4.0-DEV-e407a07-Windows-VST3.zip
+SHA256 4d9fe39a744ab1ad659cd50aaab4250bf4815e7a5f3aa93938be774fb9d15a61
+Bericht docs/development/4.0/HARMONIC_RESPONSIVENESS_STEP1.md
+Anleitung docs/development/4.0/TESTBUILD_HARMONIC_RESPONSIVENESS_STEP1.md
+MIDI/Rohdaten/Prüfungen docs/development/4.0/responsiveness-step1/
+
+Entwicklungsstopp. Keine weiteren Motive, Bindungsänderungen oder CUSTOM-Korrekturen
+vor der praktischen musikalischen Abnahme beginnen.
+
+# Historisch: Auftrag 15 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 
 Branch `develop/stromscore-4.0`, Basis c59ccbd, Version4.0DEV. Auftrag vollständig
 unter docs/development/4.0/auftrag15/REQUEST.md. Runtime-Zwischenstände8894562,
