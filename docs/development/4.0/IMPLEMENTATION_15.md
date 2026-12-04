@@ -130,6 +130,10 @@ Konkrete physische Beispiele, C4=MIDI60:
   A4/MIDI69 klingt von q0 über q32 bis q40 ohne Neuanschlag weiter.
   Vorher OFF/ON auf A4. Beim kürzeren Schlagwechsel bleibt A4 ebenfalls geeignet;
   bei zwei Takten ist stattdessen E5 der passende tatsächlich gehaltene Ton.
+  Im selben Vier-Takt-Beispiel fiel LF-CC11 vorher innerhalb der nächsten halben
+  Sekunde auf 50; jetzt bleibt es bei 127. CC1 bleibt bei 47–49 statt des vorherigen
+  Neueinsatz-Abfalls bis 26. Dies ist ein konkreter Gestenanschlussnachweis,
+  keine neue CC-Kurve oder allgemeine Vorgabe eines konstanten Dynamikwertes.
 - Tatsächlich gehaltene Barry-Fläche→Dark Synth, vier Takte: C4 kann weiterklingen.
   Bei kurzem Schlagbudget ist ein geordneter Kontrast ohne geeigneten Liegeton zulässig.
 - Morricone dunkel→hell: vorhandene E4-/A5-Bindung bleibt erhalten; kompletter

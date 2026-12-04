@@ -1,0 +1,42 @@
+{
+  "before": {
+    "1": {
+      "last_at_or_before": [
+        921600,
+        42
+      ],
+      "min_next_half_second": 26,
+      "max_next_half_second": 42,
+      "changes_next_half_second": 5
+    },
+    "11": {
+      "last_at_or_before": [
+        921600,
+        120
+      ],
+      "min_next_half_second": 50,
+      "max_next_half_second": 120,
+      "changes_next_half_second": 12
+    }
+  },
+  "after": {
+    "1": {
+      "last_at_or_before": [
+        898200,
+        47
+      ],
+      "min_next_half_second": 47,
+      "max_next_half_second": 49,
+      "changes_next_half_second": 2
+    },
+    "11": {
+      "last_at_or_before": [
+        14400,
+        127
+      ],
+      "min_next_half_second": 127,
+      "max_next_half_second": 127,
+      "changes_next_half_second": 0
+    }
+  }
+}

@@ -37,6 +37,15 @@ report=dict(baseline='c59ccbd',renders_per_side=79,bars_per_render=24,
  complete_physical_ledgers_balanced=158,all_captured_material_unchanged=True,
  state_observation_resolution_ms=10,raw_events_sample_exact=True,comparisons=results)
 (v/'COMPARISON.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n')
+cc_continuity={}
+for label,old in [('before',True),('after',False)]:
+ cc_continuity[label]={}
+ for cc in (1,11):
+  points=[(int(e['sample']),int(e['value'])) for e in rows('c06-g3','events',old) if int(e['type']) and int(e['output'])==0 and int(e['note'])==cc]
+  last=[p for p in points if p[0]<=921600][-1]
+  span=[last]+[p for p in points if 921600<p[0]<945600]
+  cc_continuity[label][cc]=dict(last_at_or_before=last,min_next_half_second=min(p[1] for p in span),max_next_half_second=max(p[1] for p in span),changes_next_half_second=len(span)-1)
+(v/'CC_CONTINUITY.json').write_text(json.dumps(cc_continuity,indent=2)+'\n')
 chosen=['c06-g0','c06-g3','c07-g0','c18-g0','c18-g3','c09-g0','c02-g3','c05-g0','c17-g3']
 readme='''STROMSCORE 4.0 DEV / Auftrag 15 – MIDI-A/B-Hörvergleich
 
@@ -94,7 +103,11 @@ try:
     es=rows(name,'events',old);gs=gates(name,old)
     r=(b if old else a)[name]['requests'][0];end=max(20,r.get('adopt_sample',504000)/48000+4.8)
     for start,stop,key,o in gs:
-     if o in (0,2):axs[0,col].plot([start,stop],[key,key],lw=2,color='royalblue' if o==0 else 'darkorange')
+     if o in (0,2):
+      color='royalblue' if o==0 else 'darkorange'
+      axs[0,col].plot([start,stop],[key,key],lw=2,color=color)
+      axs[0,col].plot(start,key,'o',ms=4,color=color)
+      axs[0,col].plot(stop,key,'x',ms=4,color=color)
     for ctrl,color in ((1,'purple'),(11,'green')):
      pts=[(int(e['sample'])/48000,int(e['value'])) for e in es if int(e['type']) and int(e['output'])==0 and int(e['note'])==ctrl]
      if pts:axs[1,col].step(*zip(*pts),where='post',color=color,label=f'LF CC{ctrl}')
@@ -105,7 +118,7 @@ try:
     axs[0,col].set_title('BEFORE c59ccbd' if old else 'AFTER Auftrag 15')
     axs[1,col].set_ylim(0,130);axs[1,col].set_xlabel('Sekunden');axs[1,col].legend(fontsize=8)
    axs[0,0].set_ylabel('MIDI-Tonhöhe LF blau / LB orange');axs[1,0].set_ylabel('Controllerwert')
-   fig.suptitle(name+' – '+a[name]['label']+' / '+a[name]['grid']);fig.tight_layout();pdf.savefig(fig);plt.close(fig)
+   fig.suptitle(name+' – '+a[name]['label']+' / '+a[name]['grid']+'\nKreis = Note-on, Kreuz = Note-off');fig.tight_layout();pdf.savefig(fig);plt.close(fig)
 except ImportError:
  raise SystemExit('matplotlib required for reproducible plots')
 print('79 pairs checked; 33/36 normal streams unchanged; 9 MIDI pairs and plots written')
