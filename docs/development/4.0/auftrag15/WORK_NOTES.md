@@ -7,7 +7,10 @@ Referenzen geprüft. Bericht IMPLEMENTATION_15.md, neun MIDI-A/B-Paare und PDF
 erstellt. Die nachfolgenden historischen Notizen beschreiben Zwischenstände;
 maßgeblich sind finale XML/COMPARISON/STATIONARY128 und der Abschlussbericht.
 Produkt-/Nachweisstand2d03a89 gepusht; gemeinsamer Windows-Lauf47286385643
-läuft mit dev_targeted/publish=false. Erst tatsächliches Ergebnis als bestanden melden.
+mit dev_targeted/publish=false erfolgreich:33/33 CTests,9/9LIVE,7/7Paketprüfer,
+pluginvalStrictness8 SUCCESS. Artefakt15819150587 tatsächlich rückgeladen und
+CRC/SHA/x64/Version erneut geprüft. Resultat/Originalnachweise unter validation/windows,
+Download/Anleitung in TESTBUILD_15.md. Stopp zur akustischen Anwenderabnahme.
 
 Basis c59ccbd, Aufgabe vollständig in REQUEST.md. Stand der Arbeit: Umsetzung und gezielte Prüfung laufen; noch keine technische oder musikalische Schlussabnahme behauptet.
 

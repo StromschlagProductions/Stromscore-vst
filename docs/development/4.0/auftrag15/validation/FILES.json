@@ -266,5 +266,73 @@
   "midi/c18-g3.mid": {
     "bytes": 8106,
     "sha256": "588bfc9958edbacb180627fc3ee570574f6f99c16c85c00b12ab96a8b398bcbf"
+  },
+  "windows/ARTIFACTS.json": {
+    "bytes": 3029,
+    "sha256": "35558a2131f2341883771f592dc960c0744ad0182b00f9204b8a1abbbceb4b62"
+  },
+  "windows/INSTALL_ZIP_CONTENTS.txt": {
+    "bytes": 129,
+    "sha256": "4fa6f73530f2b3cc9617d16bbdfd2e743b799f57d44555a51f81eb8d7a56b007"
+  },
+  "windows/INSTALL_ZIP_SHA256.txt": {
+    "bytes": 112,
+    "sha256": "a5f4282aacfbcaeb1a6c7efa0159830e6c3e2ca1cde3208b0064ad1c75edd401"
+  },
+  "windows/JOBS.json": {
+    "bytes": 5977,
+    "sha256": "0fe39473f33cd53b5ae5e2ea87def99e6e8af1d6b9dad52da512c68b241f0f9d"
+  },
+  "windows/LastTest.log": {
+    "bytes": 35813,
+    "sha256": "a5693decbe61ded3cd3d8d4a5d5f9a8014d705ddd49d5cb6387bd6c4de518eb7"
+  },
+  "windows/PACKAGE_VALIDATION.txt": {
+    "bytes": 174,
+    "sha256": "a50938aad62c2418a26e0091495a068ed9c14110a7f61602a3a4e1f1ab5c4c7c"
+  },
+  "windows/PLUGINVAL_LOGS.zip": {
+    "bytes": 2405,
+    "sha256": "1aa5cdeba4549656aaafcf9009e9a70fb2b3d771a571efddc7750dc35280f54a"
+  },
+  "windows/RESULT.json": {
+    "bytes": 997,
+    "sha256": "86fb32e86783666b66a544e996d16682ff42de7634fdb198381f6e8f268c856b"
+  },
+  "windows/RUN.json": {
+    "bytes": 14259,
+    "sha256": "57a19596b9e5f8917f1dc9f3589f2a6c7edd79d9009978d9c434ef97e52adc24"
+  },
+  "windows/TARGETED_CHECKS.zip": {
+    "bytes": 752106,
+    "sha256": "aae071a1917f06053bea993b3ec43fb5f74690b80cf370e205d5c559e757c456"
+  },
+  "windows/WINDOWS_LOG.txt": {
+    "bytes": 122365,
+    "sha256": "98ae77f68149215f71a8d39641b6a7f2e09aa54800d4ec8ffa2a5bef16aa8e25"
+  },
+  "windows/live-results.json": {
+    "bytes": 846,
+    "sha256": "5a069832569da537333d0efeb024f33706382ac1543476ab0f12b854a375d3bc"
+  },
+  "windows/pluginval-Stromscore.vst3_20261204T072111.177Z.txt": {
+    "bytes": 7868,
+    "sha256": "9450525f5f56bac999fd81fdf1dfa0f460fb5a5bcb49331e10e5b41d2c935db2"
+  },
+  "windows/pluginval-stdout.txt": {
+    "bytes": 8128,
+    "sha256": "9ac1aa5545a6b88da9341688349645736f4b1b558e1d654eb7176eb1bcc5c858"
+  },
+  "windows/results.xml": {
+    "bytes": 16641,
+    "sha256": "a4af331ff21b54da2b1b83cff26eb2fbeeafe78b8908090bf67b2d93390f0bb9"
+  },
+  "windows/source-trees.txt": {
+    "bytes": 126,
+    "sha256": "85607dd59541c887c0482c15898f93936939f77d5258be35c0b9ce58d1825819"
+  },
+  "windows/tests.json": {
+    "bytes": 20358,
+    "sha256": "3dff4fae4cd1c38221aaede539b07502387d63625d617ab01ccdc1b58d8b5f5c"
   }
 }

@@ -1,9 +1,11 @@
 # Auftrag 15 – Organische musikalische Übergänge
 
 4. Dezember 2026. Branch `develop/stromscore-4.0`, Ausgangspunkt `c59ccbd`.
-Version **4.0 DEV**. Umsetzung und gezielte lokale Prüfung abgeschlossen.
-Der gemeinsame Windows-Build wird separat in `TESTBUILD_15.md` nachgewiesen;
-zum Zeitpunkt dieses Berichts noch nicht als bestanden behauptet.
+Version **4.0 DEV**. Umsetzung und gezielte lokale/Windows-Prüfung abgeschlossen.
+Produkt-/Teststand **2d03a89**, nachfolgende Ergänzungen ausschließlich Dokumentation.
+Der gemeinsame geprüfte Windows-Build und Download sind in
+[TESTBUILD_15.md](TESTBUILD_15.md) nachgewiesen: 33/33 gezielte CTests, 9/9 LIVE,
+pluginval Strictness8 SUCCESS, 7/7 Paketprüfer und rückgeladenes ZIP geprüft.
 Eine akustische Anwenderabnahme steht aus.
 
 ## Tatsächlich implementiert
@@ -182,9 +184,9 @@ gegen `renderMidiFile()` bei allen vier WECHSEL-Werten und 128/1024 Samples.
 - Katalog, normale Auswahlgewichte, Dichte, Expression-Modell, LIVE-Partnerrepository,
   Version und musikalische Favoritenformate wurden nicht geändert.
 
-Keine vollständige Linux-/Sanitizer-Abnahme wiederholt. Ein gemeinsamer Windows-
-DEV-Build mit gezielter Prüfung, Paketprüfung und pluginval Strictness 8 ist der
-beauftragte Abschluss; seine tatsächlichen Resultate stehen im Testbuild-Bericht.
+Keine vollständige Linux-/Sanitizer-Abnahme wiederholt. Der gemeinsame Windows-
+DEV-Build mit gezielter Prüfung, Paketprüfung und pluginval Strictness 8 ist
+erfolgreich abgeschlossen; Originalergebnisse stehen im Testbuild-Bericht.
 
 ## Grenzen und Hörabnahme
 

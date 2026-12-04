@@ -1,4 +1,4 @@
-# Aktuell: Auftrag 15 – lokale Prüfung abgeschlossen, Windows-Abschluss ausstehend
+# Aktuell: Auftrag 15 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
 
 Branch `develop/stromscore-4.0`, Basis c59ccbd, Version4.0DEV. Auftrag vollständig
 unter docs/development/4.0/auftrag15/REQUEST.md. Runtime-Zwischenstände8894562,
@@ -9,9 +9,16 @@ Bericht: docs/development/4.0/IMPLEMENTATION_15.md. Finale lokale3/3+11/11,
 Zeitkorrekturen. CUSTOM vierWechselraster, tatsächliche LF/LB-Übernahme,
 unveränderte Sequencer-Phase und Custom-Unruhe80–100 implementiert.
 Nachweise/MIDI/PDF/Hashes unter auftrag15/validation. Keine weitere Musikfunktion.
-Windows-Workflow47286385643 läuft für2d03a89 mit dev_targeted/publish=false,
-33gezielteTests+9LIVE+Paket+pluginval8. Noch keinen Windows-Erfolg behaupten.
-Ergebnis/Download in TESTBUILD_15.md sichern, dann Stopp zur Anwender-Hörabnahme.
+Windows-Workflow47286385643 für2d03a89 mit dev_targeted/publish=false erfolgreich:
+33/33gezielteTests,9/9LIVE,7/7Paketprüfer,pluginvalStrictness8 SUCCESS. Tatsächlich
+hochgeladenes ZIP rückgeladen, CRC/Prüfsumme/x64/Version erneut geprüft.
+Download https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47286385643/artifacts/15819150587
+Inneres ZIP Stromscore-v4.0-DEV-2d03a89-Windows-VST3.zip
+SHA2564fefd2f69eb8c9de16fa00ca644a94f3e4c1c480459bbf35d1b865c9c6a0b6d4
+Ergebnis/Anleitung in docs/development/4.0/TESTBUILD_15.md, Originalnachweise unter
+auftrag15/validation/windows. Nachfolgende Commits ausschließlich Doku/Nachweise,
+Produkt-/Testquellbäume2d03a89 unverändert. KeinRelease/Tag/Partnerrepoeingriff.
+Stopp zur Anwender-Hörabnahme; keine technische Prüfung als akustische Freigabe ausgeben.
 
 ## Historisch: Auftrag 13
 

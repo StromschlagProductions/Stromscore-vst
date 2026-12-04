@@ -1,0 +1,23 @@
+{
+  "run_id": 47286385643,
+  "run_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47286385643",
+  "head_sha": "2d03a89adc5de1e630b3808be75576a0cdd5f636",
+  "source_tree": "b1aff771b600d745012aaba177aca2966170cd3b",
+  "data_tree": "6cf815d42fa7f3a27e29eed43520d9abf84c97ed",
+  "conclusion": "success",
+  "windows_tests": 33,
+  "windows_failures": 0,
+  "windows_test_seconds": 325.267067,
+  "live_groups": 9,
+  "pluginval_strictness": 8,
+  "pluginval_success": true,
+  "package_checker_unit_tests": 7,
+  "downloaded_artifact_revalidated_locally": true,
+  "install_zip": "Stromscore-v4.0-DEV-2d03a89-Windows-VST3.zip",
+  "install_zip_sha256": "4fefd2f69eb8c9de16fa00ca644a94f3e4c1c480459bbf35d1b865c9c6a0b6d4",
+  "artifact_download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47286385643/artifacts/15819150587",
+  "expires_at": "2027-01-03T07:21:33Z",
+  "musical_hearing_approved": false,
+  "release_created": false,
+  "tag_created": false
+}
