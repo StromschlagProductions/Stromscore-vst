@@ -118,8 +118,8 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
     layout.add (std::make_unique<AudioParameterFloat> (ParameterID { "swing", 1 }, "Swing", NormalisableRange<float> (0.0f, 1.0f), 0.0f, percent()));
     layout.add(std::make_unique<AudioParameterFloat>(ParameterID{"dichte",1},"Dichte",NormalisableRange<float>(0.f,1.f),1.f,percent()));
     layout.add(std::make_unique<AudioParameterFloat>(ParameterID{"customUnruhe",1},"Custom Unruhe",NormalisableRange<float>(0.f,1.f),0.f,
-        AudioParameterFloatAttributes{}.withStringFromValueFunction([](float v,int){return String(juce::roundToInt(stromscore::customUnrestDisplay(v)));})
-        .withValueFromStringFunction([](const String& v){return stromscore::customUnrestValue(v.getFloatValue());})));
+        AudioParameterFloatAttributes{}.withStringFromValueFunction([](float v,int){const auto d=stromscore::customUnrestDisplay(v);return std::abs(d-juce::roundToInt(d))<.001f?String(juce::roundToInt(d)):String(d,1);})
+        .withValueFromStringFunction([](const String& v){return stromscore::customUnrestValue(v.replaceCharacter(',','.').getFloatValue());})));
     layout.add(std::make_unique<AudioParameterBool>(ParameterID{"harmonyLock",1},"Harmonie halten",false));
     const auto signedPercent = AudioParameterFloatAttributes()
         .withStringFromValueFunction ([] (float v, int) { const int p = roundToInt (v * 100.0f); return (p > 0 ? "+" : p < 0 ? String (CharPointer_UTF8 ("\xe2\x88\x92")) : String (CharPointer_UTF8 ("\xc2\xb1"))) + String (std::abs (p)) + " %"; })

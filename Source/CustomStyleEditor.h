@@ -73,8 +73,8 @@ public:
         editMode.onClick=[this]{setJam(false);};jamMode.onClick=[this]{setJam(true);};
         unrest.setComponentID("custom-unrest");unrest.setSliderStyle(juce::Slider::RotaryHorizontalVerticalDrag);unrest.setTextBoxStyle(juce::Slider::TextBoxBelow,false,78,20);
         unrest.setMouseDragSensitivity(50);
-        unrest.textFromValueFunction=[](double v){return juce::String(juce::roundToInt(stromscore::customUnrestDisplay(static_cast<float>(v))));};
-        unrest.valueFromTextFunction=[](const juce::String& v){return stromscore::customUnrestValue(v.getFloatValue());};
+        unrest.textFromValueFunction=[](double v){const auto d=stromscore::customUnrestDisplay(static_cast<float>(v));return std::abs(d-juce::roundToInt(d))<.001f?juce::String(juce::roundToInt(d)):juce::String(d,1);};
+        unrest.valueFromTextFunction=[](const juce::String& v){return stromscore::customUnrestValue(v.replaceCharacter(',','.').getFloatValue());};
         unrestLabel.setText("UNRUHE",juce::dontSendNotification);unrestLabel.setJustificationType(juce::Justification::centred);
         unrest.setTooltip(utf("Custom-Unruhe 80–100: 80 erhält die gespeicherte Spielart, 100 bedeutet maximale Zusatzspannung. Kein normaler Z-Wert."));
         unrestAttachment=std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(processor.apvts,"customUnruhe",unrest);

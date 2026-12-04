@@ -9,6 +9,7 @@ namespace stromscore::composition {
 // not another clock, instrument state or mutable copy of a target identity.
 struct RoleHandover {
  std::optional<Tick> retireAt;
+ bool completeCell=false;
 };
 struct MaterialHandover {
  Tick requested{};

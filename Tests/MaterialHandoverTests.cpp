@@ -9,6 +9,16 @@ using namespace stromscore::composition;
 using namespace stromscore::musicaltime;
 namespace stromscore {struct ExecutionTestAccess {
  static Tick deadline(Tick at,const Settings& s){return Generator::changeDeadline(at,s);}
+ static bool earlierSequenceEntry(Generator& g,const Settings& s){
+  auto& use=g.sequences[1];if(!use.source)return false;
+  const auto* saved=g.cur;g.cur=&s;const auto cycle=use.source->cycle();
+  // A pre-existing independent performer can have acquired its cell outside
+  // the current scene. Test a validated nonzero phase/age, not a catalog index.
+  for(auto delta:{cycle+Tick{120},cycle}){auto candidate=use;candidate.origin-=delta;
+   const auto start=candidate.origin+cycle*((g.nowTime-candidate.origin)/cycle);
+   if(g.sequenceFits(candidate,start,s,OutArp)){use=candidate;g.cur=saved;return true;}
+  }g.cur=saved;return false;
+ }
 };}
 using MidiRow=std::tuple<int64_t,int,int,int,int,int>;
 static CustomIdentity capture(ProfileId profile,float x,float y,float z){
@@ -66,9 +76,30 @@ static Performance perform(const CustomIdentity& a,const CustomIdentity& b,int g
  p.events.resize(performanceSize);p.heldPad=held;
  return p;
 }
+static void independentPhase(){
+ const auto a=capture(ProfileId::johnCarpenter,.15f,.85f,.8f);auto b=a;b.x+=.001f;b.id=customIdentityHash(b);CHECK(b.id!=a.id);
+ Settings s;selectStyle(s,a.idea.profile);s.customField=true;s.favorite=a;s.seed=0;s.scene=false;s.automaticDevelopment=true;s.z=a.z;s.change=ChangeBeat;s.melody=false;
+ auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();bool checked=false;std::map<std::pair<int,int>,int> ledger;
+ auto run=[&](int at){out->clear();{NoAllocations guard;g->process({true,at/28800.,100,48000},s,480,*out);}CHECK(!out->overflow);
+  for(int i=0;i<out->size;++i){const auto& e=out->events[i];if(e.type)continue;auto& n=ledger[{e.channel,e.note}];if(e.velocity)CHECK(++n==1);else CHECK(--n==0);}};
+ for(int at=0;at<8*115200&&!checked;at+=480){run(at);
+  const auto settings=g->customPlanningSettings(s);
+  if(a.idea.sequences[1]>0&&ExecutionTestAccess::earlierSequenceEntry(*g,settings)){
+   const auto old=g->inspectSequences()[1];s.favorite=b;
+   for(int next=at+480;next<at+2*28800;next+=480){run(next);if(g->customIdentityInUse()==b.id){
+    CHECK(g->inspectSequences()[1].source==old.source&&g->inspectSequences()[1].origin==old.origin);checked=true;break;}}
+   CHECK(checked);
+  }
+ }CHECK(checked);out->clear();g->process({false,0,100,48000},s,480,*out);
+ for(int i=0;i<out->size;++i){const auto& e=out->events[i];if(!e.type&&!e.velocity){auto& balance=ledger[std::make_pair(int(e.channel),int(e.note))];CHECK(--balance==0);}}
+ for(auto [key,n]:ledger)CHECK(n==0);
+}
 int main(){
+ independentPhase();
  Settings metric;metric.change=ChangeBeat;CHECK(ExecutionTestAccess::deadline(Tick{16800},metric)==18*quarter);
  metric.change=Change4Bars;CHECK(ExecutionTestAccess::deadline(Tick{16800},metric)==32*quarter);
+ metric.change=99;CHECK(ExecutionTestAccess::deadline(Tick{16800},metric)==32*quarter);
+ metric.change=-1;CHECK(ExecutionTestAccess::deadline(Tick{16800},metric)==18*quarter);
  for(int n:{3,5,7}){metric.meterNum=n;metric.meterDen=8;
   for(int grid=0;grid<4;++grid){metric.change=grid;const auto bar=Meter::from(n,8).len*sixteenth;
    const auto at=4*bar+Tick{111};const auto due=ExecutionTestAccess::deadline(at,metric);CHECK(due>=at&&due<=at+4*bar);

@@ -300,7 +300,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -544,7 +544,7 @@ public:
         while (numActive > 0) removeActive (numActive - 1, offset, out);
         independentPedal={};
         bassHandover={};
-        favoriteReconciling=false;favoritePreviousSequences={};favoritePreviousHarmony={};
+        favoriteReconciling=false;favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};
     }
 
     void process (const Transport& t, const Settings& sIn, int numSamples, EventList& out, int eventBegin=0, double musicalEnd=std::numeric_limits<double>::infinity(), double eventOrigin=std::numeric_limits<double>::quiet_NaN())
@@ -2181,13 +2181,14 @@ private:
     static musicaltime::Tick changeDeadline(musicaltime::Tick at,const Settings& s)
     {
         const auto m=Meter::from(s.meterNum,s.meterDen);
+        const int grid=std::clamp(s.change,0,kNumChangeGrids-1);
         const auto bar=musicaltime::sixteenth*m.len;
         const auto first=bar*floorDiv(at.value,bar.value);
-        if(s.change==ChangeBeat){
+        if(grid==ChangeBeat){
             for(int i=0;i<m.numGroups;++i){const auto next=first+musicaltime::sixteenth*m.groupStart[i];if(next>=at)return next;}
             return first+bar;
         }
-        const auto span=bar*(s.change==Change2Bars?2:s.change==Change4Bars?4:1);
+        const auto span=bar*(grid==Change2Bars?2:grid==Change4Bars?4:1);
         return span*(-floorDiv(-at.value,span.value));
     }
 
@@ -2827,7 +2828,7 @@ private:
         int bass=-1,root=0,type=Min;
     } heardHarmony,favoritePreviousHarmony;
     // Small scene-local ledger for revisiting the last 64 performed boundaries.
-    struct HarmonicEntryRecord { musicaltime::Tick begin{};int target=-1;HeardHarmony heard; };
+    struct HarmonicEntryRecord { musicaltime::Tick begin{};int target=-1;HeardHarmony heard;int chord=-1; };
     std::array<HarmonicEntryRecord,64> harmonicEntries {};
     unsigned harmonicEntryNext=0;
     bool harmonicChase=false;
@@ -2869,7 +2870,7 @@ private:
             const auto eventIndex=floorDiv(entry->begin.value,musicaltime::sixteenth.value);
             mix(static_cast<int>(eventIndex));mix(static_cast<int>(eventIndex>>32));
             mix(entry->heard.pad.n);for(int i=0;i<entry->heard.pad.n;++i)mix(entry->heard.pad.notes[i]);
-            mix(entry->heard.bass);mix(entry->heard.root);mix(entry->heard.type);}
+            mix(entry->heard.bass);mix(entry->heard.root);mix(entry->heard.type);if(entry->chord>=0)mix(entry->chord);}
 
         const auto* source=findHarmonyTemplate(W().id);
         bool authored=source&&source->voicings[0].count&&s.genre==GenreScore&&!s.custom
@@ -2970,7 +2971,9 @@ private:
             for(int i=0;i<previous.pad.n;++i)previous.pad.notes[i]-=oct;
             previous.hasBass=entry->heard.bass>=0;
             previous.bass=entry->heard.bass-12*s.octave[kBass];
-            const int index=p.chordIdx*2;
+            // A Custom entry can be inside an existing harmonic phase. Record
+            // its actual slot; a future motif preview must not choose that slot.
+            const int index=(entry->chord>=0?entry->chord:chordBase)*2;
             entryVoicingIndex=index;
             const auto chord=chords[index];
             previous.resolution=composition::dominantResolution(entry->heard.root,
@@ -3653,7 +3656,7 @@ private:
         if(favoriteReconciling&&s.genre==GenreScore&&!s.custom
             &&(favoritePreviousHarmony.pad.n||favoritePreviousHarmony.bass>=0)){
             const auto begin=std::max(locate(time).phraseStartTime,wendungTime);
-            harmonicEntries[harmonicEntryNext++%harmonicEntries.size()]={begin,current,favoritePreviousHarmony};
+            harmonicEntries[harmonicEntryNext++%harmonicEntries.size()]={begin,current,favoritePreviousHarmony,locate(time).chordIdx};
             planValid=false;
         }
         captureHarmonyLock(s,s.z);

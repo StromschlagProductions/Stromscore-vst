@@ -14,6 +14,9 @@ static int testCustomJamProcessor(){
  auto p=std::make_unique<StromscoreProcessor>();juce::String error;CHECK(p->loadCustomField(juce::File(STROMSCORE_TEST_SOURCE_DIR).getChildFile("docs/development/4.0/auftrag08/validation/BEST_OF_TEST.stromscore-field"),error));
  const auto l=p->customLibrary();const auto immutable=stromscore::customstyle::libraryState(l).toXmlString();CHECK(l.fields[l.active].points.size()==8);
  setParam(*p,"komponist",8);setParam(*p,"aufbau",0);setParam(*p,"unruhe",0);setParam(*p,"dichte",1);
+ CHECK(p->apvts.getParameter("customUnruhe")->getText(.525f,32)=="90.5");
+ CHECK(std::abs(p->apvts.getParameter("customUnruhe")->getValueForText("90.5")-.525f)<.0001f);
+ CHECK(std::abs(p->apvts.getParameter("customUnruhe")->getValueForText("90,5")-.525f)<.0001f);
  int changed=0;
  for(const auto& point:l.fields[l.active].points){setParam(*p,"faerbung",point.x);setParam(*p,"intensitaet",point.y);setParam(*p,"customUnruhe",0);const auto before=run(*p,16,512);CHECK(p->customMaterialInUse().id==point.material.id);
   setParam(*p,"customUnruhe",1);const auto after=run(*p,16,512);CHECK(p->customMaterialInUse().id==point.material.id);CHECK(p->currentSettings().favorite.id==point.material.id&&p->currentSettings().z==0);if(after!=before)++changed;
