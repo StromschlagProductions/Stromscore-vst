@@ -38,3 +38,18 @@ des Zustands erfolgt alle 0,25 Viertelnoten; die MIDI-Ereignisse sind samplegena
 Zustandsanteile sind keine Messung akustischer Klangqualität. Eine angezeigte
 Wendung oder ein erreichter Slot wird nicht automatisch als hörbarer Kontrast
 gezählt: zusätzlich werden die tatsächlich ausgegebenen Noten ausgewertet.
+
+Weitere Nachweise: `grids.py BINARY` ergänzt die drei langsameren Wechselraster
+mit kausal passenden statischen Gegenläufen. `static_clock.py BASELINE_CLOCK`
+prüft alle acht geänderten statischen Kontrollen anhand der tatsächlichen alten
+identischen Neustarts. Das CLOCK-Prüfprogramm wird mit dem vorhandenen
+`prepare.py 2d03a89 TEMP --ablation clock` und `probe.cpp` gebaut.
+
+Die abschließend bewahrte CUSTOM-Eintrittsregel ist nur in CUSTOM aktiv.
+Der endgültige Produktquellstand e407a07 wurde zusätzlich in 24 vollständigen
+Normalspuren (alle acht Stile, statisch/großer Sprung/X-Fahrt) erneut gegen die
+Vergleichsserie geprüft: `FINAL_SOURCE_REPRO.json`, alle Daten exakt gleich.
+Die getrennte CUSTOM-Serie verwendet den endgültigen Quellstand und entspricht
+in 24 Fällen exakt dem gesicherten Ausgangsstand. In der Hauptserie bleibt
+`chordBase` vor dem ersten Eingriff 0; die B-Diagnose bewahrt bei identischen
+Auswahlen außerdem die frühere, etwa nach Ruhephasen mögliche Basis.

@@ -1,0 +1,116 @@
+{
+  "product_commit": "e407a073b815294ec4fab7e4e4d9ea242c2d223b",
+  "baseline": "2d03a89",
+  "A_commit": "ba1a059665be1dab3416fb09b03394f635cf96e4",
+  "new_renders_per_variant": 360,
+  "variants": [
+    "A",
+    "B",
+    "AB"
+  ],
+  "baseline_reused": true,
+  "source_changes": [
+    "Source/CompositionCore.h",
+    "Source/ScoreEngine.h"
+  ],
+  "checks": {
+    "local_core": "passed: 8 styles, 12 keys, 3/8 5/8 7/8, swing, blocks, seek/loop, balanced claims, no C++ allocations",
+    "actual_processor": "12/12 passed, including live/export and C heap checks",
+    "custom": "24/24 exact baseline MIDI matches",
+    "phase_and_handover": "2/2 passed",
+    "static": "B 192/192 exact to baseline; AB 192/192 exact to A; eight A corrections individually traced",
+    "final_source_reproduction": "24/24 exact full state+MIDI traces"
+  },
+  "time_basis": "960 PPQ",
+  "sample_rate": 48000,
+  "bpm": 100,
+  "key": 2,
+  "windows_run": 47383667139,
+  "windows_state": "in progress",
+  "official_release_unchanged": true,
+  "additional_grid_renders": 72,
+  "tree_hashes": {
+    "Source": "032034d7a2eb576c43b97ba6a96ef1787365cd52",
+    "data": "6cf815d42fa7f3a27e29eed43520d9abf84c97ed",
+    "Tests": "0265a9586b8d2f922303a9ce6e7eabf885d500f0",
+    ".github/workflows": "c59f94ea7520fdc3e727b850ce68b47cde2cba55"
+  },
+  "files": {
+    "results/STATIC_REGRESSION.json": {
+      "bytes": 3188,
+      "sha256": "8a37f904f40ab3221c0317b53b51cad3f043cf7525416efc910f67ab89fcefdc"
+    },
+    "results/B_SUMMARY.json": {
+      "bytes": 5491636,
+      "sha256": "1733c560e99414b8bc1212651aae65ce9bba284a35b78dc8198f49be5d903d9a"
+    },
+    "results/COMPARISON.json": {
+      "bytes": 843073,
+      "sha256": "38e034b6ac6f21526c4e761f01e8ab240200551b4cd09a530633960877edad90"
+    },
+    "results/GRID_CONTROL_RAW.zip": {
+      "bytes": 1357772,
+      "sha256": "75579a52cb57e5490bfc6fe7a6ac675a63e6fc063b4c3243893cdc9f771e5786"
+    },
+    "results/B_RAW.zip": {
+      "bytes": 7430778,
+      "sha256": "c4852776e5b1ff28c408108487302850861cf99a40d118a0dac6bc0b38e285d8"
+    },
+    "results/COMPARISON.csv": {
+      "bytes": 197217,
+      "sha256": "5c0ab29a46cc5642de10e08e4080cbba4be2a200579eac0c7fcd8bcc58447f0c"
+    },
+    "results/AB_SUMMARY.json": {
+      "bytes": 5487782,
+      "sha256": "6bfc6df54507875bf4d239b887caf400d45ae905b983d3829e8959ba3a4d5e64"
+    },
+    "results/MEDIANS.json": {
+      "bytes": 73356,
+      "sha256": "65471d79426e174fd575dfe988b2064bddeed4eb9c41814a28844541419f18d0"
+    },
+    "results/STATIC_CLOCK_RAW.zip": {
+      "bytes": 201640,
+      "sha256": "478565cc19a052eb8d567ccbf490f39bb9e6d56238777f51c34ec86cb143acb1"
+    },
+    "results/MUSICAL_EXAMPLES.json": {
+      "bytes": 130479,
+      "sha256": "2c89925b2882e73f1efc327a853ac8ccdb61e83bac498faf5475f5783ece1b5a"
+    },
+    "results/AB_RAW.zip": {
+      "bytes": 7431011,
+      "sha256": "fc72803c75442d5f1c08f91925272d8030a857d0a665e202f833b6f9fb0afa43"
+    },
+    "results/CUSTOM_CONTROL.json": {
+      "bytes": 3627,
+      "sha256": "98f817da1c9611fb0a00b5878e63aa2b2f820924a592ff536f2eeb3d73fc04e7"
+    },
+    "results/GRID_CONTROL.json": {
+      "bytes": 22676,
+      "sha256": "70b8113ed5c2557b64ab02c20850f61b60e0acdf8f295bae503019d17a264e30"
+    },
+    "results/STATIC_CLOCK.json": {
+      "bytes": 4320,
+      "sha256": "6f0a5c8187effd0d30a3d0444c82eb00d523eda52b561a253b429dfb18bfbafd"
+    },
+    "results/FINAL_SOURCE_REPRO.json": {
+      "bytes": 4020,
+      "sha256": "e6128db8c854b0ec94464ffb1e1d895b6f8b572ff25f34cca862d12c6cab48d2"
+    },
+    "results/CUSTOM_CONTROL_RAW.zip": {
+      "bytes": 452752,
+      "sha256": "d59eaf2f0c683abe49a9f5cc00cf14598e7a0997afcc0f60b02a29d93bb0d72e"
+    },
+    "results/A_SUMMARY.json": {
+      "bytes": 5428751,
+      "sha256": "6093d0059f70cf08ec6a657fea04330d5aec3f29564fdc71548e2bb50d0404fe"
+    },
+    "results/MIDI_LISTENING.zip": {
+      "bytes": 105373,
+      "sha256": "b1a4af6fab523d3e2574fbe897a60166f774562327a8e1339978c4fb1dcd24ef"
+    },
+    "results/A_RAW.zip": {
+      "bytes": 7413520,
+      "sha256": "17b0b06bc8fcfcfd839b20580a04bd82ff5e9d526cab18c797d32501f77454f3"
+    }
+  }
+}

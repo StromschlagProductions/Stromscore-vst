@@ -13,6 +13,8 @@ for name,revision in revisions.items():
         assert text.count('if(chosen==previous)return false;')==1
         assert text.count('const auto entry=liveMovement?')==1
         text=text.replace('if(chosen==previous)return false;','').replace('const auto entry=liveMovement?','const auto entry=liveMovement&&chosen!=previous?')
+        text=text.replace('current=chosen;chordBase=entry.first;',
+            'current=chosen;if(chosen!=previous||(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony))chordBase=entry.first;')
         path.write_text(text)
     manifest[name]=dict(revision=revision,headers={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in dest.glob('*.h')})
     binary=dest/'probe'

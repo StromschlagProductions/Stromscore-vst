@@ -1,0 +1,29 @@
+Test project /workspace/work/stromscore-4-build
+      Start  94: ProcessorOwnership
+ 1/12 Test  #94: ProcessorOwnership ................   Passed    0.39 sec
+      Start  97: ProcessorState
+ 2/12 Test  #97: ProcessorState ....................   Passed    2.81 sec
+      Start 101: ProcessorStylesV4
+ 3/12 Test #101: ProcessorStylesV4 .................   Passed    1.22 sec
+      Start 105: ProcessorCustomStyle
+ 4/12 Test #105: ProcessorCustomStyle ..............   Passed    3.96 sec
+      Start 106: ProcessorDensity
+ 5/12 Test #106: ProcessorDensity ..................   Passed    1.38 sec
+      Start 107: ProcessorHarmonyLock
+ 6/12 Test #107: ProcessorHarmonyLock ..............   Passed    0.69 sec
+      Start 108: ProcessorAlternatives
+ 7/12 Test #108: ProcessorAlternatives .............   Passed    1.46 sec
+      Start 110: ProcessorBassTransitions
+ 8/12 Test #110: ProcessorBassTransitions ..........   Passed    0.91 sec
+      Start 111: ProcessorHarmonicResponsiveness
+ 9/12 Test #111: ProcessorHarmonicResponsiveness ...   Passed    1.01 sec
+      Start 114: ProcessorCustomJam
+10/12 Test #114: ProcessorCustomJam ................   Passed    1.14 sec
+      Start 118: ProcessorExpression
+11/12 Test #118: ProcessorExpression ...............   Passed    0.86 sec
+      Start 119: ProcessorCcOutput
+12/12 Test #119: ProcessorCcOutput .................   Passed    2.17 sec
+
+100% tests passed out of 12
+
+Total Test time (real) =  18.03 sec

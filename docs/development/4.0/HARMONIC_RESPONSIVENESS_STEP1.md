@@ -88,3 +88,136 @@ nicht durch künstliche Akkordwechsel oder kürzere Katalogdauern erzwungen.
 Die musikalische Bewertung erfolgt anschließend durch den Anwender in Studio
 One. Motivgedächtnis, Bindungen und weitere Beharrungsmechanismen werden in
 diesem Schritt nicht pauschal verändert.
+
+## Endgültige getrennte Messserie
+
+1.080 neue 64-Takt-Renderings (360 je A/B/A+B) und 360 wiederverwendete
+Ausgangsrenderings wurden paarweise ausgewertet. Alle Notenbilanzen sind
+ausgeglichen. A verändert 54/360 MIDI-Streams gegenüber dem Ausgangsstand,
+B 68/360, A+B 94/360. Der zusätzliche B-Effekt gegenüber A betrifft 68/360.
+Eine Änderung ist hier kein Qualitätsziel, sondern eine überprüfte Abweichung.
+
+Anteil Slot0 in Prozent; Median der drei Seeds, WECHSEL Schlag:
+
+| Situation | Vorher | Nur A | Nur B | A+B | Unterschiedliche Akkorde vorher → A+B |
+|---|---:|---:|---:|---:|---:|
+| Barry, schnelle X-Fahrt | 98.83 | 98.83 | 90.23 | 89.84 | 7 → 10 |
+| Williams, schnelle X-Fahrt | 93.75 | 93.75 | 71.88 | 71.88 | 5 → 12 |
+| Barry, langsame Rechteckfahrt | 93.75 | 93.75 | 69.14 | 69.14 | 11 → 15 |
+| Williams, langsame Rechteckfahrt | 83.98 | 83.98 | 69.14 | 68.75 | 13 → 18 |
+| Barry, schnelle Rechteckfahrt | 100.00 | 100.00 | 85.94 | 85.94 | 8 → 14 |
+| Williams, schnelle Rechteckfahrt | 96.09 | 96.09 | 87.89 | 87.89 | 8 → 14 |
+
+Die X-Fahrt wechselt in vier Viertelnoten von X=.1 nach .9 und zurück;
+Y=.8/Z=.5 bleiben konstant. Die langsame Rechteckfahrt benötigt 16 Viertelnoten
+pro Seite, die schnelle vier. Slotanteile wurden im identischen 0,25-Viertelnoten-
+Beobachtungsraster ermittelt. Es gibt keine gewünschte Zielquote im Generator.
+
+### Statische Entwicklung und notwendige Abweichungen
+
+B allein ist in **192/192** statischen Kontrollstreams bytegleich. A+B ist
+in diesen 192 Fällen jeweils bytegleich zu A. A erhält **184/192** gegenüber
+dem Ausgangsstand. In den übrigen acht Fällen wurde derselbe Neustartfehler
+auch ohne XYZ-Bewegung ausgelöst. Die erste MIDI-Abweichung fällt jeweils
+auf einen im Ausgangsstand tatsächlich protokollierten identischen Neustart.
+`STATIC_CLOCK.json` und die Rohspuren weisen jeden Fall aus; die nachträglich
+protokollierte Ausgangsversion erzeugt unverändert exakt ihre alten MIDI-Daten.
+
+| Statischer Fall | Erste fehlerhafte Wiederwahl | Erste MIDI-Abweichung |
+|---|---:|---:|
+| `s4-r23-c0-g0-m0` | q66, ID50010 | 39.6s |
+| `s0-r7-c9-g0-m0` | q97, ID1016 | 58.2s |
+| `s0-r23-c9-g0-m0` | q97, ID1016 | 58.2s |
+| `s1-r0-c9-g0-m0` | q33, ID30023 | 19.8s |
+| `s1-r7-c9-g0-m0` | q1, ID30023 | 0.6s |
+| `s2-r7-c9-g0-m0` | q1, ID70057 | 0.6s |
+| `s4-r23-c101-g0-m0` | q66, ID50010 | 39.6s |
+| `s7-r23-c103-g0-m0` | q129, ID2024 | 77.4s |
+
+Der reguläre autonome Periodenabschluss bleibt bestehen. Eine fehlende neue
+ID wird nicht zur dauerhaften Blockade autonomer Entwicklung gemacht.
+
+### Konkrete tatsächlich klingende Beispiele
+
+Alle Notenzahlen sind MIDI-Tasten, keine Oktavnamen der jeweiligen Library.
+Tonart D, Seed0, schnelle X-Fahrt; Zeit in Viertelnoten ab Transportstart.
+
+- **Barry, q28:** Vorher beginnt ID30037 erneut in Slot0, D-Dur, Fläche
+  `[62,66,74,81]`, Bass `[50]`. Mit A+B erreicht dieselbe ID Slot1:
+  C-Dur über D, Fläche `[60,67,76,84]`, Bass weiterhin `[50]`. Der charakteristische
+  absteigende Oberklang über dem Pedal wird hörbar. Bei q29 folgt der neue
+  Wunsch ID30045; er wird nicht künstlich bis zum Ende von ID30037 verzögert.
+- **Williams, q20–23:** ID40029 beginnt bei q20 weiterhin mit D-Dur,
+  `[62,69,78,86]`. Der vorausgehende D-Bezug zählt jetzt zur bereits
+  durchlaufenen Anfangsfunktion. Bei q23 wird deshalb der nächste B-Dur-Klang
+  (international Bb) mit `[58,70,77,86]` erreicht. Vorher verbleibt die Musik
+  hier noch im Anfangsfeld. Bei q36 erreicht ID40016 bereits Slot1/F-Dur
+  mit `[60,65,77,81]` statt erneut Slot0/D-Dur. Die Bassfiguren verwenden
+  weiterhin ihre bisherigen Regeln; sie wurden nicht umkomponiert.
+
+Vollständige Folgen samt Vorlageninhalt und Basstönen: `MUSICAL_EXAMPLES.json`.
+Die 24 MIDI-Dateien sind sechs vergleichbare Situationen mit jeweils vier
+Versionen: vorher, A, B, A+B. Für den ersten Hörvergleich reichen die jeweiligen
+`Barry_X_Fahrt_before/AB` und `Williams_X_Fahrt_before/AB` aus.
+
+### Wechselraster und ausdrückliche Neuorientierung
+
+72 zusätzliche 64-Takt-Läufe prüfen Barry/Williams, drei Seeds, die drei
+langsameren Raster und zwei große Eingriffe samt statischen Gegenläufen.
+Die erste kausal abweichende Material-ID erscheint bei Taktwechsel nach1,5s,
+bei zwei Takten nach3,9s, bei vier Takten nach8,7s – jeweils am nächsten
+vorgesehenen Rasterpunkt der Anfrage bei q17,5, wie im Ausgangsstand.
+Harmonische Farbe und tatsächlich neuer Akkord sind getrennt ausgewertet:
+Eine neue ID muss keinen künstlich anderen Akkord erzwingen. `GRID_CONTROL.json`
+enthält die Einzelwerte. Kleine und mittlere Schritte werden zusätzlich in
+der Hauptserie mit ihren tatsächlichen Gegenläufen geprüft.
+
+### Alle Stile und stilistische Grenzen
+
+| Stil | Slot0 schnelle X-Fahrt vorher → A+B | Unterschiedliche Akkorde vorher → A+B |
+|---|---:|---:|
+| Neutral | 95.31% → 85.16% | 11 → 17 |
+| John Barry | 98.83% → 89.84% | 7 → 10 |
+| Bernard Herrmann | 92.97% → 80.08% | 14 → 17 |
+| John Williams | 93.75% → 71.88% | 5 → 12 |
+| Ennio Morricone | 95.31% → 95.31% | 5 → 5 |
+| Dark Synth | 95.70% → 53.91% | 5 → 10 |
+| Jerry Goldsmith | 95.70% → 92.58% | 13 → 14 |
+| Pop/Rock | 95.31% → 65.62% | 6 → 11 |
+
+Die Wirkung ist bewusst nicht stilübergreifend gleich. Morricones verbindliche
+Oberstimmenfolgen werden beispielsweise nicht durch einen freien Quereinstieg
+übersprungen. Goldsmiths zusammengesetzte Klangobjekte behalten ebenfalls
+ihre Voraussetzungen. Barry hält bei der sehr schnellen X-Fahrt trotz der
+Verbesserung noch rund90% Slot0; ohne ausdrücklich stationäre Quellen sind es
+rund88% gegenüber vorher rund99%. Das verbleibt als musikalische Beharrung
+und wird nicht durch Quoten oder wahllose Quereinstiege kaschiert. Die langsame
+Fahrt verbessert sich deutlicher. Eine endgültige Aussage zur gewünschten
+Dramaturgie und Stiltreue erfordert den Hörtest.
+
+### Technische Prüfungen vor Windows-Abschluss
+
+- Gezielter Kernprüfungslauf: alle acht Stile, zwölf Tonarten, 3/8,5/8,7/8,
+  Swing, Blockpartitionen, Seek/Loop, sichere Notenbilanz und allokationsfreie
+  Verarbeitung. Identische Auswahl bewahrt den Zeitursprung; bewusster
+  Neustart und autonomer Periodenabschluss bleiben möglich.
+- **12/12 tatsächliche Prozessorprüfungen** bestanden, darunter vier neue
+  APVTS-/Fahrt-/Live-/Dateiexportfälle für Barry/Williams, gerader und
+  geswingter Ablauf, Harmony Lock, Alternative, Zustände, Ownership,
+  CUSTOM/JAM, Dichte, CC und Ausdruck. Keine C++-/C-Heap-Allokationen im
+  überwachten Prozesspfad.
+- **24/24 CUSTOM-Kontrollen** mit identischen MIDI-Ereignissen zum Ausgangsstand.
+  Der offene konkrete CUSTOM-Fall wurde nicht geändert.
+- **24/24 vollständige Kontrollspuren** aus dem endgültig committeten Produktstand
+  e407a07 stimmen einschließlich Zustands- und MIDI-Daten exakt mit der
+  Vergleichsserie überein.
+
+Lokale Originalprotokolle: `responsiveness-step1/validation/local`.
+Zusätzlich bestehen die gezielten lokalen Bestandsprüfungen **IndependentSequences**
+und **MaterialHandovers** (2/2), einschließlich unabhängiger Phasen und
+physischer Übergangsbindungen. Ein vollständiger Linux-/Sanitizer-Zyklus wurde
+nicht erneut ausgelöst.
+Windows-DEV-Workflow47383667139 prüft den Produkt-/Testquellstand e407a07 mit
+35 gezielten Tests, bestehender LIVE-Prüfung, Paketprüfung und pluginval8.
+Das endgültige Ergebnis wird nach Abschluss und tatsächlicher Artefaktprüfung
+ergänzt. Keine musikalische Freigabe durch technische Tests vorwegnehmen.

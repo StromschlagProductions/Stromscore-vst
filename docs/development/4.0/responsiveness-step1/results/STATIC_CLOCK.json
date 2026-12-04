@@ -1,0 +1,277 @@
+[
+  {
+    "case": "s4-r23-c0-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 63360,
+        "quarter": 66.0,
+        "harmony": 50010
+      },
+      {
+        "tick": 154560,
+        "quarter": 161.0,
+        "harmony": 50004
+      }
+    ],
+    "first_midi_difference_seconds": 39.6,
+    "baseline_event": [
+      "E",
+      "1900800",
+      "0",
+      "3",
+      "50",
+      "0",
+      "2"
+    ],
+    "A_event": [
+      "E",
+      "1900800",
+      "0",
+      "5",
+      "74",
+      "83",
+      "4"
+    ]
+  },
+  {
+    "case": "s0-r7-c9-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 93120,
+        "quarter": 97.0,
+        "harmony": 1016
+      }
+    ],
+    "first_midi_difference_seconds": 58.2,
+    "baseline_event": [
+      "E",
+      "2793600",
+      "0",
+      "5",
+      "74",
+      "97",
+      "4"
+    ],
+    "A_event": [
+      "E",
+      "2793600",
+      "0",
+      "5",
+      "62",
+      "97",
+      "4"
+    ]
+  },
+  {
+    "case": "s0-r23-c9-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 93120,
+        "quarter": 97.0,
+        "harmony": 1016
+      },
+      {
+        "tick": 94080,
+        "quarter": 98.0,
+        "harmony": 1016
+      }
+    ],
+    "first_midi_difference_seconds": 58.2,
+    "baseline_event": [
+      "E",
+      "2793600",
+      "0",
+      "7",
+      "50",
+      "106",
+      "6"
+    ],
+    "A_event": [
+      "E",
+      "2793600",
+      "0",
+      "2",
+      "86",
+      "108",
+      "1"
+    ]
+  },
+  {
+    "case": "s1-r0-c9-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 31680,
+        "quarter": 33.0,
+        "harmony": 30023
+      },
+      {
+        "tick": 32640,
+        "quarter": 34.0,
+        "harmony": 30023
+      }
+    ],
+    "first_midi_difference_seconds": 19.8,
+    "baseline_event": [
+      "E",
+      "950400",
+      "0",
+      "7",
+      "50",
+      "106",
+      "6"
+    ],
+    "A_event": [
+      "E",
+      "950400",
+      "0",
+      "2",
+      "62",
+      "94",
+      "1"
+    ]
+  },
+  {
+    "case": "s1-r7-c9-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 960,
+        "quarter": 1.0,
+        "harmony": 30023
+      },
+      {
+        "tick": 123840,
+        "quarter": 129.0,
+        "harmony": 30023
+      }
+    ],
+    "first_midi_difference_seconds": 0.6,
+    "baseline_event": [
+      "E",
+      "28800",
+      "0",
+      "7",
+      "50",
+      "106",
+      "6"
+    ],
+    "A_event": [
+      "E",
+      "28800",
+      "0",
+      "2",
+      "62",
+      "94",
+      "1"
+    ]
+  },
+  {
+    "case": "s2-r7-c9-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 960,
+        "quarter": 1.0,
+        "harmony": 70057
+      },
+      {
+        "tick": 123840,
+        "quarter": 129.0,
+        "harmony": 70011
+      },
+      {
+        "tick": 187200,
+        "quarter": 195.0,
+        "harmony": 70057
+      }
+    ],
+    "first_midi_difference_seconds": 0.6,
+    "baseline_event": [
+      "E",
+      "28800",
+      "0",
+      "7",
+      "50",
+      "106",
+      "6"
+    ],
+    "A_event": [
+      "E",
+      "57600",
+      "0",
+      "9",
+      "75",
+      "0",
+      "8"
+    ]
+  },
+  {
+    "case": "s4-r23-c101-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 63360,
+        "quarter": 66.0,
+        "harmony": 50010
+      },
+      {
+        "tick": 154560,
+        "quarter": 161.0,
+        "harmony": 50004
+      }
+    ],
+    "first_midi_difference_seconds": 39.6,
+    "baseline_event": [
+      "E",
+      "1900800",
+      "0",
+      "3",
+      "50",
+      "0",
+      "2"
+    ],
+    "A_event": [
+      "E",
+      "1900800",
+      "0",
+      "5",
+      "74",
+      "83",
+      "4"
+    ]
+  },
+  {
+    "case": "s7-r23-c103-g0-m0",
+    "baseline_logging_midi_neutral": true,
+    "restarts": [
+      {
+        "tick": 123840,
+        "quarter": 129.0,
+        "harmony": 2024
+      }
+    ],
+    "first_midi_difference_seconds": 77.4,
+    "baseline_event": [
+      "E",
+      "3715200",
+      "0",
+      "3",
+      "50",
+      "0",
+      "2"
+    ],
+    "A_event": [
+      "E",
+      "3715200",
+      "0",
+      "5",
+      "72",
+      "74",
+      "4"
+    ]
+  }
+]

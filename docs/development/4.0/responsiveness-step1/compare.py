@@ -32,8 +32,14 @@ def measure(ref,case):
     for i in range(1,len(ss)+1):
         if i==len(ss) or field(ss[i])!=field(ss[start]):
             spans.append((i-start)*.15);start=i
-    pad=sorted({n[0] for n in ns if n[3] in (0,1)})
-    pads=[(at,sorted(n[2] for n in ns if n[3] in (0,1) and n[0]<=at<n[1])) for at in pad]
+    # Sweep actual gates once, retaining simultaneous octave/unison doublings.
+    changes=collections.defaultdict(list);attacks=set();pads=[];sounding=collections.Counter()
+    for begin,end,key,o,vel in ns:
+        if o in (0,1):
+            changes[begin].append((key,1));changes[end].append((key,-1));attacks.add(begin)
+    for at in sorted(changes):
+        for key,delta in changes[at]:sounding[key]+=delta
+        if at in attacks:pads.append((at,sorted(k for k,n in sounding.items() for _ in range(n))))
     return dict(case=case,reference=ref,slot0=sum(r[7]=='0' for r in ss)/len(ss),
         root0=sum(r[8]=='0' for r in ss)/len(ss),maximum_slot=max(int(r[7]) for r in ss),
         chords=len({field(r) for r in ss}),harmonic_changes=sum(field(a)!=field(b) for a,b in zip(ss,ss[1:])),
@@ -41,6 +47,7 @@ def measure(ref,case):
         maximum_harmonic_span_seconds=max(spans),median_harmonic_span_seconds=statistics.median(spans),
         note_ons=[sum(n[3]==o for n in ns) for o in range(9)],
         pad_pitch_sets=len({tuple(pitches) for at,pitches in pads}),
+        pad_pc_sets=len({tuple(sorted({p%12 for p in pitches})) for at,pitches in pads}),
         events_sha256=hashlib.sha256('\n'.join(map(str,es)).encode()).hexdigest(),ledger_balanced=True)
 cases=[n[:-4] for n in archives['AB'].namelist()]
 measured=[measure(ref,case) for case in cases for ref in ('before','A','B','AB')]

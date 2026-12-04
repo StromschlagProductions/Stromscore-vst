@@ -1,0 +1,1370 @@
+[
+  {
+    "case": "s1-r0-c3-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.28125,
+    "note_ons": [
+      4,
+      1094,
+      1,
+      477,
+      900,
+      59,
+      68,
+      49,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c3-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.25,
+    "note_ons": [
+      4,
+      1094,
+      1,
+      477,
+      900,
+      59,
+      68,
+      49,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c4-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.328125,
+    "note_ons": [
+      4,
+      954,
+      1,
+      477,
+      900,
+      70,
+      56,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c4-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.296875,
+    "note_ons": [
+      4,
+      954,
+      1,
+      477,
+      900,
+      70,
+      56,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c3-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.28125,
+    "note_ons": [
+      4,
+      1086,
+      1,
+      477,
+      900,
+      59,
+      67,
+      50,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c3-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.265625,
+    "note_ons": [
+      4,
+      1086,
+      1,
+      477,
+      900,
+      59,
+      67,
+      50,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c4-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.34375,
+    "note_ons": [
+      4,
+      958,
+      1,
+      477,
+      900,
+      70,
+      57,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c4-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.3125,
+    "note_ons": [
+      4,
+      958,
+      1,
+      477,
+      900,
+      70,
+      57,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c3-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.296875,
+    "note_ons": [
+      4,
+      1094,
+      1,
+      477,
+      900,
+      61,
+      66,
+      48,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c3-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.296875,
+    "note_ons": [
+      4,
+      1094,
+      1,
+      477,
+      900,
+      61,
+      66,
+      48,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c4-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.34375,
+    "note_ons": [
+      4,
+      966,
+      1,
+      477,
+      900,
+      71,
+      56,
+      26,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r0-c4-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.34375,
+    "note_ons": [
+      4,
+      966,
+      1,
+      477,
+      900,
+      71,
+      56,
+      26,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c3-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.25,
+    "note_ons": [
+      4,
+      1050,
+      1,
+      477,
+      900,
+      64,
+      64,
+      46,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c3-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      4,
+      1050,
+      1,
+      477,
+      900,
+      64,
+      64,
+      46,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c4-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.328125,
+    "note_ons": [
+      4,
+      954,
+      1,
+      477,
+      900,
+      68,
+      56,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c4-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.296875,
+    "note_ons": [
+      4,
+      954,
+      1,
+      477,
+      900,
+      68,
+      56,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c3-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.265625,
+    "note_ons": [
+      4,
+      1054,
+      1,
+      477,
+      900,
+      64,
+      64,
+      46,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c3-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.25,
+    "note_ons": [
+      4,
+      1054,
+      1,
+      477,
+      900,
+      64,
+      64,
+      46,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c4-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.34375,
+    "note_ons": [
+      4,
+      958,
+      1,
+      477,
+      900,
+      68,
+      56,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c4-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.3125,
+    "note_ons": [
+      4,
+      958,
+      1,
+      477,
+      900,
+      68,
+      56,
+      27,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c3-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.28125,
+    "note_ons": [
+      4,
+      1062,
+      1,
+      477,
+      900,
+      62,
+      61,
+      44,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c3-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.28125,
+    "note_ons": [
+      4,
+      1062,
+      1,
+      477,
+      900,
+      62,
+      61,
+      44,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c4-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.34375,
+    "note_ons": [
+      4,
+      966,
+      1,
+      477,
+      900,
+      69,
+      54,
+      26,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r7-c4-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.34375,
+    "note_ons": [
+      4,
+      966,
+      1,
+      477,
+      900,
+      69,
+      54,
+      26,
+      30
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c3-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      4,
+      1018,
+      1,
+      477,
+      900,
+      69,
+      69,
+      31,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c3-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.21875,
+    "note_ons": [
+      4,
+      1018,
+      1,
+      477,
+      900,
+      69,
+      69,
+      31,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c4-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.3125,
+    "note_ons": [
+      7,
+      952,
+      2,
+      477,
+      864,
+      64,
+      51,
+      44,
+      27
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c4-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.3125,
+    "note_ons": [
+      7,
+      952,
+      2,
+      477,
+      864,
+      64,
+      51,
+      44,
+      27
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c3-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.25,
+    "note_ons": [
+      4,
+      1022,
+      1,
+      477,
+      900,
+      69,
+      68,
+      31,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c3-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.234375,
+    "note_ons": [
+      4,
+      1022,
+      1,
+      477,
+      900,
+      69,
+      68,
+      31,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c4-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.3125,
+    "note_ons": [
+      7,
+      952,
+      2,
+      477,
+      864,
+      63,
+      50,
+      44,
+      27
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c4-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.3125,
+    "note_ons": [
+      7,
+      952,
+      2,
+      477,
+      864,
+      63,
+      50,
+      44,
+      27
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c3-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.265625,
+    "note_ons": [
+      4,
+      1030,
+      1,
+      477,
+      900,
+      68,
+      67,
+      29,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c3-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.265625,
+    "note_ons": [
+      4,
+      1030,
+      1,
+      477,
+      900,
+      68,
+      67,
+      29,
+      21
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c4-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.28125,
+    "note_ons": [
+      7,
+      952,
+      2,
+      477,
+      864,
+      63,
+      51,
+      43,
+      27
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s1-r23-c4-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.28125,
+    "note_ons": [
+      7,
+      952,
+      2,
+      477,
+      864,
+      63,
+      51,
+      43,
+      27
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c3-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      36,
+      1184,
+      2,
+      346,
+      875,
+      72,
+      70,
+      39,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c3-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      36,
+      1184,
+      2,
+      346,
+      875,
+      72,
+      70,
+      39,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c4-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.375,
+    "note_ons": [
+      9,
+      1260,
+      1,
+      438,
+      820,
+      62,
+      62,
+      29,
+      7
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c4-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.359375,
+    "note_ons": [
+      9,
+      1260,
+      1,
+      438,
+      820,
+      62,
+      61,
+      29,
+      7
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c3-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.234375,
+    "note_ons": [
+      40,
+      1136,
+      2,
+      352,
+      879,
+      75,
+      73,
+      39,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c3-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.234375,
+    "note_ons": [
+      40,
+      1136,
+      2,
+      352,
+      879,
+      75,
+      73,
+      39,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c4-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.46875,
+    "note_ons": [
+      9,
+      1220,
+      1,
+      434,
+      792,
+      67,
+      56,
+      24,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c4-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.40625,
+    "note_ons": [
+      9,
+      1220,
+      1,
+      434,
+      792,
+      67,
+      56,
+      24,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c3-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.203125,
+    "note_ons": [
+      41,
+      1104,
+      2,
+      356,
+      879,
+      74,
+      73,
+      40,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c3-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.203125,
+    "note_ons": [
+      41,
+      1104,
+      2,
+      356,
+      879,
+      74,
+      73,
+      40,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c4-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.375,
+    "note_ons": [
+      18,
+      1224,
+      1,
+      428,
+      840,
+      61,
+      53,
+      24,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r0-c4-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.34375,
+    "note_ons": [
+      18,
+      1224,
+      1,
+      428,
+      840,
+      61,
+      53,
+      24,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c3-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      30,
+      1300,
+      2,
+      350,
+      825,
+      72,
+      75,
+      42,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c3-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      30,
+      1300,
+      2,
+      350,
+      825,
+      72,
+      75,
+      42,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c4-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.3125,
+    "note_ons": [
+      9,
+      1252,
+      1,
+      448,
+      796,
+      60,
+      56,
+      24,
+      7
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c4-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.3125,
+    "note_ons": [
+      9,
+      1252,
+      1,
+      448,
+      796,
+      60,
+      56,
+      24,
+      7
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c3-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.234375,
+    "note_ons": [
+      34,
+      1268,
+      2,
+      355,
+      829,
+      72,
+      73,
+      42,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c3-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.21875,
+    "note_ons": [
+      34,
+      1268,
+      2,
+      355,
+      825,
+      72,
+      72,
+      41,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c4-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.375,
+    "note_ons": [
+      9,
+      1205,
+      1,
+      444,
+      772,
+      60,
+      55,
+      18,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c4-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.34375,
+    "note_ons": [
+      9,
+      1205,
+      1,
+      444,
+      772,
+      60,
+      55,
+      18,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c3-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.21875,
+    "note_ons": [
+      38,
+      1236,
+      2,
+      355,
+      829,
+      71,
+      76,
+      42,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c3-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.21875,
+    "note_ons": [
+      38,
+      1236,
+      2,
+      355,
+      829,
+      71,
+      76,
+      42,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c4-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.3125,
+    "note_ons": [
+      18,
+      1084,
+      1,
+      428,
+      776,
+      65,
+      53,
+      18,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r7-c4-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.3125,
+    "note_ons": [
+      18,
+      1084,
+      1,
+      428,
+      776,
+      65,
+      53,
+      18,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c3-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      34,
+      1320,
+      3,
+      332,
+      809,
+      57,
+      57,
+      36,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c3-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 1.5,
+    "slot0": 0.234375,
+    "note_ons": [
+      34,
+      1320,
+      3,
+      332,
+      809,
+      57,
+      57,
+      36,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c4-g1-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.328125,
+    "note_ons": [
+      9,
+      1052,
+      1,
+      437,
+      856,
+      69,
+      64,
+      34,
+      7
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c4-g1-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 1.5,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.328125,
+    "note_ons": [
+      9,
+      1052,
+      1,
+      437,
+      840,
+      69,
+      64,
+      34,
+      7
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c3-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.234375,
+    "note_ons": [
+      34,
+      1292,
+      3,
+      339,
+      817,
+      58,
+      57,
+      35,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c3-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.234375,
+    "note_ons": [
+      34,
+      1292,
+      3,
+      339,
+      817,
+      58,
+      57,
+      35,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c4-g2-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.375,
+    "note_ons": [
+      9,
+      1080,
+      1,
+      429,
+      820,
+      68,
+      61,
+      28,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c4-g2-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 3.9,
+    "first_causal_chord_seconds": 3.9,
+    "slot0": 0.34375,
+    "note_ons": [
+      9,
+      1080,
+      1,
+      429,
+      820,
+      68,
+      61,
+      28,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c3-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.21875,
+    "note_ons": [
+      42,
+      1260,
+      3,
+      343,
+      809,
+      59,
+      56,
+      36,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c3-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 8.7,
+    "slot0": 0.21875,
+    "note_ons": [
+      42,
+      1260,
+      3,
+      343,
+      809,
+      59,
+      56,
+      36,
+      4
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c4-g3-m0.csv",
+    "reference": "before",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 13.5,
+    "slot0": 0.3125,
+    "note_ons": [
+      18,
+      1032,
+      1,
+      413,
+      844,
+      69,
+      63,
+      28,
+      8
+    ],
+    "ledger_balanced": true
+  },
+  {
+    "case": "s3-r23-c4-g3-m0.csv",
+    "reference": "AB",
+    "first_causal_material_seconds": 8.7,
+    "first_causal_chord_seconds": 13.5,
+    "slot0": 0.3125,
+    "note_ons": [
+      18,
+      1032,
+      1,
+      413,
+      844,
+      69,
+      63,
+      28,
+      8
+    ],
+    "ledger_balanced": true
+  }
+]

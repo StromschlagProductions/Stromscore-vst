@@ -1,0 +1,194 @@
+[
+  {
+    "reference": "A",
+    "scenario": 0,
+    "cases": 24,
+    "exact_midi_equal": 23,
+    "changed": [
+      "s4-r23-c0-g0-m0"
+    ]
+  },
+  {
+    "reference": "A",
+    "scenario": 9,
+    "cases": 24,
+    "exact_midi_equal": 19,
+    "changed": [
+      "s0-r7-c9-g0-m0",
+      "s0-r23-c9-g0-m0",
+      "s1-r0-c9-g0-m0",
+      "s1-r7-c9-g0-m0",
+      "s2-r7-c9-g0-m0"
+    ]
+  },
+  {
+    "reference": "A",
+    "scenario": 10,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "A",
+    "scenario": 101,
+    "cases": 24,
+    "exact_midi_equal": 23,
+    "changed": [
+      "s4-r23-c101-g0-m0"
+    ]
+  },
+  {
+    "reference": "A",
+    "scenario": 102,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "A",
+    "scenario": 103,
+    "cases": 24,
+    "exact_midi_equal": 23,
+    "changed": [
+      "s7-r23-c103-g0-m0"
+    ]
+  },
+  {
+    "reference": "A",
+    "scenario": 104,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "A",
+    "scenario": 111,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 0,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 9,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 10,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 101,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 102,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 103,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 104,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "B",
+    "scenario": 111,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "AB",
+    "scenario": 0,
+    "cases": 24,
+    "exact_midi_equal": 23,
+    "changed": [
+      "s4-r23-c0-g0-m0"
+    ]
+  },
+  {
+    "reference": "AB",
+    "scenario": 9,
+    "cases": 24,
+    "exact_midi_equal": 19,
+    "changed": [
+      "s0-r7-c9-g0-m0",
+      "s0-r23-c9-g0-m0",
+      "s1-r0-c9-g0-m0",
+      "s1-r7-c9-g0-m0",
+      "s2-r7-c9-g0-m0"
+    ]
+  },
+  {
+    "reference": "AB",
+    "scenario": 10,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "AB",
+    "scenario": 101,
+    "cases": 24,
+    "exact_midi_equal": 23,
+    "changed": [
+      "s4-r23-c101-g0-m0"
+    ]
+  },
+  {
+    "reference": "AB",
+    "scenario": 102,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "AB",
+    "scenario": 103,
+    "cases": 24,
+    "exact_midi_equal": 23,
+    "changed": [
+      "s7-r23-c103-g0-m0"
+    ]
+  },
+  {
+    "reference": "AB",
+    "scenario": 104,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  },
+  {
+    "reference": "AB",
+    "scenario": 111,
+    "cases": 24,
+    "exact_midi_equal": 24,
+    "changed": []
+  }
+]
