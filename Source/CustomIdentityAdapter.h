@@ -85,8 +85,30 @@ std::array<unsigned,9> customEmittedStyles{};musicaltime::Tick customEmittedArpP
 composition::CustomIdentity activeFavorite;
 musicaltime::Tick favoriteEnteredAt{};
 std::optional<musicaltime::Tick> favoriteSwitchAt;
-bool favoriteChanged=false,favoriteKeepHarmony=false;
-std::array<std::optional<musicaltime::Tick>,9> favoriteRetireEnds{};
+bool favoriteChanged=false,favoriteKeepHarmony=false,favoriteReconciling=false;
+int favoriteEventBegin=0;
+composition::MaterialHandover favoriteHandover;
+std::array<composition::SequenceUse,3> favoritePreviousSequences{};
+void finishFavoriteHandover(int offset,EventList& out)
+{
+    if(!favoriteReconciling)return;
+    // Only the destination's ordinary, capability-checked performer can acquire
+    // a candidate. Unacquired old notes leave at this very event, not one block later.
+    for(int i=0;i<numActive;)if(active[i].transitionCarry)removeActive(i,offset,out);else ++i;
+    // Reconcile before allocating voices in an external finite-polyphony patch:
+    // old releases at this event precede new attacks, never an intermediate
+    // seven-note chord in a six-voice instrument. No reordering at other events.
+    for(int i=favoriteEventBegin;i<out.size;++i)if(out.events[i].type==0&&!out.events[i].velocity){
+        auto off=out.events[i];int j=i;
+        while(j>favoriteEventBegin&&out.events[j-1].offset==off.offset
+            &&(out.events[j-1].type!=0||out.events[j-1].velocity)){
+            out.events[j]=out.events[j-1];--j;
+        }out.events[j]=off;
+    }
+    favoriteReconciling=false;
+    favoritePreviousSequences={};
+    favoritePreviousHarmony={};
+}
 static void applyCustomMaterialSettings(Settings& s,const composition::CustomIdentity& favorite){
         s.customField=true;s.favorite=favorite;
         s.seed=(favorite.seed+s.seed-favorite.seedReference+10000)%10000;
@@ -108,28 +130,33 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
     const auto desired=s.customField&&(!s.customSelectionAvailable||s.harmonyLock)&&activeFavorite.valid()?activeFavorite:s.customField?s.favorite:composition::CustomIdentity{};
     const bool validTime=std::isfinite(t.ppq)&&std::abs(t.ppq)<=1.e9&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0;
     const bool transportJump=validTime&&running&&std::abs(t.ppq-lastPpqEnd)>std::max(t.bpm/(t.sampleRate*60.),1.e-8);
-    if(!validTime||transportJump){favoriteSwitchAt.reset();favoriteRetireEnds={};}
+    if(!validTime||transportJump){favoriteSwitchAt.reset();favoriteHandover={};}
     if(desired.id!=activeFavorite.id){
         const auto at=validTime?execution::floorTime(t.ppq):musicaltime::Tick{};
-        const auto bar=musicaltime::sixteenth*Meter::from(s.meterNum,s.meterDen).len;
         if(validTime&&running&&!transportJump&&t.playing&&!favoriteSwitchAt){
-            auto end=at;
-            // Finish already sounding foreground gates and whole source cells.
-            for(int i=0;i<numActive;++i)if(active[i].out==OutCounter||active[i].out==OutMelody)end=std::max(end,active[i].endTime);
+            favoriteSwitchAt=changeDeadline(at,s);
+            favoriteHandover={};favoriteHandover.requested=at;
+            for(auto& role:favoriteHandover.roles)role.retireAt=at;
+            // End entered cells at an available boundary within the user's
+            // budget. Never make a long density/module window the global clock.
             if(previousSettings&&hasWendung()){
                 const auto* saved=cur;cur=&*previousSettings;
                 for(int output:{OutPadShort,OutBassShort,OutArp,OutCounter,OutMelody,OutTupfer,OutStich}){
                     const auto& heard=realization[output].lastAttack;auto unit=densityUse(output,at,*previousSettings,heard.use).unit;
                     // Finish only a cell actually entered in this execution.
                     // A planned future source must never delay the switch.
-                    if(heard.use.executionEpoch==observationEpoch&&heard.at>=unit.begin&&unit.begin<at&&unit.end>at)end=std::max(end,unit.end);
-                    favoriteRetireEnds[output]=heard.at>=unit.begin&&unit.begin<at?std::max(at,unit.end):at;
+                    if(heard.use.executionEpoch==observationEpoch&&heard.at>=unit.begin&&unit.begin<at&&unit.end>at)
+                        favoriteHandover.roles[output].retireAt=std::min(*favoriteSwitchAt,unit.end);
                 }
                 cur=saved;
             }
             for(int i=0;i<3;++i){const auto& voiceState=voices[i];const int output=i==0?OutCounter:i==1?OutMelody:OutTupfer;
-                if(voiceState.recurrence.started&&voiceState.recurrence.plan.active&&voiceState.recurrence.plan.end>at){end=std::max(end,voiceState.recurrence.plan.end);favoriteRetireEnds[output]=voiceState.recurrence.plan.end;}}
-            favoriteSwitchAt=bar*(-floorDiv(-end.value,bar.value));
+                if(voiceState.recurrence.started&&voiceState.recurrence.plan.active&&voiceState.recurrence.plan.end>at)
+                    favoriteHandover.roles[output].retireAt=std::min(*favoriteSwitchAt,voiceState.recurrence.plan.end);}
+            // Long harmonic carriers continue; they are reconciled against the
+            // actual destination, not transposed or licensed by shared pitch class.
+            favoriteHandover.roles[OutPadLong].retireAt=*favoriteSwitchAt;
+            favoriteHandover.roles[OutBassLong].retireAt=*favoriteSwitchAt;
 
         }
         if(!validTime||transportJump||!running||!t.playing||(favoriteSwitchAt&&at>=*favoriteSwitchAt)){
@@ -139,7 +166,19 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
                 &&activeFavorite.harmony.source==desired.harmony.source&&activeFavorite.harmony.count==desired.harmony.count
                 &&activeFavorite.sourceSignature==desired.sourceSignature;
             if(favoriteKeepHarmony)for(int i=0;i<desired.harmony.count;++i){const auto& a=activeFavorite.harmony.chords[i];const auto& b=desired.harmony.chords[i];favoriteKeepHarmony&=a.root==b.root&&a.type==b.type&&a.bass==b.bass&&a.bars==b.bars;}
-            if(favoriteKeepHarmony){
+            favoriteReconciling=!favoriteKeepHarmony&&validTime&&running&&t.playing&&!transportJump&&desired.valid();
+            favoriteEventBegin=out.size;
+            favoritePreviousSequences=favoriteReconciling?sequences:std::array<composition::SequenceUse,3>{};
+            favoritePreviousHarmony=favoriteReconciling?heardHarmony:HeardHarmony{};
+            if(favoriteReconciling){
+                for(int i=0;i<numActive;){auto& a=active[i];
+                    if(a.out==OutPadLong||a.out==OutBassLong){
+                        a.transitionCarry=true;a.layerOwner=a.layerAnchor=a.pedalOwner=false;
+                        a.endTime=at;a.timing=execution::Timing::nominal;++i;
+                    }else removeActive(i,0,out);
+                }
+                independentPedal={};bassHandover={};
+            }else if(favoriteKeepHarmony){
                 // Preserve an identical harmonic foundation and its current chord
                 // phase. Changed figures have completed their own cells above.
                 for(int i=0;i<numActive;){const int output=active[i].out;
@@ -148,9 +187,9 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
                     if(!pad&&!bass){if(active[i].pedalOwner)independentPedal={};removeActive(i,0,out);}else ++i;
                 }
             }else allNotesOff(out,0);
-            activeFavorite=desired;favoriteEnteredAt=at;favoriteSwitchAt.reset();favoriteRetireEnds={};favoriteChanged=true;
+            activeFavorite=desired;favoriteEnteredAt=at;favoriteSwitchAt.reset();favoriteHandover={};favoriteChanged=true;
         }
-    }else {favoriteSwitchAt.reset();favoriteRetireEnds={};}
+    }else {favoriteSwitchAt.reset();favoriteHandover={};}
     if(favoriteSwitchAt&&!activeFavorite.valid()&&previousSettings){
         // During entry from a normal style, finish the music actually playing;
         // do not run the requested favorite's artist at its new XY address first.
@@ -179,6 +218,7 @@ void enterFavorite(const Settings& s)
     if(s.bassPattern!=BassAuto)idea.bass=s.bassPattern;
     if(s.arpFigure!=ArpAuto)idea.arp=s.arpFigure;
     if(favoriteKeepHarmony){interpretation=idea;interpretationNeedsEntry=false;}else useInterpretationAtStart(idea);
+    if(favoriteReconciling)restartAt=favoriteEnteredAt;
 }
 void seedFavoriteMotifs(const Settings& s,musicaltime::Tick at)
 {

@@ -1,4 +1,13 @@
 #pragma once
+#include <algorithm>
+
+namespace stromscore {
+// Display/gesture conversion only. The stored/automated value stays 0..1;
+// neither the normal Z axis nor the musical extra-tension model is remapped.
+inline float customUnrestDisplay(float value){return 80.f+20.f*std::clamp(value,0.f,1.f);}
+inline float customUnrestValue(float display){return std::clamp((display-80.f)/20.f,0.f,1.f);}
+inline constexpr float customUnrestWheelScale=5.f;
+}
 #include "Interpretation.h"
 #include "HarmonyLock.h"
 #include <cstring>

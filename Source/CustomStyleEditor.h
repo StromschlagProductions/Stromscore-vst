@@ -1,6 +1,13 @@
 #pragma once
 #include "PluginProcessor.h"
 
+class CustomUnrestSlider : public juce::Slider {
+public:
+    std::function<void(float)> onUnrestWheel;
+    void mouseWheelMove(const juce::MouseEvent&,const juce::MouseWheelDetails& w)override
+    {if(isEnabled()&&onUnrestWheel)onUnrestWheel(w.deltaY*.25f);}
+};
+
 class CustomFieldCanvas : public juce::Component {
 public:
     stromscore::customstyle::Field field;int selected=-1;
@@ -41,7 +48,7 @@ public:
         if(!pressed||selected<0||selected>=static_cast<int>(field.points.size()))return;
         const auto area=getLocalBounds().toFloat().reduced(12);auto& p=field.points[selected];p.x=juce::jlimit(0.f,1.f,(e.position.x-area.getX())/area.getWidth());p.y=juce::jlimit(0.f,1.f,(area.getBottom()-e.position.y)/area.getHeight());p.manual=true;dragged=true;repaint();}
     void mouseUp(const juce::MouseEvent&)override{if(jam){if(pressed&&onPlayEnd)onPlayEnd();pressed=false;return;}pressed=false;const bool moved=dragged;dragged=false;if(moved&&selected>=0&&onMove){const auto p=field.points[selected];onMove(selected,p.x,p.y);}}
-    void mouseWheelMove(const juce::MouseEvent&,const juce::MouseWheelDetails& w)override{if(jam&&onWheel)onWheel(w.deltaY*.2f);}
+    void mouseWheelMove(const juce::MouseEvent&,const juce::MouseWheelDetails& w)override{if(jam&&onWheel)onWheel(w.deltaY*.25f);}
     void finishPlay(){if(pressed&&jam&&onPlayEnd)onPlayEnd();pressed=dragged=false;}
 private:bool pressed=false,dragged=false;
 };
@@ -65,16 +72,18 @@ public:
         editMode.setClickingTogglesState(false);jamMode.setClickingTogglesState(false);
         editMode.onClick=[this]{setJam(false);};jamMode.onClick=[this]{setJam(true);};
         unrest.setComponentID("custom-unrest");unrest.setSliderStyle(juce::Slider::RotaryHorizontalVerticalDrag);unrest.setTextBoxStyle(juce::Slider::TextBoxBelow,false,78,20);
-        unrest.textFromValueFunction=[](double v){return v<=0?juce::String("AUS"):v>=1?juce::String("MAX"):juce::String(juce::roundToInt(v*100));};
-        unrest.valueFromTextFunction=[](const juce::String& v){return v.equalsIgnoreCase("AUS")?0.:v.equalsIgnoreCase("MAX")?1.:v.getDoubleValue()/100.;};
+        unrest.setMouseDragSensitivity(50);
+        unrest.textFromValueFunction=[](double v){return juce::String(juce::roundToInt(stromscore::customUnrestDisplay(static_cast<float>(v))));};
+        unrest.valueFromTextFunction=[](const juce::String& v){return stromscore::customUnrestValue(v.getFloatValue());};
         unrestLabel.setText("UNRUHE",juce::dontSendNotification);unrestLabel.setJustificationType(juce::Justification::centred);
-        unrest.setTooltip(utf("Zusätzliche Custom-Spannung innerhalb der gespeicherten Spielart. AUS erhält deren Eigenschaften. Kein normaler Z-Wert."));
+        unrest.setTooltip(utf("Custom-Unruhe 80–100: 80 erhält die gespeicherte Spielart, 100 bedeutet maximale Zusatzspannung. Kein normaler Z-Wert."));
         unrestAttachment=std::make_unique<juce::AudioProcessorValueTreeState::SliderAttachment>(processor.apvts,"customUnruhe",unrest);
         for(int a=0;a<2;++a)position[a]=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter(a?"intensitaet":"faerbung"),[this,a](float v){(a?canvas.playY:canvas.playX)=v;canvas.repaint();},nullptr);
         canvas.onPlayStart=[this]{processor.beginManualPosition();for(auto& a:position)a->beginGesture();};
         canvas.onPlay=[this](float x,float y){position[0]->setValueAsPartOfGesture(x);position[1]->setValueAsPartOfGesture(y);};
         canvas.onPlayEnd=[this]{for(auto& a:position)a->endGesture();};
-        canvas.onWheel=[this](float delta){auto* p=processor.apvts.getParameter("customUnruhe");p->beginChangeGesture();p->setValueNotifyingHost(juce::jlimit(0.f,1.f,p->getValue()+delta));p->endChangeGesture();};
+        canvas.onWheel=[this](float delta){auto* p=processor.apvts.getParameter("customUnruhe");p->beginChangeGesture();p->setValueNotifyingHost(juce::jlimit(0.f,1.f,p->getValue()+delta*stromscore::customUnrestWheelScale));p->endChangeGesture();};
+        unrest.onUnrestWheel=canvas.onWheel;
         for(auto& a:position)a->sendInitialUpdate();
         fields.onChange=[this]{auto l=processor.customLibrary();if(fields.getSelectedId()>0){l.active=fields.getSelectedId()-1;canvas.selected=-1;commit(std::move(l));}};
         fieldName.onReturnKey=[this]{renameField();};fieldName.onFocusLost=[this]{renameField();};
@@ -150,7 +159,7 @@ public:
     }
 private:
     StromscoreProcessor& processor;CustomFieldCanvas canvas;juce::ComboBox fields,recent;juce::ListBox favorites;juce::TextEditor fieldName,pointName;
-    juce::TextButton editMode,jamMode;juce::Slider unrest;juce::Label unrestLabel;
+    juce::TextButton editMode,jamMode;CustomUnrestSlider unrest;juce::Label unrestLabel;
     std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> unrestAttachment;std::unique_ptr<juce::ParameterAttachment> position[2];
     juce::TextButton newField,removeField,save,load,close,add,forget,rememberRecent,remove,distribute;juce::ToggleButton preserve,pinned;
     juce::Label status,favoritesLabel,recentLabel,pointLabel,fieldLabel,origin;juce::Colour bg,text;bool refreshing=false;

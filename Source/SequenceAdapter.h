@@ -411,6 +411,11 @@ bool prepareBassTransition(musicaltime::Tick time,const Settings& s,int offset,E
   const auto release=musicaltime::quarter*static_cast<int64_t>(std::ceil(performed(active[i].endTime,active[i].timing)-1e-10));
   if(release-time<=2*bar)at=std::max(at,release);
  }
+ // The normal XYZ handover and the harmonic selector share one metric budget.
+ // A real harmonic conflict still retires immediately below; a preference
+ // change must not jump several bars ahead of the selected WECHSEL point.
+ if(s.automaticDevelopment&&!s.customField)
+  at=changeDeadline(state.plan.pending?state.plan.requested:time,s);
  const bool continuation=bassContinuationFits(use,time,std::max(time+Tick{1},at),s);
  const auto previous=use.source?use:(state.plan.pending?state.plan.previous:use);
  if(!continuation){releaseSequence(OutBassShort,offset,out);sequenceFreezeEnd[0]={};use={};at=transitionBoundary(time,{},Tick{},bar,true);}
@@ -455,7 +460,7 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
    releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};
   }
   if(use.source){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};}
-  const auto chosen=selectSequence(slot,time,s);
+  const auto chosen=selectSequence(slot,time,s,favoriteReconciling?&favoritePreviousSequences[slot]:nullptr);
   if(chosen.source)releaseSequence(output,offset,out); // acquire this output without an older stock claim
   use=chosen;
  }

@@ -269,7 +269,7 @@ void ChordDisplay::paint (juce::Graphics& g)
             g.setColour (panel);
             g.drawEllipse (juce::Rectangle<float> (11.0f, 11.0f).withCentre (knob), 1.5f);
             g.setColour (text);
-            g.drawText (juce::String (juce::roundToInt (v * 100.0f)) + " %", juce::Rectangle<float> ((float) w - 14.0f - kBarValueW, yy, kBarValueW, 16.0f),
+            g.drawText (juce::String (juce::roundToInt (i==2&&customUnrest?stromscore::customUnrestDisplay(v):v * 100.0f)) + " %", juce::Rectangle<float> ((float) w - 14.0f - kBarValueW, yy, kBarValueW, 16.0f),
                         juce::Justification::centredRight);
         }
     }
@@ -903,7 +903,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     pad.onDragStart = [this] { processor.beginManualPosition(); axisAttachment[0]->beginGesture(); axisAttachment[1]->beginGesture(); };
     pad.onDrag = [this] (float nx, float ny) { axisAttachment[0]->setValueAsPartOfGesture (nx); axisAttachment[1]->setValueAsPartOfGesture (ny); };
     pad.onDragEnd = [this] { axisAttachment[0]->endGesture(); axisAttachment[1]->endGesture(); };
-    pad.onWheel = [this] (float dz) { expressionAxis(2)->setValueAsCompleteGesture (juce::jlimit (0.0f, 1.0f, pad.z + dz)); };
+    pad.onWheel = [this] (float dz) { expressionAxis(2)->setValueAsCompleteGesture (juce::jlimit (0.0f, 1.0f, pad.z + dz*(processor.currentSettings().customField?stromscore::customUnrestWheelScale:1.f))); };
     pad.onHover = [this] (float hx, float hy)
     {
         auto st = processor.currentSettings();
@@ -1592,6 +1592,7 @@ void StromscoreEditor::timerCallback()
         chordDisplay.mood[1] = showNow ? pad.nowY : pad.y;
     }
     chordDisplay.mood[2] = pad.z;
+    chordDisplay.customUnrest=isCustom;
     updateSceneStatus();
     chordDisplay.repaint();
 

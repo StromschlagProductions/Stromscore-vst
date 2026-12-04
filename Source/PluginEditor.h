@@ -134,6 +134,7 @@ public:
     float progress = 0.0f;     // bis zum naechsten Akkordwechsel
     juce::String candidates;   // Wendungen, die an der aktuellen Stelle in Frage kommen
     float mood[3] {};   // Faerbung, Intensitaet, Unruhe (0..1), live angezeigt
+    bool customUnrest=false;
     // Die drei Balken lassen sich ziehen (ab 1.4): Faerbung, Intensitaet, Unruhe
     std::function<void (int)> onBarStart, onBarEnd;
     std::function<void (int, float)> onBar;

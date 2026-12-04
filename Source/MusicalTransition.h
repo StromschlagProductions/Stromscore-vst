@@ -1,7 +1,19 @@
 #pragma once
 #include "SequencePlan.h"
+#include <array>
+#include <optional>
 
 namespace stromscore::composition {
+// One bounded musical handover, executed by the existing performers/owners.
+// The deadline is stored by its dispatcher; these are per-role exit decisions,
+// not another clock, instrument state or mutable copy of a target identity.
+struct RoleHandover {
+ std::optional<Tick> retireAt;
+};
+struct MaterialHandover {
+ Tick requested{};
+ std::array<RoleHandover,9> roles{};
+};
 // Handover intent, not another performer/note owner. The first consumer is Auto
 // bass; source identity, musical phase and physical claims use existing plans.
 enum class TransitionReason { preference, harmonicContext };

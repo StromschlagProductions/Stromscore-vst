@@ -55,7 +55,7 @@ static int testCustomStyleProcessor(const char* snapshotDirectory){
  auto live=run(*q,8,512);std::sort(live.begin(),live.end());std::sort(exported.begin(),exported.end());CHECK(live==exported);file.deleteFile();
  // A Custom drive exports the same field changes as a fresh live scene.
  setParam(*q,"faerbung",.1f);setParam(*q,"intensitaet",.2f);setParam(*q,"fahrtX",.9f);setParam(*q,"fahrtY",.8f);setParam(*q,"fahrtStart",1);setParam(*q,"fahrtTakte",4);setParam(*q,"fahrt",1);
- {const auto driveFile=q->renderMidiFile(16);auto input=driveFile.createInputStream();juce::MidiFile mf;CHECK(input&&mf.readFrom(*input));std::vector<Note> expected;
+ for(int grid=0;grid<4;++grid){setParam(*q,"wechsel",grid);const auto driveFile=q->renderMidiFile(16);auto input=driveFile.createInputStream();juce::MidiFile mf;CHECK(input&&mf.readFrom(*input));std::vector<Note> expected;
   for(int tr=0;tr<mf.getNumTracks();++tr)for(int e=0;e<mf.getTrack(tr)->getNumEvents();++e){const auto m=mf.getTrack(tr)->getEventPointer(e)->message;juce::MidiBuffer b;b.addEvent(m,0);record(b,std::llround(m.getTimeStamp())*25,expected);}
   std::sort(expected.begin(),expected.end());for(int block:{128,1024}){auto heard=run(*q,16,block);std::sort(heard.begin(),heard.end());CHECK(heard==expected);}driveFile.deleteFile();}
  setParam(*q,"fahrt",0);
