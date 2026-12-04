@@ -126,6 +126,28 @@ static void applyCustomMaterialSettings(Settings& s,const composition::CustomIde
             if(s.custom){for(int i=0;i<s.lockedHarmony.count;++i){auto& c=s.lockedHarmony.chords[i];c.root=(c.root+s.key)%12;if(c.bass>=0)c.bass=(c.bass+s.key)%12;}s.lockedHarmony.customContent=customInterpretationContent(s);}
         }
 }
+static bool sameFavoriteHarmony(const composition::CustomIdentity& a,const composition::CustomIdentity& b)
+{
+    if(!a.valid()||!b.valid()||a.idea.profile!=b.idea.profile||a.harmony.source!=b.harmony.source
+        ||a.harmony.count!=b.harmony.count||a.sourceSignature!=b.sourceSignature)return false;
+    for(int i=0;i<b.harmony.count;++i){const auto& x=a.harmony.chords[i];const auto& y=b.harmony.chords[i];
+        if(x.root!=y.root||x.type!=y.type||x.bass!=y.bass||x.bars!=y.bars)return false;}
+    return true;
+}
+std::array<bool,3> favoriteSequenceContinuations(const composition::CustomIdentity& desired,const Settings& input)const
+{
+    std::array<bool,3> result{};
+    if(!previousSettings||!sameFavoriteHarmony(activeFavorite,desired))return result;
+    auto target=input;applyCustomMaterialSettings(target,desired);const auto& old=*previousSettings;
+    for(int slot=0;slot<3;++slot){const int output=slot==0?OutBassShort:slot==1?OutArp:OutCounter;
+        const int layer=kOutputLayer[output],range=kOutputRange[output];
+        result[slot]=sequences[slot].source&&desired.idea.sequences[slot]==sequences[slot].source->id
+            &&sequenceEligible(output,target)&&old.key==target.key&&old.channel[output]==target.channel[output]
+            &&old.octave[layer]==target.octave[layer]&&old.follow[layer]==target.follow[layer]
+            &&old.rangeOn[range]==target.rangeOn[range]
+            &&(!target.rangeOn[range]||(old.rangeLo[range]==target.rangeLo[range]&&old.rangeHi[range]==target.rangeHi[range]));
+    }return result;
+}
 void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
 {
     s.customAddressX=s.x;s.customAddressY=s.y;
@@ -181,27 +203,23 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
             favoriteHandover.roles[OutBassLong].retireAt=*favoriteSwitchAt;
 
         }
+        if(favoriteSwitchAt){
+            // An unchanged independent carrier need not stop at an earlier
+            // cell end: its very same clock/gate can pass into the destination.
+            // A later contrary request may still cut it at the fixed deadline;
+            // already played preparation is never retrospectively undone.
+            const auto carry=favoriteSequenceContinuations(desired,s);
+            for(int slot=0;slot<3;++slot)if(carry[slot])
+                favoriteHandover.roles[slot==0?OutBassShort:slot==1?OutArp:OutCounter].retireAt=*favoriteSwitchAt;
+        }
         if(!validTime||transportJump||!running||!t.playing||(favoriteSwitchAt&&at>=*favoriteSwitchAt)){
             // Existing ownership emits individual note-offs (including shared claims).
             // No CC reset and no generator reset or stale sounding-note bitmap.
-            favoriteKeepHarmony=activeFavorite.valid()&&desired.valid()&&activeFavorite.idea.profile==desired.idea.profile
-                &&activeFavorite.harmony.source==desired.harmony.source&&activeFavorite.harmony.count==desired.harmony.count
-                &&activeFavorite.sourceSignature==desired.sourceSignature;
-            if(favoriteKeepHarmony)for(int i=0;i<desired.harmony.count;++i){const auto& a=activeFavorite.harmony.chords[i];const auto& b=desired.harmony.chords[i];favoriteKeepHarmony&=a.root==b.root&&a.type==b.type&&a.bass==b.bass&&a.bars==b.bars;}
+            favoriteKeepHarmony=sameFavoriteHarmony(activeFavorite,desired);
             favoriteReconciling=validTime&&running&&t.playing&&!transportJump&&desired.valid();
             favoriteEventBegin=out.size;
             favoritePreviousSequences=(favoriteReconciling||favoriteKeepHarmony)?sequences:std::array<composition::SequenceUse,3>{};
-            favoriteSequenceCarry={};
-            if(favoriteKeepHarmony&&previousSettings){
-                auto target=s;applyCustomMaterialSettings(target,desired);
-                for(int slot=0;slot<3;++slot){const int output=slot==0?OutBassShort:slot==1?OutArp:OutCounter;
-                    const int layer=kOutputLayer[output],range=kOutputRange[output];const auto& old=*previousSettings;
-                    favoriteSequenceCarry[slot]=sequences[slot].source&&desired.idea.sequences[slot]==sequences[slot].source->id
-                        &&sequenceEligible(output,target)&&old.key==target.key&&old.channel[output]==target.channel[output]
-                        &&old.octave[layer]==target.octave[layer]&&old.follow[layer]==target.follow[layer]
-                        &&old.rangeOn[range]==target.rangeOn[range]&&old.rangeLo[range]==target.rangeLo[range]&&old.rangeHi[range]==target.rangeHi[range];
-                }
-            }
+            favoriteSequenceCarry=favoriteReconciling?favoriteSequenceContinuations(desired,s):std::array<bool,3>{};
             favoritePreviousHarmony=favoriteReconciling&&!favoriteKeepHarmony?heardHarmony:HeardHarmony{};
             if(favoriteReconciling&&!favoriteKeepHarmony){
                 for(int i=0;i<numActive;){auto& a=active[i];

@@ -1,5 +1,13 @@
 # Gesicherter Zwischenstand Auftrag15
 
+Abschlussfortschritt 4.12.2026: endgültige gezielte lokale Prüfung nach letzter
+Runtime-Änderung bestanden, 3/3 Kern- und 11/11 Prozessorgruppen. 79 endgültige
+Produktionspaare und acht stationäre128-Takt-Streams erneut gegen gesicherte
+Referenzen geprüft. Bericht IMPLEMENTATION_15.md, neun MIDI-A/B-Paare und PDF
+erstellt. Die nachfolgenden historischen Notizen beschreiben Zwischenstände;
+maßgeblich sind finale XML/COMPARISON/STATIONARY128 und der Abschlussbericht.
+Windows-Build/Push noch ausstehend; erst tatsächliches Ergebnis als bestanden melden.
+
 Basis c59ccbd, Aufgabe vollständig in REQUEST.md. Stand der Arbeit: Umsetzung und gezielte Prüfung laufen; noch keine technische oder musikalische Schlussabnahme behauptet.
 
 - CUSTOM erhält einen unverrückbaren metrischen Termin aus WECHSEL statt Maximum beliebig langer Figurenenden. Bestehende Rücknahme-/Latest-target-Logik bleibt.

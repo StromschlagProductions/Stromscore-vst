@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="3"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="10"
+	timestamp="2026-12-04T06:58:26"
+	>
+	<testcase name="BassTransitions" classname="BassTransitions" time="2.61795" status="run">
+		<properties/>
+		<system-out>Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed
+</system-out>
+	</testcase>
+	<testcase name="MaterialHandovers" classname="MaterialHandovers" time="2.56715" status="run">
+		<properties/>
+		<system-out>Material handover: metric deadlines, physical ties, finite polyphony, twelve keys, odd meters, swing, blocks, controls, stop/seek and eight styles passed
+</system-out>
+	</testcase>
+	<testcase name="CustomIdentity" classname="CustomIdentity" time="5.45394" status="run">
+		<properties/>
+		<system-out>Custom transition 4/4 bpm 97: 2169 events, 6 sample roundings, max 1
+Custom transition 3/8 bpm 97: 689 events, 1 sample roundings, max 1
+Custom transition 5/8 bpm 97: 1135 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 97: 1509 events, 4 sample roundings, max 1
+Custom transition 4/4 bpm 120: 2175 events, 0 sample roundings, max 0
+Custom transition 3/8 bpm 120: 669 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 120: 1135 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 120: 1509 events, 0 sample roundings, max 0
+Custom transition 4/4 bpm 143.5: 2175 events, 5 sample roundings, max 1
+Custom transition 3/8 bpm 143.5: 689 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 143.5: 1135 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 143.5: 1509 events, 0 sample roundings, max 0
+Custom pending backward seek: no old motif deadline, requested identity adopted, balanced note ownership
+CustomIdentity: eight heard styles, relocation, block sizes, density, twelve k...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+</testsuite>

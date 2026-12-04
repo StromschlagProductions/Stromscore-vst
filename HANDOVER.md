@@ -1,4 +1,19 @@
-# Aktuell: Auftrag 13 technisch abgeschlossen – Entwicklungsstopp zur Hörabnahme
+# Aktuell: Auftrag 15 – lokale Prüfung abgeschlossen, Windows-Abschluss ausstehend
+
+Branch `develop/stromscore-4.0`, Basis c59ccbd, Version4.0DEV. Auftrag vollständig
+unter docs/development/4.0/auftrag15/REQUEST.md. Runtime-Zwischenstände8894562,
+d20adcb,b5ca471; finaler gemeinsamer Quell-/Nachweiscommit folgt.
+Bericht: docs/development/4.0/IMPLEMENTATION_15.md. Finale lokale3/3+11/11,
+79 Produktionspaare mit ausgeglichener Notenbilanz,33/36 normaleStreams sowie
+8/8 stationäre128-Takt-Streams unverändert. Drei beabsichtigte normale Dark-Synth-
+Zeitkorrekturen. CUSTOM vierWechselraster, tatsächliche LF/LB-Übernahme,
+unveränderte Sequencer-Phase und Custom-Unruhe80–100 implementiert.
+Nachweise/MIDI/PDF/Hashes unter auftrag15/validation. Keine weitere Musikfunktion.
+Nächster abschließender Arbeitsschritt: Commit/Push, einmal vorhandener Windows-
+Workflow mit dev_targeted/publish=false,33gezielteTests+9LIVE+Paket+pluginval8.
+Ergebnis/Download in TESTBUILD_15.md sichern, dann Stopp zur Anwender-Hörabnahme.
+
+## Historisch: Auftrag 13
 
 Branch develop/stromscore-4.0. Basis f7ab04f; Auftrag12 durch Anwender positiv abgenommen.
 Runtime0f2e78d, qualifizierter Produkt-/Teststande068db0, Windows-Buildf52f55f.
