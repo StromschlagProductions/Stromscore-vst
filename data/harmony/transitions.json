@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "geometry": {"selection_space": "xyz", "weights_squared": [1.0, 0.49, 0.64], "radius_squared_ratio": 0.25},
+  "families": [
+    {
+      "id": "minor_colour_voice", "operation": "colour_voice", "meters": [[4, 4]],
+      "colours": ["MinMaj7", "Min7", "Min6"], "guide": [11, 10, 9], "common": [0, 3, 7],
+      "base_selection": "terminal_state", "target_at": 0.75, "coloration": "explicit",
+      "bass_cells": [{"period_ticks": 0, "rest_ticks": 0}],
+      "phase": "scene_phrase", "entry": "join_metric_cell",
+      "reference": "Accepted 3c1ced0: common minor triad, chromatic colour voice; intermediate minor seventh from H26 slot 0, not its complete progression."
+    },
+    {
+      "id": "tonic_bass_articulation", "operation": "articulation", "meters": [[4, 4]],
+      "colours": [], "guide": [], "common": [],
+      "base_selection": "fraction", "target_at": 0.5, "coloration": "source",
+      "bass_cells": [{"period_ticks": 0, "rest_ticks": 0}, {"period_ticks": 3840, "rest_ticks": 0}, {"period_ticks": 1920, "rest_ticks": 240}],
+      "phase": "scene_phrase", "entry": "join_metric_cell",
+      "reference": "Accepted 3c1ced0: held, bar pulse, half-note cell with sixteenth breath; timely entry followed by existing scene-relative metric phase."
+    },
+    {
+      "id": "regular_harmonic_entry", "operation": "regular", "meters": [[4, 4]],
+      "colours": [], "guide": [], "common": [],
+      "base_selection": "fraction", "target_at": 0.5, "coloration": "source",
+      "bass_cells": [], "phase": "scene_phrase", "entry": "join_metric_cell",
+      "reference": "Accepted control: ordinary contextual harmonic entry; no extra morph states."
+    }
+  ],
+  "applications": [
+    {"id": "minor_colour_reference", "profile": "johnBarry", "genre": "score", "from": 30001, "to": 30002, "family": "minor_colour_voice"},
+    {"id": "tonic_motion_reference", "profile": "johnBarry", "genre": "score", "from": 30002, "to": 30007, "family": "tonic_bass_articulation"},
+    {"id": "regular_entry_control", "profile": "johnBarry", "genre": "score", "from": 30010, "to": 30026, "family": "regular_harmonic_entry"}
+  ]
+}

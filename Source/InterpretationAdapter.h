@@ -87,7 +87,7 @@ void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,Eve
         // Test its whole remaining gate against the proposed timeline, using
         // the existing source-related pitch-intent rules.
         const int saved=current,savedBase=chordBase;const auto savedTime=wendungTime;
-        const bool projected=barryMorph.active;barryMorph.active=false;
+        const bool projected=musicalMorph.active;musicalMorph.active=false;
         current=wendungIndex(s.genre,desired.harmony,s.profile);chordBase=0;wendungTime=time;
         bool fits=true;
         for(int i=0;i<numActive&&fits;++i){const auto& a=active[i];
@@ -104,13 +104,13 @@ void applyInterpretation(musicaltime::Tick time,const Settings& s,int offset,Eve
             }
             fits&=at>=end;
         }
-        current=saved;chordBase=savedBase;wendungTime=savedTime;barryMorph.active=projected;
+        current=saved;chordBase=savedBase;wendungTime=savedTime;musicalMorph.active=projected;
         if(!fits){cancelInterpretation();return;}
     }
     previousInterpretation=interpretation.valid?interpretation:captureInterpretation(s);
     interpretation=desired;pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil=interpretationSpanEnd(time);
     if(s.custom)style=wendungIndex(s.genre,desired.borrowed,s.profile);
-    if(harmonic){barryMorph={};const int old=current;phraseIndex=phraseOf(time);current=wendungIndex(s.genre,desired.harmony,s.profile);
+    if(harmonic){musicalMorph={};const int old=current;phraseIndex=phraseOf(time);current=wendungIndex(s.genre,desired.harmony,s.profile);
         chordBase=0;wendungTime=time;rememberHarmonicEntry(time,old,s);resetVoicing();restartAt=time;
     }
     // Keep an identical component and its phase. Replace only changed sources;

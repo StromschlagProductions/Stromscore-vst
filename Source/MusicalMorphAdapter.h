@@ -1,47 +1,52 @@
-// Experimental, explicitly bounded Barry P1 interpretation. Included in Generator.
+// Data-driven musical interpretation in the existing Generator performer.
 // One harmonic projection, existing PPQ origin, dispatcher and physical owners.
-struct BarryMorph {
+struct MusicalMorph {
     bool active=false;
     int corridor=0,bass=0;
     Wendung harmony{};
     musicaltime::Tick bassEnteredAt{};
     std::optional<musicaltime::Tick> bassLastAt;
-} barryMorph;
-std::optional<std::array<float,3>> barryMorphPoint;bool barryMorphPending=false;
+} musicalMorph;
+std::optional<std::array<float,3>> musicalMorphPoint;bool musicalMorphPending=false;
 
-const Wendung& morphSource(int id)const
-{return wendungAt(GenreScore,wendungIndex(GenreScore,static_cast<WendungId>(id),composition::ProfileId::johnBarry),composition::ProfileId::johnBarry);}
+const Wendung* morphSource(WendungId id,const Settings& s)const
+{
+    const int index=wendungIndex(s.genre,id,s.profile);
+    return index>=0?&wendungAt(s.genre,index,s.profile):nullptr;
+}
+const composition::morphing::Family& morphFamily()const
+{return composition::morphing::families[composition::morphing::applications[musicalMorph.corridor-1].family];}
+const composition::morphing::BassCell& morphBassCell()const
+{return morphFamily().bass[musicalMorph.bass];}
 
-// The third segment is deliberately an exclusion: H10/H26 use normal selection.
-// XY distances use the same relative axis metric as the existing selector.
 int morphCorridor(const Settings& s,float& coordinate)const
 {
-    if(!s.experimentalBarryMorph||s.profile!=composition::ProfileId::johnBarry||s.genre!=GenreScore
-        ||s.custom||s.customField||s.meterNum!=4||s.meterDen!=4
-        ||activeFavorite.valid())return 0;
-    double distance=1.e30;
-    constexpr int endpoints[][2]={{30001,30002},{30002,30007},{30010,30026}};
-    int found=0;
-    for(int i=0;i<3;++i){const auto& a=morphSource(endpoints[i][0]);const auto& b=morphSource(endpoints[i][1]);
-        const double dx=b.x-a.x,dy=b.y-a.y,len=dx*dx+.49*dy*dy;
-        const double t=std::clamp(((s.x-a.x)*dx+.49*(s.y-a.y)*dy)/len,0.,1.);
-        const double ex=s.x-(a.x+t*dx),ey=s.y-(a.y+t*dy),ez=s.z-(a.z+t*(b.z-a.z)),xy=ex*ex+.49*ey*ey,d=xy+.64*ez*ez;
-        if(d<distance){distance=d;found=xy<=len*.25?i+1:0;coordinate=static_cast<float>(t);}
+    using namespace composition::morphing;
+    if(!s.musicalMorphing||s.custom||s.customField||activeFavorite.valid())return 0;
+    double distance=1.e30;int found=0;
+    for(size_t i=0;i<std::size(applications);++i){const auto& app=applications[i];
+        if(!applies(app,s.profile,s.genre,s.meterNum,s.meterDen))continue;
+        const auto* ap=morphSource(app.from,s);const auto* bp=morphSource(app.to,s);if(!ap||!bp)continue;
+        const auto& a=*ap;const auto& b=*bp;
+        const double dx=b.x-a.x,dy=b.y-a.y,len=dx*dx+yWeight*dy*dy;
+        const double t=std::clamp(((s.x-a.x)*dx+yWeight*(s.y-a.y)*dy)/len,0.,1.);
+        const double ex=s.x-(a.x+t*dx),ey=s.y-(a.y+t*dy),ez=s.z-(a.z+t*(b.z-a.z)),xy=ex*ex+yWeight*ey*ey,d=xy+(xyOnly?0.:zWeight*ez*ez);
+        if(d<distance){distance=d;found=xy<=len*radiusRatio?static_cast<int>(i)+1:0;coordinate=static_cast<float>(t);}
     }
-    // A neighbouring unrelated material anchor remains authoritative at its
-    // own location. On the investigated segment itself the shared interpretation
-    // is reachable, even where an unrelated discrete candidate formerly won.
-    for(int i=0;i<wendungCount(s.genre,s.profile);++i){const auto& w=wendungAt(s.genre,i,s.profile);const int id=static_cast<int>(w.id);
-        if(id==30001||id==30002||id==30007||id==30010||id==30026)continue;
+    if(!found)return 0;
+    for(int i=0;i<wendungCount(s.genre,s.profile);++i){const auto& w=wendungAt(s.genre,i,s.profile);bool endpoint=false;
+        for(const auto& app:applications)if(applies(app,s.profile,s.genre,s.meterNum,s.meterDen)&&(w.id==app.from||w.id==app.to)){endpoint=true;break;}
+        if(endpoint)continue;
         const double dx=s.x-w.x,dy=s.y-w.y,dz=s.z-w.z;
-        if(dx*dx+.49*dy*dy+.64*dz*dz<distance)return 0;}
-    return found==3?0:found;
+        if(dx*dx+yWeight*dy*dy+(xyOnly?0.:zWeight*dz*dz)<distance)return 0;
+    }
+    return families[applications[found-1].family].operation==Operation::regular?0:found;
 }
 bool morphBassEligible(const Settings& s)const
-{return barryMorph.active&&!locked.valid&&s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0
+{return musicalMorph.active&&!locked.valid&&s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0
     &&!(interpretation.valid&&interpretation.bass>BassAuto);}
 bool morphBassOwns(const Settings& s)const
-{return morphBassEligible(s)&&barryMorph.corridor==2&&barryMorph.bass>0&&!bassRest;}
+{return morphBassEligible(s)&&morphBassCell().period>musicaltime::Tick{}&&!bassRest;}
 
 // Keep compatible performed foreground tones. Adapt only an obsolete tone, with
 // the same remaining gate/velocity, through the existing nearest-tone primitive.
@@ -73,39 +78,37 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
 }
 
 // Called only at the existing unswung change deadline (or transport chase).
-bool updateBarryMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
+bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
 {
-    const bool firstInput=!barryMorphPoint;
+    const bool firstInput=!musicalMorphPoint;
     const std::array<float,3> point{{s.x,s.y,s.z}};
-    if(!barryMorphPoint||*barryMorphPoint!=point){barryMorphPoint=point;barryMorphPending=true;}
-    if(locked.valid||!barryMorphPending)return false;
+    if(!musicalMorphPoint||*musicalMorphPoint!=point){musicalMorphPoint=point;musicalMorphPending=true;}
+    if(locked.valid||!musicalMorphPending)return false;
     if(!chase&&!isChangePoint(locate(time),s))return false;
-    barryMorphPending=false;
-    float t=0;const int corridor=morphCorridor(s,t);const auto old=barryMorph;
+    musicalMorphPending=false;
+    float t=0;const int corridor=morphCorridor(s,t);const auto old=musicalMorph;
     if(firstInput&&corridor&&interpretation.valid&&interpretationFocus()){
-        const int colour=static_cast<int>(std::lround(2*t));
-        const int id=corridor==1?(colour==2?30002:30001):(t<.5f?30002:30007);
+        const auto id=composition::morphing::source(composition::morphing::applications[corridor-1],t);
         // Replay the same idea/bridge, but do not replace an explicitly restored
         // different interpretation merely because its field address is nearby.
-        if(static_cast<int>(interpretation.harmony)!=id)return false;
+        if(interpretation.harmony!=id)return false;
     }
     if(!corridor&&!old.active)return false;
     const int previous=current;const auto before=W();
     if(corridor){
-        const int colour=static_cast<int>(std::lround(2*t));
-        const int id=corridor==1?(colour==2?30002:30001):(t<.5f?30002:30007);
-        barryMorph.active=true;barryMorph.corridor=corridor;barryMorph.harmony=morphSource(id);
-        // The intermediate is H26's existing minor seventh colour, not H26's
-        // unrelated subdominant schedule or an extension chosen by Z.
-        if(corridor==1){barryMorph.harmony.ch[0].type=colour==0?MinMaj7:colour==1?Min7:Min6;
-            barryMorph.harmony.coloration=ChordColoration::protectedColor;}
-        barryMorph.bass=corridor==2?colour:0;
-        current=wendungIndex(s.genre,barryMorph.harmony.id,s.profile);chordBase=0;
+        const auto& app=composition::morphing::applications[corridor-1];const auto& family=composition::morphing::families[app.family];
+        const auto id=composition::morphing::source(app,t);const auto* base=morphSource(id,s);if(!base)return false;
+        musicalMorph.active=true;musicalMorph.corridor=corridor;musicalMorph.harmony=*base;
+        const int state=composition::morphing::state(family,t);
+        if(family.colourCount){musicalMorph.harmony.ch[0].type=family.colours[state];
+            if(family.explicitColour)musicalMorph.harmony.coloration=ChordColoration::protectedColor;}
+        musicalMorph.bass=family.bassCount>1?state:0;
+        current=wendungIndex(s.genre,musicalMorph.harmony.id,s.profile);chordBase=0;
         if(!old.active)wendungTime=phraseBegin(phraseOf(time));
     }else{
         const int chosen=interpretationPick(s,locate(time).k*7+3);
         const auto entry=chosen!=previous?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(s.genre,chosen,s.profile),s):composition::HarmonicEntrance{};
-        barryMorph={};current=chosen;
+        musicalMorph={};current=chosen;
         // Leaving the experiment is not a request to restart the same material.
         // Different material uses the existing contextual harmonic entrance.
         if(chosen!=previous){chordBase=entry.first;wendungTime=time-entry.elapsed;}
@@ -113,9 +116,9 @@ bool updateBarryMorph(musicaltime::Tick time,const Settings& s,int offset,EventL
     const auto& after=W();bool harmonic=before.n!=after.n;
     for(int i=0;i<before.n&&!harmonic;++i){const auto& a=before.ch[i];const auto& b=after.ch[i];
         harmonic=a.root!=b.root||a.type!=b.type||a.bass!=b.bass||a.bars!=b.bars;}
-    const bool bassChanged=old.active!=barryMorph.active||old.bass!=barryMorph.bass;
+    const bool bassChanged=old.active!=musicalMorph.active||old.bass!=musicalMorph.bass;
     if(!harmonic&&!bassChanged)return false;
-    if(bassChanged){barryMorph.bassEnteredAt=time;barryMorph.bassLastAt.reset();}
+    if(bassChanged){musicalMorph.bassEnteredAt=time;musicalMorph.bassLastAt.reset();}
     planValid=dispositionValid=false;authoredRhythmCache={};
     const auto p=locate(time);
     if(harmonic){rememberHarmonicEntry(time,previous,s,p.chordIdx);reconcileMorphForeground(p,s,offset,out);}
@@ -132,7 +135,7 @@ bool updateBarryMorph(musicaltime::Tick time,const Settings& s,int offset,EventL
 }
 voiceleading::ChordVoicing morphVoicing(voiceleading::ChordVoicing original,const Settings& s,int output)const
 {
-    if(!barryMorph.active||locked.valid||output!=OutPadLong||!heardHarmony.pad.n)return original;
+    if(!musicalMorph.active||locked.valid||output!=OutPadLong||!heardHarmony.pad.n)return original;
     auto previous=heardHarmony.pad;const int oct=12*octaveOf(output);for(int i=0;i<previous.n;++i)previous.notes[i]-=oct;
     const auto cap=outputDescription(s,output).track.instrument;
     const auto result=voiceleading::lead(original,previous,cap.range.low-oct,cap.range.high-oct);
@@ -140,22 +143,22 @@ voiceleading::ChordVoicing morphVoicing(voiceleading::ChordVoicing original,cons
 }
 void morphBassStep(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out,bool anchor=false)
 {
-    if(!morphBassOwns(s)||!on[kBass]||!muteSoloOk(s,kBass)||(barryMorph.bassLastAt&&*barryMorph.bassLastAt==time))return;
-    const auto period=(barryMorph.bass==1?4:2)*musicaltime::quarter;
+    if(!morphBassOwns(s)||!on[kBass]||!muteSoloOk(s,kBass)||(musicalMorph.bassLastAt&&*musicalMorph.bassLastAt==time))return;
+    const auto period=morphBassCell().period;
     const auto rel=time-sceneTime;if(rel<musicaltime::Tick{})return;
-    const bool pulse=rel%period==musicaltime::Tick{};if(!pulse&&!anchor&&time!=barryMorph.bassEnteredAt)return;
+    const bool pulse=rel%period==musicaltime::Tick{};if(!pulse&&!anchor&&time!=musicalMorph.bassEnteredAt)return;
     const auto chord=chordFor(p,kBass,s);const int wanted=(s.key+bassRoot(chord))%12;
     int pitch=bassPlacement(p,s,place(s.key+bassRoot(chord),bassLow(s)),false);
     for(int i=0;i<numActive;++i)if(active[i].out==OutBassLong&&active[i].note%12==wanted){
-        if(!pulse&&time!=barryMorph.bassEnteredAt&&active[i].endTime>time)return;
+        if(!pulse&&time!=musicalMorph.bassEnteredAt&&active[i].endTime>time)return;
         pitch=active[i].note-12*octaveOf(OutBassLong);break;}
     const auto next=sceneTime+execution::atOrAfter(rel+musicaltime::Tick{1},period);
-    const auto gap=barryMorph.bass==1?musicaltime::Tick{}:musicaltime::sixteenth;
+    const auto gap=morphBassCell().rest;
     const auto end=std::min({time+period-gap,next-gap,p.chordEndTime});
     const auto cap=outputDescription(s,OutBassLong).track.instrument;
     if(end-time<cap.minDuration)return;
     const bool saved=extendOnly;extendOnly=false;
     for(int i=0;i<numActive;++i)if(active[i].out==OutBassLong&&!active[i].pedalOwner)limitClaim(active[i],time,execution::Timing::nominal);
     noteOn(OutBassLong,pitch,static_cast<int>(58+38*layerY(s,kBass)),end,offset,out);
-    extendOnly=saved;barryMorph.bassLastAt=time;
+    extendOnly=saved;musicalMorph.bassLastAt=time;
 }

@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Validate shared musical transition descriptions OFF the audio thread."""
+from pathlib import Path
+import argparse,copy,json,math,sys
+import generate_harmony_catalog as harmony
+ROOT=Path(__file__).resolve().parents[1]
+class ValidationError(ValueError):pass
+def require(ok,message):
+ if not ok:raise ValidationError(message)
+def exact(v,keys,label):require(isinstance(v,dict) and set(v)==set(keys),label+': missing or unknown properties')
+def integer(v,lo,hi):return type(v)is int and lo<=v<=hi
+def text(v):return isinstance(v,str) and bool(v.strip()) and '\0' not in v
+def load(path=None):
+ def pairs(xs):
+  d={}
+  for k,v in xs:require(k not in d,'duplicate key '+k);d[k]=v
+  return d
+ return json.loads((path or ROOT/'data/harmony/transitions.json').read_text(),object_pairs_hook=pairs)
+def _validate(d,hd=None):
+ hd=hd or harmony.load(ROOT/'data/harmony');harmony.validate(hd)
+ exact(d,['schema_version','geometry','families','applications'],'transitions');require(type(d['schema_version'])is int and d['schema_version']==1,'unsupported transition schema')
+ g=d['geometry'];exact(g,['selection_space','weights_squared','radius_squared_ratio'],'geometry')
+ require(g['selection_space'] in ('xyz','xy'),'unknown selection space')
+ require(type(g['weights_squared'])is list and len(g['weights_squared'])==3 and all(type(x)in(int,float) and math.isfinite(x) and x>0 for x in g['weights_squared']),'positive finite axis weights required')
+ require(g['weights_squared'][0]==1,'normalized X weight required')
+ require(type(g['radius_squared_ratio'])in(int,float) and math.isfinite(g['radius_squared_ratio']) and 0<g['radius_squared_ratio']<=1,'invalid local radius')
+ types={t['id']:t for t in hd['chord_types.json']['types']};families={};templates={t['id']:t for t in hd['catalog.json']['templates']};profiles={p['symbol']:p for p in hd['profiles.json']['profiles']}
+ require(type(d['families'])is list and bool(d['families']),'families required')
+ for f in d['families']:
+  exact(f,['id','operation','meters','colours','guide','common','base_selection','target_at','coloration','bass_cells','phase','entry','reference'],'family')
+  require(text(f['id']) and f['id'] not in families,'duplicate/missing family ID');families[f['id']]=f
+  require(f['operation'] in ('regular','colour_voice','articulation'),'unsupported operation')
+  require(type(f['meters'])is list and bool(f['meters']),'meters required')
+  for m in f['meters']:require(type(m)is list and len(m)==2 and integer(m[0],1,32) and type(m[1])is int and m[1] in (2,4,8,16),'invalid meter')
+  require(len(set(map(tuple,f['meters'])))==len(f['meters']),'duplicate meter')
+  require(f['base_selection'] in ('terminal_state','fraction'),'unknown harmonic base selection')
+  require(type(f['target_at'])in(int,float) and math.isfinite(f['target_at']) and 0<f['target_at']<1,'invalid harmonic target fraction')
+  require(f['coloration'] in ('explicit','source'),'invalid colour interpretation')
+  require(f['phase']=='scene_phrase' and f['entry']=='join_metric_cell','unsupported phase/entry contract')
+  require(text(f['reference']),'source/reference required')
+  require(type(f['colours'])is list and type(f['guide'])is list and type(f['common'])is list and type(f['bass_cells'])is list,'arrays required')
+  if f['operation']=='colour_voice':
+   require(len(f['colours'])>=2 and len(f['guide'])==len(f['colours']),'colour states and guide disagree')
+   require(len(set(f['colours']))==len(f['colours']) and all(c in types for c in f['colours']),'unknown/duplicate chord definition; no aliases')
+   require(len(f['common'])>=2 and len(set(f['common']))==len(f['common']) and all(integer(x,0,11) for x in f['common']),'invalid stable chord tones')
+   require(all(integer(x,0,11) for x in f['guide']),'invalid guide pitch class')
+   for c,n in zip(f['colours'],f['guide']):require({v%12 for v in types[c]['intervals']}==set(f['common'])|{n} and n not in f['common'],'state does not implement its declared single colour voice')
+   require(all(0<min((a-b)%12,(b-a)%12)<=2 for a,b in zip(f['guide'],f['guide'][1:])),'guide is not stepwise')
+   require(f['base_selection']=='terminal_state' and len(f['bass_cells'])==1,'unsupported colour base/bass contract')
+  else:require(not(f['colours'] or f['guide'] or f['common']) and f['base_selection']=='fraction','non-colour family contains colour rules')
+  for c in f['bass_cells']:
+   exact(c,['period_ticks','rest_ticks'],'bass cell');require(integer(c['period_ticks'],0,2**31-1) and integer(c['rest_ticks'],0,2**31-1),'invalid bass time')
+   require((c['period_ticks']==0 and c['rest_ticks']==0) or 0<=c['rest_ticks']<c['period_ticks'],'invalid rest/gate')
+  if f['operation']=='regular':require(not f['bass_cells'],'regular transition must not introduce events')
+  else:require(bool(f['bass_cells']) and f['bass_cells'][0]['period_ticks']==0,'held beginning required for this consumer')
+  if f['operation']=='articulation':require(len(f['bass_cells'])>=2 and all(c['period_ticks']>0 for c in f['bass_cells'][1:]),'metric articulation states required')
+ require(type(d['applications'])is list and bool(d['applications']),'applications required');seen=set();pairs=set()
+ for a in d['applications']:
+  exact(a,['id','profile','genre','from','to','family'],'application');require(text(a['id']) and a['id'] not in seen,'duplicate/missing application ID');seen.add(a['id'])
+  require(a['profile'] in profiles and a['genre'] in ('score','pop_rock') and a['family'] in families,'unknown profile/genre/family reference')
+  p=profiles[a['profile']];pool=hd['catalog.json']['pools']['pop_rock'] if a['genre']=='pop_rock' else p.get('score_pool',hd['catalog.json']['pools']['score'])
+  require(integer(a['from'],1,0xffffffff) and integer(a['to'],1,0xffffffff) and a['from']!=a['to'] and a['from'] in pool and a['to'] in pool,'invalid or profile-ineligible endpoint')
+  pair=(a['profile'],a['genre'],*sorted((a['from'],a['to'])));require(pair not in pairs,'duplicate pair, including reverse');pairs.add(pair)
+  ends=[]
+  for i in [a['from'],a['to']]:
+   t=copy.deepcopy(templates[i]);require(a['genre'] in t['genres'],'genre-ineligible endpoint')
+   if a['genre']=='score':t.update({k:v for o in p.get('score_overrides',[]) if o['template_id']==i for k,v in o.items() if k!='template_id'})
+   ends.append(t)
+  require(ends[0]['xyz'][:2]!=ends[1]['xyz'][:2],'coincident XY endpoints need a different spatial contract')
+  f=families[a['family']]
+  if f['operation']=='colour_voice':
+   require(all(len(t['chords'])==1 for t in ends),'single harmonic field required by colour consumer')
+   x,y=[t['chords'][0] for t in ends]
+   require((x['root'],x['bass'],x['bars'])==(y['root'],y['bass'],y['bars']),'incompatible colour roots/basses/durations')
+   require(x['type']==f['colours'][0] and y['type']==f['colours'][-1],'endpoints do not match colour states')
+  if f['operation']=='articulation':
+   x,y=[t['chords'][0] for t in ends];bass=lambda c:c['root'] if c['bass'] is None else c['bass']
+   require(x['root']==y['root'] and bass(x)==bass(y),'articulation entry fields must share root and bass')
+ return d
+
+def validate(d,hd=None):
+ try:return _validate(d,hd)
+ except (ValidationError,harmony.ValidationError):raise
+ except (TypeError,KeyError,AttributeError,OverflowError,IndexError) as e:raise ValidationError('malformed typed transition data: '+str(e)) from e
+
+def generate(d):
+ cmax=max(1,max(len(f['colours']) for f in d['families']));bmax=max(1,max(len(f['bass_cells']) for f in d['families']));mmax=max(len(f['meters']) for f in d['families'])
+ lines=['// Generated offline by scripts/generate_musical_transitions.py. Do not edit.','#pragma once','#include "HarmonyTypes.h"','#include "ArrangementTypes.h"','#include "ProfileIdentity.generated.h"','#include "MusicalTime.h"','#include <array>','#include <algorithm>','#include <cmath>','namespace stromscore::composition::morphing {','enum class Operation { regular, colourVoice, articulation };','struct BassCell { musicaltime::Tick period{},rest{}; };',f'struct Family {{ const char* id;Operation operation;int colourCount;std::array<int,{cmax}> colours;bool terminalSource;float targetAt;bool explicitColour;int bassCount;std::array<BassCell,{bmax}> bass;int meterCount;std::array<std::array<int,2>,{mmax}> meters; }};','struct Application { ProfileId profile;int genre;WendungId from,to;int family; };','inline constexpr Family families[]={']
+ for f in d['families']:
+  op={'regular':'regular','colour_voice':'colourVoice','articulation':'articulation'}[f['operation']]
+  colours=','.join(f['colours']);cells=','.join('{musicaltime::Tick{'+str(c['period_ticks'])+'},musicaltime::Tick{'+str(c['rest_ticks'])+'}}' for c in f['bass_cells']);meters=','.join('{'+','.join(map(str,m))+'}' for m in f['meters'])
+  lines.append('{'+json.dumps(f['id'])+',Operation::'+op+','+str(len(f['colours']))+',{{'+colours+'}},'+str(f['base_selection']=='terminal_state').lower()+','+str(float(f['target_at']))+'f,'+str(f['coloration']=='explicit').lower()+','+str(len(f['bass_cells']))+',{{'+cells+'}},'+str(len(f['meters']))+',{{'+meters+'}}},')
+ lines+=['};','inline constexpr Application applications[]={']
+ for a in d['applications']:
+  idx=next(i for i,f in enumerate(d['families']) if f['id']==a['family']);lines.append('{ProfileId::'+a['profile']+','+('GenreScore' if a['genre']=='score' else 'GenrePopRock')+',static_cast<WendungId>('+str(a['from'])+'),static_cast<WendungId>('+str(a['to'])+'),'+str(idx)+'},')
+ g=d['geometry'];lines+=['};',f'inline constexpr bool xyOnly={str(g["selection_space"]=="xy").lower()};',f'inline constexpr double yWeight={g["weights_squared"][1]},zWeight={g["weights_squared"][2]},radiusRatio={g["radius_squared_ratio"]};',
+ 'inline bool applies(const Application& a,ProfileId p,int genre,int num,int den){if(a.profile!=p||a.genre!=genre)return false;const auto& f=families[a.family];for(int i=0;i<f.meterCount;++i)if(f.meters[i][0]==num&&f.meters[i][1]==den)return true;return false;}',
+ 'inline int state(const Family& f,float t){const int count=f.colourCount?f.colourCount:f.bassCount;return std::clamp(static_cast<int>(std::lround((count-1)*t)),0,std::max(0,count-1));}',
+ 'inline WendungId source(const Application& a,float t){const auto& f=families[a.family];return (f.terminalSource?state(f,t)==f.colourCount-1:t>=f.targetAt)?a.to:a.from;}',
+ 'inline bool snapshotType(ProfileId profile,int genre,WendungId id,int slot,int type){if(slot!=0)return false;for(const auto& a:applications){const auto& f=families[a.family];if(a.profile!=profile||a.genre!=genre||f.operation!=Operation::colourVoice)continue;for(int n=0;n<f.colourCount;++n){const auto base=n==f.colourCount-1?a.to:a.from;if(base==id&&f.colours[n]==type)return true;}}return false;}',
+ '}'];return '\n'.join(lines)+'\n'
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');a=p.parse_args()
+ try:d=validate(load());out=generate(d)
+ except (ValidationError,harmony.ValidationError,ValueError,OSError) as e:print(e,file=sys.stderr);return 1
+ target=ROOT/'Source/MusicalTransitions.generated.h'
+ if a.check:
+  if not target.exists() or target.read_text()!=out:print('musical transition data/header drift',file=sys.stderr);return 1
+ else:target.write_text(out)
+ print('Musical transitions: '+str(len(d['families']))+' validated families, '+str(len(d['applications']))+' explicit applications; no runtime validation.')
+ return 0
+if __name__=='__main__':sys.exit(main())

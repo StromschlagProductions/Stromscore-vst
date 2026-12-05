@@ -1,0 +1,5283 @@
+{
+  "reference": "3c1ced0e8a792945cccf853e3fc8cb40e67c6468",
+  "archived_cases": 22,
+  "additional_cases": 182,
+  "all_exact_events_and_cc_equal": true,
+  "records": [
+    {
+      "kind": "archived_reference",
+      "route": 0,
+      "enabled": false,
+      "sha256": "0387dff4ad11bff015cae86dde8bcbba5451e1848c214184a57b2ed518065a40",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 0,
+      "enabled": true,
+      "sha256": "4aa24e2b19e1ac4e449778a3b4b0e4c14486932991e5b7613d954fb570e0ca93",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 1,
+      "enabled": false,
+      "sha256": "8b5b085a9ee252d5452a38b6c7cb80405934e5d72656510e933813eec305c32a",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 1,
+      "enabled": true,
+      "sha256": "69ca78e4b6914c393967e6ef140b1f966bd47cee6c60f2177a92c98e30d9dd78",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 2,
+      "enabled": false,
+      "sha256": "7fc2bfd11ee56b76400ebb6739a04e92f0bbca060cf04878ee4f34b86f29b2be",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 2,
+      "enabled": true,
+      "sha256": "09e7790b1bd95b017f68222c414bcd8fb0e9f8bab36dae7d23c21591a1ec004a",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 10,
+      "enabled": false,
+      "sha256": "844d4c2760a8fca264bf23676d350de913b75d4f9d24e9959a65a0f596547761",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 10,
+      "enabled": true,
+      "sha256": "417653995b3a2f6a748afb246de7e32b2f384dbe0cb9f8138e0cfe1474c10918",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 11,
+      "enabled": false,
+      "sha256": "cf5fa6bcc16f42cb81642c5979289cd141ccca86c5a6c94d2c014caed8fc8918",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 11,
+      "enabled": true,
+      "sha256": "749a30ac480b6dfcdb44224be1ca47eacfc2f0efb2f3144b135aad10bffe2560",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 12,
+      "enabled": false,
+      "sha256": "4a051e973c312cce08a843a45c08c8f9ce286c2811070264da81f05a5246bf9a",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 12,
+      "enabled": true,
+      "sha256": "7b9b79c8bcc87cf9ec93c7e0220a05e836b29c6441a4996a657b3467706c9870",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 20,
+      "enabled": false,
+      "sha256": "e4c1f1ee7af369ec0bcd3aadb1a0fa03bd569b1ff37d2cce31ab486c9f25ab33",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 20,
+      "enabled": true,
+      "sha256": "e4c1f1ee7af369ec0bcd3aadb1a0fa03bd569b1ff37d2cce31ab486c9f25ab33",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 30,
+      "enabled": false,
+      "sha256": "fb534c162ec8cd3f6da510746dcf376cded5ca65c920528391f7a681054234b8",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 30,
+      "enabled": true,
+      "sha256": "44c686df1b536d50784044fd8168e668be89e877e29167ec427c6926cf57ffd7",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 40,
+      "enabled": false,
+      "sha256": "d7a507176cbc80bc4973dca0415c7e240d0e27bf6639936757464b96a6f2fcc0",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 40,
+      "enabled": true,
+      "sha256": "5a23043dd1f6c499b13215184b103f0e40ae850a812c863a67358b01ad836fd7",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 3,
+      "enabled": false,
+      "sha256": "70b19bdd4b7528b815ced5f5bae24982c24627da146c61cc46f8321bc4c9af16",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 3,
+      "enabled": true,
+      "sha256": "abdcede24972705d3224e508efd7c24719d4fcb93e5577c75b9b05a6aa9737f1",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 13,
+      "enabled": false,
+      "sha256": "7819af9279b97044b654518550e2e4cf77a20e0f219afcf72afab3852e62d4c1",
+      "equal": true
+    },
+    {
+      "kind": "archived_reference",
+      "route": 13,
+      "enabled": true,
+      "sha256": "2dacaceabab0e3d1c883f96caf91c8354b1901de0d3aab226498e795d707963a",
+      "equal": true
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        0,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "458958ff6eff8e459715dea5aba6756714ece2b244cc284271f86b6d63189fb7",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        0,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "167582c290db42fe9dc43261f50588408276308cea58430fcf6edb83aa4bd257",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        0,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "1a617434bff1baa6e3d0341ad0af1a3f36e8e0d31fdb24595caec15958f20043",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1473
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        0,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "085a735defa5960471af99ea5f95d6f2e7ce79416eea03314a7e05f8ba528881",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        32,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1399
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        0,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "55eb16f34cdc1aab57d08265dfaff96138967b7ddbd287171b70098ab939cc6a",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1467
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        0,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "a5a8538b9bec53b02cd2218ed59659e45eaabc94c4cb7f7c9739e38f47aa0723",
+      "equal": true,
+      "note_ons": [
+        17,
+        0,
+        26,
+        64,
+        160,
+        17,
+        0,
+        5,
+        13
+      ],
+      "cc_events": 1092
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        1,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "d6d9023cc417d4c511a2afb526164ffd07e278008d4640871c828c33a7f4285d",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        1,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "02af3259e3aedc064ec9952f6bc2c72139a80d53f1fd279c26e59e94561b0be6",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        1,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "a6494bc168d329e99f674a5bb99fc75d04785ad00844b2ebb00639ea791e12e1",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1503
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        1,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b34d6e330fe7c4cc893a4e222802d0f4f3f57066dafb120c2d93116b9b40f638",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        30,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1412
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        1,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "dff9eba9446ac86f04acfb2a251a3003f768acac5e1f15df336ee1962d7929c3",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1366
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        1,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "581ef1c781c26c4ae434861d7cc8934f82bc848df46b30433a4551d8339b5001",
+      "equal": true,
+      "note_ons": [
+        17,
+        0,
+        23,
+        67,
+        196,
+        16,
+        0,
+        4,
+        7
+      ],
+      "cc_events": 742
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        2,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "c4a4d16c092ab8e8f5676e90ea693578f83b3f940cabf6fefdd960c62a26c095",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "3eea808fc12cecc0514d187cf8d002262f096f80a7f2564c42f15713c4c5f8fc",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        2,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "df70b0c1a653f689102b49c3d3de15fc75d9b7c4311bb4f6706fc974f49f13a8",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1545
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        2,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "d3cb6b39c2bb533eb6ebaa52a956e1969b64a4f3585a13de5f063378fffdd3ae",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        29,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1435
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "9312f49999223ed8125ebfe74e129b877c0ebebe4acb7e64a2dc9d4909fdaa66",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1289
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        2,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "cdd70884fbfedede014d222ba9a02743512a296755bf4972f71df30513857454",
+      "equal": true,
+      "note_ons": [
+        17,
+        0,
+        19,
+        71,
+        172,
+        18,
+        0,
+        11,
+        10
+      ],
+      "cc_events": 969
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        3,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "32403938bdc14b5d507576ff972ba8b6896f754f5748d302986c088649d58edb",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        3,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "d498f72a30364b70fbd2a189690fd3da83c993e8103289002dd5f3908eb21ab8",
+      "equal": true,
+      "note_ons": [
+        5,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        3,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "d7c7394703403f886b60fa058e0c05093dfa2876b48c2e473fa204e63ed3336f",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1473
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        3,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "673c0f0d0f989f2a434ae6afdc33728dcf699ee3cb7c01ab73712bb30d8ac0f9",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        25,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1443
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        3,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "35a27fce28f7daf1c7f36c4c563fd04ba8c2ba0ea45b79fb6bfb7ad6a8a3a4ff",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1183
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        3,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "33a25e70983f332a589489c5e1f9bc56cd90b3b5e4d9b0a607cb9abaa6527e66",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        18,
+        64,
+        160,
+        15,
+        0,
+        5,
+        13
+      ],
+      "cc_events": 1149
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        4,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "3e89c6b3ee8056aa0deea39e25b0fbd932e343a8f4fdaa6cb320a34e452638fb",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        4,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "bb4db985aad676e5ca4f5b15578f6da5a958818ad1ac137bacaabb47c698c358",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        4,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "f153e14ee24bd656c1d9cee3c14b17eb8c51b811f6791d5e05c7ede26e2997cc",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1473
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        4,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "77e80bf1915695512a38a3ca5b00bcca1fffaee7e84b8660524bf98ee76c71e9",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        32,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1405
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        4,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "d1231f87a8b7c0db158eb97558c81285e0d723ac1ab97eb3b79489253f1f075a",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1467
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        4,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "aee1e2d2d584ca9a70024efee05ef14ec1b8dd457cb085b167e2b61e0850b4ba",
+      "equal": true,
+      "note_ons": [
+        19,
+        0,
+        26,
+        64,
+        160,
+        17,
+        0,
+        5,
+        13
+      ],
+      "cc_events": 1098
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        5,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "c08f8b1a4f579090572887fd86583f0f49d0bc04da36ef121acea71ee6ecde9a",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        5,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9924d63db41555267c65bb7f751e60062989066c5895e6182a3fd49879d4ede9",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        5,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "db1773a7485fcdafd17bb5f8c3c6cbdf833329c6febc3dd1892274c6e53065fb",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1503
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        5,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "e379eda7c3f586cd3e4b096d5c03af096c9279ac8f5d11d8dcb620ebb223218b",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        30,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1420
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        5,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "ae806b77378fad67c0205158612a7914ee987e2c09f6e29f286985b2f5eab61f",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1366
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        5,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b91e918273346f13d3aea6669e0d70132d1d74e0cf54ecfa5a74d336f0ab4b8b",
+      "equal": true,
+      "note_ons": [
+        19,
+        0,
+        23,
+        67,
+        196,
+        16,
+        0,
+        4,
+        7
+      ],
+      "cc_events": 742
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        6,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "fb36f93e1177e0437a72a8f2599e62d7e2bdb161c96611ace3967b05d83b565e",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        6,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "c26612b2520af6b7a391c49a2adb005410384112e97394ba1efbb654832b1de7",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        6,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "101e4d19673166d8f5057488af6d7c4116c6aad95a2fadf1b01fef2b6752d886",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1545
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        6,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "d03dbfc7027cd1d93a42f3333bedb733a61e72b8e1de53bd6c0871bf80069e8b",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        29,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1443
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        6,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "6269b338a4ce237ed2bc73c5adbc8308e0443ac1868d434408be623d92badbd3",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1289
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        6,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "33a758ff2511f7f92ecb393c2de1b364717a33ad245fefbeb1b8cb26c5915103",
+      "equal": true,
+      "note_ons": [
+        17,
+        0,
+        19,
+        71,
+        172,
+        18,
+        0,
+        11,
+        10
+      ],
+      "cc_events": 969
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        7,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "1f1fabee50e294f8fbb1feae0e969bbfc1c383a6c1a0cf07381bc180c90d1d41",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        7,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "a9372c765eebc5df31431c3d8d34a1e791cd9e3f78c38efcc92e71f6d7781db8",
+      "equal": true,
+      "note_ons": [
+        5,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        7,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "4617ba92f0733b5bdd34ce8e76f543ed1db31d7396c4dfd93f14bfb9d0841a9f",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1473
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        7,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "be2dab6d0b093c84636acf9ca7ae18a0e5d3f52591e6f88cfb6255c675161062",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        25,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1451
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        7,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "4d66440863e1118fbed92d79df223e53fd94d2d26d0f03f405c9750df8455da0",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1183
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        7,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "650ef0c013eebc4440a0c123884bcbb4ef836e73c54f98190a8eea2cb39dcaf6",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        18,
+        64,
+        160,
+        15,
+        0,
+        5,
+        13
+      ],
+      "cc_events": 1159
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        8,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "e77011ae158f65df850a11b2891defeb4b3f6321fd9543d04b0cb8415d0f3ead",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        8,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "f28a6813ca89f27a218ab546e96ae6319e1ae090194fbde361485a9f369be1d2",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        8,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "7012b3839cccf2c4cf09f7a7f8d7db54d0b56f53a52b6438730f6a9fc2874285",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1473
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        8,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "a013e55183ce0c5858973d1601de1bbc455add450b1039fa557718e1a5f22894",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        32,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1394
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        8,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "b0a9778d364d57988a3811ccbecae6f9e06085d52ef0371f2d8a820159ea8804",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1467
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        8,
+        512,
+        0,
+        0,
+        23,
+        1
+      ],
+      "sha256": "e34821497a21040db5230cd3a3e22c4a06fa1fe0b647eb9930e20b9099388594",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        26,
+        64,
+        160,
+        17,
+        0,
+        5,
+        13
+      ],
+      "cc_events": 1087
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        9,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "ae980795747c4bfe3f322e99a63a989ca6d78478221e3f6dbd56502c91b34320",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        9,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b5da01c459c33692e23f4bb3d6daf66c4842b6b5587bdfc53b916fb5ecfef20c",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        9,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "d5edea17d6c82b0b15eaef366980676e2873bf9eb8bd8fb8f0ec3e9d8851e538",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1503
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        9,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "484c4d1539c56f6917ae00027f48b7b89f9a59958fb50d8f7bdfcca1d0b0035e",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        30,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1409
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        9,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "1263fabdff24eeeb779e9cf9737f5cc78b53825ca942ed4f57d60583bc9d7c93",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1366
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        9,
+        512,
+        1,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "c7019593fdea81d8560384169e56ce5d019f904bc382cfb7348da76322b129b6",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        23,
+        67,
+        196,
+        16,
+        0,
+        4,
+        7
+      ],
+      "cc_events": 742
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        10,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "fcef2700db34fac4b7c7498c0c08efb10f987e29ad25839b81e75b57e66aeb4b",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        10,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "8507b3ba61cb1ccad50515786e296ca9996dd533ec2b565d251331633150a843",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        10,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "56f3606019d7849beeaf6776ec9de80490d838f7262dc039930ff0bb0cb15b66",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1545
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        10,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "1bb2b7e69685376dbde63d1981f88d1c829604f1deaea731d7364b337cffc174",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        29,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1432
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        10,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "5212d54c812831e82c0acb29715d9e153e09ba157a29cfd716df7de67b4c189e",
+      "equal": true,
+      "note_ons": [
+        9,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1289
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        10,
+        512,
+        2,
+        0,
+        23,
+        1
+      ],
+      "sha256": "5e2c00bfaf560a4b6c7bd558803fe9236da47c31c259c035f3640d366ff8baa8",
+      "equal": true,
+      "note_ons": [
+        17,
+        0,
+        19,
+        71,
+        172,
+        18,
+        0,
+        11,
+        10
+      ],
+      "cc_events": 968
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        11,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "d3b7023827d331a699ec26932e6cc25ba657613d508d657b2b67c1821745bcc3",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        11,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "5557078ca9db3ca9d4a7fe8c2ad245cddd2983cb8f0119c3d62fdc0930e61ee6",
+      "equal": true,
+      "note_ons": [
+        5,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        2,
+        -1,
+        11,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "a9c899ed49699716192ae6956ebeb4c32a810e8dadc8287346c8f02022ca958d",
+      "equal": true,
+      "note_ons": [
+        15,
+        0,
+        34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1473
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        10,
+        -1,
+        11,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "a5fb22cd666f286b9653d9f75275ec11a736a4571f017869619769f28bd3cf52",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        25,
+        32,
+        124,
+        10,
+        0,
+        5,
+        15
+      ],
+      "cc_events": 1440
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        11,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "0941ad550392968b3ce84dca2a9e0f693454bc638af9a90a0be87430fdc19478",
+      "equal": true,
+      "note_ons": [
+        7,
+        0,
+        34,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1183
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        12,
+        -1,
+        11,
+        512,
+        3,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "8588a5456e42d54308005ea533c68a6b38c79180ba8d0c544523fd0cd33aa9cb",
+      "equal": true,
+      "note_ons": [
+        12,
+        0,
+        18,
+        64,
+        160,
+        15,
+        0,
+        5,
+        13
+      ],
+      "cc_events": 1148
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        0,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "b232bf6c4b52d6d1dbcff797042a26771716c13485b93dc29a8ac9e8f18ff693",
+      "equal": true,
+      "note_ons": [
+        29,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1327
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        0,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "d3ef6c7c5429896a94260eb9cb96fc9d296a8af815608ce3fb8aeb827dff010b",
+      "equal": true,
+      "note_ons": [
+        38,
+        0,
+        31,
+        1,
+        98,
+        6,
+        0,
+        4,
+        9
+      ],
+      "cc_events": 1464
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        0,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "72ac8af4f052fa2b05f4a6dd8dca536bf72643ecc8de76412a612979b3a6e0c2",
+      "equal": true,
+      "note_ons": [
+        36,
+        0,
+        40,
+        0,
+        232,
+        11,
+        0,
+        7,
+        6
+      ],
+      "cc_events": 1404
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        0,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "f17cadd5a630893b95f9949136d84bfb10aab410a27fe5fbfefe22a03ab11b83",
+      "equal": true,
+      "note_ons": [
+        29,
+        0,
+        28,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5
+      ],
+      "cc_events": 1483
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        0,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "c28a180cdbf89c63b26b429abf3bf0c748a926f1cd67679b21798771be846531",
+      "equal": true,
+      "note_ons": [
+        50,
+        56,
+        5,
+        184,
+        288,
+        29,
+        20,
+        14,
+        23
+      ],
+      "cc_events": 1439
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "87caa2c56685312b6453de7a2e2c85d533bb6cb2267063526270f2ed57041018",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1358
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "50240d200de060ccd2d5be3b1f98c2c19f09a699bf289c754c33939ef9ac36df",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "e4e3662dc4996b2169e10f7106fe4f07f0f3dc810c9830113795985ed5a5f773",
+      "equal": true,
+      "note_ons": [
+        18,
+        0,
+        8,
+        32,
+        0,
+        0,
+        0,
+        13,
+        15
+      ],
+      "cc_events": 1435
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "ed34a7328a1e5629a0ffc16ce2a06ea6002bd2a2d0fd567c9fc923d69ac7fcae",
+      "equal": true,
+      "note_ons": [
+        20,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1149
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "e2a357653158ccda2c937e41b010c885506bb75a5dc7415b7cc71ad767d60826",
+      "equal": true,
+      "note_ons": [
+        5,
+        507,
+        2,
+        184,
+        320,
+        46,
+        29,
+        18,
+        24
+      ],
+      "cc_events": 1147
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        2,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "71a73eca597525fd32c49ba41536da3ca6d14bf9874684be426a874ae612bb1b",
+      "equal": true,
+      "note_ons": [
+        185,
+        0,
+        13,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1266
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        2,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "31f2cccda34fbb31e08b10de6bf60ebbcdcb58c750be2aa109515bb61b8fb264",
+      "equal": true,
+      "note_ons": [
+        104,
+        49,
+        17,
+        8,
+        93,
+        0,
+        0,
+        4,
+        14
+      ],
+      "cc_events": 1328
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        2,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "b26ff7fe35ee35d0e86de3c9cfabf1ae9426d26b9975c5b8a6ee2c0cbbae6e58",
+      "equal": true,
+      "note_ons": [
+        124,
+        0,
+        16,
+        0,
+        216,
+        0,
+        0,
+        11,
+        4
+      ],
+      "cc_events": 1406
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        2,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "3b19fb6c7653ccc8b749dda7ec45acdc37c8ef8fda7e9a2c556e0483557b5f13",
+      "equal": true,
+      "note_ons": [
+        138,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        8,
+        5
+      ],
+      "cc_events": 1553
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        2,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "35f29f2d1610cc488ad51fa0a2d95d22c9bb037eb437c09c69551fa3948d47ab",
+      "equal": true,
+      "note_ons": [
+        96,
+        376,
+        19,
+        53,
+        51,
+        0,
+        25,
+        11,
+        21
+      ],
+      "cc_events": 1705
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        3,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "46d9fdbfbe68bb0ed2eefbc70e4c271f490ffba93b57f92521ec57770321db86",
+      "equal": true,
+      "note_ons": [
+        49,
+        0,
+        19,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1041
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        3,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "1ad2deb8ae7790b29ac7860afc8945df7dfa60a5a4b8272711d02a909b708144",
+      "equal": true,
+      "note_ons": [
+        43,
+        0,
+        11,
+        49,
+        94,
+        8,
+        0,
+        9,
+        12
+      ],
+      "cc_events": 1314
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        3,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "01a56bb40f6508207ea5b1a0ba398a9edefde2b9905d3780c143f022e6e0bb69",
+      "equal": true,
+      "note_ons": [
+        43,
+        0,
+        17,
+        28,
+        186,
+        15,
+        0,
+        13,
+        8
+      ],
+      "cc_events": 1258
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        3,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "0bde1c1f9005b1a1ad7223225d6625ca46fd0e4b429fc2f38f8ca8935466c3f0",
+      "equal": true,
+      "note_ons": [
+        50,
+        0,
+        24,
+        8,
+        0,
+        0,
+        0,
+        4,
+        7
+      ],
+      "cc_events": 1430
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        3,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "2782f55805c118a515517525f524652945d0f50ec28333805096781db940601a",
+      "equal": true,
+      "note_ons": [
+        18,
+        713,
+        4,
+        137,
+        208,
+        45,
+        34,
+        9,
+        25
+      ],
+      "cc_events": 1025
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        4,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "127b651c3ffd3f051dd782cbbedc860d5d04fca5752ec43a69e939126568ed75",
+      "equal": true,
+      "note_ons": [
+        32,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1051
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        4,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "56e4a765aa0aa74eb4204caf7bdb54c1524261ed6f98548babec518276abf33d",
+      "equal": true,
+      "note_ons": [
+        34,
+        0,
+        16,
+        0,
+        98,
+        8,
+        0,
+        4,
+        11
+      ],
+      "cc_events": 1346
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        4,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "c11b40433629e744c9f98416157f59841e002d22d38bfbe24e703c97e5e84ade",
+      "equal": true,
+      "note_ons": [
+        32,
+        0,
+        16,
+        0,
+        208,
+        8,
+        0,
+        6,
+        6
+      ],
+      "cc_events": 1230
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        4,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "dc3e530cf3d9376bce65ccc06837048fc61d3eec9463878aa547899d09259dc7",
+      "equal": true,
+      "note_ons": [
+        30,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5
+      ],
+      "cc_events": 1221
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        4,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "e6936728d3545dba8ae3dd4f528330f338ce44da55a05d7acf0f09825942ccb2",
+      "equal": true,
+      "note_ons": [
+        35,
+        50,
+        6,
+        184,
+        320,
+        41,
+        28,
+        23,
+        6
+      ],
+      "cc_events": 1217
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        5,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "338e0f674caaedda8cab1a7af3b7972a8e101c08c4db24b52c79a122cb91c0a3",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        1,
+        22,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 217
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        5,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "3e598ac2e977d7ea5a1a135befc35d563c5b48b2a187acbbbe9c1ba73f362e4c",
+      "equal": true,
+      "note_ons": [
+        5,
+        0,
+        1,
+        24,
+        37,
+        12,
+        0,
+        69,
+        6
+      ],
+      "cc_events": 907
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        5,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "8e3c3f2e5ec4c0f0f5e8dce23d06dd13af755f9de218e292a4a9f71f19d25d94",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        1,
+        22,
+        179,
+        14,
+        0,
+        20,
+        15
+      ],
+      "cc_events": 455
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        5,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "85b93f7fe66a9213e634dbc19c368e7fd3a4b398bff088c9b75ea4c3b0f2fa86",
+      "equal": true,
+      "note_ons": [
+        6,
+        0,
+        1,
+        38,
+        128,
+        11,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 221
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        5,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "5bf721712652d7c0efba24985d9a4f084a510347c9e8d86cbaf0c1a0a4392c14",
+      "equal": true,
+      "note_ons": [
+        24,
+        52,
+        1,
+        254,
+        256,
+        14,
+        21,
+        0,
+        25
+      ],
+      "cc_events": 1096
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        6,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "2f19e0419424cd56be7141b835c94a6a109fd9b33afeae49a32f61674e7e3846",
+      "equal": true,
+      "note_ons": [
+        20,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 641
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        6,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "1bf6d83aa1d904ab527e898d57811e4dcf6eebe0226880b5108db41c68b1d03f",
+      "equal": true,
+      "note_ons": [
+        96,
+        0,
+        12,
+        4,
+        114,
+        0,
+        0,
+        4,
+        6
+      ],
+      "cc_events": 1294
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        6,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "5b7c6dbd00d11c902f91bfbbcc013d71a7fc9e5ac5b275b42c59b7cd5e00f44a",
+      "equal": true,
+      "note_ons": [
+        43,
+        0,
+        9,
+        14,
+        224,
+        10,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 1086
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        6,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "72a75b95d363f52f3e36937527bc1170dcdbab5488a46506407424c86e617d96",
+      "equal": true,
+      "note_ons": [
+        34,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5
+      ],
+      "cc_events": 920
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        6,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "9bc7df65838cc9661d6b063d50e5add3ad87027a14911c8ccc17dafd99adffd6",
+      "equal": true,
+      "note_ons": [
+        118,
+        48,
+        25,
+        180,
+        197,
+        0,
+        23,
+        18,
+        2
+      ],
+      "cc_events": 1527
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        7,
+        0,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "832c6eb7b752125397dd657f85855a3129a3dd717a101baed118609e335731c4",
+      "equal": true,
+      "note_ons": [
+        33,
+        0,
+        17,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1322
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        7,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "964ee807082f3623ce9cd002d373d46941e294e2a4e1e934bef1e6cf9bd3cbf5",
+      "equal": true,
+      "note_ons": [
+        37,
+        0,
+        30,
+        83,
+        161,
+        9,
+        0,
+        46,
+        4
+      ],
+      "cc_events": 1957
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        7,
+        21,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "10784e9ea7a2a392a25d028e0e6f3d9c210ef58ed45209d0534d7d3dcbd95aac",
+      "equal": true,
+      "note_ons": [
+        35,
+        0,
+        52,
+        0,
+        256,
+        10,
+        0,
+        32,
+        6
+      ],
+      "cc_events": 2014
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        7,
+        30,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "3670f290f6b591c03b4a79b878e2a40a3fecd31a7e6abdb1979b06e8eac38cf5",
+      "equal": true,
+      "note_ons": [
+        38,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        31,
+        7
+      ],
+      "cc_events": 1843
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        7,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.4,
+        7,
+        1
+      ],
+      "sha256": "912a9539d53b619f9205130d5ad21597fb823903eb2f2576f6280c7345e864dc",
+      "equal": true,
+      "note_ons": [
+        12,
+        343,
+        6,
+        248,
+        368,
+        38,
+        30,
+        89,
+        9
+      ],
+      "cc_events": 1384
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        64,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        128,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        256,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        1024,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        4096,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        64,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "96c04614e3e839aaa8acae34bd8111caf1fa3989623ec50cec3fc7fef2d0abfa",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        128,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "96c04614e3e839aaa8acae34bd8111caf1fa3989623ec50cec3fc7fef2d0abfa",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        256,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "96c04614e3e839aaa8acae34bd8111caf1fa3989623ec50cec3fc7fef2d0abfa",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "96c04614e3e839aaa8acae34bd8111caf1fa3989623ec50cec3fc7fef2d0abfa",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        1024,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "96c04614e3e839aaa8acae34bd8111caf1fa3989623ec50cec3fc7fef2d0abfa",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        4096,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "96c04614e3e839aaa8acae34bd8111caf1fa3989623ec50cec3fc7fef2d0abfa",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        42,
+        0,
+        0,
+        0,
+        15
+      ],
+      "cc_events": 1468
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        22,
+        -1,
+        2,
+        64,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "823c841b8d054289f9ff5e5dbe6797bfd7cc81c408a6cc0dee410d3d90e2c677",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 2333
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        22,
+        -1,
+        2,
+        128,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "823c841b8d054289f9ff5e5dbe6797bfd7cc81c408a6cc0dee410d3d90e2c677",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 2333
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        22,
+        -1,
+        2,
+        256,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "823c841b8d054289f9ff5e5dbe6797bfd7cc81c408a6cc0dee410d3d90e2c677",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 2333
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        22,
+        -1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "823c841b8d054289f9ff5e5dbe6797bfd7cc81c408a6cc0dee410d3d90e2c677",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 2333
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        22,
+        -1,
+        2,
+        1024,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "823c841b8d054289f9ff5e5dbe6797bfd7cc81c408a6cc0dee410d3d90e2c677",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 2333
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        22,
+        -1,
+        2,
+        4096,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "823c841b8d054289f9ff5e5dbe6797bfd7cc81c408a6cc0dee410d3d90e2c677",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        55,
+        0,
+        0,
+        0,
+        0,
+        14,
+        4
+      ],
+      "cc_events": 2333
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        64,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b88d7b938f8853c31c6c209c88450b721bb736585007d8497ce9eb53524ca8bb",
+      "equal": true,
+      "note_ons": [
+        7,
+        513,
+        2,
+        184,
+        320,
+        39,
+        20,
+        16,
+        33
+      ],
+      "cc_events": 1140
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        128,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b88d7b938f8853c31c6c209c88450b721bb736585007d8497ce9eb53524ca8bb",
+      "equal": true,
+      "note_ons": [
+        7,
+        513,
+        2,
+        184,
+        320,
+        39,
+        20,
+        16,
+        33
+      ],
+      "cc_events": 1140
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        256,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b88d7b938f8853c31c6c209c88450b721bb736585007d8497ce9eb53524ca8bb",
+      "equal": true,
+      "note_ons": [
+        7,
+        513,
+        2,
+        184,
+        320,
+        39,
+        20,
+        16,
+        33
+      ],
+      "cc_events": 1140
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b88d7b938f8853c31c6c209c88450b721bb736585007d8497ce9eb53524ca8bb",
+      "equal": true,
+      "note_ons": [
+        7,
+        513,
+        2,
+        184,
+        320,
+        39,
+        20,
+        16,
+        33
+      ],
+      "cc_events": 1140
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        1024,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b88d7b938f8853c31c6c209c88450b721bb736585007d8497ce9eb53524ca8bb",
+      "equal": true,
+      "note_ons": [
+        7,
+        513,
+        2,
+        184,
+        320,
+        39,
+        20,
+        16,
+        33
+      ],
+      "cc_events": 1140
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        4096,
+        0,
+        0.6,
+        23,
+        1
+      ],
+      "sha256": "b88d7b938f8853c31c6c209c88450b721bb736585007d8497ce9eb53524ca8bb",
+      "equal": true,
+      "note_ons": [
+        7,
+        513,
+        2,
+        184,
+        320,
+        39,
+        20,
+        16,
+        33
+      ],
+      "cc_events": 1140
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "b3732a053ff80bc6051a97923a9b820a8987ad9a8b7c3285b589c16fae39e805",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        60,
+        0,
+        74,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1984
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        31,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "f6da0beea1677fc11bc5b7680c4ea12dfefab9a6c39e44f6291aca935de637c1",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1082
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        51,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "d49e579aed36e9afdf60597d4f7b92778ecd9d3a8e06f68592585c3f786abbca",
+      "equal": true,
+      "note_ons": [
+        22,
+        0,
+        21,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1332
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        61,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "e6c20b1cfc2544165edf7955e10ac1114e62a2ada48adf77bf8ceaff033a6ac9",
+      "equal": true,
+      "note_ons": [
+        27,
+        0,
+        15,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1216
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        71,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "d0bef641b0123300a18dd8e39a3a5a987be5591fcbcc3f8b5e79bf4ec31d7e89",
+      "equal": true,
+      "note_ons": [
+        25,
+        0,
+        31,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1475
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        81,
+        0,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "9e0d0bcf193c0c1ee6694201c9d12ef119b621ec3fc30930f272b8a5dda64624",
+      "equal": true,
+      "note_ons": [
+        11,
+        344,
+        3,
+        150,
+        256,
+        28,
+        22,
+        0,
+        0
+      ],
+      "cc_events": 217
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "2c566d18e0a66aa15ae12c4c1f9915c48c5d4553ce6fea32d715ba31f2704b47",
+      "equal": true,
+      "note_ons": [
+        16,
+        0,
+        30,
+        24,
+        74,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1194
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        31,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "5508bc043b2eb5974fca34b146d23ecd61e20d5975137a1b7af0d6b2f38623bc",
+      "equal": true,
+      "note_ons": [
+        12,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        51,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "efbf1279eceda8e7499ce9ae4bf0226b7b89444a1f9c5e5aef0303e505755d23",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1298
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        61,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "254c21d4b115bfba3a2fcac8a2267b9d2a827b2e35e4ce7e675262b3515145c0",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        12,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1213
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        71,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "9743170395e53066ca0cff7b95f28376e0cb77d5b55b7f9699e89cc03abc07f2",
+      "equal": true,
+      "note_ons": [
+        34,
+        0,
+        20,
+        14,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1244
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        81,
+        0.2,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "acf4ba6872d91fbc4ff40113b38b5a1ffd4e13b17d004ac7b47dca8cc642b851",
+      "equal": true,
+      "note_ons": [
+        11,
+        344,
+        0,
+        144,
+        256,
+        30,
+        22,
+        0,
+        0
+      ],
+      "cc_events": 125
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "9bfc164fadf10fe2b851a5b79e663d2b8a832503051e602fee9a535f4d12b761",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "83966fff047b2421c7aadcc508b0960c6db5ccb2019928aec61652a4802dff90",
+      "equal": true,
+      "note_ons": [
+        10,
+        0,
+        38,
+        0,
+        74,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1227
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        31,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "035d7b1850f261aa90422fbc25d71a3b756bfe666989adfd973a6f6142ec71c5",
+      "equal": true,
+      "note_ons": [
+        12,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1079
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        51,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "efbf1279eceda8e7499ce9ae4bf0226b7b89444a1f9c5e5aef0303e505755d23",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1298
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        61,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "254c21d4b115bfba3a2fcac8a2267b9d2a827b2e35e4ce7e675262b3515145c0",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        12,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1213
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        71,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "674e85746c8057b97f26cbb14300e521105960a4c9fdb909c5526cfcbb208ddc",
+      "equal": true,
+      "note_ons": [
+        16,
+        0,
+        18,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1304
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        81,
+        0.3,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "2ea09231b81717a4afc36ba0dcbf76b7feb997aa958ea6e2314d415f84d90d68",
+      "equal": true,
+      "note_ons": [
+        14,
+        344,
+        0,
+        144,
+        256,
+        28,
+        22,
+        0,
+        0
+      ],
+      "cc_events": 125
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "0f5e9b50e1f86797786ffa979da145bc522209804967d024d538953afb0682d4",
+      "equal": true,
+      "note_ons": [
+        12,
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1237
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "fa861a7d0fd8de114770d1e5743c5cf241bc9afa554d3eaf6af072f314158ade",
+      "equal": true,
+      "note_ons": [
+        14,
+        0,
+        2,
+        79,
+        34,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 591
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        31,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "c089939c5d48ab68b8f99b43978732836c2bcabb1c980e51411c3476b748164e",
+      "equal": true,
+      "note_ons": [
+        17,
+        0,
+        11,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1134
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        51,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "7e3e2144d34d3c9f0e6b2a17394d5e8b70416fd395168547411be4f1b13ed1a8",
+      "equal": true,
+      "note_ons": [
+        12,
+        0,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1241
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        61,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "a1f611cf32b819e4636351f6e22c3f68b6c34993af48bead75a591c161965198",
+      "equal": true,
+      "note_ons": [
+        11,
+        0,
+        11,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1202
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        71,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "8346bd0763f215bdc5a3ef158b1e360cc1ca6cc47e028ab8cd9b131b1524d51d",
+      "equal": true,
+      "note_ons": [
+        12,
+        0,
+        7,
+        44,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1000
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        81,
+        0.6,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "57a8448e0b8be10a663f6ee6179cc3195940aa6cf034f5860334b79b5d3572bb",
+      "equal": true,
+      "note_ons": [
+        0,
+        650,
+        0,
+        172,
+        512,
+        27,
+        31,
+        0,
+        0
+      ],
+      "cc_events": 10
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "18db7f8ecd1b86d1be4a57344eb93e6721817e59287b984d73a866b5ed2bded8",
+      "equal": true,
+      "note_ons": [
+        56,
+        312,
+        12,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 857
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "5f66935bd847660f12388b7064534f3670880bbdf81f21a61ea879516c627641",
+      "equal": true,
+      "note_ons": [
+        50,
+        306,
+        13,
+        0,
+        74,
+        18,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 760
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        31,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "7c11f8bfb07777a1b4ff832881e1f7833b41b7c1b5cc43b048ba410d7155448b",
+      "equal": true,
+      "note_ons": [
+        44,
+        312,
+        10,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 802
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        51,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "eb98095f457ee74ef551874b8da87400c0bd3dd482daf676475f27b9dc26700d",
+      "equal": true,
+      "note_ons": [
+        56,
+        312,
+        12,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 857
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        61,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "fa8b4ebf61737669f3f2ef49a24db26966ddd3b0c7edcde4f147a166b25fb1e8",
+      "equal": true,
+      "note_ons": [
+        32,
+        300,
+        8,
+        0,
+        18,
+        16,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 734
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        71,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "0d3257c6e55b916d2fe6c0c9bdd045f860dde84e137cda63bc6826af7b277b3c",
+      "equal": true,
+      "note_ons": [
+        45,
+        300,
+        11,
+        0,
+        18,
+        20,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 806
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        81,
+        1,
+        2,
+        512,
+        0,
+        0,
+        23,
+        0
+      ],
+      "sha256": "1a0cedabdd405fbd4e82d46e7ff193d865dbf55051b23650cf4f87b2f7b58c99",
+      "equal": true,
+      "note_ons": [
+        0,
+        1596,
+        0,
+        256,
+        512,
+        55,
+        33,
+        0,
+        0
+      ],
+      "cc_events": 10
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        1,
+        0
+      ],
+      "sha256": "85b77e471d99ff7290b285d239207a8eef0adb44e5a04a57dc291645c71af986",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        6,
+        0,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 1300
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        1,
+        1
+      ],
+      "sha256": "3df6a6bc61e49a0f90bcae8cd59c1c6c12752c534335f9bb1fd79c51c1b78507",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        8,
+        0,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 1345
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        2,
+        0
+      ],
+      "sha256": "6113f26ea24655755167d4c2a0ddac29f4da29f78543e7d54c6a0984995e6fac",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        64,
+        0,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 1259
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        2,
+        1
+      ],
+      "sha256": "a0b67c5e9bd1d426a4ae73a8a3b9f0883839321125fe361c17770a67c92c8c2f",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        64,
+        0,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 1259
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        4,
+        0
+      ],
+      "sha256": "8398e70966c081423a16fbc696fb4450444c47d9c716e2f955aab5a5c350c6c7",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        0,
+        256,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 727
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        4,
+        1
+      ],
+      "sha256": "61684f607512b58ceff2779578c04ec179aa51f2b6d139a5643d0ca3f68b583d",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        0,
+        256,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 727
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        12,
+        0
+      ],
+      "sha256": "381c911b3c961e80d076e8ae2e469c7075ab5745388693e8a685b9419bc80309",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        8,
+        0,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 727
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        0,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        12,
+        1
+      ],
+      "sha256": "381c911b3c961e80d076e8ae2e469c7075ab5745388693e8a685b9419bc80309",
+      "equal": true,
+      "note_ons": [
+        21,
+        0,
+        8,
+        0,
+        42,
+        0,
+        0,
+        1,
+        16
+      ],
+      "cc_events": 727
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        1,
+        -1,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "d7defc693388808ba3dc2170f5ac7022b0ba12369439199daa82ad5d63cd9ace",
+      "equal": true,
+      "note_ons": [
+        30,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cc_events": 1167
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        11,
+        -1,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "0e1b768252631b5b7f0f21292c4919487b618382b25f9829fd94ac92a045ffd9",
+      "equal": true,
+      "note_ons": [
+        29,
+        0,
+        40,
+        0,
+        42,
+        0,
+        0,
+        1,
+        15
+      ],
+      "cc_events": 1660
+    },
+    {
+      "kind": "actual_generator",
+      "args": [
+        1,
+        40,
+        -1,
+        2,
+        512,
+        0,
+        0.4,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "1ed1a54290dea31337ccf6a0bb8f1ecc38ffd60a5afce7e596aa22d82c4e0819",
+      "equal": true,
+      "note_ons": [
+        7,
+        517,
+        2,
+        185,
+        337,
+        37,
+        24,
+        5,
+        42
+      ],
+      "cc_events": 1266
+    }
+  ]
+}

@@ -6,9 +6,9 @@
 #include <fstream>
 using namespace stromscore;using namespace stromscore::composition;using namespace stromscore::musicaltime;
 namespace stromscore {struct ExecutionTestAccess {
- static auto state(const Generator& g){return std::make_tuple(g.hasWendung()?static_cast<int>(g.W().id):-1,g.curChord,g.curType,g.barryMorph.corridor,g.barryMorph.bass);}
+ static auto state(const Generator& g){return std::make_tuple(g.hasWendung()?static_cast<int>(g.W().id):-1,g.curChord,g.curType,g.musicalMorph.corridor,g.musicalMorph.bass);}
  static int region(Generator& g,const Settings& s,float& t){return g.morphCorridor(s,t);}
- static bool active(const Generator& g){return g.barryMorph.active;}
+ static bool active(const Generator& g){return g.musicalMorph.active;}
  static Tick entry(const Generator& g){return g.wendungTime;}
  static void inspect(Generator& g,const Settings& s){
   const auto* old=g.cur;g.cur=&s;
@@ -53,7 +53,7 @@ static void dump(const Result& r,const char* path){std::ofstream f(path);for(con
 int main(int argc,char** argv){NoDenormals noDenormals;auto s=setting();
  if(argc==2&&std::string(argv[1])=="map"){auto g=std::make_unique<Generator>();std::cout<<"x,y,z,corridor,t\n";
   for(float z:{0.f,.2f,.3f,.6f,1.f})for(int y=0;y<=50;++y)for(int x=0;x<=50;++x){s.x=x/100.f;s.y=y/100.f;s.z=z;float t=0;int region=ExecutionTestAccess::region(*g,s,t);std::cout<<s.x<<','<<s.y<<','<<s.z<<','<<region<<','<<t<<'\n';}return 0;}
- if(argc==6&&std::string(argv[1])=="dump"){s.experimentalBarryMorph=std::atoi(argv[2])!=0;s.mute[kGegenstimme]=true;dump(render(s,std::atoi(argv[3]),512,std::atoi(argv[4])),argv[5]);return 0;}
+ if(argc==6&&std::string(argv[1])=="dump"){s.musicalMorphing=std::atoi(argv[2])!=0;s.mute[kGegenstimme]=true;dump(render(s,std::atoi(argv[3]),512,std::atoi(argv[4])),argv[5]);return 0;}
  auto g=std::make_unique<Generator>();float t=0;
  for(int route:{0,10,20})for(int step=0;step<=20;++step){point(s,route,8+56*step/20.);int region=ExecutionTestAccess::region(*g,s,t);CHECK(region==(route==20?0:route==10?2:1)||((route==0&&step==20||route==10&&step==0)&&region>0));}
  // The normal lower corner is reachable without an ID override, even at Z=0.
@@ -111,10 +111,10 @@ int main(int argc,char** argv){NoDenormals noDenormals;auto s=setting();
  }
  // No product-wide change, including the deliberately unmodified third route.
  for(int profile=0;profile<8;++profile){s=setting();selectStyle(s,static_cast<ProfileId>(profile));if(s.profile==ProfileId::johnBarry)continue;
-  for(int route:{1,11,21}){auto a=render(s,route,3600,48);s.experimentalBarryMorph=false;auto b=render(s,route,3600,48);CHECK(a.events==b.events);s.experimentalBarryMorph=true;}}
- for(int route:{20,21,22}){s=setting();auto a=render(s,route,3600);s.experimentalBarryMorph=false;auto b=render(s,route,3600);CHECK(a.events==b.events);}
+  for(int route:{1,11,21}){auto a=render(s,route,3600,48);s.musicalMorphing=false;auto b=render(s,route,3600,48);CHECK(a.events==b.events);s.musicalMorphing=true;}}
+ for(int route:{20,21,22}){s=setting();auto a=render(s,route,3600);s.musicalMorphing=false;auto b=render(s,route,3600);CHECK(a.events==b.events);}
  // Other meters and explicit/custom material remain ordinary performers.
- for(int meter:{3,5,7}){s=setting();s.meterNum=meter;s.meterDen=8;auto a=render(s,11,3600,48);s.experimentalBarryMorph=false;CHECK(a.events==render(s,11,3600,48).events);}
+ for(int meter:{3,5,7}){s=setting();s.meterNum=meter;s.meterDen=8;auto a=render(s,11,3600,48);s.musicalMorphing=false;CHECK(a.events==render(s,11,3600,48).events);}
  for(bool follow:{false,true})for(int pattern:{BassHeld,BassPedal,BassEighth}){s=setting();s.bassPattern=pattern;s.follow[kBass]=follow;render(s,11,1024,64);}
  std::cout<<"Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed\n";
 }

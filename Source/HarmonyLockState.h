@@ -25,9 +25,7 @@ inline stromscore::LockedHarmony harmonyLockFromState(const juce::ValueTree& sta
         for(int i=0;i<result.count;++i){const auto& a=original.ch[i];const auto& b=result.chords[static_cast<size_t>(i)];
             if(a.root!=b.root||a.bars!=b.bars||a.bass!=b.bass)return {};
             bool supported=false;for(float z:{0.f,.5f,1.f})supported|=coloredChordType(a.type,z,original.coloration)==b.type;
-            // The experimental H01/H02 corridor can explicitly hold its existing
-            // H26 minor-seventh bridge. All roots/basses/durations above stay exact.
-            supported|=result.profile==composition::ProfileId::johnBarry&&static_cast<int>(result.source)==30001&&i==0&&b.type==Min7;
+            supported|=composition::morphing::snapshotType(result.profile,context.genre,result.source,i,b.type);
             if(!supported)return {};
         }
     }
