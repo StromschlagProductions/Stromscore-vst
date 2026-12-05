@@ -1,0 +1,32 @@
+{
+  "accepted_by": "Anwender, praktischer Hörtest in Studio One",
+  "acceptance_document": "../../ACCEPTED_REFERENCE_3c1ced0.md",
+  "build_commit": "3c1ced0e8a792945cccf853e3fc8cb40e67c6468",
+  "source_tree": "db3574518686a313206eeba320ab3398cdf67f5b",
+  "data_tree": "afaf8d9efcf6e83b33326c1ed2be837bef2e82be",
+  "V9": true,
+  "rhythm_cache_fix": "126155d18ed855e949280da3550ac8defb894ec2",
+  "V11": false,
+  "version": "4.0 DEV",
+  "package": "Stromscore-v4.0-DEV-3c1ced0-Windows-VST3.zip",
+  "package_sha256": "4be8eddfa2693d53c5b2cb81ee9aa67d81112c208b9688db065663c0a2034229",
+  "package_crc_checked": true,
+  "workflow_run": 47542319077,
+  "original_artifact": 15941734322,
+  "original_validation": {
+    "Windows_CTests": 48,
+    "failures": 0,
+    "skipped": 0,
+    "live_groups": 9,
+    "pluginval_strictness": 8,
+    "package_checker_tests": 7
+  },
+  "reference_files_sha256": {
+    "docs/development/4.0/barry-morph-p1/results/MIDI_AB.zip": "5b88a6085928dc26d3626eaff5b2b10023989956ce5e4e33c59d81e05f646821",
+    "docs/development/4.0/barry-morph-p1/results/RAW.zip": "7e395b9bf5d873ae9f1757f5ff410580fecf4881ee7c0ad2b78461d56136fbd1",
+    "docs/development/4.0/barry-morph-p1/results/RESULTS.json": "d41d959372fd7785357f7e4d4295966af3620f94c5a2a6d92be602164eb02c4d",
+    "docs/development/4.0/barry-morph-p1/results/FIELD_MAP.csv": "8ea40e30168e418902dad35e9c82c1440230765d5f066bb4931b9ce4a6a82770",
+    "docs/development/4.0/barry-morph-p1/windows/VERIFICATION.json": "6771e0761559b42e93973e2f03be04db79b01a25e4ddb6309bc10b8d15a28c35"
+  },
+  "scope": "Accepted bounded Barry prototype; not an approval of generic morphing, every Z value, CUSTOM or every style."
+}

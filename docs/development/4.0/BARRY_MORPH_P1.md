@@ -1,5 +1,7 @@
 # Erster spielbarer Barry-Morphing-Prototyp
 
+> Nachtrag: Der Anwender hat Build `3c1ced0` in Studio One ausdrücklich positiv musikalisch abgenommen. [Verbindliche Referenz](ACCEPTED_REFERENCE_3c1ced0.md) und [anschließender Architekturplan](MUSICAL_MORPHING_GENERALIZATION.md). Der folgende Implementierungsbericht dokumentiert den unveränderten Prototyp.
+
 5. Dezember 2026. **Experimenteller Hörteststand**, Grundlage b0e189a (V9 und Rhythmuscachefix 126155d). V11 ist nicht enthalten. Branch: `experiment/barry-musical-morph-p1`. Keine Änderung am offiziellen Release.
 
 ## Was tatsächlich implementiert ist
