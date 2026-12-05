@@ -23,7 +23,6 @@ struct TexturePolicy
     float accentUnrest=.35f, stichStart=.5f;
     float activityHysteresis=.06f;
     int minimumActiveBars=2;
-    float stillEnter=.10f, stillExit=.14f;
     struct ArpeggioTempo
     {
         float quarterBelow=.15f,eighthBelow=.5f;
@@ -130,7 +129,7 @@ inline constexpr auto carpenterPolicy=[] {auto p=neutralFreePolicy;p.sequences.e
     p.sequences.harmonies=darkSynth::harmonies;p.sequences.harmonyCount=static_cast<int>(std::size(darkSynth::harmonies));
     p.pedal.enabled=true;p.texture.activityStart={{0.f,0.f,.2f,.15f,.25f,.25f}};return p;}();
 inline constexpr auto goldsmithPolicy=[] {auto p=neutralFreePolicy;
-    p.layers={true,goldsmith::figures,static_cast<int>(std::size(goldsmith::figures)),goldsmith::harmonies,static_cast<int>(std::size(goldsmith::harmonies)),15u,.35f,true,true};
+    p.layers={true,goldsmith::figures,static_cast<int>(std::size(goldsmith::figures)),goldsmith::harmonies,static_cast<int>(std::size(goldsmith::harmonies)),15u,.35f,true};
     p.authoredSources=goldsmith::motifs;p.authoredCount=static_cast<int>(std::size(goldsmith::motifs));
     p.sequences.enabled=true;p.sequences.independentHarmony=true;p.sequences.dialogFigures=false;p.sequences.echo=false;p.sequences.contextualEvents=true;
     p.sequences.sources=goldsmith::sources;p.sequences.count=static_cast<int>(std::size(goldsmith::sources));
@@ -168,7 +167,6 @@ inline bool valid(const TexturePolicy& p)
     for(auto value:p.activityStart)if(!unit(value))return false;
     return unit(p.accentUnrest)&&unit(p.stichStart)&&unit(p.activityHysteresis)
         &&p.minimumActiveBars>=0&&p.minimumActiveBars<=4096
-        &&unit(p.stillEnter)&&unit(p.stillExit)&&p.stillEnter<=p.stillExit
         &&unit(p.arpeggio.quarterBelow)&&unit(p.arpeggio.eighthBelow)
         &&p.arpeggio.quarterBelow<=p.arpeggio.eighthBelow;
 }

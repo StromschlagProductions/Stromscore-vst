@@ -72,11 +72,11 @@ if '--import' in sys.argv:
    bass_note=next(b for b in bindings if b['source']==id)['bass_notes'][len(voices)]
    voices.append(dict(notes=ns,held=[],bass=bass_note-60))
   for i,v in enumerate(voices):v['held']=sorted(set(v['notes'])&set(voices[i-1]['notes'])) if id in ['HE-H03','HE-H07','HE-H17'] else []
-  cat['templates'].append(dict(id=runtime[id],symbol='herrmannH'+id[4:],name=id+' – '+t['name'],xyz=t['xyz'],genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref=source,chords=ch,coloration='protected',voicings=voices))
+  cat['templates'].append(dict(id=runtime[id],symbol='herrmannH'+id[4:],name=id+' – '+t['name'],xyz=t['xyz'],genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref=source,chords=ch,coloration='flexible',voicings=voices))
   recipe='herrmann_'+id[4:];arr['recipes'].append(dict(id=recipe,arp=['ArpCircle','ArpCell'],bass=['BassHeld','BassPedal'],pad='PadHeld',hook=None));arr['bindings'].append(dict(template_id=runtime[id],recipe=recipe))
   notes['entries'].append(dict(template_id=runtime[id],idea=t['effect']+' Kanonische Konstruktion; '+t['evidence'],instruments='Instrumentierung frei; geeignete Spielweisen und Register erforderlich.'))
  p=next(p for p in prof['profiles'] if p['symbol']=='bernardHerrmann');p['harmony_selection_only']=False;p['score_pool']=list(runtime.values());p['weights']=[]
- p['score_overrides']=[dict(template_id=runtime[id],xyz=by[id]['xyz'],name=id+' – '+by[id]['name'],coloration='protected',source_ref=source)for id in reuse]
+ p['score_overrides']=[dict(template_id=runtime[id],xyz=by[id]['xyz'],name=id+' – '+by[id]['name'],coloration='flexible',source_ref=source)for id in reuse]
  for file,d in [('catalog',cat),('arrangements',arr),('profiles',prof),('notes',notes)]:dump('data/harmony/'+file+'.json',d)
 figures=[];deferred={}
 roles={'LF':'harmonyLong','KF':'harmonyShort','LB':'bassLong','KB':'bassShort','AR':'movement','TU':'impulse','ST':'effect','GS':'dialog'}

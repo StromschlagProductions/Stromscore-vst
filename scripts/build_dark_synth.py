@@ -117,7 +117,7 @@ for r in rows:
  mode=modes.get(f['Modus / Bass'].split(' / ')[0],'automatic');scales={'aeolian':{0,2,3,5,7,8,10},'dorian':{0,2,3,5,7,9,10},'ionian':{0,2,4,5,7,9,11},'mixolydian':{0,2,4,5,7,9,10}}
  if mode!='automatic' and not pcall<=scales[mode]:r['mode_correction']='Source mode contains borrowed/chromatic chord or bass tones; runtime automatic rather than false global scale.';mode='automatic'
  xyz=[dec(t.strip())for t in re.search(r'Anker \((.*?)\)',f['XYZ'])[1].split('/')]
- template=dict(id=61000+num,symbol=f'darkSynthH{num:02}',name=r['id']+' – '+r['name'],xyz=xyz,genres=['score'],tonality=dict(center_pc=0,mode=mode),source_ref='dark_synth_p2',chords=chords,coloration='protected',voicings=voicings,period_bars=period)
+ template=dict(id=61000+num,symbol=f'darkSynthH{num:02}',name=r['id']+' – '+r['name'],xyz=xyz,genres=['score'],tonality=dict(center_pc=0,mode=mode),source_ref='dark_synth_p2',chords=chords,coloration='flexible',voicings=voicings,period_bars=period)
  catalog['templates'].append(template);harmonies.append(dict(id=61000+num,independent=independent,bassless=num==59,retain_bound=upper is not None));r['runtime']=dict(template_id=61000+num,period_bars=period,slots=len(chords),pcs=sorted(pcall));r['xyz']=xyz
  arr['recipes'].append(dict(id=f'dark_synth_{num}',arp=['ArpCircle','ArpCell'],bass=['BassHeld','BassHeld'],pad='PadHeld',hook=None));arr['bindings'].append(dict(template_id=61000+num,recipe=f'dark_synth_{num}'));nt['entries'].append(dict(template_id=61000+num,idea=f['Charakter'],instruments='Frei wählbare Instrumente; quelltreue harmonische Konstruktion, kein Filmzitat.'))
 # Explicit non-chord slash bass stays outside the chord-tone vocabulary (H61).

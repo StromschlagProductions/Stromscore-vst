@@ -6,9 +6,9 @@ namespace stromscore { struct ExecutionTestAccess {
  static void timeline(Generator& g,Settings& s)
  {
   g.cur=&s;const auto bar=barLength(s.meterNum,s.meterDen);
-  for(bool held:{false,true})for(int first:{0,1})for(bool passing:{false,true})
+  for(int first:{0,1})for(bool passing:{false,true})
   {
-   s.passing=passing;g.still=held;g.chordBase=first;g.wendungTime=bar+quarter/2;
+   s.passing=passing;g.chordBase=first;g.wendungTime=bar+quarter/2;
    for(auto at=g.wendungTime;at<8*bar;at+=quarter/4)
    {
     const auto p=g.locate(at);const auto actual=g.chordFor(p,kMelodie,s);const auto forecast=g.motifHarmonyAt(at,s);
@@ -18,7 +18,7 @@ namespace stromscore { struct ExecutionTestAccess {
  }
  static void cache(Generator& g,Settings& s)
  {
-  g.cur=&s;g.still=false;g.chordBase=0;g.wendungTime={};
+  g.cur=&s;g.chordBase=0;g.wendungTime={};
   auto& use=g.voice(OutMelody).motif;use.clear();
   use.observe(60,{},quarter,0,90,{});use.observe(64,quarter,quarter,0,85,{});use.observe(67,2*quarter,quarter,0,85,{});use.finish(g.motifCatalog);
   const auto bar=barLength(s.meterNum,s.meterDen);const auto at=8*bar;

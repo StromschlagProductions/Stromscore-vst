@@ -46,9 +46,9 @@ def main():
   if i==1003:
    # Reuse actual harmonic material. Only this profile's anchor/colour policy differs.
    assert existing[i]['chords']==[dict(root=0,type='Min',bars=8,bass=None)]
-   profile['score_overrides'].append(dict(template_id=i,xyz=r['xyz'],coloration='protected',source_ref=r['ref'],name=r['ref']+' – '+r['name']))
+   profile['score_overrides'].append(dict(template_id=i,xyz=r['xyz'],coloration='flexible',source_ref=r['ref'],name=r['ref']+' – '+r['name']))
    continue
-  cat['templates'].append(dict(id=i,symbol='barryH'+str(r['number']).zfill(2),name=r['ref']+' – '+r['name'],xyz=r['xyz'],genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref=r['ref'],chords=r['chords'],coloration='protected'))
+  cat['templates'].append(dict(id=i,symbol='barryH'+str(r['number']).zfill(2),name=r['ref']+' – '+r['name'],xyz=r['xyz'],genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref=r['ref'],chords=r['chords'],coloration='flexible'))
   arr['bindings'].append(dict(template_id=i,recipe='barry_static' if len({c['bass'] for c in r['chords']})==1 else 'barry_moving'))
   d['notes']['entries'].append(dict(template_id=i,idea=r['name']+'. Verfahren ['+r['evidence']+']; Tonfolge [E]. Bassvorgaben und Dauern laut kanonischer Forschung.',instruments='Besetzungsunabhängig; vorhandene geeignete MIDI-Ziele. Originalhinweise siehe Quelle.'))
   profile['weights'].append(dict(template_id=i,factor={'N':1.8,'I':1.3,'H':.75}[r['evidence']]))

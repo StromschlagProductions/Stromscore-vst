@@ -38,7 +38,7 @@ class DarkSynthDataTests(unittest.TestCase):
   catalog=json.loads((ROOT/'data/harmony/catalog.json').read_text(encoding='utf-8'));new=[t for t in catalog['templates']if t['source_ref']=='dark_synth_p2'];self.assertEqual(len(new),64);self.assertNotIn(61049,{t['id']for t in new})
   rotation=next(t for t in new if t['id']==61061);self.assertEqual([c['type']for c in rotation['chords']],['Min','Min']);self.assertEqual([c['bass']for c in rotation['chords']],[0,6])
   self.assertTrue({3,12,14,16,20,24,32}<={t['period_bars']for t in new})
-  for t in new:self.assertEqual(sum(c['bars']for c in t['chords']),t['period_bars']);self.assertEqual(t['coloration'],'protected')
+  for t in new:self.assertEqual(sum(c['bars']for c in t['chords']),t['period_bars']);self.assertEqual(t['coloration'],'flexible')
   for t in new:
    if t['id']in [61007,61008,61009,61010,61011,61012,61013,61014,61061]:
     self.assertTrue(all(v['notes']==t['voicings'][0]['notes']and v['held']==v['notes']for v in t['voicings']))

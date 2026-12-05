@@ -12,7 +12,7 @@ int main()
  const float xyz[3][3]={{.75f,.5f,.3f},{.4f,.5f,.3f},{.15f,.9f,.2f}};
  for(int i=0;i<3;++i)
  {
-  const auto id=static_cast<WendungId>(2037+i);const auto* h=findHarmonyTemplate(id);CHECK(h&&h->coloration==ChordColoration::protectedColor);
+  const auto id=static_cast<WendungId>(2037+i);const auto* h=findHarmonyTemplate(id);CHECK(h&&h->coloration==ChordColoration::flexible);
   CHECK(wendungAt(GenrePopRock,36+i).id==id&&wendungIndex(GenreScore,id)==-1);CHECK(h->x==xyz[i][0]&&h->y==xyz[i][1]&&h->z==xyz[i][2]);
   CHECK(h->count==(i==2?3:5));int length=0;
   for(int j=0;j<h->count;++j){auto c=h->chords[j];CHECK(c.root==roots[i][j]&&c.type==types[i][j]&&c.bars==durations[i][j]&&c.bass==basses[i][j]);length+=c.bars;}

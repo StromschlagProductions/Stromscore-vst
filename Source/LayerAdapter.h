@@ -21,6 +21,27 @@ bool layerOwns(int output,const Settings& s)const
  if(output==OutStich){for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].part==composition::FigurePart::effect)return true;return false;}
  return output==OutTupfer;
 }
+// Auto arrangement ownership does not reserve a silent short-pad lane.
+// Protect only sounding layer claims and the actual complete figure gates;
+// physical MIDI ownership remains exclusively in noteOn/removeActive.
+bool layerReservesShortPad(musicaltime::Tick begin,musicaltime::Tick end,const Settings& s)const
+{
+ if(!layerOwns(OutPadShort,s))return false;
+ for(int i=0;i<numActive;++i){const auto& a=active[i];
+  if(a.out==OutPadShort&&a.layerOwner&&a.endTime>begin)return true;}
+ const auto& use=layerUses[OutPadShort];if(!use.source)return false;
+ const auto& source=*use.source;
+ for(int i=0;i<source.count;++i){const auto& hit=source.attacks[i];
+  const auto turn=floorDiv((begin-use.origin-hit.at).value,source.period.value);
+  for(auto occurrence:{turn,turn+1}){
+   const auto at=use.origin+source.period*occurrence+hit.at;
+   if(at<sceneTime||at>=end||at+hit.duration<=begin)continue;
+   if(source.sparse&&hashInt(source.id,occurrence)%3==0)continue;
+   return true;
+  }
+ }
+ return false;
+}
 bool layerRoute(int output,const Settings& s)const
 {
  for(int other=0;other<kNumOutputs;++other)if(other!=output&&on[kOutputLayer[other]]&&s.channel[other]==s.channel[output]
@@ -163,7 +184,7 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
  }
  if(layerGroup&&time<layerGroupEnd)group=layerGroup;
  else{layerGroup=group;for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].group==group){auto period=s.policy.layers.figures[i].period;layerGroupEnd=sceneTime+period*((time-sceneTime)/period+1);break;}}
- for(int output=0;output<kNumOutputs;++output){auto& use=layerUses[output];if(binding->sustainedOnly&&(output==OutPadLong||output==OutPadShort)){use={};continue;}if((output==OutBassLong&&(binding->pedal>=0||binding->bassMode!=0))||(output==OutBassShort&&binding->bassMode!=0)){use={};continue;}if(!layerOwns(output,s)||!on[kOutputLayer[output]]||!layerRoute(output,s)||still||sceneEnded){use={};continue;}
+ for(int output=0;output<kNumOutputs;++output){auto& use=layerUses[output];if(binding->sustainedOnly&&(output==OutPadLong||output==OutPadShort)){use={};continue;}if((output==OutBassLong&&(binding->pedal>=0||binding->bassMode!=0))||(output==OutBassShort&&binding->bassMode!=0)){use={};continue;}if(!layerOwns(output,s)||!on[kOutputLayer[output]]||!layerRoute(output,s)||sceneEnded){use={};continue;}
   if(use.source){const auto begin=use.origin+use.source->period*std::max<int64_t>(0,(time-use.origin)/use.source->period);
    int placement=0;
    if(layerGroupAllows(*use.source,group,output,s)&&layerFits(*use.source,begin,s,output,&placement)&&placement==use.placement&&s.x>=use.source->xLow&&s.x<=use.source->xHigh){if((time-use.origin)%use.source->period!=musicaltime::Tick{}||hashInt(1901+output,(time-sceneTime)/use.source->period)%4!=0)continue;}}
@@ -250,13 +271,13 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
  }
  if(layerOwns(OutPadLong,s)&&on[kFlaeche]&&b->highPedal>=0)
   layerEmit(OutPadLong,b->highPedal+s.key,56,time+32*musicaltime::quarter,offset,s,out,true);
- if((!still||s.policy.layers.quietBoundBass)&&layerOwns(OutBassLong,s)&&on[kBass]&&b->bassMode==0&&!layerUses[OutBassLong].source
+ if(layerOwns(OutBassLong,s)&&on[kBass]&&b->bassMode==0&&!layerUses[OutBassLong].source
    &&(s.channel[OutBassLong]!=s.channel[OutBassShort]||!layerUses[OutBassShort].source)){
   const auto placement=layerBoundBassShift(*b,s);
   if(!placement){for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;return;}
   const int pitch=(b->pedal>=0?b->bassRegister+b->pedal:b->bassNotes[p.chordIdx])+s.key+*placement;
   // Every independent pedal must be explicitly licensed by this source context.
-  const auto end=(b->pedal>=0||(still&&s.policy.layers.quietBoundBass))?time+32*musicaltime::quarter:p.chordEndTime;
+  const auto end=(b->pedal>=0)?time+32*musicaltime::quarter:p.chordEndTime;
   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong&&active[i].note!=pitch+12*octaveOf(OutBassLong))removeActive(i,offset,out);else ++i;
   layerEmit(OutBassLong,pitch,static_cast<int>(48+35*layerY(s,kBass)),sceneEndTime?std::min(end,*sceneEndTime):end,offset,s,out,true);
  }
@@ -273,7 +294,7 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
   if(const auto* source=layerUses[OutBassLong].source;source&&source->heldCycle&&on[kBass]){const auto& hit=source->attacks[0];const auto c=chordFor(p,kBass,s);const int wanted=layerPlacedBass(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,s)+12*octaveOf(OutBassLong);
    for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong&&active[i].note!=wanted)removeActive(i,offset,out);else ++i;
    layerEmit(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,hit.velocity,time+source->period+32*musicaltime::quarter,offset,s,out,true);}return;}
- if(still||sceneEnded)return;
+ if(sceneEnded)return;
  for(int output=0;output<kNumOutputs;++output){const auto& use=layerUses[output];if(!use.source||(bassRest&&(output==OutBassLong||output==OutBassShort))||!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
   const auto& source=*use.source;const auto rel=(time-use.origin)%source.period;
   const auto turn=(time-use.origin)/source.period;

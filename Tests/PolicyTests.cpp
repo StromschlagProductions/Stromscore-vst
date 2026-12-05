@@ -77,19 +77,10 @@ int main()
     accent.policy.texture.stichStart=.9f;CHECK(ons(render(accent),OutStich)==0);
     Settings harmony;harmony.custom=true;harmony.customChords[0]={0,Maj,2};harmony.customChords[1]={5,Maj,2};
     harmony.y=.5f;harmony.solo[kBass]=true;harmony.bassPattern=BassHeld;
-    auto moving=render(harmony);harmony.policy.texture.stillEnter=.8f;harmony.policy.texture.stillExit=.9f;
-    CHECK(render(harmony)!=moving);
-    for(auto e:render(harmony))if(std::get<3>(e)>0)CHECK(std::get<2>(e)%12==0);
-    harmony.policy.texture.stillExit=.2f;CHECK(render(harmony)==moving); // Invalid policy falls back to neutral.
-    auto resumes=[&](float exit)
-    {
-        Settings s;s.custom=true;s.customChords[0]={0,Maj,2};s.customChords[1]={5,Maj,2};
-        s.solo[kBass]=true;s.bassPattern=BassHeld;s.policy.texture.stillExit=exit;
-        Generator g;Transport t;t.playing=true;EventList e;bool fifth=false;
-        for(int tick=0;tick<128;++tick){s.y=tick<16?.05f:.12f;t.ppq=tick*.25;e.clear();g.process(t,s,6000,e);
-            for(int i=0;i<e.size;++i){auto n=e.events[static_cast<size_t>(i)];if(n.type==0&&n.velocity>0&&n.note%12==5)fifth=true;}}
-        return fifth;
-    };
-    CHECK(!resumes(.14f)&&resumes(.11f));
+    // Low intensity no longer freezes a custom progression or adds exit hysteresis.
+    harmony.y=0.f;const auto moving=render(harmony);
+    bool first=false,second=false;
+    for(auto e:moving)if(std::get<3>(e)>0){first|=std::get<2>(e)%12==0;second|=std::get<2>(e)%12==5;}
+    CHECK(first&&second);
     return 0;
 }

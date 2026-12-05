@@ -40,6 +40,7 @@ static Performance perform(const CustomIdentity& a,const CustomIdentity& b,int g
  if(controls==2){s.mute[kFlaeche]=true;s.solo[kBass]=true;}
  if(controls==3)s.harmonyLock=true;
  if(controls==4){s.channel[OutBassLong]=s.channel[OutBassShort]=1;s.channel[OutArp]=1;}
+ if(controls==6)s.padPattern=PadHeld;
  if(controls==5){s.custom=true;for(int i=0;i<kMaxChords;++i)s.customChords[i]={i%2?7:0,i%2?Maj:Min,1};}
  const int64_t bar=Meter::from(numerator,denominator).len*7200LL;
  const int64_t request=4*bar+std::min<int64_t>(43200,bar/2);
@@ -51,7 +52,7 @@ static Performance perform(const CustomIdentity& a,const CustomIdentity& b,int g
    if(e.type)continue;const auto pair=std::make_pair(int(e.channel),int(e.note));
    if(e.velocity){CHECK(!open.count(pair));open[pair]=at+e.offset;}
    else{CHECK(open.count(pair));if(e.channel==1&&open[pair]<deadline&&at+e.offset>deadline)++p.heldPad;open.erase(pair);}
-   if(controls==0){int pad=0;for(auto [k,t]:open)pad+=k.first==1;CHECK(pad<=6);}
+   if(controls==0||controls==6){int pad=0;for(auto [k,t]:open)pad+=k.first==1;CHECK(pad<=6);}
    if(e.velocity&&controls==2)CHECK(kOutputLayer[e.out]==kBass);
    if(e.velocity&&controls==1&&kOutputLayer[e.out]==kBass)CHECK(e.note>=24&&e.note<=60);
   }
@@ -107,10 +108,13 @@ int main(){
   }
  }
  const auto a=capture(ProfileId::johnBarry,.3f,.4f,.25f),b=capture(ProfileId::bernardHerrmann,.15f,.82f,.82f);
- for(int key=0;key<12;++key)for(int grid=0;grid<4;++grid){auto r=perform(a,b,grid,480,key);
-  // These two measured situations actually offer a common physical LF key.
-  // Other deadlines may have no suitable carrier; never impose a musical quota.
-  if(grid==ChangeBeat||grid==Change4Bars)CHECK(r.heldPad>0);
+ // Flexible coloration changes automatic source hashes, so unrelated captures
+ // need not share a sounding key. Test actual ties with a deliberately shared
+ // captured harmony and an explicit held-pad user choice instead.
+ auto related=a;related.x+=.001f;related.id=customIdentityHash(related);CHECK(related.id!=a.id);
+ for(int key=0;key<12;++key){
+  CHECK(perform(a,related,ChangeBeat,480,key,4,4,0,6).heldPad>0);
+  for(int grid=0;grid<4;++grid)perform(a,b,grid,480,key);
  }
  for(auto meter:std::array<std::pair<int,int>,4>{{{4,4},{3,8},{5,8},{7,8}}})for(int grid=0;grid<4;++grid)for(float swing:{0.f,.4f}){
   const auto left=perform(a,b,grid,127,0,meter.first,meter.second,swing);

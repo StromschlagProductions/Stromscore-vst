@@ -7,12 +7,12 @@ using namespace stromscore;using namespace stromscore::composition;using namespa
 namespace stromscore {struct ExecutionTestAccess {
  static void noInventedArpPrefix(){
   Settings s;s.profile=ProfileId::jerryGoldsmith;s.policy=goldsmithPolicy;s.y=.9f;s.arpFigure=ArpCircle;
-  Generator g;g.cur=&s;g.lastProfile=s.profile;g.current=wendungIndex(GenreScore,static_cast<WendungId>(90058),s.profile);g.meter=Meter::from(4,4);g.still=false;g.on[kArp]=true;g.wendungTime=17*quarter;g.chasingPatterns=true;
+  Generator g;g.cur=&s;g.lastProfile=s.profile;g.current=wendungIndex(GenreScore,static_cast<WendungId>(90058),s.profile);g.meter=Meter::from(4,4);g.on[kArp]=true;g.wendungTime=17*quarter;g.chasingPatterns=true;
   for(int at=0;at<17;++at){const auto time=at*quarter;g.nowTime=time;EventList e;const auto p=g.locate(time);CHECK(p.chordStartTime>time);g.playArpeggio(time,0,p,p.phrase,s,e);CHECK(e.size==0&&g.numActive==0);}
  }
  static void eventBudget(){
   Settings s;s.profile=ProfileId::jerryGoldsmith;s.policy=goldsmithPolicy;s.x=.4f;s.y=.7f;s.z=.6f;s.variation=3;s.variety=.5f;s.key=2;
-  Generator g;g.cur=&s;g.lastProfile=s.profile;g.current=Generator::pick(s,0);g.meter=Meter::from(4,4);g.still=false;g.on[kAkzent]=true;EventList e;
+  Generator g;g.cur=&s;g.lastProfile=s.profile;g.current=Generator::pick(s,0);g.meter=Meter::from(4,4);g.on[kAkzent]=true;EventList e;
   Tick entry{};for(;entry<32*quarter&&!g.figureEvent.ready;entry+=quarter){g.nowTime=entry;g.prepareFigureEvent(entry,s,0,e);}
   CHECK(g.figureEvent.ready&&g.figureEventSlot==-1);entry=g.figureEvent.begin;
   g.on[kAkzent]=false;g.prepareFigureEvent(entry+Tick{1},s,0,e);CHECK(!g.figureEvent.ready&&g.figureEventSlot==-1);
@@ -22,7 +22,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static void scoped(){
   Settings s;s.profile=ProfileId::jerryGoldsmith;s.policy=goldsmithPolicy;
   const auto& source=*std::find_if(std::begin(goldsmith::sources),std::end(goldsmith::sources),[](const auto& v){return v.id==93022;});
-  for(int key=0;key<12;++key){s.key=key;Generator g;g.cur=&s;g.lastProfile=s.profile;g.current=wendungIndex(GenreScore,static_cast<WendungId>(90034),s.profile);g.meter=Meter::from(4,4);g.still=false;
+  for(int key=0;key<12;++key){s.key=key;Generator g;g.cur=&s;g.lastProfile=s.profile;g.current=wendungIndex(GenreScore,static_cast<WendungId>(90034),s.profile);g.meter=Meter::from(4,4);
    CHECK(g.current>=0);const auto c=g.chordFor(g.locate(Tick{}),kArp,s);
    for(int n=0;n<source.tones;++n)CHECK(g.sequencePitch(source,n,c,s,60+key,Tick{}));
    CHECK(!g.sequencePitch(source,0,c,s,61+key,Tick{}));
@@ -83,14 +83,13 @@ int main(){
  }
  // Quiet source-bound bass is a real sustained claim, not a rhythmic minimum.
  for(int key=0;key<12;++key){auto s=settings(0,0,0);s.key=key;s.melody=false;s.mute[kGegenstimme]=true;s.octave[kBass]=-2;s.rangeOn[1]=true;s.rangeLo[1]=24;s.rangeHi[1]=67;
-  const auto rows=render(s,512,16);int attacks=0;for(auto r:rows)if(std::get<1>(r)==OutBassLong&&std::get<4>(r)>0){CHECK(std::get<0>(r)==0);CHECK(std::get<3>(r)>=24&&std::get<3>(r)<=67);++attacks;}CHECK(attacks==1);
-  auto old=s;old.policy.layers.quietBoundBass=false;for(auto r:render(old,512,8))CHECK(!(std::get<1>(r)==OutBassLong&&std::get<4>(r)>0));
+  const auto rows=render(s,512,16);int attacks=0;for(auto r:rows)if(std::get<1>(r)==OutBassLong&&std::get<4>(r)>0){CHECK(std::get<3>(r)>=24&&std::get<3>(r)<=67);++attacks;}CHECK(attacks>0);
   s.mute[kBass]=true;for(auto r:render(s,512,8))CHECK(std::get<1>(r)!=OutBassLong&&std::get<1>(r)!=OutBassShort);
  }
- {auto s=settings(0,0,0);s.melody=false;s.mute[kGegenstimme]=true;s.bassPattern=BassQuarter;s.policy.sequences.contextualEvents=false;auto old=s;old.policy.layers.quietBoundBass=false;CHECK(render(s,512,8)==render(old,512,8));s.follow[kBass]=false;old.follow[kBass]=false;CHECK(render(s,512,8)==render(old,512,8));}
+ {auto s=settings(0,0,0);s.melody=false;s.mute[kGegenstimme]=true;s.bassPattern=BassQuarter;s.policy.sequences.contextualEvents=false;auto old=s;CHECK(render(s,512,8)==render(old,512,8));s.follow[kBass]=false;old.follow[kBass]=false;CHECK(render(s,512,8)==render(old,512,8));}
  // A genuine remembered seed does not lock out compatible independent TU cells.
  {auto s=settings(.4f,.7f,.6f);s.key=2;s.melody=false;s.mute[kGegenstimme]=true;s.variation=3;s.variety=.5f;s.octave[kBass]=-2;s.rangeOn[1]=true;s.rangeLo[1]=24;s.rangeHi[1]=67;s.rangeOn[3]=true;s.rangeLo[3]=60;s.rangeHi[3]=84;
-  auto old=s;old.policy.sequences.contextualEvents=false;old.policy.layers.quietBoundBass=false;RememberedMotif before,after;
+  auto old=s;old.policy.sequences.contextualEvents=false;RememberedMotif before,after;
   auto a=render(old,512,64,false,false,&before),b=render(s,512,64,false,false,&after);CHECK(before.complete&&after.complete&&before.vocabularyId==after.vocabularyId&&before.identity==after.identity);
   auto tu=[](const auto& rows){int n=0;for(auto r:rows)n+=std::get<1>(r)==OutTupfer&&std::get<4>(r)>0;return n;};CHECK(tu(a)==2&&tu(b)>=4&&tu(b)<=20);
   auto others=[](auto rows){rows.erase(std::remove_if(rows.begin(),rows.end(),[](auto r){return std::get<1>(r)==OutTupfer;}),rows.end());std::sort(rows.begin(),rows.end());return rows;};CHECK(others(a)==others(b));

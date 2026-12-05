@@ -33,8 +33,8 @@ class HarmonyDataTests(unittest.TestCase):
   self.rejected(lambda d:d['catalog.json']['templates'][index]['voicings'][1].update(held=[2]))
   self.rejected(lambda d:d['catalog.json']['templates'][index]['voicings'][0].update(bass=-11))
   self.rejected(lambda d:d['catalog.json']['templates'][index]['voicings'][0].update(notes=[-5,1,12,15]))
-  self.rejected(lambda d:d['catalog.json']['templates'][index].update(coloration='flexible'))
-  self.rejected(lambda d:d['profiles.json']['profiles'][4].update(score_overrides=[{'template_id':50004,'xyz':[.4,.35,.2],'coloration':'flexible','source_ref':'EM-H004','name':'Invalid unprotected view'}]))
+  d=copy.deepcopy(self.original);d['catalog.json']['templates'][index]['coloration']='flexible';gen.validate(d)
+  d=copy.deepcopy(self.original);d['profiles.json']['profiles'][4].update(score_overrides=[{'template_id':50004,'xyz':[.4,.35,.2],'coloration':'flexible','source_ref':'EM-H004','name':'Flexible held-voice view'}]);gen.validate(d)
   self.rejected(lambda d:d['catalog.json']['templates'][index]['voicings'].pop())
   self.rejected(lambda d:d['catalog.json']['templates'][index]['voicings'][0].update(notes=[-5,2,15]))
  def test_carpenter_canonical_ground_forms(self):
@@ -48,7 +48,7 @@ class HarmonyDataTests(unittest.TestCase):
   templates={t['id']:t for t in self.original['catalog.json']['templates']}
   for id in foundation:
    h=templates[id];r=by['JC-H'+str(id-60000).zfill(3)]
-   self.assertEqual(h['coloration'],'protected');self.assertEqual(h['xyz'],r['xyz'])
+   self.assertEqual(h['coloration'],'flexible');self.assertEqual(h['xyz'],r['xyz'])
    self.assertEqual([c['root']for c in h['chords']],[c['root']for c in r['segments']])
    self.assertEqual([c['type']for c in h['chords']],[c['exact_pc_types'][0]for c in r['segments']])
    self.assertEqual([c['bars']for c in h['chords']],[c['end_bar']-c['start_bar']+1 for c in r['segments']])
@@ -84,7 +84,7 @@ class HarmonyDataTests(unittest.TestCase):
     pitches={(chord['root']+n)%12 for n in m['definitions'][chord['type']]['intervals']}
     pitches.add(chord['root'] if chord['bass']is None else chord['bass'])
     self.assertEqual(pitches,{module.pc(note) for note in columns[4].split()},r['ref'])
-   if i!=1003:self.assertEqual(t['xyz'],r['xyz']);self.assertEqual(t['source_ref'],r['ref']);self.assertEqual(t['coloration'],'protected')
+   if i!=1003:self.assertEqual(t['xyz'],r['xyz']);self.assertEqual(t['source_ref'],r['ref']);self.assertEqual(t['coloration'],'flexible')
   self.assertEqual(profile['score_overrides'][0]['template_id'],1003)
   self.assertEqual(m['templates'][1003]['xyz'],[.08,.1,.6]);self.assertEqual(m['templates'][1003]['coloration'],'flexible')
   # A membership reference cannot invent/redefine harmony, name a Pop-only entry, or carry invalid anchors.
@@ -134,7 +134,7 @@ class HarmonyDataTests(unittest.TestCase):
   for i,mutation in enumerate(mutations):
    with self.subTest(case=i):self.rejected(mutation)
  def test_coloration_is_a_validated_harmonic_fact(self):
-  self.assertTrue(all(t['coloration']==('flexible' if t['id']<=2036 else 'protected') for t in self.original['catalog.json']['templates']))
+  self.assertTrue(all(t['coloration']=='flexible' for t in self.original['catalog.json']['templates']))
   d=copy.deepcopy(self.original);d['catalog.json']['templates'][0]['coloration']='protected'
   m=gen.validate(d);self.assertEqual(m['templates'][1001]['coloration'],'protected')
   outputs=gen.emit(d);self.assertIn('ChordColoration::protectedColor',outputs['Source/HarmonyCatalog.generated.h'])

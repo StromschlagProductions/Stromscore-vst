@@ -1,0 +1,15 @@
+Test project /workspace/work/stromscore-4-build
+    Start 36: HarmonicLayers
+1/2 Test #36: HarmonicLayers ...................   Passed   17.68 sec
+    Start 76: Engine
+2/2 Test #76: Engine ...........................***Failed    1.55 sec
+/workspace/work/stromscore-final/Tests/EngineTests.cpp:601: hi - lo >= 4 && lo >= 40 && hi <= 110
+
+
+50% tests passed, 1 tests failed out of 2
+
+Total Test time (real) =  19.23 sec
+
+The following tests FAILED:
+	 76 - Engine (Failed)
+Errors while running CTest

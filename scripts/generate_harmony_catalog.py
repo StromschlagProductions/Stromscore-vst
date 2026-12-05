@@ -62,9 +62,9 @@ def _validate(data):
    if c['bass'] is not None:integer(c['bass'],0,11,q+'.bass')
    vocabulary|={(c['root']+n)%12 for n in definitions[c['type']]['intervals']};vocabulary.add(c['root'] if c['bass'] is None else c['bass'])
   period=t.get('period_bars',8);integer(period,1,0x7fffffff,p+'.period_bars');require(duration==period,p,'total duration must equal declared period (default eight integer bars)')
+  # Exact source geometry and held-tone validity are local contracts, independent of automatic coloration.
   if 'voicings' in t:
    vs=t['voicings'];sequence(vs,p+'.voicings');require(len(vs)==len(t['chords']),p,'one authored voicing per chord required')
-   require(t['coloration']=='protected',p,'authored harmony requires protected colours')
    for j,v in enumerate(vs):
     q=p+'.voicings['+str(j)+']';obj(v,['notes','held','bass'],q)
     for name in ('notes','held'):
@@ -112,7 +112,6 @@ def _validate(data):
    sequence(o['xyz'],'override.xyz');require(len(o['xyz'])==3,'override.xyz','three static coordinates required')
    for v in o['xyz']:number(v,'override.xyz');require(0<=v<=1,'override.xyz','outside unit cube')
    require(o['coloration'] in ('flexible','protected') and o['source_ref'] in sources,'profile.override','invalid coloration/source');text(o['name'],'override.name')
-   require('voicings' not in templates[i] or o['coloration']=='protected','profile.override','authored voicings require protected colours in every profile view')
   # Derived numeric safety, not a fixed artistic weight cap.
   require(sum(max(1.,weights.get(i,1.)) for i in templates)<3.4028234663852886e38/4,'profile.weights','unsafe floating-point accumulator total');prefs[p['symbol']]=weights
  require(pids==set(range(len(pids))) and profiles['profiles'][0]['id']==0 and profiles['profiles'][0]['symbol']=='neutral','profiles','contiguous stable runtime indices with neutral=0 required')

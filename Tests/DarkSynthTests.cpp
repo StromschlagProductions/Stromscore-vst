@@ -6,7 +6,7 @@
 #include <cstring>
 using namespace stromscore;using namespace stromscore::composition;using namespace stromscore::musicaltime;
 namespace stromscore {struct ExecutionTestAccess {
- static void harmony(Generator& g,int id,const Settings& s){g.cur=&s;g.meter=Meter::from(s.meterNum,s.meterDen);g.genre=s.genre;g.lastProfile=s.profile;g.current=wendungIndex(GenreScore,static_cast<WendungId>(id),s.profile);CHECK(g.current>=0);g.phraseIndex=0;g.wendungTime={};g.chordBase=0;g.still=false;g.planValid=false;}
+ static void harmony(Generator& g,int id,const Settings& s){g.cur=&s;g.meter=Meter::from(s.meterNum,s.meterDen);g.genre=s.genre;g.lastProfile=s.profile;g.current=wendungIndex(GenreScore,static_cast<WendungId>(id),s.profile);CHECK(g.current>=0);g.phraseIndex=0;g.wendungTime={};g.chordBase=0;g.planValid=false;}
  static void first(Generator& g,int first){g.chordBase=first;}
  static void independentLead(Generator& g,const Settings& s){g.cur=&s;std::fill(std::begin(g.on),std::end(g.on),false);g.on[kMelodie]=true;EventList e;g.prepareLeadEvent(40*musicaltime::quarter,s,0,e);CHECK(g.leadEvent.ready);CHECK(!g.voice(OutTupfer).motif.material(g.motifCatalog).complete);CHECK(!g.leadEvent.figure.expansionOnly);}
  static auto at(const Generator& g,Tick at){return g.locate(at);}

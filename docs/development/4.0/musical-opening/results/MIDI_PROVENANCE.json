@@ -1,0 +1,128 @@
+[
+  {
+    "file": "01_Barry_X_Fahrt_Y8_A.mid",
+    "archive": "trajectories-s1_RAW.zip",
+    "case": "style1-seed0-scenario5-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "sha256": "8630667a99b75aa43f6dbbdda58673c55f9997a3c87e74bacc7bddbd69f682b7",
+    "notes": 16,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "01_Barry_X_Fahrt_Y8_B.mid",
+    "archive": "opened-s1_RAW.zip",
+    "case": "trajectories/style1-seed0-scenario5-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "sha256": "e324af8ee0b2d377d7cce9a7c1d3158f65965e423f03e89e3eeeb3c2ee9a60c6",
+    "notes": 51,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "02_Williams_Diagonale_20_A.mid",
+    "archive": "trajectories-s3_RAW.zip",
+    "case": "style3-seed0-scenario3-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "sha256": "ef751a8f6680ff4989f43421b783511a2be9bd1076b4ca3b07dc0c6360f6683e",
+    "notes": 121,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "02_Williams_Diagonale_20_B.mid",
+    "archive": "opened-s3_RAW.zip",
+    "case": "trajectories/style3-seed0-scenario3-grid0-z0-bars64-variant0-x0-y0-leg16.csv",
+    "sha256": "d302e4baf45bd7330d412c056f47f4412b418c3aefd2bc00e121cb6ff90bf046",
+    "notes": 169,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "03_Herrmann_UNRUHE100_A.mid",
+    "archive": "unrest-s2_RAW.zip",
+    "case": "s2-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "b376b2b362724d0d8cfc60cd04325b5ff66056694a68d5c45fe34810aae88cfb",
+    "notes": 1571,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "03_Herrmann_UNRUHE100_B.mid",
+    "archive": "opened-s2_RAW.zip",
+    "case": "unrest/s2-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "dad71b7ee45d7ca5e8bcc9ddd1a7ff8170822e5a2caacac0041e93db79eae909",
+    "notes": 2150,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "04_Goldsmith_UNRUHE100_A.mid",
+    "archive": "unrest-s6_RAW.zip",
+    "case": "s6-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "a0c41881e4a9d262d27ff7756165d62d4803cd5e0c252f0c7b5d565982a61a27",
+    "notes": 1283,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "04_Goldsmith_UNRUHE100_B.mid",
+    "archive": "opened-s6_RAW.zip",
+    "case": "unrest/s6-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "a381ac041e6e82e7bb977e90a54b57d1502457053e27eb9f7e2989ae89a1bbb0",
+    "notes": 2039,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "06_Carpenter_UNRUHE100_A.mid",
+    "archive": "unrest-s5_RAW.zip",
+    "case": "s5-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "492a19edf034f231e8c281c259fdb51b090ac27f8b644ac67fe646929d9833c0",
+    "notes": 1780,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "06_Carpenter_UNRUHE100_B.mid",
+    "archive": "opened-s5_RAW.zip",
+    "case": "unrest/s5-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "a3d85763aaed2d45eabf9c28e245bb24c8a158563ef3a08e9f78834fd976cd7b",
+    "notes": 1864,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "07_Neutral_Referenz_A.mid",
+    "archive": "unrest-s0_RAW.zip",
+    "case": "s0-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "b00dea257fff747d9e13c5281b2256772f9ed47c9bb72c7faf3ded41a84a57d7",
+    "notes": 2410,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "07_Neutral_Referenz_B.mid",
+    "archive": "opened-s0_RAW.zip",
+    "case": "unrest/s0-seed0-sc0-z1-x0.5-y0.5-custom-1.csv",
+    "sha256": "b00dea257fff747d9e13c5281b2256772f9ed47c9bb72c7faf3ded41a84a57d7",
+    "notes": 2410,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "05_CUSTOM_Williams_UNRUHE100_A.mid",
+    "archive": "unrest-custom-s3_RAW.zip",
+    "case": "s3-seed0-sc0-z0.5-x0.7-y0.7-custom100.csv",
+    "sha256": "f111a102497819b429c281f4909b2c0cff51447cb4ea4eb5fcc79daf84e9e801",
+    "notes": 2274,
+    "readback": true,
+    "balanced": true
+  },
+  {
+    "file": "05_CUSTOM_Williams_UNRUHE100_B.mid",
+    "archive": "opened-s3_RAW.zip",
+    "case": "unrest-custom/s3-seed0-sc0-z0.5-x0.7-y0.7-custom100.csv",
+    "sha256": "6c858bb48435db9b5bb542fa4209ad692c8bfaf238f26514740612115a1c91d9",
+    "notes": 3180,
+    "readback": true,
+    "balanced": true
+  }
+]

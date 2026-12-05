@@ -300,7 +300,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); still = false; chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -831,7 +831,7 @@ private:
     static bool sameSettings(const Settings& a,const Settings& b)
     {
         if(a.customField!=b.customField||a.favorite.id!=b.favorite.id)return false;
-        if(a.policy.layers.quietBoundBass!=b.policy.layers.quietBoundBass||a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
+        if(a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
             ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount)return false;
         if(a.policy.sequences.bassTransitions!=b.policy.sequences.bassTransitions||a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
@@ -907,8 +907,6 @@ private:
             ||x.texture.stichStart!=y.texture.stichStart
             ||x.texture.activityHysteresis!=y.texture.activityHysteresis
             ||x.texture.minimumActiveBars!=y.texture.minimumActiveBars
-            ||x.texture.stillEnter!=y.texture.stillEnter
-            ||x.texture.stillExit!=y.texture.stillExit
             ||x.texture.arpeggio.quarterBelow!=y.texture.arpeggio.quarterBelow
             ||x.texture.arpeggio.eighthBelow!=y.texture.arpeggio.eighthBelow
             ||x.popHooks.enabled!=y.popHooks.enabled
@@ -977,7 +975,7 @@ private:
         const auto original=W();locked.valid=true;locked.custom=s.custom;locked.profile=s.profile;locked.source=original.id;
         locked.customContent=s.custom?customInterpretationContent(s):0;locked.count=original.n;
         for(int i=0;i<original.n;++i){auto c=original.ch[i];c.type=coloredChordType(c.type,color,original.coloration);if(s.custom){c.root=(c.root+s.key)%12;if(c.bass>=0)c.bass=(c.bass+s.key)%12;}locked.chords[static_cast<size_t>(i)]=c;}
-        projectLockedHarmony(original,s.key);still=false;resetVoicing();
+        projectLockedHarmony(original,s.key);resetVoicing();
     }
     void updateHarmonyLock(const Settings& s)
     {
@@ -991,7 +989,7 @@ private:
         if(saved.valid&&saved.profile==s.profile&&saved.custom==s.custom&&saved.count>0&&saved.count<=kCatalogChordSlots
             &&(s.custom?saved.customContent==customInterpretationContent(s):index>=0)){
             locked=saved;const auto& original=s.custom?custom:wendungAt(s.genre,index,s.profile);projectLockedHarmony(original,s.key);
-            current=s.custom?kCustomWendung:index;chordBase=0;still=false;resetVoicing();return;
+            current=s.custom?kCustomWendung:index;chordBase=0;resetVoicing();return;
         }
         // A live gesture holds the last heard colour, not an already moved GUI value.
         const bool same=previousSettings&&previousSettings->profile==s.profile&&previousSettings->custom==s.custom
@@ -1337,7 +1335,7 @@ private:
     {
         uint64_t key=1469598103934665603ull;
         auto add=[&](int64_t value){key^=static_cast<uint64_t>(value);key*=1099511628211ull;};
-        for(auto value:{int64_t(current),wendungTime.value,int64_t(chordBase),int64_t(still),int64_t(s.key),
+        for(auto value:{int64_t(current),wendungTime.value,int64_t(chordBase),int64_t(s.key),
             int64_t(meter.len),int64_t(phraseBars),int64_t(allowsPassingHarmony(s)&&s.y>=.6f)})add(value);
         const auto& w=W();for(int i=0;i<w.n;++i){add(w.ch[i].root);add(w.ch[i].type);add(w.ch[i].bars);}
         const auto tonal=modalContextFor(s);add(static_cast<int>(tonal.mode));add(tonal.mask);
@@ -2125,7 +2123,7 @@ private:
         p.phraseEndTime = p.phraseStartTime + musicaltime::fromGridStep(static_cast<int64_t>(phraseBars)*meter.len);
         const Wendung& w = W();
         composition::ChordTimeline timeline;
-        timeline.count=w.n;timeline.first=chordBase;timeline.held=still;
+        timeline.count=w.n;timeline.first=chordBase;
         timeline.begin=std::max(wendungTime,p.phraseStartTime);timeline.end=p.phraseEndTime;
         if(cur&&sourceHarmonyStrategy(*cur)&&cur->policy.sequences.independentHarmony){
             timeline.cyclicFromFirst=true;
@@ -2135,7 +2133,6 @@ private:
         for(int i=0;i<w.n;++i)timeline.durations[static_cast<size_t>(i)]=musicaltime::fromGridStep(static_cast<int64_t>(w.ch[i].bars)*meter.len);
         const auto position=composition::locateChord(timeline,time);
         p.chordIdx=position.index;p.chordStartTime=position.begin;p.chordEndTime=position.end;
-        if(still)return p;
         if (cur != nullptr)
         {
             const auto intent=composition::freeTransition(nextChordRoot(p),allowsPassingHarmony(*cur,p.chordIdx),cur->y);
@@ -2163,10 +2160,9 @@ private:
         if(!initialise&&sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=musicaltime::sixteenth*meter.len*W().ch[i].bars;
             const auto boundary=musicaltime::sixteenth*(phrase*phraseBars*meter.len);
-            if(still||boundary<wendungTime+duration){phraseIndex=phrase;return;}
+            if(boundary<wendungTime+duration){phraseIndex=phrase;return;}
         }
-        // Stillness holds a valid harmony; it must not block selection after a profile change.
-        if (! still || initialise) { current = s.custom ? kCustomWendung : interpretationPick(s,phrase); chordBase = 0; }
+        current = s.custom ? kCustomWendung : interpretationPick(s,phrase); chordBase = 0;
         rememberHarmonicEntry(musicaltime::sixteenth*(phrase * phraseBars * meter.len),previous,s);
         if (s.custom) style = interpretationStyle(s,phrase);
         phraseIndex = phrase;
@@ -2203,19 +2199,6 @@ private:
         }
         const auto span=bar*(grid==Change2Bars?2:grid==Change4Bars?4:1);
         return span*(-floorDiv(-at.value,span.value));
-    }
-
-    // Wechsel auf eine neue Wendung, wenn die laufende nicht mehr zur Lage passt (Hysterese ueber kKeepRatio)
-    // Ruhezone: ganz unten im Feld (Intensitaet) bleibt der Akkord stehen; gewechselt wird nur auf Wechselpunkten
-    bool updateStill (musicaltime::Tick time, const Pos& p, const Settings& s)
-    {
-        if (locked.valid || current < 0 || ! isChangePoint (p, s)) return false;
-        const bool want = still ? s.y < s.policy.texture.stillExit : s.y < s.policy.texture.stillEnter;
-        if (want == still) return false;
-        still = want;
-        if (still) chordBase = p.chordIdx;   // der gerade klingende Akkord bleibt
-        wendungTime = time;                    // beim Verlassen laeuft die Folge von diesem Akkord an weiter
-        return true;
     }
 
     bool contextualEntrance(const Wendung& w,const Settings& s)const
@@ -2259,11 +2242,11 @@ private:
     {
         const auto k=p.k;
         if(locked.valid)return false;
-        if(!still&&sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony){
+        if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=musicaltime::sixteenth*meter.len*W().ch[i].bars;
             if(time>=wendungTime+duration){sourceHarmonicMove=false;const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
         }
-        if (still || (time == p.phraseStartTime && !(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony&&sourceHarmonicMove)) || ! isChangePoint (p, s)) return false;
+        if ((time == p.phraseStartTime && !(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony&&sourceHarmonicMove)) || ! isChangePoint (p, s)) return false;
         const bool liveMovement=sourceHarmonicMove;
         sourceHarmonicMove=false;
         if (current == kCustomWendung)   // eigene Folge: nur der geliehene Stil wechselt, die Akkorde bleiben
@@ -2320,9 +2303,9 @@ private:
     bool protectedColoration()const {return W().coloration==ChordColoration::protectedColor;}
     bool allowsPassingHarmony(const Settings& s,int index=-1)const
     {
-        if(locked.valid||s.harmonyLock||protectedColoration())return false;
+        if(locked.valid||s.harmonyLock||protectedColoration()||!contextualEntrance(W(),s))return false;
         if(!s.automaticDevelopment)return s.passing;
-        if(W().n<2||still||!s.follow[kFlaeche]||!s.follow[kBass])return false;
+        if(W().n<2||!s.follow[kFlaeche]||!s.follow[kBass])return false;
         auto eligible=[&](int i){const auto& a=W().ch[i];const auto& b=W().ch[(i+1)%W().n];
             if(a.bars<2||a.bass>=0||b.bass>=0||(b.type!=Maj&&b.type!=Min))return false;
             const int relative=(a.root-b.root+12)%12;
@@ -2403,7 +2386,7 @@ private:
     }
     bool melodicBassAllowed(const Settings& s)const
     {
-        if(s.genre!=GenrePopRock||!on[kBass]||s.scene||s.sceneBars>0||manualEndTime||!s.policy.bass.enabled||!s.follow[kBass]||s.bassPattern!=BassAuto||bassOverride>=0||(!s.automaticDevelopment&&s.passing)||still||s.meterNum!=4||s.meterDen!=4)return false;
+        if(s.genre!=GenrePopRock||!on[kBass]||s.scene||s.sceneBars>0||manualEndTime||!s.policy.bass.enabled||!s.follow[kBass]||s.bassPattern!=BassAuto||bassOverride>=0||(!s.automaticDevelopment&&s.passing)||s.meterNum!=4||s.meterDen!=4)return false;
         for(int o=0;o<kNumOutputs;++o)if(o!=OutBassShort&&s.channel[o]==s.channel[OutBassShort])return false;
         return true;
     }
@@ -2440,8 +2423,8 @@ private:
             if((o!=OutArp&&s.channel[o]==s.channel[OutArp])||(o!=OutBassLong&&s.channel[o]==s.channel[OutBassLong])
                 ||(o!=OutBassShort&&s.channel[o]==s.channel[OutBassShort]))return nullptr;
         const auto& w=W();int stableBars=8;
-        if(!still)for(int i=0;i<w.n;++i)stableBars=std::gcd(stableBars,w.ch[i].bars);
-        if(!still&&wendungTime%(musicaltime::sixteenth*meter.len)!=musicaltime::Tick{})stableBars=0;
+        for(int i=0;i<w.n;++i)stableBars=std::gcd(stableBars,w.ch[i].bars);
+        if(wendungTime%(musicaltime::sixteenth*meter.len)!=musicaltime::Tick{})stableBars=0;
         auto& c=authoredRhythmCache;
         if(c.entry!=wendungTime||c.scene!=sceneTime||c.harmony!=w.id||c.num!=s.meterNum||c.den!=s.meterDen||c.stableBars!=stableBars)
         {
@@ -2454,7 +2437,7 @@ private:
     composition::RoleRhythmPlan roleRhythm(const Pos& p,const Settings& s)const
     {
         using namespace composition;
-        if(p.time<sceneTime||s.genre!=GenreScore||s.profile!=ProfileId::johnWilliams||s.meterNum!=4||s.meterDen!=4||s.custom||still||manualEndTime||s.endRequested)return {};
+        if(p.time<sceneTime||s.genre!=GenreScore||s.profile!=ProfileId::johnWilliams||s.meterNum!=4||s.meterDen!=4||s.custom||manualEndTime||s.endRequested)return {};
         const RoleRhythmSource* selected=nullptr;
         float weights[sizeof(williamsRhythms)/sizeof(williamsRhythms[0])]{};float total=.35f;int cellIndex=0;
         // Stable phrase variation among nearby cells, without a forced rotation.
@@ -2530,7 +2513,7 @@ private:
 
     composition::RhythmPlan authoredRhythmBar(const Pos& p,const Settings& s,bool bass)const
     {
-        if(bass?(s.bassPattern!=BassAuto||bassOverride>=0||bassRest||still):(s.arpFigure!=ArpAuto||s.arpRate!=RateAuto))return {};
+        if(bass?(s.bassPattern!=BassAuto||bassOverride>=0||bassRest):(s.arpFigure!=ArpAuto||s.arpRate!=RateAuto))return {};
         const auto* source=authoredRhythm(s);if(!source)return {};
         auto plan=composition::barry::planBar(*source,bass,p.bar-floorDiv((source->staticHarmony?wendungTime:sceneTime).value,(musicaltime::sixteenth*meter.len).value));
         // Chase has no authored cell before this scene/current harmonic entry.
@@ -2555,7 +2538,7 @@ private:
         // Explicitly protect manual patterns, thematic contexts, scene density and shared routing.
         if(s.genre!=GenrePopRock||!s.policy.rhythm.enabled||s.bassPattern!=BassAuto||s.arpFigure!=ArpAuto
             ||s.arpRate!=RateAuto||!on[kBass]||!on[kArp]||s.scene||s.sceneBars>0||manualEndTime.has_value()||s.endRequested
-            ||still||bassRest||bassOverride>=0||dens<1.f||s.meterNum!=4||s.meterDen!=4||(!s.automaticDevelopment&&s.passing)
+           ||bassRest||bassOverride>=0||dens<1.f||s.meterNum!=4||s.meterDen!=4||(!s.automaticDevelopment&&s.passing)
             ||(on[kMelodie]&&!popMelodicRoles(s))||(on[kGegenstimme]&&phrasedHook(s)))return {};
         for(int o=0;o<kNumOutputs;++o)
             if((o!=OutArp&&s.channel[o]==s.channel[OutArp])
@@ -2735,7 +2718,8 @@ private:
         if(favoriteSwitchAt&&favoriteHandover.roles[o].retireAt&&nowTime>=*favoriteHandover.roles[o].retireAt)return;
         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
         if(cur&&densityEmissionOutput!=o&&!(sceneEnded&&cur->ending==EndHard)&&!densityAdmits(o,nowTime,*cur,receipt.use,pedalOwner,layerAnchor))return;
-        if(cur&&layerOwns(o,*cur)&&!layerEmission)return;
+        if(cur&&layerOwns(o,*cur)&&!layerEmission
+            &&(o!=OutPadShort||layerReservesShortPad(nowTime,endTime,*cur)))return;
         // Sequencers own TU, not the independently scheduled accent role. The
         // Stich mode chooses its pitch addressing, never whether a hit exists.
         if(cur&&sequenceStrategy(*cur)&&o==OutTupfer&&!sequenceEmission)return;
@@ -2999,7 +2983,7 @@ private:
                 slot=composition::buildAnchor(intent,{lo,hi},rangeOn(o));
                 mix(slot.pad.n);for(int n=0;n<slot.pad.n;++n)mix(slot.pad.notes[n]);
                 mix(slot.bass);mix(static_cast<int>(slot.unavailable));
-                slot.enabled = ! pass || (composition::freeTransition(0,allowsPassingHarmony(s,i),s.y,still).kind==composition::TransitionKind::passingDominant);
+                slot.enabled = ! pass || (composition::freeTransition(0,allowsPassingHarmony(s,i),s.y).kind==composition::TransitionKind::passingDominant);
                 slot.preservePad = s.genre == GenrePopRock && W().id == WendungId::popDrahtseil && ! s.custom;
                 if(authored&&!pass)
                 {
@@ -3059,7 +3043,7 @@ private:
         const auto original=entryVoicingValid&&index==entryVoicingIndex?entryVoicing.pad:harmonicPlan.slots[static_cast<size_t> (index)].pad;
         lastDisposition={};lastDisposition.notes=original;
         if(s.genre!=GenrePopRock||!s.policy.chords.enabled||s.padPattern!=PadAuto||!on[kFlaeche]||s.scene||s.sceneBars>0
-            ||manualEndTime.has_value()||s.endRequested||(s.automaticDevelopment?p.passing:s.passing)||still||padShy||peak||padGrow||W().id==WendungId::popDrahtseil)return original;
+            ||manualEndTime.has_value()||s.endRequested||(s.automaticDevelopment?p.passing:s.passing)||padShy||peak||padGrow||W().id==WendungId::popDrahtseil)return original;
         for(int o=0;o<kNumOutputs;++o)if(o!=output&&s.channel[o]==s.channel[output])return original;
         const auto cap=outputDescription(s,output).track.instrument;
         const int oct=12*s.octave[kFlaeche];
@@ -3160,7 +3144,7 @@ private:
     int nextBassPlacement (const Pos& p, const Settings& s)
     {
         prepareVoicingPlan (p, s);
-        const int index = !p.passing && composition::freeTransition(0,allowsPassingHarmony(s,p.chordIdx),s.y,still).kind==composition::TransitionKind::passingDominant
+        const int index = !p.passing && composition::freeTransition(0,allowsPassingHarmony(s,p.chordIdx),s.y).kind==composition::TransitionKind::passingDominant
                         ? p.chordIdx * 2 + 1 : ((p.chordIdx + 1) % W().n) * 2;
         return harmonicPlan.slots[static_cast<size_t> (index)].bass;
     }
@@ -3246,7 +3230,7 @@ private:
         if (inW != slot && ! second) return;
         const Chord c = chordFor (p, kFlaeche, s);
         int t = place (s.key + c.root + (hashInt (719u, w) % 2 == 0 ? 0 : 7), 84);
-        if(protectedColoration()){
+        if(protectedColoration()&&extraCustomUnrest(s)<=0.f){
             // Same existing short chromatic cell, only when BOTH tones already
             // belong to the protected chord. Never authorise a new foreign tone.
             int best=-1,distance=1000;
@@ -3256,7 +3240,7 @@ private:
         const int v = (int) (72 + 48 * r) - (second ? 10 : 0);
         noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
         noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
-        if (r >= 0.75f && (!protectedColoration()||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
+        if (r >= 0.75f && (!protectedColoration()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
     }
 
     // Preserve the existing accent vocabulary's quantised middle symbol.
@@ -3317,7 +3301,7 @@ private:
         const bool source=williamsPedalSource(W().id);
         bool eligible=s.genre==GenreScore&&s.profile==ProfileId::johnWilliams&&s.policy.pedal.enabled
             &&!s.custom&&s.bassPattern==BassAuto&&bassOverride<0&&s.follow[kBass]
-            &&on[kBass]&&!bassRest&&!still&&!sceneEnded&&!allowsPassingHarmony(s);
+            &&on[kBass]&&!bassRest&&!sceneEnded&&!allowsPassingHarmony(s);
         if(independentPedal.relation==BassRelation::chordBound&&(!eligible||!source))return;
         auto candidate=independentPedal;
         if(!candidate.contains(time)||candidate.pitchClass!=s.key)
@@ -3724,12 +3708,6 @@ private:
         captureHarmonyLock(s,s.z);
         Pos p = locate(time);
         bool restart = restartAt&&time==*restartAt;
-        if (updateStill (time, p, s))
-        {
-            releaseHeld (offset, out, true);  // Flaeche wird zielharmonisch abgeglichen; andere gehaltene Toene neu setzen, auf demselben Akkord
-            p = locate(time);
-            restart = true;
-        }
         if (maybeSwitch (time, p, s))
         {
             releaseHeld (offset, out, true);  // gemeinsame Flaechentoene am Stimmungswechsel halten
@@ -4691,7 +4669,6 @@ private:
     long long phraseIndex = -1;
     std::optional<musicaltime::Tick> restartAt;
     musicaltime::Tick wendungTime{};
-    bool still = false;   // Ruhezone: Akkord steht
     bool drivePrev = false, driveSeen = false, driveLatched = false, driveArrivedNow = false;   // Fahrt: Einschalten waehrend der Wiedergabe, Ankunft
     uint32_t driveGenerationSeen = 0;
     float driveProgressNow = 0;
@@ -4703,7 +4680,7 @@ private:
     int sceneSeed = 0;
     float routeBX=0,routeBY=0,routeCorrectionStart=0; DrivePoint routeCorrection;
     int driveFromLatched = 0;
-    int chordBase = 0;    // Akkord, ab dem die Folge laeuft (nach der Ruhezone)
+    int chordBase = 0;    // Harmonic entrance selected from the shared field.
     int current = -1, curChord = -1, curRoot = 0, curType = Min, style = -1;
     int genre = GenreScore, lastGenre = -1, curNextRoot = 0, curNextType = Min;
     float curProgress = 0.0f;

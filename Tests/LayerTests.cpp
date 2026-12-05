@@ -113,14 +113,14 @@ int main(){
    t.ppq=block*512/28800.;e.clear();{NoAllocations n;g.process(t,s,512,e);}for(int i=0;i<e.size;++i){auto r=e.events[i];if(!r.type){auto& n=open[{r.channel,r.note}];n+=r.velocity?1:-1;CHECK(n==0||n==1);}}}
   t.playing=false;e.clear();g.process(t,s,512,e);for(int i=0;i<e.size;++i)if(!e.events[i].type)open[{e.events[i].channel,e.events[i].note}]+=e.events[i].velocity?1:-1;for(auto n:open)CHECK(n.second==0);
  }
- // Low XYZ is harmonic stillness, not exclusive ownership of a silent pad.
+ // Low XYZ retains an audible harmonic carrier while other valid roles may develop.
  for(float x:{0.f,.02f,.05f,.08f,.1f,.12f,.15f,.2f})for(float y:{0.f,.02f,.05f,.08f,.1f,.12f,.15f,.2f})for(float z:{0.f,.02f,.05f,.08f,.1f,.12f,.15f,.2f}){
   auto s=settings(x,y,z);int pad=0;for(auto r:render(s,512,4))if(std::get<1>(r)==OutPadLong&&std::get<4>(r))++pad;CHECK(pad>0);
  }
  for(int key=0;key<12;++key){auto s=settings(0,0,0);s.key=key;s.octave[kFlaeche]=-1;s.rangeOn[0]=true;s.rangeLo[0]=48;s.rangeHi[0]=84;
-  auto rows=render(s,127,32,1);CHECK(rows==render(s,2048,32,1));int pad=0;for(auto r:rows)if(std::get<4>(r)){CHECK(std::get<1>(r)==OutPadLong);CHECK(std::get<3>(r)>=48&&std::get<3>(r)<=84);++pad;}CHECK(pad>0);
+  auto rows=render(s,127,32,1);CHECK(rows==render(s,2048,32,1));int pad=0;for(auto r:rows)if(std::get<4>(r)&&std::get<1>(r)==OutPadLong){CHECK(std::get<3>(r)>=48&&std::get<3>(r)<=84);++pad;}CHECK(pad>0);
  }
- {auto s=settings(0,0,0);int pad=0;for(auto r:render(s,512,64))if(std::get<4>(r)){CHECK(std::get<1>(r)==OutPadLong);++pad;}CHECK(pad>0&&pad<=6);s.mute[kFlaeche]=true;CHECK(render(s,512,8).empty());}
+ {auto s=settings(0,0,0);int pad=0;for(auto r:render(s,512,64))if(std::get<4>(r)&&std::get<1>(r)==OutPadLong)++pad;CHECK(pad>0);s.mute[kFlaeche]=true;for(auto r:render(s,512,8))if(std::get<4>(r))CHECK(std::get<1>(r)!=OutPadLong&&std::get<1>(r)!=OutPadShort);}
  // Normal automatic choices, including the user's C3..D5 = MIDI60..86.
  // No forced catalog entry and no autonomous member detached from a paired group.
  for(int key=0;key<12;++key){auto s=settings(.5f,.85f,.8f);s.key=key;s.variation=3;s.variety=.5f;s.rangeOn[2]=true;s.rangeLo[2]=60;s.rangeHi[2]=86;

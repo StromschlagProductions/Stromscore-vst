@@ -26,7 +26,7 @@ int main()
  CHECK(wendungCount(GenreScore,ProfileId::johnWilliams)==49);
  std::set<int> selected;
  Settings s;s.profile=ProfileId::johnWilliams;s.policy=policyForContext(s.profile,true);s.y=.75f;s.x=.3f;s.z=.6f;s.melody=true;
- for(int xyz=0;xyz<49;++xyz){const auto& w=wendungAt(GenreScore,xyz,s.profile);CHECK(w.coloration==ChordColoration::protectedColor);s.x=w.x;s.y=w.y;s.z=w.z;
+ for(int xyz=0;xyz<49;++xyz){const auto& w=wendungAt(GenreScore,xyz,s.profile);CHECK(w.coloration==ChordColoration::flexible);s.x=w.x;s.y=w.y;s.z=w.z;
   for(int salt=0;salt<200;++salt)selected.insert(static_cast<int>(wendungAt(GenreScore,Generator::pick(s,salt),s.profile).id));}
  CHECK(selected.size()==49);
  for(const auto& c:williamsRhythms)for(int bar=0;bar<16;++bar)
@@ -62,5 +62,5 @@ int main()
     CHECK(solo?kOutputLayer[midi.events[e].out]==layer:kOutputLayer[midi.events[e].out]!=layer);
   }
  }
- std::cout<<"49 protected harmonies reachable; typed roles, durations, manual/meter/profile fallback and allocation guard passed\n";
+ std::cout<<"49 flexible harmonies reachable; typed roles, durations, manual/meter/profile fallback and allocation guard passed\n";
 }

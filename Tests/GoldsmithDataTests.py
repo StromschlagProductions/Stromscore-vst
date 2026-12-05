@@ -30,7 +30,7 @@ class GoldsmithDataTests(unittest.TestCase):
    if b['pedal']>=0:self.assertTrue(all(n==b['bass_register']+b['pedal']for n in b['bass']))
   types={t['id']:t['intervals']for t in json.loads((ROOT/'data/harmony/chord_types.json').read_text(encoding='utf-8'))['types']}
   for r in d['harmonies']:
-   h=by[r['source']];t=r['template'];self.assertEqual([c['bars']*3840 for c in t['chords']],[c['ticks']for c in h['chords']]);self.assertEqual(t['coloration'],'protected')
+   h=by[r['source']];t=r['template'];self.assertEqual([c['bars']*3840 for c in t['chords']],[c['ticks']for c in h['chords']]);self.assertEqual(t['coloration'],'flexible')
    for key in range(12):
     for i,c in enumerate(t['chords']):
      expected=set(h['chords'][i]['pcs'])if r['source']!='JG-H-034'else {3,7,10}

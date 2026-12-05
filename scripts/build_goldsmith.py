@@ -64,7 +64,7 @@ for h in D['harmony']:
  if reason:mark(h,'extension_required',reason);continue
  point=xyz(h)
  if n==57:point[0]=.15 # S016 and the explicit minimal-texture note justify soft reach into darkness.
- t=dict(id=rid,symbol='goldsmithH'+str(n).zfill(3),name=h['id']+' – '+h['name'],xyz=point,genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref='goldsmith_p1',chords=chords,coloration='protected',voicings=vs,period_bars=sum(c['bars']for c in chords))
+ t=dict(id=rid,symbol='goldsmithH'+str(n).zfill(3),name=h['id']+' – '+h['name'],xyz=point,genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref='goldsmith_p1',chords=chords,coloration='flexible',voicings=vs,period_bars=sum(c['bars']for c in chords))
  harmonies.append((h,t));cat['templates'].append(t)
  b=dict(harmony=rid,source=n,high=high,bass=[c['bass']for c in h['chords']],bass_mode=1 if h['roles']=='LF' or n in (47,48)else 0)
  explicit_pedal=len(set(b['bass']))==1 and any(word in h['name'].lower()for word in ('orgelpunkt','pedal','liegend','tonikabass','bordun')) and b['bass_mode']==0

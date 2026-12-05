@@ -14,7 +14,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static bool sameSelection(Generator& g,const Settings& s,Tick time){
   if(!g.hasWendung())return false;
   const auto* saved=g.cur;g.cur=&s;const auto p=g.locate(time);
-  const bool eligible=!g.still&&time!=p.phraseStartTime&&g.isChangePoint(p,s)
+  const bool eligible=time!=p.phraseStartTime&&g.isChangePoint(p,s)
    &&Generator::weight(g.W(),s)<g.movementRetention(s)*Generator::bestWeight(s)
    &&g.interpretationPick(s,p.k*7+3)==g.current;
   if(eligible){auto copy=std::make_unique<Generator>(g);copy->cur=&s;const auto before=g.wendungTime;const int old=g.current;

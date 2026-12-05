@@ -29,7 +29,7 @@ if '--import' in sys.argv:
    bass=0 if independent else None
    chords.append(dict(root=s['root'],type=s['exact_pc_types'][0],bars=s['end_bar']-s['start_bar']+1,bass=bass))
    voicings.append(dict(notes=[-12+t['pitch'] for t in s['tones']],held=[],bass=-36+(bass if bass is not None else s['root'])))
-  c['templates'].append(dict(id=id,symbol=f'carpenterH{number:03}',name=r['id']+' – '+r['name'],xyz=r['xyz'],genres=['score'],tonality=dict(center_pc=0,mode=mode),source_ref=ref,chords=chords,coloration='protected',voicings=voicings))
+  c['templates'].append(dict(id=id,symbol=f'carpenterH{number:03}',name=r['id']+' – '+r['name'],xyz=r['xyz'],genres=['score'],tonality=dict(center_pc=0,mode=mode),source_ref=ref,chords=chords,coloration='flexible',voicings=voicings))
   recipe=f'carpenter_{number:03}';a['recipes'].append(dict(id=recipe,arp=['ArpCircle','ArpCell'],bass=['BassHeld','BassPedal'],pad='PadHeld',hook=None));a['bindings'].append(dict(template_id=id,recipe=recipe))
   n['entries'].append(dict(template_id=id,idea=r['source_fields']['Charakter']+' Kanonische Konstruktion; Evidenz: '+r['source_fields']['Evidenz'],instruments='Instrumentierung frei; passende sustained/detached Patches und Tonumfänge in der DAW wählen.'))
  if not any(x['symbol']=='johnCarpenter' for x in p['profiles']):p['profiles'].append(dict(id=len(p['profiles']),symbol='johnCarpenter',name='John Carpenter',harmony_selection_only=False,weights=[],score_pool=pool))

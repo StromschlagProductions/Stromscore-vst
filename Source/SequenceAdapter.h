@@ -445,7 +445,7 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
  const int outputs[]={OutBassShort,OutArp,OutCounter};
  if(!sequenceStrategy(s)){for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(outputs[slot],offset,out);sequences={};cancelBassTransition(offset,out);return;}
  for(int slot=0;slot<3;++slot){auto& use=sequences[slot];const int output=outputs[slot];
-  if(!sequenceEligible(output,s)||!sequenceRoute(output,s)||!on[kOutputLayer[output]]||still||sceneEnded||(slot==0&&sequenceBassless(s))){if(use.source)releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};if(slot==0){
+  if(!sequenceEligible(output,s)||!sequenceRoute(output,s)||!on[kOutputLayer[output]]||sceneEnded||(slot==0&&sequenceBassless(s))){if(use.source)releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};if(slot==0){
    const bool reenter=bassHandover.reenter||!muteSoloOk(s,kBass)||s.bassPattern!=BassAuto||!s.follow[kBass];
    cancelBassTransition(offset,out);bassHandover.reenter=reenter;
   }continue;}
