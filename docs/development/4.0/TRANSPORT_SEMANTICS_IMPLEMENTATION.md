@@ -46,3 +46,13 @@ Die Windows-Abnahme verwendet den bestehenden gezielten DEV-Workflow mit 44 CTes
 - Studio Ones tatsächliche STOP-/Cursor-/Resetmeldungen und die musikalische Wirkung werden anschließend praktisch vom Anwender geprüft. Fake-Host-, Export- und LIVE-Tests ersetzen diesen Hörtest nicht.
 
 Keine neuen Katalogeinträge, Komponistenregeln, Auswahlgewichte, Motivverfahren oder GUI-Regler. Musikalische Öffnung, UNRUHE, Reaktionsfähigkeit und Rollenwiedereinstiege werden gezielt regressionsgeprüft.
+
+## Bereitgestellter gemeinsamer DEV-Testbuild
+
+Quellstand **33f387c**, [Windows-DEV-ZIP](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47505417047/artifacts/15927022267), [Prüfnachweis](transport-semantics/windows/VERIFICATION.json). 44/44 Windows-CTest-Prüfungen und 9/9 echte LIVE-Gruppen bestanden, pluginval Strictness 8 SUCCESS, Paketprüfer 7/7. Heruntergeladenes ZIP einschließlich veröffentlichter Prüfsumme, CRC, Bundle-Aufbau, AMD64 und Version 4.0 geprüft.
+
+Der erste Lauf auf c68922b wurde wegen zweier tatsächlich nachgewiesener Seek-Regressionen nicht freigegeben. Die vorhandenen Bass-/Dichte-Schutzregeln sind für Positionssprünge wiederhergestellt und bestehen unverändert. Die musikalische Fortsetzung am unveränderten Ort sowie die beiden zuvor akzeptierten Harmonie-/CC-Kontextkorrekturen bleiben erhalten.
+
+[Kurze Anwenderanleitung](TRANSPORT_QUICK_GUIDE.md). Studio One für die Installation schließen. Aus dem GitHub-Artefakt das enthaltene Installations-ZIP entpacken und den gesamten `Stromscore.vst3`-Ordner ersetzen; keine zweite Kopie desselben Plugins parallel im Suchpfad belassen. Die tatsächliche Studio-One-Transportfolge wird jetzt durch den Anwender praktisch geprüft.
+
+Version weiterhin **4.0 DEV**. Offizielles Release unverändert, kein Tag. Keine weitere Entwicklung vor der Hörabnahme.

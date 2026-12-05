@@ -21,3 +21,11 @@ Beide Befunde wurden lokal reproduziert, anschließend mit unveränderten Tests 
 - Ein Seek bewertet die Ereignisdichte am Ziel neu. Die alte Voll-Dichte-Fortsetzungsfrist und die gespeicherte Entscheidung dürfen nicht über den Sprung hinweg wirken. Beim bloßen Fortsetzen bleiben vollständige gültige Figuren erhalten.
 
 Danach lokal **2/2** `BassTransitions`/`CompositionDensity` und **3/3** Transporttests bestanden (`local-seek-after.*`, `local-core-after-seek.*`). Tests wurden nicht abgeschwächt. Zusätzlich sind Häkchen/Rahmen der Hilfecheckbox ausdrücklich an Akzent-/Dim-Farbe des jeweiligen Themes gebunden. Der gemeinsame Windows-Lauf wird mit diesen gezielten Korrekturen wiederholt; bis zu seinem Abschluss keine Windows-Freigabe.
+
+## Abschließende Windows-Freigabe
+
+**Bestanden auf `33f387c`**, [Run 47505417047](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47505417047). **44/44 CTests**, keine ausgelassenen Tests, **9/9 echte LIVE-Gruppen**, **pluginval Strictness 8 SUCCESS**, **7/7 Paketprüfer-Tests**. Die beiden zuvor fehlgeschlagenen Prüfungen bestehen unverändert; auch die neuen Transport- und Tooltip-GUI-Tests bestehen. Vollständige Ergebnisdateien, Quellbaumbezug und pluginval-Protokolle: [windows/VERIFICATION.json](windows/VERIFICATION.json).
+
+Das tatsächlich heruntergeladene Installations-ZIP wurde unabhängig vom CI-Status geprüft: veröffentlichte SHA-256 stimmt, ZIP-CRC und direkte Bundle-Struktur gültig, Windows AMD64, VST3-Version 4.0. [Geprüfter Windows-DEV-Download](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47505417047/artifacts/15927022267). Paket: `Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip`.
+
+Die abschließende Sicherung ergänzt ausschließlich Dokumentation und Nachweise. Source-/data-Bäume entsprechen dem Windows-Build. Kein Release, kein Tag, kein neuer vollständiger Linux-/Sanitizer-Zyklus. Entwicklungsstopp zur praktischen Studio-One-Hörabnahme.

@@ -1,0 +1,29 @@
+{
+  "build_commit": "33f387c2ce563c1bfbd8acb4456148612a67f833",
+  "source_tree": "6f17e38a977105f0335f0cd757db7209ee5eba32",
+  "data_tree": "8c8b85fa54433988246710845b60e84004d24cf3",
+  "run_id": 47505417047,
+  "run_conclusion": "success",
+  "windows_ctests": {
+    "passed": 44,
+    "total": 44,
+    "skipped": 0
+  },
+  "actual_live_groups": {
+    "passed": 9,
+    "total": 9
+  },
+  "pluginval": {
+    "strictness": 8,
+    "result": "SUCCESS"
+  },
+  "package_checker_unit_tests": {
+    "passed": 7,
+    "total": 7
+  },
+  "downloaded_package_verification": "passed",
+  "artifact_id": 15927022267,
+  "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47505417047/artifacts/15927022267",
+  "release_step": "skipped",
+  "full_linux_or_sanitizer_cycle": false
+}

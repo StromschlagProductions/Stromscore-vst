@@ -1,0 +1,44 @@
+build	Gebaute VST3-Version pruefen	﻿2026-12-05T09:51:17.3070015Z ##[group]Run $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3071072Z [36;1m$bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3071716Z [36;1m$metadata = Get-Content "$bundle/Contents/Resources/moduleinfo.json" -Raw[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3072279Z [36;1m$match = [regex]::Match($metadata, '"Version"\s*:\s*"([^"]+)"')[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3072802Z [36;1m$allowed = '^' + [regex]::Escape($env:STROMSCORE_VERSION) + '(\.0){0,2}$'[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3073543Z [36;1mif (-not $match.Success -or $match.Groups[1].Value -notmatch $allowed) { throw "VST3-Metadaten passen nicht zu VERSION" }[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3074740Z [36;1m$native = (Get-Item "$bundle/Contents/x86_64-win/Stromscore.vst3").VersionInfo[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3075323Z [36;1mforeach ($value in @($native.FileVersion, $native.ProductVersion)) {[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3075950Z [36;1m  if ($value -notmatch $allowed) { throw "Windows-Binaerversion $value passt nicht zu VERSION" }[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3076559Z [36;1m}[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3076936Z [36;1mWrite-Host "VST3 und Windows-Binaerdatei entsprechen $env:STROMSCORE_VERSION"[0m
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3158771Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3159230Z env:
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3159462Z   RELEASE_COMMIT: 
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3159711Z   TARGETED_DEV: true
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3159984Z   STROMSCORE_VERSION: 4.0
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3160353Z   ZIP_NAME: Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.3160729Z ##[endgroup]
+build	Gebaute VST3-Version pruefen	2026-12-05T09:51:17.7574643Z VST3 und Windows-Binaerdatei entsprechen 4.0
+build	Release-Pruefer testen	﻿2026-12-05T09:59:41.7114885Z ##[group]Run python Tests/ReleaseTests.py
+build	Release-Pruefer testen	2026-12-05T09:59:41.7115319Z [36;1mpython Tests/ReleaseTests.py[0m
+build	Release-Pruefer testen	2026-12-05T09:59:41.7186783Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Release-Pruefer testen	2026-12-05T09:59:41.7187181Z env:
+build	Release-Pruefer testen	2026-12-05T09:59:41.7187366Z   RELEASE_COMMIT: 
+build	Release-Pruefer testen	2026-12-05T09:59:41.7187586Z   TARGETED_DEV: true
+build	Release-Pruefer testen	2026-12-05T09:59:41.7187811Z   STROMSCORE_VERSION: 4.0
+build	Release-Pruefer testen	2026-12-05T09:59:41.7188366Z   ZIP_NAME: Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip
+build	Release-Pruefer testen	2026-12-05T09:59:41.7188776Z ##[endgroup]
+build	Release-Pruefer testen	2026-12-05T09:59:43.3387234Z .......
+build	Release-Pruefer testen	2026-12-05T09:59:43.3387870Z ----------------------------------------------------------------------
+build	Release-Pruefer testen	2026-12-05T09:59:43.3388493Z Ran 7 tests in 0.037s
+build	Release-Pruefer testen	2026-12-05T09:59:43.3388745Z 
+build	Release-Pruefer testen	2026-12-05T09:59:43.3388903Z OK
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	﻿2026-12-05T09:59:44.4546534Z ##[group]Run python scripts/validate_release.py "Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip" "4.0"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4547482Z [36;1mpython scripts/validate_release.py "Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip" "4.0"[0m
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4617989Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4618768Z env:
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4618995Z   RELEASE_COMMIT: 
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4619225Z   TARGETED_DEV: true
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4619452Z   STROMSCORE_VERSION: 4.0
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4619786Z   ZIP_NAME: Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.4620143Z ##[endgroup]
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.8883722Z ZIP structure, CRC, Windows x64 identity and version verified.
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-05T09:59:44.8884665Z 72483229e667f3c119b0c3d376fb955bb9b4d0fd3907f5d4e73ba36881ca297a  Stromscore-v4.0-DEV-33f387c-Windows-VST3.zip
