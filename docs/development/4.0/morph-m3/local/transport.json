@@ -1,0 +1,667 @@
+{
+  "probe_sha256": "8ac30101117bd4d3b36042a4bd1fc6db242c38d0ac860041728334e7a1fd5020",
+  "cases": 33,
+  "scenario": "q40->16, q48->48, q64->16, stop/resume at q16+one block, q72->72, final stop; continuously changing field intention; existing public probe driver",
+  "records": [
+    {
+      "args": [
+        1,
+        90,
+        0,
+        0,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "04bc55b99e0408b39a30004cf4297a2da7ac973a1b0be36e0b35cd92fae2c83b",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        90,
+        0.5,
+        1,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "e2befe580869126f8fe755f381bd5347ea53f1516df6aa6c0de9db4006413ae5",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        90,
+        1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "7f2d2be9f6999c071bf7f09422b379e607cee61e7cf40e49cf06d1a014c7ebb5",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        100,
+        0,
+        3,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "a3c0ff7cadac8bacf431d1fed3f818dc54154ed283ef17bc837371c21391157a",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        100,
+        0.5,
+        4,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "7c6da12bea0a5a3c56d8b7bb89643903d7fb9327bc3cdee9102751e6db192d7d",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        100,
+        1,
+        5,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "bc4bdaa4e456d1fb387b747b56a058c0f890f734ff8e63f0dbdcce2271344c0e",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        110,
+        0,
+        6,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "d5130a9bc75613095b131151341cc05f55f7526baf74724aa320f18631189f03",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        110,
+        0.5,
+        7,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "c6f5cef477e03e0f92ca05c584b2ebe95791fbde2be32334b4abc2998cb3a617",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        110,
+        1,
+        8,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "548c75266079c1f1d8b033606d5a2bc2b86d19924a82b4ebb5403ff80c24bec8",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        120,
+        0,
+        9,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "19008f3449c23a244e00714f2480d3c0f194f500c374207521bfcf7ba3dd9c0f",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        120,
+        0.5,
+        10,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "d936534aeeac34ad42bcd44607d5116ad34507b14a1b6dcce1172ccd2502034b",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        120,
+        1,
+        11,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "8faba4d6c200e84fd6d6883e9846e96ec94c217e3aee12051c08a2e93297ff47",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        130,
+        0,
+        0,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "ea5c1887df887df83ae8fa6ef16f5c30af84e48f804ec24194ec28f9514676ce",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        130,
+        0.5,
+        1,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "1e6c737525db46214c96a23d3e4568c73b6b573b5c9588ed841c8347bbc0e744",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        130,
+        1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "cc50bc3d4883c78e29a32f845b342b5c7774014bcd8ecdf9b232680e093ecfef",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        140,
+        0,
+        3,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "d8d4316a34e6b001b5292a4be3a1dbd452d13f0bfd84930958a931254dd8eadc",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        140,
+        0.5,
+        4,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "7bb59be654f9d76d26f0737e000803cd75e54eea87c7d12ebca7c18af4aaad19",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        140,
+        1,
+        5,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "c56347b0b8395199dc3c7d79a9e7aa7622eb379c41997cada267e0b446b11914",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        150,
+        0,
+        6,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "39d5b3ec42c49696fbd080892055891fa105829c02c06dae6c2296cd60ba6645",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        150,
+        0.5,
+        7,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "42687d577f16dc8b70bd3ac3c7fc0e1c4532aabf2b5f8a9eab7ae78fe211c220",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        150,
+        1,
+        8,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "c025b3d17dcef5c376e73800b0a3c016aadbd7d263e80a724c73a03c74905e0b",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        160,
+        0,
+        9,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "6367305a345731bbced9e3e16315ef279014a07bdec40a0d4c2358ea74ed0735",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        160,
+        0.5,
+        10,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "72b9f7cd8ad4a1ee8102f9013153a667c249683b5d1cb2a7ec6041620f23fe08",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        160,
+        1,
+        11,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "ae91f62a47b1f781a53411e209231e7543e5de48f4058bac586a79c0c50ca8c7",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        170,
+        0,
+        0,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "5bd6622aa262f90f328483e5e26ca059a23db19a4c7be639e6301a1f1e598e6a",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        170,
+        0.5,
+        1,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "8567ff0292fea6d6173bdf48b1f958af6e0037975693b9a9867da595eb33d13d",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        170,
+        1,
+        2,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "41b7bba5f081be8b2730564df296fd75c8138b70eeaa02bc4499ea50be190168",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        180,
+        0,
+        3,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "4d20b83344560a1157621fec6333b1465cf17b85d9b8a354500d8191714425a8",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        180,
+        0.5,
+        4,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "761329b6a56cff0f9ea6c82fe41391514fbad751db879dce4b3fc588e99e7664",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        180,
+        1,
+        5,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "dd39484f6ecf6558912c447ceaca43d4d148968b49f4a580b9edb63f9a6c9019",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        200,
+        0,
+        6,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "7f4a28922eee66d2a6d0259a61b458f39c891c21133d5a724f3ab23672a1193e",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        200,
+        0.5,
+        7,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "a14c38f426bfcd135448e8ae7b456939e8ac4d2e37fe1c2d9fd00f4d792a010e",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    },
+    {
+      "args": [
+        1,
+        200,
+        1,
+        8,
+        512,
+        0,
+        0.6,
+        23,
+        1,
+        0,
+        1,
+        1
+      ],
+      "sha256": "7f22f951d7e05e585499843a236e324269fafbe20a1158063ffe3e66d4762326",
+      "deterministic": true,
+      "physical_ledger_balanced": true,
+      "no_processing_allocations": true
+    }
+  ]
+}
