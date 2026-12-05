@@ -1,0 +1,58 @@
+Test project /workspace/work/stromscore-4-build
+      Start  16: MaterialHandovers
+ 1/13 Test  #16: MaterialHandovers ................   Passed    2.35 sec
+      Start  17: RoleReentry
+ 2/13 Test  #17: RoleReentry ......................   Passed    0.38 sec
+      Start  18: HarmonicResponsiveness
+ 3/13 Test  #18: HarmonicResponsiveness ...........   Passed   37.43 sec
+      Start  19: MusicalOpening
+ 4/13 Test  #19: MusicalOpening ...................   Passed   10.58 sec
+      Start  28: HarmonyLock
+ 5/13 Test  #28: HarmonyLock ......................   Passed   19.58 sec
+      Start  29: MusicalExpression
+ 6/13 Test  #29: MusicalExpression ................   Passed    9.54 sec
+      Start  31: CustomIdentity
+ 7/13 Test  #31: CustomIdentity ...................   Passed    5.47 sec
+      Start 112: ProcessorHarmonyLock
+Process not started
+ /workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests
+[permission denied]
+ 8/13 Test #112: ProcessorHarmonyLock .............***Not Run   0.00 sec
+      Start 116: ProcessorRoleReentry
+Process not started
+ /workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests
+[permission denied]
+ 9/13 Test #116: ProcessorRoleReentry .............***Not Run   0.00 sec
+      Start 117: ProcessorTransport
+Process not started
+ /workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests
+[permission denied]
+10/13 Test #117: ProcessorTransport ...............***Not Run   0.00 sec
+      Start 120: ProcessorMusicalOpening
+Process not started
+ /workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests
+[permission denied]
+11/13 Test #120: ProcessorMusicalOpening ..........***Not Run   0.00 sec
+      Start 123: ProcessorCustomJam
+Process not started
+ /workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests
+[permission denied]
+12/13 Test #123: ProcessorCustomJam ...............***Not Run   0.00 sec
+      Start 127: ProcessorExpression
+Process not started
+ /workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests
+[permission denied]
+13/13 Test #127: ProcessorExpression ..............***Not Run   0.00 sec
+
+54% tests passed, 6 tests failed out of 13
+
+Total Test time (real) =  85.35 sec
+
+The following tests FAILED:
+	112 - ProcessorHarmonyLock (BAD_COMMAND)
+	116 - ProcessorRoleReentry (BAD_COMMAND)
+	117 - ProcessorTransport (BAD_COMMAND)
+	120 - ProcessorMusicalOpening (BAD_COMMAND)
+	123 - ProcessorCustomJam (BAD_COMMAND)
+	127 - ProcessorExpression (BAD_COMMAND)
+Errors while running CTest
