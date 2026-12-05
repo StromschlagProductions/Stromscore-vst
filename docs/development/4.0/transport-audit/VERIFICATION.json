@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-05",
+  "product_commit": "89c3a07ce3775a97e429abab3ef24eb86f6cc9e2",
+  "base_docs_commit": "2f397713b19c891f64e779732aab8c8b48b77662",
+  "source_tree": "11091d9a88d167239b4699f45f135b182b6c53ec",
+  "data_tree": "8c8b85fa54433988246710845b60e84004d24cf3",
+  "engine_matrix_checkpoints": 460,
+  "processor_matrix_checkpoints": 480,
+  "unchanged_second_stopped_blocks": 72,
+  "balanced_complete_processor_stops": 72,
+  "preview_profiles_with_audio_and_no_external_notes": 8,
+  "engine_repeat_byte_equal": true,
+  "processor_repeat_byte_equal": true,
+  "product_modified": false,
+  "native_studio_one_callback_capture": false,
+  "new_plugin_build": false,
+  "ci_or_sanitizer_run": false,
+  "shared_code_library_sha256": "0e72d14f222dd602ba63781eedad402f834441bf9231c210b2beae46c073feaf",
+  "observed_findings": [
+    "new scene is not complete musical resume",
+    "absolute phrase slot positioning can differ from scene origin",
+    "future harmonic entry retained across backward relocation",
+    "stale next-chord type affects first chased CC1"
+  ],
+  "files_sha256": {
+    "README.md": "618f248050c0cca8bc74f5b25782c07841ead2009bc96fa2bc0bc5cdb0af55df",
+    "build_processor.py": "251ae5233529915f7df958f641e3b2765459e4efe3bb8f142b321cc8cf7701ad",
+    "detail.cpp": "563787573d2522533f7dcc7eadaa3c22c4f07afaadb90dbb09ce62dd2e4b1a5f",
+    "detail.csv": "f2195e933cd0f517dad9e2753d544c1d1d51c751df8a2e66462784a262bccbb9",
+    "detail.stderr": "b78b2f875ed4d934eacb27b26ca4f0b22372f1abfe63dd76899d85c289a1a1ab",
+    "engine-repeat.csv": "54955c6b1ebb921998453718236ff159359b7801d119b00a778a474c2ebc51ac",
+    "engine.csv": "54955c6b1ebb921998453718236ff159359b7801d119b00a778a474c2ebc51ac",
+    "future.cpp": "6289c7f0f05e3df031055afa52032aaf7202840ca5aa2dbb2f71dc934961f143",
+    "future.csv": "7d6b839563d3fa0af4770074305e718087dccb7d4774c33b480c3cb117bf0be5",
+    "probe.cpp": "a924a8d75f1e706dcb474ba5193b61346c0ae1789575744af6bb27d4d964409e",
+    "processor-repeat.csv": "891be2fd493726499e420f263c61640de95bd352a1605da94f8e684c00bd55e4",
+    "processor.cpp": "982e9400d281b103c19789125317c5b458502f7f13bec95f5fa66c4f4d8c4984",
+    "processor.csv": "891be2fd493726499e420f263c61640de95bd352a1605da94f8e684c00bd55e4",
+    "processor.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "supplement.cpp": "0bd8476578eee2292a63ad62aedc3d1480162d1ee56ff10601cc5d58bc74b07f",
+    "supplement.csv": "80b5edb7b35a57627608c341e925111d66f2039d09552846eb57333e9c7c6b3f"
+  }
+}
