@@ -2460,9 +2460,10 @@ private:
         for(int i=0;i<w.n;++i)stableBars=std::gcd(stableBars,w.ch[i].bars);
         if(wendungTime%(musicaltime::sixteenth*meter.len)!=musicaltime::Tick{})stableBars=0;
         auto& c=authoredRhythmCache;
-        if(c.entry!=wendungTime||c.scene!=sceneTime||c.harmony!=w.id||c.num!=s.meterNum||c.den!=s.meterDen||c.stableBars!=stableBars)
+        const std::array<float,3> point{{s.x,s.y,s.z}};
+        if(c.entry!=wendungTime||c.scene!=sceneTime||c.harmony!=w.id||c.num!=s.meterNum||c.den!=s.meterDen||c.stableBars!=stableBars||c.point!=point)
         {
-            c.entry=wendungTime;c.scene=sceneTime;c.harmony=w.id;c.num=s.meterNum;c.den=s.meterDen;c.stableBars=stableBars;
+            c.entry=wendungTime;c.scene=sceneTime;c.harmony=w.id;c.num=s.meterNum;c.den=s.meterDen;c.stableBars=stableBars;c.point=point;
             c.source=composition::barry::chooseRhythm(s.x,s.y,s.z,s.meterNum,s.meterDen,stableBars);
             if(s.customField)for(const auto& r:composition::barry::rhythms)if((s.favorite.rhythms[OutArp]==r.id||s.favorite.rhythms[OutBassLong]==r.id||s.favorite.rhythms[OutBassShort]==r.id)&&r.num==s.meterNum&&r.den==s.meterDen&&(!r.staticHarmony||r.bars<=stableBars))c.source=&r;
         }
@@ -4703,6 +4704,7 @@ private:
     struct AuthoredRhythmCache
     {
         musicaltime::Tick entry{INT64_MIN},scene{};WendungId harmony=WendungId::invalid;
+        std::array<float,3> point{}; // Selection inputs only; scene/entry remain the figure's phase owners.
         int num=0,den=0,stableBars=-1;const composition::barry::RhythmSource* source=nullptr;
     };
     mutable AuthoredRhythmCache authoredRhythmCache;
