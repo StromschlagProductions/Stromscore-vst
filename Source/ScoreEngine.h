@@ -728,6 +728,14 @@ public:
             // An explicit idea is timeless material, not its former entry date.
             // Restart/loop before that entry must not wait for a future section.
             if(interpretation.valid&&(!running||destination<wendungTime)){current=-1;style=-1;chordBase=0;interpretationNeedsEntry=true;}
+            // A retained harmony is material, not a future entry deadline.
+            // Use the existing absolute phrase reference when seeking before
+            // that entry; valid ongoing source phases remain untouched.
+            if(destination<wendungTime){
+                const auto at=std::max(musicaltime::Tick{},destination);
+                wendungTime=musicaltime::sixteenth*(phraseOf(at)*phraseBars*meter.len);
+                chordBase=0;
+            }
             if (! running) { manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; }
             if (! running || destination<sceneTime) { materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; sceneTime=barDuration*floorDiv(destination.value,barDuration.value); driveLatched = false; drivePrev = false; driveSeen = false; }
             running = true;
@@ -3612,6 +3620,7 @@ private:
         curChord = structural.chordIdx;
         curRoot = W().ch[structural.chordIdx].root; curType = W().ch[structural.chordIdx].type;
         updateMask (s);
+        updateNextChord(structural);
         updateScene (actual, structural, s, true, 0, out);
         if (sceneEnded) return;
         preparePedal(actual,structural,s,0,out);
@@ -3683,6 +3692,7 @@ private:
             chasingPatterns=false;
         }
         nowTime=source;curChord=structural.chordIdx;curRoot=W().ch[curChord].root;curType=W().ch[curChord].type;updateMask(s);
+        updateNextChord(structural); // Lookback rendering may have visited an older chord.
         if(s.dynamics)dynamicsCc(source,p,s,0,out);
     }
 
@@ -4041,6 +4051,13 @@ private:
         return composition::EventDensity{dens}.allows(group,meter.numGroups);
     }
 
+    void updateNextChord(const Pos& p)
+    {
+        const auto& w=W();
+        const auto& next=w.ch[p.chordIdx+1<w.n?p.chordIdx+1:0];
+        curNextRoot=next.root;curNextType=next.type;
+    }
+
     void render (musicaltime::Tick time, int offset, const Pos& p, bool restart, long long phrase, const Settings& s, EventList& out, bool structural=false,bool accompanimentOnly=false)
     {
         const auto k=p.k;
@@ -4050,8 +4067,7 @@ private:
         if (p.passing && s.follow[kFlaeche]) { curRoot = composition::freeTransition(nextChordRoot(p),true,1.f).approachRoot; curType = Dom7; }
         updateMask (s);
         {
-            const Chord& nc = p.chordIdx + 1 < w.n ? w.ch[p.chordIdx + 1] : w.ch[0];
-            curNextRoot = nc.root; curNextType = nc.type;
+            updateNextChord(p);
             curProgress = p.chordEndTime > p.chordStartTime ? (float) (time-p.chordStartTime).value / (float) (p.chordEndTime-p.chordStartTime).value : 0.0f;
         }
         const bool chordStart = p.time == p.chordStartTime;
