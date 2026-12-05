@@ -1,0 +1,21 @@
+{
+  "build_commit": "67fa5c1eb3a6d032549dd4159790eb5012aea01a",
+  "run_id": 47563846571,
+  "conclusion": "success",
+  "source_tree": "8641da323b381ef70f7c869e295bd4dd0119d1ff",
+  "data_tree": "d9234d82cac2d4a4ee4c3a2bd23ea82c33239d42",
+  "harmonic_catalog_unchanged_only_transition_descriptions_changed": true,
+  "ctests": 52,
+  "ctests_failed": 0,
+  "ctests_skipped": 0,
+  "live_groups_passed": 9,
+  "package_checker_tests_passed": 7,
+  "pluginval_strictness": 8,
+  "pluginval": "SUCCESS",
+  "package": "Stromscore-v4.0-DEV-67fa5c1-Windows-VST3.zip",
+  "sha256": "53aa0a2ba08e9e5cbe9c4476a651b31559b38349f808466eeaf8ed7126db6ef4",
+  "downloaded_package_crc_layout_amd64_version_checksum_verified": true,
+  "artifact_id": 15952053122,
+  "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47563846571/artifacts/15952053122",
+  "release": "skipped"
+}

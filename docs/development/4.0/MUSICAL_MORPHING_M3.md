@@ -75,3 +75,26 @@ Prüfprotokolle und identifizierte Source-/Databäume: [lokale Nachweise](morph-
 Zusätzliche gezielte Transportdiagnose auf den neuen Feldwegen: 33 Fälle mit UNRUHE0/50/100, zwölf vertretenen Transpositionen, Swing und Vordergrundrollen. Sprünge q40→16, Rückkehr zur fortgeschrittenen Projektposition, erneuter Rücksprung und Stop/Fortsetzen liefern wiederholt identische Ereignisse, gültigen physischen Notenbesitz und vollständige Freigabe am Ende. Die Diagnose benutzt denselben ungepatchten öffentlichen Eingabetreiber und die fertige M3-Engine; Nachweise [hier](morph-m3/local/transport.json). Sie ersetzt keinen Studio-One-Hörtest.
 
 Auch der **direkte** Gegenvergleich mit dem separat erhaltenen Renderer der musikalisch gehörten Referenz `3c1ced0` besteht: alle 108 alten Referenz-/regulären Kontrollströme über zwölf Tonarten stimmen exakt überein, einschließlich CC und Ereignisreihenfolge. Dies ist zusätzlich zum M2-Gegenvergleich geprüft und keine aus einer bloßen Codeannahme abgeleitete Aussage. [Einzelnachweise und Renderer-Prüfsummen](morph-m3/local/reference_3c1ced0.json).
+
+## Geprüfter Windows-DEV-Meilenstein
+
+Build-Commit **`67fa5c1`**, gemeinsamer Windows-x64-VST3-DEV-Testbuild nach M3.1/M3.2 und den Feld-/Musikstudien. Spätere Abschlusscommits ergänzen ausschließlich Nachweise und Dokumentation; Source-, Daten-, Test- und Workflowbäume entsprechen exakt diesem geprüften Build. Kein M4, keine andere Stil-/CUSTOM-Anbindung, kein offizielles Release und kein Tag.
+
+- **52/52** gezielte Windows-CTest-Gruppen bestanden, **0 Fehler und 0 übersprungene Tests**. Die heruntergeladene XML-Datei wurde unabhängig geprüft, nicht nur die äußere Workflow-Anzeige.
+- Tatsächliche bidirektionale LIVE-Prüfung mit zwei Plugininstanzen: **9/9 Gruppen**.
+- **pluginval Strictness 8: SUCCESS**, keine Failure-Marker.
+- Paketprüfer **7/7**, heruntergeladenes Installations-ZIP zusätzlich unabhängig auf CRC, Struktur, AMD64, Version4.0 und Prüfsumme geprüft.
+
+[Windows-x64-VST3-DEV herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47563846571/artifacts/15952053122). Datei `Stromscore-v4.0-DEV-67fa5c1-Windows-VST3.zip`.
+
+SHA-256: `53aa0a2ba08e9e5cbe9c4476a651b31559b38349f808466eeaf8ed7126db6ef4`.
+
+[Maschinenlesbarer Prüfbeleg](morph-m3/windows/VERIFICATION.json), [Workflow](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47563846571). Dies ist ein zeitlich befristetes GitHub-Actions-Artefakt, kein Release-Asset.
+
+### Installieren und hören
+
+Studio One schließen und die bisher verwendete `Stromscore.vst3` sichern. Das heruntergeladene Artefakt enthält das Installations-ZIP samt Prüfsumme; dieses entpacken und den gesamten Ordner `Stromscore.vst3` nach `C:\Program Files\Common Files\VST3\` kopieren. Danach Studio One neu starten beziehungsweise Plugins neu einlesen. DEV und offizielles Plugin verwenden dieselbe Pluginidentität; nicht zwei Kopien mit dieser Identität gleichzeitig in gescannten VST3-Ordnern ablegen. Das offizielle GitHub-Release4.0 wurde nicht verändert.
+
+Für die Hörabnahme John Barry, AUTO für Fläche/Bass/AR, Follow EIN, DICHTE100, HARMONIE HALTEN AUS und WECHSEL nächster Schlag verwenden. Zunächst UNRUHE0; die [Höranleitung](morph-m3/HOERANLEITUNG.txt) nennt Referenzwege und alle neuen Koordinaten. Anschließend dieselben Wege bei UNRUHE50/100, umgekehrt und mit Sprüngen spielen. Hauptmelodie/Gegenstimme sind optional; die gelieferten A/B-Beispiele lassen sie aus, die tatsächlichen Prozessorprüfungen decken beide Zustände ab.
+
+**Entwicklungsstopp für die praktische musikalische Hörabnahme dieses substanziell erweiterten Barry-Feldstands.** Die Erweiterung ist technisch geprüft, ihre musikalische Balance noch nicht durch den Anwender abgenommen. Außerhalb der dokumentierten Beziehungen sowie in anderen Taktarten bleiben reguläre Übergänge maßgeblich; eine vollständige neue Morphingabdeckung aller Barry-Vorlagen wird nicht behauptet.
