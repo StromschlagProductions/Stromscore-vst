@@ -25,6 +25,8 @@ Die musikalischen Festlegungen dieser Brücken sind ein begrenzter redaktionelle
 | Schneller Sprung | `8/3 ↔ 24/10`, danach `24/10 ↔ 35/45` | 20 % bzw. 18–30 % | Direktes Ziel am nächsten Schlag; kein erzwungener Zwischenakkord und kein Warten auf die nächste natürliche Basshalbnote. |
 | Reguläre Kontrolle | `10/25 ↔ 24/28` | 20→12 % | Bestehende H10/H26-Auswahl und -Übergänge. Keine neue Morphingstufe. |
 
+**Einfacher gemeinsamer Hörweg:** UNRUHE konstant auf **30 %** stellen; beide oben genannten XY-Routen sind dann durchgehend experimentell erreichbar. Die Feldkarte bestätigt die Korridore auch ohne gleichzeitiges Mitführen des dritten Reglers. Die variablen Z-Werte in der Tabelle entsprechen den ursprünglichen Studienankern.
+
 Die beiden Brücken sind **keine flächendeckende Verbesserung jeder kleinen Bewegung**. `0/0 → 5/5` bleibt im gleichen Farbzustand. Auf der Diagonale `0/0 → 20/20` beginnt die erste Farbstufe ungefähr bei **10.7/10.7 %**; bei UNRUHE 0 endet der experimentelle Korridor ungefähr zwischen 14 und 15 %, bei 20 % zwischen 17 und 18 %. Danach ist wieder die reguläre Auswahl zuständig. Für beide Farbschritte den ersten Hörweg verwenden, nicht nur die Diagonale.
 
 Bei 60/100 % UNRUHE liegt der untersuchte untere Bereich außerhalb dieser Brücken; dort arbeiten die bisherigen Unruhemechanismen. Der Versuch beansprucht keine Verbesserung des gesamten Feldes, CUSTOM/JAM oder anderer Taktarten. Die [berechnete Feldkarte](barry-morph-p1/results/FIELD_MAP.csv) enthält X/Y 0–50 % in Einprozentschritten bei Z 0/20/30/60/100 %. `corridor=0` bedeutet unveränderte reguläre Auswahl, 1 Farbstimme, 2 Bassbrücke. Die Koordinate `t` allein ist außerhalb eines aktiven Korridors keine hörbare Zusage.

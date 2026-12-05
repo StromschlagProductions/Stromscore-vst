@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="2"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="12"
+	timestamp="2026-12-05T17:32:41"
+	>
+	<testcase name="BarryMorph" classname="BarryMorph" time="11.7396" status="run">
+		<properties/>
+		<system-out>Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBarryMorph" classname="ProcessorBarryMorph" time="0.61876" status="run">
+		<properties/>
+		<system-out>Barry morph processor: eight real field-drive/live/export cases, Swing, optional foreground, allocation/ownership, GUI harmonic state and held-bridge project restore passed
+</system-out>
+	</testcase>
+</testsuite>

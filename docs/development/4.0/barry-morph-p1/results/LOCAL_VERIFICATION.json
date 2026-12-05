@@ -1,0 +1,57 @@
+{
+  "commit": "3c1ced0e8a792945cccf853e3fc8cb40e67c6468",
+  "source_tree": "db3574518686a313206eeba320ab3398cdf67f5b",
+  "data_tree": "afaf8d9efcf6e83b33326c1ed2be837bef2e82be",
+  "final_local_ctests": 2,
+  "failures": 0,
+  "skipped": 0,
+  "actual_processor_drive_swing_foreground_live_export_cases": 8,
+  "original_22_midi_and_raw_contents_reproduced_after_final_build": true,
+  "field_at_unrest30": {
+    "colour_route": [
+      [
+        8,
+        3
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        16,
+        6.5
+      ],
+      [
+        20.5,
+        8.5
+      ],
+      [
+        24,
+        10
+      ]
+    ],
+    "bass_route": [
+      [
+        24,
+        10
+      ],
+      [
+        27,
+        19
+      ],
+      [
+        29.5,
+        27.5
+      ],
+      [
+        32.5,
+        37
+      ],
+      [
+        35,
+        45
+      ]
+    ]
+  },
+  "scope": "no source-index override; exact product Generator and real PluginProcessor, no musical changes after this commit"
+}
