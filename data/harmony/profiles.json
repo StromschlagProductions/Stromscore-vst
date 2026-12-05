@@ -208,11 +208,11 @@
         },
         {
           "template_id": 30001,
-          "factor": 1.8
+          "factor": 1.0
         },
         {
           "template_id": 30002,
-          "factor": 1.8
+          "factor": 1.0
         },
         {
           "template_id": 30003,
@@ -244,7 +244,7 @@
         },
         {
           "template_id": 30010,
-          "factor": 1.3
+          "factor": 1.6
         },
         {
           "template_id": 30011,
@@ -308,7 +308,7 @@
         },
         {
           "template_id": 30026,
-          "factor": 0.75
+          "factor": 1.3
         },
         {
           "template_id": 30027,
@@ -446,6 +446,72 @@
           "coloration": "flexible",
           "source_ref": "JB-H40",
           "name": "JB-H40 – Wuchtiges Moll-Pedal"
+        },
+        {
+          "template_id": 30001,
+          "xyz": [
+            0.08,
+            0.03,
+            0.2
+          ],
+          "coloration": "flexible",
+          "source_ref": "JB-H01",
+          "name": "JB-H01 – Ein-Akkord-Ostinato: Moll-Dur7"
+        },
+        {
+          "template_id": 30002,
+          "xyz": [
+            0.24,
+            0.1,
+            0.18
+          ],
+          "coloration": "flexible",
+          "source_ref": "JB-H02",
+          "name": "JB-H02 – Ein-Akkord: Moll mit Sexte"
+        },
+        {
+          "template_id": 30010,
+          "xyz": [
+            0.1,
+            0.25,
+            0.2
+          ],
+          "coloration": "flexible",
+          "source_ref": "JB-H10",
+          "name": "JB-H10 – Moll-Plagal Cm–Fm–Cm"
+        },
+        {
+          "template_id": 30026,
+          "xyz": [
+            0.24,
+            0.28,
+            0.12
+          ],
+          "coloration": "flexible",
+          "source_ref": "JB-H26",
+          "name": "JB-H26 – Moll-Septakkord-Kette"
+        },
+        {
+          "template_id": 30036,
+          "xyz": [
+            0.35,
+            0.3,
+            0.2
+          ],
+          "coloration": "flexible",
+          "source_ref": "JB-H36",
+          "name": "JB-H36 – Moll-Schluss mit Aufhellung"
+        },
+        {
+          "template_id": 30022,
+          "xyz": [
+            0.32,
+            0.12,
+            0.15
+          ],
+          "coloration": "flexible",
+          "source_ref": "JB-H22",
+          "name": "JB-H22 – Mollsubdominante hell"
         }
       ]
     },
