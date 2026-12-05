@@ -1,0 +1,53 @@
+{
+  "scope": "Offline compositional study, not a production catalog extension",
+  "contracts": [
+    {
+      "id": 1,
+      "name": "Mollfarblinie",
+      "a": 30001,
+      "b": 30002,
+      "bridge": {
+        "source": 30026,
+        "slot": 0,
+        "property": "minor seventh colour only; no import of its subdominant schedule"
+      },
+      "structure": "stationary tonic, eight bars shared by both endpoints",
+      "voice_path_semitones": [
+        11,
+        10,
+        9
+      ],
+      "rhythm": "both endpoints static; keep existing held bass",
+      "authorship": "colour path is a proposed transition intention; bridge permission is explicit editorial metadata"
+    },
+    {
+      "id": 2,
+      "name": "Statisches Moll6 zur bewegten Terzfarbe",
+      "a": 30002,
+      "b": 30007,
+      "structure": "common eight-bar span; donor B tonic four bars, flat-VI major7 four bars",
+      "rhythm": "B recipe contains BassHalf; retain the existing metric half-note phase; a short entry anchor begins at the input deadline, then join complete native half-note cells; never restart an unchanged cell",
+      "arpeggio": "use existing endpoint alternate figures Up / Down, only when existing role threshold permits",
+      "authorship": "dominant functional plan and representative BassHalf preference are editorial choices among existing data, not inferred facts",
+      "rhythmic_bridge": {
+        "states": [
+          "Held",
+          "whole-bar metric backbone",
+          "BassHalf"
+        ],
+        "reference": "uniform whole-bar bass timing exists in JB-R05; no R05 arpeggio or complete study is imported",
+        "permission": "explicit editorial bridge of complete metric bass cells, only current harmony bass class; not automatic fragmentation of a source motif",
+        "mapping": "nearest of three ordered cells from t; fast jumps take endpoint directly; no temporal sweep requirement"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Plagale Dreiklangs-/Septakkordbewegung",
+      "a": 30010,
+      "b": 30026,
+      "structure": "shared tonic four bars and subdominant two bars; last two bars explicitly choose tonic A or continued subdominant B",
+      "rhythm": "both moving recipes offer held and half; keep common held choice in this experiment",
+      "authorship": "functional correspondence and the final two-bar fork require explicit metadata; do not copy slot indices"
+    }
+  ]
+}

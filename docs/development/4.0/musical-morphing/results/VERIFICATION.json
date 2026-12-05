@@ -1,0 +1,58 @@
+{
+  "runtime_source_unchanged": true,
+  "V9_and_accepted_cache_fix": true,
+  "V11": false,
+  "cases": 36,
+  "transposition_runs": 72,
+  "partition_comparisons": 18,
+  "deadline_cases": 12,
+  "other_control_checks": 10,
+  "midi_files_readback": 10,
+  "all_note_ledgers_balanced": true,
+  "max_pad_gap_q": 0.0,
+  "max_bass_gap_q": 0.25,
+  "controlled_background_studies_only": true,
+  "automatic_full_field_implementation": false,
+  "files": {
+    "CONTRACTS.json": {
+      "bytes": 2423,
+      "sha256": "2b750a06dd9a3ce4b085c0f3852d084aefb0cc2c9cfe24f045bca223899ff4e2"
+    },
+    "LISTENING.txt": {
+      "bytes": 3706,
+      "sha256": "9762dfaf91bc3b85b0310c0bcf0424513bf2a1b9a9e9a7f5c03f94129585201b"
+    },
+    "README.md": {
+      "bytes": 4539,
+      "sha256": "24254f056db67856d7b031b9e9916c5aa87a54cc1edb1ef62d68b3adc80b7714"
+    },
+    "analyze.py": {
+      "bytes": 7317,
+      "sha256": "64c55f8f7e47f2c127dc49bf9196563609663c85d5e6a033e1d8789e031857b5"
+    },
+    "build.py": {
+      "bytes": 5156,
+      "sha256": "212d224302e0a634cbb2d06089ae9b9d4c2ab71ea790064d610dddaab446eb79"
+    },
+    "members.inc": {
+      "bytes": 5685,
+      "sha256": "206b2da638f9ac2cd12e151ce6b16892b58600745e14c49e129442994bedccf9"
+    },
+    "probe.cpp": {
+      "bytes": 3683,
+      "sha256": "e7d24291f870a21d1148c6ca5c162f4c2ee9cb63e7fd8786c332bf03c416708f"
+    },
+    "results/MUSICAL_MORPHING_MIDI.zip": {
+      "bytes": 27331,
+      "sha256": "372ddb11717f539efcc1c270ffa9cb29afd29f6c6d36c8ed257ad72750168ca7"
+    },
+    "results/RAW.zip": {
+      "bytes": 422510,
+      "sha256": "6f327264630ff164821a3d3de5929a116dec2ed8690ba17271a401642e2cf819"
+    },
+    "results/RESULTS.json": {
+      "bytes": 838889,
+      "sha256": "100cedbebc22d7b8db4b79f5057fc22018d82c53c3bdee30868c32fbea6f2efd"
+    }
+  }
+}

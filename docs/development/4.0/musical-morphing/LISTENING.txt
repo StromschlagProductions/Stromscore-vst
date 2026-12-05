@@ -1,0 +1,56 @@
+STROMSCORE – Musical Morphing, kontrollierte Hörstudien, 5.12.2026
+
+KEIN Pluginbuild und KEINE aktivierte Produktfunktion. Basis be37df5 mit V9 und
+akzeptiertem Cachefix. V11 ist nicht enthalten. Die Beispiele benutzen eine
+explizite kleine Versuchspalette und eine einzige gemeinsame Harmonieprojektion
+im echten Generator. Kein Nachweis einer schon implementierten automatischen
+Nachbarschaftswahl im gesamten Feld. Keine übereinandergelegten Kompositionen.
+
+D / 4-4 / 100 BPM / 32 Takte / 960 PPQ. DICHTE100, Auto/Follow, kein Aufbau,
+keine Fahrt und kein Szenenlimit; CC1/CC11 60–127. Vorherige Ausdrucksautomatik.
+Hauptmelodie AUS, Gegenstimme gemutet; die Studien isolieren die Begleitgrammatik.
+LF1 KF2 LB3 KB4 AR5 TU6 ST7 GS8 HM9. Gleiche externen Patches/Pegel verwenden.
+Rollenaktivierung: bestehende Schwellen, Trägheit im Versuch aus; Feldwerte werden
+nur am vorhandenen WECHSEL-Raster übernommen, Standard nächster Schlag.
+
+D = diskreter Endpunktwechsel MIT vorhandener Stimmführung.
+M = vorgeschlagener musikalischer Zwischenpfad, gleiche Endpunkte und Stimmführung.
+P1: H01->H02: Moll-Major7 -> Moll6 über die ausdrücklich zugelassene Moll7-Farbe
+    aus H26/Slot0. D-F-A bleiben, Farbton Cis -> C -> H. Kein Import der ganzen H26.
+P2: H02->H07: stehendes Moll6 -> bewegte Terzfarbe mit vollständiger H07-Folge.
+    M übernimmt als Brücke zuerst Taktakzente, später Halbe; Eintritte beginnen
+    am Wechseltermin und schließen danach an die metrische Phase an.
+    Der Taktakzent ist eine deklarierte rhythmische Brücke; ein entsprechender
+    gleichmäßiger Bassrhythmus ist in R05 vorhanden. Keine R05-Motorfigur importiert.
+P3: H10->H26: vollständiger Plagalverlauf; gemeinsame acht Takte. Beide beginnen
+    vier Takte auf i, dann iv. Die letzten zwei Takte bleiben je nach Feldabsicht
+    iv7 oder kehren zu i zurück. Keine pauschale Übernahme einer Slotnummer.
+
+R0: Position A halten, kein Eingriff; dieser Ablauf ist der kausale Vergleich.
+R1: Zwei Takte A, dann langsam bis B an Viertelnote64, danach B halten.
+R2: Hin-/Rückfahrt: 8..40 Viertel A->B, 40..72 B->A, danach Zyklus wiederholen.
+R3: Schneller Sprung A->B bei8,375; zurück bei20,375; erneut B bei32,375.
+    Gewünschte erste Reaktionen beim Schlagraster:9 /21 /33.
+
+Zuerst M-P1-R1 gegen D-P1-R1 hören; dann M-P1-R3: kein obligatorischer
+Durchlauf des Zwischenakkords bei schnellen Sprüngen. M-P2-R1/R3 prüft
+Bass-/ARP-Übernahme ohne Eintrittslücke. P3-R0 versus R2 trennt autonome
+Akkordwechsel vom Eingriff. Bei P3 können D/M gleich klingen: gleiches gültiges
+Material braucht keine künstlich erfundene weitere Zwischenstufe.
+
+Diese Übergangsabsichten sind Vorschläge aus vorhandenen musikalischen Fakten,
+keine belegten Barry-Transkriptionen. Die expliziten Zulassungen/Brücken stehen
+in CONTRACTS.json. Die musikalische Qualität bleibt dem Hörtest vorbehalten.
+MIDI-Daten wurden vollständig rückgelesen; maximal15Samples Rundung bei diesen
+Bedingungen. Keine zusätzlichen Noten nachträglich in die MIDI-Dateien komponiert.
+
+Fünf empfohlene Hörpaare (10 Dateien):
+1 D-P1-R1 / M-P1-R1: direkter Farbwechsel gegen chromatische Farblinie.
+2 M-P1-R0 / M-P1-R3: Nichtstun gegen schnellen Sprung und sofortige Umkehr.
+3 D-P2-R1 / M-P2-R1: direkte Gesamtübernahme gegen vorherige rhythmische Annäherung.
+4 M-P2-R0 / M-P2-R3: Neue Bass-/ARP-Bewegung am Raster ohne Eintrittslücke.
+5 M-P3-R0 / M-P3-R2: autonome Plagalfolge gegen steuerbare Farb-/Formannäherung.
+
+Die Klangbalance verändert die Wahrnehmung stark. Beim ersten Durchgang nur
+LF/LB hören, anschließend AR und TU hinzunehmen. Keine permanenten
+Vordergrundstimmen und keine bekannte Filmmusik werden rekonstruiert.
