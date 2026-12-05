@@ -100,8 +100,16 @@ int developmentPick(const Settings& s,long long position)const
     }
     return selected;
 }
-float movementRetention(const Settings& s)const
-{return s.automaticDevelopment?s.policy.material.movementRetention:std::min(kKeepRatio,keepRatio(s));}
+float movementRetention(const Settings& s,bool xyMovement=false)const
+{
+    const float usual=s.automaticDevelopment?s.policy.material.movementRetention:std::min(kKeepRatio,keepRatio(s));
+    // Barry V11: release only a stationary single field during a real XY gesture.
+    // No new material, change grid, or rule for complete multi-chord thoughts.
+    if(!xyMovement||!s.automaticDevelopment||s.profile!=composition::ProfileId::johnBarry
+        ||s.custom||s.customField||s.harmonyLock||locked.valid||!hasWendung()||W().n!=1)return usual;
+    const float local=std::clamp((.5f-std::max(s.x,s.y))/.15f,0.f,1.f);
+    return usual+(.8f-usual)*local;
+}
 int selectionRevision(const Settings& s)const
 {return s.automaticDevelopment?-1-(s.seed&0x3fffffff):s.variation;}
 public:

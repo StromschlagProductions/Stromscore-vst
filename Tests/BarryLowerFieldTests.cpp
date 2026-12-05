@@ -7,6 +7,9 @@
 using namespace stromscore;using namespace stromscore::composition;using namespace stromscore::musicaltime;
 namespace stromscore {struct ExecutionTestAccess{
  static void prime(Generator& g,const Settings& s,int index){g.current=index;g.genre=s.genre;g.lastProfile=s.profile;g.meter=Meter::from(4,4);g.phraseBars=8;}
+ #if defined(STROMSCORE_BARRY_LOCAL_TEST_B)
+ static void phraseConsumesGesture(Generator& g,const Settings& s){g.cur=&s;g.sourceXYMove=true;CHECK(!g.maybeSwitch(Tick{},g.locate(Tick{}),s));CHECK(!g.sourceXYMove);g.cur=nullptr;}
+ #endif
  static float retention(const Generator& g,const Settings& s,bool xy){
  #if defined(STROMSCORE_BARRY_LOCAL_TEST_B)
   return g.movementRetention(s,xy);
@@ -37,6 +40,7 @@ static void scope(){
  }}
  selectStyle(s,ProfileId::johnBarry);ExecutionTestAccess::prime(*g,s,wendungIndex(s.genre,static_cast<WendungId>(30001),s.profile));
  #if defined(STROMSCORE_BARRY_LOCAL_TEST_B)
+ ExecutionTestAccess::phraseConsumesGesture(*g,s);
  s.x=.425f;CHECK(std::abs(ExecutionTestAccess::retention(*g,s,true)-.65f)<1e-6f);
  s.x=.5f;CHECK(ExecutionTestAccess::retention(*g,s,true)==.5f);s.x=.2f;
  #endif
