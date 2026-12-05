@@ -30,7 +30,7 @@ inline juce::String validate(const CustomIdentity& f){
     if(f.seed<0||f.seed>9999||f.seedReference<0||f.seedReference>9999)return "Ungueltiger Entwicklungskontext";
     if(f.explicitStyles>7u||(f.explicitArpPulse.value!=0&&f.explicitArpPulse!=musicaltime::sixteenth&&f.explicitArpPulse!=2*musicaltime::sixteenth&&f.explicitArpPulse!=musicaltime::quarter))return "Ungueltige Spielweisenzeit";
     for(float swing:f.motifSwing)if(!std::isfinite(swing)||swing<0||swing>1)return "Ungueltiger Motiv-Swing";
-    if(f.sourceSignature!=Generator::customHarmonyReferenceHash(f.idea.profile,f.idea.borrowed))return "Harmonische Quelle oder Schichtbindung hat sich geaendert";
+    if(!Generator::customHarmonyReferenceMatches(f.idea.profile,f.idea.borrowed,f.sourceSignature))return "Harmonische Quelle oder Schichtbindung hat sich geaendert";
     if(f.idea.profile!=f.harmony.profile||f.idea.custom!=f.harmony.custom||f.idea.harmony!=f.harmony.source)return "Widerspruechlicher Harmoniebezug";
     Settings s;selectStyle(s,f.idea.profile);s.x=f.x;s.y=f.y;s.z=f.z;s.harmonyLock=true;s.lockedHarmony=f.harmony;s.custom=f.idea.custom;
     if(s.custom){for(int i=0;i<kMaxChords;++i)if(i<f.harmony.count)s.customChords[i]={f.harmony.chords[i].root,f.harmony.chords[i].type,f.harmony.chords[i].bars};else s.customChords[i].bars=0;}

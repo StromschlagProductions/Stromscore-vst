@@ -1,0 +1,11 @@
+file:///D:/a/Stromscore-vst/Stromscore-vst/Tests/live10.integration.mjs:120
+  if (exit && (exit.code !== 0 || exit.signal)) throw new Error('Host fixture failure: ' + JSON.stringify(exit) + '\n' + diagnostic);
+                                                      ^
+
+Error: Host fixture failure: {"code":1,"signal":null}
+D:\a\Stromscore-vst\Stromscore-vst\Tests\LiveProcessorTests.h:11: p.loadCustomField(juce::File(STROMSCORE_TEST_SOURCE_DIR).getChildFile("docs/development/4.0/auftrag08/validation/BEST_OF_TEST.stromscore-field"),error)
+
+
+    at file:///D:/a/Stromscore-vst/Stromscore-vst/Tests/live10.integration.mjs:120:55
+
+Node.js v22.23.5

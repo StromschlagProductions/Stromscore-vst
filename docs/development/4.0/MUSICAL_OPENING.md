@@ -38,6 +38,16 @@ Das ist eine Begrenzung der bisherigen Zulassungssperre. Es gibt keinen zweiten 
 
 Motivverfahren, Melodieplanung und Sequencerzyklen werden nicht erweitert. Dort entfällt ausschließlich der alte globale Ruhemodus als vorgeschalteter Abbruch. Lokale Pedallebensdauer und tatsächliche physische Tonbindungen bleiben bestehen.
 
+## Gezielte Korrekturen aus der Windows-Validierung
+
+Der erste Windows-Lauf von `702a022` baute das Plugin erfolgreich; pluginval Strictness 8 und Paketprüfung bestanden. Er blieb dennoch **rot**: 35/39 gezielte Tests bestanden, drei GUI-/JAM-Prüfungen und LIVE scheiterten am Laden einer gespeicherten Palette, zusätzlich scheiterte ein Dichte-/CC-Vergleich. Dieses Paket ist nicht der zur Hörabnahme empfohlene Stand. Die grüne Darstellung einzelner Workflow-Schritte mit `continue-on-error` ist kein bestandener Prüfbericht.
+
+1. Die vorhandene Paletten-Quellensignatur enthielt auch die veränderliche Färbungsstrategie. Eine reine Öffnung dieses Flags machte dadurch gültige gespeicherte Akkorde und Schichtbindungen unzulässig. Die bestehende Referenzprüfung akzeptiert jetzt denselben vollständigen musikalischen Vertrag unter beiden Färbungsstrategien. Geänderte Akkorde, Dauern, Voicings, Pedale oder Komponenten bleiben abgewiesen; gespeicherte Identitäten werden nicht umgeschrieben. Ein neuer Regressionstest prüft beide erlaubten Strategieansichten und die Ablehnung einer tatsächlich geänderten Tonfolge. Die bestehende Acht-Punkte-Palette lädt wieder unverändert, auch in der realen LIVE-Integration.
+
+2. Ein Einsatz einer anderen Rolle konnte sofortige CC-Abfragen aller Kanäle auslösen. Dadurch änderten sich bei unterschiedlicher Dichte die CC-Zeitpunkte einer ansonsten identisch gespielten Stimme. Die Sofortbenachrichtigung enthält nun die betroffenen physischen Kanäle statt eines globalen Bool. Der vorhandene periodische CC-Takt, Kurven, Bereiche und musikalischen Ausdrucksregeln bleiben gleich. Gemeinsames Routing bleibt kanalweise gemeinsam geregelt. Der identische-performer/identische-CC-Vertrag besteht jetzt bei allen acht Stilen; Ausdrucks-, Block-, Live-/Export- und tatsächliche Zwei-Instanzen-LIVE-Prüfungen bestehen lokal.
+
+Keine neue Ausdrucksautomatik und keine zusätzliche Besitz-/Planungsarchitektur. Der Windows-Workflow wird auf dem korrigierten Commit erneut vollständig im DEV-Prüfumfang ausgeführt.
+
 ## Tatsächliche musikalische Vergleiche
 
 4/4, D, 100 BPM, 48 kHz, nächste-Schlag-Wechsel, DICHTE 100 %, alle Rollen Auto/Follow, Melodie/Motive aktiv, ohne Aufbau, Fahrt oder begrenzte Szene. Die Bewegung in den Tests ist eine reproduzierbare Benutzereingabe. Hauptmatrix ohne CC; echte Processor-/Exportprüfungen zusätzlich mit CC.

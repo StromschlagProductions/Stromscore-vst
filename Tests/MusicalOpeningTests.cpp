@@ -9,6 +9,12 @@ using namespace stromscore;
 using namespace stromscore::composition;
 using namespace stromscore::musicaltime;
 namespace stromscore {struct ExecutionTestAccess {
+ static void signatures(){
+  for(int style=0;style<8;++style){Settings s;selectStyle(s,static_cast<ProfileId>(style));auto w=wendungAt(s.genre,0,s.profile);
+   for(auto color:{ChordColoration::flexible,ChordColoration::protectedColor}){w.coloration=color;CHECK(Generator::customHarmonyReferenceMatches(s.profile,w.id,Generator::developmentHarmonyContent(w,s)));}
+   w.ch[0].root=(w.ch[0].root+1)%12;CHECK(!Generator::customHarmonyReferenceMatches(s.profile,w.id,Generator::developmentHarmonyContent(w,s)));
+  }
+ }
  static void reservations(Generator& g,Settings& s){
   g.cur=&s;g.on[kFlaeche]=true;CHECK(g.layerBinding(s));
   EventList release;g.allNotesOff(release,0);
@@ -46,7 +52,7 @@ static Result render(int style,int block,float y,float z,bool moving=false,bool 
 }
 static void equal(const Result& a,const Result& b){CHECK(a.harmonies==b.harmonies);CHECK(a.events.size()==b.events.size());for(size_t i=0;i<a.events.size();++i){auto x=a.events[i],y=b.events[i];CHECK(std::abs(std::get<0>(x)-std::get<0>(y))<=1);std::get<0>(x)=std::get<0>(y)=0;CHECK(x==y);}}
 int main(){
- NoDenormals denormals;
+ NoDenormals denormals;ExecutionTestAccess::signatures();
  for(const auto& h:harmonyTemplates)CHECK(h.coloration==ChordColoration::flexible);
  for(int style=0;style<8;++style){
   CHECK(policyForProfile(static_cast<ProfileId>(style))->material.movementRetention==.5f);

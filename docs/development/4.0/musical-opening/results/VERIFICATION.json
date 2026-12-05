@@ -104,7 +104,7 @@
   "source_files_sha256": {
     "Interpretation.h": "ef776cb2725b42f58846dc68ccf93b7e37d27cdae10dddb96a27626f958673cd",
     "HarmonicPreferences.h": "225fcd69dc372023950e5bf2fac175fbedaa82b9fadaaf7fa98c5d8f4f429b54",
-    "ScoreEngine.h": "f7d3f1efd28f95d309f181096d15d0aa52970dd19d0d20624cbbf79111f81de5",
+    "ScoreEngine.h": "acc305918204ec7785d337d846e647b0910255ae87e5c2548265080f251686a7",
     "GoldsmithVocabulary.generated.h": "73f7b5e54c9121a658b1841fbcddf115d00566395ccacc5027423934f5fa9bd1",
     "InterpretationAdapter.h": "9885c32dda77683d5fd03638d8d39338791d3a86c475d4b3227a615fe1ede1b5",
     "DrumMidiMerge.h": "aa0d6f6d9ebcfc7255604c8a5e921c87eaf9a57e806f6b08299009ddced40852",
@@ -137,7 +137,7 @@
     "MusicalStateSnapshot.h": "1639bac98679d78e6714f322ca8776236e36dfe6399572a4551497a8b9323175",
     "PluginProcessor.h": "a77adeaf2a5f7f8da25fdca3c2e5ba880e6aad978c60c2da24c5302a22df2aaf",
     "WilliamsVocabulary.generated.h": "c25a6a594e0e737b333834a3c38a880dcb1cee51a88fb97e4767bf1a03f1950f",
-    "CustomIdentityAdapter.h": "6fc2cc37c4751ef12729810cf72f0592ce01695705d08337eb6fba33d6c39d08",
+    "CustomIdentityAdapter.h": "ffb81a15dad3b8816ded5dff0ad54db9de3b7f5d25e118259766a832083684a5",
     "DensityAdapter.h": "3f63887897597f516e8cd34ed12ebf7acbdf3f8f60aede084f87bf32db004d6f",
     "AlternativeSession.h": "fdd4f0f912b3f859daae86a4f28d8f67de4b0fcddf5654c242b27a0cab9a9f37",
     "ProfileIdentity.generated.h": "8ef6525526de97d5febd01e25d52b9f1d9df3673d0378fc51d06794eb39c92ba",
@@ -149,7 +149,7 @@
     "ArpeggioPhrase.h": "e3008914a606c3417f3f598e588c1981c610ddd2f73c9e651170da39f998729d",
     "CarpenterVocabulary.generated.h": "b59c1ca04bada3327dccc2dcb1bc496883c66d11c549e95f3cd2c1803b40cf81",
     "MusicalTime.h": "5164b3e2b3a92d9c85a395d32388872879115309925e9604ef3c44a88395284b",
-    "CustomStyleLibrary.h": "a964a6b9aff65a1ed508ffadb376470245baa1213603206dbc2eb69cfae13f37",
+    "CustomStyleLibrary.h": "af1c9eee3f120bf7ea603ec12a7d74bf91099204aebb35b025fc43900c5f7d86",
     "CustomStyleEditor.h": "920f8d6d7e95baf54278f4c69340b32f3d644b61dfcac5adf3d9cd33d328b0ed",
     "DarkSynthVocabulary.generated.h": "6c3f4d589214cb9708c792e6cd53c594d050d1bbe9a6584f9174a9714c627961",
     "CompositionPolicy.h": "5f33a8e82e1264b72fefac7333b1a9da5564d2ab25619e7789378de889484bb7",
@@ -202,5 +202,26 @@
     "GoldsmithData": "3 cases passed",
     "DarkSynthData": "3 cases passed",
     "Engine": "pre-existing failure, reproduced on reference"
+  },
+  "first_windows": {
+    "run": 47485850393,
+    "commit": "702a022",
+    "conclusion": "failure",
+    "tests_passed": 35,
+    "tests_total": 39,
+    "live": "palette-load failure",
+    "pluginval": 8,
+    "package_validation": "passed",
+    "qualified_for_delivery": false
+  },
+  "followup": {
+    "palette_signature": "only coloration preference may differ; all musical facts remain checked",
+    "cc_sampling": "immediate refresh restricted to affected physical channel; periodic pulse and mathematical curves unchanged",
+    "MusicalOpening": "passed including changed-source rejection",
+    "CompositionDensity": "passed, all eight styles",
+    "MusicalExpression": "passed",
+    "ProcessorCustomJam": "passed",
+    "ProcessorMusicalOpening": "48 cases passed",
+    "LIVE": "nine groups passed"
   }
 }

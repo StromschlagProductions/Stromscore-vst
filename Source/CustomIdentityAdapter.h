@@ -70,6 +70,16 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
 static uint64_t customHarmonyReferenceHash(composition::ProfileId profile,WendungId id){
     Settings s;selectStyle(s,profile);const int index=wendungIndex(s.genre,id,profile);return index>=0?developmentHarmonyContent(wendungAt(s.genre,index,profile),s):0;
 }
+// Interpretation preference is not part of a captured harmonic source's validity.
+// Compare the same complete chord/voicing/layer contract under either coloration;
+// changed pitches, durations, held voices or components still invalidate it.
+static bool customHarmonyReferenceMatches(composition::ProfileId profile,WendungId id,uint64_t signature){
+    Settings s;selectStyle(s,profile);const int index=wendungIndex(s.genre,id,profile);if(index<0)return false;
+    auto w=wendungAt(s.genre,index,profile);
+    if(developmentHarmonyContent(w,s)==signature)return true;
+    w.coloration=w.coloration==ChordColoration::flexible?ChordColoration::protectedColor:ChordColoration::flexible;
+    return developmentHarmonyContent(w,s)==signature;
+}
 uint64_t customObservationSerial()const{
     composition::MaterialHash h;h.add(observationEpoch);for(const auto& r:realization)h.add(r.physicalAttacks);
     for(const auto& v:voices){const auto& m=v.motif.material(motifCatalog);h.add(m.complete?m.identity:0);}

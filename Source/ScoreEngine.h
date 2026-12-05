@@ -300,7 +300,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=false;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -812,7 +812,7 @@ public:
             }
             releaseAt(when,offset,out);
             capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
-            if(expressionEvent||(s.dynamics&&expressionDirty)){const auto ccTime=musicaltime::fromQuarters(when);dynamicsCc(ccTime,locate(ccTime),s,offset,out);if(expressionEvent)expressionCursor=expressionAt+musicaltime::Tick{1};}
+            if(expressionEvent||(s.dynamics&&expressionDirty)){const auto ccTime=musicaltime::fromQuarters(when);dynamicsCc(ccTime,locate(ccTime),s,offset,out,expressionEvent?0xffffu:expressionDirty);if(expressionEvent)expressionCursor=expressionAt+musicaltime::Tick{1};}
             // State changes may register future sources, never retroactive ones.
             auto nominalFloor=execution::floorTime(when);
             while(musicaltime::toQuarters(nominalFloor)<=when+1e-12)nominalFloor+=musicaltime::Tick{1};
@@ -2836,7 +2836,7 @@ private:
         else if(o==OutMelody&&leadEvent.ready)expressionGestures[o].phrase(musicaltime::fromQuarters(performed(leadEvent.begin,currentTiming)),musicaltime::fromQuarters(performed(leadEvent.end(),currentTiming)),contour);
         else if(o==OutPadLong||o==OutBassLong){const auto pos=locate(nowTime);expressionGestures[o].phrase(pos.phraseStartTime,musicaltime::fromQuarters(performed(pos.phraseEndTime,currentTiming)),contour);}
         else expressionGestures[o].intention(contour);
-        expressionDirty=true;
+        expressionDirty|=1u<<(channel-1);
         receipt.admitted=true;receipt.note=note;
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
     }
@@ -4300,12 +4300,15 @@ private:
     void resetCc() { lastDynamicsId = lastExpressionId = -1; for (auto& v : lastCc) v = -1; for (auto& v : lastExpr) v = -1; }
     bool outputSounding (int output) const
     {for(int i=0;i<numActive;++i)if(active[i].out==output)return true;return false;}
-    void dynamicsCc(musicaltime::Tick time,const Pos&,const Settings& s,int offset,EventList& out)
+    void dynamicsCc(musicaltime::Tick time,const Pos&,const Settings& s,int offset,EventList& out,unsigned channels=0xffffu)
     {
-        expressionDirty=false;
+        expressionDirty&=~channels;
         if(lastDynamicsId!=s.ccDynamics||lastExpressionId!=s.ccExpression)
-        {resetCc();lastDynamicsId=s.ccDynamics;lastExpressionId=s.ccExpression;}
+        {resetCc();lastDynamicsId=s.ccDynamics;lastExpressionId=s.ccExpression;channels=0xffffu;expressionDirty=0;}
         for(int channel=1;channel<=16;++channel){
+            // Immediate attack refresh belongs to its physical channel only.
+            // Other performers retain their fixed CC sampling times.
+            if(!(channels&(1u<<(channel-1))))continue;
             std::array<float,2> sum{};float weights=0,envelope=0;int representative=0;
             for(int o=0;o<kNumOutputs;++o)if(s.channel[o]==channel&&outputSounding(o)){
                 const int layer=kOutputLayer[o];const bool melodic=o==OutCounter||o==OutMelody;
@@ -4694,7 +4697,7 @@ private:
     musicaltime::Tick exitStep[kNumLayers] {}, exitUntil[kNumLayers] {};
     bool ccWasEnabled = false;
     int lastDynamicsId = -1, lastExpressionId = -1;
-    bool expressionDirty=false;
+    unsigned expressionDirty=0;
     std::array<composition::ExpressionGesture,kNumOutputs> expressionGestures{};
     std::array<composition::ExpressionChannel,16> expressionChannels{};
     int lastCc[17] {}, lastExpr[17] {};   // je MIDI-Kanal (1 ... 16)
