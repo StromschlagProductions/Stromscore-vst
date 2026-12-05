@@ -8,3 +8,16 @@
 Die Paketnamen enthalten den konkreten Git-Commit. Beide Plugins behalten dieselbe reguläre Plugin-ID und Version; zum Vergleichen Studio One schließen und jeweils den gesamten `Stromscore.vst3`-Ordner ersetzen. Keine parallelen Kopien im Plugin-Suchpfad. Gleiche Projekte, Instrumente, Wurf/Seed, XYZ und CC-Bereiche verwenden. Keine Entscheidung wird vor dem Anwender-Hörtest als musikalisch überlegen bezeichnet.
 
 Geplante gemeinsame DEV-Abnahme je Variante: 45 gezielte CTests einschließlich BarryLowerField, echte LIVE-Verbindung (9 Gruppen), Paketprüfer (7 Tests), pluginval Strictness 8, Prüfung des heruntergeladenen Windows-x64-ZIPs und der veröffentlichten SHA-256. Noch keine Windows-Freigabe in diesem Sicherungsstand. Keine vollständige neue Linux-/Sanitizer-Abnahme.
+
+## Gesicherte Quellstände und lokaler Nachweis
+
+- A: `f1c9ba6`, Windows-Lauf [47517899155](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47517899155).
+- B: `9bb7550`, Windows-Lauf [47518214681](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47518214681).
+- Identischer data-Baum: `afaf8d9efcf6e83b33326c1ed2be837bef2e82be`. B unterscheidet sich im musikalischen Laufzeitkern ausschließlich in der lokalen Beibehaltungsfunktion und der vorgemerkten XY-Absicht. Keine Änderung an Notenbesitz, Tonbindungen, Motiven, Rollenübergaben oder Zeitbasis.
+- Neue gezielte lokale Prüfung je Variante bestanden: Originalbestand, alle Mehrakkorde und alle acht Profile auf Funktionsbereich geprüft; tatsächliche Ausgabe in zwölf Tonarten, Mute/Hold, warmem Sprung/Loop und unterschiedlichen Blockgrößen, deterministische Wiederholung, keine C++-Allokationen und geschlossene physische Ansprüche.
+- [Direkter Produktionsvergleich](barry-ab-builds/comparison/RESULTS.json): **38/38 bytegleiche Schutzfälle** (14 andere Stil-/Z-Kontexte, 15 Standläufe, drei reine Z-Fahrten, drei Hold- und drei eigene Mehrakkordfälle). **6/9 aktive Barry-Fahrten unterscheiden sich tatsächlich**, ohne künstliche Notenerhöhung. Innerhalb beider Varianten stimmen die geprüften Noten-/CC-Ausgaben bei unterschiedlichen Blöcken überein (maximal ein Sample Timingtoleranz).
+- [MIDI-Vergleiche der tatsächlichen Produktimplementierungen](barry-ab-builds/comparison/ACTUAL_MIDI_AB.zip), vollständig rückgelesen; alle geprüften Gate-Bilanzen geschlossen.
+
+Die kurzzeitige XY-Absicht wird beim nächsten erlaubten Wechselpunkt verbraucht, ebenso bei einer regulären neuen Phrasenauswahl. Sie darf nicht nach einer bereits erledigten Materialentscheidung erneut wirken. Eine reine Z-Änderung setzt diese Zusatzabsicht nicht. Technische Note-off-/Tie-Ownership-Verfahren werden nicht umgebaut. Bei gleicher Harmonie müssen nicht künstlich neue Töne entstehen.
+
+**Windows-Freigabe noch ausstehend** in diesem Sicherungscommit. Die Ergebnisse werden nach vollständiger Prüfung des jeweiligen Laufes und Downloadpakets ergänzt. Beide Testpakete sind alternative Installationen desselben Plugins, keine gleichzeitig verwendbaren Plugin-Identitäten.
