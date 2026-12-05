@@ -1,0 +1,1236 @@
+{
+  "backtraceGraph" : 
+  {
+    "commands" : 
+    [
+      "add_test"
+    ],
+    "files" : 
+    [
+      "D:/a/Stromscore-vst/Stromscore-vst/CMakeLists.txt"
+    ],
+    "nodes" : 
+    [
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 170,
+        "parent" : 0
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 177,
+        "parent" : 2
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 184,
+        "parent" : 4
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 191,
+        "parent" : 6
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 198,
+        "parent" : 8
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 205,
+        "parent" : 10
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 206,
+        "parent" : 12
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 213,
+        "parent" : 14
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 221,
+        "parent" : 16
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 238,
+        "parent" : 18
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 238,
+        "parent" : 20
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 238,
+        "parent" : 22
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 238,
+        "parent" : 24
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 252,
+        "parent" : 26
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 253,
+        "parent" : 28
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 260,
+        "parent" : 30
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 261,
+        "parent" : 32
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 268,
+        "parent" : 34
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 269,
+        "parent" : 36
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 270,
+        "parent" : 38
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 281,
+        "parent" : 40
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 281,
+        "parent" : 42
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 281,
+        "parent" : 44
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 281,
+        "parent" : 46
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 289,
+        "parent" : 48
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 777,
+        "parent" : 50
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 780,
+        "parent" : 52
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 784,
+        "parent" : 54
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 788,
+        "parent" : 56
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 789,
+        "parent" : 58
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 790,
+        "parent" : 60
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 791,
+        "parent" : 62
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 792,
+        "parent" : 64
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 793,
+        "parent" : 66
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 794,
+        "parent" : 68
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 795,
+        "parent" : 70
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 796,
+        "parent" : 72
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 798,
+        "parent" : 74
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 799,
+        "parent" : 76
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 803,
+        "parent" : 78
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 804,
+        "parent" : 80
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 806,
+        "parent" : 82
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 808,
+        "parent" : 84
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 809,
+        "parent" : 86
+      },
+      {
+        "file" : 0
+      },
+      {
+        "command" : 0,
+        "file" : 0,
+        "line" : 810,
+        "parent" : 88
+      }
+    ]
+  },
+  "kind" : "ctestInfo",
+  "tests" : 
+  [
+    {
+      "backtrace" : 1,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/BassTransitionTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "BassTransitions",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 3,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MaterialHandoverTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "MaterialHandovers",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 5,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/RoleReentryTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "RoleReentry",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 7,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/HarmonicResponsivenessTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "HarmonicResponsiveness",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 9,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalOpeningTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "MusicalOpening",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 11,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/TransportRestartTests.exe",
+        "anchor"
+      ],
+      "config" : "Release",
+      "name" : "TransportHarmonyAnchor",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 13,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/TransportRestartTests.exe",
+        "context"
+      ],
+      "config" : "Release",
+      "name" : "TransportChaseContext",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 15,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/TransportSemanticsTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "TransportSemantics",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 17,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/BarryLowerFieldTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "BarryLowerField",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 19,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe",
+        "baseline"
+      ],
+      "config" : "Release",
+      "name" : "Alternatives_baseline",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 21,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe",
+        "decisions"
+      ],
+      "config" : "Release",
+      "name" : "Alternatives_decisions",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 23,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe",
+        "constraints"
+      ],
+      "config" : "Release",
+      "name" : "Alternatives_constraints",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 25,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe",
+        "lifecycle"
+      ],
+      "config" : "Release",
+      "name" : "Alternatives_lifecycle",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 27,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AutonomyTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "AutonomousSelection",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 29,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/HarmonyLockTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "HarmonyLock",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 31,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/ExpressionTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "MusicalExpression",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 33,
+      "command" : 
+      [
+        "C:/hostedtoolcache/windows/Python/3.15.2/x64/python3.exe",
+        "D:/a/Stromscore-vst/Stromscore-vst/Tests/ExpressionGestureDataTests.py"
+      ],
+      "config" : "Release",
+      "name" : "ExpressionReferenceData",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 35,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/CustomIdentityTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "CustomIdentity",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 37,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DensityTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "CompositionDensity",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 39,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DensityTests.exe",
+        "--maximum"
+      ],
+      "config" : "Release",
+      "name" : "CompositionDensityMaximum",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 41,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe",
+        "memory"
+      ],
+      "config" : "Release",
+      "name" : "Development_memory",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 43,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe",
+        "determinism"
+      ],
+      "config" : "Release",
+      "name" : "Development_determinism",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 45,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe",
+        "constraints"
+      ],
+      "config" : "Release",
+      "name" : "Development_constraints",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 47,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe",
+        "lifecycle"
+      ],
+      "config" : "Release",
+      "name" : "Development_lifecycle",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 49,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalStateTests.exe"
+      ],
+      "config" : "Release",
+      "name" : "MusicalState",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 51,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--production-ownership"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorOwnership",
+      "properties" : 
+      [
+        {
+          "name" : "RESOURCE_LOCK",
+          "value" : 
+          [
+            "stromscore_midi_export"
+          ]
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 53,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--production-state"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorState",
+      "properties" : 
+      [
+        {
+          "name" : "RESOURCE_LOCK",
+          "value" : 
+          [
+            "stromscore_midi_export"
+          ]
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 55,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--styles-v4"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorStylesV4",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 57,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--custom"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorCustomStyle",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 59,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--density"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorDensity",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 61,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--harmony-lock"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorHarmonyLock",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 63,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--alternatives"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorAlternatives",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 65,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--alternatives-gui"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorAlternativesGui",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 67,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--bass-transitions"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorBassTransitions",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 69,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--role-reentry"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorRoleReentry",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 71,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--transport"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorTransport",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 73,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--tooltips-gui"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorTooltipsGui",
+      "properties" : 
+      [
+        {
+          "name" : "RUN_SERIAL",
+          "value" : true
+        },
+        {
+          "name" : "TIMEOUT",
+          "value" : 60.0
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 75,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--harmonic-responsiveness"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorHarmonicResponsiveness",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 77,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--musical-opening"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorMusicalOpening",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 79,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--custom-jam"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorCustomJam",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 81,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--custom-jam-gui",
+        "D:/a/Stromscore-vst/Stromscore-vst/build/custom13-gui"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorCustomJamGui",
+      "properties" : 
+      [
+        {
+          "name" : "RUN_SERIAL",
+          "value" : true
+        },
+        {
+          "name" : "TIMEOUT",
+          "value" : 90.0
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 83,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--revision11-gui",
+        "D:/a/Stromscore-vst/Stromscore-vst/build/revision11-gui"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorRevision11Gui",
+      "properties" : 
+      [
+        {
+          "name" : "RUN_SERIAL",
+          "value" : true
+        },
+        {
+          "name" : "TIMEOUT",
+          "value" : 180.0
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 85,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--live"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorLive",
+      "properties" : 
+      [
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 87,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--expression"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorExpression",
+      "properties" : 
+      [
+        {
+          "name" : "RESOURCE_LOCK",
+          "value" : 
+          [
+            "stromscore_midi_export"
+          ]
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    },
+    {
+      "backtrace" : 89,
+      "command" : 
+      [
+        "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe",
+        "--cc-output"
+      ],
+      "config" : "Release",
+      "name" : "ProcessorCcOutput",
+      "properties" : 
+      [
+        {
+          "name" : "RESOURCE_LOCK",
+          "value" : 
+          [
+            "stromscore_midi_export"
+          ]
+        },
+        {
+          "name" : "WORKING_DIRECTORY",
+          "value" : "D:/a/Stromscore-vst/Stromscore-vst/build"
+        }
+      ]
+    }
+  ],
+  "version" : 
+  {
+    "major" : 1,
+    "minor" : 0
+  }
+}

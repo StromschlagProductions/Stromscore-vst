@@ -1,0 +1,144 @@
+{
+  "method": "Double evaluation of the production weight formula using exported float anchors; seed23 cold choices/candidate pools from compiled V9 fixture, not statistical interpolation.",
+  "counts": {
+    "points": 441,
+    "retained": 437,
+    "retained_outside_new_pool": 2
+  },
+  "nearest_counts": {
+    "30001": 222,
+    "30002": 77,
+    "30026": 66,
+    "30010": 76
+  },
+  "diagonal": [
+    {
+      "percent": 0,
+      "nearest_id": 30001,
+      "origin_fit": 1.0,
+      "retained": true,
+      "candidate_ids": [
+        30001,
+        30010
+      ],
+      "candidate_ratio": 0.36787945,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 2,
+      "nearest_id": 30001,
+      "origin_fit": 1.0,
+      "retained": true,
+      "candidate_ids": [
+        30001,
+        30010,
+        30002
+      ],
+      "candidate_ratio": 0.36787945,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 5,
+      "nearest_id": 30001,
+      "origin_fit": 1.0,
+      "retained": true,
+      "candidate_ids": [
+        30010,
+        30001,
+        30002,
+        30026
+      ],
+      "candidate_ratio": 0.36787945,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 8,
+      "nearest_id": 30001,
+      "origin_fit": 1.0,
+      "retained": true,
+      "candidate_ids": [
+        30010,
+        30001,
+        30026,
+        30002,
+        30022
+      ],
+      "candidate_ratio": 0.36787945,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 10,
+      "nearest_id": 30001,
+      "origin_fit": 1.0,
+      "retained": true,
+      "candidate_ids": [
+        30010,
+        30001,
+        30026,
+        30002,
+        30022
+      ],
+      "candidate_ratio": 0.36787945,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 12,
+      "nearest_id": 30001,
+      "origin_fit": 1.0,
+      "retained": true,
+      "candidate_ids": [
+        30010,
+        30026,
+        30001,
+        30002,
+        30022
+      ],
+      "candidate_ratio": 0.36787945,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 15,
+      "nearest_id": 30026,
+      "origin_fit": 0.7872731236722245,
+      "retained": true,
+      "candidate_ids": [
+        30010,
+        30026,
+        30002,
+        30022,
+        30001
+      ],
+      "candidate_ratio": 0.431805521,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 18,
+      "nearest_id": 30026,
+      "origin_fit": 0.5609182848493169,
+      "retained": true,
+      "candidate_ids": [
+        30026,
+        30010,
+        30022,
+        30002,
+        30001
+      ],
+      "candidate_ratio": 0.50552392,
+      "seed23_cold_id": 30001
+    },
+    {
+      "percent": 20,
+      "nearest_id": 30026,
+      "origin_fit": 0.44745467022686314,
+      "retained": false,
+      "candidate_ids": [
+        30026,
+        30010,
+        30022,
+        30002
+      ],
+      "candidate_ratio": 0.545048773,
+      "seed23_cold_id": 30022
+    }
+  ]
+}

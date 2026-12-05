@@ -1,0 +1,45 @@
+{
+  "source": "ea9c03ee0b85ee32b76241975bbac20c8a77faa6",
+  "data": "afaf8d9efcf6e83b33326c1ed2be837bef2e82be",
+  "case_results": 118,
+  "neutrality_comparisons_passed": 126,
+  "partition_styles_passed": 8,
+  "original_v9_exact": true,
+  "new_product_build": false,
+  "v11_in_product_source": false,
+  "product_changes": false,
+  "files": {
+    "BARRY_TARGET_MAP.json": {
+      "bytes": 2906,
+      "sha256": "dec2c65131e0255ca7ad54a404f17a79c5839bad63bb858b568b43399069b8e5"
+    },
+    "CATALOG_V9.csv": {
+      "bytes": 71257,
+      "sha256": "90af0a2a0535347747540cc831123099d8243e0870ec945452c87ce900a4f02e"
+    },
+    "CAUSAL_MIDI_PAIRS.zip": {
+      "bytes": 27470,
+      "sha256": "a0f2ad84ee0a08d4fc5c5cfd7d6e409da070d520499a3f80401e9766c05a1667"
+    },
+    "GRIDS.zip": {
+      "bytes": 40299,
+      "sha256": "7b12775bccaf685134a430c30c748aaaa76886196c8f1bbf92b5baa975b68a39"
+    },
+    "NOTE_EXAMPLES.json": {
+      "bytes": 7475,
+      "sha256": "b9c3da7a39d8117d8151f46da268208dc5af9e6cca8b022dda61029e704f5ff0"
+    },
+    "RAW.zip": {
+      "bytes": 1540707,
+      "sha256": "d81198580c2c31c2fabd7893ccf712e70e14772c6a3ff67b7da8d963d40728b0"
+    },
+    "RESULTS.json": {
+      "bytes": 800154,
+      "sha256": "5e88047146dc7b15b20139b3421426a27b7c74c21863315b090e1720d01be145"
+    },
+    "SUMMARY.csv": {
+      "bytes": 5069,
+      "sha256": "51c773c4e7b8c4ad2aa6394eecd790d2d00b72663ceb2d8b2fe3b9fc75c95ce5"
+    }
+  }
+}
