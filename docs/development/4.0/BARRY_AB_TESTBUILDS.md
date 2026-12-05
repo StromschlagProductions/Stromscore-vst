@@ -21,3 +21,19 @@ Geplante gemeinsame DEV-Abnahme je Variante: 45 gezielte CTests einschließlich 
 Die kurzzeitige XY-Absicht wird beim nächsten erlaubten Wechselpunkt verbraucht, ebenso bei einer regulären neuen Phrasenauswahl. Sie darf nicht nach einer bereits erledigten Materialentscheidung erneut wirken. Eine reine Z-Änderung setzt diese Zusatzabsicht nicht. Technische Note-off-/Tie-Ownership-Verfahren werden nicht umgebaut. Bei gleicher Harmonie müssen nicht künstlich neue Töne entstehen.
 
 **Windows-Freigabe noch ausstehend** in diesem Sicherungscommit. Die Ergebnisse werden nach vollständiger Prüfung des jeweiligen Laufes und Downloadpakets ergänzt. Beide Testpakete sind alternative Installationen desselben Plugins, keine gleichzeitig verwendbaren Plugin-Identitäten.
+
+## Abschließende technische Freigabe beider Pakete
+
+**Beide Windows-Läufe erfolgreich**, keine ausgelassenen oder fehlgeschlagenen CTests. Je Variante **45/45 gezielte CTests**, **9/9 echte LIVE-Gruppen**, **7/7 Paketprüfer-Tests**, **pluginval Strictness 8 SUCCESS**. Zusätzlich wurden die tatsächlich heruntergeladenen ZIPs mit ihren veröffentlichten SHA-256-Werten, ZIP-CRC, direkter VST3-Bundle-Struktur, Windows-AMD64-Identität und Version 4.0 geprüft. Die Binärdateien sind verschieden und enthalten dieselben Plugin-Class-IDs; es handelt sich um alternative Installationen.
+
+| Variante | Gebauter Commit | Separater Testbranch | Installationspaket |
+|---|---|---|---|
+| A – nur V9 | f1c9ba6 | test/barry-lower-a-v9 | [Windows-x64-VST3-DEV A](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47517899155/artifacts/15932666162) |
+| B – V9 + V11 | 9bb7550 | test/barry-lower-b-v9-v11 | [Windows-x64-VST3-DEV B](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47518214681/artifacts/15932691353) |
+
+- A: `Stromscore-v4.0-DEV-f1c9ba6-Windows-VST3.zip`, SHA-256 `922936dc2fa430734cf3729af0656b34007f8ba2e319554c58b7586589af2cc3`.
+- B: `Stromscore-v4.0-DEV-9bb7550-Windows-VST3.zip`, SHA-256 `b8d33740cb9ca22d3776e68c56b1d6e513add1f8eedd354e0ae72d7386e158dc`.
+
+[Nachweise beider Läufe](barry-ab-builds/windows/SUMMARY.json), [Identitäts-/Binärvergleich](barry-ab-builds/windows/AB_IDENTITY_CHECK.json), [kurze Studio-One-Hörtestanleitung](barry-ab-builds/HOERTEST.md). Die rohen CTest-/LIVE-Dateien, Quellbaumbezüge und pluginval-Protokolle liegen je Variante im Windows-Verzeichnis. Das Prüfskript `verify_windows.py` wurde für beide heruntergeladenen Pakete ausgeführt.
+
+Die abschließenden Sicherungscommits ergänzen ausschließlich Bericht und Prüfnachweise; Source- und Datenbäume der gebauten Varianten bleiben unverändert. Kein Merge in den regulären Entwicklungsbranch, kein offizielles Release, kein Tag. Keine weitere musikalische Änderung. Technische Abnahme fertig; die musikalische Entscheidung zwischen A und B erfolgt nun durch den Anwender in Studio One.
