@@ -122,7 +122,7 @@
         7
       ],
       "base_selection": "terminal_state",
-      "target_at": 0.75,
+      "target_at": 0.5,
       "coloration": "explicit_with_unrest",
       "bass_cells": [],
       "phase": "scene_phrase",
@@ -153,7 +153,7 @@
         7
       ],
       "base_selection": "terminal_state",
-      "target_at": 0.75,
+      "target_at": 0.5,
       "coloration": "explicit_with_unrest",
       "bass_cells": [],
       "phase": "scene_phrase",
@@ -185,13 +185,133 @@
         11
       ],
       "base_selection": "terminal_state",
-      "target_at": 0.75,
+      "target_at": 0.5,
       "coloration": "explicit_with_unrest",
       "bass_cells": [],
       "phase": "scene_phrase",
       "entry": "harmonic_context",
       "reference": "H04/H42: existing sharp-eleventh colour enters/leaves above the held major-seventh field.",
       "guide_motion": "add_remove"
+    },
+    {
+      "id": "gentle_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassHeld",
+          "pad": "PadHeld",
+          "arp": "ArpUp",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        }
+      ]
+    },
+    {
+      "id": "circling_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        }
+      ]
+    },
+    {
+      "id": "dramatic_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadStaccato",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadGated",
+          "arp": "ArpCircle",
+          "rhythm": 13
+        }
+      ]
     }
   ],
   "applications": [
@@ -242,6 +362,70 @@
       "from": 30004,
       "to": 30042,
       "family": "lydian_colour_entry"
+    },
+    {
+      "id": "bright_quint_motion",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30004,
+      "to": 30006,
+      "family": "gentle_texture"
+    },
+    {
+      "id": "bright_pedal_motion",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30003,
+      "to": 30011,
+      "family": "gentle_texture"
+    },
+    {
+      "id": "third_chain_motion",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30007,
+      "to": 30034,
+      "family": "circling_texture"
+    },
+    {
+      "id": "phrygian_motion",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30019,
+      "to": 30020,
+      "family": "circling_texture"
+    },
+    {
+      "id": "open_to_chromatic_cell",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30018,
+      "to": 30013,
+      "family": "circling_texture"
+    },
+    {
+      "id": "semitone_to_tritone",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30013,
+      "to": 30014,
+      "family": "dramatic_texture"
+    },
+    {
+      "id": "heavy_pedal_motion",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30041,
+      "to": 1003,
+      "family": "dramatic_texture"
+    },
+    {
+      "id": "bright_quint_to_pedal",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30027,
+      "to": 30045,
+      "family": "dramatic_texture"
     }
   ]
 }

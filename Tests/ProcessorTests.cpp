@@ -215,6 +215,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "BassTransitionProcessorTests.h"
 #include "HarmonicResponsivenessProcessorTests.h"
 #include "BarryMorphProcessorTests.h"
+#include "MusicalMorphM3ProcessorTests.h"
 #include "MusicalOpeningProcessorTests.h"
 #include "AlternativeProcessorTests.h"
 #include "HarmonyLockProcessorTests.h"
@@ -245,6 +246,7 @@ int main(int argc,char** argv)
     if(argc>=2&&std::string(argv[1])=="--alternatives-gui")return testAlternativeGui(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--musical-opening")return testMusicalOpeningProcessor();
     if(argc==2&&std::string(argv[1])=="--barry-morph")return testBarryMorphProcessor();
+    if(argc==2&&std::string(argv[1])=="--morph-m3")return testMusicalMorphM3Processor();
     if(argc==2&&std::string(argv[1])=="--harmonic-responsiveness")return testHarmonicResponsivenessProcessor();
     if(argc==2&&std::string(argv[1])=="--bass-transitions")return testBassTransitionProcessor();
     if(argc==2&&std::string(argv[1])=="--styles-v4")return testStyleArchitectureV4();

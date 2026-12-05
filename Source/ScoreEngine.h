@@ -14,6 +14,7 @@
 #include <optional>
 #include <cassert>
 #include <numeric>
+#include <limits>
 #include "CompositionCore.h"
 #include "BarryVocabulary.h"
 #include "WilliamsMotifs.generated.h"
@@ -2404,6 +2405,7 @@ private:
         if (s.arpFigure != ArpAuto) return s.arpFigure;
         if(s.customField&&s.favorite.idea.arp>ArpAuto)return s.favorite.idea.arp;
         if(interpretation.valid&&interpretation.arp>ArpAuto)return interpretation.arp;
+        if(const auto* stock=morphStock())return stock->arp;
         // Barry's three-quarter movement is a circling ostinato, not a new meter.
         if(fieldAccompaniment(s)&&s.meterNum==3&&s.meterDen==4&&s.z>=.4f)return ArpCircle;
         return developmentStock(0,SW().arp[0],SW().arp[1],phrase,s);
@@ -2416,6 +2418,10 @@ private:
         if(s.customField&&s.favorite.idea.bass>BassAuto)return s.favorite.idea.bass;
         if(interpretation.valid&&interpretation.bass>BassAuto)return interpretation.bass;
         const float y = layerY (s, kBass);
+        if(const auto* stock=morphStock();stock&&s.follow[kBass]){
+            if(fieldAccompaniment(s)&&y>=.6f&&s.z>=.95f)return BassPendulum;
+            return stock->bass;
+        }
         if(fieldAccompaniment(s))
         {
             if(y<.3f)return BassHeld;
@@ -2479,6 +2485,13 @@ private:
             c.entry=wendungTime;c.scene=sceneTime;c.harmony=w.id;c.num=s.meterNum;c.den=s.meterDen;c.stableBars=stableBars;c.point=point;
             c.source=composition::barry::chooseRhythm(s.x,s.y,s.z,s.meterNum,s.meterDen,stableBars);
             if(s.customField)for(const auto& r:composition::barry::rhythms)if((s.favorite.rhythms[OutArp]==r.id||s.favorite.rhythms[OutBassLong]==r.id||s.favorite.rhythms[OutBassShort]==r.id)&&r.num==s.meterNum&&r.den==s.meterDen&&(!r.staticHarmony||r.bars<=stableBars))c.source=&r;
+        }
+        if(const auto* stock=morphStock()){
+            // One coherent texture: its movement-only source never overrides
+            // the stock bass, even if the user edits only the ARP performer.
+            // Actual manual ARP priority stays in authoredRhythmBar().
+            c.source=nullptr;
+            for(const auto& r:composition::barry::rhythms)if(r.id==stock->rhythm&&r.num==s.meterNum&&r.den==s.meterDen&&(!r.staticHarmony||r.bars<=stableBars)){c.source=&r;break;}
         }
         return c.source;
     }
@@ -2618,6 +2631,10 @@ private:
         if(s.customField&&s.favorite.idea.pad>PadAuto)return s.favorite.idea.pad;
         if(interpretation.valid&&interpretation.pad>PadAuto)return interpretation.pad;
         const float y = layerY (s, kFlaeche);
+        if(const auto* stock=morphStock()){
+            if(fieldAccompaniment(s)&&y>=.6f&&s.z>=.95f)return PadGated;
+            return stock->pad;
+        }
         if(fieldAccompaniment(s))
         {
             if(y>=.6f&&s.z>=.95f)return PadGated;
@@ -2892,6 +2909,10 @@ private:
         expressionDirty|=1u<<(channel-1);
         receipt.admitted=true;receipt.note=note;
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
+        if(cur&&o==OutBassShort){
+            if(morphStock())musicalMorph.retire|=2u;
+            if(musicalMorph.retire)finishMorphStockHandover(*cur,offset,out,2u);
+        }
     }
 
     #include "DensityAdapter.h"
@@ -3175,6 +3196,15 @@ private:
             if (root) mainRoot = false;
         }
         extendOnly = saved;
+        if(o==OutPadShort&&morphStock())musicalMorph.retire|=1u;
+        if(o==OutPadShort&&(musicalMorph.retire&1u)&&voiced.n){
+            bool admitted=true;
+            for(int n=0;n<voiced.n;++n){bool found=false;const int key=sounding(o,voiced.notes[n]);
+                for(int i=0;i<numActive;++i)found|=active[i].out==o&&active[i].note==key&&active[i].attack==dispatchIdentity&&performed(active[i].endTime,active[i].timing)>currentPerformanceQuarter;
+                admitted&=found;
+            }
+            if(admitted)finishMorphStockHandover(s,offset,out,1u);
+        }
         // Historical paths retain their MIDI ordering; authored sources release first.
         if(o==OutPadLong&&!orderedSource)releaseObsolete();
         if(on[kFlaeche])

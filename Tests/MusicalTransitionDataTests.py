@@ -7,13 +7,19 @@ class TransitionData(unittest.TestCase):
  def reject(self,edit):
   edit(self.data)
   with self.assertRaises((m.ValidationError,m.harmony.ValidationError)):m.validate(self.data)
- def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),6);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+ def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),14);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
  def test_colour_motion_required(self):self.reject(lambda d:d['families'][4].__setitem__('guide_motion','stepwise'))
  def test_no_invented_colour(self):self.reject(lambda d:d['families'][5]['guide'].__setitem__(1,5))
  def test_late_field_mask(self):
   a=self.data['applications'][3];hd=m.harmony.load(m.ROOT/'data/harmony');self.assertEqual(m.colour_slots(a,hd),4)
  def test_extension_mask(self):
   a=self.data['applications'][5];hd=m.harmony.load(m.ROOT/'data/harmony');self.assertEqual(m.colour_slots(a,hd),1)
+ def test_terminal_target_fraction(self):self.reject(lambda d:d['families'][3].__setitem__('target_at',.75))
+ def test_unknown_stock(self):self.reject(lambda d:d['families'][6]['stock_styles'][0].__setitem__('bass','BassUnknown'))
+ def test_no_competing_bass_emitter(self):self.reject(lambda d:d['families'][6]['bass_cells'].append({'period_ticks':0,'rest_ticks':0}))
+ def test_no_bass_source_double_claim(self):self.reject(lambda d:d['families'][6]['stock_styles'][1].__setitem__('rhythm',5))
+ def test_no_wrong_meter_source(self):self.reject(lambda d:d['families'][6]['stock_styles'][1].__setitem__('rhythm',4))
+ def test_no_unknown_rhythm(self):self.reject(lambda d:d['families'][6]['stock_styles'][1].__setitem__('rhythm',9000))
  def test_unknown_type(self):self.reject(lambda d:d['families'][0]['colours'].__setitem__(1,'AlmostMinor7'))
  def test_colour_policies(self):
   for policy in ('explicit','explicit_with_unrest','source'):
