@@ -18,7 +18,7 @@ int morphCorridor(const Settings& s,float& coordinate)const
 {
     if(!s.experimentalBarryMorph||s.profile!=composition::ProfileId::johnBarry||s.genre!=GenreScore
         ||s.custom||s.customField||s.meterNum!=4||s.meterDen!=4
-        ||activeFavorite.valid()||(interpretation.valid&&interpretationFocus()))return 0;
+        ||activeFavorite.valid())return 0;
     double distance=1.e30;
     constexpr int endpoints[][2]={{30001,30002},{30002,30007},{30010,30026}};
     int found=0;
@@ -56,7 +56,11 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
         if(a.out==OutArp){const auto& shape=kShapes[padType(chord.type,s.z)];for(int n=0;n<shape.n;++n)mask|=composition::pitchBit(s.key+chord.root+shape.iv[n]);}
         else mask=motifPitchMask(chord,s,a.out);
         if(composition::pitchBit(a.note)&mask){++i;continue;}
-        const auto cap=outputDescription(s,a.out).track.instrument;int ladder[128],n=0;
+        const auto cap=outputDescription(s,a.out).track.instrument;
+        // Finish a too-short remainder naturally; do not manufacture a new
+        // articulation shorter than this instrument's existing duration limit.
+        if(musicaltime::fromQuarters(performed(a.endTime,a.timing)-currentPerformanceQuarter)<cap.minDuration){++i;continue;}
+        int ladder[128],n=0;
         for(int pitch=std::max(0,cap.range.low);pitch<=std::min(127,cap.range.high);++pitch)if(composition::pitchBit(pitch)&mask)ladder[n++]=pitch;
         if(!n){++i;continue;} // No invented/clamped foreign key for a narrow patch.
         replacements[count++]={a.out,composition::adaptMotifPitch(a.note,ladder,n)-12*octaveOf(a.out),a.velocity,a.endTime,a.timing};
@@ -71,12 +75,20 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
 // Called only at the existing unswung change deadline (or transport chase).
 bool updateBarryMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
 {
+    const bool firstInput=!barryMorphPoint;
     const std::array<float,3> point{{s.x,s.y,s.z}};
     if(!barryMorphPoint||*barryMorphPoint!=point){barryMorphPoint=point;barryMorphPending=true;}
     if(locked.valid||!barryMorphPending)return false;
     if(!chase&&!isChangePoint(locate(time),s))return false;
     barryMorphPending=false;
     float t=0;const int corridor=morphCorridor(s,t);const auto old=barryMorph;
+    if(firstInput&&corridor&&interpretation.valid&&interpretationFocus()){
+        const int colour=static_cast<int>(std::lround(2*t));
+        const int id=corridor==1?(colour==2?30002:30001):(t<.5f?30002:30007);
+        // Replay the same idea/bridge, but do not replace an explicitly restored
+        // different interpretation merely because its field address is nearby.
+        if(static_cast<int>(interpretation.harmony)!=id)return false;
+    }
     if(!corridor&&!old.active)return false;
     const int previous=current;const auto before=W();
     if(corridor){

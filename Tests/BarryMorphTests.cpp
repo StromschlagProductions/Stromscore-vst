@@ -87,6 +87,17 @@ int main(int argc,char** argv){NoDenormals noDenormals;auto s=setting();
    }
   }CHECK(matched>=4);
  }
+ // Returning to zero replays the bridge, not just its catalog source colour.
+ // A deliberately different restored interpretation retains its own first chord.
+ {s=setting();s.x=.16f;s.y=.065f;s.z=.19f;auto player=std::make_unique<Generator>();auto out=std::make_unique<EventList>();
+  player->process({true,0,100,48000},s,512,*out);CHECK(std::get<2>(ExecutionTestAccess::state(*player))==Min7);
+  for(int at=512;at<288000;at+=512){out->clear();player->process({true,at/28800.,100,48000},s,std::min(512,288000-at),*out);}
+  out->clear();player->process({false,10,100,48000},s,64,*out);out->clear();player->process({true,0,100,48000},s,1,*out);
+  CHECK(std::get<2>(ExecutionTestAccess::state(*player))==Min7);
+  auto idea=player->captureInterpretation(s);idea.harmony=idea.borrowed=static_cast<WendungId>(30002);
+  auto restored=std::make_unique<Generator>();restored->useInterpretationAtStart(idea);out->clear();restored->process({true,0,100,48000},s,1,*out);
+  CHECK(std::get<0>(ExecutionTestAccess::state(*restored))==30002&&std::get<2>(ExecutionTestAccess::state(*restored))==Min6);
+ }
  // One existing deadline, not a delayed/debounced second transition stage.
  for(int grid=0;grid<4;++grid)for(int route:{2,12}){s=setting();s.change=grid;s.mute[kGegenstimme]=true;const auto moving=render(s,route,3600,32),still=render(s,route==2?3:13,3600,32);
   const int deadline=(grid==0?9:grid==1?12:16)*28800;
