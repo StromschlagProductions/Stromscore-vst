@@ -59,3 +59,22 @@ Der erste Lauf `47551148803` zu `48ce50b` besteht 49/50 CTest-Gruppen, alle neun
 Wie bereits im neuen Morphing-Prozessortest wird ausschließlich diese Vergleichsprüfung auf `readFrom(stream, false)` umgestellt. Die tatsächlichen Dateiereignisse werden weiterhin vollständig nach Ton, Kanal, Velocity/CC-Wert und Tickzeit mit Live verglichen; dessen physischer Ledger bleibt verpflichtend. Keine Ereignisse in der Engine oder im Export entfernt, keine musikalische Sicherheitsprüfung gelockert. Die 48 betroffenen tatsächlichen Pluginfälle über alle acht Stile, drei Intensitäten und beide Swingwerte bestehen danach lokal. Belege einschließlich unveränderter originaler MIDI-Datei unter [windows-first-attempt](morph-m1-m2/windows-first-attempt/).
 
 Die vorläufige Statusmeldung anhand des als erfolgreich markierten GitHub-Schritts war zu früh: Bei `continue-on-error` ist dessen Conclusion allein kein Nachweis. Maßgeblich sind XML-Fehlerzahl und abschließendes Workflow-Gate. Ein neuer gemeinsamer grüner Windows-Lauf wird vor Auslieferung verlangt. Produktquellen und musikalische Daten bleiben dabei identisch zum abgeschlossenen M2-Commit `48ce50b`.
+
+## Abschluss – geprüfter gemeinsamer Windows-DEV-Testbuild
+
+**Build `1930d5d`**, [Windows-Lauf 47553784732](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47553784732), vollständig erfolgreich. Die heruntergeladenen Originalprotokolle sind unabhängig geprüft und unter [morph-m1-m2/windows](morph-m1-m2/windows/) archiviert:
+
+- **50/50 CTest-Gruppen**, null Fehler und null ausgelassene Tests. Enthalten sind die neue Daten-/UNRUHE-Prüfung sowie tatsächliche Plugin-MIDI-/CC-/Export-, Rollen-, Transport-, GUI- und CUSTOM-Gegenproben.
+- **Neun echte bidirektionale LIVE-Prüfgruppen** mit zwei Plugininstanzen erfolgreich.
+- **pluginval Strictness 8: SUCCESS** einschließlich Parameter-, Zustands-, Editor-/Verarbeitungs- und Fuzz-Prüfungen.
+- **Sieben Paketprüfer-Tests**, anschließend Prüfung des tatsächlichen Installations-ZIPs. Das erneut heruntergeladene ZIP stimmt mit der veröffentlichten SHA256 überein; CRC, Bundle-Aufbau, AMD64-Binärdatei und Version 4.0 unabhängig geprüft.
+- Quell- und Datenbaum des Builds entsprechen exakt dem abgeschlossenen M2-Stand `48ce50b`. Der Nachfolger ändert nur Testleser und Dokumentation; keine musikalische Nachkorrektur. Vergleichsrenderings müssen dafür nicht erneut erzeugt werden.
+
+[**Windows-x64-VST3-DEV-ZIP herunterladen**](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47553784732/artifacts/15947421785)
+
+Paket: `Stromscore-v4.0-DEV-1930d5d-Windows-VST3.zip`  
+SHA256: `93874fedce195ef2259837c52f7d507b11e9e2007fe9db40bd226ac315160246`
+
+Installation: Studio One schließen. Das Artefakt enthält das Installations-ZIP und die Prüfsumme. Installations-ZIP entpacken und das **vollständige** `Stromscore.vst3`-Bundle nach `C:\Program Files\Common Files\VST3\` kopieren, vorhandenen DEV-Build ersetzen. Gleiche Plugin-ID; kein paralleles neues Instrument. Anschließend Studio One starten, gegebenenfalls Plugins neu einlesen. Die archivierte Hörreferenz bleibt separat erhalten und kann wieder installiert werden.
+
+M1 `9aaa58a` und M2 `48ce50b` bleiben getrennte Implementierungscommits; Testleserfix `1930d5d`. Kein offizielles Release, kein Tag. **Entwicklungsstopp zur praktischen Hörabnahme**, keine Fortsetzung mit M3.

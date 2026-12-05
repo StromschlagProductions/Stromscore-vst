@@ -15,8 +15,15 @@
   "physical_ledgers_passed": true,
   "no_new_process_allocations": true,
   "midi_readback_files": 18,
-  "windows": "pending shared workflow after commit",
+  "windows": "success",
   "release": "unchanged",
   "rebuilt_dependency_groups_passed": 6,
-  "build_commit": "48ce50bec6853dc4783fee1d1df630accba596f2"
+  "build_commit": "48ce50bec6853dc4783fee1d1df630accba596f2",
+  "windows_build_commit": "1930d5d04d1df82d9279c8f6c040f358937dcffc",
+  "windows_run": 47553784732,
+  "windows_ctests_passed": 50,
+  "windows_live_groups": 9,
+  "windows_pluginval_strictness": 8,
+  "windows_package_sha256": "93874fedce195ef2259837c52f7d507b11e9e2007fe9db40bd226ac315160246",
+  "windows_download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47553784732/artifacts/15947421785"
 }
