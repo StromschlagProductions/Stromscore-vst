@@ -730,7 +730,7 @@ public:
             const auto retainedPedal=independentPedal;const auto retainedBass=bassHandover;
             if(lockedKeyChanged){for(auto& use:sequences)if(use.source)use.base+=lockedKeyDelta;
                 for(auto& note:sequenceLast)if(note>=0)note+=lockedKeyDelta;}
-            allNotesOff(out,0);if(!newPerformance)bassHandover=retainedBass;
+            allNotesOff(out,0);if(continuing)bassHandover=retainedBass;
             if(!newPerformance&&!lockedKeyChanged&&retainedPedal.contains(destination))independentPedal=retainedPedal;
             if(newPerformance){
                 // One existing PPQ origin for scene, harmony and motif phrases.
@@ -750,6 +750,11 @@ public:
                 expressionGestures={};expressionChannels={};
             }else if(!continuing){
                 // Keep known material/experience, but reconstruct the destination.
+                // A seek must not inherit a future bass entry or the old
+                // full-density grace. These are execution decisions, not ideas.
+                if(s.policy.sequences.bassTransitions&&sequences[0].origin>destination)sequences[0]={};
+                sequenceFreezeEnd[0]={};
+                densityMemory={};densityUsed=s.density<1.f;densityFullUntil=musicaltime::Tick{INT64_MIN};
                 for(auto& state:voices){state.note=-1;state.pendingAt.reset();state.capture.clear();}
                 phraseIndex=-1;
                 if(destination<wendungTime){wendungTime=phraseBegin(phraseOf(std::max(sceneTime,destination)));chordBase=0;}

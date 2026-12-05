@@ -1761,6 +1761,8 @@ void StromscoreEditor::applyTheme()
     customView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     themeButton.setButtonText (theme.dark ? "Look: Dunkel" : "Look: Hell");
     helpText.tooltips.setColour(juce::ToggleButton::textColourId,theme.text);
+    helpText.tooltips.setColour(juce::ToggleButton::tickColourId,theme.accent);
+    helpText.tooltips.setColour(juce::ToggleButton::tickDisabledColourId,theme.dim);
     helpText.setAttributed (buildHelp (theme.text, theme.accent, theme.dim));
     helpScroll.fill = theme.panel;
     helpScroll.edge = theme.line;

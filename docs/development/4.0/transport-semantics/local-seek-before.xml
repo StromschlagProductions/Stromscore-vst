@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="2"
+	failures="2"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="1"
+	timestamp="2026-12-05T10:36:38"
+	>
+	<testcase name="BassTransitions" classname="BassTransitions" time="1.40782" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>/workspace/work/stromscore-final/Tests/BassTransitionTests.cpp:64: !use.source||use.origin&lt;=execution::floorTime(t.ppq+n/28800.)
+</system-out>
+	</testcase>
+	<testcase name="CompositionDensity" classname="CompositionDensity" time="0.0316796" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>/workspace/work/stromscore-final/Tests/DensityTests.cpp:48: attacks==0
+</system-out>
+	</testcase>
+</testsuite>

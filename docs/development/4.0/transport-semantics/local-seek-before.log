@@ -1,0 +1,18 @@
+Test project /workspace/work/stromscore-4-build
+    Start 15: BassTransitions
+1/2 Test #15: BassTransitions ..................***Failed    1.41 sec
+/workspace/work/stromscore-final/Tests/BassTransitionTests.cpp:64: !use.source||use.origin<=execution::floorTime(t.ppq+n/28800.)
+
+    Start 32: CompositionDensity
+2/2 Test #32: CompositionDensity ...............***Failed    0.03 sec
+/workspace/work/stromscore-final/Tests/DensityTests.cpp:48: attacks==0
+
+
+0% tests passed, 2 tests failed out of 2
+
+Total Test time (real) =   1.44 sec
+
+The following tests FAILED:
+	 15 - BassTransitions (Failed)
+	 32 - CompositionDensity (Failed)
+Errors while running CTest
