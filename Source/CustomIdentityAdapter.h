@@ -281,6 +281,7 @@ void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
 }
 void enterFavorite(const Settings& s)
 {
+    barryMorph={};barryMorphPoint.reset();barryMorphPending=false;
     const auto frozen=sequenceFreezeEnd;const auto last=sequenceLast;
     if(!favoriteKeepHarmony){current=-1;style=-1;phraseIndex=-1;locked={};}
     preparedTime.reset();

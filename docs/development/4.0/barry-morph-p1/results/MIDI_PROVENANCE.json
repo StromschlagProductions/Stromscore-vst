@@ -1,0 +1,178 @@
+[
+  {
+    "file": "01_Farbstimme_langsam_A_V9_Cachefix.mid",
+    "raw_sha256": "0387dff4ad11bff015cae86dde8bcbba5451e1848c214184a57b2ed518065a40",
+    "midi_sha256": "fd57d34aefed28a105160202419049d268c8159c9b9bdd50cb1acd1c6a3e4f5c",
+    "ppq": 960,
+    "note_ons": 37,
+    "readback_equal": true
+  },
+  {
+    "file": "01_Farbstimme_langsam_B_Prototyp.mid",
+    "raw_sha256": "4aa24e2b19e1ac4e449778a3b4b0e4c14486932991e5b7613d954fb570e0ca93",
+    "midi_sha256": "87f859b0a4e96f7108f956b2a3167324541ae9215d0cfd1b41252e6239d29c61",
+    "ppq": 960,
+    "note_ons": 9,
+    "readback_equal": true
+  },
+  {
+    "file": "02_Farbstimme_Umkehr_A_V9_Cachefix.mid",
+    "raw_sha256": "8b5b085a9ee252d5452a38b6c7cb80405934e5d72656510e933813eec305c32a",
+    "midi_sha256": "9d623e6ab0c2bcd0f39c5d84bb26418a7c6e50ff957a2555307939fbc9332c8f",
+    "ppq": 960,
+    "note_ons": 14,
+    "readback_equal": true
+  },
+  {
+    "file": "02_Farbstimme_Umkehr_B_Prototyp.mid",
+    "raw_sha256": "69ca78e4b6914c393967e6ef140b1f966bd47cee6c60f2177a92c98e30d9dd78",
+    "midi_sha256": "8076e2b0f717d1005d02bb563c5ca1b2c37ee2f5b6c8c32eef3e0feebb71d634",
+    "ppq": 960,
+    "note_ons": 12,
+    "readback_equal": true
+  },
+  {
+    "file": "03_Farbstimme_Spruenge_A_V9_Cachefix.mid",
+    "raw_sha256": "7fc2bfd11ee56b76400ebb6739a04e92f0bbca060cf04878ee4f34b86f29b2be",
+    "midi_sha256": "6f10b23b8d9d80a1e8a532afe16e8bf94e1813b3fd003859ee23d07eee16db47",
+    "ppq": 960,
+    "note_ons": 49,
+    "readback_equal": true
+  },
+  {
+    "file": "03_Farbstimme_Spruenge_B_Prototyp.mid",
+    "raw_sha256": "09e7790b1bd95b017f68222c414bcd8fb0e9f8bab36dae7d23c21591a1ec004a",
+    "midi_sha256": "5c97ce3d4779c875bef0a63b00570c1595c644f75a8fa0afd70db1652d0e3331",
+    "ppq": 960,
+    "note_ons": 30,
+    "readback_equal": true
+  },
+  {
+    "file": "04_Bass_langsam_A_V9_Cachefix.mid",
+    "raw_sha256": "844d4c2760a8fca264bf23676d350de913b75d4f9d24e9959a65a0f596547761",
+    "midi_sha256": "3eae45be0629e794326f90e45a026010d50adea4055e6ae4a7c1b8b7d99fb358",
+    "ppq": 960,
+    "note_ons": 198,
+    "readback_equal": true
+  },
+  {
+    "file": "04_Bass_langsam_B_Prototyp.mid",
+    "raw_sha256": "417653995b3a2f6a748afb246de7e32b2f384dbe0cb9f8138e0cfe1474c10918",
+    "midi_sha256": "8405fa00b08530273bebb7ed8af78506a0bd176f089dd44c96c952292a9ebc58",
+    "ppq": 960,
+    "note_ons": 138,
+    "readback_equal": true
+  },
+  {
+    "file": "05_Bass_Umkehr_A_V9_Cachefix.mid",
+    "raw_sha256": "cf5fa6bcc16f42cb81642c5979289cd141ccca86c5a6c94d2c014caed8fc8918",
+    "midi_sha256": "0b7d52477414df34e00f44ad058e87e9f97b2948b6821660d4bfc809261481cb",
+    "ppq": 960,
+    "note_ons": 134,
+    "readback_equal": true
+  },
+  {
+    "file": "05_Bass_Umkehr_B_Prototyp.mid",
+    "raw_sha256": "749a30ac480b6dfcdb44224be1ca47eacfc2f0efb2f3144b135aad10bffe2560",
+    "midi_sha256": "c7ecb245336f6f7d3d96b509e7fb50d2bc6974397ad17e8372b5b503b34593f5",
+    "ppq": 960,
+    "note_ons": 74,
+    "readback_equal": true
+  },
+  {
+    "file": "06_Bass_Spruenge_A_V9_Cachefix.mid",
+    "raw_sha256": "4a051e973c312cce08a843a45c08c8f9ce286c2811070264da81f05a5246bf9a",
+    "midi_sha256": "b0ed36ca5a357042476fcaedbb83c66475a64c6f5a011d98690d51a0bf1c59f6",
+    "ppq": 960,
+    "note_ons": 264,
+    "readback_equal": true
+  },
+  {
+    "file": "06_Bass_Spruenge_B_Prototyp.mid",
+    "raw_sha256": "7b9b79c8bcc87cf9ec93c7e0220a05e836b29c6441a4996a657b3467706c9870",
+    "midi_sha256": "bf29be94baa52619386a18634e7f6d73d27c4ad9d5f9160d576d824cd957ae75",
+    "ppq": 960,
+    "note_ons": 236,
+    "readback_equal": true
+  },
+  {
+    "file": "07_H10_H26_regulaer_A_V9_Cachefix.mid",
+    "raw_sha256": "e4c1f1ee7af369ec0bcd3aadb1a0fa03bd569b1ff37d2cce31ab486c9f25ab33",
+    "midi_sha256": "b00cfd2fd3e967ea5eab2ae0ea96374de1b385572d190fbd13b5302c81b5db59",
+    "ppq": 960,
+    "note_ons": 45,
+    "readback_equal": true
+  },
+  {
+    "file": "07_H10_H26_regulaer_B_Prototyp.mid",
+    "raw_sha256": "e4c1f1ee7af369ec0bcd3aadb1a0fa03bd569b1ff37d2cce31ab486c9f25ab33",
+    "midi_sha256": "b00cfd2fd3e967ea5eab2ae0ea96374de1b385572d190fbd13b5302c81b5db59",
+    "ppq": 960,
+    "note_ons": 45,
+    "readback_equal": true
+  },
+  {
+    "file": "08_Eckdiagonale_Z0_A_V9_Cachefix.mid",
+    "raw_sha256": "fb534c162ec8cd3f6da510746dcf376cded5ca65c920528391f7a681054234b8",
+    "midi_sha256": "7a3be222c606d269bbc6608a2a9781ca0bba495096b6ce6f3e1c8c2ca61707eb",
+    "ppq": 960,
+    "note_ons": 25,
+    "readback_equal": true
+  },
+  {
+    "file": "08_Eckdiagonale_Z0_B_Prototyp.mid",
+    "raw_sha256": "3b410b98ed40b2e8558510c6c58137b5237269721950e2fbd76f86dd96d9cb8b",
+    "midi_sha256": "93c6de9c94178cc9eb0f5cc0f3cdd463476fa9c0f456a9e21efb87c64f8a08a9",
+    "ppq": 960,
+    "note_ons": 14,
+    "readback_equal": true
+  },
+  {
+    "file": "09_Korridor_verlassen_A_V9_Cachefix.mid",
+    "raw_sha256": "d7a507176cbc80bc4973dca0415c7e240d0e27bf6639936757464b96a6f2fcc0",
+    "midi_sha256": "14af85a01a1bd970328fa69b64e9792b8a6b93bc42ba89d0608a70938c3a0793",
+    "ppq": 960,
+    "note_ons": 746,
+    "readback_equal": true
+  },
+  {
+    "file": "09_Korridor_verlassen_B_Prototyp.mid",
+    "raw_sha256": "5a23043dd1f6c499b13215184b103f0e40ae850a812c863a67358b01ad836fd7",
+    "midi_sha256": "f7317cf28cc8d8d82f73e65492ad7e93fa396f5fc2a1585a6cf35a7485732fc3",
+    "ppq": 960,
+    "note_ons": 746,
+    "readback_equal": true
+  },
+  {
+    "file": "10_Farbe_ohne_Eingriff_A_V9_Cachefix.mid",
+    "raw_sha256": "70b19bdd4b7528b815ced5f5bae24982c24627da146c61cc46f8321bc4c9af16",
+    "midi_sha256": "21b1016105c8758f95afdf1dba19e7d145455cbad76a83597df1cec023e811d3",
+    "ppq": 960,
+    "note_ons": 7,
+    "readback_equal": true
+  },
+  {
+    "file": "10_Farbe_ohne_Eingriff_B_Prototyp.mid",
+    "raw_sha256": "abdcede24972705d3224e508efd7c24719d4fcb93e5577c75b9b05a6aa9737f1",
+    "midi_sha256": "21b1016105c8758f95afdf1dba19e7d145455cbad76a83597df1cec023e811d3",
+    "ppq": 960,
+    "note_ons": 7,
+    "readback_equal": true
+  },
+  {
+    "file": "11_Bass_ohne_Eingriff_A_V9_Cachefix.mid",
+    "raw_sha256": "7819af9279b97044b654518550e2e4cf77a20e0f219afcf72afab3852e62d4c1",
+    "midi_sha256": "37b333ef1f4a0ab8fedb6ab0da0eec6c45d59a1f0caf635a2b1575bf39152acb",
+    "ppq": 960,
+    "note_ons": 62,
+    "readback_equal": true
+  },
+  {
+    "file": "11_Bass_ohne_Eingriff_B_Prototyp.mid",
+    "raw_sha256": "2dacaceabab0e3d1c883f96caf91c8354b1901de0d3aab226498e795d707963a",
+    "midi_sha256": "c99069ac2240ccf234df4a8c32582d74ca75cb41963eb1cac4a43ad8f4f71c39",
+    "ppq": 960,
+    "note_ons": 46,
+    "readback_equal": true
+  }
+]

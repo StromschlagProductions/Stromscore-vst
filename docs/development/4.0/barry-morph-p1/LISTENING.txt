@@ -1,0 +1,24 @@
+STROMSCORE – experimenteller spielbarer Barry-Morphing-Prototyp
+
+MIDI-A/B: A = unveränderte V9 + akzeptierter Rhythmuscachefix, B = Prototyp.
+Tatsächliche automatische Engine-Ausgabe. Keine erzwungenen Katalogindizes.
+24 Takte, 4/4, D, 100 BPM, Dichte 100 %, nächste-Schlag-Wechsel,
+Auto/Follow EIN, kein Aufbau/Szenenlimit. Melodie/Gegenstimme für die
+Begleitvergleiche aus; im Plugin bleiben beide optional verfügbar.
+CC-Ausgabe EIN, CC1/11 Bereiche 60–127. Identische Instrumente je A/B benutzen.
+Neun Spuren LF/KF/LB/KB/AR/TU/ST/GS/HM auf Kanälen 1–9, ST fester Trigger.
+
+Langsam: 8 Viertel halten, dann über 56 Viertel zum Ziel fahren.
+Umkehr: ab Viertel 8 über 32 Viertel hin und über 32 zurück, dann wieder hin.
+Sprünge: bei Viertel 8.375 zum Ziel, 20.375 zurück, 32.375 wieder hin.
+01–03: XY 8/3 → 24/10 %, UNRUHE 20 → 18 %.
+04–06: XY 24/10 → 35/45 %, UNRUHE 18 → 30 %.
+07: XY 10/25 → 24/28 %, UNRUHE 20 → 12 %; keine neue Morphingstufe.
+08: XY 0/0 → 20/20 %, UNRUHE 0; bewusst begrenzte Abdeckung beurteilen.
+09: außerhalb der Korridore: XY 16/6.5 ↔ 90/85 %, UNRUHE 19 ↔ 90 %.
+10/11: Anfangspunkt ohne Eingriff als kausaler Vergleich; autonome Entwicklung
+gehört weiter zum bestehenden Spielbetrieb und ist kein Nachweis einer Feldreaktion.
+
+Bitte besonders auf liegen bleibende gemeinsame Töne, die chromatische
+Farbstimme und den rechtzeitigen ersten Bassanschlag achten. Anzahl der
+Anschläge und geringe Pausen sind keine musikalische Qualitätsbewertung.

@@ -87,6 +87,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 
 struct Settings
 {
+    bool experimentalBarryMorph=true; // Experimental branch only; no host parameter/preset control.
     bool customField=false,customSelectionAvailable=true;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;
     composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
     composition::FreeCompositionPolicy policy = *composition::policyForProfile(composition::ProfileId::neutral); // Internal scene policy; no host parameter or preset switch.
@@ -300,7 +301,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { barryMorph={};barryMorphPoint.reset();barryMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -635,7 +636,7 @@ public:
         s.genre = std::clamp (s.genre, 0, kNumGenres - 1);
         if (s.custom != wasCustom || bars != phraseBars || s.genre != lastGenre || s.profile != lastProfile)   // Umschalten, neue Laenge oder anderes Genre: neue Phrase
         {
-            sourceMovementObserved=sourceHarmonicMove=false;
+            barryMorph={};barryMorphPoint.reset();barryMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;
             if(s.genre!=lastGenre||s.profile!=lastProfile){densityMemory={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};observedStock={};observedRhythm={};observationDirty=true;if(running)++observationEpoch;for(int i=0;i<numActive;)if(active[i].layerOwner)removeActive(i,0,out);else ++i;resetLayers();for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(slot==0?OutBassShort:slot==1?OutArp:OutCounter,0,out);sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={};authoredRhythmCache={};arpPhrase={};if(s.profile!=lastProfile){if(!favoriteReconciling)allNotesOff(out,0);current=-1;voices={};authoredRhythmCache={};arpPhrase={};bassPhrase={};bassPairStart.reset();clearHarmonicEntries();resetVoicing();}motifCatalog.clear();for(auto& state:voices){state.motif.clear();state.answer.clear();state.capture.clear();state.recurrence={};state.reservationRecurrence={};state.popTurnValid=false;}}
             preparedTime.reset();
             phraseIndex = -1; wasCustom = s.custom; phraseBars = bars; style = -1;
@@ -730,13 +731,13 @@ public:
             const auto retainedPedal=independentPedal;const auto retainedBass=bassHandover;
             if(lockedKeyChanged){for(auto& use:sequences)if(use.source)use.base+=lockedKeyDelta;
                 for(auto& note:sequenceLast)if(note>=0)note+=lockedKeyDelta;}
-            allNotesOff(out,0);if(continuing)bassHandover=retainedBass;
+            allNotesOff(out,0);barryMorph.bassLastAt.reset();if(continuing)bassHandover=retainedBass;
             if(!newPerformance&&!lockedKeyChanged&&retainedPedal.contains(destination))independentPedal=retainedPedal;
             if(newPerformance){
                 // One existing PPQ origin for scene, harmony and motif phrases.
                 // The DAW's metric beat/bar coordinates remain independent.
                 sceneTime=std::max(musicaltime::Tick{},destination);sceneSeed=s.seed;
-                current=-1;style=-1;chordBase=0;wendungTime=sceneTime;phraseIndex=-1;
+                barryMorph={};barryMorphPoint.reset();barryMorphPending=false;current=-1;style=-1;chordBase=0;wendungTime=sceneTime;phraseIndex=-1;
                 interpretation=restartIdea;interpretationNeedsEntry=restartIdea.valid;interpretationHarmonyUntil={};
                 materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};
                 densityMemory={};densityUsed=s.density<1.f;densityFullUntil=musicaltime::Tick{INT64_MIN};
@@ -757,6 +758,7 @@ public:
                 densityMemory={};densityUsed=s.density<1.f;densityFullUntil=musicaltime::Tick{INT64_MIN};
                 for(auto& state:voices){state.note=-1;state.pendingAt.reset();state.capture.clear();}
                 phraseIndex=-1;
+                barryMorph.bassLastAt.reset();if(barryMorph.bassEnteredAt>destination)barryMorph.bassEnteredAt=sceneTime;
                 if(destination<wendungTime){wendungTime=phraseBegin(phraseOf(std::max(sceneTime,destination)));chordBase=0;}
                 expressionGestures={};expressionChannels={};driveTrajectory=false;
             }
@@ -872,6 +874,7 @@ private:
             ||a.policy.sequences.leads!=b.policy.sequences.leads||a.policy.sequences.leadCount!=b.policy.sequences.leadCount
             ||a.policy.sequences.development!=b.policy.sequences.development
             ||a.policy.sequences.eventSpacing!=b.policy.sequences.eventSpacing||a.policy.sequences.chordPulse!=b.policy.sequences.chordPulse||a.policy.pedal.enabled!=b.policy.pedal.enabled||a.policy.pedal.lifetimeBars!=b.policy.pedal.lifetimeBars
+            ||a.experimentalBarryMorph!=b.experimentalBarryMorph
             ||a.profile!=b.profile
             ||a.melodyLegato!=b.melodyLegato
             ||a.melodyMotif!=b.melodyMotif
@@ -966,7 +969,7 @@ private:
 
     static constexpr float kKeepRatio = 0.5f;   // so gut muss die laufende Wendung mindestens passen, sonst wird gewechselt
 
-    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false; };
+    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1; };
     composition::PedalPlan independentPedal;
     void resetLayers(){layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};}
     std::array<composition::LayerUse,9> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
@@ -1027,6 +1030,8 @@ private:
             &&(!s.custom||customInterpretationContent(*previousSettings)==customInterpretationContent(s));
         captureHarmonyLock(s,same?previousSettings->z:s.z);
     }
+    #include "BarryMorphAdapter.h"
+
     bool hasWendung() const
     {return current==kCustomWendung||(current>=0&&current<wendungCount(genre,lastProfile));}
     const Wendung& W() const
@@ -1034,6 +1039,7 @@ private:
         // Rendering requires an initialized selection; never clamp an invalid index to template 0.
         assert(hasWendung());
         if(locked.valid)return lockedProjection;
+        if(barryMorph.active)return barryMorph.harmony;
         return current==kCustomWendung?custom:wendungTable(genre,lastProfile)[current];
     }
 
@@ -2196,6 +2202,10 @@ private:
             const auto boundary=phraseBegin(phrase);
             if(boundary<wendungTime+duration){phraseIndex=phrase;return;}
         }
+        // A field interpretation is not a permanent material-retention rule.
+        // The existing autonomous phrase choice remains free at its boundary.
+        // A pending live gesture is applied afterwards at the same deadline.
+        barryMorph={};
         current = s.custom ? kCustomWendung : interpretationPick(s,phrase); chordBase = 0;
         rememberHarmonicEntry(phraseBegin(phrase),previous,s);
         if (s.custom) style = interpretationStyle(s,phrase);
@@ -2275,6 +2285,7 @@ private:
     bool maybeSwitch (musicaltime::Tick time, const Pos& p, const Settings& s)
     {
         const auto k=p.k;
+        if(barryMorph.active){sourceHarmonicMove=false;return false;}
         if(locked.valid)return false;
         if(sourceHarmonyStrategy(s)&&s.policy.sequences.independentHarmony){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=musicaltime::sixteenth*meter.len*W().ch[i].bars;
@@ -2400,6 +2411,7 @@ private:
     {
         if (bassOverride >= 0) return bassOverride;   // Einstieg: Bass-Schlag (gehalten) oder Puls
         if (s.bassPattern != BassAuto) return s.bassPattern;
+        if(morphBassEligible(s))return morphBassOwns(s)?BassAuto:BassHeld;
         if(s.customField&&s.favorite.idea.bass>BassAuto)return s.favorite.idea.bass;
         if(interpretation.valid&&interpretation.bass>BassAuto)return interpretation.bass;
         const float y = layerY (s, kBass);
@@ -2549,6 +2561,7 @@ private:
     composition::RhythmPlan authoredRhythmBar(const Pos& p,const Settings& s,bool bass)const
     {
         if(bass?(s.bassPattern!=BassAuto||bassOverride>=0||bassRest):(s.arpFigure!=ArpAuto||s.arpRate!=RateAuto))return {};
+        if(bass&&morphBassEligible(s))return {};
         const auto* source=authoredRhythm(s);if(!source)return {};
         auto plan=composition::barry::planBar(*source,bass,p.bar-floorDiv((source->staticHarmony?wendungTime:sceneTime).value,(musicaltime::sixteenth*meter.len).value));
         // Chase has no authored cell before this scene/current harmonic entry.
@@ -2844,6 +2857,10 @@ private:
         }
         else active[(size_t) numActive++] = { (uint8_t) channel, (uint8_t) note, (uint8_t) o, endTime, currentTiming, dispatchIdentity, pedalOwner,static_cast<int8_t>(octaveOf(o)),layerEmission,layerAnchor };
         active[static_cast<size_t>(receiptOwner)].material=receipt.use;
+        int performedVelocity=velocity;
+        if(!receipt.physical)for(int i=0;i<numActive;++i)if(i!=receiptOwner&&active[i].channel==channel&&active[i].note==note){performedVelocity=active[i].velocity;break;}
+        if(receipt.physical)for(int i=0;i<numActive;++i)if(active[i].channel==channel&&active[i].note==note)active[i].velocity=static_cast<uint8_t>(velocity);
+        active[static_cast<size_t>(receiptOwner)].velocity=static_cast<uint8_t>(performedVelocity);
         auto expressionEnd=endTime;
         const bool melodic=o==OutCounter||o==OutMelody;
         if(melodic){const auto& state=voice(o);
@@ -3076,6 +3093,7 @@ private:
         const int index = p.chordIdx * 2 + (p.passing ? 1 : 0);
         unavailablePad = harmonicPlan.slots[static_cast<size_t> (index)].unavailable;
         const auto original=entryVoicingValid&&index==entryVoicingIndex?entryVoicing.pad:harmonicPlan.slots[static_cast<size_t> (index)].pad;
+        if(barryMorph.active)return morphVoicing(original,s,output);
         lastDisposition={};lastDisposition.notes=original;
         if(s.genre!=GenrePopRock||!s.policy.chords.enabled||s.padPattern!=PadAuto||!on[kFlaeche]||s.scene||s.sceneBars>0
             ||manualEndTime.has_value()||s.endRequested||(s.automaticDevelopment?p.passing:s.passing)||padShy||peak||padGrow||W().id==WendungId::popDrahtseil)return original;
@@ -3138,7 +3156,7 @@ private:
         };
         // A finite-polyphony instrument must not steal a bound common tone when
         // transiently receiving the old and new chords at the same sample.
-        if(orderedSource||favoriteReconciling)releaseObsolete();
+        if(orderedSource||favoriteReconciling||barryMorph.active)releaseObsolete();
         const bool saved = extendOnly;
         if (o == OutPadLong && (!peak||sequenceStrategy(s))) extendOnly = true;
         const auto chord = chordFor (p, kFlaeche, s);
@@ -3171,6 +3189,9 @@ private:
     int bassPlacement (const Pos& p, const Settings& s, int anchor, bool pedal)
     {
         if (pedal) return anchor;
+        if(barryMorph.active&&!locked.valid){const int wanted=(s.key+bassRoot(chordFor(p,kBass,s)))%12;const auto cap=outputDescription(s,OutBassLong).track.instrument;
+            for(int i=0;i<numActive;++i)if(active[i].out==OutBassLong&&!active[i].pedalOwner&&active[i].note%12==wanted
+                &&active[i].note>=cap.range.low&&active[i].note<=cap.range.high)return active[i].note-12*octaveOf(OutBassLong);}
         prepareVoicingPlan (p, s);
         const int index=p.chordIdx*2+(p.passing?1:0);
         return entryVoicingValid&&index==entryVoicingIndex?entryVoicing.bass:harmonicPlan.slots[static_cast<size_t>(index)].bass;
@@ -3509,6 +3530,7 @@ private:
     {
         const auto p=locate(at);auto best=p.phraseEndTime;
         auto consider=[&](musicaltime::Tick time){if(time>=at&&time<best)best=time;};
+        if(morphBassOwns(s)){const auto period=(barryMorph.bass==1?4:2)*musicaltime::quarter;consider(sceneTime+execution::atOrAfter(at-sceneTime,period));consider(barryMorph.bassEnteredAt);}
         if(layerStrategy(s)){
             for(const auto& use:layerUses)consider(use.next(at));
             if(const auto* b=layerBinding(s);b&&b->upperRoot>=0&&!layerFused(*b,s))consider(execution::atOrAfter(at,musicaltime::quarter));
@@ -3643,6 +3665,7 @@ private:
         if (ppq < 0.0) return;
         const auto actual=execution::floorTime(ppq);
         ensurePhrase(phraseOf(actual),s);
+        updateBarryMorph(actual,s,0,out,true);
         const Pos structural=locate(actual);
         const auto source=execution::nominalAt(ppq,execution::Timing::groove,s.swing);
         const Pos p=locate(source);nowTime=actual;
@@ -3750,6 +3773,7 @@ private:
         }else sourceMovementObserved=sourceHarmonicMove=false;
         applyInterpretation(time,s,offset,out);
         ensurePhrase (phrase, s);
+        const bool morphRestart=updateBarryMorph(time,s,offset,out);
         if(favoriteReconciling&&s.genre==GenreScore&&!s.custom
             &&(favoritePreviousHarmony.pad.n||favoritePreviousHarmony.bass>=0)){
             const auto begin=std::max(locate(time).phraseStartTime,wendungTime);
@@ -3758,8 +3782,8 @@ private:
         }
         captureHarmonyLock(s,s.z);
         Pos p = locate(time);
-        bool restart = restartAt&&time==*restartAt;
-        if (maybeSwitch (time, p, s))
+        bool restart = (restartAt&&time==*restartAt)||morphRestart;
+        if (!morphRestart&&maybeSwitch (time, p, s))
         {
             releaseHeld (offset, out, true);  // gemeinsame Flaechentoene am Stimmungswechsel halten
             p = locate(time);
@@ -4135,7 +4159,8 @@ private:
             if (mask != 0) sustained (p, s, offset, out, true, mask);
         }
 
-        if(structural)return;
+        if(structural){if(morphBassOwns(s)&&(time==barryMorph.bassEnteredAt||chordStart||restart))morphBassStep(time,p,s,offset,out,true);return;}
+        morphBassStep(time,p,s,offset,out);
 
         const bool templateSlot=time%musicaltime::sixteenth==musicaltime::Tick{};
         // Akzente: Tupfer und Stich, bei Unruhe der fremde Ton in der Mitte des Akkords; ganz oben in der Unruhe der Riss

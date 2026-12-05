@@ -1,0 +1,8726 @@
+[
+  {
+    "note_ons": [
+      14,
+      0,
+      23,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 16.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 8.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        49,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        65,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 0,
+    "enabled": false,
+    "name": "01_Farbstimme_langsam"
+  },
+  {
+    "note_ons": [
+      6,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 22.0,
+        "notes": [
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      {
+        "quarter": 51.0,
+        "notes": [
+          50,
+          57,
+          65,
+          71
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        23,
+        30001,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        52,
+        30002,
+        0,
+        14,
+        1,
+        0
+      ],
+      [
+        65,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 0,
+    "enabled": true,
+    "name": "01_Farbstimme_langsam"
+  },
+  {
+    "note_ons": [
+      6,
+      0,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 18.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          50,
+          57,
+          65,
+          71
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        33,
+        30002,
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        65,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 1,
+    "enabled": false,
+    "name": "02_Farbstimme_Umkehr"
+  },
+  {
+    "note_ons": [
+      9,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 16.0,
+        "notes": [
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      {
+        "quarter": 33.0,
+        "notes": [
+          50,
+          57,
+          65,
+          71
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      {
+        "quarter": 65.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        17,
+        30001,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        34,
+        30002,
+        0,
+        14,
+        1,
+        0
+      ],
+      [
+        41,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        42,
+        30002,
+        0,
+        14,
+        1,
+        0
+      ],
+      [
+        49,
+        30001,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        66,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        81,
+        30001,
+        0,
+        3,
+        1,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 1,
+    "enabled": true,
+    "name": "02_Farbstimme_Umkehr"
+  },
+  {
+    "note_ons": [
+      10,
+      0,
+      39,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 10.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 10.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 10.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 12.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 14.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 16.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 18.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        65,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 2,
+    "enabled": false,
+    "name": "03_Farbstimme_Spruenge"
+  },
+  {
+    "note_ons": [
+      12,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 9.0,
+        "notes": [
+          50,
+          57,
+          65,
+          71
+        ]
+      },
+      {
+        "quarter": 21.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 33.0,
+        "notes": [
+          50,
+          57,
+          65,
+          71
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        10,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        22,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        33,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        34,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        65,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 2,
+    "enabled": true,
+    "name": "03_Farbstimme_Spruenge"
+  },
+  {
+    "note_ons": [
+      14,
+      0,
+      12,
+      72,
+      96,
+      4,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.75,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 16.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 51.0,
+        "notes": [
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          58,
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 2.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 4.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 6.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 8.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 10.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 12.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 14.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 16.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 18.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 64
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 70
+      },
+      {
+        "quarter": 22.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 24.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 71
+      },
+      {
+        "quarter": 25.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 26.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 66
+      },
+      {
+        "quarter": 27.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 66
+      },
+      {
+        "quarter": 28.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 29.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 66
+      },
+      {
+        "quarter": 30.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 31.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 33.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 35.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 37.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 39.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 41.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 43.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 76
+      },
+      {
+        "quarter": 45.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 47.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 71
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 77
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 71
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 71
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 78
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 79
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 80
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 63.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 65.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 67.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 69.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 71.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 73.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 75.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 77.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 79.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 83.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 85.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 87.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 89.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 91.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 93.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 95.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      }
+    ],
+    "states": [
+      [
+        1,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        17,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        49,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        52,
+        30007,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        81,
+        30007,
+        1,
+        2,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 10,
+    "enabled": false,
+    "name": "04_Bass_langsam"
+  },
+  {
+    "note_ons": [
+      6,
+      0,
+      32,
+      0,
+      96,
+      4,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.25,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          83
+        ]
+      },
+      {
+        "quarter": 36.0,
+        "notes": [
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          58,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          58,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 23.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 23.0,
+        "duration_q": 1.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 24.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 28.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 66
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 70
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 2.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 72
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 72
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 73
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 73
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      }
+    ],
+    "states": [
+      [
+        1,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        24,
+        30002,
+        0,
+        14,
+        2,
+        1
+      ],
+      [
+        37,
+        30007,
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        49,
+        30007,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        51,
+        30007,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        65,
+        30007,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        81,
+        30007,
+        1,
+        2,
+        2,
+        2
+      ]
+    ],
+    "balanced": true,
+    "route": 10,
+    "enabled": true,
+    "name": "04_Bass_langsam"
+  },
+  {
+    "note_ons": [
+      12,
+      0,
+      18,
+      62,
+      42,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.75,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 16.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          57,
+          62,
+          73,
+          76,
+          77
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          57,
+          62,
+          72,
+          77
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 2.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 4.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 6.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 8.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 10.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 12.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 14.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 64
+      },
+      {
+        "quarter": 16.0,
+        "duration_q": 1.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 17.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 18.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 19.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 66
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 21.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 22.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 23.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 24.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 25.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 26.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 27.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 28.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 76
+      },
+      {
+        "quarter": 29.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 30.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 31.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 71
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 77
+      },
+      {
+        "quarter": 33.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 35.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 79
+      },
+      {
+        "quarter": 37.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 39.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 41.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 43.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 79
+      },
+      {
+        "quarter": 45.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 73
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 47.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 77
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 71
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 76
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 66
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 63.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 64
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 64
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 1.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 65
+      },
+      {
+        "quarter": 83.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 66
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 72
+      },
+      {
+        "quarter": 85.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 67
+      },
+      {
+        "quarter": 87.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 89.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 91.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 69
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 76
+      },
+      {
+        "quarter": 93.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 70
+      },
+      {
+        "quarter": 95.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 71
+      }
+    ],
+    "states": [
+      [
+        1,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        17,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        33,
+        30025,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        65,
+        30026,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        81,
+        30026,
+        1,
+        3,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 11,
+    "enabled": false,
+    "name": "05_Bass_Umkehr"
+  },
+  {
+    "note_ons": [
+      8,
+      0,
+      24,
+      0,
+      42,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.25,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          83
+        ]
+      },
+      {
+        "quarter": 24.0,
+        "notes": [
+          62,
+          69,
+          77,
+          82
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          58,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 57.0,
+        "notes": [
+          59,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 88.0,
+        "notes": [
+          58,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 17.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 17.0,
+        "duration_q": 3.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 66
+      },
+      {
+        "quarter": 24.0,
+        "duration_q": 4.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 28.0,
+        "duration_q": 4.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 70
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 72
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 73
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 73
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 72
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 1.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 3.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 71
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 4.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 70
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 1.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 3.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 66
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 17.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 66
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 3.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 4.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 66
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 4.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 4.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 70
+      }
+    ],
+    "states": [
+      [
+        1,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        18,
+        30002,
+        0,
+        14,
+        2,
+        1
+      ],
+      [
+        25,
+        30007,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        33,
+        30007,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        49,
+        30007,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        50,
+        30007,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        58,
+        30002,
+        0,
+        14,
+        2,
+        1
+      ],
+      [
+        65,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        82,
+        30002,
+        0,
+        14,
+        2,
+        1
+      ],
+      [
+        89,
+        30007,
+        1,
+        2,
+        2,
+        1
+      ]
+    ],
+    "balanced": true,
+    "route": 11,
+    "enabled": true,
+    "name": "05_Bass_Umkehr"
+  },
+  {
+    "note_ons": [
+      16,
+      0,
+      11,
+      75,
+      151,
+      11,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 1.75,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 9.0,
+        "notes": [
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 21.0,
+        "notes": [
+          65,
+          71,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 33.0,
+        "notes": [
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 49.0,
+        "notes": [
+          58,
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          58,
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 2.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 4.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 6.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 8.0,
+        "duration_q": 1.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 9.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 10.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 11.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 12.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 13.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 14.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 15.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 16.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 17.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 18.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 19.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 22.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 24.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 26.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 28.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 30.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 1.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 33.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 35.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 37.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 39.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 41.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 43.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 45.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 47.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 63.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 65.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 67.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 69.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 71.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 73.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 75.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 77.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 79.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 83.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 85.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 87.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 89.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 91.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 93.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 95.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      }
+    ],
+    "states": [
+      [
+        1,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        10,
+        30007,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        22,
+        30002,
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        34,
+        30007,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        50,
+        30007,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        65,
+        30007,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        81,
+        30007,
+        1,
+        2,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 12,
+    "enabled": false,
+    "name": "06_Bass_Spruenge"
+  },
+  {
+    "note_ons": [
+      16,
+      0,
+      26,
+      32,
+      151,
+      11,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.75,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          83
+        ]
+      },
+      {
+        "quarter": 9.0,
+        "notes": [
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 16.0,
+        "notes": [
+          58,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 21.0,
+        "notes": [
+          59,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 33.0,
+        "notes": [
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          58,
+          62,
+          69,
+          77
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          58,
+          65,
+          74,
+          81
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 9.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 9.0,
+        "duration_q": 0.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 10.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 12.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 14.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 16.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 18.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 1.0,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 21.0,
+        "duration_q": 11.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 1.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 33.0,
+        "duration_q": 0.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 1.75,
+        "note": 50,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 1.75,
+        "note": 46,
+        "role": 2,
+        "velocity": 75
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 65.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 67.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 69.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 71.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 73.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 75.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 77.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 79.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 83.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 85.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 87.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 89.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 91.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 81
+      },
+      {
+        "quarter": 93.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      },
+      {
+        "quarter": 95.0,
+        "duration_q": 0.25,
+        "note": 46,
+        "role": 3,
+        "velocity": 75
+      }
+    ],
+    "states": [
+      [
+        1,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        10,
+        30007,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        17,
+        30007,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        22,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        34,
+        30007,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        49,
+        30007,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        65,
+        30007,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        81,
+        30007,
+        1,
+        2,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 12,
+    "enabled": true,
+    "name": "06_Bass_Spruenge"
+  },
+  {
+    "note_ons": [
+      13,
+      0,
+      19,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 1.75,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          85
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          53,
+          62,
+          69
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          55,
+          62,
+          70
+        ]
+      },
+      {
+        "quarter": 56.0,
+        "notes": [
+          53,
+          62,
+          69
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          53,
+          62,
+          69,
+          72
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 16.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        33,
+        30010,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        49,
+        30010,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        57,
+        30010,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        65,
+        30026,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        81,
+        30026,
+        1,
+        3,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 20,
+    "enabled": false,
+    "name": "07_H10_H26_regulaer"
+  },
+  {
+    "note_ons": [
+      13,
+      0,
+      19,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 1.75,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          85
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          53,
+          62,
+          69
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          55,
+          62,
+          70
+        ]
+      },
+      {
+        "quarter": 56.0,
+        "notes": [
+          53,
+          62,
+          69
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          53,
+          62,
+          69,
+          72
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 16.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 69
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.25,
+        "note": 55,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 74
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.25,
+        "note": 50,
+        "role": 3,
+        "velocity": 68
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 74
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 68
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        33,
+        30010,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        49,
+        30010,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        57,
+        30010,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        65,
+        30026,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        81,
+        30026,
+        1,
+        3,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 20,
+    "enabled": true,
+    "name": "07_H10_H26_regulaer"
+  },
+  {
+    "note_ons": [
+      18,
+      0,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 33.0,
+        "notes": [
+          53,
+          62,
+          69
+        ]
+      },
+      {
+        "quarter": 49.0,
+        "notes": [
+          55,
+          62,
+          70
+        ]
+      },
+      {
+        "quarter": 57.0,
+        "notes": [
+          53,
+          62,
+          69
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          53,
+          62,
+          69,
+          72
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 60
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 1.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 33.0,
+        "duration_q": 16.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 8.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 7.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 66
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 16.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 16.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        34,
+        30010,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        50,
+        30010,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        58,
+        30010,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        65,
+        30026,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        81,
+        30026,
+        1,
+        3,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 30,
+    "enabled": false,
+    "name": "08_Eckdiagonale_Z0"
+  },
+  {
+    "note_ons": [
+      9,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 39.0,
+        "notes": [
+          50,
+          57,
+          65,
+          72
+        ]
+      },
+      {
+        "quarter": 50.0,
+        "notes": [
+          57,
+          62,
+          72,
+          77
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          77
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 60
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 18.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 14.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 65
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 16.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 16.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        40,
+        30001,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        51,
+        30026,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        81,
+        30026,
+        1,
+        3,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 30,
+    "enabled": true,
+    "name": "08_Eckdiagonale_Z0"
+  },
+  {
+    "note_ons": [
+      7,
+      336,
+      2,
+      120,
+      240,
+      26,
+      15,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.75,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          85
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 36.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 4.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 36.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 37.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 37.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 38.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 39.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 39.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 40.5,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 41.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 41.5,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 42.5,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 43.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 43.5,
+        "duration_q": 0.5,
+        "note": 51,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 44.5,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 45.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 45.5,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 46.5,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 47.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 97
+      },
+      {
+        "quarter": 47.5,
+        "duration_q": 0.5,
+        "note": 58,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 48.5,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 97
+      },
+      {
+        "quarter": 49.5,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 50.5,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 51.5,
+        "duration_q": 0.5,
+        "note": 53,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 52.5,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 53.5,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 54.5,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 55.5,
+        "duration_q": 0.5,
+        "note": 48,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 56.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 57.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 58.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 59.5,
+        "duration_q": 0.5,
+        "note": 55,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 60.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 61.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 62.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 63.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 63.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 64.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 65.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 65.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 66.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 67.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 67.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 68.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 69.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 69.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 70.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 71.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 71.5,
+        "duration_q": 0.5,
+        "note": 55,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 97
+      },
+      {
+        "quarter": 72.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 73.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 73.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 74.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 75.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 75.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 76.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 77.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 77.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 78.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 79.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 79.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 80.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 81.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 82.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 83.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 83.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 84.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 85.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 85.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 86.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 87.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 87.5,
+        "duration_q": 0.5,
+        "note": 55,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 88.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 89.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 89.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 90.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 91.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 91.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 92.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 93.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 93.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 94.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 95.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 95.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 87
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        37,
+        30046,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        41,
+        30046,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        45,
+        30046,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        49,
+        30046,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        53,
+        30046,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        57,
+        30046,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        61,
+        30046,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        65,
+        30047,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        73,
+        30047,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30047,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        89,
+        30047,
+        3,
+        2,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 40,
+    "enabled": false,
+    "name": "09_Korridor_verlassen"
+  },
+  {
+    "note_ons": [
+      7,
+      336,
+      2,
+      120,
+      240,
+      26,
+      15,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.75,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          84
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 36.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 4.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 62
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 36.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 37.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 37.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 38.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 39.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 39.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 40.5,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 41.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 41.5,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 42.5,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 43.0,
+        "duration_q": 0.5,
+        "note": 57,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 43.5,
+        "duration_q": 0.5,
+        "note": 51,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 44.5,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 45.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 45.5,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 46.5,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 47.0,
+        "duration_q": 0.5,
+        "note": 52,
+        "role": 3,
+        "velocity": 97
+      },
+      {
+        "quarter": 47.5,
+        "duration_q": 0.5,
+        "note": 58,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 48.5,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 49.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 97
+      },
+      {
+        "quarter": 49.5,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 50.5,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 51.0,
+        "duration_q": 0.5,
+        "note": 59,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 51.5,
+        "duration_q": 0.5,
+        "note": 53,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 52.5,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 53.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 53.5,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 54.5,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 55.0,
+        "duration_q": 0.5,
+        "note": 54,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 55.5,
+        "duration_q": 0.5,
+        "note": 48,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 56.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 57.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 57.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 58.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 59.0,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 59.5,
+        "duration_q": 0.5,
+        "note": 55,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 60.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 61.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 61.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 62.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 63.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 63.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 64.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 65.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 65.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 66.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 67.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 67.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 68.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 69.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 69.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 70.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 71.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 71.5,
+        "duration_q": 0.5,
+        "note": 55,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 97
+      },
+      {
+        "quarter": 72.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 73.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 73.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 74.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 75.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 75.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 76.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 77.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 77.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 78.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 79.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 79.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 80.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 81.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 81.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 82.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 83.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 96
+      },
+      {
+        "quarter": 83.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 84.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 85.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 85.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 86.5,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 89
+      },
+      {
+        "quarter": 87.0,
+        "duration_q": 0.5,
+        "note": 50,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 87.5,
+        "duration_q": 0.5,
+        "note": 55,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 88.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 93
+      },
+      {
+        "quarter": 89.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 95
+      },
+      {
+        "quarter": 89.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 88
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 90.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 90
+      },
+      {
+        "quarter": 91.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 100
+      },
+      {
+        "quarter": 91.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 92.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 91
+      },
+      {
+        "quarter": 93.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 101
+      },
+      {
+        "quarter": 93.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 92
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 98
+      },
+      {
+        "quarter": 94.5,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 87
+      },
+      {
+        "quarter": 95.0,
+        "duration_q": 0.5,
+        "note": 56,
+        "role": 3,
+        "velocity": 99
+      },
+      {
+        "quarter": 95.5,
+        "duration_q": 0.5,
+        "note": 49,
+        "role": 3,
+        "velocity": 87
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        37,
+        30046,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        41,
+        30046,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        45,
+        30046,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        49,
+        30046,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        53,
+        30046,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        57,
+        30046,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        61,
+        30046,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        65,
+        30047,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        73,
+        30047,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30047,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        89,
+        30047,
+        3,
+        2,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 40,
+    "enabled": true,
+    "name": "09_Korridor_verlassen"
+  },
+  {
+    "note_ons": [
+      4,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 3,
+    "enabled": false,
+    "name": "10_Farbe_ohne_Eingriff"
+  },
+  {
+    "note_ons": [
+      4,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          50,
+          57,
+          65,
+          73
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30001,
+        0,
+        5,
+        1,
+        0
+      ],
+      [
+        33,
+        30001,
+        0,
+        5,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 3,
+    "enabled": true,
+    "name": "10_Farbe_ohne_Eingriff"
+  },
+  {
+    "note_ons": [
+      14,
+      0,
+      48,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 16.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 2.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 4.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 6.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 8.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 10.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 12.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 14.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 16.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 18.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 20.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 22.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 24.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 26.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 28.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 30.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        17,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        49,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        65,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 13,
+    "enabled": false,
+    "name": "11_Bass_ohne_Eingriff"
+  },
+  {
+    "note_ons": [
+      13,
+      0,
+      33,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pad_max_silence_q": 0.0,
+    "bass_max_silence_q": 0.0,
+    "pad_changes": [
+      {
+        "quarter": 0.0,
+        "notes": [
+          62,
+          69,
+          77,
+          83
+        ]
+      },
+      {
+        "quarter": 32.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 48.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 64.0,
+        "notes": [
+          55,
+          62,
+          71,
+          78
+        ]
+      },
+      {
+        "quarter": 80.0,
+        "notes": [
+          55,
+          62,
+          70,
+          76
+        ]
+      },
+      {
+        "quarter": 96.0,
+        "notes": []
+      }
+    ],
+    "bass_notes": [
+      {
+        "quarter": 0.0,
+        "duration_q": 32.0,
+        "note": 50,
+        "role": 2,
+        "velocity": 63
+      },
+      {
+        "quarter": 32.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 34.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 36.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 38.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 40.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 42.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 44.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 46.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 48.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 50.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 52.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 54.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 56.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 58.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 60.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 62.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 64.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 66.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 68.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 70.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 72.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 74.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 76.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 78.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 80.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 82.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 84.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 86.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 88.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 90.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      },
+      {
+        "quarter": 92.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 67
+      },
+      {
+        "quarter": 94.0,
+        "duration_q": 2.0,
+        "note": 55,
+        "role": 2,
+        "velocity": 61
+      }
+    ],
+    "states": [
+      [
+        1,
+        30002,
+        0,
+        14,
+        2,
+        0
+      ],
+      [
+        33,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        49,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ],
+      [
+        65,
+        30022,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        30022,
+        1,
+        14,
+        0,
+        0
+      ]
+    ],
+    "balanced": true,
+    "route": 13,
+    "enabled": true,
+    "name": "11_Bass_ohne_Eingriff"
+  }
+]
