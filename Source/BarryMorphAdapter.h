@@ -78,7 +78,7 @@ bool updateBarryMorph(musicaltime::Tick time,const Settings& s,int offset,EventL
     barryMorphPending=false;
     float t=0;const int corridor=morphCorridor(s,t);const auto old=barryMorph;
     if(!corridor&&!old.active)return false;
-    const int previous=current;
+    const int previous=current;const auto before=W();
     if(corridor){
         const int colour=static_cast<int>(std::lround(2*t));
         const int id=corridor==1?(colour==2?30002:30001):(t<.5f?30002:30007);
@@ -91,10 +91,15 @@ bool updateBarryMorph(musicaltime::Tick time,const Settings& s,int offset,EventL
         current=wendungIndex(s.genre,barryMorph.harmony.id,s.profile);chordBase=0;
         if(!old.active)wendungTime=phraseBegin(phraseOf(time));
     }else{
-        barryMorph={};current=interpretationPick(s,locate(time).k*7+3);chordBase=0;wendungTime=time;
+        const int chosen=interpretationPick(s,locate(time).k*7+3);
+        const auto entry=chosen!=previous?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(s.genre,chosen,s.profile),s):composition::HarmonicEntrance{};
+        barryMorph={};current=chosen;
+        // Leaving the experiment is not a request to restart the same material.
+        // Different material uses the existing contextual harmonic entrance.
+        if(chosen!=previous){chordBase=entry.first;wendungTime=time-entry.elapsed;}
     }
-    bool harmonic=!old.active||!barryMorph.active||old.harmony.n!=barryMorph.harmony.n;
-    for(int i=0;i<old.harmony.n&&!harmonic;++i){const auto& a=old.harmony.ch[i];const auto& b=barryMorph.harmony.ch[i];
+    const auto& after=W();bool harmonic=before.n!=after.n;
+    for(int i=0;i<before.n&&!harmonic;++i){const auto& a=before.ch[i];const auto& b=after.ch[i];
         harmonic=a.root!=b.root||a.type!=b.type||a.bass!=b.bass||a.bars!=b.bars;}
     const bool bassChanged=old.active!=barryMorph.active||old.bass!=barryMorph.bass;
     if(!harmonic&&!bassChanged)return false;

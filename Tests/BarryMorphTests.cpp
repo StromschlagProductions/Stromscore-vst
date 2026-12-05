@@ -9,6 +9,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static auto state(const Generator& g){return std::make_tuple(g.hasWendung()?static_cast<int>(g.W().id):-1,g.curChord,g.curType,g.barryMorph.corridor,g.barryMorph.bass);}
  static int region(Generator& g,const Settings& s,float& t){return g.morphCorridor(s,t);}
  static bool active(const Generator& g){return g.barryMorph.active;}
+ static Tick entry(const Generator& g){return g.wendungTime;}
  static void inspect(Generator& g,const Settings& s){
   const auto* old=g.cur;g.cur=&s;
   CHECK(g.hasWendung());const auto p=g.locate(g.nowTime);
@@ -75,6 +76,16 @@ int main(int argc,char** argv){NoDenormals noDenormals;auto s=setting();
   out->clear();player->process({true,9.375,100,48000},s,1,*out);bool bass=false;
   for(int i=0;i<out->size;++i)bass|=out->events[i].out==OutBassLong&&!out->events[i].type&&out->events[i].velocity>0;
   CHECK(bass&&ExecutionTestAccess::state(*player)==idea);
+ }
+ // Exiting into the same ordinary catalog idea is not a new performance.
+ {int matched=0;for(int seed=0;seed<32&&matched<4;++seed){s=setting();s.seed=seed;s.x=.35f;s.y=.45f;s.z=.3f;
+   auto base=std::make_unique<Generator>();auto out=std::make_unique<EventList>();for(int sample=0;sample<10*28800;sample+=512){out->clear();base->process({true,sample/28800.,100,48000},s,std::min(512,10*28800-sample),*out);}
+   for(float x:{.3f,.35f,.4f,.45f,.5f})for(float y:{.4f,.45f,.5f,.6f}){auto target=s;target.x=x;target.y=y;float t=0;if(ExecutionTestAccess::region(*base,target,t))continue;
+    auto player=std::make_unique<Generator>(*base);const auto entry=ExecutionTestAccess::entry(*player);const auto old=ExecutionTestAccess::state(*player);
+    out->clear();player->process({true,10,100,48000},target,1,*out);const auto now=ExecutionTestAccess::state(*player);
+    if(!ExecutionTestAccess::active(*player)&&std::get<0>(now)==std::get<0>(old)){CHECK(ExecutionTestAccess::entry(*player)==entry);CHECK(std::get<1>(now)==std::get<1>(old));++matched;}
+   }
+  }CHECK(matched>=4);
  }
  // One existing deadline, not a delayed/debounced second transition stage.
  for(int grid=0;grid<4;++grid)for(int route:{2,12}){s=setting();s.change=grid;s.mute[kGegenstimme]=true;const auto moving=render(s,route,3600,32),still=render(s,route==2?3:13,3600,32);
