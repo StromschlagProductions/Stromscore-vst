@@ -222,10 +222,15 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "Revision11GuiTests.h"
 #include "CustomJamProcessorTests.h"
 #include "RoleReentryProcessorTests.h"
+#include "TransportProcessorTests.h"
+#include "TooltipPreferenceTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc==2&&std::string(argv[1])=="--transport")return testTransportProcessor();
+    if(argc==2&&std::string(argv[1])=="--tooltips-gui")return testTooltipPreferenceGui();
+    if(argc==3&&std::string(argv[1])=="--tooltip-pref")return testTooltipPreferenceRead(std::string(argv[2])=="1");
     if(argc==2&&std::string(argv[1])=="--role-reentry")return testRoleReentryProcessor();
     if(argc>=2&&std::string(argv[1])=="--custom-jam")return testCustomJamProcessor();
     if(argc>=2&&std::string(argv[1])=="--custom-jam-gui")return testCustomJamGui(argc>2?argv[2]:nullptr);

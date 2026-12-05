@@ -108,7 +108,7 @@ jobs:
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
-          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests ExpressionTests
+          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests ExpressionTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -136,12 +136,12 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|MusicalExpression|ExpressionReferenceData|Processor(StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|MusicalExpression|ExpressionReferenceData|Processor(Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 41) { throw "Erwartet: genau 41 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 44) { throw "Erwartet: genau 44 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }

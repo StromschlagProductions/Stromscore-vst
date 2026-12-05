@@ -67,8 +67,8 @@ const composition::Interpretation& activeInterpretation()const{return interpreta
 
 private:
 musicaltime::Tick interpretationSpanEnd(musicaltime::Tick at)const{
-    const auto bar=musicaltime::sixteenth*meter.len,phrase=bar*phraseBars;
-    return phrase*(floorDiv((at+2*bar).value,phrase.value)+1);
+    const auto bar=musicaltime::sixteenth*meter.len;
+    return phraseBegin(phraseOf(at+2*bar)+1);
 }
 bool interpretationFocus()const{return activeFavorite.valid()||interpretationNeedsEntry||nowTime<interpretationHarmonyUntil;}
 int interpretationPick(const Settings& s,long long salt)const

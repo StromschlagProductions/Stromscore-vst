@@ -655,7 +655,9 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
     meterNum.store (settings.meterNum); meterDen.store (settings.meterDen);
     const bool withPreview = pPreview->load() >= 0.5f;
     if(previewRunning&&(t.playing||!withPreview)){InterpretationView view;
-        if(interpretationView.read(view)&&view.automatic==settings.automaticDevelopment&&generator.interpretationAllowed(view.idea,settings,true))generator.useInterpretationAtStart(view.idea);}
+        if(interpretationView.read(view)&&view.automatic==settings.automaticDevelopment){
+            auto idea=view.idea;if(!idea.valid&&previewGenerator.wendung()>=0&&previewGenerator.profileInUse()==settings.profile)idea=previewGenerator.captureInterpretation(settings);
+            if(generator.interpretationAllowed(idea,settings,true))generator.useInterpretationAtStart(idea);}}
     auto requestTransport=t;
     if(withPreview&&!t.playing){requestTransport.playing=true;requestTransport.ppq=previewPpq;requestTransport.bpm=hostBpm.load()>1.?hostBpm.load():120.;}
     const bool ready=t.playing?generator.interpretationContextReady(settings,t):withPreview?previewGenerator.interpretationContextReady(settings,requestTransport):true;

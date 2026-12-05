@@ -1,6 +1,6 @@
 # Entscheidungsvorlage: Fortsetzen, Seek und dieselbe Idee neu beginnen
 
-5. Dezember 2026. Grundlage: [Transportuntersuchung](TRANSPORT_BEHAVIOR_AUDIT.md) und die separat korrigierten [Zeit-/Kontextfehler](TRANSPORT_RESTART_FIXES.md). **Diese Vorlage ist noch keine implementierte Verhaltensänderung.**
+5. Dezember 2026. Grundlage: [Transportuntersuchung](TRANSPORT_BEHAVIOR_AUDIT.md) und die separat korrigierten [Zeit-/Kontextfehler](TRANSPORT_RESTART_FIXES.md). **Historische Entscheidungsvorlage: inzwischen vom Anwender freigegeben und [implementiert](TRANSPORT_SEMANTICS_IMPLEMENTATION.md). Die folgenden Gegenwartsangaben beschreiben den damaligen Entscheidungsstand.**
 
 ## Empfehlung
 
@@ -79,4 +79,4 @@ Der Export sollte einen reproduzierbaren neuen Durchlauf des ausgewählten Mater
 
 Gezielte Abnahme: eine nach Feldfahrt ausgewählte Wendung mit Motiv stoppen/fortsetzen, dieselbe Idee über Projektanfang erneut spielen, warme und kalte Seeks, Loop über null, Einstellungswechsel im Stillstand, CUSTOM und Hold, mehrere Instanzen sowie echte Live-/Exportvergleiche. Gleiche Idee, gültige Figuren und musikalisch verständliche Einstiege sind die Kriterien; keine Wechsel- oder Notenquote.
 
-**Bis zur Entscheidung bleibt die bisherige grundsätzliche STOP-/Szenen-/Motivsemantik im Produkt erhalten.**
+**Die Entscheidung ist erfolgt; der aktuelle Umsetzungs- und Prüfstand steht im [Implementierungsbericht](TRANSPORT_SEMANTICS_IMPLEMENTATION.md).**

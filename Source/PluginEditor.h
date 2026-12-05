@@ -2,20 +2,24 @@
 #include "PluginProcessor.h"
 #include "DrumEditor.h"
 #include "CustomStyleEditor.h"
+#include "UiPreferences.h"
 
 // Onboard-Hilfe: formatierter Text, scrollbar in einem Viewport (wie bei den anderen Stromschlag-Plugins)
 class HelpView : public juce::Component
 {
 public:
+    HelpView(){addAndMakeVisible(tooltips);tooltips.setButtonText(juce::String::fromUTF8("Tooltips anzeigen"));tooltips.setComponentID("show-tooltips");}
+    juce::ToggleButton tooltips;
+    void resized()override{tooltips.setBounds(14,6,230,26);}
     void setAttributed (const juce::AttributedString& s) { text = s; relayout(); }
     void setWidth (int w) { if (w != laidOutW) { laidOutW = w; relayout(); } }
-    void paint (juce::Graphics& g) override { tl.draw (g, getLocalBounds().toFloat().reduced (14.0f, 10.0f)); }
+    void paint (juce::Graphics& g) override { tl.draw (g, getLocalBounds().withTrimmedTop(36).toFloat().reduced (14.0f, 10.0f)); }
 private:
     void relayout()
     {
         const int w = juce::jmax (120, laidOutW);
         tl.createLayout (text, (float) (w - 28));
-        setSize (w, (int) std::ceil (tl.getHeight()) + 24);
+        setSize (w, (int) std::ceil (tl.getHeight()) + 60);
         repaint();
     }
     juce::AttributedString text;
@@ -503,7 +507,7 @@ private:
     juce::TextButton themeButton, helpButton;
     HelpPanel helpScroll;
     HelpView helpText;
-    juce::TooltipWindow tooltipWindow { this, 400 };
+    StromscoreTooltipWindow tooltipWindow { this };
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (StromscoreEditor)
 };

@@ -59,7 +59,7 @@ static void anchors(){
   Performance a(style,2,num,8,swing);a.move();const double bar=toQuarters(barLength(num,8)),at=7.375*bar;
   a.s.harmonyLock=true;a.play(at,at+1./28800.);auto material=a.g->harmonyLockMaterial();CHECK(material.valid);
   a.stop(at+1./28800.);Performance fresh(style,2,num,8,swing);fresh.s=a.s;fresh.s.lockedHarmony=material;
-  const double target=bar*1.375;fresh.process(true,target,1);a.process(true,target,1);
+  const double target=bar*1.375;fresh.process(true,0,1);fresh.process(true,target,1);a.process(true,target,1);
   CHECK(ExecutionTestAccess::position(*a.g,a.s,fromQuarters(target))==ExecutionTestAccess::position(*fresh.g,fresh.s,fromQuarters(target)));
   CHECK(ExecutionTestAccess::id(*a.g)==ExecutionTestAccess::id(*fresh.g));a.stop(target);fresh.stop(target);
  }

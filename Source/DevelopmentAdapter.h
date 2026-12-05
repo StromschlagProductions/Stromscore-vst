@@ -43,7 +43,7 @@ composition::MaterialReference developmentContent(composition::MaterialReference
 }
 void developmentHeard(int output,const composition::MaterialUse& use)
 {
-    if(!cur||!cur->automaticDevelopment)return;
+    if(!cur||!cur->automaticDevelopment||continuingChase)return;
     auto occurrence=use.origin;
     if(use.material.kind==composition::MaterialKind::sequence){const int slot=output==OutBassLong||output==OutBassShort?0:output==OutArp?1:output==OutCounter?2:-1;
         if(slot>=0&&sequences[slot].source){const auto cycle=sequences[slot].source->cycle();if(cycle>musicaltime::Tick{})occurrence+=cycle*std::max<int64_t>(0,(nowTime-use.origin)/cycle);}}

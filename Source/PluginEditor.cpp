@@ -732,7 +732,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     s.append (u8 ("Hilfe · v") + juce::String (PLUGIN_VERSION_TEXT) + "\n\n", juce::Font (juce::FontOptions (17.0f, juce::Font::bold)), accent);
 
     head ("Was das Plugin macht");
-    body ("Es erzeugt Musik für Untermalung in fünf Ebenen und gibt sie als MIDI aus: Fläche, Bass, Arp, Akzent und Gegenstimme, auf bis zu acht frei wählbaren MIDI-Kanälen. Die Ebenen sind für tongebende Instrumente gedacht; nur der Stich kann auf Wunsch fest auf einer Taste ein perkussives Sample spielen, etwa eine Pauke. Die Klänge kommen aus deinen eigenen Instrumenten. Die Noten sind als Ausgangspunkt gedacht, den du weiter bearbeitest. Es läuft im Takt des Projekts: Wiedergabe starten, springen oder loopen, und es spielt an der richtigen Stelle weiter. Mit dem Start der Wiedergabe beginnt eine Szene mit Einstieg, Aufbau und auf Wunsch einem Ende. Gleicher Szenenstart, Wurf, Einstellungen und Steuerungsverlauf ergeben dieselben Noten. Für eine feste Fassung die MIDI-Ausgabe aufnehmen.");
+    body ("Es erzeugt Musik für Untermalung in fünf Ebenen und gibt sie als MIDI aus: Fläche, Bass, Arp, Akzent und Gegenstimme, auf bis zu acht frei wählbaren MIDI-Kanälen. Die Ebenen sind für tongebende Instrumente gedacht; nur der Stich kann auf Wunsch fest auf einer Taste ein perkussives Sample spielen, etwa eine Pauke. Die Klänge kommen aus deinen eigenen Instrumenten. Die Noten sind als Ausgangspunkt gedacht, den du weiter bearbeitest. Es läuft im Takt des Projekts: Wiedergabe starten, springen oder loopen, und es spielt an der richtigen Stelle weiter. Ein musikalischer Neubeginn startet eine Szene mit Einstieg, Aufbau und auf Wunsch einem Ende; einfaches Anhalten und Fortsetzen behält die gültige Szene. Gleicher Szenenstart, Wurf, Einstellungen und Steuerungsverlauf ergeben dieselben Noten. Für eine feste Fassung die MIDI-Ausgabe aufnehmen.");
 
     head ("Woher die Musik kommt");
     bold ("Es verwendet keine KI. ");
@@ -782,6 +782,9 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
 
     head ("Controller (CC)");
     body ("Stromscore hört auf seinem MIDI-Eingang auf drei Controller: CC 11 für die Färbung, CC 1 für die Intensität und CC 74 für die Unruhe. Das passt zu einem Fader-Controller, wie er für Orchester-Instrumente üblich ist. Gib der Stromscore-Spur den Controller als Eingang und nimm die Fader-Bewegungen als MIDI-Part auf. Über den Knopf mit den CC-Nummern kannst du die Zuordnung ändern oder einzelne Achsen abschalten.");
+
+    head ("Anhalten, Fortsetzen und neu beginnen");
+    body ("STOP beendet klingende Noten. PLAY an derselben Position setzt eine gültige Szene mit ihren Motiven fort. Im Stillstand zum Projektanfang zurückkehren und PLAY drücken spielt die passende aktuelle Idee wieder ab ihrem ersten Akkord, ohne neuen Wurf. Ein Stil- oder Tonartwechsel im Stillstand beginnt beim nächsten PLAY neu. Positionssprünge und Loops rekonstruieren die bekannte Aufführung; bei fehlender Vorgeschichte ist nur ein kalter Einstieg möglich. Ein zweiter STOP ohne Positionsänderung ist kein eigener Plugin-Befehl. ALTERNATIVE und ZURÜCK wählen Material, sie spulen nicht zurück.");
 
     head ("Wendungen und Akkorde");
     body ("Rechts oben steht der klingende Akkord, darunter die Wendung und ihre Akkorde. Eine Wendung dauert acht Takte. Welche Wendung kommt, hängt vom Punkt im Feld ab: An jeder Stelle kommen die Wendungen in Frage, die dort gut passen. Sie stehen in der Akkord-Anzeige unter „Hier“, die passendste zuerst. Die Akkorde stehen mit deutschen Notennamen (H statt B); ein Schrägstrich zeigt einen eigenen Basston, etwa D/C.");
@@ -1130,7 +1133,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     layers[4].motifButton.setVisible (true);
     layers[4].motifButton.setClickingTogglesState (true);
     layers[4].motifButton.setButtonText ("Motiv");
-    layers[4].motifButton.setTooltip (u8 ("Gespieltes Motiv merken und im passenden harmonischen und rhythmischen Kontext wieder aufnehmen. 80s Pop-Rock verwendet sein vorhandenes Hook-Verfahren. Neuer Szenenstart leert die Motivgeschichte."));
+    layers[4].motifButton.setTooltip (u8 ("Gespieltes Motiv merken und im passenden harmonischen und rhythmischen Kontext wieder aufnehmen. 80s Pop-Rock verwendet sein vorhandenes Hook-Verfahren. Ein musikalischer Neubeginn leert die Motivgeschichte; einfaches Anhalten und Fortsetzen erhält gültige Motive."));
     motifAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "motiv", layers[4].motifButton);
     auto& melody=layers[stromscore::kMelodie];
     melody.rowLabel[1]="Linie";
@@ -1221,7 +1224,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     hardness.updateText();
     hardness.setDoubleClickReturnValue (true, 0.5);
 
-    sceneButton.setTooltip (u8 ("Aufbau: Die Szene beginnt mit dem Start der Wiedergabe. Zuerst spielt nur die Ebene des Einstiegs, die anderen folgen nacheinander auf Taktgrenzen, bis nach der eingestellten Zahl von Takten alles da ist. Dabei wird die Musik dichter. Aus: alle Ebenen setzen gleich ein."));
+    sceneButton.setTooltip (u8 ("Aufbau: Eine neue musikalische Aufführung beginnt mit dem Einstieg; einfaches Anhalten und Fortsetzen behält den bisherigen Aufbau. Zuerst spielt nur die Ebene des Einstiegs, die anderen folgen nacheinander auf Taktgrenzen, bis nach der eingestellten Zahl von Takten alles da ist. Dabei wird die Musik dichter. Aus: alle Ebenen setzen gleich ein."));
     buildBox.setTooltip (u8 ("Wie lange der Aufbau dauert: 4, 8 oder 16 Takte bis alle Ebenen spielen."));
     entryBox.setTooltip (u8 ("Womit die Szene beginnt: ein leiser Akkord der Fläche, ein Bass-Schlag, ein Puls in Vierteln, das Arpeggio, ein Akzent in der Stille, die Gegenstimme oder alles zugleich. Danach folgen die verwandten Ebenen. Auto würfelt passend zu Genre und Stimmung, nur aus Ebenen, die gerade spielen können."));
     diceButton.setTooltip (u8 ("Neuer Wurf für den nächsten Szenenstart: Einstieg bei Auto und Motiv der Gegenstimme. Die laufende Szene behält ihren Wurf. Vorhören aus/ein oder DAW neu starten. Gleicher Wurf, gleiches Ergebnis; mit Projekt gespeichert."));
@@ -1285,10 +1288,13 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     content.addAndMakeVisible (themeButton);
 
     helpButton.setButtonText ("?");
+    helpButton.setComponentID("help-button");
     helpButton.setTooltip (u8 ("Hilfe: Einrichten und was machen die Regler?"));
     helpButton.onClick = [this] { setDrumView(false);helpScroll.setVisible (! helpScroll.isVisible()); };
     content.addAndMakeVisible (helpButton);
 
+    helpText.tooltips.setToggleState(StromscoreUiPreferences::instance().tooltipsEnabled(),juce::dontSendNotification);
+    helpText.tooltips.onClick=[this]{StromscoreUiPreferences::instance().setTooltipsEnabled(helpText.tooltips.getToggleState());};
     helpScroll.setViewedComponent (&helpText, false);
     helpScroll.setScrollBarsShown (true, false);
     helpScroll.setVisible (false);
@@ -1500,6 +1506,7 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    helpText.tooltips.setToggleState(StromscoreUiPreferences::instance().tooltipsEnabled(),juce::dontSendNotification);
     if(rememberFeedback>0&&--rememberFeedback==0)rememberButton.setToggleState(false,juce::dontSendNotification);
     const bool isCustom=juce::roundToInt(processor.apvts.getRawParameterValue("komponist")->load())==8;
     const float displayedUnrest=processor.apvts.getRawParameterValue(isCustom?"customUnruhe":"unruhe")->load();if(pad.z!=displayedUnrest){pad.z=displayedUnrest;pad.repaint();}
@@ -1753,6 +1760,7 @@ void StromscoreEditor::applyTheme()
     drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     customView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     themeButton.setButtonText (theme.dark ? "Look: Dunkel" : "Look: Hell");
+    helpText.tooltips.setColour(juce::ToggleButton::textColourId,theme.text);
     helpText.setAttributed (buildHelp (theme.text, theme.accent, theme.dim));
     helpScroll.fill = theme.panel;
     helpScroll.edge = theme.line;
