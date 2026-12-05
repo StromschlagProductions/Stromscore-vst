@@ -1,0 +1,1193 @@
+[
+  {
+    "application": 1,
+    "family": "minor_colour_voice",
+    "kind": "colour_voice",
+    "existing_reference": true,
+    "source": {
+      "id": 30001,
+      "name": "JB-H01 – Ein-Akkord-Ostinato: Moll-Dur7",
+      "xy": [
+        0.08,
+        0.03
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "MinMaj7",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30002,
+      "name": "JB-H02 – Ein-Akkord: Moll mit Sexte",
+      "xy": [
+        0.24,
+        0.1
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min6",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "minor_colour_voice",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "MinMaj7",
+        "Min7",
+        "Min6"
+      ],
+      "guide": [
+        11,
+        10,
+        9
+      ],
+      "common": [
+        0,
+        3,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.75,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [
+        {
+          "period_ticks": 0,
+          "rest_ticks": 0
+        }
+      ],
+      "phase": "scene_phrase",
+      "entry": "join_metric_cell",
+      "reference": "Accepted 3c1ced0: common minor triad, chromatic colour voice; intermediate minor seventh from H26 slot 0, not its complete progression."
+    }
+  },
+  {
+    "application": 2,
+    "family": "tonic_bass_articulation",
+    "kind": "articulation",
+    "existing_reference": true,
+    "source": {
+      "id": 30002,
+      "name": "JB-H02 – Ein-Akkord: Moll mit Sexte",
+      "xy": [
+        0.24,
+        0.1
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min6",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30007,
+      "name": "JB-H07 – Moll mit tiefer Terzfarbe",
+      "xy": [
+        0.35,
+        0.45
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj7",
+          "bars": 4,
+          "bass": 8
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "tonic_bass_articulation",
+      "operation": "articulation",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [
+        {
+          "period_ticks": 0,
+          "rest_ticks": 0
+        },
+        {
+          "period_ticks": 3840,
+          "rest_ticks": 0
+        },
+        {
+          "period_ticks": 1920,
+          "rest_ticks": 240
+        }
+      ],
+      "phase": "scene_phrase",
+      "entry": "join_metric_cell",
+      "reference": "Accepted 3c1ced0: held, bar pulse, half-note cell with sixteenth breath; timely entry followed by existing scene-relative metric phase."
+    }
+  },
+  {
+    "application": 3,
+    "family": "regular_harmonic_entry",
+    "kind": "regular",
+    "existing_reference": true,
+    "source": {
+      "id": 30010,
+      "name": "JB-H10 – Moll-Plagal Cm–Fm–Cm",
+      "xy": [
+        0.1,
+        0.25
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30026,
+      "name": "JB-H26 – Moll-Septakkord-Kette",
+      "xy": [
+        0.24,
+        0.28
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min7",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min7",
+          "bars": 4,
+          "bass": 5
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "regular_harmonic_entry",
+      "operation": "regular",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "join_metric_cell",
+      "reference": "Accepted control: ordinary contextual harmonic entry; no extra morph states."
+    }
+  },
+  {
+    "application": 4,
+    "family": "closing_third",
+    "kind": "colour_voice",
+    "existing_reference": false,
+    "source": {
+      "id": 30010,
+      "name": "JB-H10 – Moll-Plagal Cm–Fm–Cm",
+      "xy": [
+        0.1,
+        0.25
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30036,
+      "name": "JB-H36 – Moll-Schluss mit Aufhellung",
+      "xy": [
+        0.35,
+        0.3
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "closing_third",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Min",
+        "Maj"
+      ],
+      "guide": [
+        3,
+        4
+      ],
+      "common": [
+        0,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.5,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "H10/H36: only the final two-bar field changes minor third to major third; preceding i/iv fields are identical.",
+      "guide_motion": "stepwise"
+    }
+  },
+  {
+    "application": 5,
+    "family": "bright_colour_exchange",
+    "kind": "colour_voice",
+    "existing_reference": false,
+    "source": {
+      "id": 30003,
+      "name": "JB-H03 – Ein-Akkord: Dur mit None (add9)",
+      "xy": [
+        0.8,
+        0.2
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Add9",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30004,
+      "name": "JB-H04 – Ein-Akkord: Dur-Septime weit",
+      "xy": [
+        0.75,
+        0.15
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj7",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "bright_colour_exchange",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Add9",
+        "Maj7"
+      ],
+      "guide": [
+        2,
+        11
+      ],
+      "common": [
+        0,
+        4,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.5,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "H03/H04: authorised ninth to major seventh exchange over the same major triad, not an invented intermediate cluster.",
+      "guide_motion": "nearest"
+    }
+  },
+  {
+    "application": 6,
+    "family": "lydian_colour_entry",
+    "kind": "colour_voice",
+    "existing_reference": false,
+    "source": {
+      "id": 30004,
+      "name": "JB-H04 – Ein-Akkord: Dur-Septime weit",
+      "xy": [
+        0.75,
+        0.15
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj7",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30042,
+      "name": "JB-H42 – Heller Schimmer",
+      "xy": [
+        0.85,
+        0.2
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Major7Sharp11",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "lydian_colour_entry",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Maj7",
+        "Major7Sharp11"
+      ],
+      "guide": [
+        -1,
+        6
+      ],
+      "common": [
+        0,
+        4,
+        7,
+        11
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.5,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "H04/H42: existing sharp-eleventh colour enters/leaves above the held major-seventh field.",
+      "guide_motion": "add_remove"
+    }
+  },
+  {
+    "application": 7,
+    "family": "gentle_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30004,
+      "name": "JB-H04 – Ein-Akkord: Dur-Septime weit",
+      "xy": [
+        0.75,
+        0.15
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj7",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30006,
+      "name": "JB-H06 – Dur-Pendel Grund–Quinte",
+      "xy": [
+        0.7,
+        0.35
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj7",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 7,
+          "type": "Maj7",
+          "bars": 4,
+          "bass": 7
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "gentle_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassHeld",
+          "pad": "PadHeld",
+          "arp": "ArpUp",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        }
+      ]
+    }
+  },
+  {
+    "application": 8,
+    "family": "gentle_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30003,
+      "name": "JB-H03 – Ein-Akkord: Dur mit None (add9)",
+      "xy": [
+        0.8,
+        0.2
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Add9",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30011,
+      "name": "JB-H11 – Dur-Ostinato mit Pedal c",
+      "xy": [
+        0.8,
+        0.3
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Add9",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Maj7",
+          "bars": 4,
+          "bass": 0
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "gentle_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassHeld",
+          "pad": "PadHeld",
+          "arp": "ArpUp",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        }
+      ]
+    }
+  },
+  {
+    "application": 9,
+    "family": "circling_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30007,
+      "name": "JB-H07 – Moll mit tiefer Terzfarbe",
+      "xy": [
+        0.35,
+        0.45
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj7",
+          "bars": 4,
+          "bass": 8
+        }
+      ]
+    },
+    "target": {
+      "id": 30034,
+      "name": "JB-H34 – Terzkette abwärts",
+      "xy": [
+        0.3,
+        0.5
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj7",
+          "bars": 2,
+          "bass": 8
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 2,
+          "bass": 5
+        },
+        {
+          "root": 1,
+          "type": "Maj7",
+          "bars": 2,
+          "bass": 1
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "circling_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        }
+      ]
+    }
+  },
+  {
+    "application": 10,
+    "family": "circling_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30019,
+      "name": "JB-H19 – Phrygisches Pendel",
+      "xy": [
+        0.15,
+        0.55
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "Maj7",
+          "bars": 4,
+          "bass": 1
+        }
+      ]
+    },
+    "target": {
+      "id": 30020,
+      "name": "JB-H20 – Schnelles Phrygisch-Pendel",
+      "xy": [
+        0.15,
+        0.75
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 1
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 1
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "circling_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        }
+      ]
+    }
+  },
+  {
+    "application": 11,
+    "family": "circling_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30018,
+      "name": "JB-H18 – Quint-Pedal c–g (mit Linie oder als leerer Klang)",
+      "xy": [
+        0.25,
+        0.55
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Fifth",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    },
+    "target": {
+      "id": 30013,
+      "name": "JB-H13 – Halbton-Pendel mM7",
+      "xy": [
+        0.3,
+        0.6
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "MinMaj7",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "MinMaj7",
+          "bars": 4,
+          "bass": 1
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "circling_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadHeld",
+          "arp": "ArpCircle",
+          "rhythm": 18
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        }
+      ]
+    }
+  },
+  {
+    "application": 12,
+    "family": "dramatic_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30013,
+      "name": "JB-H13 – Halbton-Pendel mM7",
+      "xy": [
+        0.3,
+        0.6
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "MinMaj7",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "MinMaj7",
+          "bars": 4,
+          "bass": 1
+        }
+      ]
+    },
+    "target": {
+      "id": 30014,
+      "name": "JB-H14 – Tritonus-Pendel Moll",
+      "xy": [
+        0.2,
+        0.65
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 6,
+          "type": "Min",
+          "bars": 4,
+          "bass": 6
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "dramatic_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadStaccato",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadGated",
+          "arp": "ArpCircle",
+          "rhythm": 13
+        }
+      ]
+    }
+  },
+  {
+    "application": 13,
+    "family": "dramatic_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30041,
+      "name": "JB-H41 – Schwerer Plagalschritt",
+      "xy": [
+        0.2,
+        0.8
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 4,
+          "bass": 5
+        }
+      ]
+    },
+    "target": {
+      "id": 1003,
+      "name": "JB-H40 – Wuchtiges Moll-Pedal",
+      "xy": [
+        0.15,
+        0.85
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 8,
+          "bass": null
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "dramatic_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadStaccato",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadGated",
+          "arp": "ArpCircle",
+          "rhythm": 13
+        }
+      ]
+    }
+  },
+  {
+    "application": 14,
+    "family": "dramatic_texture",
+    "kind": "texture",
+    "existing_reference": false,
+    "source": {
+      "id": 30027,
+      "name": "JB-H27 – Quintaufstieg hell",
+      "xy": [
+        0.9,
+        0.65
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 7
+        },
+        {
+          "root": 2,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 2
+        },
+        {
+          "root": 9,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 9
+        }
+      ]
+    },
+    "target": {
+      "id": 30045,
+      "name": "JB-H45 – Triumph über Pedal",
+      "xy": [
+        0.9,
+        0.8
+      ],
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 4,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 4,
+          "bass": 0
+        }
+      ]
+    },
+    "interpretation": {
+      "id": "dramatic_texture",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M3: existing stock AUTO performers and canonical movement-only JB-R18/R14/R03/R13. Ordered accompaniment interpretation, not a transcription or mandatory density quota.",
+      "stock_styles": [
+        {
+          "bass": "BassQuarter",
+          "pad": "PadPulse",
+          "arp": "ArpCircle",
+          "rhythm": 14
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadStaccato",
+          "arp": "ArpCircle",
+          "rhythm": 3
+        },
+        {
+          "bass": "BassEighth",
+          "pad": "PadGated",
+          "arp": "ArpCircle",
+          "rhythm": 13
+        }
+      ]
+    }
+  }
+]

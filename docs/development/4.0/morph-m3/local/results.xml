@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="10"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="130"
+	timestamp="2026-12-05T21:07:49"
+	>
+	<testcase name="MusicalOpening" classname="MusicalOpening" time="10.8175" status="run">
+		<properties/>
+		<system-out>Musical opening: eight styles, Y0-20, extreme unrest, exact gates, Hold, keys, jumps, allocations and block partitions passed
+</system-out>
+	</testcase>
+	<testcase name="BarryMorph" classname="BarryMorph" time="12.3499" status="run">
+		<properties/>
+		<system-out>Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphUnrest" classname="MusicalMorphUnrest" time="16.211" status="run">
+		<properties/>
+		<system-out>Musical morph unrest: complete XY-map independent of Z; both AUTO families in all twelve keys at Z 0/30/60/80/100; reverse/jump/corner/transport/blocks; exact existing deadline, native colour/extreme execution, manual/Follow, physical ownership and allocation guards passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM3" classname="MusicalMorphM3" time="56.6973" status="run">
+		<properties/>
+		<system-out>M3 colour and AUTO texture fields: twelve keys, suffix-only third, bright ninth/seventh and added #11, reverse/jump, Z0/50/100, blocks, physical ownership and manual Bass passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalTransitionData" classname="MusicalTransitionData" time="1.51822" status="run">
+		<properties/>
+		<system-out>.........................................
+----------------------------------------------------------------------
+Ran 41 tests in 1.418s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="HarmonyLock" classname="HarmonyLock" time="18.7962" status="run">
+		<properties/>
+		<system-out>8 styles x12 keys: frozen actual harmony under full XYZ movement, full component identity, balanced MIDI, no callback allocations, fresh restore/unlock passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHarmonyLock" classname="ProcessorHarmonyLock" time="0.711885" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBarryMorph" classname="ProcessorBarryMorph" time="1.58823" status="run">
+		<properties/>
+		<system-out>Barry morph processor: 24 real zero/moderate/extreme-unrest field-drive/live/export cases, Swing, optional foreground, allocation/ownership, GUI harmonic state and held-bridge project restore passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalMorphM3" classname="ProcessorMusicalMorphM3" time="6.75082" status="run">
+		<properties/>
+		<system-out>M3 processor: 48 actual APVTS AUTO field-drive cases, Z0/50/100, all keys, CC, Swing/foreground, real file/live equality, ownership/allocation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalOpening" classname="ProcessorMusicalOpening" time="5.20702" status="run">
+		<properties/>
+		<system-out>Musical opening: 48 actual APVTS drive/live/export cases at low/high intensity and extreme unrest passed
+</system-out>
+	</testcase>
+</testsuite>

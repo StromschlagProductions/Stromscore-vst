@@ -1,0 +1,20 @@
+{
+  "implementation_commit": "303f158095d7e8fa4afee4baf669853d0f6ca9c9",
+  "source_tree": "8641da323b381ef70f7c869e295bd4dd0119d1ff",
+  "data_tree": "d9234d82cac2d4a4ee4c3a2bd23ea82c33239d42",
+  "local_groups": 10,
+  "failed": 0,
+  "skipped": 0,
+  "new_processor_cases": 48,
+  "legacy_morph_processor_cases": 24,
+  "musical_opening_processor_cases": 48,
+  "legacy_exact_midi_cc_streams": 108,
+  "other_profile_exact_midi_cc_streams": 35,
+  "data_authoring_cases": 41,
+  "baseline": "1930d5d",
+  "reference": "3c1ced0",
+  "new_listening_examples": 28,
+  "notes": "Targeted local validation; no full Linux/sanitizer cycle. Actual musical assessment remains pending.",
+  "m2_probe_sha256": "e1b2a18f4c30002d4d8a9beadd36ffa88505b355da7880cd593aa45509241bc6",
+  "m3_probe_sha256": "8ac30101117bd4d3b36042a4bd1fc6db242c38d0ac860041728334e7a1fd5020"
+}
