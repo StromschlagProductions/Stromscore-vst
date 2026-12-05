@@ -17,7 +17,10 @@ static int testMusicalOpeningProcessor()
   host.playing=false;q.processBlock(audio,messages);
   for(auto event:messages)CHECK(!event.getMessage().isNoteOn());
   host.playing=true;
-  auto file=q.renderMidiFile(24);auto stream=file.createInputStream();juce::MidiFile midi;CHECK(stream&&midi.readFrom(*stream));
+  auto file=q.renderMidiFile(24);auto stream=file.createInputStream();juce::MidiFile midi;
+  // Compare actual exported events, without JUCE synthesising extra note-offs
+  // after reordering simultaneous zero-tick on/off pairs during import.
+  CHECK(stream&&midi.readFrom(*stream,false));
   for(int tr=0;tr<midi.getNumTracks();++tr)for(int i=0;i<midi.getTrack(tr)->getNumEvents();++i){const auto& m=midi.getTrack(tr)->getEventPointer(i)->message;add(exported,m,std::llround(m.getTimeStamp()));}
   const int end=24*115200;
   for(int at=0;at<end;at+=512){host.ppq=at/28800.;messages.clear();{NoAllocations cpp;NoCHeap heap;q.processBlock(audio,messages);}collect(messages,ledger);

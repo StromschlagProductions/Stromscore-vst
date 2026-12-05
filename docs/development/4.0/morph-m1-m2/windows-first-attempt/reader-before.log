@@ -1,0 +1,4 @@
+Musical opening mismatch style=1 y=0 swing=0 live=964 export=967
+live tick=9600 type=1 channel=1 note=62 value=40
+export tick=9600 type=0 channel=1 note=62 value=0
+/workspace/work/stromscore-final/Tests/MusicalOpeningProcessorTests.h:33: live==exported&&!live.empty()

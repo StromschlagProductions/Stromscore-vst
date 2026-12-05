@@ -1,0 +1,14 @@
+{
+  "run": 47551148803,
+  "ctest_passed": 49,
+  "ctest_failed": 1,
+  "failing_test": "ProcessorMusicalOpening",
+  "live_message_count": 964,
+  "raw_file_message_count": 964,
+  "synthetic_extra_reader_note_offs": 3,
+  "original_smf_note_ons": 243,
+  "original_smf_note_offs": 243,
+  "original_smf_balanced": true,
+  "engine_source_unchanged": true,
+  "correction": "readFrom(stream,false): do not synthesise note-off messages not present in the file"
+}
