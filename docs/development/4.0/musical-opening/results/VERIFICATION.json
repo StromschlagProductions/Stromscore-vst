@@ -99,7 +99,8 @@
     "status": "same failure on reference and changed build",
     "expression": "hi - lo >= 4 && lo >= 40 && hi <= 110",
     "line": 601,
-    "runtime_cc_changed": false
+    "expression_curves_changed": false,
+    "independent_cc_fix": "Immediate refresh now targets only the affected physical channels; see followup.cc_sampling. This is separate from the pre-existing legacy range expectation."
   },
   "source_files_sha256": {
     "Interpretation.h": "ef776cb2725b42f58846dc68ccf93b7e37d27cdae10dddb96a27626f958673cd",
@@ -223,5 +224,41 @@
     "ProcessorCustomJam": "passed",
     "ProcessorMusicalOpening": "48 cases passed",
     "LIVE": "nine groups passed"
+  },
+  "final_windows": {
+    "status": "passed; qualified DEV listening artifact, musical hearing approval pending",
+    "commit": "89c3a07ce3775a97e429abab3ef24eb86f6cc9e2",
+    "runtime_fix_commit": "474a3a55b51fa2b9624c5b0babd24279414ee2b4",
+    "run": 47488316427,
+    "run_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47488316427",
+    "run_conclusion": "success",
+    "windows_ctest": {
+      "passed": 39,
+      "total": 39,
+      "failures": 0,
+      "skipped": 0
+    },
+    "actual_live_groups": 9,
+    "pluginval_strictness": 8,
+    "package_validator_unit_tests": 7,
+    "downloaded_package_validation": [
+      "original published SHA256 matches",
+      "ZIP CRC",
+      "safe VST3 bundle layout",
+      "PE AMD64",
+      "module version 4.0"
+    ],
+    "zip_file": "Stromscore-v4.0-DEV-89c3a07-Windows-VST3.zip",
+    "zip_bytes": 3492613,
+    "zip_sha256": "6c8ce67a937d63a4cb7edf48d325171905de2f582a8c568489a2501130a5be9a",
+    "artifact_id": 15919697895,
+    "download_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47488316427/artifacts/15919697895",
+    "checks_artifact_id": 15919588295,
+    "pluginval_artifact_id": 15919513323,
+    "source_tree": "11091d9a88d167239b4699f45f135b182b6c53ec",
+    "data_tree": "8c8b85fa54433988246710845b60e84004d24cf3",
+    "full_linux_sanitizer_cycle": false,
+    "known_legacy_failure": "Old monolithic Engine CC-range expectation, also reproduced on unchanged 9c4022c; outside targeted DEV gate; not hidden.",
+    "release_or_tag_created": false
   }
 }

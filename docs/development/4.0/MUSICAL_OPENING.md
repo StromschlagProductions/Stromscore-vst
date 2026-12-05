@@ -46,7 +46,7 @@ Der erste Windows-Lauf von `702a022` baute das Plugin erfolgreich; pluginval Str
 
 2. Ein Einsatz einer anderen Rolle konnte sofortige CC-Abfragen aller Kanäle auslösen. Dadurch änderten sich bei unterschiedlicher Dichte die CC-Zeitpunkte einer ansonsten identisch gespielten Stimme. Die Sofortbenachrichtigung enthält nun die betroffenen physischen Kanäle statt eines globalen Bool. Der vorhandene periodische CC-Takt, Kurven, Bereiche und musikalischen Ausdrucksregeln bleiben gleich. Gemeinsames Routing bleibt kanalweise gemeinsam geregelt. Der identische-performer/identische-CC-Vertrag besteht jetzt bei allen acht Stilen; Ausdrucks-, Block-, Live-/Export- und tatsächliche Zwei-Instanzen-LIVE-Prüfungen bestehen lokal.
 
-Keine neue Ausdrucksautomatik und keine zusätzliche Besitz-/Planungsarchitektur. Der Windows-Workflow wird auf dem korrigierten Commit erneut vollständig im DEV-Prüfumfang ausgeführt.
+Keine neue Ausdrucksautomatik und keine zusätzliche Besitz-/Planungsarchitektur. Der zweite Windows-Workflow ist auf dem korrigierten Stand `89c3a07` vollständig im DEV-Prüfumfang bestanden; dieser Stand wird zur Hörabnahme bereitgestellt.
 
 ## Tatsächliche musikalische Vergleiche
 
@@ -98,9 +98,27 @@ Der Färbungsmodus gehört zum vorhandenen musikalischen Inhaltshash. Seine Änd
 - Tests, die die entfernte Ruhezone oder pauschalen Profilfarbschutz ausdrücklich verlangten, sind auf die neue Funktion angepasst. Die physische Tonbindungsprüfung verwendet eine tatsächlich gemeinsame aufgenommene Harmonie plus explizites PadHeld; zwei nach dem Hashwechsel unabhängige Aufnahmen müssen nicht zufällig dieselbe klingende Taste anbieten.
 - Windows-DEV-Workflow um die beiden gezielten Prüfungen erweitert: **39** statt 37 Tests, weiterhin echte LIVE-Integration, Paketprüfung und pluginval Strictness 8. Kein Release-Workflow und kein Tag.
 
-Zusatzbefund: Der alte monolithische `Engine`-Test stoppt an Zeile 601 bei einer CC-Erwartung `40..110`. Derselbe Fehler ist mit unverändertem Source und Test aus `9c4022c` reproduziert. Das ist keine neue Regression dieser Öffnung. Die CC-Engine bleibt ausdrücklich unangetastet; ihre aktuelle Funktion wird durch die neuen echten Processor-/Exportvergleiche und die vorhandenen Ausdruckstests geprüft. Es wird kein vollständig grüner Gesamttest behauptet.
+Zusatzbefund: Der alte monolithische `Engine`-Test stoppt an Zeile 601 bei einer CC-Erwartung `40..110`. Derselbe Fehler ist mit unverändertem Source und Test aus `9c4022c` reproduziert. Das ist keine neue Regression dieser Öffnung. Die mathematischen CC-Kurven und Bereichsregeln werden dafür nicht verändert. Davon unabhängig wurde die oben beschriebene kanalübergreifende Sofortabfrage gezielt korrigiert; ihre aktuelle Funktion wird durch die neuen echten Processor-/Exportvergleiche und die vorhandenen Ausdruckstests geprüft. Es wird kein vollständig grüner Gesamttest behauptet.
 
 Die endgültigen lokalen und Windows-Prüfergebnisse werden im Abschlussnachweis unter `musical-opening/results/` gesichert. Umfassende unveränderte Linux-/Sanitizer-Zyklen werden nicht erneut gestartet.
+
+## Geprüfter Windows-DEV-Testbuild
+
+**Build `89c3a07`**, Lauf [47488316427](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47488316427), abschließender Workflowstatus **success**. Der spätere Abschlusscommit ergänzt nur diese Nachweise; Produkt und Katalog bleiben identisch.
+
+- **39/39** gezielte Windows-Tests, keine Fehler und keine übersprungenen Tests. Das tatsächliche JUnit-XML wurde geprüft, nicht allein die Schrittdarstellung.
+- **9/9** echte bidirektionale LIVE-Prüfgruppen mit zwei Plugininstanzen.
+- **pluginval Strictness 8**: vollständiger SUCCESS-Abschluss, kein Fehlermarker.
+- **7/7** Paketprüfer-Tests; VST3-Versionsprüfung und Installationsprüfung bestanden.
+- Tatsächlich heruntergeladenes ZIP: veröffentlichte SHA-256 vor erneuter Prüfung abgeglichen; CRC, sichere Bundle-Struktur, Windows AMD64 und Modulversion 4.0 bestätigt.
+
+[Windows-x64-VST3-DEV herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47488316427/artifacts/15919697895). GitHub liefert ein Artefakt-ZIP mit dem eigentlichen Installations-ZIP und seiner `.sha256`-Datei. Das innere ZIP heißt `Stromscore-v4.0-DEV-89c3a07-Windows-VST3.zip`.
+
+SHA-256 des Installations-ZIP: `6c8ce67a937d63a4cb7edf48d325171905de2f582a8c568489a2501130a5be9a`.
+
+[Maschinenlesbarer Abschlussnachweis](musical-opening/results/WINDOWS_VERIFICATION.json), [native Windows-Testdaten](musical-opening/results/windows-results.xml.gz), [LIVE-Protokoll](musical-opening/results/windows-live-results.json), [pluginval-Protokolle](musical-opening/results/windows-pluginval.json.gz), [vollständiges Workflowprotokoll](musical-opening/results/windows-workflow.log.gz). Quell- und Katalogbaum stimmen mit dem ausgecheckten Buildcommit überein. Das frühere fehlerhafte Paket `702a022` wird ausdrücklich nicht empfohlen.
+
+Die vorher dokumentierte alte monolithische Engine-Testabweichung bleibt offen; sie ist nicht Teil dieser 39 gezielten Windows-Tests. Kein vollständiger Linux-/Sanitizer-Zyklus und keine vollständige globale Abnahme werden behauptet. Keine Änderung des offiziellen Releases 4.0, kein Tag und keine Homepage-Änderung. Die praktische musikalische Bewertung erfolgt durch den Anwender.
 
 ## Hörtest in Studio One
 
