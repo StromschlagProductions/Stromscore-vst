@@ -8,6 +8,13 @@ using namespace stromscore;
 static void point(Settings& s,int route,double q){
  const auto triangle=[](double q){const auto f=std::fmod(std::max(0.,q-8),64.)/32.;return float(f<=1?f:2-f);};
  float t=route%10==0?std::clamp(float((q-8)/56),0.f,1.f):route%10==1?triangle(q):route%10==2?(q<8.375?0.f:q<20.375?1.f:q<32.375?0.f:1.f):0.f;
+ if(route/10>=9){
+  static constexpr int pairs[][2]={{30010,30036},{30003,30004},{30004,30042},{30004,30006},{30003,30011},{30018,30013},{30013,30014},{30019,30020},{1003,30041},{30027,30046},{30044,30045},{30007,30034},{30029,30030}};
+  const int pair=route/10-9;if(pair>=int(std::size(pairs)))return;const auto profile=composition::ProfileId::johnBarry;
+  const auto& a=wendungAt(GenreScore,wendungIndex(GenreScore,static_cast<WendungId>(pairs[pair][0]),profile),profile);
+  const auto& b=wendungAt(GenreScore,wendungIndex(GenreScore,static_cast<WendungId>(pairs[pair][1]),profile),profile);
+  s.x=a.x+(b.x-a.x)*t;s.y=a.y+(b.y-a.y)*t;s.z=a.z+(b.z-a.z)*t;return;
+ }
  switch(route/10){
  case 0:s.x=.08f+.16f*t;s.y=.03f+.07f*t;s.z=.20f-.02f*t;break;
  case 1:s.x=.24f+.11f*t;s.y=.10f+.35f*t;s.z=.18f+.12f*t;break;

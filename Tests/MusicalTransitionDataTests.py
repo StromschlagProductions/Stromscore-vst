@@ -7,7 +7,13 @@ class TransitionData(unittest.TestCase):
  def reject(self,edit):
   edit(self.data)
   with self.assertRaises((m.ValidationError,m.harmony.ValidationError)):m.validate(self.data)
- def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),3);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+ def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),6);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+ def test_colour_motion_required(self):self.reject(lambda d:d['families'][4].__setitem__('guide_motion','stepwise'))
+ def test_no_invented_colour(self):self.reject(lambda d:d['families'][5]['guide'].__setitem__(1,5))
+ def test_late_field_mask(self):
+  a=self.data['applications'][3];hd=m.harmony.load(m.ROOT/'data/harmony');self.assertEqual(m.colour_slots(a,hd),4)
+ def test_extension_mask(self):
+  a=self.data['applications'][5];hd=m.harmony.load(m.ROOT/'data/harmony');self.assertEqual(m.colour_slots(a,hd),1)
  def test_unknown_type(self):self.reject(lambda d:d['families'][0]['colours'].__setitem__(1,'AlmostMinor7'))
  def test_colour_policies(self):
   for policy in ('explicit','explicit_with_unrest','source'):

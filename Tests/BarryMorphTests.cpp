@@ -9,6 +9,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static auto state(const Generator& g){return std::make_tuple(g.hasWendung()?static_cast<int>(g.W().id):-1,g.curChord,g.curType,g.musicalMorph.corridor,g.musicalMorph.bass);}
  static int region(Generator& g,const Settings& s,float& t){return g.morphCorridor(s,t);}
  static auto context(Generator& g,const Settings& s){return std::make_tuple(g.padType(g.W().ch[0].type,s.z),g.protectedColoration(),g.rissAvailable(s));}
+ static Wendung projection(const Generator& g){return g.W();}
  static bool active(const Generator& g){return g.musicalMorph.active;}
  static Tick entry(const Generator& g){return g.wendungTime;}
  static void inspect(Generator& g,const Settings& s){

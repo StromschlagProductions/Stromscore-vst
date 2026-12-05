@@ -1,34 +1,247 @@
 {
   "schema_version": 1,
-  "geometry": {"selection_space": "xy", "weights_squared": [1.0, 0.49, 0.64], "radius_squared_ratio": 0.25},
+  "geometry": {
+    "selection_space": "xy",
+    "weights_squared": [
+      1.0,
+      0.49,
+      0.64
+    ],
+    "radius_squared_ratio": 0.25
+  },
   "families": [
     {
-      "id": "minor_colour_voice", "operation": "colour_voice", "meters": [[4, 4]],
-      "colours": ["MinMaj7", "Min7", "Min6"], "guide": [11, 10, 9], "common": [0, 3, 7],
-      "base_selection": "terminal_state", "target_at": 0.75, "coloration": "explicit_with_unrest",
-      "bass_cells": [{"period_ticks": 0, "rest_ticks": 0}],
-      "phase": "scene_phrase", "entry": "join_metric_cell",
+      "id": "minor_colour_voice",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "MinMaj7",
+        "Min7",
+        "Min6"
+      ],
+      "guide": [
+        11,
+        10,
+        9
+      ],
+      "common": [
+        0,
+        3,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.75,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [
+        {
+          "period_ticks": 0,
+          "rest_ticks": 0
+        }
+      ],
+      "phase": "scene_phrase",
+      "entry": "join_metric_cell",
       "reference": "Accepted 3c1ced0: common minor triad, chromatic colour voice; intermediate minor seventh from H26 slot 0, not its complete progression."
     },
     {
-      "id": "tonic_bass_articulation", "operation": "articulation", "meters": [[4, 4]],
-      "colours": [], "guide": [], "common": [],
-      "base_selection": "fraction", "target_at": 0.5, "coloration": "source",
-      "bass_cells": [{"period_ticks": 0, "rest_ticks": 0}, {"period_ticks": 3840, "rest_ticks": 0}, {"period_ticks": 1920, "rest_ticks": 240}],
-      "phase": "scene_phrase", "entry": "join_metric_cell",
+      "id": "tonic_bass_articulation",
+      "operation": "articulation",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [
+        {
+          "period_ticks": 0,
+          "rest_ticks": 0
+        },
+        {
+          "period_ticks": 3840,
+          "rest_ticks": 0
+        },
+        {
+          "period_ticks": 1920,
+          "rest_ticks": 240
+        }
+      ],
+      "phase": "scene_phrase",
+      "entry": "join_metric_cell",
       "reference": "Accepted 3c1ced0: held, bar pulse, half-note cell with sixteenth breath; timely entry followed by existing scene-relative metric phase."
     },
     {
-      "id": "regular_harmonic_entry", "operation": "regular", "meters": [[4, 4]],
-      "colours": [], "guide": [], "common": [],
-      "base_selection": "fraction", "target_at": 0.5, "coloration": "source",
-      "bass_cells": [], "phase": "scene_phrase", "entry": "join_metric_cell",
+      "id": "regular_harmonic_entry",
+      "operation": "regular",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "join_metric_cell",
       "reference": "Accepted control: ordinary contextual harmonic entry; no extra morph states."
+    },
+    {
+      "id": "closing_third",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Min",
+        "Maj"
+      ],
+      "guide": [
+        3,
+        4
+      ],
+      "common": [
+        0,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.75,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "H10/H36: only the final two-bar field changes minor third to major third; preceding i/iv fields are identical.",
+      "guide_motion": "stepwise"
+    },
+    {
+      "id": "bright_colour_exchange",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Add9",
+        "Maj7"
+      ],
+      "guide": [
+        2,
+        11
+      ],
+      "common": [
+        0,
+        4,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.75,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "H03/H04: authorised ninth to major seventh exchange over the same major triad, not an invented intermediate cluster.",
+      "guide_motion": "nearest"
+    },
+    {
+      "id": "lydian_colour_entry",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Maj7",
+        "Major7Sharp11"
+      ],
+      "guide": [
+        -1,
+        6
+      ],
+      "common": [
+        0,
+        4,
+        7,
+        11
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.75,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "H04/H42: existing sharp-eleventh colour enters/leaves above the held major-seventh field.",
+      "guide_motion": "add_remove"
     }
   ],
   "applications": [
-    {"id": "minor_colour_reference", "profile": "johnBarry", "genre": "score", "from": 30001, "to": 30002, "family": "minor_colour_voice"},
-    {"id": "tonic_motion_reference", "profile": "johnBarry", "genre": "score", "from": 30002, "to": 30007, "family": "tonic_bass_articulation"},
-    {"id": "regular_entry_control", "profile": "johnBarry", "genre": "score", "from": 30010, "to": 30026, "family": "regular_harmonic_entry"}
+    {
+      "id": "minor_colour_reference",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30001,
+      "to": 30002,
+      "family": "minor_colour_voice"
+    },
+    {
+      "id": "tonic_motion_reference",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30002,
+      "to": 30007,
+      "family": "tonic_bass_articulation"
+    },
+    {
+      "id": "regular_entry_control",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30010,
+      "to": 30026,
+      "family": "regular_harmonic_entry"
+    },
+    {
+      "id": "closing_third",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30010,
+      "to": 30036,
+      "family": "closing_third"
+    },
+    {
+      "id": "bright_ninth_seventh",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30003,
+      "to": 30004,
+      "family": "bright_colour_exchange"
+    },
+    {
+      "id": "bright_lydian",
+      "profile": "johnBarry",
+      "genre": "score",
+      "from": 30004,
+      "to": 30042,
+      "family": "lydian_colour_entry"
+    }
   ]
 }

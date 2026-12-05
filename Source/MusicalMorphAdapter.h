@@ -43,7 +43,7 @@ int morphCorridor(const Settings& s,float& coordinate)const
     return families[applications[found-1].family].operation==Operation::regular?0:found;
 }
 bool morphBassEligible(const Settings& s)const
-{return musicalMorph.active&&!locked.valid&&s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0
+{return musicalMorph.active&&morphFamily().bassCount>0&&!locked.valid&&s.bassPattern==BassAuto&&s.follow[kBass]&&bassOverride<0
     &&!(interpretation.valid&&interpretation.bass>BassAuto);}
 bool morphBassOwns(const Settings& s)const
 {return morphBassEligible(s)&&morphBassCell().period>musicaltime::Tick{}&&!bassRest;}
@@ -98,9 +98,13 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     if(corridor){
         const auto& app=composition::morphing::applications[corridor-1];const auto& family=composition::morphing::families[app.family];
         const auto id=composition::morphing::source(app,t);const auto* base=morphSource(id,s);if(!base)return false;
+        bool sameTimeline=before.n==base->n;
+        for(int i=0;i<before.n&&sameTimeline;++i){const auto& a=before.ch[i];const auto& b=base->ch[i];sameTimeline=a.root==b.root&&a.bass==b.bass&&a.bars==b.bars;}
+        const bool contextual=family.contextual&&!sameTimeline;
+        const auto entry=contextual?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),*base,s):composition::HarmonicEntrance{};
         musicalMorph.active=true;musicalMorph.corridor=corridor;musicalMorph.harmony=*base;
         const int state=composition::morphing::state(family,t);
-        if(family.colourCount){musicalMorph.harmony.ch[0].type=family.colours[state];
+        if(family.colourCount){for(int slot=0;slot<musicalMorph.harmony.n;++slot)if(app.colourSlots&(1u<<slot))musicalMorph.harmony.ch[slot].type=family.colours[state];
             if(family.explicitColour){
                 // The authored guide remains explicit at calm Z. Native source
                 // colouring and native extreme accents remain independent of
@@ -112,7 +116,8 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
             }}
         musicalMorph.bass=family.bassCount>1?state:0;
         current=wendungIndex(s.genre,musicalMorph.harmony.id,s.profile);chordBase=0;
-        if(!old.active)wendungTime=phraseBegin(phraseOf(time));
+        if(contextual){chordBase=entry.first;wendungTime=time-entry.elapsed;}
+        else if(!old.active&&!family.contextual)wendungTime=phraseBegin(phraseOf(time));
     }else{
         const int chosen=interpretationPick(s,locate(time).k*7+3);
         const auto entry=chosen!=previous?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(s.genre,chosen,s.profile),s):composition::HarmonicEntrance{};
