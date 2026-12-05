@@ -1,5 +1,7 @@
 # V9: Feldreaktion und tatsächliche Bedeutung des Wechselrasters
 
+> Ergänzung aus dem Folgeauftrag: Der Cachefehler ist isoliert in 126155d korrigiert. Die genauere Goldsmith-Prüfung relativiert die frühere positive Lesart einer direkten Schichtreaktion: Im konkreten Kontrollfall beginnt nach der Auswahl eine acht Schläge lange Basspause. Eine frühe MIDI-Abweichung ist damit keine Abnahme des Übergangs. Siehe [WITHIN_WENDUNG_FEASIBILITY.md](WITHIN_WENDUNG_FEASIBILITY.md).
+
 5. Dezember 2026. **Ausschließlich Ursachenanalyse und Entscheidungsvorlage.**
 
 ## Abnahme und untersuchter Stand

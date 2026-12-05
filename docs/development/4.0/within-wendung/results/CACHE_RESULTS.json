@@ -1,0 +1,836 @@
+{
+  "commit": "126155d18ed855e949280da3550ac8defb894ec2",
+  "cases": [
+    {
+      "file": "style0-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style0-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style2-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style3-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style4-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style5-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style6-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc0-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc1-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc2-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc3-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc4-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc5-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc6-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc7-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc9-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style7-seed23-sc10-32bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc0-64bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc11-64bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed0-sc12-64bars-grid0.csv",
+      "same": false,
+      "first_difference_q": 84.0,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc0-64bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc11-64bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed7-sc12-64bars-grid0.csv",
+      "same": false,
+      "first_difference_q": 84.0,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc0-64bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc11-64bars-grid0.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc12-64bars-grid0.csv",
+      "same": false,
+      "first_difference_q": 84.0,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc0-32bars-grid1.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc4-32bars-grid1.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc3-32bars-grid1.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc0-32bars-grid2.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc4-32bars-grid2.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc3-32bars-grid2.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc0-32bars-grid3.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc4-32bars-grid3.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    },
+    {
+      "file": "style1-seed23-sc3-32bars-grid3.csv",
+      "same": true,
+      "first_difference_q": null,
+      "ledger_balanced": true,
+      "instrumentation_neutral": true
+    }
+  ],
+  "equal": 115,
+  "changed": 3,
+  "new_cache_matches_fresh_choice": true,
+  "note_ledgers_balanced": true,
+  "new_runtime_change": "XYZ cache key only"
+}

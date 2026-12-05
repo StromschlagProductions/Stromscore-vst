@@ -1,0 +1,56 @@
+{
+  "runtime_commit": "126155d18ed855e949280da3550ac8defb894ec2",
+  "runtime_source": "5061952000ed9e62a3d960128b17f68b26ee503b",
+  "data": "afaf8d9efcf6e83b33326c1ed2be837bef2e82be",
+  "cache_comparisons": 118,
+  "cache_identical": 115,
+  "cache_changed_explained": 3,
+  "experimental_cases": 81,
+  "extra_checks": 54,
+  "local_tests": [
+    {
+      "name": "BarryRhythmCacheTests",
+      "passed": true,
+      "build": "C++17 O2, actual production headers; friend-only test fixture when required"
+    },
+    {
+      "name": "BarryLowerFieldTests",
+      "passed": true,
+      "build": "C++17 O2, actual production headers; friend-only test fixture when required"
+    },
+    {
+      "name": "BarryVocabularyTests",
+      "passed": true,
+      "build": "C++17 O2, actual production headers; friend-only test fixture when required"
+    }
+  ],
+  "v11": false,
+  "morphing_in_product": false,
+  "new_plugin_build": false,
+  "files": {
+    "CACHE_MIDI_AB.zip": {
+      "bytes": 12727,
+      "sha256": "e73bd6f9e0008f8d6489d0ae1e3f0363a73d0a8b4d340e1a83a3900a2698e956"
+    },
+    "CACHE_RAW.zip": {
+      "bytes": 107430,
+      "sha256": "9f0a983e1ec927fbe53f5704bd28469eabe036c07db780432ea818eb55e159eb"
+    },
+    "CACHE_RESULTS.json": {
+      "bytes": 22406,
+      "sha256": "6b74f2cdd92d7d383fb8db3be5a89d95ae16b746cfcc19d4ae483b0b6e5764e8"
+    },
+    "EXPERIMENT_RAW.zip": {
+      "bytes": 1143354,
+      "sha256": "33244d4acbc05f1799153c14ef5df0d4850460f053073c2cef091ecbea60a5fd"
+    },
+    "EXPERIMENT_RESULTS.json": {
+      "bytes": 464616,
+      "sha256": "141807a700c7994cd422797905349bc88846d6e4d2f204e0088311cf111c2b87"
+    },
+    "WITHIN_WENDUNG_MIDI.zip": {
+      "bytes": 34693,
+      "sha256": "7b3ab2ce3eba941c723c20a5897ed214d7ad633301c3393d74d5c8222d9cd806"
+    }
+  }
+}
