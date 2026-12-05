@@ -1,0 +1,1766 @@
+{
+  "scope": "Static Z0 chord facts and clipped XY Voronoi adjacency; NO render, transition approval, or production topology change.",
+  "inputs": {
+    "data/harmony/catalog.json": "cf63921ecef88015ed8adf323b3f1fb70cf6a6906aec743b5cfadc704c727cc1",
+    "data/harmony/chord_types.json": "0f427ae6a0709d2df10d95677c07e73a49374d29008b8b3e58046c6e2b45310b",
+    "data/harmony/profiles.json": "e37e6faeeb847085037ba8f44f7c50331ec3bfc887e169c0216e3aefbea18bf5",
+    "data/harmony/arrangements.json": "baafa447a8b9a17415af0f461d2afae5aa0b297d7c6ddaf458b4c66a81c7a23a",
+    "data/herrmann/vocabulary.json": "75fe5353f231b84fa5aa71113fab0ba6b3b7ad150149ec2e17b38bc485fb309b",
+    "data/goldsmith/vocabulary.json": "990df1975eda4560d7520aa5864433977ab90e007e8b1a187e4860d8d002e384"
+  },
+  "catalog_templates": 403,
+  "chord_types": 66,
+  "profiles": [
+    {
+      "id": 0,
+      "name": "Neutral",
+      "templates": 48,
+      "geometric_nodes": 43,
+      "geometric_edges": 110,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.3,
+            0.45
+          ],
+          "ids": [
+            1005,
+            1009
+          ]
+        },
+        {
+          "xy": [
+            0.3,
+            0.5
+          ],
+          "ids": [
+            1020,
+            1024
+          ]
+        },
+        {
+          "xy": [
+            0.45,
+            0.3
+          ],
+          "ids": [
+            1021,
+            1027
+          ]
+        },
+        {
+          "xy": [
+            0.6,
+            0.35
+          ],
+          "ids": [
+            1031,
+            1033
+          ]
+        },
+        {
+          "xy": [
+            0.6,
+            0.45
+          ],
+          "ids": [
+            1028,
+            1030
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 143
+      },
+      "harmonic_periods": {
+        "8": 48
+      },
+      "adjacent_material_pairs": 143
+    },
+    {
+      "id": 1,
+      "name": "John Barry",
+      "templates": 46,
+      "geometric_nodes": 45,
+      "geometric_edges": 111,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.3,
+            0.5
+          ],
+          "ids": [
+            30005,
+            30034
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "single_colour_voice_candidate": 2,
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 109,
+        "shared_root_bass_schedule_colour_review": 7
+      },
+      "harmonic_periods": {
+        "8": 46
+      },
+      "adjacent_material_pairs": 118
+    },
+    {
+      "id": 2,
+      "name": "Bernard Herrmann",
+      "templates": 54,
+      "geometric_nodes": 43,
+      "geometric_edges": 101,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.15,
+            0.3
+          ],
+          "ids": [
+            70067,
+            70053
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.25
+          ],
+          "ids": [
+            30001,
+            70043
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.35
+          ],
+          "ids": [
+            70002,
+            70018,
+            70033
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.4
+          ],
+          "ids": [
+            70023,
+            70039
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.45
+          ],
+          "ids": [
+            70022,
+            70036
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.55
+          ],
+          "ids": [
+            70008,
+            70021
+          ]
+        },
+        {
+          "xy": [
+            0.25,
+            0.25
+          ],
+          "ids": [
+            70024,
+            70064
+          ]
+        },
+        {
+          "xy": [
+            0.25,
+            0.35
+          ],
+          "ids": [
+            70020,
+            70030
+          ]
+        },
+        {
+          "xy": [
+            0.25,
+            0.4
+          ],
+          "ids": [
+            70025,
+            70082
+          ]
+        },
+        {
+          "xy": [
+            0.55,
+            0.25
+          ],
+          "ids": [
+            70016,
+            70066
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 144,
+        "shared_root_bass_schedule_colour_review": 13,
+        "single_colour_voice_candidate": 1,
+        "same_base_chord_fields_only": 1
+      },
+      "harmonic_periods": {
+        "8": 54
+      },
+      "adjacent_material_pairs": 159
+    },
+    {
+      "id": 3,
+      "name": "John Williams",
+      "templates": 49,
+      "geometric_nodes": 43,
+      "geometric_edges": 107,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.15,
+            0.75
+          ],
+          "ids": [
+            40013,
+            40067
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.75
+          ],
+          "ids": [
+            40043,
+            40056
+          ]
+        },
+        {
+          "xy": [
+            0.25,
+            0.45
+          ],
+          "ids": [
+            40039,
+            40054
+          ]
+        },
+        {
+          "xy": [
+            0.7,
+            0.3
+          ],
+          "ids": [
+            40015,
+            40059
+          ]
+        },
+        {
+          "xy": [
+            0.7,
+            0.55
+          ],
+          "ids": [
+            40029,
+            40055
+          ]
+        },
+        {
+          "xy": [
+            0.8,
+            0.45
+          ],
+          "ids": [
+            40028,
+            40052
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 138
+      },
+      "harmonic_periods": {
+        "8": 49
+      },
+      "adjacent_material_pairs": 138
+    },
+    {
+      "id": 4,
+      "name": "Ennio Morricone",
+      "templates": 14,
+      "geometric_nodes": 13,
+      "geometric_edges": 26,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.7,
+            0.4
+          ],
+          "ids": [
+            50022,
+            50057
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 29,
+        "shared_root_bass_schedule_colour_review": 1
+      },
+      "harmonic_periods": {
+        "8": 14
+      },
+      "adjacent_material_pairs": 30
+    },
+    {
+      "id": 5,
+      "name": "Dark Synth",
+      "templates": 94,
+      "geometric_nodes": 67,
+      "geometric_edges": 173,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.2,
+            0.65
+          ],
+          "ids": [
+            61031,
+            61061
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.7
+          ],
+          "ids": [
+            60033,
+            61058
+          ]
+        },
+        {
+          "xy": [
+            0.3,
+            0.5
+          ],
+          "ids": [
+            61020,
+            61059
+          ]
+        },
+        {
+          "xy": [
+            0.3,
+            0.65
+          ],
+          "ids": [
+            60015,
+            61042
+          ]
+        },
+        {
+          "xy": [
+            0.3,
+            0.7
+          ],
+          "ids": [
+            60031,
+            60063
+          ]
+        },
+        {
+          "xy": [
+            0.3,
+            0.75
+          ],
+          "ids": [
+            60065,
+            60066
+          ]
+        },
+        {
+          "xy": [
+            0.33,
+            0.35
+          ],
+          "ids": [
+            61028,
+            61044
+          ]
+        },
+        {
+          "xy": [
+            0.4,
+            0.5
+          ],
+          "ids": [
+            60018,
+            60032,
+            61016
+          ]
+        },
+        {
+          "xy": [
+            0.4,
+            0.65
+          ],
+          "ids": [
+            61038,
+            61040
+          ]
+        },
+        {
+          "xy": [
+            0.4,
+            0.7
+          ],
+          "ids": [
+            60030,
+            60064
+          ]
+        },
+        {
+          "xy": [
+            0.53,
+            0.3
+          ],
+          "ids": [
+            61008,
+            61027
+          ]
+        },
+        {
+          "xy": [
+            0.53,
+            0.4
+          ],
+          "ids": [
+            61015,
+            61023,
+            61064
+          ]
+        },
+        {
+          "xy": [
+            0.53,
+            0.5
+          ],
+          "ids": [
+            61014,
+            61021,
+            61030
+          ]
+        },
+        {
+          "xy": [
+            0.57,
+            0.3
+          ],
+          "ids": [
+            61001,
+            61024
+          ]
+        },
+        {
+          "xy": [
+            0.57,
+            0.35
+          ],
+          "ids": [
+            61002,
+            61022
+          ]
+        },
+        {
+          "xy": [
+            0.6,
+            0.5
+          ],
+          "ids": [
+            60029,
+            60068
+          ]
+        },
+        {
+          "xy": [
+            0.62,
+            0.3
+          ],
+          "ids": [
+            61005,
+            61009
+          ]
+        },
+        {
+          "xy": [
+            0.62,
+            0.35
+          ],
+          "ids": [
+            61006,
+            61029
+          ]
+        },
+        {
+          "xy": [
+            0.7,
+            0.8
+          ],
+          "ids": [
+            61036,
+            61037
+          ]
+        },
+        {
+          "xy": [
+            0.75,
+            0.3
+          ],
+          "ids": [
+            61004,
+            61010
+          ]
+        },
+        {
+          "xy": [
+            0.75,
+            0.4
+          ],
+          "ids": [
+            60041,
+            61047
+          ]
+        },
+        {
+          "xy": [
+            0.8,
+            0.3
+          ],
+          "ids": [
+            61013,
+            61052,
+            61055
+          ]
+        },
+        {
+          "xy": [
+            0.8,
+            0.4
+          ],
+          "ids": [
+            61053,
+            61057
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 120,
+        "different_periods_regular_entry_or_declared_mapping": 213,
+        "same_base_chord_fields_only": 1,
+        "single_colour_voice_candidate": 1,
+        "shared_root_bass_schedule_colour_review": 2
+      },
+      "harmonic_periods": {
+        "8": 43,
+        "20": 6,
+        "16": 32,
+        "12": 5,
+        "14": 2,
+        "24": 2,
+        "32": 3,
+        "3": 1
+      },
+      "adjacent_material_pairs": 337
+    },
+    {
+      "id": 6,
+      "name": "Jerry Goldsmith",
+      "templates": 63,
+      "geometric_nodes": 48,
+      "geometric_edges": 122,
+      "colocated_materials": [
+        {
+          "xy": [
+            0.2,
+            0.3
+          ],
+          "ids": [
+            90009,
+            90070
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.44999999999999996
+          ],
+          "ids": [
+            90006,
+            90071,
+            90074
+          ]
+        },
+        {
+          "xy": [
+            0.2,
+            0.55
+          ],
+          "ids": [
+            90011,
+            90016,
+            90064
+          ]
+        },
+        {
+          "xy": [
+            0.3,
+            0.3
+          ],
+          "ids": [
+            90027,
+            90041
+          ]
+        },
+        {
+          "xy": [
+            0.4,
+            0.25
+          ],
+          "ids": [
+            90007,
+            90042,
+            90054
+          ]
+        },
+        {
+          "xy": [
+            0.44999999999999996,
+            0.25
+          ],
+          "ids": [
+            90032,
+            90049,
+            90050
+          ]
+        },
+        {
+          "xy": [
+            0.5,
+            0.3
+          ],
+          "ids": [
+            90023,
+            90062
+          ]
+        },
+        {
+          "xy": [
+            0.6000000000000001,
+            0.2
+          ],
+          "ids": [
+            90039,
+            90060
+          ]
+        },
+        {
+          "xy": [
+            0.7,
+            0.25
+          ],
+          "ids": [
+            90028,
+            90051
+          ]
+        },
+        {
+          "xy": [
+            0.7,
+            0.35
+          ],
+          "ids": [
+            90019,
+            90052
+          ]
+        },
+        {
+          "xy": [
+            0.8,
+            0.3
+          ],
+          "ids": [
+            90021,
+            90043
+          ]
+        }
+      ],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_periods_regular_entry_or_declared_mapping": 165,
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 42,
+        "shared_root_bass_schedule_colour_review": 1
+      },
+      "harmonic_periods": {
+        "4": 26,
+        "6": 18,
+        "2": 6,
+        "8": 10,
+        "10": 1,
+        "5": 2
+      },
+      "adjacent_material_pairs": 208
+    },
+    {
+      "id": 7,
+      "name": "80s Pop-Rock",
+      "templates": 39,
+      "geometric_nodes": 39,
+      "geometric_edges": 98,
+      "colocated_materials": [],
+      "connected_xy_topology": true,
+      "structural_classes": {
+        "different_harmonic_schedule_regular_entry_or_declared_mapping": 97,
+        "shared_root_bass_schedule_colour_review": 1
+      },
+      "harmonic_periods": {
+        "8": 39
+      },
+      "adjacent_material_pairs": 98
+    }
+  ],
+  "barry_selected": [
+    {
+      "a": 30001,
+      "b": 30002,
+      "xy_distance": 0.16733499,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            8
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "MinMaj7",
+            "Min6"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7,
+              11
+            ],
+            [
+              0,
+              3,
+              7,
+              9
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": true,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "single_colour_voice_candidate",
+      "xy_voronoi_adjacent": true
+    },
+    {
+      "a": 30002,
+      "b": 30007,
+      "xy_distance": 0.26856098,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": true,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            4
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Min6",
+            "Min"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7,
+              9
+            ],
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        },
+        {
+          "bars": [
+            4,
+            8
+          ],
+          "roots": [
+            0,
+            8
+          ],
+          "basses": [
+            0,
+            8
+          ],
+          "types": [
+            "Min6",
+            "Maj7"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7,
+              9
+            ],
+            [
+              0,
+              3,
+              7,
+              8
+            ]
+          ],
+          "same_root_bass": false,
+          "same_pcs": false,
+          "one_voice_candidate": true,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "different_harmonic_schedule_regular_entry_or_declared_mapping",
+      "xy_voronoi_adjacent": false
+    },
+    {
+      "a": 30010,
+      "b": 30026,
+      "xy_distance": 0.14156624,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            4
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Min",
+            "Min7"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              3,
+              7,
+              10
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        },
+        {
+          "bars": [
+            4,
+            6
+          ],
+          "roots": [
+            5,
+            5
+          ],
+          "basses": [
+            5,
+            5
+          ],
+          "types": [
+            "Min",
+            "Min7"
+          ],
+          "pcs": [
+            [
+              0,
+              5,
+              8
+            ],
+            [
+              0,
+              3,
+              5,
+              8
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        },
+        {
+          "bars": [
+            6,
+            8
+          ],
+          "roots": [
+            0,
+            5
+          ],
+          "basses": [
+            0,
+            5
+          ],
+          "types": [
+            "Min",
+            "Min7"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              3,
+              5,
+              8
+            ]
+          ],
+          "same_root_bass": false,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "different_harmonic_schedule_regular_entry_or_declared_mapping",
+      "xy_voronoi_adjacent": false
+    },
+    {
+      "a": 30010,
+      "b": 30036,
+      "xy_distance": 0.25243811,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            4
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Min",
+            "Min"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": true,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        },
+        {
+          "bars": [
+            4,
+            6
+          ],
+          "roots": [
+            5,
+            5
+          ],
+          "basses": [
+            5,
+            5
+          ],
+          "types": [
+            "Min",
+            "Min"
+          ],
+          "pcs": [
+            [
+              0,
+              5,
+              8
+            ],
+            [
+              0,
+              5,
+              8
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": true,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        },
+        {
+          "bars": [
+            6,
+            8
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Min",
+            "Maj"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              4,
+              7
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": true,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "single_colour_voice_candidate",
+      "xy_voronoi_adjacent": false
+    },
+    {
+      "a": 30007,
+      "b": 30034,
+      "xy_distance": 0.06103278,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            2
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Min",
+            "Min"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": true,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        },
+        {
+          "bars": [
+            2,
+            4
+          ],
+          "roots": [
+            0,
+            8
+          ],
+          "basses": [
+            0,
+            8
+          ],
+          "types": [
+            "Min",
+            "Maj7"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              3,
+              7,
+              8
+            ]
+          ],
+          "same_root_bass": false,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        },
+        {
+          "bars": [
+            4,
+            6
+          ],
+          "roots": [
+            8,
+            5
+          ],
+          "basses": [
+            8,
+            5
+          ],
+          "types": [
+            "Maj7",
+            "Min"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7,
+              8
+            ],
+            [
+              0,
+              5,
+              8
+            ]
+          ],
+          "same_root_bass": false,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        },
+        {
+          "bars": [
+            6,
+            8
+          ],
+          "roots": [
+            8,
+            1
+          ],
+          "basses": [
+            8,
+            1
+          ],
+          "types": [
+            "Maj7",
+            "Maj7"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7,
+              8
+            ],
+            [
+              0,
+              1,
+              5,
+              8
+            ]
+          ],
+          "same_root_bass": false,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "different_harmonic_schedule_regular_entry_or_declared_mapping",
+      "xy_voronoi_adjacent": true
+    },
+    {
+      "a": 30029,
+      "b": 30030,
+      "xy_distance": 0.07,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            2
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Min",
+            "Min"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              7
+            ],
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": true,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        },
+        {
+          "bars": [
+            2,
+            4
+          ],
+          "roots": [
+            10,
+            0
+          ],
+          "basses": [
+            10,
+            10
+          ],
+          "types": [
+            "Maj",
+            "Min"
+          ],
+          "pcs": [
+            [
+              2,
+              5,
+              10
+            ],
+            [
+              0,
+              3,
+              7
+            ]
+          ],
+          "same_root_bass": false,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        },
+        {
+          "bars": [
+            4,
+            6
+          ],
+          "roots": [
+            8,
+            8
+          ],
+          "basses": [
+            8,
+            8
+          ],
+          "types": [
+            "Maj",
+            "Maj7"
+          ],
+          "pcs": [
+            [
+              0,
+              3,
+              8
+            ],
+            [
+              0,
+              3,
+              7,
+              8
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        },
+        {
+          "bars": [
+            6,
+            8
+          ],
+          "roots": [
+            7,
+            7
+          ],
+          "basses": [
+            7,
+            7
+          ],
+          "types": [
+            "Maj",
+            "Maj"
+          ],
+          "pcs": [
+            [
+              2,
+              7,
+              11
+            ],
+            [
+              2,
+              7,
+              11
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": true,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "different_harmonic_schedule_regular_entry_or_declared_mapping",
+      "xy_voronoi_adjacent": true
+    },
+    {
+      "a": 30003,
+      "b": 30004,
+      "xy_distance": 0.06103278,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            8
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Add9",
+            "Maj7"
+          ],
+          "pcs": [
+            [
+              0,
+              2,
+              4,
+              7
+            ],
+            [
+              0,
+              4,
+              7,
+              11
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": false
+        }
+      ],
+      "structural_class": "shared_root_bass_schedule_colour_review",
+      "xy_voronoi_adjacent": true
+    },
+    {
+      "a": 30004,
+      "b": 30042,
+      "xy_distance": 0.1059481,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            8
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Maj7",
+            "Major7Sharp11"
+          ],
+          "pcs": [
+            [
+              0,
+              4,
+              7,
+              11
+            ],
+            [
+              0,
+              4,
+              6,
+              7,
+              11
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        }
+      ],
+      "structural_class": "shared_root_bass_schedule_colour_review",
+      "xy_voronoi_adjacent": true
+    },
+    {
+      "a": 30018,
+      "b": 30001,
+      "xy_distance": 0.40174121,
+      "periods_bars": [
+        8,
+        8
+      ],
+      "recipe_change": false,
+      "authored_geometry": false,
+      "authored_holds": false,
+      "requires_runtime_role_and_component_review": true,
+      "musically_approved": false,
+      "fields": [
+        {
+          "bars": [
+            0,
+            8
+          ],
+          "roots": [
+            0,
+            0
+          ],
+          "basses": [
+            0,
+            0
+          ],
+          "types": [
+            "Fifth",
+            "MinMaj7"
+          ],
+          "pcs": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              3,
+              7,
+              11
+            ]
+          ],
+          "same_root_bass": true,
+          "same_pcs": false,
+          "one_voice_candidate": false,
+          "subset_candidate": true
+        }
+      ],
+      "structural_class": "shared_root_bass_schedule_colour_review",
+      "xy_voronoi_adjacent": false
+    }
+  ],
+  "component_counterexample": {
+    "ids": [
+      70051,
+      70053
+    ],
+    "base_chords": [
+      [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 8,
+          "bass": 0
+        }
+      ],
+      [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 8,
+          "bass": 0
+        }
+      ]
+    ],
+    "actual_layer_bindings": [
+      {
+        "bass_notes": [
+          36
+        ],
+        "harmony": 70051,
+        "source": "HE-H51",
+        "pedal": -1,
+        "high": -1,
+        "upper_root": 6,
+        "upper_type": 1,
+        "upper_notes": [
+          78,
+          81,
+          85
+        ],
+        "fused": false,
+        "stages": [],
+        "bass_register": 36,
+        "bass_mode": 0
+      },
+      {
+        "bass_notes": [
+          36
+        ],
+        "harmony": 70053,
+        "source": "HE-H53",
+        "pedal": -1,
+        "high": -1,
+        "upper_root": 11,
+        "upper_type": 1,
+        "upper_notes": [
+          71,
+          74,
+          78
+        ],
+        "fused": false,
+        "stages": [],
+        "bass_register": 36,
+        "bass_mode": 0
+      }
+    ],
+    "conclusion": "Same base minor chord is NOT the same musical harmony; the separate upper components differ."
+  },
+  "dark_synth_register_counterexample": {
+    "ids": [
+      60017,
+      60018
+    ],
+    "base_chords": [
+      [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 8,
+          "bass": null
+        }
+      ],
+      [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 8,
+          "bass": null
+        }
+      ]
+    ],
+    "voicings": [
+      [
+        {
+          "notes": [
+            -12,
+            -9,
+            -5
+          ],
+          "held": [
+            -12,
+            -9,
+            -5
+          ],
+          "bass": -36
+        }
+      ],
+      [
+        {
+          "notes": [
+            -12,
+            -5,
+            3
+          ],
+          "held": [
+            -12,
+            -5,
+            3
+          ],
+          "bass": -36
+        }
+      ]
+    ],
+    "conclusion": "Same pitch-class set is not identical authored register/held-voice intent."
+  },
+  "accepted_prototype_spatial_coverage": {
+    "scope": "existing measured map: X/Y 0..50 percent, 51x51 points per Z; a corridor count is not MIDI activity",
+    "counts": {
+      "0": {
+        "1": 328,
+        "2": 31,
+        "0": 2242
+      },
+      "0.2": {
+        "1": 406,
+        "0": 1730,
+        "2": 465
+      },
+      "0.3": {
+        "1": 414,
+        "0": 1551,
+        "2": 636
+      },
+      "0.6": {
+        "0": 2601
+      },
+      "1": {
+        "0": 2601
+      }
+    }
+  }
+}

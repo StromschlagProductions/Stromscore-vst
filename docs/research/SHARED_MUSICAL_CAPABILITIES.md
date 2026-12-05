@@ -1,5 +1,7 @@
 # Gemeinsame musikalische Fähigkeiten – Williams, Herrmann, Carpenter, Morricone und SYNTH
 
+> Aktueller Ergänzungsstand, 5.12.2026: Die folgenden Bestandsabschnitte dokumentieren frühere Forschungs-/Entwicklungsphasen und sind keine vollständige Inventarliste des heutigen Quellcodes. Der musikalisch abgenommene Morphing-Prototyp `3c1ced0` und die gemeinsame, noch nicht implementierte Weiterentwicklung sind im [Architekturplan](../development/4.0/MUSICAL_MORPHING_GENERALIZATION.md) mit aktuellen Code- und Datenbefunden beschrieben. Eine Engine, quellenbezogene musikalische Übergangsfamilien, AUTO als Schwerpunkt und von positivem UNRUHE-Wert unabhängiger XY-Zugang gelten auch für spätere eigene Quellen und persönliche CUSTOM-Felder.
+
 Stand: 27.11.2026 · `develop/composition-core-prototype` · musikalisch abgenommene
 Grundlage `023b0a6`, aktueller Analyse-Ausgang `4c43bd2`.
 Williams P2-Oktatonik und P3-Motive wurden vom Anwender in Studio One ausdrücklich
