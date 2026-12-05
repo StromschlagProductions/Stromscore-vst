@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-05",
+  "baseline": "e3421f0",
+  "runtime_commit": "ded32ccaa948ac313466961f78207ee98b03dcd7",
+  "source_tree": "012ad3ec64ddea550dbaefd2234d9e09141a5353",
+  "data_tree": "8c8b85fa54433988246710845b60e84004d24cf3",
+  "tests": [
+    {
+      "name": "ProcessorRoleReentry",
+      "passed": true,
+      "seconds": 0.201415,
+      "output": "Eight real processor Mute/Solo/channel/pattern reentries with CC passed"
+    },
+    {
+      "name": "ProcessorMusicalOpening",
+      "passed": true,
+      "seconds": 4.65144,
+      "output": "Musical opening: 48 actual APVTS drive/live/export cases at low/high intensity and extreme unrest passed"
+    },
+    {
+      "name": "ProcessorExpression",
+      "passed": true,
+      "seconds": 0.920089,
+      "output": "Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed"
+    },
+    {
+      "name": "MaterialHandovers",
+      "passed": true,
+      "seconds": 2.4224,
+      "output": "Material handover: metric deadlines, physical ties, finite polyphony, twelve keys, odd meters, swing, blocks, controls, stop/seek and eight styles passed"
+    },
+    {
+      "name": "RoleReentry",
+      "passed": true,
+      "seconds": 0.374,
+      "output": "Held reentry: all eight styles, Mute/Solo, routing, manual patterns, mid-chord CUSTOM, chase/loop/restart, no allocations and continued pending accompaniment passed"
+    },
+    {
+      "name": "HarmonicResponsiveness",
+      "passed": true,
+      "seconds": 35.8065,
+      "output": "Harmonic responsiveness: musical entries, autonomous/restart, eight styles, twelve keys, odd meters, swing, seek/loop, balanced ownership, allocation-free blocks and partition invariance passed"
+    },
+    {
+      "name": "MusicalOpening",
+      "passed": true,
+      "seconds": 24.331,
+      "output": "Musical opening: eight styles, Y0-20, extreme unrest, exact gates, Hold, keys, jumps, allocations and block partitions passed"
+    },
+    {
+      "name": "HarmonyLock",
+      "passed": true,
+      "seconds": 19.7122,
+      "output": "8 styles x12 keys: frozen actual harmony under full XYZ movement, full component identity, balanced MIDI, no callback allocations, fresh restore/unlock passed"
+    },
+    {
+      "name": "MusicalExpression",
+      "passed": true,
+      "seconds": 8.52472,
+      "output": "Expression: measured gestures, no energy input, non-decaying continuations, articulations, eight styles, shared channels, ranges, density, drive, eighth meters, note identity and allocation/block determinism passed"
+    },
+    {
+      "name": "TransportHarmonyAnchor",
+      "passed": true,
+      "seconds": 8.45977,
+      "output": "Transport anchors: 1536 future entries repaired; 8 valid entries retained; keys, eighth meters, warm jumps, Stop/Play, Hold, prefix and pre-roll passed"
+    },
+    {
+      "name": "TransportChaseContext",
+      "passed": true,
+      "seconds": 1.82308,
+      "output": "Transport chase context: 768 contexts, actual next chord and byte-identical cold/dirty/reset note+CC windows passed"
+    }
+  ],
+  "passed": 11,
+  "failed": 0,
+  "skipped": 0,
+  "future_anchor_cases": 1536,
+  "chase_context_cases": 768,
+  "actual_processor_opening_live_export_cases": 48,
+  "actual_processor_expression_live_export_styles": 8,
+  "original_case_comparison": [
+    {
+      "style": 0,
+      "hold": false,
+      "before_slot2_quarters": 8.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 0,
+      "hold": true,
+      "before_slot2_quarters": 40.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 3,
+      "hold": false,
+      "before_slot2_quarters": 8.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 3,
+      "hold": true,
+      "before_slot2_quarters": 28.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 5,
+      "hold": false,
+      "before_slot2_quarters": 32.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 5,
+      "hold": true,
+      "before_slot2_quarters": 32.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 6,
+      "hold": false,
+      "before_slot2_quarters": 32.0,
+      "after_slot2_quarters": 8.0
+    },
+    {
+      "style": 6,
+      "hold": true,
+      "before_slot2_quarters": 32.0,
+      "after_slot2_quarters": 8.0
+    }
+  ],
+  "unchanged_continuous_windows": 32,
+  "beyond_two_fixes_transport_semantics_implemented": false,
+  "new_gui_or_parameters": false,
+  "new_ci_windows_sanitizer_cycle": false,
+  "future_windows_targeted_inventory": 41,
+  "pushed": false,
+  "official_release_changed": false,
+  "files_sha256": {
+    "CONTINUOUS_COMPARISON.json": "bc425ecb6160cec3ab12bf4006d65407a7fe4254300d41402feba26c19f92cca",
+    "transport-detail-after.csv": "6b23edfce6536976ccc6530d0f0fd9e3581f668cf1bc95dccca7d8777aae505a",
+    "transport-future-after.csv": "c1374bf6e2bbccecd722f2e245a119c966f0be048d900dcf4abd3159c6954505",
+    "transport-processor-tests.log": "db41787315d6314e48e7d6747d515642edcb9a50fbd614c39036f94fc0b39aa5",
+    "transport-processor-tests.xml": "ea6f56f43f2590aba1c93f63108cb6bbaa0376974c1f0f1974d3f8e6e2d29658",
+    "transport-related-tests.log": "d1c8b2967a7b06f6f00de80b190f55ddef4dd2a7cb41501eb87903fcc1c49985",
+    "transport-related-tests.xml": "b509da79d938b38ff32cadee7e7da402d6c4e8e6f665de440e6679d9b2188cca",
+    "transport-restart-anchor-before.log": "83e92ce6859cbfb2d756785cdd27904ed1a37ae4c395fad672dd8966929c2d0c",
+    "transport-restart-context-before.log": "b6741239ab3e19dd44f4e6675cbf9f6dffa9d2615664516e52df46ad2965bb95",
+    "transport-restart-tests.log": "f809538f968bb250ff4fe92c26a4b045f8464dab7790055e1c45c95f8d6c1227",
+    "transport-restart-tests.xml": "739894a3f77c73f2106c5cd8021af044609cdfea0751d718d11b9801ad88989c"
+  }
+}

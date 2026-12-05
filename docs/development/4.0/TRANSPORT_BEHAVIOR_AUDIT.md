@@ -2,6 +2,8 @@
 
 Untersuchung vom 5. Dezember 2026. Produktreferenz: Windows-DEV `89c3a07`; lokaler Dokumentationsstand `2f39771` hat denselben Quell- und Katalogbaum. Ausschließlich Analyse, lokale Diagnoseprogramme und Dokumentation. Keine Produktänderung, kein neuer Plugin-Build, kein Push und keine Änderung am offiziellen Release.
 
+**Nachtrag:** Die beiden hier dokumentierten Fehler sind inzwischen gezielt [korrigiert und getestet](TRANSPORT_RESTART_FIXES.md). Die weitergehende [Transportsemantik](TRANSPORT_SEMANTICS_DECISION.md) bleibt eine Entscheidungsvorlage. Die folgenden Originalmessungen beziehen sich weiterhin auf `89c3a07`.
+
 ## Erklärung für den Anwender
 
 **STOP/PLAY ist derzeit keine vollständige musikalische Pause/Fortsetzung.** STOP beendet die klingenden MIDI-Noten. PLAY startet eine neue Szene und rekonstruiert mit `chase()` Musik für die vom Host gemeldete Projektposition. Motivgedächtnis, Wiederkehrplanung und die Erfahrung der automatischen Materialentwicklung beginnen dabei regulär neu. Ein bekannter ausgewählter harmonischer Gedanke kann erhalten bleiben; seine bisherige Aufführungsposition wird aber nicht einheitlich behandelt.

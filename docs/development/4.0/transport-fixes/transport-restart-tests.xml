@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="2"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="10"
+	timestamp="2026-12-05T08:42:17"
+	>
+	<testcase name="TransportHarmonyAnchor" classname="TransportHarmonyAnchor" time="8.45977" status="run">
+		<properties/>
+		<system-out>Transport anchors: 1536 future entries repaired; 8 valid entries retained; keys, eighth meters, warm jumps, Stop/Play, Hold, prefix and pre-roll passed
+</system-out>
+	</testcase>
+	<testcase name="TransportChaseContext" classname="TransportChaseContext" time="1.82308" status="run">
+		<properties/>
+		<system-out>Transport chase context: 768 contexts, actual next chord and byte-identical cold/dirty/reset note+CC windows passed
+</system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="6"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="91"
+	timestamp="2026-12-05T08:37:48"
+	>
+	<testcase name="MaterialHandovers" classname="MaterialHandovers" time="2.4224" status="run">
+		<properties/>
+		<system-out>Material handover: metric deadlines, physical ties, finite polyphony, twelve keys, odd meters, swing, blocks, controls, stop/seek and eight styles passed
+</system-out>
+	</testcase>
+	<testcase name="RoleReentry" classname="RoleReentry" time="0.374" status="run">
+		<properties/>
+		<system-out>Held reentry: all eight styles, Mute/Solo, routing, manual patterns, mid-chord CUSTOM, chase/loop/restart, no allocations and continued pending accompaniment passed
+</system-out>
+	</testcase>
+	<testcase name="HarmonicResponsiveness" classname="HarmonicResponsiveness" time="35.8065" status="run">
+		<properties/>
+		<system-out>Harmonic responsiveness: musical entries, autonomous/restart, eight styles, twelve keys, odd meters, swing, seek/loop, balanced ownership, allocation-free blocks and partition invariance passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalOpening" classname="MusicalOpening" time="24.331" status="run">
+		<properties/>
+		<system-out>Musical opening: eight styles, Y0-20, extreme unrest, exact gates, Hold, keys, jumps, allocations and block partitions passed
+</system-out>
+	</testcase>
+	<testcase name="HarmonyLock" classname="HarmonyLock" time="19.7122" status="run">
+		<properties/>
+		<system-out>8 styles x12 keys: frozen actual harmony under full XYZ movement, full component identity, balanced MIDI, no callback allocations, fresh restore/unlock passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalExpression" classname="MusicalExpression" time="8.52472" status="run">
+		<properties/>
+		<system-out>Expression: measured gestures, no energy input, non-decaying continuations, articulations, eight styles, shared channels, ranges, density, drive, eighth meters, note identity and allocation/block determinism passed
+</system-out>
+	</testcase>
+</testsuite>
