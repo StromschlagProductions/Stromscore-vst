@@ -1,0 +1,20 @@
+{
+  "stage": "M2",
+  "m1_commit": "9aaa58a",
+  "local_targeted_groups": 9,
+  "local_targeted_failed": 0,
+  "authoring_tests": 31,
+  "real_processor_live_export_cases": 24,
+  "processor_cc_enabled": true,
+  "independent_full_reference_pairs": 159,
+  "accepted_paths_exact": 72,
+  "other_profile_controls_exact": 35,
+  "regular_barry_controls_exact": 4,
+  "unrest_spatial_pairs_changed_intentionally": 39,
+  "extra_partition_cases": 126,
+  "physical_ledgers_passed": true,
+  "no_new_process_allocations": true,
+  "midi_readback_files": 18,
+  "windows": "pending shared workflow after commit",
+  "release": "unchanged"
+}

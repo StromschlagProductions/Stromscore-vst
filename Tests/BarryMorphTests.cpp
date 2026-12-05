@@ -8,6 +8,7 @@ using namespace stromscore;using namespace stromscore::composition;using namespa
 namespace stromscore {struct ExecutionTestAccess {
  static auto state(const Generator& g){return std::make_tuple(g.hasWendung()?static_cast<int>(g.W().id):-1,g.curChord,g.curType,g.musicalMorph.corridor,g.musicalMorph.bass);}
  static int region(Generator& g,const Settings& s,float& t){return g.morphCorridor(s,t);}
+ static auto context(Generator& g,const Settings& s){return std::make_tuple(g.padType(g.W().ch[0].type,s.z),g.protectedColoration(),g.rissAvailable(s));}
  static bool active(const Generator& g){return g.musicalMorph.active;}
  static Tick entry(const Generator& g){return g.wendungTime;}
  static void inspect(Generator& g,const Settings& s){
@@ -33,16 +34,16 @@ static void point(Settings& s,int route,double q){
  if(pair==3){s.x=.20f*t;s.y=.20f*t;s.z=0;}
  if(pair==4){s.x=t<.5f?.16f:.9f;s.y=t<.5f?.065f:.85f;s.z=t<.5f?.19f:.9f;}
 }
-static Result render(Settings s,int route=0,int block=512,int quarters=96,bool transport=false){
+static Result render(Settings s,int route=0,int block=512,int quarters=96,bool transport=false,float fixedZ=-1){
  auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();Result r;int ledger[16][128]{};
  const int total=quarters*28800;
  auto collect=[&](int at){CHECK(!out->overflow);for(int i=0;i<out->size;++i){const auto e=out->events[i];r.events.emplace_back(at+e.offset,e.type,e.channel,e.note,e.velocity,e.out);
   if(e.type)continue;int& n=ledger[e.channel-1][e.note];if(e.velocity){CHECK(n==0);n=1;}else{CHECK(n==1);n=0;}}};
- for(int at=0;at<total;){int size=std::min({block,total-at,3600-at%3600});double q=at/28800.;point(s,route,std::floor(q*8)/8.);
+ for(int at=0;at<total;){int size=std::min({block,total-at,3600-at%3600});double q=at/28800.;point(s,route,std::floor(q*8)/8.);if(fixedZ>=0)s.z=fixedZ;
   if(transport){if(q>=40&&q<48)q-=24;if(q>=64&&q<72)q-=48;}
+  if(transport&&at==total/2){out->clear();g->process({false,q,100,48000},s,64,*out);collect(at);}
   out->clear();{NoAllocations guard;g->process({true,q,100,48000},s,size,*out);}collect(at);ExecutionTestAccess::inspect(*g,s);
   if((at+size)%28800==0){auto [id,ch,type,corridor,bass]=ExecutionTestAccess::state(*g);r.states.emplace_back((at+size)/28800,id,ch,type,corridor,bass);}
-  if(transport&&at==total/2){out->clear();g->process({false,q+size/28800.,100,48000},s,64,*out);collect(at+size);}
   at+=size;
  }
  out->clear();g->process({false,double(quarters),100,48000},s,64,*out);collect(total);
@@ -116,5 +117,5 @@ int main(int argc,char** argv){NoDenormals noDenormals;auto s=setting();
  // Other meters and explicit/custom material remain ordinary performers.
  for(int meter:{3,5,7}){s=setting();s.meterNum=meter;s.meterDen=8;auto a=render(s,11,3600,48);s.musicalMorphing=false;CHECK(a.events==render(s,11,3600,48).events);}
  for(bool follow:{false,true})for(int pattern:{BassHeld,BassPedal,BassEighth}){s=setting();s.bassPattern=pattern;s.follow[kBass]=follow;render(s,11,1024,64);}
- std::cout<<"Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed\n";
+ std::cout<<"Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed\n";return 0;
 }

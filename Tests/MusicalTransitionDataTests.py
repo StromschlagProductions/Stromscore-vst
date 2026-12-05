@@ -9,6 +9,11 @@ class TransitionData(unittest.TestCase):
   with self.assertRaises((m.ValidationError,m.harmony.ValidationError)):m.validate(self.data)
  def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),3);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
  def test_unknown_type(self):self.reject(lambda d:d['families'][0]['colours'].__setitem__(1,'AlmostMinor7'))
+ def test_colour_policies(self):
+  for policy in ('explicit','explicit_with_unrest','source'):
+   d=copy.deepcopy(self.data);d['families'][0]['coloration']=policy;m.validate(d)
+ def test_no_colour_policy_on_rhythm(self):self.reject(lambda d:d['families'][1].__setitem__('coloration','explicit_with_unrest'))
+ def test_unknown_colour_policy(self):self.reject(lambda d:d['families'][0].__setitem__('coloration','flexible-ish'))
  def test_missing_reference(self):self.reject(lambda d:d['families'][0].__setitem__('reference',''))
  def test_duplicate_family(self):self.reject(lambda d:d['families'].append(copy.deepcopy(d['families'][0])))
  def test_unknown_family(self):self.reject(lambda d:d['applications'][0].__setitem__('family','missing'))

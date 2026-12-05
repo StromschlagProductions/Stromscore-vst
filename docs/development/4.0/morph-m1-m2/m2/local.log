@@ -1,0 +1,23 @@
+Test project /workspace/work/stromscore-4-build
+    Start 20: TransportHarmonyAnchor
+1/9 Test #20: TransportHarmonyAnchor ...........   Passed    8.27 sec
+    Start 21: TransportChaseContext
+2/9 Test #21: TransportChaseContext ............   Passed    3.20 sec
+    Start 22: TransportSemantics
+3/9 Test #22: TransportSemantics ...............   Passed    2.03 sec
+    Start 23: BarryLowerField
+4/9 Test #23: BarryLowerField ..................   Passed   23.48 sec
+    Start 24: BarryRhythmCache
+5/9 Test #24: BarryRhythmCache .................   Passed    0.01 sec
+    Start 25: BarryMorph
+6/9 Test #25: BarryMorph .......................   Passed   17.18 sec
+    Start 26: MusicalMorphUnrest
+7/9 Test #26: MusicalMorphUnrest ...............   Passed   22.95 sec
+    Start 27: MusicalTransitionData
+8/9 Test #27: MusicalTransitionData ............   Passed    1.57 sec
+    Start 33: HarmonyLock
+9/9 Test #33: HarmonyLock ......................   Passed   26.59 sec
+
+100% tests passed out of 9
+
+Total Test time (real) = 105.28 sec

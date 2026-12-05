@@ -35,7 +35,7 @@ def _validate(d,hd=None):
   require(len(set(map(tuple,f['meters'])))==len(f['meters']),'duplicate meter')
   require(f['base_selection'] in ('terminal_state','fraction'),'unknown harmonic base selection')
   require(type(f['target_at'])in(int,float) and math.isfinite(f['target_at']) and 0<f['target_at']<1,'invalid harmonic target fraction')
-  require(f['coloration'] in ('explicit','source'),'invalid colour interpretation')
+  require(f['coloration'] in ('explicit','explicit_with_unrest','source'),'invalid colour interpretation')
   require(f['phase']=='scene_phrase' and f['entry']=='join_metric_cell','unsupported phase/entry contract')
   require(text(f['reference']),'source/reference required')
   require(type(f['colours'])is list and type(f['guide'])is list and type(f['common'])is list and type(f['bass_cells'])is list,'arrays required')
@@ -47,7 +47,7 @@ def _validate(d,hd=None):
    for c,n in zip(f['colours'],f['guide']):require({v%12 for v in types[c]['intervals']}==set(f['common'])|{n} and n not in f['common'],'state does not implement its declared single colour voice')
    require(all(0<min((a-b)%12,(b-a)%12)<=2 for a,b in zip(f['guide'],f['guide'][1:])),'guide is not stepwise')
    require(f['base_selection']=='terminal_state' and len(f['bass_cells'])==1,'unsupported colour base/bass contract')
-  else:require(not(f['colours'] or f['guide'] or f['common']) and f['base_selection']=='fraction','non-colour family contains colour rules')
+  else:require(f['coloration']=='source','non-colour family must use source coloration');require(not(f['colours'] or f['guide'] or f['common']) and f['base_selection']=='fraction','non-colour family contains colour rules')
   for c in f['bass_cells']:
    exact(c,['period_ticks','rest_ticks'],'bass cell');require(integer(c['period_ticks'],0,2**31-1) and integer(c['rest_ticks'],0,2**31-1),'invalid bass time')
    require((c['period_ticks']==0 and c['rest_ticks']==0) or 0<=c['rest_ticks']<c['period_ticks'],'invalid rest/gate')
@@ -85,11 +85,11 @@ def validate(d,hd=None):
 
 def generate(d):
  cmax=max(1,max(len(f['colours']) for f in d['families']));bmax=max(1,max(len(f['bass_cells']) for f in d['families']));mmax=max(len(f['meters']) for f in d['families'])
- lines=['// Generated offline by scripts/generate_musical_transitions.py. Do not edit.','#pragma once','#include "HarmonyTypes.h"','#include "ArrangementTypes.h"','#include "ProfileIdentity.generated.h"','#include "MusicalTime.h"','#include <array>','#include <algorithm>','#include <cmath>','namespace stromscore::composition::morphing {','enum class Operation { regular, colourVoice, articulation };','struct BassCell { musicaltime::Tick period{},rest{}; };',f'struct Family {{ const char* id;Operation operation;int colourCount;std::array<int,{cmax}> colours;bool terminalSource;float targetAt;bool explicitColour;int bassCount;std::array<BassCell,{bmax}> bass;int meterCount;std::array<std::array<int,2>,{mmax}> meters; }};','struct Application { ProfileId profile;int genre;WendungId from,to;int family; };','inline constexpr Family families[]={']
+ lines=['// Generated offline by scripts/generate_musical_transitions.py. Do not edit.','#pragma once','#include "HarmonyTypes.h"','#include "ArrangementTypes.h"','#include "ProfileIdentity.generated.h"','#include "MusicalTime.h"','#include <array>','#include <algorithm>','#include <cmath>','namespace stromscore::composition::morphing {','enum class Operation { regular, colourVoice, articulation };','struct BassCell { musicaltime::Tick period{},rest{}; };',f'struct Family {{ const char* id;Operation operation;int colourCount;std::array<int,{cmax}> colours;bool terminalSource;float targetAt;bool explicitColour;bool sourceUnrest;int bassCount;std::array<BassCell,{bmax}> bass;int meterCount;std::array<std::array<int,2>,{mmax}> meters; }};','struct Application { ProfileId profile;int genre;WendungId from,to;int family; };','inline constexpr Family families[]={']
  for f in d['families']:
   op={'regular':'regular','colour_voice':'colourVoice','articulation':'articulation'}[f['operation']]
   colours=','.join(f['colours']);cells=','.join('{musicaltime::Tick{'+str(c['period_ticks'])+'},musicaltime::Tick{'+str(c['rest_ticks'])+'}}' for c in f['bass_cells']);meters=','.join('{'+','.join(map(str,m))+'}' for m in f['meters'])
-  lines.append('{'+json.dumps(f['id'])+',Operation::'+op+','+str(len(f['colours']))+',{{'+colours+'}},'+str(f['base_selection']=='terminal_state').lower()+','+str(float(f['target_at']))+'f,'+str(f['coloration']=='explicit').lower()+','+str(len(f['bass_cells']))+',{{'+cells+'}},'+str(len(f['meters']))+',{{'+meters+'}}},')
+  lines.append('{'+json.dumps(f['id'])+',Operation::'+op+','+str(len(f['colours']))+',{{'+colours+'}},'+str(f['base_selection']=='terminal_state').lower()+','+str(float(f['target_at']))+'f,'+str(f['coloration'] in ('explicit','explicit_with_unrest')).lower()+','+str(f['coloration']=='explicit_with_unrest').lower()+','+str(len(f['bass_cells']))+',{{'+cells+'}},'+str(len(f['meters']))+',{{'+meters+'}}},')
  lines+=['};','inline constexpr Application applications[]={']
  for a in d['applications']:
   idx=next(i for i,f in enumerate(d['families']) if f['id']==a['family']);lines.append('{ProfileId::'+a['profile']+','+('GenreScore' if a['genre']=='score' else 'GenrePopRock')+',static_cast<WendungId>('+str(a['from'])+'),static_cast<WendungId>('+str(a['to'])+'),'+str(idx)+'},')

@@ -1,0 +1,29 @@
+M1/M2 – gemeinsame Übergangsdaten und UNRUHE-unabhängiger XY-Zugang
+
+A = musikalisch akzeptierte Referenz 3c1ced0, B = M2. Gleiche Engine-Eingaben.
+32 Takte, 4/4, D, 100 BPM, DICHTE 100, AUTO, Follow EIN, WECHSEL nächster
+Schlag, unbegrenzt ohne Aufbau. CC1/CC11 aktiv 60–127. HM/GS aus, um die
+Begleitübergabe zu hören. LF1 KF2 LB3 KB4 AR5 TU6 ST7 GS8 HM9.
+Keine Instrumente vorgegeben. A und B mit identischen Patches/Pegeln hören.
+Noten/CC stammen vollständig aus Generator::process(), keine erfundenen
+Zwischennoten, keine erzwungenen Katalogindizes. SMF 960 PPQ; Rundung der
+Samplezeit auf nächste MIDI-Tickzeit (maximal 15 Samples bei diesen Bedingungen).
+
+01 Farbstimme bei UNRUHE 0: XY 8/3 -> 24/10, langsam.
+02 Bass bei UNRUHE 0: XY 24/10 -> 35/45, langsam.
+03 Eckdiagonale bei UNRUHE 0: 0/0 -> 20/20.
+04 Farbstimme umkehren bei UNRUHE 0.
+05 Bass schnelle Sprünge bei UNRUHE 0.
+06 Farbstimme extreme UNRUHE 100: vorhandene Dissonanzgestaltung bleibt möglich.
+07 unveränderter akzeptierter Weg: Farbstimme mit Z20 ->18 (A/B identisch).
+08 horizontale Ecke bei UNRUHE 0: X0->35, Y0.
+09 vertikale Ecke bei UNRUHE 0: X0, Y0->35.
+
+Langsam: 8 Viertelnoten halten, bis Viertelnote 64 fahren, dann halten.
+Umkehr: ab q8 in 32 Vierteln hoch, in 32 Vierteln zurück, weiter dreieckförmig.
+Sprünge: q8.375 zum Ziel, q20.375 zurück, q32.375 zum Ziel. Ausführung am
+nächsten regulären Schlag, keine zusätzliche Morphingwartezeit.
+Nicht das ganze Feld hat neue Übergänge. Wo die zwei freigegebenen Familien
+nicht passen oder anderes Material räumlich näher ist, bleibt der normale
+musikalische Wechsel gültig. Mehr Anschläge oder weniger Stille sind kein
+Qualitätsziel; gemeinsame Töne, nachvollziehbare Bewegung und Spielbarkeit hören.

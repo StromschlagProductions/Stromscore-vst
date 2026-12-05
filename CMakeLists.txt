@@ -237,6 +237,13 @@ if(BUILD_TESTING)
         target_link_options(BarryMorphTests PRIVATE /STACK:8388608)
     endif()
     add_test(NAME BarryMorph COMMAND BarryMorphTests)
+    add_executable(MusicalMorphUnrestTests Tests/MusicalMorphUnrestTests.cpp)
+    target_include_directories(MusicalMorphUnrestTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
+    if(MSVC)
+        target_compile_options(MusicalMorphUnrestTests PRIVATE /utf-8)
+        target_link_options(MusicalMorphUnrestTests PRIVATE /STACK:8388608)
+    endif()
+    add_test(NAME MusicalMorphUnrest COMMAND MusicalMorphUnrestTests)
     add_test(NAME MusicalTransitionData COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Tests/MusicalTransitionDataTests.py)
 
 

@@ -101,7 +101,15 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         musicalMorph.active=true;musicalMorph.corridor=corridor;musicalMorph.harmony=*base;
         const int state=composition::morphing::state(family,t);
         if(family.colourCount){musicalMorph.harmony.ch[0].type=family.colours[state];
-            if(family.explicitColour)musicalMorph.harmony.coloration=ChordColoration::protectedColor;}
+            if(family.explicitColour){
+                // The authored guide remains explicit at calm Z. Native source
+                // colouring and native extreme accents remain independent of
+                // the XY approach; they are not a condition for entering it.
+                bool sourceUnrest=family.sourceUnrest&&base->coloration==ChordColoration::flexible&&s.z>=kRissStart;
+                if(family.sourceUnrest)for(int n=0;n<family.colourCount;++n)
+                    sourceUnrest|=coloredChordType(family.colours[n],s.z,base->coloration)!=family.colours[n];
+                if(!sourceUnrest)musicalMorph.harmony.coloration=ChordColoration::protectedColor;
+            }}
         musicalMorph.bass=family.bassCount>1?state:0;
         current=wendungIndex(s.genre,musicalMorph.harmony.id,s.profile);chordBase=0;
         if(!old.active)wendungTime=phraseBegin(phraseOf(time));
@@ -113,7 +121,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         // Different material uses the existing contextual harmonic entrance.
         if(chosen!=previous){chordBase=entry.first;wendungTime=time-entry.elapsed;}
     }
-    const auto& after=W();bool harmonic=before.n!=after.n;
+    const auto& after=W();bool harmonic=before.n!=after.n||before.coloration!=after.coloration;
     for(int i=0;i<before.n&&!harmonic;++i){const auto& a=before.ch[i];const auto& b=after.ch[i];
         harmonic=a.root!=b.root||a.type!=b.type||a.bass!=b.bass||a.bars!=b.bars;}
     const bool bassChanged=old.active!=musicalMorph.active||old.bass!=musicalMorph.bass;
