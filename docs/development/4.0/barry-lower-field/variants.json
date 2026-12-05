@@ -1,0 +1,95 @@
+{
+  "base": "4505009",
+  "anchors": {
+    "30010": [
+      0.08,
+      0.06,
+      0.08
+    ],
+    "30026": [
+      0.22,
+      0.16,
+      0.12
+    ],
+    "30036": [
+      0.33,
+      0.27,
+      0.16
+    ],
+    "30030": [
+      0.18,
+      0.32,
+      0.22
+    ]
+  },
+  "weights": {
+    "30001": 1.2,
+    "30002": 1.2,
+    "30010": 1.5,
+    "30026": 1.3,
+    "30036": 1.3,
+    "30030": 1.2
+  },
+  "variants": {
+    "0": "reference",
+    "1": "weights only",
+    "2": "anchors only",
+    "3": "anchors and weights",
+    "4": "anchors and weights plus local moving retention",
+    "5": "local moving retention only",
+    "6": "balanced anchors, unchanged weights",
+    "7": "balanced anchors plus local moving retention .8",
+    "8": "balanced anchors plus local moving retention .9",
+    "9": "balanced anchors and moderated preferences, unchanged retention",
+    "10": "variant 9 plus local moving retention from existing admission pool",
+    "11": "variant 9 plus local moving .8 retention only for single-field current harmony"
+  },
+  "local_retention": {
+    "value": 0.8,
+    "full_square_max": 0.35,
+    "fade_out_at": 0.5,
+    "when": "John Barry, automatic development, actual XY movement only",
+    "outside": "unchanged .5"
+  },
+  "editorial_choices_not_research_measurements": true,
+  "balanced_anchors": {
+    "30001": [
+      0.08,
+      0.03,
+      0.2
+    ],
+    "30002": [
+      0.24,
+      0.1,
+      0.18
+    ],
+    "30010": [
+      0.1,
+      0.25,
+      0.2
+    ],
+    "30026": [
+      0.24,
+      0.28,
+      0.12
+    ],
+    "30036": [
+      0.35,
+      0.3,
+      0.2
+    ],
+    "30022": [
+      0.32,
+      0.12,
+      0.15
+    ]
+  },
+  "balanced_weights": {
+    "30001": 1.0,
+    "30002": 1.0,
+    "30010": 1.6,
+    "30026": 1.3,
+    "30036": 1.3,
+    "30022": 1.3
+  }
+}

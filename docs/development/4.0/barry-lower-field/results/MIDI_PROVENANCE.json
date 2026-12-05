@@ -1,0 +1,156 @@
+[
+  {
+    "file": "01_Diagonale_Seed0_A.mid",
+    "variant": 0,
+    "archive": "RAW.zip",
+    "entry": "v0-seed0-sc3-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "d23b796c60c13e4b083fb37cf845207563269cba4101f2fcd6d2f77bfe6bfe20",
+    "raw_sha256": "8fec0b75910ccda88ede592d396153cc7ce8bd468ffc35b8c8fb7a07016ee375",
+    "note_ons": 283,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "01_Diagonale_Seed0_B.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed0-sc3-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "094060314af83b6012721001eb347ef587eaef4281928e190f8f1eaff03af2d4",
+    "raw_sha256": "4ddb07c3f835b7adaba9279cfcd7a028e3d2caea0a9fdb2bd5cb2421261237f5",
+    "note_ons": 284,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "02_Diagonale_Seed23_A.mid",
+    "variant": 0,
+    "archive": "RAW.zip",
+    "entry": "v0-seed23-sc3-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "a99a82cf3c5bbba8fa05ed64ef17efe179130ed2225f64cbd666c08ed2f14f04",
+    "raw_sha256": "e91a164dbfa14448309548516d5633de2dbd87308ab01df3cea613cb89036313",
+    "note_ons": 255,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "02_Diagonale_Seed23_B.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed23-sc3-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "b4368a5483bba6bf7f0a0ceda5298ae21531a2eb59ed7a2e399c93b0ab34048a",
+    "raw_sha256": "0261efb94e477cb3c89661084fd7091116380412f2602c9f270c694857eb9e8c",
+    "note_ons": 268,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "03_Y_Fahrt_Seed7_A.mid",
+    "variant": 0,
+    "archive": "RAW.zip",
+    "entry": "v0-seed7-sc2-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "369f6aa9a51ef38a4f09fc622fda1610fba6def7984bd6ab2ed0bc672bc749ce",
+    "raw_sha256": "d530f3ce190c05a298d462ede80f3e6bb79119a4721967575d6cdeec9e0f35b3",
+    "note_ons": 183,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "03_Y_Fahrt_Seed7_B.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed7-sc2-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "b4f6c970cc564f5b4dae77bd6221b7df010167e8ce61af8a07feec3bda2ef097",
+    "raw_sha256": "c355e4e5c8ff7ec32e9bdf089a4fcd8f8a55afdb29e77f76c6f8381f99301ead",
+    "note_ons": 263,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "04_Stand_10_10_Seed23_A.mid",
+    "variant": 0,
+    "archive": "RAW.zip",
+    "entry": "v0-seed23-sc0-z0-x0.1-y0.1-bars128-grid0-style1-block7200.csv",
+    "midi_sha256": "881f94a655c6941d846a2bbaea8d7e2a774dd5f92a2e8c9e5b8eb0c3e4d73d30",
+    "raw_sha256": "3049f0d800138af44520ca430e26ee7b080b08eea3c7a309144c655b5b683044",
+    "note_ons": 35,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "04_Stand_10_10_Seed23_B.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed23-sc0-z0-x0.1-y0.1-bars128-grid0-style1-block7200.csv",
+    "midi_sha256": "43e766333bd21d199d1e62020d70c485b66ddf33e08514264e8cc4efaf845467",
+    "raw_sha256": "24bc2bd5de54177b158f2e5f1620a082909e9c5b204c20c7122af70ea49e10d9",
+    "note_ons": 89,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "05_Kreis_Daten_gegen_Retention_A.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed0-sc4-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "61bfe594d58426d8bc8691879c7cc397ca87045c971528f2d523429be210672f",
+    "raw_sha256": "98084e17a3671eae5b69f975bb5018583ff528563913e007d9c03cc469517ded",
+    "note_ons": 250,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "05_Kreis_Daten_gegen_Retention_B.mid",
+    "variant": 7,
+    "archive": "RAW-balanced.zip",
+    "entry": "v7-seed0-sc4-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "3b88d197a114cfaf02b4f5248aae2154ea951ea247ac3343c19fec1f1d1e210e",
+    "raw_sha256": "5b27fb6d5b79557ce42ef0e88e8ca9b31a3a796d217093ac9f68e30b06e2178a",
+    "note_ons": 256,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "06_Kleiner_Sprung_15_15_A.mid",
+    "variant": 0,
+    "archive": "RAW.zip",
+    "entry": "v0-seed7-sc14-z0-x0.15-y0.15-bars32-grid0-style1-block7200.csv",
+    "midi_sha256": "f23af9926331591210623ac18296a52d76ae94d14f88fccc192ea4ae2ee9627e",
+    "raw_sha256": "cd46084ce3c2ccea68502e4fe69b111e24a63bfd75efb5ae0351c5083dac2f68",
+    "note_ons": 14,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "06_Kleiner_Sprung_15_15_B.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed7-sc14-z0-x0.15-y0.15-bars32-grid0-style1-block7200.csv",
+    "midi_sha256": "d361316d6d7bed3d0d69a8d598f164dfe191901f7e6c1634a2820f24d1805a9a",
+    "raw_sha256": "a2319b6b974688b8ef8dda4405a1694bdc396e9dfaa97f5fbbb15ba66c53eb29",
+    "note_ons": 22,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "07_Daten_gegen_nur_stationaere_Retention_A.mid",
+    "variant": 9,
+    "archive": "RAW-weighted.zip",
+    "entry": "v9-seed23-sc3-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "b4368a5483bba6bf7f0a0ceda5298ae21531a2eb59ed7a2e399c93b0ab34048a",
+    "raw_sha256": "0261efb94e477cb3c89661084fd7091116380412f2602c9f270c694857eb9e8c",
+    "note_ons": 268,
+    "readback_exact": true,
+    "ledger_balanced": true
+  },
+  {
+    "file": "07_Daten_gegen_nur_stationaere_Retention_B.mid",
+    "variant": 11,
+    "archive": "RAW-stationary.zip",
+    "entry": "v11-seed23-sc3-z0-x0-y0-bars64-grid0-style1-block7200.csv",
+    "midi_sha256": "998764ea051c3c911fc2572232520fe55aeee8743f683f17e57b7b729e296d61",
+    "raw_sha256": "6b5c1a24aabffe8aada3d00fc9db46baf5e52d04b0632f51073c19f79beee2b9",
+    "note_ons": 272,
+    "readback_exact": true,
+    "ledger_balanced": true
+  }
+]

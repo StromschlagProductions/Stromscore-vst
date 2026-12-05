@@ -1,0 +1,507 @@
+{
+  "id": 1,
+  "symbol": "johnBarry",
+  "name": "John Barry",
+  "harmony_selection_only": false,
+  "weights": [
+    {
+      "template_id": 1001,
+      "factor": 1
+    },
+    {
+      "template_id": 1002,
+      "factor": 1.4
+    },
+    {
+      "template_id": 1003,
+      "factor": 1.3
+    },
+    {
+      "template_id": 1004,
+      "factor": 1.2
+    },
+    {
+      "template_id": 1005,
+      "factor": 1.8
+    },
+    {
+      "template_id": 1006,
+      "factor": 1.8
+    },
+    {
+      "template_id": 1007,
+      "factor": 1.8
+    },
+    {
+      "template_id": 1008,
+      "factor": 1
+    },
+    {
+      "template_id": 1009,
+      "factor": 1.2
+    },
+    {
+      "template_id": 1010,
+      "factor": 1
+    },
+    {
+      "template_id": 1011,
+      "factor": 1
+    },
+    {
+      "template_id": 1012,
+      "factor": 1
+    },
+    {
+      "template_id": 1013,
+      "factor": 1
+    },
+    {
+      "template_id": 1014,
+      "factor": 1
+    },
+    {
+      "template_id": 1015,
+      "factor": 1
+    },
+    {
+      "template_id": 1016,
+      "factor": 1
+    },
+    {
+      "template_id": 1017,
+      "factor": 1.8
+    },
+    {
+      "template_id": 1018,
+      "factor": 1
+    },
+    {
+      "template_id": 1019,
+      "factor": 1
+    },
+    {
+      "template_id": 1020,
+      "factor": 1.4
+    },
+    {
+      "template_id": 1021,
+      "factor": 1.3
+    },
+    {
+      "template_id": 1022,
+      "factor": 1
+    },
+    {
+      "template_id": 1023,
+      "factor": 1
+    },
+    {
+      "template_id": 1024,
+      "factor": 1
+    },
+    {
+      "template_id": 1025,
+      "factor": 1
+    },
+    {
+      "template_id": 1026,
+      "factor": 1
+    },
+    {
+      "template_id": 1027,
+      "factor": 1
+    },
+    {
+      "template_id": 1028,
+      "factor": 1
+    },
+    {
+      "template_id": 1029,
+      "factor": 1.2
+    },
+    {
+      "template_id": 1030,
+      "factor": 1.2
+    },
+    {
+      "template_id": 1031,
+      "factor": 1.2
+    },
+    {
+      "template_id": 1032,
+      "factor": 1
+    },
+    {
+      "template_id": 1033,
+      "factor": 1
+    },
+    {
+      "template_id": 1034,
+      "factor": 1.8
+    },
+    {
+      "template_id": 1035,
+      "factor": 1.4
+    },
+    {
+      "template_id": 1036,
+      "factor": 1
+    },
+    {
+      "template_id": 1037,
+      "factor": 1.3
+    },
+    {
+      "template_id": 1038,
+      "factor": 1.8
+    },
+    {
+      "template_id": 1039,
+      "factor": 1.3
+    },
+    {
+      "template_id": 1040,
+      "factor": 1
+    },
+    {
+      "template_id": 1041,
+      "factor": 1
+    },
+    {
+      "template_id": 1042,
+      "factor": 1
+    },
+    {
+      "template_id": 1043,
+      "factor": 1
+    },
+    {
+      "template_id": 1044,
+      "factor": 1
+    },
+    {
+      "template_id": 1045,
+      "factor": 1
+    },
+    {
+      "template_id": 1046,
+      "factor": 1
+    },
+    {
+      "template_id": 1047,
+      "factor": 1
+    },
+    {
+      "template_id": 1048,
+      "factor": 1
+    },
+    {
+      "template_id": 30001,
+      "factor": 1.0
+    },
+    {
+      "template_id": 30002,
+      "factor": 1.0
+    },
+    {
+      "template_id": 30003,
+      "factor": 1.8
+    },
+    {
+      "template_id": 30004,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30005,
+      "factor": 1.8
+    },
+    {
+      "template_id": 30006,
+      "factor": 1.8
+    },
+    {
+      "template_id": 30007,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30008,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30009,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30010,
+      "factor": 1.6
+    },
+    {
+      "template_id": 30011,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30012,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30013,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30014,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30015,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30016,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30017,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30018,
+      "factor": 1.8
+    },
+    {
+      "template_id": 30019,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30020,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30021,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30022,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30023,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30024,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30025,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30026,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30027,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30028,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30029,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30030,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30031,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30032,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30034,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30035,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30036,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30037,
+      "factor": 1.3
+    },
+    {
+      "template_id": 30038,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30039,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30041,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30042,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30043,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30044,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30045,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30046,
+      "factor": 0.75
+    },
+    {
+      "template_id": 30047,
+      "factor": 0.75
+    }
+  ],
+  "score_pool": [
+    30001,
+    30002,
+    30003,
+    30004,
+    30005,
+    30006,
+    30007,
+    30008,
+    30009,
+    30010,
+    30011,
+    30012,
+    30013,
+    30014,
+    30015,
+    30016,
+    30017,
+    30018,
+    30019,
+    30020,
+    30021,
+    30022,
+    30023,
+    30024,
+    30025,
+    30026,
+    30027,
+    30028,
+    30029,
+    30030,
+    30031,
+    30032,
+    30034,
+    30035,
+    30036,
+    30037,
+    30038,
+    30039,
+    1003,
+    30041,
+    30042,
+    30043,
+    30044,
+    30045,
+    30046,
+    30047
+  ],
+  "score_overrides": [
+    {
+      "template_id": 1003,
+      "xyz": [
+        0.15,
+        0.85,
+        0.25
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H40",
+      "name": "JB-H40 – Wuchtiges Moll-Pedal"
+    },
+    {
+      "template_id": 30001,
+      "xyz": [
+        0.08,
+        0.03,
+        0.2
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H01",
+      "name": "JB-H01 – Ein-Akkord-Ostinato: Moll-Dur7"
+    },
+    {
+      "template_id": 30002,
+      "xyz": [
+        0.24,
+        0.1,
+        0.18
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H02",
+      "name": "JB-H02 – Ein-Akkord: Moll mit Sexte"
+    },
+    {
+      "template_id": 30010,
+      "xyz": [
+        0.1,
+        0.25,
+        0.2
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H10",
+      "name": "JB-H10 – Moll-Plagal Cm–Fm–Cm"
+    },
+    {
+      "template_id": 30026,
+      "xyz": [
+        0.24,
+        0.28,
+        0.12
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H26",
+      "name": "JB-H26 – Moll-Septakkord-Kette"
+    },
+    {
+      "template_id": 30036,
+      "xyz": [
+        0.35,
+        0.3,
+        0.2
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H36",
+      "name": "JB-H36 – Moll-Schluss mit Aufhellung"
+    },
+    {
+      "template_id": 30022,
+      "xyz": [
+        0.32,
+        0.12,
+        0.15
+      ],
+      "coloration": "flexible",
+      "source_ref": "JB-H22",
+      "name": "JB-H22 – Mollsubdominante hell"
+    }
+  ]
+}

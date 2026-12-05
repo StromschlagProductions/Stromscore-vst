@@ -1,0 +1,33 @@
+STROMSCORE – John Barry, unterer Feldbereich: kontrollierte A/B-Vergleiche
+5.12.2026, Referenz 33f387c / Dokumentation 4505009.
+Keine Änderung des installierten Plugins und kein neuer Plugin-Build.
+
+Alle Beispiele: tatsächlicher Generator, D, 4/4, 100 BPM, DICHTE 100%,
+UNRUHE 0%, nächster Schlag, Auto/Follow, alle Stimmen und Motive EIN,
+ohne Aufbau, Szenenlimit oder Harmonie halten. CC1/CC11-Bereiche 60–127.
+Neun Spuren LF/KF/LB/KB/AR/TU/ST/GS/HM auf Kanälen 1–9. ST bleibt fest.
+Gleiche externen Patches und Pegel je Paar verwenden. MIDI enthält auch CC.
+Es wurden keine Noten erfunden oder nachträglich komponiert.
+
+01/02: 64 Takte, erst 2 Takte Ursprung halten, dann bis Takt 33 langsam
+0/0 → 35/35 fahren, danach halten. Zwei unterschiedliche Seeds.
+03: derselbe Ablauf nur vertikal X=0, Y=0 →35%.
+04: 128 Takte statisch X/Y=10/10%, Entwicklung ohne Feldbewegung.
+06: 32 Takte; nach 2 Takten ein Sprung von 0/0 auf 15/15%.
+In 01–04 und 06 ist A der unveränderte aktuelle Produktionspfad,
+B die bevorzugte Datenvariante 9 (6 lokale Anker und 4 geänderte Präferenzen;
+keine geänderten Akkorde, Dauern, Aktivitätsschwellen oder Retention).
+
+07: Datenvariante 9 gegen Variante 11: nur bei gerade stationärem Einzelklang
+    lokale Bewegungs-Retention .8; Mehrakkordverläufe unverändert .5.
+05: 64 Takte Kreisfahrt 2/2 →35/2 →35/35 →2/35 →2/2,
+je Seite 4 Takte nach 2 Takten Vorlauf. A=Datenvariante 9;
+B=Ankervariante 7 mit zusätzlicher lokaler Bewegungs-Retention .8.
+Dieses Paar zeigt den kritischen Gegenversuch: mehr Wechsel ist kein
+Qualitätsziel; auf Fragmentierung, vollständige Verläufe und Pausen achten.
+
+Die Anker sind redaktionelle Versuchswerte, keine wissenschaftlichen Messwerte.
+Die Vorlagen selbst, ihre IDs, Akkorde, Dauern und Rhythmusquellen bleiben erhalten.
+Bitte besonders auf erkennbare Akkordentwicklungen und die Spielbarkeit kleiner
+Bewegungen hören. Eine neue Wendungs-ID ist noch kein hörbarer Akkordwechsel.
+Die Datenvariante ist ein Vorschlag zur Hörbeurteilung, noch keine Produktfreigabe.
