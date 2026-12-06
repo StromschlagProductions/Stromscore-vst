@@ -27,18 +27,44 @@ int morphSequenceId(int slot)const
 {const auto* style=morphSequenceStyle();return style?style->sources[slot]:0;}
 // Retire an old carrier only AFTER the existing destination performer has
 // actually acquired notes. Failed range/polyphony/density admission keeps it.
-void finishMorphStockHandover(const Settings& s,int offset,EventList& out,unsigned admitted)
+void finishStockHandover(const Settings& s,int offset,EventList& out,unsigned admitted)
 {
     if(!musicalMorph.retire)return;
     if(choosePad(s)==PadHeld)musicalMorph.retire&=~1u;
     if(bassOut(chooseBass(s,locate(nowTime).phrase))==OutBassLong)musicalMorph.retire&=~2u;
     const bool pad=(admitted&1u)!=0,bass=(admitted&2u)!=0;
     for(int i=0;i<numActive;){const auto& a=active[i];
-        if(!a.pedalOwner&&((pad&&(musicalMorph.retire&1u)&&a.out==OutPadLong)
+        if(!a.pedalOwner&&!a.layerOwner&&((pad&&(musicalMorph.retire&1u)&&a.out==OutPadLong)
             ||(bass&&(musicalMorph.retire&2u)&&a.out==OutBassLong))){removeActive(i,offset,out);continue;}
         ++i;
     }
     if(pad)musicalMorph.retire&=~1u;if(bass)musicalMorph.retire&=~2u;
+    for(int i=0;i<numActive;){const auto& a=active[i];
+        if(!a.pedalOwner&&!a.layerOwner&&(((admitted&4u)&&(musicalMorph.retire&4u)&&a.out==OutPadShort)
+            ||((admitted&8u)&&(musicalMorph.retire&8u)&&a.out==OutBassShort))){removeActive(i,offset,out);continue;}++i;
+    }
+    if(admitted&4u)musicalMorph.retire&=~4u;if(admitted&8u)musicalMorph.retire&=~8u;
+}
+// Reuse the existing carrier-transfer bits and physical claims. An Auto return
+// to a held performer needs a real entry at WECHSEL, even without new harmony.
+void prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out)
+{
+    const int pad=choosePad(s),bass=chooseBass(s,p.phrase);
+    const auto previousPad=observedStock[OutPadLong].material,previousBass=observedStock[OutBassLong].material;
+    const bool padAuto=!layerOwns(OutPadLong,s);
+    const bool bassAuto=!layerOwns(OutBassLong,s)&&!sequenceOwns(OutBassShort,s)&&!independentPedal.contains(time);
+    if(padAuto&&previousPad.kind==composition::MaterialKind::stockPad&&previousPad.id!=static_cast<unsigned>(pad+1)){
+        if(pad==PadHeld)musicalMorph.retire|=4u;else if(previousPad.id==PadHeld+1)musicalMorph.retire|=1u;
+    }
+    if(bassAuto&&previousBass.kind==composition::MaterialKind::stockBass&&previousBass.id!=static_cast<unsigned>(bass+1)){
+        if(bass==BassHeld||bass==BassPedal)musicalMorph.retire|=8u;
+        else if(bassOut(bass)==OutBassShort&&bassOut(static_cast<int>(previousBass.id)-1)==OutBassLong)musicalMorph.retire|=2u;
+    }
+    if(!padAuto||pad!=PadHeld)musicalMorph.retire&=~4u;
+    if(!bassAuto||(bass!=BassHeld&&bass!=BassPedal))musicalMorph.retire&=~8u;
+    unsigned mask=0;if(on[kFlaeche]&&(musicalMorph.retire&4u))mask|=1u;
+    if(on[kBass]&&!bassRest&&(musicalMorph.retire&8u))mask|=2u;
+    if(mask&&isChangePoint(p,s)){const bool saved=extendOnly;extendOnly=true;sustained(p,s,offset,out,true,mask);extendOnly=saved;}
 }
 
 int morphCorridor(const Settings& s,float& coordinate)const

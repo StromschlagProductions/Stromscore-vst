@@ -2920,9 +2920,10 @@ private:
         expressionDirty|=1u<<(channel-1);
         receipt.admitted=true;receipt.note=note;
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
+        if(cur&&o==OutBassLong&&(musicalMorph.retire&8u))finishStockHandover(*cur,offset,out,8u);
         if(cur&&o==OutBassShort){
             if(morphStock())musicalMorph.retire|=2u;
-            if(musicalMorph.retire)finishMorphStockHandover(*cur,offset,out,2u);
+            if(musicalMorph.retire)finishStockHandover(*cur,offset,out,2u);
         }
     }
 
@@ -3214,7 +3215,11 @@ private:
                 for(int i=0;i<numActive;++i)found|=active[i].out==o&&active[i].note==key&&active[i].attack==dispatchIdentity&&performed(active[i].endTime,active[i].timing)>currentPerformanceQuarter;
                 admitted&=found;
             }
-            if(admitted)finishMorphStockHandover(s,offset,out,1u);
+            if(admitted)finishStockHandover(s,offset,out,1u);
+        }
+        if(o==OutPadLong&&(musicalMorph.retire&4u)&&voiced.n){
+            bool admitted=true;for(int n=0;n<voiced.n;++n){bool found=false;for(int i=0;i<numActive;++i)found|=active[i].out==o&&active[i].note==sounding(o,voiced.notes[n])&&active[i].attack==dispatchIdentity;admitted&=found;}
+            if(admitted)finishStockHandover(s,offset,out,4u);
         }
         // Historical paths retain their MIDI ordering; authored sources release first.
         if(o==OutPadLong&&!orderedSource)releaseObsolete();
@@ -3677,7 +3682,7 @@ private:
     {if(!execution::coincides(quarter,currentPerformanceQuarter))++dispatchIdentity;currentPerformanceQuarter=quarter;}
     // Harmonic/metric/scene boundaries are queried from musical time, not inferred from
     // the next rhythmic pulse. In particular odd-meter boundaries remain unswung.
-    musicaltime::Tick nextBoundary(musicaltime::Tick at,const Settings&)const
+    musicaltime::Tick nextBoundary(musicaltime::Tick at,const Settings& s)const
     {
         const auto p=locate(at);const auto bar=musicaltime::fromGridStep(meter.len);
         auto best=p.phraseEndTime;
@@ -3691,6 +3696,7 @@ private:
         for(int i=0;i<meter.numGroups;++i)consider(barBegin+musicaltime::fromGridStep(meter.groupStart[i]));
         if(sceneEndTime)consider(*sceneEndTime);if(manualEndTime)consider(*manualEndTime);
         if(bassHandover.plan.pending)consider(bassHandover.plan.at);
+        if(musicalMorph.retire&12u)consider(changeDeadline(at,s));
         if(pendingInterpretation.valid)consider(interpretationAt);
         return best;
     }
@@ -3847,6 +3853,7 @@ private:
         }
         preparePedal(time,p,s,offset,out);
         prepareSequences(time,s,offset,out);prepareFigureEvent(time,s,offset,out);prepareLeadEvent(time,s,offset,out);
+        prepareStockHandover(time,p,s,offset,out);
         // Density is a separate optional-event mask. EndOpen's explicit energy rise is retained.
         if (yAdd > 0.001f)
         {

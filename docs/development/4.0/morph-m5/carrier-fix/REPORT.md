@@ -1,0 +1,11 @@
+# Isolierte Bass-/Flächenübergabe
+
+Basis03d62ff/M4. Tatsächlicher Generator, Morricone, D/100BPM/4/4, Seed23, AUTO/Follow, DICHTE100, UNRUHE0, X50%. Y zunächst85%, ab q8 in16 Vierteln auf10%. Dieselbe Steuerung wird für jede Puffergröße an identischen Achtelviertel-Zeitpunkten angelegt, kein Katalogindex erzwungen.
+
+Vorher: kurze Bassnote46 auf Kanal4 von q9 bis9,5, danach kein Bass bis q14 (dort wieder kurzer Bass); der lange Bass beginnt erst q18. Die bereits gewählte Held-Spielweise führt innerhalb derselben Wendung50010 nicht zu einem Einsatz. Explizite Musteränderungen hatten hierfür einen Wiedereinstieg, automatische Spielweisenwechsel nicht.
+
+Nachher: dieselbe kurze Note bleibt unverändert; **Note-on46 auf Kanal3 bei q10**, dem nächsten gewählten Wechseltermin. Die kurze notierte Pause q9,5–10 wird nicht wegoptimiert. Keine harmonische Neuauswahl, kein willkürliches Verlängern einer alten Note. Der Held-Verbraucher erhält seine bestehende gültige Restdauer aus dem aktuellen harmonischen Feld.
+
+Die bereits vorhandenen Transferbits und physischen Notenforderungen werden gemeinsam genutzt: Beim Rückweg zu einem gehaltenen Stock-Verbraucher wird dessen Einsatz am vorhandenen WECHSEL-Termin registriert, auch wenn kein neuer Akkord entsteht. Die jeweils alte Gegenspur wird erst nach real zugelassener Übernahme freigegeben. Bei lang→kurz bleibt der vorhandene tatsächliche Kurzanschlag maßgeblich; notierte Pausen werden nicht global gefüllt. Ein überlebender gemeinsamer Ton wird ohne unnötigen Neuanschlag übernommen. Keine neue Uhr, Besitzarchitektur oder Wartephrase. Layer- und Pedalbesitzer werden nicht von einer Stock-Übergabe beendet.
+
+`CarrierHandoverTests` prüft die natürliche Morricone-Fahrt, zwölf Transpositionen und zusätzlich alle acht Profile, Auto/manuell, beide Follow-Zustände, Swing0/0,6, Puffer128/1024, kurze/lange Fläche und Bass in beiden Richtungen, deterministische vollständige Ereignisgleichheit, physische Note-on/off-Bilanz und Allokationswache. Manuelle gehaltene Wiedereinstiege bleiben erhalten; Layer-/Sequenzverträge werden nicht in Stock-Rhythmen umgedeutet. Vorher/Nachher-Ereignisse und lokales Prüfergebnis liegen hier. Weitergehende M5-Änderungen werden separat bewertet.
