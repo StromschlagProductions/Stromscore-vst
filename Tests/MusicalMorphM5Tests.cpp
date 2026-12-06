@@ -43,7 +43,13 @@ int main(int argc,char** argv){NoDenormals denormals;
  // Native independent objects at an interior corridor anchor remain reachable.
  {auto s=setting();selectStyle(s,ProfileId::bernardHerrmann);s.x=.15f;s.y=.35f;s.z=.6f;auto g=std::make_unique<Generator>();float t=0;CHECK(ExecutionTestAccess::region(*g,s,t)==0);}
  for(int app=30;app<int(std::size(composition::morphing::applications));++app){const auto& a=composition::morphing::applications[app];if(argc==2&&int(a.profile)!=std::atoi(argv[1]))continue;
-  auto r=m5Render(app);bool reached=false,played=false;for(auto row:r.states)reached|=std::get<4>(row)==app+1;for(auto row:r.events)played|=!std::get<1>(row)&&std::get<4>(row)>0;
+  auto r=m5Render(app);
+  // A transfer must not manufacture a held-bass impulse that is stopped at
+  // the exact same sample by the admitted short performer.
+  {std::array<std::array<std::pair<int,int>,128>,16> gates{};
+   for(const auto& e:r.events){const auto [at,kind,ch,note,velocity,output]=e;if(kind)continue;auto& gate=gates[ch-1][note];
+    if(velocity)gate={at,output};else if(gate.second==OutBassLong)CHECK(at>gate.first);}}
+  bool reached=false,played=false;for(auto row:r.states)reached|=std::get<4>(row)==app+1;for(auto row:r.events)played|=!std::get<1>(row)&&std::get<4>(row)>0;
   std::cout<<"M5 profile="<<int(a.profile)<<" application="<<app+1<<" reached="<<reached<<" played="<<played<<std::endl;CHECK(reached&&played);
   for(int key=0;key<12;++key)CHECK(!m5Render(app,key,0,3600).events.empty());
   for(float z:{0.f,.5f,1.f})for(int mode:{0,1,2}){auto x=m5Render(app,2,z,3600,mode);for(int block:{64,128,1024}){auto y=m5Render(app,2,z,block,mode);if(x.events!=y.events||x.states!=y.states)std::cerr<<"partition app="<<app<<" z="<<z<<" mode="<<mode<<" block="<<block<<"\n";CHECK(x.events==y.events&&x.states==y.states);}}

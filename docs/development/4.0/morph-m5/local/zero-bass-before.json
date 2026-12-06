@@ -1,0 +1,73 @@
+{
+  "candidate": "178c784",
+  "not_delivered": true,
+  "physical_zero_duration_gates": [
+    {
+      "application": 49,
+      "quarter": 37.0,
+      "output": 2,
+      "pitch": 52
+    },
+    {
+      "application": 49,
+      "quarter": 50.0,
+      "output": 2,
+      "pitch": 44
+    },
+    {
+      "application": 50,
+      "quarter": 37.0,
+      "output": 2,
+      "pitch": 52
+    },
+    {
+      "application": 50,
+      "quarter": 50.0,
+      "output": 2,
+      "pitch": 50
+    },
+    {
+      "application": 51,
+      "quarter": 36.0,
+      "output": 2,
+      "pitch": 43
+    },
+    {
+      "application": 51,
+      "quarter": 51.0,
+      "output": 2,
+      "pitch": 43
+    },
+    {
+      "application": 52,
+      "quarter": 37.0,
+      "output": 2,
+      "pitch": 50
+    },
+    {
+      "application": 52,
+      "quarter": 51.0,
+      "output": 2,
+      "pitch": 44
+    },
+    {
+      "application": 53,
+      "quarter": 22.0,
+      "output": 2,
+      "pitch": 50
+    },
+    {
+      "application": 54,
+      "quarter": 36.0,
+      "output": 2,
+      "pitch": 50
+    },
+    {
+      "application": 54,
+      "quarter": 50.0,
+      "output": 2,
+      "pitch": 44
+    }
+  ],
+  "cause": "Held harmonic fallback emitted before same-time admission of newly entered preferred short bass."
+}

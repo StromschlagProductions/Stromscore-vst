@@ -25,7 +25,7 @@ def stats(raw):
    if a>end:gaps.append((a-end)/28800)
    end=b
   if end<total:gaps.append((total-end)/28800)
-  result[name]=dict(note_ons=len(gates),sounding_quarters=sum(b-a for a,b in segments)/28800,longest_gap_quarters=max(gaps,default=0),first_gates=gates[:16])
+  result[name]=dict(note_ons=len(gates),zero_duration_gates=sum(g['begin']==g['end']for g in gates),sounding_quarters=sum(b-a for a,b in segments)/28800,longest_gap_quarters=max(gaps,default=0),first_gates=gates[:16])
  source=collections.Counter(tuple(map(int,line.split(',')[2:])) for line in raw.decode().splitlines()if line.startswith('D,'))
  result['actual_sources']=[dict(output=o,harmony=h,source=s,attacks=n)for (o,h,s),n in sorted(source.items())];result['cc_events']=sum(r[1] for r in events);return result
 facts=[]
@@ -55,6 +55,7 @@ with zipfile.ZipFile(out/'RAW.zip','w',zipfile.ZIP_DEFLATED)as rawzip:
     x=[r for r in m.events(b) if r[5]==output];y=[r for r in m.events(control)if r[5]==output];i=next((i for i,(l,r)in enumerate(zip(x,y))if l!=r),min(len(x),len(y)));at=[v[i][0]for v in [x,y]if i<len(v)];first[name]=None if not at else min(at)/28800
    records.append(dict(application=fact['application'],args=args,old=stats(a),new=stats(b),no_input=stats(control),first_input_difference_quarter=first))
    if z==0:rawzip.writestr(str(fact['application'])+'.csv',b)
+assert all(r['new']['LB']['zero_duration_gates']==0 for r in records),'New held-bass impulse on handover'
 gold_sources={s['source']for r in records if r['args'][0]==6 and r['args'][2]==0 for s in r['new']['actual_sources']if s['attacks']>0}
 assert {91321,91023,92011}<=gold_sources,('Declared Goldsmith sources did not actually play at Z0',gold_sources)
 geometry={}

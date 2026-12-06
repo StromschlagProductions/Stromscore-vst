@@ -336,7 +336,15 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
  if(structural||layerStage(*b)!=lastLayerStage){
   const bool entering=layerHarmony!=b->harmonyId,changing=layerStage(*b)!=lastLayerStage;
   if((entering||changing)&&layerFused(*b,s))for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutPadLong&&active[i].note!=b->highPedal+s.key+12*octaveOf(OutPadLong))removeActive(i,offset,out);else ++i;
-  lastLayerStage=layerStage(*b);const auto entered=prepareLayers(time,s,offset,out);renderLayerHarmony(time,p,s,offset,out);
+  lastLayerStage=layerStage(*b);const auto entered=prepareLayers(time,s,offset,out);
+  // Admit the newly entered preferred bass BEFORE inventing its held fallback.
+  // Only an actually due, unswung attack (or an already sounding authored gate)
+  // is performed here. The regular onset pass shares the same dispatch identity.
+  const unsigned earlyBass=morphShortLayerBass(s)?entered&(1u<<OutBassShort):0u;
+  if(earlyBass){const auto saved=currentTiming;currentTiming=execution::Timing::groove;
+   if(execution::coincides(performed(time,currentTiming),currentPerformanceQuarter))renderLayerFigures(time,p,s,offset,out,false,earlyBass);
+   renderLayerFigures(time,p,s,offset,out,true,earlyBass);currentTiming=saved;}
+  renderLayerHarmony(time,p,s,offset,out);
   if(b->bassMode==1||b->bassMode==2)for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;
   if(b->bassMode==2&&on[kBass]&&layerOwns(OutBassShort,s)&&(entering||changing))layerEmit(OutBassShort,b->bassRegister+s.key+bassRoot(chordFor(p,kBass,s)),68,time+musicaltime::sixteenth,offset,s,out);
   if(const auto* source=layerUses[OutBassLong].source;source&&source->heldCycle&&on[kBass]){const auto& hit=source->attacks[0];const auto c=chordFor(p,kBass,s);const int wanted=layerPlacedBass(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,s)+12*octaveOf(OutBassLong);
@@ -345,7 +353,7 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
   // Join only an already notated sounding gate. A rest remains a rest; its
   // original end/next onset and complete cycle are never shifted or lengthened.
   const auto saved=currentTiming;currentTiming=execution::Timing::groove;
-  renderLayerFigures(time,p,s,offset,out,true,entered);currentTiming=saved;return;}
+  renderLayerFigures(time,p,s,offset,out,true,entered&~earlyBass);currentTiming=saved;return;}
  if(sceneEnded)return;
  renderLayerFigures(time,p,s,offset,out);
  if(b->upperRoot>=0&&!layerFused(*b,s)&&layerOwns(OutArp,s)&&on[kArp]&&!motifWindow(p,s).contains(time)){
