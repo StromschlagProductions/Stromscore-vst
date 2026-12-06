@@ -20,6 +20,8 @@ Acht Messpunkte: Eine neue Goldsmith-Schicht wird sehr spät im bestehenden noti
 
 Solche hörbaren Atemräume können bei großen Wechselrastern deutlich sein. Das ist eine musikalische Abwägung der vorhandenen vollständigen Figuren, keine in diesem Test bewiesene technische Übergabestörung. Sie werden transparent ausgewiesen und nicht durch permanente Bass-/Arp-Füllung kaschiert. Ein nächster-Schlag-Wechsel hat einen entsprechend kleineren zeitlichen Übernahmebudgetrahmen. Nicht jede Ruhephase von HM/GS/TU/ST besitzt einen dauerhaften Gateplan; deren Aktivität wird daher gemessen, aber nicht pauschal als Pflichtanschlag assertiert.
 
+Eine zusätzliche Kontrollmessung nach Umsetzung von M6 führt die diagnostischen Planungsabfragen auf einer Zustandskopie aus.1215 Ereignisvergleiche einschließlich CC gegen M5 bleiben identisch; für diese Fallmatrix beeinflusst die ursprüngliche Beobachtung die physische Aufführung nicht. Siehe `regression/OBSERVATION_CONTROL.json` und `ObservationProbe.cpp`. Zeitvergleiche verwenden17 signifikante Stellen, nicht die gerundete normale Tabellenanzeige.
+
 **Ergebnis:** Kein zusätzlicher eindeutig nachgewiesener Programmfehler aus diesen74 Messpunkten; keine spekulative Runtime-Korrektur. Alle physischen Bilanzen bestehen. Das ist kein Beweis, dass jede mögliche Parameter-/Instrumentenkombination musikalisch überzeugt oder alle seltenen Aussetzer ausgeschlossen sind. Es gibt insbesondere keinen Anlass, die bestehenden Instrumenten- oder Ganzzellenschutzprüfungen zu lockern.
 
 ## Reproduktion
