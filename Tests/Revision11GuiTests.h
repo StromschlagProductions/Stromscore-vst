@@ -66,7 +66,9 @@ static int testRevision11Gui(const char* directory){
     steps.push_back([this]{CHECK(p->rememberMaterial(extra.material));});
     for(int n=0;n<5;++n)steps.push_back([]{});
     steps.push_back([this]{auto* list=dynamic_cast<juce::ListBox*>(find("custom-favorites"));CHECK(list&&list->getSelectedRow()==0);CHECK(p->customLibrary().favorites.back().material.id==extra.material.id);
-     mouse.click(*list,list->getRowPosition(3,true).getCentre());const auto l=p->customLibrary();CHECK(l.favorites[l.favorites.size()-1-list->getSelectedRow()].material.id==chosen);
+     mouse.click(*list,list->getRowPosition(3,true).getCentre());
+    });
+    steps.push_back([this]{auto* list=dynamic_cast<juce::ListBox*>(find("custom-favorites"));CHECK(list&&list->getSelectedRow()==3);const auto l=p->customLibrary();CHECK(l.favorites[l.favorites.size()-1-list->getSelectedRow()].material.id==chosen);
      before=l;auto* c=dynamic_cast<CustomFieldCanvas*>(find("custom-canvas"));CHECK(c&&c->getWidth()==c->getHeight());const auto& point=c->field.points[0];mouse.move(c->localPointToGlobal(juce::Point<int>{juce::roundToInt(12+point.x*(c->getWidth()-24)),juce::roundToInt(c->getHeight()-12-point.y*(c->getHeight()-24))}));mouse.button(true);
     });
     steps.push_back([this]{moveDraft(.73f,.31f);});
