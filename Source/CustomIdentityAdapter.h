@@ -51,6 +51,17 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
             default:break;
         }
     }
+    // Long and short outputs describe one performer. Array order is not
+    // chronology: an old short attack must not overwrite a newer held return.
+    auto latestStyle=[&](int first,int second,MaterialKind kind){
+        std::optional<musicaltime::Tick> last;int value=0;
+        for(int o:{first,second}){const auto& r=realization[o].lastAttack;
+            if(r.result!=AttemptResult::physicalAttack||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id)continue;
+            if(!last||r.at>=*last){last=r.at;value=r.use.material.kind==kind?static_cast<int>(r.use.material.id)-1:0;}
+        }return value;
+    };
+    f.idea.pad=latestStyle(OutPadLong,OutPadShort,MaterialKind::stockPad);
+    f.idea.bass=latestStyle(OutBassLong,OutBassShort,MaterialKind::stockBass);
     if(f.idea.pad>0)f.explicitStyles|=(customEmittedStyles[OutPadLong]|customEmittedStyles[OutPadShort])&1u;
     if(f.idea.bass>0)f.explicitStyles|=(customEmittedStyles[OutBassLong]|customEmittedStyles[OutBassShort])&2u;
     if(f.idea.arp>0)f.explicitStyles|=customEmittedStyles[OutArp]&4u;
