@@ -1,0 +1,8 @@
+prepare points=3 edges=3 microseconds=1
+prepare points=5 edges=5 microseconds=2
+prepare points=10 edges=9 microseconds=6
+prepare points=20 edges=10 microseconds=20
+prepare points=30 edges=29 microseconds=35
+prepare points=50 edges=45 microseconds=106
+prepare points=100 edges=46 microseconds=397
+M6 real remembered mixed field, immutable source/actual stored harmony fingerprints, actual remembered intermediate, keys, grids, Swing, manual/Follow, blocks, physical ledger and no RT allocation passed

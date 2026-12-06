@@ -1,0 +1,29 @@
+Test project /workspace/work/stromscore-4-build
+      Start  38: CustomCaptureRecency
+ 1/12 Test  #38: CustomCaptureRecency .............   Passed    0.01 sec
+      Start  39: MusicalMorphM6
+ 2/12 Test  #39: MusicalMorphM6 ...................   Passed    2.49 sec
+      Start 112: ProcessorOwnership
+ 3/12 Test #112: ProcessorOwnership ...............   Passed    0.22 sec
+      Start 115: ProcessorState
+ 4/12 Test #115: ProcessorState ...................   Passed    3.42 sec
+      Start 123: ProcessorCustomStyle
+ 5/12 Test #123: ProcessorCustomStyle .............   Passed    9.23 sec
+      Start 124: ProcessorDensity
+ 6/12 Test #124: ProcessorDensity .................   Passed    1.99 sec
+      Start 125: ProcessorHarmonyLock
+ 7/12 Test #125: ProcessorHarmonyLock .............   Passed    0.77 sec
+      Start 126: ProcessorAlternatives
+ 8/12 Test #126: ProcessorAlternatives ............   Passed    1.97 sec
+      Start 130: ProcessorTransport
+ 9/12 Test #130: ProcessorTransport ...............   Passed    0.80 sec
+      Start 135: ProcessorMusicalMorphM4
+10/12 Test #135: ProcessorMusicalMorphM4 ..........   Passed    9.72 sec
+      Start 136: ProcessorMusicalMorphM5
+11/12 Test #136: ProcessorMusicalMorphM5 ..........   Passed   10.80 sec
+      Start 141: ProcessorCustomJam
+12/12 Test #141: ProcessorCustomJam ...............   Passed    1.92 sec
+
+100% tests passed out of 12
+
+Total Test time (real) =  43.34 sec
