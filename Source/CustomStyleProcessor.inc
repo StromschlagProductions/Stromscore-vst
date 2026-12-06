@@ -29,9 +29,10 @@ bool StromscoreProcessor::rememberCurrent(int recentIndex)
 bool StromscoreProcessor::rememberMaterial(const stromscore::composition::CustomIdentity& material)
 {
     auto library=customLibrary();
-    for(const auto& f:library.favorites)if(f.material.id==material.id)return true;
+    auto select=[&]{builderRememberedId=material.id;++builderRememberRevision;return true;};
+    for(const auto& f:library.favorites)if(f.material.id==material.id)return select();
     library.favorites.push_back({stromscore::customstyle::materialName(material),material});juce::String error;
-    if(replaceCustomLibrary(std::move(library),error))return true;
+    if(replaceCustomLibrary(std::move(library),error))return select();
     {const juce::ScopedLock lock(customErrorLock);customErrorText=error;}return false;
 }
 bool StromscoreProcessor::saveCustomField(const juce::File& file,juce::String& error)const

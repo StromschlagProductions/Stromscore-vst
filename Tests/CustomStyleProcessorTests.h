@@ -89,7 +89,15 @@ static int testCustomStyleProcessor(const char* snapshotDirectory){
   sequence.steps.push_back([=]{auto* custom=drumFind(*editor,"custom-builder");CHECK(custom&&custom->isVisible());auto* canvas=drumFind(*editor,"custom-canvas");CHECK(canvas&&canvas->getWidth()==canvas->getHeight());
    if(snapshotDirectory){juce::File folder(juce::String::fromUTF8(snapshotDirectory));auto output=folder.getChildFile(theme?"custom-builder-light.png":"custom-builder-dark.png").createOutputStream();CHECK(output);juce::PNGImageFormat png;CHECK(png.writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*output));}
    auto* create=dynamic_cast<juce::TextButton*>(drumFind(*editor,"custom-new-field"));auto* add=dynamic_cast<juce::TextButton*>(drumFind(*editor,"custom-add"));auto* distribute=dynamic_cast<juce::TextButton*>(drumFind(*editor,"custom-distribute"));auto* remove=dynamic_cast<juce::TextButton*>(drumFind(*editor,"custom-remove-point"));CHECK(create&&add&&distribute&&remove);
-   create->onClick();add->onClick();auto document=ui->customLibrary();CHECK(document.fields.size()==2&&document.fields[1].points.size()==1&&!document.fields[1].points[0].manual);const auto id=document.fields[1].points[0].material.id;
+   // Existing older selection, then a new/duplicate MERKEN request by identity.
+   auto* view=dynamic_cast<CustomStyleEditor*>(custom);auto* list=dynamic_cast<juce::ListBox*>(drumFind(*editor,"custom-favorites"));CHECK(view&&list);
+   list->selectRow(3);const auto older=ui->customLibrary().favorites[1].material;
+   const auto beforePoints=ui->customLibrary().fields[0].points.size();CHECK(ui->rememberMaterial(older));view->refresh();
+   CHECK(ui->customLibrary().favorites[ui->customLibrary().favorites.size()-1-list->getSelectedRow()].material.id==older.id);
+   CHECK(ui->customLibrary().fields[0].points.size()==beforePoints); // no automatic placement
+   list->selectRow(2);view->refresh();CHECK(list->getSelectedRow()==2); // explicit choice wins
+   CHECK(ui->rememberMaterial(older));view->refresh();CHECK(list->getSelectedRow()==6); // repeat same ID is a fresh request
+   create->onClick();add->onClick();auto document=ui->customLibrary();CHECK(document.fields[1].points.back().material.id==older.id);CHECK(document.fields.size()==2&&document.fields[1].points.size()==1&&!document.fields[1].points[0].manual);const auto id=document.fields[1].points[0].material.id;
    distribute->onClick();document=ui->customLibrary();CHECK(document.fields[1].points[0].material.id==id);
    auto* field=dynamic_cast<CustomFieldCanvas*>(canvas);CHECK(field&&field->onMove);field->onMove(0,.3f,.7f);distribute->onClick();document=ui->customLibrary();CHECK(document.fields[1].points[0].x==.3f&&document.fields[1].points[0].y==.7f&&document.fields[1].points[0].manual);
    field->onSelect(0);auto* name=dynamic_cast<juce::TextEditor*>(drumFind(*editor,"custom-point-name"));CHECK(name);name->setText("Mein Punkt",false);name->onReturnKey();CHECK(ui->customLibrary().fields[1].points[0].name=="Mein Punkt");

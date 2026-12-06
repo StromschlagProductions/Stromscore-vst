@@ -121,6 +121,10 @@ public:
         const auto l=processor.customLibrary();refreshing=true;
         fields.clear(juce::dontSendNotification);for(size_t i=0;i<l.fields.size();++i)fields.addItem(l.fields[i].name,static_cast<int>(i)+1);fields.setSelectedId(l.active+1,juce::dontSendNotification);
         if(!fieldName.hasKeyboardFocus(true))fieldName.setText(l.fields[l.active].name,false);
+        if(seenRememberRevision!=processor.builderRememberRevision){
+            seenRememberRevision=processor.builderRememberRevision;
+            if(processor.builderRememberedId)selectedFavorite=processor.builderRememberedId;
+        }
         displayedFavorites.assign(l.favorites.rbegin(),l.favorites.rend());
         int row=-1;for(int i=0;i<static_cast<int>(displayedFavorites.size());++i)if(displayedFavorites[i].material.id==selectedFavorite)row=i;
         if(row<0&&!displayedFavorites.empty()){row=0;selectedFavorite=displayedFavorites[0].material.id;}
@@ -164,7 +168,7 @@ private:
     juce::TextButton newField,removeField,save,load,close,add,forget,rememberRecent,remove,distribute;juce::ToggleButton preserve,pinned;
     juce::Label status,favoritesLabel,recentLabel,pointLabel,fieldLabel,origin;juce::Colour bg,text;bool refreshing=false;
     int refreshTicks=0;
-    int displayedActive=-1;uint64_t selectedFavorite=0;stromscore::customstyle::Field displayedField;
+    int displayedActive=-1;uint64_t selectedFavorite=0,seenRememberRevision=UINT64_MAX;stromscore::customstyle::Field displayedField;
     std::vector<stromscore::customstyle::Favorite> displayedFavorites;
     stromscore::composition::CustomHistory displayedRecent;stromscore::composition::CustomIdentity selectedRecent;
     std::unique_ptr<juce::FileChooser> chooser;

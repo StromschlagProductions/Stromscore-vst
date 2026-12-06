@@ -95,6 +95,8 @@ public:
     // Message-thread document operations. Audio sees immutable published values only.
     stromscore::customstyle::Library customLibrary(uint64_t* revision=nullptr)const;
     bool replaceCustomLibrary(stromscore::customstyle::Library,juce::String& error,std::optional<uint64_t> expectedRevision={});
+    // Message-thread-only Builder selection request, independent of document order.
+    uint64_t builderRememberedId=0,builderRememberRevision=0;
     bool rememberCurrent(int recentIndex=0);
     bool rememberMaterial(const stromscore::composition::CustomIdentity&);
     stromscore::composition::CustomHistory recentIdeas()const;
