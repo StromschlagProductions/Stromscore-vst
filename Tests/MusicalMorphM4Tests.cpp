@@ -24,9 +24,18 @@ static Result m4Render(int app,int key=2,float z=0,int block=512,int mode=0,bool
  }
  output->clear();g->process({false,128,100,48000},s,64,*output);collect(128*28800);for(auto& channel:ledger)for(int n:channel)CHECK(!n);return result;
 }
+static void heldRoots(){
+ for(int key=0;key<12;++key){auto r=m4Render(14,key,0,3600,2);bool start=false;
+  for(auto e:r.events){auto [at,kind,ch,n,v,o]=e;if(kind||o!=OutPadLong||n!=72+key)continue;if(at==0&&v)start=true;if(at<32*28800)CHECK(v>0);}
+  CHECK(start);
+ }std::cout<<"M4 actual held tonic over source changes and reversed ninth path: twelve keys passed\n";
+}
 int main(int argc,char** argv){NoDenormals denormals;
+ if(argc==2&&std::string(argv[1])=="holds"){heldRoots();return 0;}
+
  if(argc==3&&std::string(argv[1])=="dump"){for(int i=14;i<int(std::size(composition::morphing::applications));++i){std::ofstream trace(std::string(argv[2])+std::to_string(i)+"-sources.csv");m4Trace=&trace;auto r=m4Render(i);m4Trace=nullptr;dump(r,(std::string(argv[2])+std::to_string(i)+".csv").c_str());}return 0;}
  if(argc==3&&std::string(argv[1])=="map"){auto s=setting();selectStyle(s,ProfileId(std::atoi(argv[2])));auto g=std::make_unique<Generator>();std::cout<<"x,y,z,application,t\n";for(float z:{0.f,.5f,1.f})for(int y=0;y<=100;++y)for(int x=0;x<=100;++x){s.x=x/100.f;s.y=y/100.f;s.z=z;float t=0;std::cout<<s.x<<','<<s.y<<','<<z<<','<<ExecutionTestAccess::region(*g,s,t)<<','<<t<<'\n';}return 0;}
+ heldRoots();
  const int first=argc==2?std::atoi(argv[1]):14,last=argc==2?first+1:int(std::size(composition::morphing::applications));
  for(int app=first;app<last;++app){
   bool reached=false,played=false;auto r=m4Render(app);
