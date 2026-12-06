@@ -1,0 +1,87 @@
+STROMSCORE 4.0 DEV – M6: persönliche CUSTOM-Übergänge
+
+Dieser Stand erweitert CUSTOM zunächst um vorbereitete Bass-/Flächentexturen.
+Er ist keine flächendeckende Interpolation beliebiger Akkorde. Die bestehenden
+Profilübergänge und das offizielle Release 4.0 werden nicht ersetzt.
+
+INSTALLATION
+Studio One schließen. Das DEV-Paket entpacken und den enthaltenen vollständigen
+Ordner Stromscore.vst3 wie bisher in den VST3-Ordner installieren/ersetzen.
+Eine vorhandene DEV-Version bei Bedarf vorher sichern. Danach Studio One neu
+starten und die Versions-/Commitangabe des Testpakets kontrollieren.
+
+EIGENES CUSTOM-FELD
+1. Spielarten tatsächlich hören, MERKEN, im CUSTOM Field Builder zusammenstellen
+   und platzieren. Die bestehenden Befehle bleiben unverändert.
+2. Im Bearbeitungsmodus MORPHING BERECHNEN anklicken. Die Statusmeldung nennt die
+   Anzahl geeigneter Beziehungen. Orange zeigt eine gültige Vorbereitung.
+3. AUTO und Follow verwenden. Eigene manuelle Spielweisen haben weiterhin Vorrang.
+4. UNRUHE darf 0 bleiben; WECHSEL – NÄCHSTER SCHLAG eignet sich zum Spielen.
+5. Nach Verschieben, Hinzufügen, Entfernen oder Materialänderungen neu berechnen.
+   Ohne gültige Vorbereitung spielt das Feld mit seinen regulären Übergängen.
+   Namen allein erfordern keine neue Berechnung. Vorbereitung wird mit Projekt
+   und Felddatei gespeichert. Im JAM-Modus wird nicht neu berechnet.
+
+VERGLEICHSFELD
+M6_LISTENING.zip enthält zwei importierbare Felddateien und zwölf MIDI-Dateien.
+M5-regulaer.stromscore-field: dieses Mischfeld ohne Vorbereitung, im aktuellen
+Generator regulär gespielt (kein alter Plugin-Binärstand).
+M6-vorbereitet.stromscore-field: exakt dasselbe gespeicherte Material mit M6.
+Beide haben denselben Feldnamen; das zuletzt geladene Feld wird aktiv.
+Wiederholtes Laden legt weitere Felder an. Für A/B jeweils gezielt laden/auswählen.
+
+Fünf wirklich aus dem Plugin gemerkte Spielarten, Feldpositionen X/Y in Prozent:
+Neutral 10/10; Williams 90/10; Pop 45/85; Goldsmith 90/90; Morricone 5/80.
+Diese Platzierung ist ein persönliches Mischfeld, keine neue Komponistenkarte.
+Die ursprünglichen gespeicherten Spielarten behalten ihre eigene musikalische
+Herkunft; ihre Feldadresse ist von der Herkunftsintensität unabhängig.
+
+Empfohlene Einstellungen: 4/4, D, 100 BPM, DICHTE100, AUTO, Follow EIN,
+HARMONIE HALTEN AUS, keine ausdrücklich eigene Akkordfolge, UNRUHE im
+Hauptfenster0. CUSTOM-Zusatzunruhe am unteren Anschlag lassen.
+Zunächst ohne Fahrt frei spielen; anschließend dieselben Wege mit Fahrt hören.
+Hauptmelodie ist optional. Im MIDI-Vergleich ist sie aktiviert.
+
+HÖRWEGE
+- Horizontal 10/10 → 90/10, langsam: gehaltene Neutral-Fläche entwickelt sich
+  zur gespeicherten rhythmischen Williams-Fläche. Bass/AR/Motive laufen weiter
+  über ihre vorhandenen Performer; hier wird keine neue Bassfolge erfunden.
+- Nahezu vertikal 10/10 → 5/80: gehalten → Halbe → gespeicherte Achtel im Bass.
+  Besonders den mittleren Bereich vor und nach dem regulären Materialeintritt
+  hören. Auf demselben Weg umkehren und zurück zur gehaltenen Spielweise fahren.
+- Diagonal 90/10 → 45/85: Williams-/Pop-Flächentexturen.
+- Oben 45/85 → 5/80: zweite geeignete Bassnachbarschaft.
+- Zu Goldsmith 90/90 springen: dessen gespeicherte Schichten verwenden reguläre
+  Übergänge. Sie werden nicht in beliebige Stock-Figuren umgeschrieben.
+- Dieselben Wege schnell, mit Richtungsumkehr sowie bei UNRUHE50 und100 spielen.
+  Es muss kein Zwischenzustand abgewartet werden. Wechselraster bleibt maßgeblich.
+
+MIDI-A/B
+Je Paar dieselbe 32-Takt-Aufführung, 100 BPM, 960 PPQ, UNRUHE0:
+01 horizontal vorwärts, 02 rückwärts, 03 schneller Zweitaktweg,
+04 vertikal, 05 diagonal zu Goldsmith, 06 unveränderte Position.
+01/02/04/05 bewegen sich über12Takte; anschließend bleibt die Zielposition.
+A = regulär; B = vorbereitet. Die Dateinamen mit gleicher Nummer gehören zusammen.
+Rollenkanäle: LF1, KF2, LB3, KB4, AR5, TU6, ST7, GS8, HM9.
+Eigene Instrumente in Studio One zuweisen; Kompositionsstil schreibt keine
+Instrumentierung vor. CC1/CC11 sind enthalten, daher Klangbalance bewusst prüfen.
+
+KONKRETES BASSBEISPIEL (04)
+Viertelnotenpositionen ab Exportbeginn; MIDI-Tasten statt uneinheitlicher Oktavnamen:
+Beide: q0–8 Note50; q8–16 Note46.
+A: q16–24 Note43 gehalten.
+B: Note43 bei q16,18,20,22; Gates jeweils1,75 Viertel, dazwischen Atemraum.
+Beide: q24–25 Note45. Das neue Halbenmuster setzt B bei q26 auf Note50 fort;
+A spielt abq25 Achtel. B nähert sich erst danach den gespeicherten Achteln.
+Der Viertelnotenatemraum q25–26 ist ausgewiesen, keine versteckte Tonverlängerung.
+
+GRENZEN UND ABNAHME
+Der erste M6-Schritt verbindet geeignete einfache Bass-/Flächenartikulationen.
+Er berechnet keine beliebigen chromatischen Zwischenharmonien, ersetzt keine
+vollständigen Sequenzen und errät keine Polychord- oder Motivbeziehungen.
+Andere Taktarten, ausdrücklich eigene Akkordfolge und HARMONIE HALTEN behalten
+reguläres CUSTOM-Verhalten. Es muss nicht jede Nachbarschaft Morphing besitzen.
+Statisches A/B-Paar sowie AR/TU/ST/GS/HM aller sechs A/B-Paare sind identisch.
+Notenzahl ist kein Qualitätsziel. Entscheidend sind Zusammenhang, Spielgefühl,
+Atmung und zuverlässige Rollenübergabe. Die musikalische Bewertung erfolgt erst
+mit dieser praktischen Studio-One-Hörabnahme.

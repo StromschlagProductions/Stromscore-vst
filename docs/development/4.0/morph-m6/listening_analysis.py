@@ -35,6 +35,8 @@ records=[read(p)for p in sorted(root.glob('*.mid'))];assert len(records)==12
 pairs=[]
 for a,b in zip(records[::2],records[1::2]):
  assert a['file'].replace('-A-regulaer','')==b['file'].replace('-B-M6','')
+ assert [n for n in a['notes']if n[2]>=5]==[n for n in b['notes']if n[2]>=5]
+ if a['file'].startswith('06-'):assert a['notes']==b['notes'] and a['cc']==b['cc']
  rows=[]
  for ch,name in enumerate(['LF','KF','LB','KB','AR','TU','ST','GS','HM'],1):
   def summary(r):
