@@ -204,3 +204,9 @@ Welche neuen Farb-/Artikulationsfamilien tatsächlich überzeugen, ist noch zu h
 Die genaue Konkurrenz mehrerer zulässiger Familien an einem Feldpunkt soll zunächst an Barry hörbar entschieden werden. Dafür vorhandene Affinitäten und konkrete musikalische Eignung nutzen; nicht vorsorglich eine zweite Auswahlmaschine mit eigenen dauerhaften Beibehaltungsregeln einführen. Geometrisch gleiche Orte und widersprüchliche Quellenabsichten benötigen nachvollziehbare Auflösung, keine zufällige Mischharmonie.
 
 Für die ganze Fläche ist anschließend eine Erreichbarkeitsprüfung bei Z=0 erforderlich. „Überall ein Graphpfad“ allein genügt nicht; ebenso wenig „ein unveränderter Ton klingt noch“. Es muss innerhalb sinnvoller Bewegungswege tatsächlich eine charakteristische musikalische Eigenschaft gestaltbar werden. Genau dieses praktische Ergebnis des Prototyps ist die verbindliche Referenz.
+
+## Fortschreibung nach musikalischer M3-Abnahme: M4/M6
+
+M3 `67fa5c1` ist praktisch positiv abgenommen; [Referenz](ACCEPTED_REFERENCE_67fa5c1.md). M4 überträgt die gemeinsame datenbasierte Interpretation begrenzt auf Morricone und Dark Synth/Carpenter; deren eigene Bindungen, Quellenabsichten und unabhängigen Zyklen bleiben maßgeblich. Eine separate CUSTOM-Komfortkorrektur übernimmt nach MERKEN die tatsächlich gespeicherte eindeutige ID als Builderauswahl.
+
+**Verbindliche M6-Entscheidung:** Persönliche Felder dürfen vorberechnet analysiert werden, etwa beim Speichern oder durch einen bewussten manuellen Berechnungsauftrag. Beziehungen und Übergangsinformationen können mit dem Feld gespeichert und bei Änderungen gezielt aktualisiert werden. Auch 20/30/50 oder mehr Spielarten berücksichtigen. Keine verpflichtende permanente Echtzeit-Neuberechnung bei jeder Bearbeitung. Dies ist nur Planung; keine CUSTOM-Morphing-Implementierung in M4, kein Vorgriff auf M5/M6/M7.
