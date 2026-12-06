@@ -37,7 +37,7 @@ int main(int argc,char** argv){NoDenormals denormals;
  if(argc==3&&std::string(argv[1])=="dump"){for(int i=14;i<int(std::size(composition::morphing::applications));++i){std::ofstream trace(std::string(argv[2])+std::to_string(i)+"-sources.csv");m4Trace=&trace;auto r=m4Render(i);m4Trace=nullptr;dump(r,(std::string(argv[2])+std::to_string(i)+".csv").c_str());}return 0;}
  if(argc==3&&std::string(argv[1])=="map"){auto s=setting();selectStyle(s,ProfileId(std::atoi(argv[2])));auto g=std::make_unique<Generator>();std::cout<<"x,y,z,application,t\n";for(float z:{0.f,.5f,1.f})for(int y=0;y<=100;++y)for(int x=0;x<=100;++x){s.x=x/100.f;s.y=y/100.f;s.z=z;float t=0;std::cout<<s.x<<','<<s.y<<','<<z<<','<<ExecutionTestAccess::region(*g,s,t)<<','<<t<<'\n';}return 0;}
  heldRoots();
- const int first=argc==2?std::atoi(argv[1]):14,last=argc==2?first+1:int(std::size(composition::morphing::applications));
+ const int first=argc==2?std::atoi(argv[1]):14,last=argc==2?first+1:30;
  for(int app=first;app<last;++app){
   bool reached=false,played=false;auto r=m4Render(app);
   for(auto row:r.states)reached|=std::get<4>(row)==app+1;

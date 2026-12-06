@@ -36,6 +36,12 @@ def sequence_sources():
  text=(ROOT/'Source/DarkSynthVocabulary.generated.h').read_text().split('SequenceSource sources[]={',1)[1].split('SequenceSource events[]',1)[0]
  return {int(i):b=='true' for i,b in re.findall(r'^\{(\d+),"[^"]+",(true|false),',text,re.M)}
 @lru_cache(None)
+def layer_sources(profile):
+ name={'bernardHerrmann':'herrmann','jerryGoldsmith':'goldsmith'}.get(profile)
+ require(name is not None,'no declared layer consumer in this profile')
+ return {f['id']:f for f in json.loads((ROOT/'data'/name/'vocabulary.json').read_text())['figures']}
+LAYER_ROLES=('harmonyLong','harmonyShort','bassLong','bassShort','movement','impulse','effect','dialog','melody')
+@lru_cache(None)
 def stock_symbols():
  text=(ROOT/'Source/ArrangementTypes.h').read_text();return {kind:set(re.search(r'enum '+kind+r' \{([^}]+)',text)[1].replace('= 0','').replace('\n','').replace(' ','').split(',')[:-1]) for kind in ('PadPattern','BassPattern','ArpFigure')}
 
@@ -50,10 +56,10 @@ def _validate(d,hd=None):
  types={t['id']:t for t in hd['chord_types.json']['types']};families={};templates={t['id']:t for t in hd['catalog.json']['templates']};profiles={p['symbol']:p for p in hd['profiles.json']['profiles']}
  require(type(d['families'])is list and bool(d['families']),'families required')
  for f in d['families']:
-  exact({k:v for k,v in f.items() if k not in ('guide_motion','stock_styles','sequence_states')},['id','operation','meters','colours','guide','common','base_selection','target_at','coloration','bass_cells','phase','entry','reference'],'family')
+  exact({k:v for k,v in f.items() if k not in ('guide_motion','stock_styles','sequence_states','layer_states')},['id','operation','meters','colours','guide','common','base_selection','target_at','coloration','bass_cells','phase','entry','reference'],'family')
   require(f.get('guide_motion','stepwise') in ('stepwise','nearest','add_remove'),'unsupported guide motion')
   require(text(f['id']) and f['id'] not in families,'duplicate/missing family ID');families[f['id']]=f
-  require(f['operation'] in ('regular','colour_voice','articulation','texture','sequence_texture'),'unsupported operation')
+  require(f['operation'] in ('regular','colour_voice','articulation','texture','sequence_texture','layer_texture'),'unsupported operation')
   require(type(f['meters'])is list and bool(f['meters']),'meters required')
   for m in f['meters']:require(type(m)is list and len(m)==2 and integer(m[0],1,32) and type(m[1])is int and m[1] in (2,4,8,16),'invalid meter')
   require(len(set(map(tuple,f['meters'])))==len(f['meters']),'duplicate meter')
@@ -94,6 +100,14 @@ def _validate(d,hd=None):
     exact(st,['bass','arp','counter'],'sequence state')
     for role,ref in st.items():require(integer(ref,0,2**31-1) and (ref==0 or ref in sources and sources[ref]==(role=='bass')),'unknown or role-incompatible sequence source')
   else:require(not seq,'sequence states require sequence texture operation')
+  layers=f.get('layer_states',[]);require(type(layers)is list,'layer states must be an array')
+  if f['operation']=='layer_texture':
+   require(len(layers)>=2 and not f['bass_cells'] and f['entry']=='harmonic_context','layer texture requires complete source states and contextual entry')
+   for st in layers:
+    exact(st,['group','sources'],'layer state');require(integer(st['group'],0,2**31-1),'invalid layer group')
+    require(type(st['sources'])is list and len(st['sources'])==len(LAYER_ROLES) and all(integer(i,0,2**31-1) for i in st['sources']),'nine typed layer references required')
+   require(len({(st['group'],tuple(st['sources']))for st in layers})>=2,'layer states must develop')
+  else:require(not layers,'layer states require layer texture operation')
   for c in f['bass_cells']:
    exact(c,['period_ticks','rest_ticks'],'bass cell');require(integer(c['period_ticks'],0,2**31-1) and integer(c['rest_ticks'],0,2**31-1),'invalid bass time')
    require((c['period_ticks']==0 and c['rest_ticks']==0) or 0<=c['rest_ticks']<c['period_ticks'],'invalid rest/gate')
@@ -124,7 +138,15 @@ def _validate(d,hd=None):
      changed+=1;require(c['type']==f['colours'][0] and e['type']==f['colours'][-1],'endpoints do not match colour states')
    require(changed>0,'colour application changes no harmonic field')
   if f['operation']=='sequence_texture':require(a['profile']=='johnCarpenter','no declared sequence consumer in this profile')
-  if f['operation'] in ('articulation','texture','sequence_texture'):
+  if f['operation']=='layer_texture':
+   sources=layer_sources(a['profile'])
+   for st in f['layer_states']:
+    require(st['group']==0 or any(v.get('group')==st['group'] for v in sources.values()),'unknown coordinated layer group')
+    for role,ref in zip(LAYER_ROLES,st['sources']):
+     require(ref==0 or ref in sources and sources[ref]['part']==role,'unknown or role-incompatible layer source')
+     if ref and st['group']:require(sources[ref].get('group',0) in (0,st['group']),'conflicting layer groups')
+
+  if f['operation'] in ('articulation','texture','sequence_texture','layer_texture'):
    x,y=[t['chords'][0] for t in ends];bass=lambda c:c['root'] if c['bass'] is None else c['bass']
    require(x['root']==y['root'] and bass(x)==bass(y),'articulation entry fields must share root and bass')
  return d
@@ -137,20 +159,22 @@ def validate(d,hd=None):
 def generate(d):
  hd=harmony.load(ROOT/'data/harmony')
  smax=max(1,max(len(f.get('stock_styles',[])) for f in d['families']));qmax=max(1,max(len(f.get('sequence_states',[])) for f in d['families']))
+ lmax=max(1,max(len(f.get('layer_states',[])) for f in d['families']))
  cmax=max(1,max(len(f['colours']) for f in d['families']));bmax=max(1,max(len(f['bass_cells']) for f in d['families']));mmax=max(len(f['meters']) for f in d['families'])
- lines=['// Generated offline by scripts/generate_musical_transitions.py. Do not edit.','#pragma once','#include "HarmonyTypes.h"','#include "ArrangementTypes.h"','#include "ProfileIdentity.generated.h"','#include "MusicalTime.h"','#include <array>','#include <algorithm>','#include <cmath>','namespace stromscore::composition::morphing {','enum class Operation { regular, colourVoice, articulation, texture, sequenceTexture };','struct StockStyle { int bass,pad,arp,rhythm; };','struct SequenceStyle { std::array<int,3> sources; };','struct BassCell { musicaltime::Tick period{},rest{}; };',f'struct Family {{ const char* id;Operation operation;int colourCount;std::array<int,{cmax}> colours;bool terminalSource;float targetAt;bool explicitColour;bool sourceUnrest;bool contextual;bool nearestGuide;unsigned commonMask;std::array<int,{cmax}> guides;int bassCount;std::array<BassCell,{bmax}> bass;int meterCount;std::array<std::array<int,2>,{mmax}> meters;int stockCount;std::array<StockStyle,{smax}> stock;int sequenceCount;std::array<SequenceStyle,{qmax}> sequences; }};','struct Application { ProfileId profile;int genre;WendungId from,to;int family;unsigned colourSlots; };','inline constexpr Family families[]={']
+ lines=['// Generated offline by scripts/generate_musical_transitions.py. Do not edit.','#pragma once','#include "HarmonyTypes.h"','#include "ArrangementTypes.h"','#include "ProfileIdentity.generated.h"','#include "MusicalTime.h"','#include <array>','#include <algorithm>','#include <cmath>','namespace stromscore::composition::morphing {','enum class Operation { regular, colourVoice, articulation, texture, sequenceTexture, layerTexture };','struct StockStyle { int bass,pad,arp,rhythm; };','struct SequenceStyle { std::array<int,3> sources; };','struct LayerStyle { int group;std::array<int,9> sources; };','struct BassCell { musicaltime::Tick period{},rest{}; };',f'struct Family {{ const char* id;Operation operation;int colourCount;std::array<int,{cmax}> colours;bool terminalSource;float targetAt;bool explicitColour;bool sourceUnrest;bool contextual;bool nearestGuide;unsigned commonMask;std::array<int,{cmax}> guides;int bassCount;std::array<BassCell,{bmax}> bass;int meterCount;std::array<std::array<int,2>,{mmax}> meters;int stockCount;std::array<StockStyle,{smax}> stock;int sequenceCount;std::array<SequenceStyle,{qmax}> sequences;int layerCount;std::array<LayerStyle,{lmax}> layers; }};','struct Application { ProfileId profile;int genre;WendungId from,to;int family;unsigned colourSlots; };','inline constexpr Family families[]={']
  for f in d['families']:
-  op={'regular':'regular','colour_voice':'colourVoice','articulation':'articulation','texture':'texture','sequence_texture':'sequenceTexture'}[f['operation']]
+  op={'regular':'regular','colour_voice':'colourVoice','articulation':'articulation','texture':'texture','sequence_texture':'sequenceTexture','layer_texture':'layerTexture'}[f['operation']]
   colours=','.join(f['colours']);cells=','.join('{musicaltime::Tick{'+str(c['period_ticks'])+'},musicaltime::Tick{'+str(c['rest_ticks'])+'}}' for c in f['bass_cells']);meters=','.join('{'+','.join(map(str,m))+'}' for m in f['meters'])
   stock=','.join('{'+','.join(str(st[k]) for k in ('bass','pad','arp','rhythm'))+'}' for st in f.get('stock_styles',[]))
   seq=','.join('{{'+','.join(str(st[k]) for k in ('bass','arp','counter'))+'}}' for st in f.get('sequence_states',[]))
-  lines.append('{'+json.dumps(f['id'])+',Operation::'+op+','+str(len(f['colours']))+',{{'+colours+'}},'+str(f['base_selection']=='terminal_state').lower()+','+str(float(f['target_at']))+'f,'+str(f['coloration'] in ('explicit','explicit_with_unrest')).lower()+','+str(f['coloration']=='explicit_with_unrest').lower()+','+str(f['entry']=='harmonic_context').lower()+','+str(f.get('guide_motion')=='nearest').lower()+','+str(sum(1<<n for n in f['common']))+'u,{{'+','.join(map(str,f['guide']))+'}},'+str(len(f['bass_cells']))+',{{'+cells+'}},'+str(len(f['meters']))+',{{'+meters+'}},'+str(len(f.get('stock_styles',[])))+',{{'+stock+'}},'+str(len(f.get('sequence_states',[])))+',{{'+seq+'}}},')
+  layers=','.join('{'+str(st['group'])+',{{'+','.join(map(str,st['sources']))+'}}}' for st in f.get('layer_states',[]))
+  lines.append('{'+json.dumps(f['id'])+',Operation::'+op+','+str(len(f['colours']))+',{{'+colours+'}},'+str(f['base_selection']=='terminal_state').lower()+','+str(float(f['target_at']))+'f,'+str(f['coloration'] in ('explicit','explicit_with_unrest')).lower()+','+str(f['coloration']=='explicit_with_unrest').lower()+','+str(f['entry']=='harmonic_context').lower()+','+str(f.get('guide_motion')=='nearest').lower()+','+str(sum(1<<n for n in f['common']))+'u,{{'+','.join(map(str,f['guide']))+'}},'+str(len(f['bass_cells']))+',{{'+cells+'}},'+str(len(f['meters']))+',{{'+meters+'}},'+str(len(f.get('stock_styles',[])))+',{{'+stock+'}},'+str(len(f.get('sequence_states',[])))+',{{'+seq+'}},'+str(len(f.get('layer_states',[])))+',{{'+layers+'}}},')
  lines+=['};','inline constexpr Application applications[]={']
  for a in d['applications']:
   idx=next(i for i,f in enumerate(d['families']) if f['id']==a['family']);lines.append('{ProfileId::'+a['profile']+','+('GenreScore' if a['genre']=='score' else 'GenrePopRock')+',static_cast<WendungId>('+str(a['from'])+'),static_cast<WendungId>('+str(a['to'])+'),'+str(idx)+','+str(colour_slots(a,hd) if d['families'][idx]['operation']=='colour_voice' else 0)+'u},')
  g=d['geometry'];lines+=['};',f'inline constexpr bool xyOnly={str(g["selection_space"]=="xy").lower()};',f'inline constexpr double yWeight={g["weights_squared"][1]},zWeight={g["weights_squared"][2]},radiusRatio={g["radius_squared_ratio"]};',
  'inline bool applies(const Application& a,ProfileId p,int genre,int num,int den){if(a.profile!=p||a.genre!=genre)return false;const auto& f=families[a.family];for(int i=0;i<f.meterCount;++i)if(f.meters[i][0]==num&&f.meters[i][1]==den)return true;return false;}',
- 'inline int state(const Family& f,float t){const int count=f.sequenceCount?f.sequenceCount:f.stockCount?f.stockCount:f.colourCount?f.colourCount:f.bassCount;return std::clamp(static_cast<int>(std::lround((count-1)*t)),0,std::max(0,count-1));}',
+ 'inline int state(const Family& f,float t){const int count=f.layerCount?f.layerCount:f.sequenceCount?f.sequenceCount:f.stockCount?f.stockCount:f.colourCount?f.colourCount:f.bassCount;return std::clamp(static_cast<int>(std::lround((count-1)*t)),0,std::max(0,count-1));}',
  'inline WendungId source(const Application& a,float t){const auto& f=families[a.family];return (f.terminalSource?state(f,t)==f.colourCount-1:t>=f.targetAt)?a.to:a.from;}',
  'inline bool snapshotType(ProfileId profile,int genre,WendungId id,int slot,int type){if(slot<0||slot>=kCatalogChordSlots)return false;for(const auto& a:applications){const auto& f=families[a.family];if(a.profile!=profile||a.genre!=genre||f.operation!=Operation::colourVoice||!(a.colourSlots&(1u<<slot)))continue;for(int n=0;n<f.colourCount;++n){const auto base=n==f.colourCount-1?a.to:a.from;if(base==id&&f.colours[n]==type)return true;}}return false;}',
  '}'];return '\n'.join(lines)+'\n'

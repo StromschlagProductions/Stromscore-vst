@@ -8,11 +8,13 @@ using namespace stromscore;
 static void point(Settings& s,int route,double q){
  const auto triangle=[](double q){const auto f=std::fmod(std::max(0.,q-8),64.)/32.;return float(f<=1?f:2-f);};
  float t=route%10==0?std::clamp(float((q-8)/56),0.f,1.f):route%10==1?triangle(q):route%10==2?(q<8.375?0.f:q<20.375?1.f:q<32.375?0.f:1.f):0.f;
+ if(route/10==69){s.x=.5f;s.y=.85f-.75f*std::clamp(float((q-8)/16),0.f,1.f);s.z=0;return;}
  if(route/10>=22){
-  static constexpr int pairs[][3]={{4,50056,50004},{4,50009,50051},{4,50004,50005},{4,50009,50010},{4,50016,50019},{4,50016,50022},{4,50023,50057},{5,60001,60003},{5,60017,60018},{5,60018,60023},{5,60006,60033},{5,60023,60026},{5,61034,61028},{5,60027,60040},{5,61032,61036},{5,60017,61001}};
+  static constexpr int pairs[][3]={{4,50056,50004},{4,50009,50051},{4,50004,50005},{4,50009,50010},{4,50016,50019},{4,50016,50022},{4,50023,50057},{5,60001,60003},{5,60017,60018},{5,60018,60023},{5,60006,60033},{5,60023,60026},{5,61034,61028},{5,60027,60040},{5,61032,61036},{5,60017,61001},{0,1003,1001},{0,1004,1009},{0,1009,1017},{0,1034,1033},{0,1033,1047},{0,1039,1048},{3,40041,40012},{3,40034,40042},{3,40010,40002},{3,40001,40033},{3,40003,40004},{3,40011,40014},{7,2024,2025},{7,2002,2003},{7,2003,2010},{7,2014,2015},{7,2016,2026},{7,2018,2020},{6,90001,90006},{6,90067,90065},{6,90040,90042},{6,90021,90018},{6,90051,90068},{6,90023,90008},{2,70051,70053},{2,70064,70009},{2,70010,70038},{2,70053,70060},{2,70076,70057},{2,70046,70035},{2,70013,70016}};
   const int pair=route/10-22;if(pair>=int(std::size(pairs)))return;const auto profile=composition::ProfileId(pairs[pair][0]);
-  const auto& a=wendungAt(GenreScore,wendungIndex(GenreScore,static_cast<WendungId>(pairs[pair][1]),profile),profile);
-  const auto& b=wendungAt(GenreScore,wendungIndex(GenreScore,static_cast<WendungId>(pairs[pair][2]),profile),profile);
+  const auto genre=profile==composition::ProfileId::popRock80s?GenrePopRock:GenreScore;
+  const auto& a=wendungAt(genre,wendungIndex(genre,static_cast<WendungId>(pairs[pair][1]),profile),profile);
+  const auto& b=wendungAt(genre,wendungIndex(genre,static_cast<WendungId>(pairs[pair][2]),profile),profile);
   s.x=a.x+(b.x-a.x)*t;s.y=a.y+(b.y-a.y)*t;s.z=a.z+(b.z-a.z)*t;return;
  }
  if(route/10>=9){
@@ -42,6 +44,9 @@ int main(int argc,char** argv){if(argc<10)return 2;NoDenormals noDenormals;
  for(int k=0;k<2;++k)for(int c=0;c<16;++c){s.ccLo[k][c]=60;s.ccHi[k][c]=127;}
  auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();int ledger[16][128]{};
  auto emit=[&](int at){CHECK(!out->overflow);for(int i=0;i<out->size;++i){const auto e=out->events[i];std::cout<<"E,"<<at+e.offset<<','<<int(e.type)<<','<<int(e.channel)<<','<<int(e.note)<<','<<int(e.velocity)<<','<<int(e.out)<<'\n';
+#ifdef STROMSCORE_DIAGNOSTIC_EVENTS
+  if(!e.type&&e.velocity)std::cout<<"D,"<<at+e.offset<<','<<int(e.out)<<','<<e.diagnosticHarmony<<','<<e.diagnosticSource<<'\n';
+#endif
   if(e.type)continue;int& n=ledger[e.channel-1][e.note];if(e.velocity){CHECK(!n);n=1;}else{CHECK(n);n=0;}}};
  const int total=128*28800;
  for(int at=0;at<total;){int size=std::min({block,total-at,3600-at%3600});double q=at/28800.;point(s,route,std::floor(q*8)/8.);if(z>=0)s.z=z;

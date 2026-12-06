@@ -759,6 +759,9 @@ public:
                 // event window retained from the later performance position.
                 for(int slot=0;slot<3;++slot)if(sequences[slot].source&&sequences[slot].origin>destination){sequences[slot]={};sequenceLast[slot]=-1;}
                 sequenceFreezeEnd={};
+                bool futureLayer=false;
+                for(auto& use:layerUses)if(use.source&&use.origin>destination){use={};futureLayer=true;}
+                if(futureLayer){layerGroup=0;layerGroupEnd={};musicalMorph.layerDirty=0x1ffu;}
                 if(figureEvent.ready&&figureEvent.begin>destination){figureEvent={};figureEventSlot=-1;}
                 if(leadEvent.ready&&leadEvent.begin>destination){leadEvent={};leadEventSlot=-1;}
                 if(figureHistory.count&&figureHistory.tones[figureHistory.count-1].at>destination)figureHistory={};

@@ -494,6 +494,309 @@
           "counter": 0
         }
       ]
+    },
+    {
+      "id": "orchestral_native_development",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M5 constructed orchestral entry: held foundation, half-note movement, then native Auto; existing Williams phrasing/motifs and Neutral extremes remain performers, no Barry rhythm source.",
+      "stock_styles": [
+        {
+          "bass": "BassHeld",
+          "pad": "PadHeld",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassHalf",
+          "pad": "PadAuto",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassAuto",
+          "pad": "PadAuto",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        }
+      ]
+    },
+    {
+      "id": "pop_groove_development",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M5 constructed Pop/Rock arrangement: metric bass entry into native groove/whole melodic bass plans; native hooks/interlock retained, no Score rest policy.",
+      "stock_styles": [
+        {
+          "bass": "BassHalf",
+          "pad": "PadHeld",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassQuarter",
+          "pad": "PadAuto",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassAuto",
+          "pad": "PadAuto",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        }
+      ]
+    },
+    {
+      "id": "coordinated_goldsmith_figures",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M5 constructed combination of existing complete JG-R032 offbeat chord cells/JG-R002 eighth bass, then JG-R020 five-pulse phrase in its full eight-quarter period/JG-B011 seven-eighth bass. Individual periods and authored rests stay intact; no new canonical rhythm or shortened notes. Zero delegates to native layers.",
+      "layer_states": [
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 0,
+          "sources": [
+            0,
+            91321,
+            0,
+            91023,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 0,
+          "sources": [
+            0,
+            91201,
+            0,
+            92011,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herrmann_lyrical_objects",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M5 existing HE-R54/R16/R02, quiet lyrical blocks to detached obsessive chord gesture; native high pedals and separate upper objects remain independently authorized.",
+      "layer_states": [
+        {
+          "group": 54,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 16,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 2,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herrmann_obsessive_objects",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M5 existing complete HE-R02/R15/R29 modules; 2-bar/3-bar source periods, coordinated bass and chords; no component union or pitch correction of F/U tones.",
+      "layer_states": [
+        {
+          "group": 2,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 15,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 29,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "augmented_added_seventh",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Aug",
+        "Major7Sharp5"
+      ],
+      "guide": [
+        -1,
+        11
+      ],
+      "common": [
+        0,
+        4,
+        8
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.5,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M5 HE-H13/H16 authored augmented triad and augmented major seventh; exact source endpoints, no invented intermediate, independent layer/pedal authorizations retained.",
+      "guide_motion": "add_remove"
     }
   ],
   "applications": [
@@ -736,6 +1039,254 @@
       "from": 60017,
       "to": 61001,
       "family": "sequenced_independent_cycles"
+    },
+    {
+      "id": "neutral_1003_1001",
+      "profile": "neutral",
+      "genre": "score",
+      "from": 1003,
+      "to": 1001,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "neutral_1004_1009",
+      "profile": "neutral",
+      "genre": "score",
+      "from": 1004,
+      "to": 1009,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "neutral_1009_1017",
+      "profile": "neutral",
+      "genre": "score",
+      "from": 1009,
+      "to": 1017,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "neutral_1034_1033",
+      "profile": "neutral",
+      "genre": "score",
+      "from": 1034,
+      "to": 1033,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "neutral_1033_1047",
+      "profile": "neutral",
+      "genre": "score",
+      "from": 1033,
+      "to": 1047,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "neutral_1039_1048",
+      "profile": "neutral",
+      "genre": "score",
+      "from": 1039,
+      "to": 1048,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "johnWilliams_40041_40012",
+      "profile": "johnWilliams",
+      "genre": "score",
+      "from": 40041,
+      "to": 40012,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "johnWilliams_40034_40042",
+      "profile": "johnWilliams",
+      "genre": "score",
+      "from": 40034,
+      "to": 40042,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "johnWilliams_40010_40002",
+      "profile": "johnWilliams",
+      "genre": "score",
+      "from": 40010,
+      "to": 40002,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "johnWilliams_40001_40033",
+      "profile": "johnWilliams",
+      "genre": "score",
+      "from": 40001,
+      "to": 40033,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "johnWilliams_40003_40004",
+      "profile": "johnWilliams",
+      "genre": "score",
+      "from": 40003,
+      "to": 40004,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "johnWilliams_40011_40014",
+      "profile": "johnWilliams",
+      "genre": "score",
+      "from": 40011,
+      "to": 40014,
+      "family": "orchestral_native_development"
+    },
+    {
+      "id": "popRock80s_2024_2025",
+      "profile": "popRock80s",
+      "genre": "pop_rock",
+      "from": 2024,
+      "to": 2025,
+      "family": "pop_groove_development"
+    },
+    {
+      "id": "popRock80s_2002_2003",
+      "profile": "popRock80s",
+      "genre": "pop_rock",
+      "from": 2002,
+      "to": 2003,
+      "family": "pop_groove_development"
+    },
+    {
+      "id": "popRock80s_2003_2010",
+      "profile": "popRock80s",
+      "genre": "pop_rock",
+      "from": 2003,
+      "to": 2010,
+      "family": "pop_groove_development"
+    },
+    {
+      "id": "popRock80s_2014_2015",
+      "profile": "popRock80s",
+      "genre": "pop_rock",
+      "from": 2014,
+      "to": 2015,
+      "family": "pop_groove_development"
+    },
+    {
+      "id": "popRock80s_2016_2026",
+      "profile": "popRock80s",
+      "genre": "pop_rock",
+      "from": 2016,
+      "to": 2026,
+      "family": "pop_groove_development"
+    },
+    {
+      "id": "popRock80s_2018_2020",
+      "profile": "popRock80s",
+      "genre": "pop_rock",
+      "from": 2018,
+      "to": 2020,
+      "family": "pop_groove_development"
+    },
+    {
+      "id": "jerryGoldsmith_90001_90006",
+      "profile": "jerryGoldsmith",
+      "genre": "score",
+      "from": 90001,
+      "to": 90006,
+      "family": "coordinated_goldsmith_figures"
+    },
+    {
+      "id": "jerryGoldsmith_90067_90065",
+      "profile": "jerryGoldsmith",
+      "genre": "score",
+      "from": 90067,
+      "to": 90065,
+      "family": "coordinated_goldsmith_figures"
+    },
+    {
+      "id": "jerryGoldsmith_90040_90042",
+      "profile": "jerryGoldsmith",
+      "genre": "score",
+      "from": 90040,
+      "to": 90042,
+      "family": "coordinated_goldsmith_figures"
+    },
+    {
+      "id": "jerryGoldsmith_90021_90018",
+      "profile": "jerryGoldsmith",
+      "genre": "score",
+      "from": 90021,
+      "to": 90018,
+      "family": "coordinated_goldsmith_figures"
+    },
+    {
+      "id": "jerryGoldsmith_90051_90068",
+      "profile": "jerryGoldsmith",
+      "genre": "score",
+      "from": 90051,
+      "to": 90068,
+      "family": "coordinated_goldsmith_figures"
+    },
+    {
+      "id": "jerryGoldsmith_90023_90008",
+      "profile": "jerryGoldsmith",
+      "genre": "score",
+      "from": 90023,
+      "to": 90008,
+      "family": "coordinated_goldsmith_figures"
+    },
+    {
+      "id": "bernardHerrmann_70051_70053",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70051,
+      "to": 70053,
+      "family": "herrmann_lyrical_objects"
+    },
+    {
+      "id": "bernardHerrmann_70064_70009",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70064,
+      "to": 70009,
+      "family": "herrmann_lyrical_objects"
+    },
+    {
+      "id": "bernardHerrmann_70010_70038",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70010,
+      "to": 70038,
+      "family": "herrmann_lyrical_objects"
+    },
+    {
+      "id": "bernardHerrmann_70053_70060",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70053,
+      "to": 70060,
+      "family": "herrmann_obsessive_objects"
+    },
+    {
+      "id": "bernardHerrmann_70076_70057",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70076,
+      "to": 70057,
+      "family": "herrmann_obsessive_objects"
+    },
+    {
+      "id": "bernardHerrmann_70046_70035",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70046,
+      "to": 70035,
+      "family": "herrmann_obsessive_objects"
+    },
+    {
+      "id": "bernardHerrmann_70013_70016",
+      "profile": "bernardHerrmann",
+      "genre": "score",
+      "from": 70013,
+      "to": 70016,
+      "family": "augmented_added_seventh"
     }
   ]
 }

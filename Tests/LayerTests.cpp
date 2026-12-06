@@ -21,7 +21,7 @@ static std::vector<Row> render(Settings s,int block,int bars=16,int jump=0,doubl
  t.playing=false;{NoAllocations guard;g.process(t,s,block,e);}collect(total);for(auto [key,n]:held)CHECK(n==0);return result;
 }
 namespace stromscore {struct ExecutionTestAccess {
- static bool bassPlacement(Generator& g,const Settings& s,const LayerFigure& source,int& placement){g.current=wendungIndex(GenreScore,static_cast<WendungId>(30001),s.profile);g.cur=&s;const bool result=g.layerFits(source,Tick{},s,OutBassLong,&placement);g.cur=nullptr;return result;}
+ static bool bassPlacement(Generator& g,const Settings& s,const LayerFigure& source,int& placement){g.musicalMorph={};g.musicalMorphPoint.reset();g.current=wendungIndex(GenreScore,static_cast<WendungId>(30001),s.profile);g.cur=&s;const bool result=g.layerFits(source,Tick{},s,OutBassLong,&placement);g.cur=nullptr;return result;}
  static int motifInSourceContext(Generator& g,Settings s,const AuthoredMotifSource& source,int output){
   g.voices={};g.current=kCustomWendung;g.custom={};g.custom.n=2;g.custom.coloration=ChordColoration::protectedColor;
   for(int bar=0;bar<2;++bar){bool found=false;for(int root=0;root<12&&!found;++root)for(int type=0;type<(int)(sizeof(kShapes)/sizeof(*kShapes))&&!found;++type){unsigned mask=0;for(int n=0;n<kShapes[type].n;++n)mask|=pitchBit(root+kShapes[type].iv[n]);if(mask==source.harmony[bar]){g.custom.ch[bar]={root,type,4,source.bass[bar]};found=true;}}CHECK(found);}

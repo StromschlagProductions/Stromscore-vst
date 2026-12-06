@@ -88,7 +88,9 @@ int main(){
  }
  {auto s=settings(0,0,0);s.melody=false;s.mute[kGegenstimme]=true;s.bassPattern=BassQuarter;s.policy.sequences.contextualEvents=false;auto old=s;CHECK(render(s,512,8)==render(old,512,8));s.follow[kBass]=false;old.follow[kBass]=false;CHECK(render(s,512,8)==render(old,512,8));}
  // A genuine remembered seed does not lock out compatible independent TU cells.
- {auto s=settings(.4f,.7f,.6f);s.key=2;s.melody=false;s.mute[kGegenstimme]=true;s.variation=3;s.variety=.5f;s.octave[kBass]=-2;s.rangeOn[1]=true;s.rangeLo[1]=24;s.rangeHi[1]=67;s.rangeOn[3]=true;s.rangeLo[3]=60;s.rangeHi[3]=84;
+ // This controlled TU-seed comparison tests the native source, separately
+ // from the actual M5 field/foreground production tests.
+ {auto s=settings(.4f,.7f,.6f);s.musicalMorphing=false;s.key=2;s.melody=false;s.mute[kGegenstimme]=true;s.variation=3;s.variety=.5f;s.octave[kBass]=-2;s.rangeOn[1]=true;s.rangeLo[1]=24;s.rangeHi[1]=67;s.rangeOn[3]=true;s.rangeLo[3]=60;s.rangeHi[3]=84;
   auto old=s;old.policy.sequences.contextualEvents=false;RememberedMotif before,after;
   auto a=render(old,512,64,false,false,&before),b=render(s,512,64,false,false,&after);CHECK(before.complete&&after.complete&&before.vocabularyId==after.vocabularyId&&before.identity==after.identity);
   auto tu=[](const auto& rows){int n=0;for(auto r:rows)n+=std::get<1>(r)==OutTupfer&&std::get<4>(r)>0;return n;};CHECK(tu(a)==2&&tu(b)>=4&&tu(b)<=20);

@@ -160,17 +160,28 @@ std::optional<int> layerUpperShift(const composition::HarmonicLayerBinding& b,co
  // One placement for the component and its complete authored register development.
  return layerRangeShift(OutArp,low,high,s);
 }
-void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
 {
  const auto* binding=layerBinding(s);const int id=binding?binding->harmonyId:0;
+ const auto previous=layerUses;
+ const bool requested=musicalMorph.layerDirty!=0;musicalMorph.layerDirty=0;
+ const auto* morph=morphLayerStyle(s);
+ // A declared bundle is preflighted as a unit. Failure delegates to native
+ // figures; it never silences another role or licenses new pitch intentions.
+ if(morph&&binding)for(int output=0;output<kNumOutputs;++output)if(morph->sources[output]&&on[kOutputLayer[output]]&&layerOwns(output,s)){
+  const composition::LayerFigure* source=nullptr;for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].id==morph->sources[output])source=&s.policy.layers.figures[i];
+  const auto origin=source&&previous[output].source==source?previous[output].origin:time;
+  if(!source||s.x<source->xLow||s.x>source->xHigh||!layerFits(*source,origin+source->period*std::max<int64_t>(0,(time-origin)/source->period),s,output)){morph=nullptr;break;}
+ }
+
  // Clear old owned claims on handover, but keep identical harmonic notes until
  // the new complete voicing is reconciled below. No unknown-history replay.
  for(int i=0;i<numActive;){auto& a=active[i];if(a.layerOwner&&(!binding||!layerOwns(a.out,s)||!layerRoute(a.out,s)))removeActive(i,offset,out);else ++i;}
- if(!binding){layerUses={};layerHarmony=0;layerGroup=0;layerGroupEnd={};return;}
+ if(!binding){layerUses={};layerHarmony=0;layerGroup=0;layerGroupEnd={};return 0;}
  if(layerHarmony!=id){layerUses={};layerHarmony=id;layerGroup=0;layerGroupEnd={};
   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out!=OutPadLong&&active[i].out!=OutBassLong)removeActive(i,offset,out);else ++i;}
  int group=layerGroup;float groupBest=-1;
- if(!layerGroup||time>=layerGroupEnd)for(int i=0;i<s.policy.layers.count;++i){const auto& candidate=s.policy.layers.figures[i];if(s.customField&&s.favorite.idea.group&&candidate.group!=s.favorite.idea.group)continue;if(!candidate.group||(i>0&&s.policy.layers.figures[i-1].group==candidate.group))continue;
+ if(requested||!layerGroup||time>=layerGroupEnd)for(int i=0;i<s.policy.layers.count;++i){const auto& candidate=s.policy.layers.figures[i];if(s.customField&&s.favorite.idea.group&&candidate.group!=s.favorite.idea.group)continue;if(!candidate.group||(i>0&&s.policy.layers.figures[i-1].group==candidate.group))continue;
   const float dy=s.y-candidate.y,dz=s.z-candidate.z;float rank=std::exp(-(dy*dy+.64f*dz*dz)/.06f);
   bool fits=s.x>=candidate.xLow&&s.x<=candidate.xHigh;
   for(int j=0;j<s.policy.layers.count;++j){const auto& part=s.policy.layers.figures[j];if(part.group!=candidate.group)continue;
@@ -180,29 +191,37 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
   const auto draw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,content,(time-sceneTime)/candidate.period/4,1901u):static_cast<uint32_t>(hashInt(candidate.group,(time-sceneTime)/candidate.period/4));
   rank*=1.f+.2f*(draw%100)/100.f;
   if(interpretation.valid&&interpretation.group==candidate.group)rank*=10000.f;
+  if(morph&&morph->group==candidate.group)rank+=100.f*(1.f-s.z);
   if(fits&&rank>groupBest){groupBest=rank;group=candidate.group;}
  }
- if(layerGroup&&time<layerGroupEnd)group=layerGroup;
- else{layerGroup=group;for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].group==group){auto period=s.policy.layers.figures[i].period;layerGroupEnd=sceneTime+period*((time-sceneTime)/period+1);break;}}
+ if(!requested&&layerGroup&&time<layerGroupEnd)group=layerGroup;
+ else{const bool newGroup=group!=layerGroup;layerGroup=group;for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].group==group){auto period=s.policy.layers.figures[i].period;auto origin=sceneTime;
+   if(morph&&group==morph->group){origin=newGroup?time:sceneTime;for(const auto& use:previous)if(use.source&&use.source->group==group){origin=use.origin;break;}}
+   layerGroupEnd=origin+period*((time-origin)/period+1);break;}}
  for(int output=0;output<kNumOutputs;++output){auto& use=layerUses[output];if(binding->sustainedOnly&&(output==OutPadLong||output==OutPadShort)){use={};continue;}if((output==OutBassLong&&(binding->pedal>=0||binding->bassMode!=0))||(output==OutBassShort&&binding->bassMode!=0)){use={};continue;}if(!layerOwns(output,s)||!on[kOutputLayer[output]]||!layerRoute(output,s)||sceneEnded){use={};continue;}
-  if(use.source){const auto begin=use.origin+use.source->period*std::max<int64_t>(0,(time-use.origin)/use.source->period);
+  if(use.source&&!requested){const auto begin=use.origin+use.source->period*std::max<int64_t>(0,(time-use.origin)/use.source->period);
    int placement=0;
    if(layerGroupAllows(*use.source,group,output,s)&&layerFits(*use.source,begin,s,output,&placement)&&placement==use.placement&&s.x>=use.source->xLow&&s.x<=use.source->xHigh){if((time-use.origin)%use.source->period!=musicaltime::Tick{}||hashInt(1901+output,(time-sceneTime)/use.source->period)%4!=0)continue;}}
   float best=s.policy.layers.minimumAffinity;composition::LayerUse chosen;
   for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];
    if(s.customField&&s.favorite.idea.layers[output]&&source.id!=s.favorite.idea.layers[output])continue;if(static_cast<int>(source.part)!=output||!layerGroupAllows(source,group,output,s)||s.x<source.xLow||s.x>source.xHigh)continue;
-   const auto begin=sceneTime+source.period*std::max<int64_t>(0,(time-sceneTime)/source.period);
+   const bool preferred=morph&&(morph->sources[output]==source.id||(morph->group&&source.group==morph->group));
+   auto origin=sceneTime;
+   if(morph||requested){if(previous[output].source==&source)origin=previous[output].origin;else if(preferred)origin=time;}
+   const auto begin=origin+source.period*std::max<int64_t>(0,(time-origin)/source.period);
    int placement=0;if(!layerFits(source,begin,s,output,&placement))continue;
    const float dy=layerY(s,kOutputLayer[output])-source.y,dz=s.z-source.z;const float distance=dy*dy+.64f*dz*dz;
    const auto cycle=(time-sceneTime)/source.period;
    const auto materialDraw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,composition::musicalContent(source),cycle/4,static_cast<uint32_t>(output)):static_cast<uint32_t>(hashInt(source.id+output,cycle/4));
-   const float rank=std::exp(-distance/.06f)*(1.f+.25f*(materialDraw%100)/100.f);
+   float rank=std::exp(-distance/.06f)*(1.f+.25f*(materialDraw%100)/100.f);
    const auto content=s.automaticDevelopment?composition::musicalContent(source):0;
    const float preference=(interpretation.valid&&interpretation.layers[output]==source.id?10000.f:1.f)
        *developmentPreference(composition::MaterialKind::layer,source.id,content,kOutputLayer[output],s);
-   if(rank*preference>best){best=rank*preference;chosen={&source,sceneTime,id,placement};}
+   if(preferred)rank+=100.f*(1.f-s.z);
+   if(rank*preference>best){best=rank*preference;chosen={&source,origin,id,placement};}
   }
   if(use.source!=chosen.source||use.placement!=chosen.placement)for(int a=0;a<numActive;)if(active[a].layerOwner&&!active[a].layerAnchor&&active[a].out==output)removeActive(a,offset,out);else ++a;
+  if(previous[output].source==chosen.source&&previous[output].origin==chosen.origin&&previous[output].placement==chosen.placement&&previous[output].harmony==chosen.harmony)chosen.admitted=previous[output].admitted;
   use=chosen;
  }
  // The long and short bass are alternative figure contracts. A short figure can
@@ -212,7 +231,7 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
  // retains priority; a moving short figure otherwise replaces the held fallback.
  if(s.channel[OutBassLong]==s.channel[OutBassShort]&&binding->pedal>=0)layerUses[OutBassShort]={};
  if(layerUses[OutBassLong].source&&layerUses[OutBassShort].source)
-  {if(s.z>.55f&&s.y>.4f)layerUses[OutBassLong]={};else layerUses[OutBassShort]={};}
+  {const bool shortPreferred=morph&&binding->pedal<0&&morph->sources[OutBassShort]&&layerUses[OutBassShort].source->id==morph->sources[OutBassShort];if(shortPreferred||(s.z>.55f&&s.y>.4f))layerUses[OutBassLong]={};else layerUses[OutBassShort]={};}
  if(s.channel[OutBassLong]==s.channel[OutBassShort]&&!layerUses[OutBassShort].source)
   for(int a=0;a<numActive;)if(active[a].layerOwner&&active[a].out==OutBassShort)removeActive(a,offset,out);else ++a;
  for(int a=0;a<numActive;){const auto& n=active[a];
@@ -220,6 +239,13 @@ void prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList
     ||(s.channel[OutBassLong]==s.channel[OutBassShort]&&layerUses[OutBassShort].source));
   if(obsolete)removeActive(a,offset,out);else ++a;}
 
+ unsigned changed=0;for(int o=0;o<kNumOutputs;++o)if(layerUses[o].source&&(previous[o].source!=layerUses[o].source||previous[o].origin!=layerUses[o].origin||previous[o].placement!=layerUses[o].placement||previous[o].harmony!=layerUses[o].harmony))changed|=1u<<o;
+ return changed;
+}
+bool morphShortLayerBass(const Settings& s)const
+{
+ const auto* style=morphLayerStyle(s);const auto* b=layerBinding(s);const auto& use=layerUses[OutBassShort];
+ return style&&b&&b->pedal<0&&style->sources[OutBassShort]&&use.source&&use.source->id==style->sources[OutBassShort];
 }
 int layerPlacedBass(int output,int pitch,const Settings& s)const
 {if((output==OutBassLong||output==OutBassShort)&&s.rangeOn[kOutputRange[output]])return fitRange(output,pitch+12*octaveOf(output))-12*octaveOf(output);return pitch;}
@@ -241,6 +267,10 @@ void layerEmit(int output,int pitch,int velocity,musicaltime::Tick end,int offse
  if(!layerPlayable(output,pitch,end-nowTime,s))return;
  const bool saved=layerEmission,held=extendOnly;layerEmission=true;extendOnly=tie;
  noteOn(output,pitch,velocity,end,offset,out,false,tie);layerEmission=saved;extendOnly=held;
+ bool admitted=false;for(int i=0;i<numActive;++i)admitted|=active[i].out==output&&active[i].layerOwner&&active[i].note==pitch+12*octaveOf(output)&&active[i].attack==dispatchIdentity&&active[i].endTime>=end;
+ if(admitted){layerUses[output].admitted=true;
+  if(output==OutBassShort&&morphShortLayerBass(s))for(int i=0;i<numActive;)if(active[i].out==OutBassLong&&active[i].layerOwner&&!active[i].pedalOwner)removeActive(i,offset,out);else ++i;
+ }
 }
 void renderLayerHarmony(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out)
 {
@@ -272,6 +302,7 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
  if(layerOwns(OutPadLong,s)&&on[kFlaeche]&&b->highPedal>=0)
   layerEmit(OutPadLong,b->highPedal+s.key,56,time+32*musicaltime::quarter,offset,s,out,true);
  if(layerOwns(OutBassLong,s)&&on[kBass]&&b->bassMode==0&&!layerUses[OutBassLong].source
+   &&!(morphShortLayerBass(s)&&layerUses[OutBassShort].admitted)
    &&(s.channel[OutBassLong]!=s.channel[OutBassShort]||!layerUses[OutBassShort].source)){
   const auto placement=layerBoundBassShift(*b,s);
   if(!placement){for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;return;}
@@ -282,26 +313,15 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
   layerEmit(OutBassLong,pitch,static_cast<int>(48+35*layerY(s,kBass)),sceneEndTime?std::min(end,*sceneEndTime):end,offset,s,out,true);
  }
 }
-void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out,bool structural)
+void renderLayerFigures(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out,bool join=false,unsigned mask=0x1ffu)
 {
- const auto* b=layerBinding(s);if(!b)return;
- if(structural||layerStage(*b)!=lastLayerStage){
-  const bool entering=layerHarmony!=b->harmonyId,changing=layerStage(*b)!=lastLayerStage;
-  if((entering||changing)&&layerFused(*b,s))for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutPadLong&&active[i].note!=b->highPedal+s.key+12*octaveOf(OutPadLong))removeActive(i,offset,out);else ++i;
-  lastLayerStage=layerStage(*b);prepareLayers(time,s,offset,out);renderLayerHarmony(time,p,s,offset,out);
-  if(b->bassMode==1||b->bassMode==2)for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;
-  if(b->bassMode==2&&on[kBass]&&layerOwns(OutBassShort,s)&&(entering||changing))layerEmit(OutBassShort,b->bassRegister+s.key+bassRoot(chordFor(p,kBass,s)),68,time+musicaltime::sixteenth,offset,s,out);
-  if(const auto* source=layerUses[OutBassLong].source;source&&source->heldCycle&&on[kBass]){const auto& hit=source->attacks[0];const auto c=chordFor(p,kBass,s);const int wanted=layerPlacedBass(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,s)+12*octaveOf(OutBassLong);
-   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong&&active[i].note!=wanted)removeActive(i,offset,out);else ++i;
-   layerEmit(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,hit.velocity,time+source->period+32*musicaltime::quarter,offset,s,out,true);}return;}
- if(sceneEnded)return;
- for(int output=0;output<kNumOutputs;++output){const auto& use=layerUses[output];if(!use.source||(bassRest&&(output==OutBassLong||output==OutBassShort))||!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
+ for(int output=0;output<kNumOutputs;++output){const auto& use=layerUses[output];if(!(mask&(1u<<output))||!use.source||(bassRest&&(output==OutBassLong||output==OutBassShort))||!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
   const auto& source=*use.source;const auto rel=(time-use.origin)%source.period;
   const auto turn=(time-use.origin)/source.period;
   if(source.sparse&&hashInt(source.id,turn)%3==0)continue; // rest is a whole source figure
   if(output==OutArp&&motifWindow(p,s).contains(time))continue;
-  for(int i=0;i<source.count;++i){const auto& hit=source.attacks[i];if(hit.at!=rel)continue;const auto c=chordFor(p,kOutputLayer[output],s);
-   const auto end=source.heldCycle?time+source.period+32*musicaltime::quarter:time+hit.duration;
+  for(int i=0;i<source.count;++i){const auto& hit=source.attacks[i];if(join?!(hit.at<rel&&rel<hit.at+hit.duration):hit.at!=rel)continue;const auto c=chordFor(p,kOutputLayer[output],s);
+   const auto end=source.heldCycle?time+source.period+32*musicaltime::quarter:join?use.origin+source.period*turn+hit.at+hit.duration:time+hit.duration;
    if(hit.reference==composition::PitchReference::chord){voiceleading::ChordVoicing v;
     if(s.policy.layers.protectVoicingHolds){const auto bound=layerBoundVoicing(p,s,output);if(!bound)continue;v=*bound;}else v=padVoicing(p,s,output);
     for(int a=0;a<numActive;)if(active[a].layerOwner&&!active[a].layerAnchor&&active[a].out==output&&active[a].endTime<=time)removeActive(a,offset,out);else ++a;
@@ -309,6 +329,25 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
    else layerEmit(output,layerPitch(hit,c,s,output,time)+use.placement,hit.velocity,end,offset,s,out,source.heldCycle);
   }
  }
+}
+void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out,bool structural)
+{
+ const auto* b=layerBinding(s);if(!b)return;
+ if(structural||layerStage(*b)!=lastLayerStage){
+  const bool entering=layerHarmony!=b->harmonyId,changing=layerStage(*b)!=lastLayerStage;
+  if((entering||changing)&&layerFused(*b,s))for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutPadLong&&active[i].note!=b->highPedal+s.key+12*octaveOf(OutPadLong))removeActive(i,offset,out);else ++i;
+  lastLayerStage=layerStage(*b);const auto entered=prepareLayers(time,s,offset,out);renderLayerHarmony(time,p,s,offset,out);
+  if(b->bassMode==1||b->bassMode==2)for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;
+  if(b->bassMode==2&&on[kBass]&&layerOwns(OutBassShort,s)&&(entering||changing))layerEmit(OutBassShort,b->bassRegister+s.key+bassRoot(chordFor(p,kBass,s)),68,time+musicaltime::sixteenth,offset,s,out);
+  if(const auto* source=layerUses[OutBassLong].source;source&&source->heldCycle&&on[kBass]){const auto& hit=source->attacks[0];const auto c=chordFor(p,kBass,s);const int wanted=layerPlacedBass(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,s)+12*octaveOf(OutBassLong);
+   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong&&active[i].note!=wanted)removeActive(i,offset,out);else ++i;
+   layerEmit(OutBassLong,layerPitch(hit,c,s,OutBassLong,time)+layerUses[OutBassLong].placement,hit.velocity,time+source->period+32*musicaltime::quarter,offset,s,out,true);}
+  // Join only an already notated sounding gate. A rest remains a rest; its
+  // original end/next onset and complete cycle are never shifted or lengthened.
+  const auto saved=currentTiming;currentTiming=execution::Timing::groove;
+  renderLayerFigures(time,p,s,offset,out,true,entered);currentTiming=saved;return;}
+ if(sceneEnded)return;
+ renderLayerFigures(time,p,s,offset,out);
  if(b->upperRoot>=0&&!layerFused(*b,s)&&layerOwns(OutArp,s)&&on[kArp]&&!motifWindow(p,s).contains(time)){
   const auto shift=layerUpperShift(*b,s);if(!shift)return;
   bool fits=true;for(int i=0;i<3;++i)fits&=layerPlayable(OutArp,layerUpper(*b,i,s)+*shift,musicaltime::quarter,s);if(!fits)return;

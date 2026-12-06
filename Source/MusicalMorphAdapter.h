@@ -2,7 +2,7 @@
 // One harmonic projection, existing PPQ origin, dispatcher and physical owners.
 struct MusicalMorph {
     bool active=false;
-    int corridor=0,bass=0,stock=0;unsigned retire=0,sequenceDirty=0;
+    int corridor=0,bass=0,stock=0;unsigned retire=0,sequenceDirty=0,layerDirty=0;
     Wendung harmony{};
     musicaltime::Tick bassEnteredAt{};
     std::optional<musicaltime::Tick> bassLastAt;
@@ -23,6 +23,8 @@ const composition::morphing::StockStyle* morphStock()const
 {return musicalMorph.active&&!locked.valid&&morphFamily().stockCount?&morphFamily().stock[musicalMorph.stock]:nullptr;}
 const composition::morphing::SequenceStyle* morphSequenceStyle()const
 {return musicalMorph.active&&!locked.valid&&morphFamily().sequenceCount?&morphFamily().sequences[musicalMorph.stock]:nullptr;}
+const composition::morphing::LayerStyle* morphLayerStyle(const Settings& s)const
+{return musicalMorph.active&&!locked.valid&&s.z<1.f&&morphFamily().layerCount?&morphFamily().layers[musicalMorph.stock]:nullptr;}
 int morphSequenceId(int slot)const
 {const auto* style=morphSequenceStyle();return style?style->sources[slot]:0;}
 // Retire an old carrier only AFTER the existing destination performer has
@@ -86,14 +88,20 @@ int morphCorridor(const Settings& s,float& coordinate)const
         auto node=[&](const Application& a,double u){return u<=precision?a.from:u>=1.-precision?a.to:static_cast<WendungId>(0);};
         const bool sharedNode=found&&families[app.family].contextual&&distance<=precision*precision&&d<=precision*precision
             &&node(app,t)!=static_cast<WendungId>(0)&&node(app,t)==node(applications[found-1],coordinate);
-        if(d<distance&&!sharedNode){distance=d;found=xy<=len*radiusRatio?static_cast<int>(i)+1:0;coordinate=static_cast<float>(t);}
+        const bool endpointWins=found&&(families[app.family].layerCount||families[applications[found-1].family].layerCount)&&d<=precision*precision&&distance<=precision*precision
+            &&node(app,t)!=static_cast<WendungId>(0)&&node(applications[found-1],coordinate)==static_cast<WendungId>(0);
+        if((d<distance||endpointWins)&&!sharedNode){distance=d;found=xy<=len*radiusRatio?static_cast<int>(i)+1:0;coordinate=static_cast<float>(t);}
     }
     if(!found)return 0;
     for(int i=0;i<wendungCount(s.genre,s.profile);++i){const auto& w=wendungAt(s.genre,i,s.profile);bool endpoint=false;
         for(const auto& app:applications)if(applies(app,s.profile,s.genre,s.meterNum,s.meterDen)&&(w.id==app.from||w.id==app.to)){endpoint=true;break;}
         if(endpoint)continue;
         const double dx=s.x-w.x,dy=s.y-w.y,dz=s.z-w.z;
-        if(dx*dx+yWeight*dy*dy+(xyOnly?0.:zWeight*dz*dz)<distance)return 0;
+        // Independent source objects must not be aliased by a component
+        // corridor at the exact native anchor. Legacy single-layer geometry
+        // keeps its musically accepted tie behavior unchanged.
+        const double native=dx*dx+yWeight*dy*dy+(xyOnly?0.:zWeight*dz*dz);
+        if(native<distance||(families[applications[found-1].family].layerCount&&native==distance))return 0;
     }
     return families[applications[found-1].family].operation==Operation::regular?0:found;
 }
@@ -111,7 +119,10 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
     struct Replacement {int output,pitch,velocity;musicaltime::Tick end;execution::Timing timing;};
     std::array<Replacement,kMaxActive> replacements{};int count=0;
     for(int i=0;i<numActive;){const auto a=active[i];
-        if((a.out!=OutArp&&a.out!=OutCounter&&a.out!=OutMelody)||a.layerOwner||a.pedalOwner){++i;continue;}
+        const bool sourceOwned=s.policy.layers.enabled&&(a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event);
+        // Independent source intentions are revalidated by their own existing
+        // sequence/event consumer, never reduced to the lower component chord.
+        if((a.out!=OutArp&&a.out!=OutCounter&&a.out!=OutMelody)||a.layerOwner||a.pedalOwner||sourceOwned){++i;continue;}
         const auto chord=chordFor(p,kOutputLayer[a.out],s);unsigned mask=0;
         if(a.out==OutArp){const auto& shape=kShapes[padType(chord.type,s.z)];for(int n=0;n<shape.n;++n)mask|=composition::pitchBit(s.key+chord.root+shape.iv[n]);}
         else mask=motifPitchMask(chord,s,a.out);
@@ -155,6 +166,8 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         ||(corridor&&composition::morphing::families[composition::morphing::applications[corridor-1].family].stockCount);
     const bool sequenceScope=(old.active&&composition::morphing::families[composition::morphing::applications[old.corridor-1].family].sequenceCount)
         ||(corridor&&composition::morphing::families[composition::morphing::applications[corridor-1].family].sequenceCount);
+    const bool layerScope=(old.active&&composition::morphing::families[composition::morphing::applications[old.corridor-1].family].layerCount)
+        ||(corridor&&composition::morphing::families[composition::morphing::applications[corridor-1].family].layerCount);
     const int oldPad=stockScope?choosePad(s):-1,oldBass=stockScope?chooseBass(s,locate(time).phrase):-1;
     if(corridor){
         const auto& app=composition::morphing::applications[corridor-1];const auto& family=composition::morphing::families[app.family];
@@ -175,14 +188,14 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
                     sourceUnrest|=coloredChordType(family.colours[n],s.z,base->coloration)!=family.colours[n];
                 if(!sourceUnrest)musicalMorph.harmony.coloration=ChordColoration::protectedColor;
             }}
-        musicalMorph.bass=family.bassCount>1?state:0;musicalMorph.stock=(family.stockCount||family.sequenceCount)?state:0;
+        musicalMorph.bass=family.bassCount>1?state:0;musicalMorph.stock=(family.stockCount||family.sequenceCount||family.layerCount)?state:0;
         current=wendungIndex(s.genre,musicalMorph.harmony.id,s.profile);chordBase=0;
         if(contextual){chordBase=entry.first;wendungTime=time-entry.elapsed;}
         else if(!old.active&&!family.contextual)wendungTime=phraseBegin(phraseOf(time));
     }else{
         const int chosen=interpretationPick(s,locate(time).k*7+3);
         const auto entry=chosen!=previous?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(s.genre,chosen,s.profile),s):composition::HarmonicEntrance{};
-        musicalMorph={};musicalMorph.retire=old.retire;musicalMorph.sequenceDirty=old.sequenceDirty;current=chosen;
+        musicalMorph={};musicalMorph.retire=old.retire;musicalMorph.sequenceDirty=old.sequenceDirty;musicalMorph.layerDirty=old.layerDirty;current=chosen;
         // Leaving the experiment is not a request to restart the same material.
         // Different material uses the existing contextual harmonic entrance.
         if(chosen!=previous){chordBase=entry.first;wendungTime=time-entry.elapsed;}
@@ -204,7 +217,9 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         if(old.active){const auto& f=composition::morphing::families[composition::morphing::applications[old.corridor-1].family];if(f.sequenceCount)prior=f.sequences[old.stock].sources[slot];}
         if(prior||morphSequenceId(slot))musicalMorph.sequenceDirty|=1u<<slot;
     }
-    if(!harmonic&&!bassChanged&&!newStock&&!newSequence)return false;
+    const bool newLayers=layerScope&&(old.active!=musicalMorph.active||old.corridor!=musicalMorph.corridor||old.stock!=musicalMorph.stock||unrestChanged);
+    if(newLayers)musicalMorph.layerDirty=0x1ffu;
+    if(!harmonic&&!bassChanged&&!newStock&&!newSequence&&!newLayers)return false;
     if(bassChanged){musicalMorph.bassEnteredAt=time;musicalMorph.bassLastAt.reset();}
     planValid=dispositionValid=false;authoredRhythmCache={};
     const auto p=locate(time);
@@ -218,7 +233,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     // keys retain their exact performed octave and physical MIDI ownership.
     const auto c=chordFor(p,kBass,s);const int wanted=(s.key+bassRoot(c))%12;
     for(int i=0;i<numActive;){auto& a=active[i];
-        if((a.out==OutBassLong||a.out==OutBassShort)&&!a.pedalOwner){
+        if((a.out==OutBassLong||a.out==OutBassShort)&&!a.pedalOwner&&!a.layerOwner){
             if((s.follow[kBass]&&a.note%12!=wanted)||(morphBassOwns(s)&&a.out==OutBassShort)){removeActive(i,offset,out);continue;}
             limitClaim(a,p.chordEndTime,execution::Timing::nominal);
         }++i;
