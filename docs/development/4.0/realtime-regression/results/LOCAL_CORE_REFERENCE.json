@@ -1,0 +1,8 @@
+{
+  "reference": "ebc9dac",
+  "cases": 1215,
+  "notes_and_cc_equal": true,
+  "exact_event_clock_precision": 17,
+  "test": "HandoverAuditProbe actual generator controls; separate actual processor paired cases follow",
+  "scope_test": "96 style/key contexts: read-only scratch matches uncached planning, settings isolation, copied-generator ownership, per-query retirement and guarded processBlock passed\n"
+}

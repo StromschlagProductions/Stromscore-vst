@@ -1,7 +1,7 @@
 """Paired actual processBlock measurements. No hard quota substitutes for MIDI identity."""
 from pathlib import Path
 import os,sys,subprocess,json,time
-old,new,out=sys.argv[1:4];output=Path(out);output.mkdir(exist_ok=True,parents=True);env=dict(os.environ);env.setdefault('DISPLAY',':99');env['STROMSCORE_RT_CUSTOM_FILE']=str(Path(__file__).parent/'../morph-m6/listening/M6-vorbereitet.stromscore-field')
+old,new,out=sys.argv[1:4];output=Path(out);output.mkdir(exist_ok=True,parents=True);env=dict(os.environ);env.setdefault('DISPLAY',':99');env['STROMSCORE_RT_CUSTOM_FILE']=str((Path(__file__).parent/'../morph-m6/listening/M6-vorbereitet.stromscore-field').resolve())
 cases=[]
 for style in [2,3]:
  for rate in [44100,48000]:
