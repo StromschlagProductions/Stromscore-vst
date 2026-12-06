@@ -755,8 +755,13 @@ public:
                 // Keep known material/experience, but reconstruct the destination.
                 // A seek must not inherit a future bass entry or the old
                 // full-density grace. These are execution decisions, not ideas.
-                if(s.policy.sequences.bassTransitions&&sequences[0].origin>destination)sequences[0]={};
-                sequenceFreezeEnd[0]={};
+                // Reconstruct the destination, never wait for a future origin or
+                // event window retained from the later performance position.
+                for(int slot=0;slot<3;++slot)if(sequences[slot].source&&sequences[slot].origin>destination){sequences[slot]={};sequenceLast[slot]=-1;}
+                sequenceFreezeEnd={};
+                if(figureEvent.ready&&figureEvent.begin>destination){figureEvent={};figureEventSlot=-1;}
+                if(leadEvent.ready&&leadEvent.begin>destination){leadEvent={};leadEventSlot=-1;}
+                if(figureHistory.count&&figureHistory.tones[figureHistory.count-1].at>destination)figureHistory={};
                 densityMemory={};densityUsed=s.density<1.f;densityFullUntil=musicaltime::Tick{INT64_MIN};
                 for(auto& state:voices){state.note=-1;state.pendingAt.reset();state.capture.clear();}
                 phraseIndex=-1;

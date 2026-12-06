@@ -10,6 +10,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static void first(Generator& g,int first){g.chordBase=first;}
  static void independentLead(Generator& g,const Settings& s){g.cur=&s;std::fill(std::begin(g.on),std::end(g.on),false);g.on[kMelodie]=true;EventList e;g.prepareLeadEvent(40*musicaltime::quarter,s,0,e);CHECK(g.leadEvent.ready);CHECK(!g.voice(OutTupfer).motif.material(g.motifCatalog).complete);CHECK(!g.leadEvent.figure.expansionOnly);}
  static auto at(const Generator& g,Tick at){return g.locate(at);}
+ static const auto& sequences(const Generator& g){return g.sequences;}
  static const auto& event(const Generator& g){return g.figureEvent;}
  static const auto& lead(const Generator& g){return g.leadEvent;}
  static const auto& history(const Generator& g){return g.figureHistory;}
@@ -87,7 +88,7 @@ int main(){
  {auto s=settings(.55f,.4f,.3f);s.melody=false;s.mute[kArp]=s.mute[kGegenstimme]=true;Generator g;Transport t;t.playing=true;t.bpm=100;EventList e;
   for(int at=0;at<1216512;at+=512){t.ppq=at/28800.;e.clear();g.process(t,s,512,e);}
   const auto identity=g.inspectMotif(OutTupfer).identity;CHECK(identity!=0);
-  t.ppq=0;e.clear();g.process(t,s,512,e);const auto& plan=ExecutionTestAccess::event(g);CHECK(plan.ready&&plan.begin==4*quarter);CHECK(g.inspectMotif(OutTupfer).identity==identity);
+  t.ppq=0;e.clear();g.process(t,s,512,e);const auto& plan=ExecutionTestAccess::event(g);CHECK(plan.ready&&plan.begin==4*quarter);CHECK(g.inspectMotif(OutTupfer).identity==identity);for(auto use:ExecutionTestAccess::sequences(g))if(use.source)CHECK(use.origin<=Tick{});
  }
  // New operations always derive from immutable material; cycles remain exact.
  for(const auto& source:darkSynth::sources)if(source.sourceIntents){if(source.gateBreathing)for(int i=0;i<source.count;++i){auto early=source.attack(i,{},{}),late=source.attack(i,source.cycle()*16,{});CHECK(early.duration>Tick{}&&late.duration>early.duration);}}
