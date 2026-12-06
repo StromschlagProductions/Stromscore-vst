@@ -5,6 +5,8 @@ runid,artifactid=sys.argv[1:3];work=Path(sys.argv[3]);out=Path(__file__).resolve
 expected=subprocess.check_output(['git','rev-parse',sys.argv[4]],text=True).strip()
 for tree in ('Source','data','Tests','scripts','.github/workflows'):
  assert subprocess.check_output(['git','rev-parse',expected+':'+tree],text=True)==subprocess.check_output(['git','rev-parse','HEAD:'+tree],text=True)
+for file in ('CMakeLists.txt','VERSION'):
+ assert subprocess.check_output(['git','show',expected+':'+file])==subprocess.check_output(['git','show','HEAD:'+file])
 meta=json.loads(subprocess.check_output(['gh','run','view',runid,'--json','status,conclusion,headSha,jobs'],text=True))
 assert meta['status']=='completed' and meta['conclusion']=='success' and meta['headSha']==expected
 steps=[s for j in meta['jobs'] for s in j['steps']]

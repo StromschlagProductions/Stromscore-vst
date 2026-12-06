@@ -15,3 +15,9 @@ Der zusätzlich gestartete alte Gesamttest `Execution` erwartet bei kaltem Einst
 Die neue gezielte CTest-Gruppe `ExecutionReleaseBoundary` ruft ausschließlich den hinzugefügten exakt prüfenden Freigabegrenzentest auf. Der bisherige vollständige `Execution`-Test bleibt unverändert verfügbar, einschließlich seiner derzeit historischen Erwartung. Keine Behauptung einer vollständigen Gesamtsuite-Abnahme; der Windows-DEV-Meilenstein erhält die57 bestehenden gezielten Gruppen plus diesen einen nachgewiesen relevanten Regressionstest.
 
 Die beiden gezielten Gruppen MusicalExpression und ExecutionReleaseBoundary bestehen lokal nach sauberem Neubau:2/2 ohne Fehler/Skip. Der neue Test prüft die exakte erwartete Freigabe in fünf Blockgrößen.
+
+## Strenger musikalischer Referenzvergleich nach der technischen Korrektur
+
+108 Barry-Ströme weiterhin exakt gegenüber67fa5c1. Von90 anderen Kontrollströmen sind82 roh exakt. Acht Goldsmith-Ströme enthalten163 Note-offs jeweils exakt ein Sample später; keine veränderten Note-ons, Tonhöhen, Velocity, CC, Anzahl oder Reihenfolge. Sämtliche90 sind zusätzlich bytegleich gegen einen unabhängig gebauten M3-Renderer mit **nur** dieser isolierten technischen Freigabekorrektur geprüft. Kein toleranter Vergleich und keine versteckte musikalische Abweichung. `RESULTS.json` enthält jedes konkrete Vorher-/Nachher-Ereignis. Reproduzierbarer Kontrollbau: `isolated_release_reference.py`; die akzeptierte Quelle und ihr Paket bleiben unverändert.
+
+Alle28 MIDI-A/B-Hördateien, Rohdateien und Feldkarten besitzen nach der Neuberechnung identische Member-Inhalte. Die bereits gespeicherten ZIPs bleiben erhalten; keine neuen Hörinhalte durch eine technische Ein-Sample-Korrektur.

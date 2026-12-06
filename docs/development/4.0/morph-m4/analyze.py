@@ -3,6 +3,8 @@ from pathlib import Path
 import sys,subprocess,json,hashlib,zipfile,collections,importlib.util,csv,io
 here=Path(__file__).parent;out=here/'results';out.mkdir(exist_ok=True)
 old,new,mapexe=map(Path,sys.argv[1:4])
+corrected=Path(sys.argv[4]) if len(sys.argv)>4 else None
+raw_other_exact=0;release_corrections=[]
 spec=importlib.util.spec_from_file_location('listening',here.parent/'field-distribution/listening.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 def run(exe,args):return subprocess.check_output([str(exe),*map(str,args)])
 def stats(raw):
@@ -36,8 +38,19 @@ for key in range(12):
 for profile in [0,1,2,3,6,7]:
  for route in [220,260,290,310,350]:
   for z in [0,.5,1]:
-   args=[profile,route,z,2,512,0,.4,7,1];a,b=run(old,args),run(new,args);assert a==b,('other style',args)
-   records.append(dict(kind='other_style_exact',args=args,sha256=hashlib.sha256(b).hexdigest()))
+   args=[profile,route,z,2,512,0,.4,7,1];a,b=run(old,args),run(new,args)
+   if corrected is not None:assert run(corrected,args)==b,('isolated correction reference',args)
+   if a==b:raw_other_exact+=1
+   else:
+    assert corrected is not None and run(corrected,args)==b,('unexplained other-style change',args)
+    x,y=m.events(a),m.events(b);assert len(x)==len(y)
+    differences=[]
+    for before,after in zip(x,y):
+     if before!=after:
+      assert before[1:]==after[1:] and before[1]==0 and before[4]==0 and after[0]==before[0]+1
+      differences.append(dict(before=before,after=after))
+    assert differences;release_corrections.append(dict(args=args,differences=differences))
+   records.append(dict(kind='other_style_control',raw_m3_exact=a==b,isolated_release_fix_reference_exact=True,args=args,sha256=hashlib.sha256(b).hexdigest()))
 paths=[('01_EM_Schlussnone',4,220),('02_EM_Gemeinsamton',4,230),('03_EM_Fallende_Kette',4,240),('04_EM_Harmonieweg',4,250),('05_EM_Plagale_Entwicklung',4,260),('06_EM_Dur_Moll_Farbe',4,270),('07_EM_Subdominante_Mediante',4,280),('08_DS_Quintturm',5,290),('09_DS_Offene_Lage',5,300),('10_DS_Mollkreis',5,310),('11_DS_Quintkreis',5,320),('12_DS_Aeolische_Entwicklung',5,330),('13_DS_Drone',5,340),('14_DS_Funktionale_Farbe',5,350),('15_DS_Helle_Energie',5,360),('16_DS_Unabhaengige_Zyklen',5,370)]
 for title,profile,route in paths:
  for z in [0,.5,1]:
@@ -62,8 +75,8 @@ with zipfile.ZipFile(out/'MIDI_AB.zip','w',zipfile.ZIP_DEFLATED) as dest,zipfile
   for side,exe in [('A_M3',old),('B_M4',new)]:
    data=run(exe,args);encoded=m.midi(data);decoded,ons=m.readback(encoded);assert sorted(decoded)==sorted((round(t/30),k,c,n,v,o)for t,k,c,n,v,o in m.events(data));name=title+'_'+side;dest.writestr(name+'.mid',encoded);rawzip.writestr(name+'.csv',data);provenance.append(dict(file=name+'.mid',args=args,raw_sha256=hashlib.sha256(data).hexdigest(),midi_sha256=hashlib.sha256(encoded).hexdigest(),note_ons=ons,readback_matches=True,balanced=True))
  dest.writestr('PROVENANCE.json',json.dumps(provenance,indent=2)+'\n')
-(out/'RESULTS.json').write_text(json.dumps(dict(baseline='67fa5c1',legacy_reference_streams_exact=108,other_profile_streams_exact=90,geometry=geometry,records=records,midi=provenance),indent=2)+'\n')
-print('M4: 108 Barry reference + 90 other-profile streams exact; 48 new gestures with same-clock no-input controls; full maps at Z0/50/100 identical; 28 actual-output MIDI files with readback/physical ledger.')
+(out/'RESULTS.json').write_text(json.dumps(dict(baseline='67fa5c1',legacy_reference_streams_exact=108,other_profile_streams_exact=raw_other_exact,other_profile_streams_exact_after_isolated_release_fix=90,documented_release_rounding_corrections=release_corrections,geometry=geometry,records=records,midi=provenance),indent=2)+'\n')
+print('M4: 108 Barry references exact;',raw_other_exact,'/90 other profiles raw-exact; all 90 exact against isolated release-fix reference; exceptions:',len(release_corrections),'streams. 48 new gestures; 28 actual-output MIDI files.')
 print('Geometry (not quality):',geometry)
 for r in records:
  if r['kind']=='new_gesture'and r['z']==0:print(r['name'],r['first_input_difference_quarter'],{k:r['m4'][k]['note_ons']for k in ['LF','KF','LB','KB','AR']})

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="6"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="105"
+	timestamp="2026-12-06T08:03:09"
+	>
+	<testcase name="MorriconeTransitions" classname="MorriconeTransitions" time="1.43585" status="run">
+		<properties/>
+		<system-out>Morricone: 14 sources x 12 keys, physical holds, colour, claims, transport, manual/capability fallbacks passed
+</system-out>
+	</testcase>
+	<testcase name="DarkSynth" classname="DarkSynth" time="1.72651" status="run">
+		<properties/>
+		<system-out>Dark Synth production TU/AR/KB/LB/GS 84/1248/420/24/336; independent periods, ranges, ownership and memory passed
+</system-out>
+	</testcase>
+	<testcase name="IndependentSequences" classname="IndependentSequences" time="0.88713" status="run">
+		<properties/>
+		<system-out>Production LB/KB/AR/GS 1/32/36/36
+Shared independent figures: full cycles, 12 keys, transport, ownership, manual/Follow, meters and block sizes passed
+</system-out>
+	</testcase>
+	<testcase name="BarryMorph" classname="BarryMorph" time="11.5741" status="run">
+		<properties/>
+		<system-out>Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM3" classname="MusicalMorphM3" time="54.3692" status="run">
+		<properties/>
+		<system-out>M3 colour and AUTO texture fields: twelve keys, suffix-only third, bright ninth/seventh and added #11, reverse/jump, Z0/50/100, blocks, physical ownership and manual Bass passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM4" classname="MusicalMorphM4" time="35.2183" status="run">
+		<properties/>
+		<system-out>M4 actual held tonic over source changes and reversed ninth path: twelve keys passed
+application 15 reached=1 played=1
+application 16 reached=1 played=1
+application 17 reached=1 played=1
+application 18 reached=1 played=1
+application 19 reached=1 played=1
+application 20 reached=1 played=1
+application 21 reached=1 played=1
+application 22 reached=1 played=1
+application 23 reached=1 played=1
+application 24 reached=1 played=1
+application 25 reached=1 played=1
+application 26 reached=1 played=1
+application 27 reached=1 played=1
+application 28 reached=1 played=1
+application 29 reached=1 played=1
+application 30 reached=1 played=1
+M4 actual natural field routes, twelve keys, reverse/jump, Z0/50/100, blocks, stop/seek/loop-shaped jumps, deterministic physical ledger and no allocation passed
+</system-out>
+	</testcase>
+</testsuite>

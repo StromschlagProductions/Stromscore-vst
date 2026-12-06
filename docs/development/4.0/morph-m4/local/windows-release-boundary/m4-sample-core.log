@@ -1,0 +1,17 @@
+Test project /workspace/work/stromscore-4-build
+    Start  6: MorriconeTransitions
+1/6 Test  #6: MorriconeTransitions .............   Passed    1.44 sec
+    Start  9: DarkSynth
+2/6 Test  #9: DarkSynth ........................   Passed    1.73 sec
+    Start 14: IndependentSequences
+3/6 Test #14: IndependentSequences .............   Passed    0.89 sec
+    Start 25: BarryMorph
+4/6 Test #25: BarryMorph .......................   Passed   11.57 sec
+    Start 27: MusicalMorphM3
+5/6 Test #27: MusicalMorphM3 ...................   Passed   54.37 sec
+    Start 28: MusicalMorphM4
+6/6 Test #28: MusicalMorphM4 ...................   Passed   35.22 sec
+
+100% tests passed out of 6
+
+Total Test time (real) = 105.22 sec
