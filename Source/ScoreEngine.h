@@ -1749,7 +1749,40 @@ private:
         return mask;
     }
     struct AuthoredMotif {const composition::AuthoredMotifSource* source=nullptr;int base=-1;};
+    // Scratch only for one read-only nextOnset query. It never survives a
+    // dispatch, settings change or real motif recording. Generator copies may
+    // not borrow another generator's scratch (preview callers copy the state).
+    struct PlanningQueryMemo {
+        struct Entry {musicaltime::Tick time,begin,end;long long phrase;int output;AuthoredMotif result;};
+        const Generator* owner=nullptr;const Settings* settings=nullptr;
+        std::array<Entry,16> authored{};int count=0;
+        std::array<int8_t,kCatalogChordSlots+1> passing{};
+    };
+    mutable PlanningQueryMemo* planningQueryMemo=nullptr;
+    struct PlanningQueryScope {
+        Generator& generator;PlanningQueryMemo memo;PlanningQueryMemo* previous;
+        PlanningQueryScope(Generator& g,const Settings& s):generator(g),previous(g.planningQueryMemo){
+            memo.owner=&g;memo.settings=&s;memo.passing.fill(-1);g.planningQueryMemo=&memo;
+        }
+        PlanningQueryScope(const PlanningQueryScope&)=delete;
+        ~PlanningQueryScope(){generator.planningQueryMemo=previous;}
+    };
     AuthoredMotif authoredMotif(const Pos& p,const Settings& s,int output)const
+    {
+        auto* memo=planningQueryMemo;
+        if(!memo||memo->owner!=this||memo->settings!=&s)return authoredMotifUncached(p,s,output);
+        // Before an authored prefix exists, this selector does not depend on
+        // the cursor time: all prospective notes are checked. A locked prefix
+        // keeps its exact cursor because only its unplayed suffix is checked.
+        const auto cursor=voice(output).motif.material(motifCatalog).vocabularyId?p.time:musicaltime::Tick{};
+        for(int i=0;i<memo->count;++i){const auto& e=memo->authored[i];
+            if(e.time==cursor&&e.begin==p.phraseStartTime&&e.end==p.phraseEndTime&&e.phrase==p.phrase&&e.output==output)return e.result;
+        }
+        const auto result=authoredMotifUncached(p,s,output);
+        if(memo->count<int(memo->authored.size()))memo->authored[memo->count++]={cursor,p.phraseStartTime,p.phraseEndTime,p.phrase,output,result};
+        return result;
+    }
+    AuthoredMotif authoredMotifUncached(const Pos& p,const Settings& s,int output)const
     {
         if(!authoredMotifs(s))return {};
         const auto& recorded=voice(output).motif.material(motifCatalog);
@@ -2364,6 +2397,12 @@ private:
 
     bool protectedColoration()const {return W().coloration==ChordColoration::protectedColor;}
     bool allowsPassingHarmony(const Settings& s,int index=-1)const
+    {
+        auto* memo=planningQueryMemo;
+        if(!memo||memo->owner!=this||memo->settings!=&s||index< -1||index>=kCatalogChordSlots)return allowsPassingHarmonyUncached(s,index);
+        auto& value=memo->passing[index+1];if(value<0)value=allowsPassingHarmonyUncached(s,index)?1:0;return value!=0;
+    }
+    bool allowsPassingHarmonyUncached(const Settings& s,int index)const
     {
         if(locked.valid||s.harmonyLock||protectedColoration()||!contextualEntrance(W(),s))return false;
         if(!s.automaticDevelopment)return s.passing;
@@ -3581,6 +3620,7 @@ private:
 
     musicaltime::Tick nextOnset(musicaltime::Tick at,const Settings& s)
     {
+        PlanningQueryScope lookup(*this,s);
         const auto p=locate(at);auto best=p.phraseEndTime;
         auto consider=[&](musicaltime::Tick time){if(time>=at&&time<best)best=time;};
         if(morphBassOwns(s)){const auto period=morphBassCell().period;consider(sceneTime+execution::atOrAfter(at-sceneTime,period));consider(musicalMorph.bassEnteredAt);}

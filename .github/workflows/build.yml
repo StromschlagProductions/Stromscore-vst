@@ -18,6 +18,10 @@ on:
         description: "Release mit ZIP veroeffentlichen (nur auf main)"
         type: boolean
         default: false
+      performance_check:
+        description: "Gepaarte Echtzeitmessung gegen ebc9dac (expliziter Performance-Meilenstein)"
+        type: boolean
+        default: false
       test_scope:
         description: "Pruefumfang (dev_targeted nur fuer DEV-Testbuilds)"
         type: choice
@@ -92,11 +96,19 @@ jobs:
           if ($cmake -notmatch 'COMPANY_NAME\s+"Stromschlag Audio"') { throw "Hersteller muss Stromschlag Audio sein" }
           if ($cmake -match '(?i)COMPANY_NAME\s+"[^"]*(Claude|Anthropic)') { throw "Falscher Plugin-Hersteller" }
 
+      - name: Eingefrorene Performance-Referenz vorbereiten
+        if: inputs.performance_check
+        shell: pwsh
+        run: python docs/development/4.0/realtime-regression/export_source.py ebc9dac rt-baseline
+
       - name: Konfigurieren
         shell: pwsh
         env:
           STROMSCORE_BUILD_LABEL: ${{ github.ref != 'refs/heads/main' && 'DEV' || '' }}
-        run: cmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL"
+        run: |
+          $extra = @()
+          if ("${{ inputs.performance_check }}" -eq "true") { $extra += "-DSTROMSCORE_RT_BASELINE_DIR=$pwd/rt-baseline/Source" }
+          cmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL" @extra
 
       - name: Bauen
         if: env.TARGETED_DEV != 'true'
@@ -108,7 +120,25 @@ jobs:
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
-          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests
+          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests PlanningQueryTests
+
+      - name: Performance-Vergleichsprozessoren bauen
+        if: inputs.performance_check
+        run: cmake --build build --config Release --parallel 2 --target RealtimeRegressionProbe RealtimeRegressionBaseline
+
+      - name: Gepaarte Echtzeitmessung gegen ebc9dac
+        if: inputs.performance_check
+        shell: pwsh
+        run: python docs/development/4.0/realtime-regression/matrix.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe performance-validation
+
+      - name: Performance-Messdaten sichern
+        if: always() && inputs.performance_check
+        uses: actions/upload-artifact@v4
+        with:
+          name: Stromscore-Realtime-Regression
+          path: performance-validation
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -136,12 +166,12 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|MusicalMorphM6|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 67) { throw "Erwartet: genau 67 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 68) { throw "Erwartet: genau 68 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }
