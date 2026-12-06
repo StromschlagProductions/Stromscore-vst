@@ -57,7 +57,7 @@ class CustomStyleEditor : public juce::Component,private juce::Timer,private juc
 public:
     explicit CustomStyleEditor(StromscoreProcessor& p):processor(p),favorites("Gemerkte Spielarten",this){
         setComponentID("custom-builder");status.setComponentID("custom-status");
-        for(auto* c:std::initializer_list<juce::Component*>{&fields,&fieldName,&newField,&removeField,&save,&load,&close,&favorites,&recent,&rememberRecent,&add,&forget,&pointName,&origin,&remove,&distribute,&preserve,&pinned,&status,&canvas,&favoritesLabel,&recentLabel,&pointLabel,&fieldLabel,&editMode,&jamMode,&unrest,&unrestLabel})addAndMakeVisible(c);
+        for(auto* c:std::initializer_list<juce::Component*>{&fields,&fieldName,&newField,&removeField,&save,&load,&close,&favorites,&recent,&rememberRecent,&add,&forget,&pointName,&origin,&remove,&distribute,&preserve,&pinned,&status,&canvas,&favoritesLabel,&recentLabel,&pointLabel,&fieldLabel,&editMode,&jamMode,&unrest,&unrestLabel,&morph})addAndMakeVisible(c);
         fields.setName("Custom-Feld");fields.setComponentID("custom-fields");favorites.setComponentID("custom-favorites");recent.setComponentID("custom-recent");
         favorites.setRowHeight(34);favorites.setMultipleSelectionEnabled(false);favorites.setOutlineThickness(1);
         fieldName.setComponentID("custom-field-name");pointName.setComponentID("custom-point-name");canvas.setComponentID("custom-canvas");origin.setComponentID("custom-point-origin");
@@ -103,6 +103,9 @@ public:
         remove.onClick=[this]{auto l=processor.customLibrary();auto& points=l.fields[l.active].points;if(canvas.selected>=0&&canvas.selected<static_cast<int>(points.size())){points.erase(points.begin()+canvas.selected);canvas.selected=-1;commit(std::move(l));}};
         pinned.onClick=[this]{auto l=processor.customLibrary();auto& points=l.fields[l.active].points;if(canvas.selected>=0&&canvas.selected<static_cast<int>(points.size())){points[canvas.selected].manual=pinned.getToggleState();commit(std::move(l));}};
         distribute.onClick=[this]{auto l=processor.customLibrary();stromscore::customstyle::distribute(l.fields[l.active],preserve.getToggleState());commit(std::move(l));};
+        morph.setButtonText("MORPHING BERECHNEN");morph.setComponentID("custom-morph-prepare");
+        morph.onClick=[this]{uint64_t revision=0;auto l=processor.customLibrary(&revision);auto& field=l.fields[l.active];field.morph=stromscore::composition::prepareCustomMorph(field.points);const int count=static_cast<int>(field.morph.edges.size());juce::String error;
+            if(!processor.replaceCustomLibrary(std::move(l),error,revision))show(error);else show(juce::String(count)+utf(" geeignete Morphing-Beziehungen vorbereitet"));refresh();};
         refresh();startTimerHz(20);
     }
     ~CustomStyleEditor()override{canvas.finishPlay();}
@@ -119,6 +122,7 @@ public:
         const auto settings=processor.currentSettings();if(jam&&!settings.customField){processor.customJam.store(false);refresh();return;}canvas.unrest=settings.customUnrest;canvas.playing=(processor.hostPlaying.load()||processor.apvts.getRawParameterValue("preview")->load()>=.5f)&&settings.customField;
         canvas.sounding=canvas.playing?processor.customInUse.load():0;
         const auto l=processor.customLibrary();refreshing=true;
+        const auto& prepared=l.fields[l.active].morph;morph.setToggleState(prepared.fingerprint!=0,juce::dontSendNotification);morph.setEnabled(!jam);morph.setTooltip(prepared.fingerprint?juce::String(prepared.edges.size())+" vorbereitete Beziehungen. Reguläre Übergänge bleiben gültig.":"Geeignete Übergänge zwischen gespeicherten Spielarten vorbereiten. Nach Feldänderungen erneut berechnen.");
         fields.clear(juce::dontSendNotification);for(size_t i=0;i<l.fields.size();++i)fields.addItem(l.fields[i].name,static_cast<int>(i)+1);fields.setSelectedId(l.active+1,juce::dontSendNotification);
         if(!fieldName.hasKeyboardFocus(true))fieldName.setText(l.fields[l.active].name,false);
         if(seenRememberRevision!=processor.builderRememberRevision){
@@ -142,7 +146,7 @@ public:
     }
     void setPalette(juce::Colour b,juce::Colour p,juce::Colour ln,juce::Colour a,juce::Colour t,juce::Colour){
         bg=b;text=t;unrestLabel.setColour(juce::Label::textColourId,t);unrest.setColour(juce::Slider::rotarySliderFillColourId,a);unrest.setColour(juce::Slider::rotarySliderOutlineColourId,ln);
-        for(auto* button:{&editMode,&jamMode}){button->setColour(juce::TextButton::buttonOnColourId,a);button->setColour(juce::TextButton::textColourOnId,b);}
+        for(auto* button:{&editMode,&jamMode,&morph}){button->setColour(juce::TextButton::buttonOnColourId,a);button->setColour(juce::TextButton::textColourOnId,b);}
         close.setColour(juce::TextButton::textColourOffId,a);close.setColour(juce::TextButton::textColourOnId,a);close.setColour(juce::TextButton::buttonColourId,p);close.setColour(juce::TextButton::buttonOnColourId,p);canvas.bg=p;canvas.line=ln;canvas.accent=a;canvas.text=t;
         favorites.setColour(juce::ListBox::backgroundColourId,p);favorites.setColour(juce::ListBox::outlineColourId,ln);
         for(auto* l:{&favoritesLabel,&recentLabel,&pointLabel,&fieldLabel,&status,&origin})l->setColour(juce::Label::textColourId,t);
@@ -159,13 +163,13 @@ public:
         favoritesLabel.setBounds(20,90,310,22);favorites.setBounds(20,118,310,204);add.setBounds(20,332,176,30);forget.setBounds(204,332,126,30);
         recentLabel.setBounds(20,378,310,22);recent.setBounds(20,406,310,28);rememberRecent.setBounds(20,444,180,30);
         status.setBounds(20,480,310,32);const int x=800;pointLabel.setBounds(x,92,370,22);pointName.setBounds(x,122,370,56);origin.setBounds(x,184,370,70);
-        pinned.setBounds(x,266,360,26);remove.setBounds(x,300,190,28);preserve.setBounds(x,370,370,26);distribute.setBounds(x,410,240,28);unrestLabel.setBounds(x+262,350,108,24);unrest.setBounds(x+270,374,92,98);
+        pinned.setBounds(x,266,360,26);remove.setBounds(x,300,190,28);preserve.setBounds(x,370,370,26);distribute.setBounds(x,410,240,28);morph.setBounds(x,448,240,28);unrestLabel.setBounds(x+262,350,108,24);unrest.setBounds(x+270,374,92,98);
     }
 private:
     StromscoreProcessor& processor;CustomFieldCanvas canvas;juce::ComboBox fields,recent;juce::ListBox favorites;juce::TextEditor fieldName,pointName;
     juce::TextButton editMode,jamMode;CustomUnrestSlider unrest;juce::Label unrestLabel;
     std::unique_ptr<juce::AudioProcessorValueTreeState::SliderAttachment> unrestAttachment;std::unique_ptr<juce::ParameterAttachment> position[2];
-    juce::TextButton newField,removeField,save,load,close,add,forget,rememberRecent,remove,distribute;juce::ToggleButton preserve,pinned;
+    juce::TextButton newField,removeField,save,load,close,add,forget,rememberRecent,remove,distribute,morph;juce::ToggleButton preserve,pinned;
     juce::Label status,favoritesLabel,recentLabel,pointLabel,fieldLabel,origin;juce::Colour bg,text;bool refreshing=false;
     int refreshTicks=0;
     int displayedActive=-1;uint64_t selectedFavorite=0,seenRememberRevision=UINT64_MAX;stromscore::customstyle::Field displayedField;

@@ -338,8 +338,9 @@ stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64
     s.customField=requestedProfile==8;
     if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];if(fieldIndex)*fieldIndex=document.value->active;if(fieldRevision)*fieldRevision=document.revision;
         const bool driven=pDrive->load()>=.5f&&customInUse.load()&&sceneBar.load()>=0&&(hostPlaying.load()||pPreview->load()>=.5f);
-        const int point=stromscore::customstyle::nearest(field,driven?pointX.load():axisLive[0].load(),driven?pointY.load():axisLive[1].load());
-        if(point>=0){if(pointIdentity)*pointIdentity=field.points[point].material.id;s.favorite=field.points[point].material;stromscore::selectStyle(s,s.favorite.idea.profile);}}else s.customSelectionAvailable=false;}
+        const float fieldX=driven?pointX.load():axisLive[0].load(),fieldY=driven?pointY.load():axisLive[1].load();
+        const int point=stromscore::customstyle::nearest(field,fieldX,fieldY);
+        if(point>=0){if(pointIdentity)*pointIdentity=field.points[point].material.id;s.favorite=field.points[point].material;s.customMorph=stromscore::composition::queryCustomMorph(field.points,field.morph,point,fieldX,fieldY);stromscore::selectStyle(s,s.favorite.idea.profile);}}else s.customSelectionAvailable=false;}
     if(s.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto actual=customMaterialInUse();if(actual.valid())stromscore::selectStyle(s,actual.idea.profile);}
     s.key = juce::roundToInt (pKey->load());
     s.x = axisLive[0].load(); s.y = axisLive[1].load(); s.z = axisLive[2].load();
@@ -429,6 +430,7 @@ stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64
         if(restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire))harmonyLockRestore.read(s.lockedHarmony);
         else harmonyLockView.read(s.lockedHarmony);
     }
+    if(s.harmonyLock||s.custom||s.meterNum!=4||s.meterDen!=4)s.customMorph={};
     return s;
 }
 
@@ -1096,7 +1098,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     auto settings = currentSettings();
     if(settings.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto heard=customMaterialInUse();if(heard.valid()){settings.favorite=heard;stromscore::selectStyle(settings,heard.idea.profile);}}
     const auto customDocument=settings.customField?customLibrary():stromscore::customstyle::Library{};
-    if(settings.customField&&settings.drive&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,settings.x,settings.y);if(point>=0)settings.favorite=field.points[point].material;}
+    if(settings.customField&&settings.drive&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,settings.x,settings.y);if(point>=0){settings.favorite=field.points[point].material;if(!settings.custom&&settings.meterNum==4&&settings.meterDen==4)settings.customMorph=stromscore::composition::queryCustomMorph(field.points,field.morph,point,settings.x,settings.y);}}
     settings.endRequested=false; // Export starts a fresh scene, not the latched end of live playback.
     const double bpm = hostBpm.load() > 1.0 ? hostBpm.load() : 120.0;
     const double sr = 48000.0;
@@ -1152,7 +1154,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
         t.ppq = static_cast<double>(at) / samplesPerQuarter;
         const int n = static_cast<int>(std::min<int64_t>(block,totalSamples-at));
         events->clear();
-        if(settings.customField&&settings.drive&&at>0&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,gen.pointX(),gen.pointY());if(point>=0)settings.favorite=field.points[point].material;}
+        if(settings.customField&&settings.drive&&at>0&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,gen.pointX(),gen.pointY());if(point>=0){settings.favorite=field.points[point].material;if(!settings.custom&&settings.meterNum==4&&settings.meterDen==4)settings.customMorph=stromscore::composition::queryCustomMorph(field.points,field.morph,point,gen.pointX(),gen.pointY());}}
         gen.process (t, settings, std::max (1, n), *events);
         collect (t.ppq,n);
     }

@@ -1,6 +1,7 @@
 // Data-driven musical interpretation in the existing Generator performer.
 // One harmonic projection, existing PPQ origin, dispatcher and physical owners.
 struct MusicalMorph {
+    composition::CustomMorphRequest customRequest;
     bool active=false;
     int corridor=0,bass=0,stock=0;unsigned retire=0,sequenceDirty=0,layerDirty=0;
     Wendung harmony{};
@@ -19,8 +20,10 @@ const composition::morphing::Family& morphFamily()const
 const composition::morphing::BassCell& morphBassCell()const
 {return morphFamily().bass[musicalMorph.bass];}
 
+const composition::morphing::StockStyle* customMorphStock(const Settings& s)const
+{const auto& r=musicalMorph.customRequest;return s.customField&&r.relation&&activeFavorite.valid()&&(activeFavorite.id==r.from||activeFavorite.id==r.to)?&r.style:nullptr;}
 const composition::morphing::StockStyle* morphStock()const
-{return musicalMorph.active&&!locked.valid&&morphFamily().stockCount?&morphFamily().stock[musicalMorph.stock]:nullptr;}
+{if(cur)if(const auto* stock=customMorphStock(*cur))return stock;return musicalMorph.active&&!locked.valid&&morphFamily().stockCount?&morphFamily().stock[musicalMorph.stock]:nullptr;}
 const composition::morphing::SequenceStyle* morphSequenceStyle()const
 {return musicalMorph.active&&!locked.valid&&morphFamily().sequenceCount?&morphFamily().sequences[musicalMorph.stock]:nullptr;}
 const composition::morphing::LayerStyle* morphLayerStyle(const Settings& s)const
@@ -146,6 +149,21 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
 // Called only at the existing unswung change deadline (or transport chase).
 bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
 {
+    if(s.customField){
+        const auto desired=s.musicalMorphing?s.customMorph.at(curX,curY):composition::CustomMorphRequest{};
+        if(desired==musicalMorph.customRequest){musicalMorphPending=false;return false;}
+        musicalMorphPending=true;
+        if(!chase&&!isChangePoint(locate(time),s))return false;
+        const int beforePad=choosePad(s),beforeBass=chooseBass(s,locate(time).phrase);
+        musicalMorph.customRequest=desired;musicalMorphPending=false;
+        const int afterPad=choosePad(s),afterBass=chooseBass(s,locate(time).phrase);
+        if(beforePad==PadHeld&&afterPad!=PadHeld)musicalMorph.retire|=1u;
+        if(bassOut(beforeBass)==OutBassLong&&bassOut(afterBass)==OutBassShort)musicalMorph.retire|=2u;
+        // This is a performer change, not a harmonic/scene restart. Existing
+        // stock transfer and onset queries acquire it; motives, independent
+        // figures, ARP phrasing and harmonic voicings keep their own state.
+        return false;
+    }
     const bool firstInput=!musicalMorphPoint;
     const bool unrestChanged=musicalMorphPoint&&(*musicalMorphPoint)[2]!=s.z;
     const std::array<float,3> point{{s.x,s.y,s.z}};

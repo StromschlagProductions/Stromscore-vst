@@ -4,6 +4,7 @@
 #include <memory>
 #include <iostream>
 #include <map>
+#include <fstream>
 using namespace stromscore;
 namespace stromscore {struct ExecutionTestAccess {
  static void snapshot(Generator& g,double q,std::ostream& out){
@@ -27,9 +28,11 @@ static void point(Settings& s,int path,double q){
 }
 static composition::CustomIdentity capture(int profile,float x,float y){Settings s;selectStyle(s,composition::ProfileId(profile));s.x=x;s.y=y;s.z=.5f;s.y=.8f;s.melody=true;s.automaticDevelopment=true;
  auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();for(int at=0;at<16*28800;at+=512){out->clear();g->process({true,at/28800.,100,48000},s,512,*out);}auto f=g->captureCustomIdentity(s);CHECK(f.valid());return f;}
-int main(int argc,char** argv){if(argc<5)return 2;NoDenormals denormals;const int profile=std::atoi(argv[1]),path=std::atoi(argv[2]),grid=std::atoi(argv[3]);const float z=std::atof(argv[4]);
+int main(int argc,char** argv){
+ if(argc==3&&std::string(argv[1])=="capture"){std::array<composition::CustomIdentity,8> material{};for(int i=0;i<8;++i)material[i]=capture(i,.15f+.1f*i,.8f);std::ofstream f(argv[2],std::ios::binary);f.write(reinterpret_cast<const char*>(material.data()),sizeof(material));CHECK(f.good());std::cout<<sizeof(material)<<'\n';return 0;}
+ if(argc<5)return 2;NoDenormals denormals;const int profile=std::atoi(argv[1]),path=std::atoi(argv[2]),grid=std::atoi(argv[3]);const float z=std::atof(argv[4]);
  Settings s;selectStyle(s,composition::ProfileId(profile%8));s.change=grid;s.z=z;s.seed=23;s.key=2;s.automaticDevelopment=true;s.melody=true;s.inertia=true;
- std::array<composition::CustomIdentity,8> favorites{};if(profile==8)for(int i=0;i<8;++i)favorites[i]=capture(i,.15f+.1f*i,.8f);
+ std::array<composition::CustomIdentity,8> favorites{};if(profile==8){if(argc>5){std::ifstream f(argv[5],std::ios::binary);f.read(reinterpret_cast<char*>(favorites.data()),sizeof(favorites));CHECK(f.gcount()==sizeof(favorites));for(const auto& v:favorites)CHECK(v.valid()&&v.id==composition::customIdentityHash(v));}else for(int i=0;i<8;++i)favorites[i]=capture(i,.15f+.1f*i,.8f);}
  auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();int ledger[16][128]{};
  auto emit=[&](int at){CHECK(!out->overflow);for(int i=0;i<out->size;++i){const auto e=out->events[i];if(e.type)continue;int& n=ledger[e.channel-1][e.note];if(e.velocity){CHECK(!n);n=1;}else{CHECK(n);n=0;}std::cout<<"E,"<<(at+e.offset)/28800.<<','<<int(e.out)<<','<<int(e.channel)<<','<<int(e.note)<<','<<int(e.velocity)<<'\n';}};
  for(int at=0;at<64*28800;){int n=std::min({512,64*28800-at,3600-at%3600});const double q=at/28800.;point(s,path,std::floor(q*8)/8.);s.z=z;

@@ -218,6 +218,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "MusicalMorphM3ProcessorTests.h"
 #include "MusicalMorphM4ProcessorTests.h"
 #include "MusicalMorphM5ProcessorTests.h"
+#include "MusicalMorphM6ProcessorTests.h"
 #include "MusicalOpeningProcessorTests.h"
 #include "AlternativeProcessorTests.h"
 #include "HarmonyLockProcessorTests.h"
@@ -250,6 +251,7 @@ int main(int argc,char** argv)
     if(argc==2&&std::string(argv[1])=="--barry-morph")return testBarryMorphProcessor();
     if(argc==2&&std::string(argv[1])=="--morph-m3")return testMusicalMorphM3Processor();
     if(argc==2&&std::string(argv[1])=="--morph-m4")return testMusicalMorphM4Processor();
+    if(argc==2&&std::string(argv[1])=="--morph-m6")return testMusicalMorphM6Processor();
     if(argc==2&&std::string(argv[1])=="--morph-m5")return testMusicalMorphM5Processor();
     if(argc==2&&std::string(argv[1])=="--harmonic-responsiveness")return testHarmonicResponsivenessProcessor();
     if(argc==2&&std::string(argv[1])=="--bass-transitions")return testBassTransitionProcessor();

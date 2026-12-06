@@ -38,6 +38,7 @@
 #include "MaterialDevelopment.h"
 #include "HarmonyLock.h"
 #include "CompositionDensity.h"
+#include "CustomMorphPlan.h"
 
 namespace stromscore
 {
@@ -90,7 +91,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 struct Settings
 {
     bool musicalMorphing=true; // Internal test seam; no host parameter/preset control.
-    bool customField=false,customSelectionAvailable=true;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;
+    bool customField=false,customSelectionAvailable=true;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;composition::CustomMorphRequest customMorph;
     composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
     composition::FreeCompositionPolicy policy = *composition::policyForProfile(composition::ProfileId::neutral); // Internal scene policy; no host parameter or preset switch.
     bool melodyLegato = true, melodyMotif = true;
@@ -879,7 +880,7 @@ public:
 private:
     static bool sameSettings(const Settings& a,const Settings& b)
     {
-        if(a.customField!=b.customField||a.favorite.id!=b.favorite.id)return false;
+        if(a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
         if(a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
             ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount)return false;
@@ -2429,8 +2430,9 @@ private:
         if (bassOverride >= 0) return bassOverride;   // Einstieg: Bass-Schlag (gehalten) oder Puls
         if (s.bassPattern != BassAuto) return s.bassPattern;
         if(morphBassEligible(s))return morphBassOwns(s)?BassAuto:BassHeld;
-        if(s.customField&&s.favorite.idea.bass>BassAuto)return s.favorite.idea.bass;
-        if(interpretation.valid&&interpretation.bass>BassAuto)return interpretation.bass;
+        const auto* customStock=customMorphStock(s);
+        if(s.customField&&s.favorite.idea.bass>BassAuto&&!(customStock&&customStock->bass!=BassAuto&&s.follow[kBass]))return s.favorite.idea.bass;
+        if(interpretation.valid&&interpretation.bass>BassAuto&&!(customStock&&customStock->bass!=BassAuto&&s.follow[kBass]))return interpretation.bass;
         const float y = layerY (s, kBass);
         if(const auto* stock=morphStock();stock&&stock->bass!=BassAuto&&s.follow[kBass]){
             if(fieldAccompaniment(s)&&y>=.6f&&s.z>=.95f)return BassPendulum;
@@ -2500,7 +2502,7 @@ private:
             c.source=composition::barry::chooseRhythm(s.x,s.y,s.z,s.meterNum,s.meterDen,stableBars);
             if(s.customField)for(const auto& r:composition::barry::rhythms)if((s.favorite.rhythms[OutArp]==r.id||s.favorite.rhythms[OutBassLong]==r.id||s.favorite.rhythms[OutBassShort]==r.id)&&r.num==s.meterNum&&r.den==s.meterDen&&(!r.staticHarmony||r.bars<=stableBars))c.source=&r;
         }
-        if(const auto* stock=morphStock()){
+        if(const auto* stock=morphStock();stock&&!customMorphStock(s)){
             // One coherent texture: its movement-only source never overrides
             // the stock bass, even if the user edits only the ARP performer.
             // Actual manual ARP priority stays in authoredRhythmBar().
@@ -2642,8 +2644,9 @@ private:
     {
         if (padShy) return PadHeld;                   // Einstieg: ein stehender Ton
         if (s.padPattern != PadAuto) return s.padPattern;
-        if(s.customField&&s.favorite.idea.pad>PadAuto)return s.favorite.idea.pad;
-        if(interpretation.valid&&interpretation.pad>PadAuto)return interpretation.pad;
+        const auto* customStock=customMorphStock(s);
+        if(s.customField&&s.favorite.idea.pad>PadAuto&&!(customStock&&customStock->pad!=PadAuto&&s.follow[kFlaeche]))return s.favorite.idea.pad;
+        if(interpretation.valid&&interpretation.pad>PadAuto&&!(customStock&&customStock->pad!=PadAuto&&s.follow[kFlaeche]))return interpretation.pad;
         const float y = layerY (s, kFlaeche);
         if(const auto* stock=morphStock();stock&&stock->pad!=PadAuto){
             if(fieldAccompaniment(s)&&y>=.6f&&s.z>=.95f)return PadGated;
@@ -2925,7 +2928,7 @@ private:
         if(o==OutBassLong||o==OutBassShort)heardHarmony.bass=note;
         if(cur&&o==OutBassLong&&(musicalMorph.retire&8u))finishStockHandover(*cur,offset,out,8u);
         if(cur&&o==OutBassShort){
-            if(morphStock())musicalMorph.retire|=2u;
+            if(morphStock()&&(!customMorphStock(*cur)||customMorphStock(*cur)->bass!=BassAuto))musicalMorph.retire|=2u;
             if(musicalMorph.retire)finishStockHandover(*cur,offset,out,2u);
         }
     }
@@ -3211,7 +3214,7 @@ private:
             if (root) mainRoot = false;
         }
         extendOnly = saved;
-        if(o==OutPadShort&&morphStock())musicalMorph.retire|=1u;
+        if(o==OutPadShort&&morphStock()&&(!customMorphStock(s)||customMorphStock(s)->pad!=PadAuto))musicalMorph.retire|=1u;
         if(o==OutPadShort&&(musicalMorph.retire&1u)&&voiced.n){
             bool admitted=true;
             for(int n=0;n<voiced.n;++n){bool found=false;const int key=sounding(o,voiced.notes[n]);
@@ -3699,7 +3702,7 @@ private:
         for(int i=0;i<meter.numGroups;++i)consider(barBegin+musicaltime::fromGridStep(meter.groupStart[i]));
         if(sceneEndTime)consider(*sceneEndTime);if(manualEndTime)consider(*manualEndTime);
         if(bassHandover.plan.pending)consider(bassHandover.plan.at);
-        if(musicalMorph.retire&12u)consider(changeDeadline(at,s));
+        if((musicalMorph.retire&12u)||(s.customField&&musicalMorphPending&&(s.customMorph.relation||musicalMorph.customRequest.relation)))consider(changeDeadline(at,s));
         if(pendingInterpretation.valid)consider(interpretationAt);
         return best;
     }

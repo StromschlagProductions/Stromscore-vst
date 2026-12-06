@@ -1,16 +1,27 @@
 // Included inside Generator. Uses existing interpretation, harmonic projection,
 // immutable motif catalog and note ownership. No second performer or clock.
+// An admitted join can change the heard articulation without a new MIDI key-on.
+// Require the still sounding owner, not a merely selected or rejected source.
+const composition::PerformanceReceipt& customHeardReceipt(int output)const
+{
+    const auto& role=realization[output];const auto& joined=role.lastAdmission;
+    if(joined.result==composition::AttemptResult::claimContinued&&joined.at>=role.lastAttack.at
+        &&joined.use.executionEpoch==observationEpoch)
+        for(int i=0;i<numActive;++i)if(active[i].out==output&&active[i].note==joined.note
+            &&composition::sameUse(active[i].material,joined.use))return joined;
+    return role.lastAttack;
+}
 composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
 {
     using namespace composition;
-    if(activeFavorite.valid()){
+    if(activeFavorite.valid()&&!musicalMorph.customRequest.relation){
         if(!running||observedOverflow)return {};
         for(const auto& role:realization){const auto& r=role.lastAttack;
             if(r.result==AttemptResult::physicalAttack&&r.style==activeFavorite.idea.profile&&r.use.executionEpoch==observationEpoch&&r.at>=favoriteEnteredAt)return activeFavorite;
         }return {};
     }
     CustomIdentity f;if(!hasWendung()||!running||observedOverflow)return f;
-    Settings s=settings;if(s.profile!=lastProfile)selectStyle(s,lastProfile);s.custom=current==kCustomWendung;
+    Settings s=activeFavorite.valid()?customPlanningSettings(settings):settings;if(s.profile!=lastProfile)selectStyle(s,lastProfile);s.custom=current==kCustomWendung;
     f.idea.valid=true;f.idea.profile=lastProfile;f.idea.genre=genre;f.idea.custom=s.custom;
     f.idea.customContent=s.custom?customInterpretationContent(s):0;
     f.idea.harmony=W().id;f.idea.borrowed=s.custom&&style>=0?SW().id:W().id;
@@ -25,8 +36,8 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
     // pinned. They can develop within the original strategy, never from another favorite.
     f.idea.layers={};f.idea.sequences={};f.idea.group=0;
     f.idea.pad=f.idea.bass=f.idea.arp=0;
-    for(int o=0;o<9;++o){const auto& r=realization[o].lastAttack;
-        if(r.result!=AttemptResult::physicalAttack||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id)continue;
+    for(int o=0;o<9;++o){const auto& r=customHeardReceipt(o);
+        if((r.result!=AttemptResult::physicalAttack&&r.result!=AttemptResult::claimContinued)||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id)continue;
         f.heard|=1u<<o;f.performed[o]=developmentContent(r.use.material,s);
         if(curChord>=0)f.heardChords|=1u<<curChord;
         const auto id=static_cast<int>(r.use.material.id);
@@ -55,8 +66,8 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
     // chronology: an old short attack must not overwrite a newer held return.
     auto latestStyle=[&](int first,int second,MaterialKind kind){
         std::optional<musicaltime::Tick> last;int value=0;
-        for(int o:{first,second}){const auto& r=realization[o].lastAttack;
-            if(r.result!=AttemptResult::physicalAttack||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id)continue;
+        for(int o:{first,second}){const auto& r=customHeardReceipt(o);
+            if((r.result!=AttemptResult::physicalAttack&&r.result!=AttemptResult::claimContinued)||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id)continue;
             if(!last||r.at>=*last){last=r.at;value=r.use.material.kind==kind?static_cast<int>(r.use.material.id)-1:0;}
         }return value;
     };
@@ -92,7 +103,10 @@ static bool customHarmonyReferenceMatches(composition::ProfileId profile,Wendung
     return developmentHarmonyContent(w,s)==signature;
 }
 uint64_t customObservationSerial()const{
-    composition::MaterialHash h;h.add(observationEpoch);for(const auto& r:realization)h.add(r.physicalAttacks);
+    composition::MaterialHash h;h.add(observationEpoch);
+    for(int o=0;o<9;++o){h.add(realization[o].physicalAttacks);const auto& r=customHeardReceipt(o);
+        h.add(static_cast<int>(r.use.material.kind));h.add(r.use.material.id);h.add(r.use.material.content);h.add(static_cast<int>(r.use.harmony));}
+
     for(const auto& v:voices){const auto& m=v.motif.material(motifCatalog);h.add(m.complete?m.identity:0);}
     h.add(activeFavorite.id);return h.value;
 }

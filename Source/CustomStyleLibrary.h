@@ -10,7 +10,7 @@ namespace stromscore::customstyle {
 using composition::CustomIdentity;
 struct Favorite {juce::String name;CustomIdentity material;};
 struct Point {juce::String name;float x=.5f,y=.5f;bool manual=false;CustomIdentity material;};
-struct Field {juce::String name="Mein Feld";std::vector<Point> points;};
+struct Field {juce::String name="Mein Feld";std::vector<Point> points;composition::CustomMorphPreparation morph;};
 struct Library {std::vector<Favorite> favorites;std::vector<Field> fields{{}};int active=0;};
 inline juce::String hex(uint64_t n){return juce::String::toHexString(static_cast<juce::int64>(n));}
 inline uint64_t number(const juce::ValueTree& t,const char* key){return static_cast<uint64_t>(t.getProperty(key).toString().getHexValue64());}
@@ -94,20 +94,32 @@ inline bool materialFromState(const juce::ValueTree& t,CustomIdentity& f,juce::S
     for(int i=0;i<2;++i)f.events[i]=t.getProperty("event"+juce::String(i),0);
     error=validate(f);return error.isEmpty();
 }
+inline juce::ValueTree morphState(const composition::CustomMorphPreparation& plan){
+    juce::ValueTree t("MORPH");t.setProperty("version",1,nullptr);t.setProperty("fingerprint",hex(plan.fingerprint),nullptr);
+    for(const auto& e:plan.edges){juce::ValueTree edge("EDGE");edge.setProperty("from",e.from,nullptr);edge.setProperty("to",e.to,nullptr);edge.setProperty("id",hex(e.id),nullptr);
+        for(const auto& v:e.states){juce::ValueTree state("STOCK");state.setProperty("bass",v.bass,nullptr);state.setProperty("pad",v.pad,nullptr);edge.addChild(state,-1,nullptr);}t.addChild(edge,-1,nullptr);}return t;
+}
 inline juce::ValueTree libraryState(const Library& l){
     juce::ValueTree t("CUSTOM_LIBRARY");t.setProperty("version",1,nullptr);t.setProperty("ppq",960,nullptr);t.setProperty("active",l.active,nullptr);
     for(const auto& f:l.favorites){juce::ValueTree v("FAVORITE");v.setProperty("name",f.name,nullptr);v.addChild(materialState(f.material),-1,nullptr);t.addChild(v,-1,nullptr);}
-    for(const auto& f:l.fields){juce::ValueTree field("FIELD");field.setProperty("name",f.name,nullptr);
+    for(const auto& f:l.fields){juce::ValueTree field("FIELD");field.setProperty("name",f.name,nullptr);if(f.morph.fingerprint)field.addChild(morphState(f.morph),-1,nullptr);
         for(const auto& p:f.points){juce::ValueTree point("POINT");point.setProperty("name",p.name,nullptr);point.setProperty("x",p.x,nullptr);point.setProperty("y",p.y,nullptr);point.setProperty("manual",p.manual,nullptr);point.addChild(materialState(p.material),-1,nullptr);field.addChild(point,-1,nullptr);}t.addChild(field,-1,nullptr);}return t;
 }
 inline bool libraryFromState(const juce::ValueTree& t,Library& l,juce::String& error){
     if(!t.hasType("CUSTOM_LIBRARY")||static_cast<int>(t.getProperty("version",0))!=1||static_cast<int>(t.getProperty("ppq",0))!=960){error="Unbekanntes Custom-Feldformat";return false;}
     Library result;result.fields.clear();
     for(auto child:t){if(child.hasType("FAVORITE")){Favorite f;f.name=child.getProperty("name").toString();if(!materialFromState(child.getChildWithName("MATERIAL"),f.material,error))return false;result.favorites.push_back(f);
-        }else if(child.hasType("FIELD")){Field f;f.name=child.getProperty("name","Mein Feld").toString();for(auto p:child){if(!p.hasType("POINT")){error="Unbekannter Feldeintrag";return false;}Point a;
+        }else if(child.hasType("FIELD")){Field f;f.name=child.getProperty("name","Mein Feld").toString();for(auto p:child){if(p.hasType("MORPH"))continue;if(!p.hasType("POINT")){error="Unbekannter Feldeintrag";return false;}Point a;
                 a.name=p.getProperty("name").toString();a.x=p.getProperty("x",-1.f);a.y=p.getProperty("y",-1.f);a.manual=p.getProperty("manual",false);
                 if(!std::isfinite(a.x)||!std::isfinite(a.y)||a.x<0||a.x>1||a.y<0||a.y>1){error="Ungueltige XY-Adresse";return false;}
-                if(!materialFromState(p.getChildWithName("MATERIAL"),a.material,error))return false;f.points.push_back(a);}result.fields.push_back(f);
+                if(!materialFromState(p.getChildWithName("MATERIAL"),a.material,error))return false;f.points.push_back(a);}
+            // Cache validation/reconstruction is strictly on the document writer.
+            // A stale/unknown/tampered derived cache falls back to regular play.
+            const auto saved=child.getChildWithName("MORPH");int plans=0;for(auto c:child)plans+=c.hasType("MORPH");
+            if(plans==1&&static_cast<int>(saved.getProperty("version",0))==1&&number(saved,"fingerprint")==composition::customMorphFingerprint(f.points)){
+                auto prepared=composition::prepareCustomMorph(f.points);if(morphState(prepared).isEquivalentTo(saved))f.morph=std::move(prepared);
+            }
+            result.fields.push_back(std::move(f));
         }else{error="Unbekannter Bibliothekseintrag";return false;}}
     result.active=t.getProperty("active",0);if(result.fields.empty()||result.active<0||result.active>=static_cast<int>(result.fields.size())){error="Aktives Feld fehlt";return false;}
     l=std::move(result);return true;
