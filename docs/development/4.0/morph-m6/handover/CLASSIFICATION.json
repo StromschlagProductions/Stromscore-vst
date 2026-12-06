@@ -1,0 +1,1334 @@
+[
+  {
+    "args": [
+      6,
+      3,
+      1,
+      0.5
+    ],
+    "output": 2,
+    "quarter": 11.875,
+    "source": 92023,
+    "source_selected_after": 11.75,
+    "remaining_ticks": 90.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      3,
+      3,
+      0.5
+    ],
+    "output": 2,
+    "quarter": 11.875,
+    "source": 92023,
+    "source_selected_after": 11.75,
+    "remaining_ticks": 90.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      7,
+      0,
+      0
+    ],
+    "output": 0,
+    "quarter": 3.875,
+    "source": 91360,
+    "source_selected_after": 3.75,
+    "remaining_ticks": 80.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      7,
+      0,
+      0.5
+    ],
+    "output": 2,
+    "quarter": 8.875,
+    "source": 92023,
+    "source_selected_after": 8.75,
+    "remaining_ticks": 90.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      12,
+      0,
+      0
+    ],
+    "output": 2,
+    "quarter": 8.875,
+    "source": 92023,
+    "source_selected_after": 8.75,
+    "remaining_ticks": 90.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      12,
+      0,
+      0.5
+    ],
+    "output": 1,
+    "quarter": 8.875,
+    "source": 91321,
+    "source_selected_after": 8.75,
+    "remaining_ticks": 40.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      12,
+      1,
+      0.5
+    ],
+    "output": 1,
+    "quarter": 8.875,
+    "source": 91321,
+    "source_selected_after": 8.75,
+    "remaining_ticks": 40.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      6,
+      12,
+      3,
+      0.5
+    ],
+    "output": 1,
+    "quarter": 8.875,
+    "source": 91321,
+    "source_selected_after": 8.75,
+    "remaining_ticks": 40.0,
+    "min_ticks": 240.0,
+    "adopt_at": -0.0010416666666666667,
+    "retire_at": -0.0010416666666666667,
+    "complete_cell": false,
+    "classification": "newly selected gate remainder shorter than instrument minimum"
+  },
+  {
+    "args": [
+      8,
+      1,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 35.125,
+    "source": 92011,
+    "source_selected_after": 24.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 36.0,
+    "retire_at": 35.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      1,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 35.25,
+    "source": 92011,
+    "source_selected_after": 24.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 36.0,
+    "retire_at": 35.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      1,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 35.375,
+    "source": 92011,
+    "source_selected_after": 24.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 36.0,
+    "retire_at": 35.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 35.125,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 36.0,
+    "retire_at": 35.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 35.25,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 36.0,
+    "retire_at": 35.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 35.375,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 36.0,
+    "retire_at": 35.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.625,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.75,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.875,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.625,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.75,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.875,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.625,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.75,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      3,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.875,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.625,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.75,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.875,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.625,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.75,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.875,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.625,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.75,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      4,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.875,
+    "source": 92011,
+    "source_selected_after": 32.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      0.5
+    ],
+    "output": 3,
+    "quarter": 7.125,
+    "source": 92011,
+    "source_selected_after": 4.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 8.0,
+    "retire_at": 7.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      0.5
+    ],
+    "output": 3,
+    "quarter": 7.25,
+    "source": 92011,
+    "source_selected_after": 4.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 8.0,
+    "retire_at": 7.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      0.5
+    ],
+    "output": 3,
+    "quarter": 7.375,
+    "source": 92011,
+    "source_selected_after": 4.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 8.0,
+    "retire_at": 7.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      0.5
+    ],
+    "output": 3,
+    "quarter": 31.625,
+    "source": 92011,
+    "source_selected_after": 28.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 32.0,
+    "retire_at": 31.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      0.5
+    ],
+    "output": 3,
+    "quarter": 31.75,
+    "source": 92011,
+    "source_selected_after": 28.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 32.0,
+    "retire_at": 31.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      0.5
+    ],
+    "output": 3,
+    "quarter": 31.875,
+    "source": 92011,
+    "source_selected_after": 28.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 32.0,
+    "retire_at": 31.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 7.125,
+    "source": 92011,
+    "source_selected_after": 4.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 8.0,
+    "retire_at": 7.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 7.25,
+    "source": 92011,
+    "source_selected_after": 4.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 8.0,
+    "retire_at": 7.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 7.375,
+    "source": 92011,
+    "source_selected_after": 4.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 8.0,
+    "retire_at": 7.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 31.625,
+    "source": 92011,
+    "source_selected_after": 28.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 32.0,
+    "retire_at": 31.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 31.75,
+    "source": 92011,
+    "source_selected_after": 28.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 32.0,
+    "retire_at": 31.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 31.875,
+    "source": 92011,
+    "source_selected_after": 28.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 32.0,
+    "retire_at": 31.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 38.625,
+    "source": 92011,
+    "source_selected_after": 36.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 40.0,
+    "retire_at": 38.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 38.75,
+    "source": 92011,
+    "source_selected_after": 36.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 40.0,
+    "retire_at": 38.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 38.875,
+    "source": 92011,
+    "source_selected_after": 36.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 40.0,
+    "retire_at": 38.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 39.625,
+    "source": 92011,
+    "source_selected_after": 36.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 40.0,
+    "retire_at": 38.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 39.75,
+    "source": 92011,
+    "source_selected_after": 36.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 40.0,
+    "retire_at": 38.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 39.875,
+    "source": 92011,
+    "source_selected_after": 36.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 40.0,
+    "retire_at": 38.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.625,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.75,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 45.875,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.625,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.75,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 46.875,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.625,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.75,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      7,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 47.875,
+    "source": 92011,
+    "source_selected_after": 44.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 48.0,
+    "retire_at": 45.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      0,
+      1
+    ],
+    "output": 3,
+    "quarter": 10.625,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 11.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      0,
+      1
+    ],
+    "output": 3,
+    "quarter": 10.75,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 11.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      0,
+      1
+    ],
+    "output": 3,
+    "quarter": 10.875,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 11.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 10.625,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 12.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 10.75,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 12.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 10.875,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 12.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 11.625,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 12.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 11.75,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 12.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      1,
+      1
+    ],
+    "output": 3,
+    "quarter": 11.875,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 12.0,
+    "retire_at": 10.5,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 14.125,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 16.0,
+    "retire_at": 14.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 14.25,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 16.0,
+    "retire_at": 14.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 14.375,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 16.0,
+    "retire_at": 14.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 15.125,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 280.0,
+    "min_ticks": 48.0,
+    "adopt_at": 16.0,
+    "retire_at": 14.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 15.25,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 160.0,
+    "min_ticks": 48.0,
+    "adopt_at": 16.0,
+    "retire_at": 14.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  },
+  {
+    "args": [
+      8,
+      12,
+      3,
+      1
+    ],
+    "output": 3,
+    "quarter": 15.375,
+    "source": 92011,
+    "source_selected_after": 0.0,
+    "remaining_ticks": 40.0,
+    "min_ticks": 48.0,
+    "adopt_at": 16.0,
+    "retire_at": 14.0,
+    "complete_cell": true,
+    "classification": "old complete cell retired before agreed adoption"
+  }
+]
