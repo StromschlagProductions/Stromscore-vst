@@ -1,0 +1,23 @@
+{
+  "build_commit": "03d62ffbbadcccff745835dfe03ba01f1e1b5d13",
+  "run_id": 47620540856,
+  "conclusion": "success",
+  "source_tree": "e993d2ff1f29da5c3c2a62c47eecd8fa30cd307b",
+  "data_tree": "543eeec09a5c8684db38df78ac494b494ca6d023",
+  "harmonic_catalog_unchanged_only_transition_descriptions_changed": true,
+  "ctests": 58,
+  "ctests_failed": 0,
+  "ctests_skipped": 0,
+  "live_groups_passed": 9,
+  "package_checker_tests_passed": 7,
+  "pluginval_strictness": 8,
+  "pluginval": "SUCCESS",
+  "package": "Stromscore-v4.0-DEV-03d62ff-Windows-VST3.zip",
+  "sha256": "da78bd4d53d7e7c9472c4ceb419280d40a512d2a50c687973d4914def3c3f055",
+  "downloaded_package_crc_layout_amd64_version_checksum_verified": true,
+  "artifact_id": 15976311247,
+  "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47620540856/artifacts/15976311247",
+  "release": "skipped",
+  "reference_documentation_commit": "b93770f88a731e5258060befca846b5fb3ba26a2",
+  "accepted_by_user": "M4 Morricone and Dark Synth positively heard in Studio One; short-to-held bass gap remains for targeted correction"
+}
