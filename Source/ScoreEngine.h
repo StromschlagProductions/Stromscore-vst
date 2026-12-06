@@ -817,7 +817,13 @@ public:
             if(when>=ppqEnd-1e-12)break;
             const bool planning=execution::coincides(std::max(t.ppq,musicaltime::toQuarters(nominal)),when);
             bool rhythm=execution::coincides(execution::quarters(pulse,execution::Timing::groove,s.swing),when);
-            const int offset=std::clamp(static_cast<int>(std::llround((when-samplePpq)*samplesPerQuarter)),0,numSamples-1);
+            const auto eventSample=std::llround((when-samplePpq)*samplesPerQuarter);
+            // A release just before the block end can round onto the NEXT
+            // sample. Keep its existing claim pending for the next block,
+            // instead of clamping it one sample early in smaller buffers.
+            // No onset/structural planner is postponed by this release case.
+            if(!planning&&!rhythm&&eventSample>=numSamples)break;
+            const int offset=std::clamp(static_cast<int>(eventSample),0,numSamples-1);
             const bool expressionEvent=s.dynamics&&execution::coincides(musicaltime::toQuarters(expressionAt),when);
             beginDispatch(when);
             capturePerformance(samplePpq,when,samplesPerQuarter,s,out);

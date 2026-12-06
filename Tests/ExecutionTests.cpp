@@ -3,6 +3,7 @@
 #include <vector>
 #include <tuple>
 #include <map>
+#include <string>
 using namespace stromscore;
 using namespace stromscore::musicaltime;
 namespace stromscore
@@ -89,8 +90,25 @@ std::vector<Row> anchoredArpeggio(int block,int numerator,float swing)
  CHECK(index==3);return result;
 }
 
-int main()
+int main(int argc,char** argv)
 {
+ // A swung release at q=5.979995 rounds to sample 172224 at 100 BPM.
+ // That sample belongs to the NEXT 128-sample block. Clamping it onto
+ // sample 172223 makes release timing depend on the audio buffer size.
+ for(int block:{64,128,256,512,1024})
+ {
+  Settings s;s.custom=true;s.customChords[0]={0,Maj,8};s.swing=.6f;s.y=.7f;
+  Generator g;EventList events;Transport t;t.playing=true;t.bpm=100;t.sampleRate=48000;
+  g.process(t,s,1,events);events.clear();
+  ExecutionTestAccess::claim(g,s,events,OutCounter,Tick{5736},execution::Timing::groove,true);
+  int releases=0;
+  for(int at=1;at<180000;){const int n=std::min({block-at%block,180000-at});t.ppq=at/28800.;events.clear();
+   {NoAllocations guard;g.process(t,s,n,events);}
+   for(int i=0;i<events.size;++i){const auto& e=events.events[i];if(!e.type&&e.note==1&&!e.velocity){CHECK(at+e.offset==172224);++releases;}}
+   at+=n;
+  }CHECK(releases==1);
+ }
+ if(argc==2&&std::string(argv[1])=="--release-boundary"){std::cout<<"Exact rounded release at block boundary, five buffers, physical claim and no allocations passed\n";return 0;}
  for(float swing:{0.f,.3f,1.f})for(int num=1;num<=16;++num)for(int den:{1,2,4,8,16})
  {
   const auto bar=barLength(num,den);
@@ -165,7 +183,7 @@ int main()
    for(int j=0;j<events.size;++j){const auto e=events.events[j];if(!e.type){auto& n=held[{e.channel,e.note}];if(e.velocity){CHECK(n==0);n=1;if(first<0)first=at+e.offset;}else{CHECK(n==1);n=0;}}}
   }
   CHECK(first>=0);
-  if(!swing)CHECK(first==static_cast<int64_t>(start==16.5?36000:0));
+  if(!swing){if(first!=static_cast<int64_t>(start==16.5?36000:0))std::cerr<<"fallback output="<<output<<" start="<<start<<" block="<<block<<" actual="<<first<<"\n";CHECK(first==static_cast<int64_t>(start==16.5?36000:0));}
   Transport stop;events.clear();g.process(stop,s,512,events);
   for(int j=0;j<events.size;++j){const auto e=events.events[j];if(!e.type&&!e.velocity)--held[{e.channel,e.note}];}
   for(const auto& pair:held)CHECK(pair.second==0);

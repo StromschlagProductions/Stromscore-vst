@@ -14,8 +14,8 @@ assert next(s for s in steps if s['name']=='Release mit ZIP erstellen')['conclus
 with zipfile.ZipFile(work/'checks.zip') as archive:
  for suffix in ['results.xml','live-results.json','source-trees.txt','tests.json']:
   hits=[n for n in archive.namelist() if n.endswith('/'+suffix) or n==suffix];assert len(hits)==1;(out/suffix).write_bytes(archive.read(hits[0]))
-results=ET.parse(out/'results.xml').getroot();assert int(results.get('tests'))==57 and results.get('failures')=='0' and results.get('skipped')=='0'
-assert {'MusicalMorphM4','ProcessorMusicalMorphM4','MorriconeTransitions','DarkSynth','IndependentSequences','ProcessorRevision11Gui'}.issubset({c.get('name')for c in results.findall('.//testcase')})
+results=ET.parse(out/'results.xml').getroot();assert int(results.get('tests'))==58 and results.get('failures')=='0' and results.get('skipped')=='0'
+assert {'MusicalMorphM4','ProcessorMusicalMorphM4','MorriconeTransitions','DarkSynth','IndependentSequences','ProcessorRevision11Gui','MusicalExpression','ExecutionReleaseBoundary'}.issubset({c.get('name')for c in results.findall('.//testcase')})
 assert all(c.get('status')=='run' and c.find('failure') is None and c.find('skipped') is None for c in results.findall('.//testcase'))
 live=json.loads((out/'live-results.json').read_text(encoding='utf-8-sig'));assert live['passed'] and len(live['groups'])==9
 actual=(out/'source-trees.txt').read_text(encoding='utf-8-sig').splitlines()
@@ -35,5 +35,5 @@ with zipfile.ZipFile(work/'package.zip') as archive:
 spec=importlib.util.spec_from_file_location('release_validator','scripts/validate_release.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);assert m.validate(str(path),'4.0').split()[0]==digest
 runlog=subprocess.check_output(['gh','run','view',runid,'--log'],text=True);assert 'Ran 7 tests' in runlog
 (out/'package-workflow.log').write_text('\n'.join(s for s in runlog.splitlines() if '\tRelease-Pruefer testen\t' in s or '\tInstallations-ZIP pruefen und Pruefsumme erzeugen\t' in s)+'\n')
-record={'build_commit':expected,'run_id':int(runid),'conclusion':'success','source_tree':actual[1],'data_tree':actual[2],'harmonic_catalog_unchanged_only_transition_descriptions_changed':True,'ctests':57,'ctests_failed':0,'ctests_skipped':0,'live_groups_passed':9,'package_checker_tests_passed':7,'pluginval_strictness':8,'pluginval':'SUCCESS','package':path.name,'sha256':digest,'downloaded_package_crc_layout_amd64_version_checksum_verified':True,'artifact_id':int(artifactid),'download':f'https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/{runid}/artifacts/{artifactid}','release':'skipped'}
+record={'build_commit':expected,'run_id':int(runid),'conclusion':'success','source_tree':actual[1],'data_tree':actual[2],'harmonic_catalog_unchanged_only_transition_descriptions_changed':True,'ctests':58,'ctests_failed':0,'ctests_skipped':0,'live_groups_passed':9,'package_checker_tests_passed':7,'pluginval_strictness':8,'pluginval':'SUCCESS','package':path.name,'sha256':digest,'downloaded_package_crc_layout_amd64_version_checksum_verified':True,'artifact_id':int(artifactid),'download':f'https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/{runid}/artifacts/{artifactid}','release':'skipped'}
 (out/'run.json').write_text(json.dumps(meta,indent=2)+'\n');(out/'VERIFICATION.json').write_text(json.dumps(record,indent=2)+'\n');print(json.dumps(record,indent=2))
