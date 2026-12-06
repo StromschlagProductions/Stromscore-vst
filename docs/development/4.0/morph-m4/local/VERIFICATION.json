@@ -21,7 +21,7 @@
   "cpp_and_c_heap_guard": true,
   "source_probe_sha256": "991f07d83bb9243dc228321336b743e46c671190eb14ec97961aff8614de85da",
   "reference_probe_sha256": "517c536513377324a0f431468f95633de6afc870fd5b907ccd31b519adc07136",
-  "windows_os_pointer_test": "pending; Linux headless X11 atom error documented separately",
+  "windows_os_pointer_test": "passed on Windows in both themes; see ../windows/VERIFICATION.json",
   "post_release_boundary_fix": {
     "source_commit": "03d62ffbbadcccff745835dfe03ba01f1e1b5d13",
     "source_tree": "e993d2ff1f29da5c3c2a62c47eecd8fa30cd307b",
@@ -37,6 +37,7 @@
     "actual_midi_ab_payloads_unchanged": 28,
     "source_probe_sha256": "5f2d00eebd661d81f839c231381776d0224d1b3027c14efca7cac93f63fb266d",
     "isolated_corrected_reference_probe_sha256": "c6aa12101fa5d170de86c11d4a692526f7d386a4d69f1ad7427ca4deadf95873",
-    "windows_run_pending": 47620540856
+    "windows_run_checked": 47620540856,
+    "windows_receipt": "../windows/VERIFICATION.json"
   }
 }

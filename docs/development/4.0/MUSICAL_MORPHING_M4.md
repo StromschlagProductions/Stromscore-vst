@@ -89,4 +89,33 @@ Der nach sauberem lokalen Neubau reproduzierte Befund ist eine ausschließlich t
 
 Die dabei zusätzlich gestartete alte `Execution`-Gesamtprüfung scheitert an einer bereits im eingefrorenen67fa5c1 vorhandenen Kaltstart-Erwartung (q16,5: Sample0 statt erwarteter36000). Keine Änderung dieser Transportlogik und keine Abschwächung dieser Assertion. Der neue gezielte Test `ExecutionReleaseBoundary` wird separat ausgeführt; der gemeinsame Windows-Meilenstein enthält damit58 statt57 gezielte Gruppen. Keine Behauptung einer vollständigen Linux-/Gesamtsuite-Abnahme.
 
-Nach der Freigabekorrektur sind die betroffenen Testprogramme einschließlich des tatsächlichen Plugin-Prozessors neu gebaut: **14 gezielte lokale Gruppen bestehen** (sechs Kern-, sechs Prozessor-, zwei Ausdrucks-/Freigabegruppen), jeweils ohne Fehler oder Skip. Die konkreten XML-/Textbelege liegen beim Freigabebefund. Die ursprünglichen15 Gruppen bleiben als eigener vorheriger Prüfstand gekennzeichnet. Die28 MIDI-A/B-Payloads sind nach Neuberechnung unverändert. Der abschließende Windows-Lauf47620540856 prüft den gesicherten Quellstand03d62ff; sein Ergebnis wird erst nach Abschluss gemeldet.
+Nach der Freigabekorrektur sind die betroffenen Testprogramme einschließlich des tatsächlichen Plugin-Prozessors neu gebaut: **14 gezielte lokale Gruppen bestehen** (sechs Kern-, sechs Prozessor-, zwei Ausdrucks-/Freigabegruppen), jeweils ohne Fehler oder Skip. Die konkreten XML-/Textbelege liegen beim Freigabebefund. Die ursprünglichen15 Gruppen bleiben als eigener vorheriger Prüfstand gekennzeichnet. Die28 MIDI-A/B-Payloads sind nach Neuberechnung unverändert. Der abschließende Windows-Lauf47620540856 prüft den gesicherten Quellstand03d62ff; die abgeschlossenen Belege stehen unten.
+
+## Geprüfter gemeinsamer Windows-Hörstand – 6. Dezember 2026
+
+**Build03d62ffbbadcccff745835dfe03ba01f1e1b5d13**, Branch `develop/musical-morphing-m4`. Der spätere Dokumentationsabschluss ändert Source, Daten, Tests, Buildkonfiguration und Prüfscripts nicht. [Grüner Windows-Lauf47620540856](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47620540856).
+
+- **58/58 gezielte Windows-Funktionsgruppen**,0 Fehler,0 ausgelassen; Original-XML selbst heruntergeladen und ausgewertet. Einschließlich M4-Kern/Prozessor, Morricone, Dark Synth, unabhängiger Sequencer, altem Barry/M3, Ausdruck, exakter Freigabegrenze und echtem CUSTOM-OS-Maustest in beiden Themes.
+- **9/9 tatsächliche LIVE-Prüfgruppen** mit zwei Plugininstanzen bestanden.
+- **pluginval Strictness8: SUCCESS**. Keine Übernahme eines ungeprüften Pakets aus den beiden vorherigen roten Läufen.
+- **7/7 Paketprüfer-Tests**, Versions-/PE-Architekturprüfung und unabhängig erneut geprüftes heruntergeladenes Installations-ZIP: CRC, Verzeichnisstruktur, AMD64, Version4.0 und SHA-256 stimmen.
+
+[Direkter Windows-x64-VST3-DEV-Download](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/47620540856/artifacts/15976311247). Das GitHub-Artefakt enthält das eigentliche Paket `Stromscore-v4.0-DEV-03d62ff-Windows-VST3.zip` und seine Prüfsumme. Reguläre Artefaktaufbewahrung30Tage; die musikalisch abgenommenen älteren Referenzpakete bleiben davon unabhängig dauerhaft im Repository.
+
+SHA-256 des eigentlichen Installations-ZIPs: `da78bd4d53d7e7c9472c4ceb419280d40a512d2a50c687973d4914def3c3f055`.
+
+[Maschinenlesbarer Windows-Abschluss](morph-m4/windows/VERIFICATION.json), [Original-Test-XML](morph-m4/windows/results.xml), [LIVE-Beleg](morph-m4/windows/live-results.json), [pluginval-Protokolle](morph-m4/windows/pluginval/), [Paketprotokoll](morph-m4/windows/package-workflow.log). Quell- und Datenbäume sind gegen den tatsächlich gebauten Commit geprüft. Kein erneuter Build nur für diese Abschlussdokumentation.
+
+### Kurzinstallation und Einstieg in die Hörabnahme
+
+Studio One schließen. Das heruntergeladene GitHub-Artefakt und anschließend das darin enthaltene eigentliche Testpaket entpacken. Den vollständigen Ordner `Stromscore.vst3` nach `C:\Program Files\Common Files\VST3\` kopieren. Studio One neu öffnen beziehungsweise Plugins neu einlesen. Das Paket enthält ein VST3-Ordnerbundle, keinen separaten Setup-Assistenten.
+
+AUTO für Fläche/Bass/ARP, Follow EIN, DICHTE100, WECHSEL nächster Schlag, HARMONIE HALTEN AUS, zunächst UNRUHE0; 4/4/D/100BPM erleichtert den direkten Vergleich. Zuerst ohne Hauptmelodie/GS hören, anschließend beide optional zuschalten. Langsam vor/zurück fahren, danach dieselben Ziele direkt anspringen:
+
+- Morricone: **50/30 ↔45/30** (Gemeinsamton/Funktionsentwicklung), **75/30 ↔70/35** (plagaler Weg). **35/30 ↔40/35** für die Schluss-None; das letzte harmonische Feld abwarten.
+- Dark Synth: **25/30 ↔35/70** (Puls-/Registerentwicklung), **30/55 ↔40/50** (Textur), **30/55 ↔57/30** (unabhängige vollständige Zyklen), **15/20 ↔33/35** (Drone zur Bewegung).
+- Danach dieselben Wege mit UNRUHE50/100 vergleichen. Die vollständige [Höranleitung](morph-m4/HOERANLEITUNG.txt) enthält alle16 Beziehungen und die [28 tatsächlichen MIDI-A/B-Hördateien](morph-m4/results/MIDI_AB.zip).
+
+M4 bleibt räumlich begrenzt und ist **noch nicht musikalisch abgenommen**. Andere Taktarten und nicht deklarierte Nachbarschaften verwenden reguläre Übergänge. Sehr enge Instrumentenregister können Figuren weiterhin musikalisch korrekt ausschließen. Der alte vollständige Execution-Kaltstartbefund bleibt ausdrücklich dokumentiert; dies ist eine gezielte DEV-Meilensteinprüfung, keine behauptete vollständige Linux-/Sanitizer-/Gesamtabnahme.
+
+M3 und frühere Referenzen sind erhalten, V11 bleibt ausgeschlossen, M6 ist nur vorgemerkt. Offizielles Release4.0, Tags und Homepage werden nicht verändert. **Entwicklungsstopp zur praktischen Hörabnahme; kein Beginn von M5/M6/M7.**
