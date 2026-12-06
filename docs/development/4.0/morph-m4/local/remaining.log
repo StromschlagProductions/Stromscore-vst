@@ -1,0 +1,27 @@
+Test project /workspace/work/stromscore-4-build
+      Start  14: IndependentSequences
+ 1/11 Test  #14: IndependentSequences .............   Passed    0.86 sec
+      Start  26: MusicalMorphUnrest
+ 2/11 Test  #26: MusicalMorphUnrest ...............   Passed   15.25 sec
+      Start  27: MusicalMorphM3
+ 3/11 Test  #27: MusicalMorphM3 ...................   Passed   53.59 sec
+      Start  29: MusicalTransitionData
+ 4/11 Test  #29: MusicalTransitionData ............   Passed    1.52 sec
+      Start 117: ProcessorCustomStyle
+ 5/11 Test #117: ProcessorCustomStyle .............   Passed    3.83 sec
+      Start 119: ProcessorHarmonyLock
+ 6/11 Test #119: ProcessorHarmonyLock .............   Passed    0.71 sec
+      Start 124: ProcessorTransport
+ 7/11 Test #124: ProcessorTransport ...............   Passed    0.38 sec
+      Start 127: ProcessorBarryMorph
+ 8/11 Test #127: ProcessorBarryMorph ..............   Passed    1.57 sec
+      Start 128: ProcessorMusicalMorphM3
+ 9/11 Test #128: ProcessorMusicalMorphM3 ..........   Passed    5.67 sec
+      Start 129: ProcessorMusicalMorphM4
+10/11 Test #129: ProcessorMusicalMorphM4 ..........   Passed    4.20 sec
+      Start 130: ProcessorMusicalOpening
+11/11 Test #130: ProcessorMusicalOpening ..........   Passed    4.76 sec
+
+100% tests passed out of 11
+
+Total Test time (real) =  92.35 sec

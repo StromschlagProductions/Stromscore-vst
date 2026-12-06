@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="11"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="92"
+	timestamp="2026-12-06T07:13:05"
+	>
+	<testcase name="IndependentSequences" classname="IndependentSequences" time="0.858166" status="run">
+		<properties/>
+		<system-out>Production LB/KB/AR/GS 1/32/36/36
+Shared independent figures: full cycles, 12 keys, transport, ownership, manual/Follow, meters and block sizes passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphUnrest" classname="MusicalMorphUnrest" time="15.2471" status="run">
+		<properties/>
+		<system-out>Musical morph unrest: complete XY-map independent of Z; both AUTO families in all twelve keys at Z 0/30/60/80/100; reverse/jump/corner/transport/blocks; exact existing deadline, native colour/extreme execution, manual/Follow, physical ownership and allocation guards passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM3" classname="MusicalMorphM3" time="53.5937" status="run">
+		<properties/>
+		<system-out>M3 colour and AUTO texture fields: twelve keys, suffix-only third, bright ninth/seventh and added #11, reverse/jump, Z0/50/100, blocks, physical ownership and manual Bass passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalTransitionData" classname="MusicalTransitionData" time="1.51931" status="run">
+		<properties/>
+		<system-out>..............................................
+----------------------------------------------------------------------
+Ran 46 tests in 1.399s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomStyle" classname="ProcessorCustomStyle" time="3.83431" status="run">
+		<properties/>
+		<system-out>Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHarmonyLock" classname="ProcessorHarmonyLock" time="0.705902" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTransport" classname="ProcessorTransport" time="0.377084" status="run">
+		<properties/>
+		<system-out>Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBarryMorph" classname="ProcessorBarryMorph" time="1.56736" status="run">
+		<properties/>
+		<system-out>Barry morph processor: 24 real zero/moderate/extreme-unrest field-drive/live/export cases, Swing, optional foreground, allocation/ownership, GUI harmonic state and held-bridge project restore passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalMorphM3" classname="ProcessorMusicalMorphM3" time="5.66516" status="run">
+		<properties/>
+		<system-out>M3 processor: 48 actual APVTS AUTO field-drive cases, Z0/50/100, all keys, CC, Swing/foreground, real file/live equality, ownership/allocation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalMorphM4" classname="ProcessorMusicalMorphM4" time="4.20357" status="run">
+		<properties/>
+		<system-out>M4 processor: 60 actual APVTS AUTO field-drive cases, Z0/50/100, all keys, restricted registers/bass -2 octaves, CC, Swing/foreground, real file/live equality, ownership/allocation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalOpening" classname="ProcessorMusicalOpening" time="4.76349" status="run">
+		<properties/>
+		<system-out>Musical opening: 48 actual APVTS drive/live/export cases at low/high intensity and extreme unrest passed
+</system-out>
+	</testcase>
+</testsuite>

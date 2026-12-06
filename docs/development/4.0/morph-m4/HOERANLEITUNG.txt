@@ -1,0 +1,39 @@
+M4 – Morricone und Dark Synth. A = musikalisch akzeptiertes M3 67fa5c1, B = M4.
+Tatsächliche unveränderte Renderer-Eingaben, keine erzwungenen Katalogindizes.
+32 Takte, 4/4, D, 100 BPM, AUTO, Follow EIN, DICHTE100, nächster Schlag,
+HARMONIE HALTEN AUS, ohne Aufbau/Fahrt/Szenenlimit. HM/GS in den MIDI-Beispielen
+AUS; zusätzliche Vordergrundrollen werden in den Prozessorprüfungen berücksichtigt.
+CC1/11 60–127. LF1 KF2 LB3 KB4 AR5 TU6 ST7 GS8 HM9. SMF960PPQ.
+Die Engine-Samplezeiten sind auf MIDI-Ticks gerundet (max15Samples).
+Identische Instrumente, Register, CC-Zuordnungen und Pegel je A/B verwenden.
+Die Beziehungen sind konstruierte kompositorische Interpretationen vorhandener
+kanonischer Quellen, keine Filmmusiktranskriptionen. Musikalische M4-Abnahme offen.
+
+Plugin-Hörwege (Koordinaten in %, jeweils langsam vor/zurück, dann anspringen):
+Morricone:
+ 35/30 ↔ 40/35: Schluss-None von H056/H004; das letzte Feld abwarten.
+ 50/30 ↔ 45/30: H009/H051, Gemeinsamton- und Funktionsentwicklung.
+ 40/35 ↔ 35/40: H004/H005, fallende Bass-/Farbkette.
+ 50/30 ↔ 55/50: H009/H010, lyrischer harmonischer Weg.
+ 75/30 ↔ 70/35: H016/H019, plagaler Weg zum Halbschluss.
+ 75/30 ↔ 70/40: H016/H022, Dur/Moll-Einfärbung.
+ 60/30 ↔ 70/40: H023/H057, Mollsubdominante zur Mediante.
+Dark Synth / Carpenter:
+ 25/30 ↔ 35/70: JC-H001/H003, Quinte und registerreicher Turm.
+ 30/55 ↔ 40/50: JC-H017/H018, gleiches Mollmaterial, andere Lage/Textur.
+ 40/50 ↔ 50/60: JC-H018/H023, Puls zum bewegten Mollkreis.
+ 20/50 ↔ 20/70: JC-H006/H033, Quart-/Quintkreis mit Pulsentwicklung.
+ 50/60 ↔ 50/70: JC-H023/H026, vertikale Kreisbewegung.
+ 15/20 ↔ 33/35: DS-H34/H28, Gruft-/Drone-Feld zur phrygischen Bewegung.
+ 65/60 ↔ 70/35: JC-H027/H040, bewegter Kreis zu ruhigerem Funktionsfeld.
+ 85/30 ↔ 70/80: DS-H32/H36, ruhige helle Drone zu energischer Lichtkette.
+ 30/55 ↔ 57/30: JC-H017/DS-H01, unterschiedliche unabhängige Sequenzperioden.
+Zuerst UNRUHE0, dann dieselben Wege mit50/100. UNRUHE ist keine Voraussetzung.
+8 Viertelnoten halten, bis q64 langsam fahren, anschließend halten. Umkehrdateien
+ab q8 in32 Vierteln hoch/zurück; Sprünge q8.375/20.375/32.375, nächster Schlag.
+Spätere autonome Entwicklungen von der Wirkung des Eingriffs unterscheiden.
+
+Nicht jeder Punkt hat eine neue Morphingbeziehung. Gute reguläre Wechsel bleiben
+möglich; andere Taktarten und manuelle Spielweisen behalten ihre normale Funktion.
+An stark eingeschränkten Registern oder geteilten Kanälen kann eine vorhandene
+Figur ungeeignet sein; es werden keine falschen Töne oder Zwangszuweisungen erzeugt.

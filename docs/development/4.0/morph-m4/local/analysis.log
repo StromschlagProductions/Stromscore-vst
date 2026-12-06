@@ -1,0 +1,18 @@
+M4: 108 Barry reference + 90 other-profile streams exact; 48 new gestures with same-clock no-input controls; full maps at Z0/50/100 identical; 28 actual-output MIDI files with readback/physical ledger.
+Geometry (not quality): {4: {'points': 10201, 'counts': {0: 9256, 21: 230, 15: 82, 19: 60, 16: 54, 18: 376, 20: 80, 17: 63}, 'z_independent': True}, 5: {'points': 10201, 'counts': {0: 6690, 27: 556, 29: 1571, 30: 233, 22: 248, 28: 329, 25: 292, 24: 124, 23: 67, 26: 91}, 'z_independent': True}}
+01_EM_Schlussnone {'LF': 24.0, 'KF': None, 'LB': 24.0, 'KB': None, 'AR': 24.0, 'TU': 32.5, 'ST': None, 'GS': None, 'HM': None} {'LF': 32, 'KF': 0, 'LB': 16, 'KB': 0, 'AR': 256}
+02_EM_Gemeinsamton {'LF': 40.0, 'KF': None, 'LB': 24.0, 'KB': 50.0, 'AR': 32.0, 'TU': 8.5, 'ST': None, 'GS': None, 'HM': None} {'LF': 35, 'KF': 0, 'LB': 20, 'KB': 46, 'AR': 256}
+03_EM_Fallende_Kette {'LF': 16.0, 'KF': None, 'LB': 15.0625, 'KB': 51.0, 'AR': 9.0, 'TU': 14.5, 'ST': None, 'GS': None, 'HM': None} {'LF': 40, 'KF': 0, 'LB': 22, 'KB': 45, 'AR': 256}
+04_EM_Harmonieweg {'LF': 16.0, 'KF': None, 'LB': 15.0625, 'KB': 51.0, 'AR': 12.0, 'TU': 16.5, 'ST': 72.0, 'GS': None, 'HM': None} {'LF': 37, 'KF': 0, 'LB': 22, 'KB': 45, 'AR': 384}
+05_EM_Plagale_Entwicklung {'LF': 24.0, 'KF': None, 'LB': 24.0, 'KB': 50.0, 'AR': 24.0, 'TU': 51.5, 'ST': None, 'GS': None, 'HM': None} {'LF': 25, 'KF': 0, 'LB': 20, 'KB': 46, 'AR': 256}
+06_EM_Dur_Moll_Farbe {'LF': 16.0, 'KF': None, 'LB': 15.0625, 'KB': 50.0, 'AR': 16.0, 'TU': 32.5, 'ST': None, 'GS': None, 'HM': None} {'LF': 24, 'KF': 0, 'LB': 20, 'KB': 46, 'AR': 256}
+07_EM_Subdominante_Mediante {'LF': 16.0, 'KF': None, 'LB': 16.0, 'KB': 50.0, 'AR': 16.0, 'TU': 32.5, 'ST': None, 'GS': None, 'HM': None} {'LF': 30, 'KF': 0, 'LB': 20, 'KB': 46, 'AR': 256}
+08_DS_Quintturm {'LF': 32.0, 'KF': 43.0, 'LB': 36.0, 'KB': 22.0, 'AR': 12.0, 'TU': 64.0, 'ST': 37.0, 'GS': None, 'HM': None} {'LF': 8, 'KF': 192, 'LB': 2, 'KB': 116, 'AR': 136}
+09_DS_Offene_Lage {'LF': 32.0, 'KF': 9.0, 'LB': 64.0, 'KB': 16.75, 'AR': 16.75, 'TU': 60.5, 'ST': 17.25, 'GS': None, 'HM': None} {'LF': 6, 'KF': 27, 'LB': 3, 'KB': 111, 'AR': 124}
+10_DS_Mollkreis {'LF': 32.0, 'KF': 48.0, 'LB': 37.0, 'KB': 9.0, 'AR': 21.0, 'TU': 60.5, 'ST': 32.0, 'GS': None, 'HM': None} {'LF': 24, 'KF': 204, 'LB': 4, 'KB': 89, 'AR': 222}
+11_DS_Quintkreis {'LF': 16.0, 'KF': 22.0, 'LB': None, 'KB': 16.0, 'AR': 12.0, 'TU': 44.0, 'ST': 33.25, 'GS': None, 'HM': None} {'LF': 22, 'KF': 148, 'LB': 0, 'KB': 122, 'AR': 250}
+12_DS_Aeolische_Entwicklung {'LF': 24.0, 'KF': 10.5, 'LB': 52.0, 'KB': 9.0, 'AR': 9.0, 'TU': 64.0, 'ST': 24.0, 'GS': None, 'HM': None} {'LF': 37, 'KF': 297, 'LB': 3, 'KB': 85, 'AR': 225}
+13_DS_Drone {'LF': 36.875, 'KF': None, 'LB': None, 'KB': 16.0, 'AR': 12.75, 'TU': 64.0, 'ST': None, 'GS': None, 'HM': None} {'LF': 19, 'KF': 0, 'LB': 1, 'KB': 142, 'AR': 176}
+14_DS_Funktionale_Farbe {'LF': 16.0, 'KF': 9.0, 'LB': 37.0, 'KB': 16.0, 'AR': 12.0, 'TU': 64.0, 'ST': 16.0, 'GS': None, 'HM': None} {'LF': 30, 'KF': 60, 'LB': 1, 'KB': 78, 'AR': 198}
+15_DS_Helle_Energie {'LF': 16.0, 'KF': 48.0, 'LB': 36.0, 'KB': 22.0, 'AR': 12.0, 'TU': 44.0, 'ST': 32.0, 'GS': None, 'HM': None} {'LF': 31, 'KF': 156, 'LB': 1, 'KB': 104, 'AR': 278}
+16_DS_Unabhaengige_Zyklen {'LF': 32.0, 'KF': 9.0, 'LB': 36.0, 'KB': 9.0, 'AR': 9.0, 'TU': 60.5, 'ST': 17.25, 'GS': None, 'HM': None} {'LF': 17, 'KF': 27, 'LB': 3, 'KB': 265, 'AR': 160}

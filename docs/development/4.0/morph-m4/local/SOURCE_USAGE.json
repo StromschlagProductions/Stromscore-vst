@@ -1,0 +1,782 @@
+[
+  {
+    "file": "app-14-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-15-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-16-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-17-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-18-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-19-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-20-sources.csv",
+    "counts": []
+  },
+  {
+    "file": "app-21-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 27
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 27
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 90
+      },
+      {
+        "slot": 0,
+        "source": 2037,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 1
+      },
+      {
+        "slot": 1,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 17
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 46
+      },
+      {
+        "slot": 1,
+        "source": 1041,
+        "rhythm_period_ticks": 15360,
+        "complete_cycle_ticks": 15360,
+        "observed_quarters": 46
+      },
+      {
+        "slot": 0,
+        "source": 4121,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      },
+      {
+        "slot": 1,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 16
+      },
+      {
+        "slot": 2,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 16
+      }
+    ]
+  },
+  {
+    "file": "app-22-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 128
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 29
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 29
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 45
+      },
+      {
+        "slot": 1,
+        "source": 1041,
+        "rhythm_period_ticks": 15360,
+        "complete_cycle_ticks": 15360,
+        "observed_quarters": 45
+      },
+      {
+        "slot": 0,
+        "source": 4121,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      },
+      {
+        "slot": 1,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      }
+    ]
+  },
+  {
+    "file": "app-23-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 19
+      },
+      {
+        "slot": 1,
+        "source": 1041,
+        "rhythm_period_ticks": 15360,
+        "complete_cycle_ticks": 15360,
+        "observed_quarters": 9
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 80
+      },
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 14
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 14
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 1,
+        "source": 1024,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 0,
+        "source": 2033,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 15360,
+        "observed_quarters": 5
+      },
+      {
+        "slot": 0,
+        "source": 4119,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 15360,
+        "observed_quarters": 12
+      },
+      {
+        "slot": 1,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 2,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 4
+      },
+      {
+        "slot": 0,
+        "source": 4108,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 20
+      },
+      {
+        "slot": 0,
+        "source": 4121,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      },
+      {
+        "slot": 1,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      }
+    ]
+  },
+  {
+    "file": "app-24-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 16
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 52
+      },
+      {
+        "slot": 0,
+        "source": 4121,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 29
+      },
+      {
+        "slot": 1,
+        "source": 1024,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 30
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 45
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 0,
+        "source": 2037,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 16
+      },
+      {
+        "slot": 1,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 16
+      }
+    ]
+  },
+  {
+    "file": "app-25-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 11
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 12
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 56
+      },
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 14
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 14
+      },
+      {
+        "slot": 2,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 0,
+        "source": 4107,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 1
+      },
+      {
+        "slot": 1,
+        "source": 1024,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 25
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 0,
+        "source": 2033,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 15360,
+        "observed_quarters": 4
+      },
+      {
+        "slot": 0,
+        "source": 4121,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 75
+      },
+      {
+        "slot": 1,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      }
+    ]
+  },
+  {
+    "file": "app-26-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 1,
+        "source": 1024,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 78
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 34
+      }
+    ]
+  },
+  {
+    "file": "app-27-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 16
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 23
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 2,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 0,
+        "source": 4107,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 1,
+        "source": 1024,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 27
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 26
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 34
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 14
+      },
+      {
+        "slot": 0,
+        "source": 2044,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 2,
+        "source": 1017,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 12
+      },
+      {
+        "slot": 0,
+        "source": 2043,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 16
+      },
+      {
+        "slot": 1,
+        "source": 4009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      },
+      {
+        "slot": 2,
+        "source": 4009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      }
+    ]
+  },
+  {
+    "file": "app-28-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 22
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 1,
+        "source": 1024,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 2,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 46
+      },
+      {
+        "slot": 1,
+        "source": 4001,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 2
+      },
+      {
+        "slot": 1,
+        "source": 1023,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 8
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 24
+      },
+      {
+        "slot": 0,
+        "source": 4121,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      },
+      {
+        "slot": 1,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 16
+      }
+    ]
+  },
+  {
+    "file": "app-29-sources.csv",
+    "counts": [
+      {
+        "slot": 0,
+        "source": 2014,
+        "rhythm_period_ticks": 7680,
+        "complete_cycle_ticks": 7680,
+        "observed_quarters": 9
+      },
+      {
+        "slot": 1,
+        "source": 1039,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 9
+      },
+      {
+        "slot": 2,
+        "source": 4018,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 44
+      },
+      {
+        "slot": 0,
+        "source": 2011,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 13
+      },
+      {
+        "slot": 1,
+        "source": 4006,
+        "rhythm_period_ticks": 2400,
+        "complete_cycle_ticks": 2400,
+        "observed_quarters": 13
+      },
+      {
+        "slot": 0,
+        "source": 2009,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 1,
+        "source": 4002,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 11520,
+        "observed_quarters": 28
+      },
+      {
+        "slot": 2,
+        "source": 1017,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 84
+      },
+      {
+        "slot": 0,
+        "source": 2012,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 46
+      },
+      {
+        "slot": 1,
+        "source": 4010,
+        "rhythm_period_ticks": 1680,
+        "complete_cycle_ticks": 1680,
+        "observed_quarters": 2
+      },
+      {
+        "slot": 1,
+        "source": 1017,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 76
+      },
+      {
+        "slot": 0,
+        "source": 2044,
+        "rhythm_period_ticks": 3840,
+        "complete_cycle_ticks": 3840,
+        "observed_quarters": 32
+      }
+    ]
+  }
+]
