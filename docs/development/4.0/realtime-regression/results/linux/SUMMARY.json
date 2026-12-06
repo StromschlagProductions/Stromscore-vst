@@ -1,0 +1,7 @@
+{
+  "cases": 170,
+  "midi_cc_mismatches": [],
+  "elapsed_seconds": 236.54238748550415,
+  "timing_scope": "actual processBlock only; public parameters changed outside timer; wall and thread CPU separate",
+  "windows_cpu_clock_warning": "GetThreadTimes is coarse for tiny blocks; use high-resolution wall time and do not classify its quantized CPU readings as reliable per-block budget failures"
+}

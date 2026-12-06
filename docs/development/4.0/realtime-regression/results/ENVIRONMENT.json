@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "kernel": "6.18.64",
+  "cgroup_cpu_max": "200000 100000",
+  "clock": {
+    "thread": {
+      "implementation": "clock_gettime(CLOCK_THREAD_CPUTIME_ID)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    },
+    "wall": {
+      "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    }
+  },
+  "timing": "optimized public actual processor, clocks outside callback; exploratory FIRST files overlap compilation, not final paired timing evidence"
+}

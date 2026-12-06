@@ -1,8 +1,8 @@
 #define _GNU_SOURCE
 /* Offline diagnostic for our own single-instance, serial processor probe only.
  * Never linked into the plugin. Instrumented times are not deadline metrics.
- * The probe makes four thread-CPU clock calls per block: batch begin,
- * callback begin, callback end, batch end. Samples record their ordinal so
+ * This processor probe makes two thread-CPU clock calls per block:
+ * callback begin and callback end. Samples record their ordinal so
  * a sampled stack can be related to the probe's measured peak callback.
  */
 #include <dlfcn.h>
