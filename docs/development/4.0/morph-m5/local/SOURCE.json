@@ -19,5 +19,20 @@
     "new_paths_with_same_clock_controls": 93,
     "actual_midi_files": 30,
     "audio_allocations_detected": 0
+  },
+  "final_runtime": {
+    "commit": "c716dd9b93f4c97221e299aa8f0a5e05b438fcc5",
+    "source_tree": "73870a487826baa44b562e6c34f7fdc8d47473e3",
+    "data_tree": "c23cb51696b88ea0aaa3091e8352d41c594d25b6",
+    "goldsmith_all_six_paths_twelve_keys_and_partitions_passed": true,
+    "warm_seek_passed": true,
+    "actual_plugin_export_cases_passed": 60,
+    "processor_transport_passed": true,
+    "exact_reference_streams": 156,
+    "new_paths_with_same_clock_controls": 93,
+    "held_bass_zero_duration_gates": 0,
+    "actual_midi_files": 30,
+    "physical_note_changes_since_withdrawn_candidate": "Only11 zero-duration held-bass on/off pairs removed; all other physical events identical across31 Z0 trajectories.",
+    "windows_run_pending": 47647415681
   }
 }

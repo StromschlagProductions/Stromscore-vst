@@ -7,7 +7,7 @@
 | 31 | 29 → 26 | 0 → 0 | 28 → 21 | 0 → 32 | 156 → 156 |
 | 37 | 45 → 53 | 0 → 0 | 30 → 37 | 0 → 0 | 228 → 216 |
 | 44 | 34 → 33 | 0 → 0 | 14 → 12 | 266 → 247 | 256 → 256 |
-| 49 | 39 → 42 | 0 → 124 | 9 → 7 | 0 → 70 | 256 → 256 |
+| 49 | 39 → 42 | 0 → 124 | 9 → 5 | 0 → 70 | 256 → 256 |
 | 55 | 108 → 87 | 0 → 42 | 16 → 9 | 19 → 0 | 104 → 80 |
 | 59 | 77 → 48 | 0 → 180 | 16 → 9 | 0 → 1 | 174 → 86 |
 
@@ -93,3 +93,5 @@ Die101×101-Feldkarten dokumentieren den geometrischen Geltungsbereich für alle
 108 Barry- und48 M4-Referenzströme bleiben **nach der isolierten Übergabereparatur** exakt MIDI-/CC-gleich. Die Bassreparatur selbst ist ausdrücklich eine notwendige hörbare Abweichung vom alten M4, kein Vergleichstrick. [Separater Nachweis](../carrier-fix/REPORT.md).
 
 M5 ist noch nicht vom Anwender gehört. Musikalische Bewertungen bleiben bis zur Studio-One-Abnahme vorläufig. Kalter Seek ohne aufgeführte musikalische Vorgeschichte kann keine vollständige historische Interpretation rekonstruieren. M6/CUSTOM und M7/Eigenmaterial bleiben unbegonnen.
+
+Die zusätzliche Ausführungsprüfung hat im unveröffentlichten Kandidaten178c784 elf Null-Längen-LB-Anschläge an Goldsmith-Übergaben aufgedeckt. c716dd9 nimmt den tatsächlich fälligen bevorzugten KB-Verbraucher vor dem harmonischen LB-Ersatz auf. Bei Swing werden keine künftigen Einsätze vorgezogen. Fehlende Aufnahme behält den Ersatz; ein notiertes Restfeld bleibt erhalten. Der vollständige Ereignismengenvergleich entfernt ausschließlich diese22 Note-on/off-Ereignisse; alle anderen physischen Noten der31 Z0-Wege bleiben gleich. In allen93 Szenarien gibt es danach keinen Null-Längen-LB-Anschlag. [Vorher](../local/zero-bass-before.json), [Nachher](../local/zero-bass-after.json).
