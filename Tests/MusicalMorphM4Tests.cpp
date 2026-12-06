@@ -1,3 +1,4 @@
+#include <string>
 #define main priorMorphTests
 #include "BarryMorphTests.cpp"
 #undef main
