@@ -55,6 +55,8 @@ with zipfile.ZipFile(out/'RAW.zip','w',zipfile.ZIP_DEFLATED)as rawzip:
     x=[r for r in m.events(b) if r[5]==output];y=[r for r in m.events(control)if r[5]==output];i=next((i for i,(l,r)in enumerate(zip(x,y))if l!=r),min(len(x),len(y)));at=[v[i][0]for v in [x,y]if i<len(v)];first[name]=None if not at else min(at)/28800
    records.append(dict(application=fact['application'],args=args,old=stats(a),new=stats(b),no_input=stats(control),first_input_difference_quarter=first))
    if z==0:rawzip.writestr(str(fact['application'])+'.csv',b)
+gold_sources={s['source']for r in records if r['args'][0]==6 and r['args'][2]==0 for s in r['new']['actual_sources']if s['attacks']>0}
+assert {91321,91023,92011}<=gold_sources,('Declared Goldsmith sources did not actually play at Z0',gold_sources)
 geometry={}
 with zipfile.ZipFile(out/'FIELD_MAP.zip','w',zipfile.ZIP_DEFLATED)as dest:
  import csv

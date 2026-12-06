@@ -1,0 +1,23 @@
+{
+  "runtime_commit": "1c089d88b333f7b496aa614da8da3dfdebaa7698",
+  "source_tree": "69da40d9f8f29dea2a82d5a6161c320abc98e4f4",
+  "data_tree": "93259075b2779a5bcd5eec820980ee779f3836a2",
+  "isolated_carrier_commit": "ee86283",
+  "accepted_m4": "03d62ff",
+  "authoring_tests_passed": 52,
+  "processor_m5_export_cases": 60,
+  "full_linux_or_sanitizer_cycle": false,
+  "initial_checkpoint_local_groups_passed": 12,
+  "qualified_checkpoint": {
+    "commit": "178c784a93187382fa8f690ed4ea0d7b73597456",
+    "source_tree": "f80dbb3b2b9e1899eeaf0bac4ed1377f8404899b",
+    "data_tree": "c23cb51696b88ea0aaa3091e8352d41c594d25b6",
+    "targeted_groups_passed": 8,
+    "actual_processor_export_cases": 60,
+    "authoring_tests_passed": 52,
+    "exact_reference_streams": 156,
+    "new_paths_with_same_clock_controls": 93,
+    "actual_midi_files": 30,
+    "audio_allocations_detected": 0
+  }
+}

@@ -1,0 +1,21 @@
+Test project /workspace/work/stromscore-4-build
+    Start  38: CarrierHandovers
+1/8 Test  #38: CarrierHandovers .................   Passed    2.04 sec
+    Start  39: MusicalExpression
+2/8 Test  #39: MusicalExpression ................   Passed    8.53 sec
+    Start 121: ProcessorCustomStyle
+3/8 Test #121: ProcessorCustomStyle .............   Passed    3.98 sec
+    Start 123: ProcessorHarmonyLock
+4/8 Test #123: ProcessorHarmonyLock .............   Passed    0.84 sec
+    Start 128: ProcessorTransport
+5/8 Test #128: ProcessorTransport ...............   Passed    0.48 sec
+    Start 133: ProcessorMusicalMorphM4
+6/8 Test #133: ProcessorMusicalMorphM4 ..........   Passed    6.39 sec
+    Start 134: ProcessorMusicalMorphM5
+7/8 Test #134: ProcessorMusicalMorphM5 ..........   Passed    9.20 sec
+    Start 142: ProcessorExpression
+8/8 Test #142: ProcessorExpression ..............   Passed    0.94 sec
+
+100% tests passed out of 8
+
+Total Test time (real) =  32.42 sec

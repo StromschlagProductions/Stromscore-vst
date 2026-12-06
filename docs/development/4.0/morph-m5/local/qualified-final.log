@@ -1,0 +1,21 @@
+Test project /workspace/work/stromscore-4-build
+    Start  36: MusicalMorphM5
+1/8 Test  #36: MusicalMorphM5 ...................   Passed  198.73 sec
+    Start  37: MusicalMorphM5WarmSeek
+2/8 Test  #37: MusicalMorphM5WarmSeek ...........   Passed    0.02 sec
+    Start 121: ProcessorCustomStyle
+3/8 Test #121: ProcessorCustomStyle .............   Passed    3.90 sec
+    Start 123: ProcessorHarmonyLock
+4/8 Test #123: ProcessorHarmonyLock .............   Passed    0.67 sec
+    Start 128: ProcessorTransport
+5/8 Test #128: ProcessorTransport ...............   Passed    0.42 sec
+    Start 133: ProcessorMusicalMorphM4
+6/8 Test #133: ProcessorMusicalMorphM4 ..........   Passed    4.30 sec
+    Start 134: ProcessorMusicalMorphM5
+7/8 Test #134: ProcessorMusicalMorphM5 ..........   Passed    6.42 sec
+    Start 142: ProcessorExpression
+8/8 Test #142: ProcessorExpression ..............   Passed    0.92 sec
+
+100% tests passed out of 8
+
+Total Test time (real) = 215.39 sec

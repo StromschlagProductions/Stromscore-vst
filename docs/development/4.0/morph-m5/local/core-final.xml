@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="4"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="118"
+	timestamp="2026-12-06T12:33:45"
+	>
+	<testcase name="Goldsmith" classname="Goldsmith" time="3.90853" status="run">
+		<properties/>
+		<system-out>Goldsmith: automatic production, 12 keys, exact scoped foreign component, ranges, blocks, jumps, odd meters, manual settings, note balance and no allocations passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM5" classname="MusicalMorphM5" time="96.9196" status="run">
+		<properties/>
+		<system-out>M5 profile=0 application=31 reached=1 played=1
+M5 profile=0 application=32 reached=1 played=1
+M5 profile=0 application=33 reached=1 played=1
+M5 profile=0 application=34 reached=1 played=1
+M5 profile=0 application=35 reached=1 played=1
+M5 profile=0 application=36 reached=1 played=1
+M5 profile=3 application=37 reached=1 played=1
+M5 profile=3 application=38 reached=1 played=1
+M5 profile=3 application=39 reached=1 played=1
+M5 profile=3 application=40 reached=1 played=1
+M5 profile=3 application=41 reached=1 played=1
+M5 profile=3 application=42 reached=1 played=1
+M5 profile=7 application=43 reached=1 played=1
+M5 profile=7 application=44 reached=1 played=1
+M5 profile=7 application=45 reached=1 played=1
+M5 profile=7 application=46 reached=1 played=1
+M5 profile=7 application=47 reached=1 played=1
+M5 profile=7 application=48 reached=1 played=1
+M5 profile=6 application=49 reached=1 played=1
+M5 profile=6 application=50 reached=1 played=1
+M5 profile=6 application=51 reached=1 played=1
+M5 profile=6 application=52 reached=1...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM5WarmSeek" classname="MusicalMorphM5WarmSeek" time="0.0218672" status="run">
+		<properties/>
+		<system-out>before 91321 origin=8640
+before 91023 origin=8640
+after 91321 origin=3840
+after 91023 origin=3840
+</system-out>
+	</testcase>
+	<testcase name="HarmonicLayers" classname="HarmonicLayers" time="17.4182" status="run">
+		<properties/>
+		<system-out>CHECK SOURCE 1 KEY 0
+CHECK SOURCE 1 KEY 11
+CHECK SOURCE 2 KEY 0
+CHECK SOURCE 2 KEY 11
+CHECK SOURCE 3 KEY 0
+CHECK SOURCE 3 KEY 11
+CHECK SOURCE 5 KEY 0
+CHECK SOURCE 5 KEY 11
+CHECK SOURCE 6 KEY 0
+CHECK SOURCE 6 KEY 11
+CHECK SOURCE 7 KEY 0
+CHECK SOURCE 7 KEY 11
+CHECK SOURCE 8 KEY 0
+CHECK SOURCE 8 KEY 11
+CHECK SOURCE 9 KEY 0
+CHECK SOURCE 9 KEY 11
+CHECK SOURCE 10 KEY 0
+CHECK SOURCE 10 KEY 11
+CHECK SOURCE 11 KEY 0
+CHECK SOURCE 11 KEY 11
+CHECK SOURCE 13 KEY 0
+CHECK SOURCE 13 KEY 11
+CHECK SOURCE 14 KEY 0
+CHECK SOURCE 14 KEY 11
+CHECK SOURCE 15 KEY 0
+CHECK SOURCE 15 KEY 11
+CHECK SOURCE 16 KEY 0
+CHECK SOURCE 16 KEY 11
+CHECK SOURCE 17 KEY 0
+CHECK SOURCE 17 KEY 11
+CHECK SOURCE 18 KEY 0
+CHECK SOURCE 18 KEY 11
+CHECK SOURCE 19 KEY 0
+CHECK SOURCE 19 KEY 11
+CHECK SOURCE 20 KEY 0
+CHECK SOURCE 20 KEY 11
+CHECK SOURCE 21 KEY 0
+CHECK SOURCE 21 KEY 11
+CHECK SOURCE 22 KEY 0
+CHECK SOURCE 22 KEY 11
+CHECK SOURCE 23 KEY 0
+CHECK SOURCE 23 KEY 11
+CHECK SOURCE 24 KEY 0
+CHECK SOURCE 24 KEY 11
+CHECK SOURCE 25 KEY 0
+CHECK SOURCE 25 KEY 11
+CHECK...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+</testsuite>
