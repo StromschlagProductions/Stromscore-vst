@@ -11,7 +11,8 @@ namespace stromscore {struct ExecutionTestAccess {
 };}
 using Row=std::tuple<long long,int,int,int,int>;
 static Settings settings(int id,int key=0){
- Settings s;s.profile=ProfileId::ennioMorricone;s.policy=policyForContext(s.profile,true);s.key=key;s.scene=false;s.sceneBars=0;s.drive=false;
+ // Exact canonical-voicing test, independent of automatic M4 field interpretation.
+ Settings s;s.musicalMorphing=false;s.profile=ProfileId::ennioMorricone;s.policy=policyForContext(s.profile,true);s.key=key;s.scene=false;s.sceneBars=0;s.drive=false;
  s.melody=false;s.mute[kGegenstimme]=true;s.mute[kArp]=s.mute[kAkzent]=true;s.variety=0;s.dynamics=false;
  const auto* h=findHarmonyTemplate(static_cast<WendungId>(id));CHECK(h);s.x=h->x;s.y=h->y;s.z=h->z;
  bool found=false;for(int v=1;v<=16;++v){s.variation=v;if(wendungAt(s.genre,Generator::pick(s,0),s.profile).id==h->id){found=true;break;}}CHECK(found);return s;

@@ -2,7 +2,7 @@
 // One harmonic projection, existing PPQ origin, dispatcher and physical owners.
 struct MusicalMorph {
     bool active=false;
-    int corridor=0,bass=0,stock=0;unsigned retire=0;
+    int corridor=0,bass=0,stock=0;unsigned retire=0,sequenceDirty=0;
     Wendung harmony{};
     musicaltime::Tick bassEnteredAt{};
     std::optional<musicaltime::Tick> bassLastAt;
@@ -21,6 +21,10 @@ const composition::morphing::BassCell& morphBassCell()const
 
 const composition::morphing::StockStyle* morphStock()const
 {return musicalMorph.active&&!locked.valid&&morphFamily().stockCount?&morphFamily().stock[musicalMorph.stock]:nullptr;}
+const composition::morphing::SequenceStyle* morphSequenceStyle()const
+{return musicalMorph.active&&!locked.valid&&morphFamily().sequenceCount?&morphFamily().sequences[musicalMorph.stock]:nullptr;}
+int morphSequenceId(int slot)const
+{const auto* style=morphSequenceStyle();return style?style->sources[slot]:0;}
 // Retire an old carrier only AFTER the existing destination performer has
 // actually acquired notes. Failed range/polyphony/density admission keeps it.
 void finishMorphStockHandover(const Settings& s,int offset,EventList& out,unsigned admitted)
@@ -106,6 +110,7 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
 bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
 {
     const bool firstInput=!musicalMorphPoint;
+    const bool unrestChanged=musicalMorphPoint&&(*musicalMorphPoint)[2]!=s.z;
     const std::array<float,3> point{{s.x,s.y,s.z}};
     if(!musicalMorphPoint||*musicalMorphPoint!=point){musicalMorphPoint=point;musicalMorphPending=true;}
     if(locked.valid||!musicalMorphPending)return false;
@@ -122,6 +127,8 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     const int previous=current;const auto before=W();
     const bool stockScope=(old.active&&composition::morphing::families[composition::morphing::applications[old.corridor-1].family].stockCount)
         ||(corridor&&composition::morphing::families[composition::morphing::applications[corridor-1].family].stockCount);
+    const bool sequenceScope=(old.active&&composition::morphing::families[composition::morphing::applications[old.corridor-1].family].sequenceCount)
+        ||(corridor&&composition::morphing::families[composition::morphing::applications[corridor-1].family].sequenceCount);
     const int oldPad=stockScope?choosePad(s):-1,oldBass=stockScope?chooseBass(s,locate(time).phrase):-1;
     if(corridor){
         const auto& app=composition::morphing::applications[corridor-1];const auto& family=composition::morphing::families[app.family];
@@ -142,14 +149,14 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
                     sourceUnrest|=coloredChordType(family.colours[n],s.z,base->coloration)!=family.colours[n];
                 if(!sourceUnrest)musicalMorph.harmony.coloration=ChordColoration::protectedColor;
             }}
-        musicalMorph.bass=family.bassCount>1?state:0;musicalMorph.stock=family.stockCount?state:0;
+        musicalMorph.bass=family.bassCount>1?state:0;musicalMorph.stock=(family.stockCount||family.sequenceCount)?state:0;
         current=wendungIndex(s.genre,musicalMorph.harmony.id,s.profile);chordBase=0;
         if(contextual){chordBase=entry.first;wendungTime=time-entry.elapsed;}
         else if(!old.active&&!family.contextual)wendungTime=phraseBegin(phraseOf(time));
     }else{
         const int chosen=interpretationPick(s,locate(time).k*7+3);
         const auto entry=chosen!=previous?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(s.genre,chosen,s.profile),s):composition::HarmonicEntrance{};
-        musicalMorph={};musicalMorph.retire=old.retire;current=chosen;
+        musicalMorph={};musicalMorph.retire=old.retire;musicalMorph.sequenceDirty=old.sequenceDirty;current=chosen;
         // Leaving the experiment is not a request to restart the same material.
         // Different material uses the existing contextual harmonic entrance.
         if(chosen!=previous){chordBase=entry.first;wendungTime=time-entry.elapsed;}
@@ -165,7 +172,13 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     const bool stockChanged=(old.active&&composition::morphing::families[composition::morphing::applications[old.corridor-1].family].stockCount)
         ||(musicalMorph.active&&morphFamily().stockCount);
     const bool newStock=stockChanged&&(old.active!=musicalMorph.active||old.corridor!=musicalMorph.corridor||old.stock!=musicalMorph.stock);
-    if(!harmonic&&!bassChanged&&!newStock)return false;
+    const bool newSequence=sequenceScope&&(old.active!=musicalMorph.active||old.corridor!=musicalMorph.corridor||old.stock!=musicalMorph.stock||unrestChanged);
+    if(newSequence)for(int slot=0;slot<3;++slot){
+        int prior=0;
+        if(old.active){const auto& f=composition::morphing::families[composition::morphing::applications[old.corridor-1].family];if(f.sequenceCount)prior=f.sequences[old.stock].sources[slot];}
+        if(prior||morphSequenceId(slot))musicalMorph.sequenceDirty|=1u<<slot;
+    }
+    if(!harmonic&&!bassChanged&&!newStock&&!newSequence)return false;
     if(bassChanged){musicalMorph.bassEnteredAt=time;musicalMorph.bassLastAt.reset();}
     planValid=dispositionValid=false;authoredRhythmCache={};
     const auto p=locate(time);
@@ -189,6 +202,9 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
 voiceleading::ChordVoicing morphVoicing(voiceleading::ChordVoicing original,const Settings& s,int output)const
 {
     if(!musicalMorph.active||locked.valid||output!=OutPadLong||!heardHarmony.pad.n)return original;
+    // Authored register/held-tone geometry is already resolved by planHarmony.
+    // Never reinterpret it as a generic close voicing while crossing a family.
+    if(const auto* source=findHarmonyTemplate(W().id);source&&source->voicings[0].count)return original;
     auto previous=heardHarmony.pad;const int oct=12*octaveOf(output);for(int i=0;i<previous.n;++i)previous.notes[i]-=oct;
     const auto cap=outputDescription(s,output).track.instrument;
     const int lo=cap.range.low-oct,hi=cap.range.high-oct;

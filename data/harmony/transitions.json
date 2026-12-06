@@ -312,6 +312,188 @@
           "rhythm": 13
         }
       ]
+    },
+    {
+      "id": "lyrical_bass_fields",
+      "operation": "texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M4 constructed interpretation of existing canonical material; source notes/rhythms and instrument admission preserved",
+      "stock_styles": [
+        {
+          "bass": "BassHeld",
+          "pad": "PadHeld",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassHalf",
+          "pad": "PadHeld",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        },
+        {
+          "bass": "BassAlternating",
+          "pad": "PadHeld",
+          "arp": "ArpAuto",
+          "rhythm": 0
+        }
+      ]
+    },
+    {
+      "id": "minor_added_ninth",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Min",
+        "MinorAdd9"
+      ],
+      "guide": [
+        -1,
+        2
+      ],
+      "common": [
+        0,
+        3,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.5,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Existing EM-H056 and EM-H004 final tonic field: add/remove authored ninth, no invented intermediate chord",
+      "guide_motion": "add_remove"
+    },
+    {
+      "id": "sequenced_stasis",
+      "operation": "sequence_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M4 constructed interpretation of existing canonical material; source notes/rhythms and instrument admission preserved",
+      "sequence_states": [
+        {
+          "bass": 2014,
+          "arp": 1039,
+          "counter": 0
+        },
+        {
+          "bass": 2011,
+          "arp": 1023,
+          "counter": 0
+        },
+        {
+          "bass": 2009,
+          "arp": 1041,
+          "counter": 0
+        }
+      ]
+    },
+    {
+      "id": "sequenced_harmonic_movement",
+      "operation": "sequence_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M4 constructed interpretation of existing canonical material; source notes/rhythms and instrument admission preserved",
+      "sequence_states": [
+        {
+          "bass": 2014,
+          "arp": 1039,
+          "counter": 0
+        },
+        {
+          "bass": 2011,
+          "arp": 1024,
+          "counter": 0
+        },
+        {
+          "bass": 2009,
+          "arp": 1023,
+          "counter": 0
+        }
+      ]
+    },
+    {
+      "id": "sequenced_independent_cycles",
+      "operation": "sequence_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "M4 constructed interpretation of existing canonical material; source notes/rhythms and instrument admission preserved",
+      "sequence_states": [
+        {
+          "bass": 2011,
+          "arp": 4006,
+          "counter": 0
+        },
+        {
+          "bass": 2009,
+          "arp": 4002,
+          "counter": 0
+        },
+        {
+          "bass": 2012,
+          "arp": 4010,
+          "counter": 0
+        }
+      ]
     }
   ],
   "applications": [
@@ -426,6 +608,134 @@
       "from": 30027,
       "to": 30045,
       "family": "dramatic_texture"
+    },
+    {
+      "id": "ennioMorricone_50056_50004",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50056,
+      "to": 50004,
+      "family": "minor_added_ninth"
+    },
+    {
+      "id": "ennioMorricone_50009_50051",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50009,
+      "to": 50051,
+      "family": "lyrical_bass_fields"
+    },
+    {
+      "id": "ennioMorricone_50004_50005",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50004,
+      "to": 50005,
+      "family": "lyrical_bass_fields"
+    },
+    {
+      "id": "ennioMorricone_50009_50010",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50009,
+      "to": 50010,
+      "family": "lyrical_bass_fields"
+    },
+    {
+      "id": "ennioMorricone_50016_50019",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50016,
+      "to": 50019,
+      "family": "lyrical_bass_fields"
+    },
+    {
+      "id": "ennioMorricone_50016_50022",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50016,
+      "to": 50022,
+      "family": "lyrical_bass_fields"
+    },
+    {
+      "id": "ennioMorricone_50023_50057",
+      "profile": "ennioMorricone",
+      "genre": "score",
+      "from": 50023,
+      "to": 50057,
+      "family": "lyrical_bass_fields"
+    },
+    {
+      "id": "johnCarpenter_60001_60003",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60001,
+      "to": 60003,
+      "family": "sequenced_stasis"
+    },
+    {
+      "id": "johnCarpenter_60017_60018",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60017,
+      "to": 60018,
+      "family": "sequenced_stasis"
+    },
+    {
+      "id": "johnCarpenter_60018_60023",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60018,
+      "to": 60023,
+      "family": "sequenced_harmonic_movement"
+    },
+    {
+      "id": "johnCarpenter_60006_60033",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60006,
+      "to": 60033,
+      "family": "sequenced_harmonic_movement"
+    },
+    {
+      "id": "johnCarpenter_60023_60026",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60023,
+      "to": 60026,
+      "family": "sequenced_harmonic_movement"
+    },
+    {
+      "id": "johnCarpenter_61034_61028",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 61034,
+      "to": 61028,
+      "family": "sequenced_harmonic_movement"
+    },
+    {
+      "id": "johnCarpenter_60027_60040",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60027,
+      "to": 60040,
+      "family": "sequenced_harmonic_movement"
+    },
+    {
+      "id": "johnCarpenter_61032_61036",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 61032,
+      "to": 61036,
+      "family": "sequenced_harmonic_movement"
+    },
+    {
+      "id": "johnCarpenter_60017_61001",
+      "profile": "johnCarpenter",
+      "genre": "score",
+      "from": 60017,
+      "to": 61001,
+      "family": "sequenced_independent_cycles"
     }
   ]
 }

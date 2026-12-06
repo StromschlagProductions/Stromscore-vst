@@ -353,7 +353,11 @@ composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Se
    for(int d=0;d<3;++d){if(coords[d]<source.domains[d][0]||coords[d]>source.domains[d][1])domain=false;
     if(d>0&&(coords[d]<source.rhythmDomains[d][0]||coords[d]>source.rhythmDomains[d][1]))domain=false;
     float delta=coords[d]-(source.domains[d][0]+source.domains[d][1])*.5f;distance+=delta*delta;}
-   if(!domain)continue;
+   // An authored local morph relationship can prefer an existing complete
+   // figure outside its generic XYZ preference box, never outside pitch,
+   // register, duration, routing or harmonic intent admission below.
+   const bool morphPreferred=morphSequenceId(slot)==source.id&&s.z<1.f;
+   if(!domain&&!morphPreferred)continue;
    const auto cycle=source.cycle();
    const auto origin=previous?(previous->source==&source?previous->origin:transitionOrigin(source,sceneTime,time,musicaltime::sixteenth*meter.len)):sceneTime;
    SequenceUse candidate{&source,origin,0,s.key,selectionRevision(s)};
@@ -374,6 +378,7 @@ composition::SequenceUse selectSequence(int slot,musicaltime::Tick time,const Se
      :(s.variation%3==0&&((slot==1&&source.id<source.complement)
        ||(slot==2&&sequences[1].source&&sequences[1].source->complement==source.id)));
    if(on[kArp]&&on[kGegenstimme]&&source.complement>0&&joined)score*=4.f;
+   if(morphPreferred)score+=100.f*(1.f-s.z);
    if(interpretation.valid&&interpretation.sequences[slot]==source.id)score*=10000.f;
    if(score>best){best=score;chosen=candidate;}
   }
@@ -449,8 +454,22 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
    const bool reenter=bassHandover.reenter||!muteSoloOk(s,kBass)||s.bassPattern!=BassAuto||!s.follow[kBass];
    cancelBassTransition(offset,out);bassHandover.reenter=reenter;
   }continue;}
+  const bool morphRequest=(musicalMorph.sequenceDirty&(1u<<slot))!=0;
+  if(morphRequest){
+   musicalMorph.sequenceDirty&=~(1u<<slot);
+   const auto previous=use;
+   const auto chosen=selectSequence(slot,time,s,previous.source?&previous:nullptr);
+   // Validate BEFORE retiring a sounding role. A failed morph suggestion is
+   // not an instruction to silence a still-compatible existing figure.
+   if(chosen.source){
+    if(slot==0){bassHandover.plan.pending=false;bassHandover.retireBoundLong=true;}
+    if(chosen.source!=use.source||chosen.base!=use.base||chosen.origin!=use.origin){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use=chosen;}
+    continue;
+   }
+  }
   if(sequenceFreezeEnd[slot]>time&&!sequenceCanHold(sequenceLast[slot],output,time,sequenceFreezeEnd[slot],s)){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};}
   if(slot==0&&prepareBassTransition(time,s,offset,out))continue;
+  const auto morphPrevious=morphSequenceStyle()?use:SequenceUse{};
   if(use.source&&use.tonic==s.key&&use.revision==selectionRevision(s)){
    const float xyz[]={s.x,layerY(s,kOutputLayer[output]),s.z};bool domain=true;
    for(int d=0;d<3;++d)domain&=xyz[d]>=use.source->domains[d][0]&&xyz[d]<=use.source->domains[d][1]
@@ -460,7 +479,7 @@ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventL
    releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};
   }
   if(use.source){releaseSequence(output,offset,out);sequenceFreezeEnd[slot]={};use={};}
-  const auto chosen=selectSequence(slot,time,s,favoriteReconciling?&favoritePreviousSequences[slot]:nullptr);
+  const auto chosen=selectSequence(slot,time,s,favoriteReconciling?&favoritePreviousSequences[slot]:morphPrevious.source?&morphPrevious:nullptr);
   if(chosen.source)releaseSequence(output,offset,out); // acquire this output without an older stock claim
   use=chosen;
  }

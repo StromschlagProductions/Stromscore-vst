@@ -10,6 +10,8 @@ namespace stromscore {struct ExecutionTestAccess {
  static int region(Generator& g,const Settings& s,float& t){return g.morphCorridor(s,t);}
  static auto context(Generator& g,const Settings& s){return std::make_tuple(g.padType(g.W().ch[0].type,s.z),g.protectedColoration(),g.rissAvailable(s));}
  static int stockState(const Generator& g){return g.morphStock()?g.musicalMorph.stock:-1;}
+ static auto sequences(const Generator& g){return g.sequences;}
+ static int familyState(const Generator& g){return g.musicalMorph.stock;}
  static Wendung projection(const Generator& g){return g.W();}
  static bool active(const Generator& g){return g.musicalMorph.active;}
  static Tick entry(const Generator& g){return g.wendungTime;}
@@ -112,8 +114,8 @@ int main(int argc,char** argv){NoDenormals noDenormals;auto s=setting();
   for(auto row:r.states){auto [q,id,ch,type,corridor,bass]=row;if(route==0){middle|=type==Min7;end|=type==Min6;}else{middle|=bass==1;end|=bass==2;}}
   CHECK(middle&&end);
  }
- // No product-wide change, including the deliberately unmodified third route.
- for(int profile=0;profile<8;++profile){s=setting();selectStyle(s,static_cast<ProfileId>(profile));if(s.profile==ProfileId::johnBarry)continue;
+ // No change to profiles outside the explicitly activated M3/M4 scopes, or to the regular third route.
+ for(int profile=0;profile<8;++profile){s=setting();selectStyle(s,static_cast<ProfileId>(profile));if(s.profile==ProfileId::johnBarry||s.profile==ProfileId::ennioMorricone||s.profile==ProfileId::johnCarpenter)continue;
   for(int route:{1,11,21}){auto a=render(s,route,3600,48);s.musicalMorphing=false;auto b=render(s,route,3600,48);CHECK(a.events==b.events);s.musicalMorphing=true;}}
  for(int route:{20,21,22}){s=setting();auto a=render(s,route,3600);s.musicalMorphing=false;auto b=render(s,route,3600);CHECK(a.events==b.events);}
  // Other meters and explicit/custom material remain ordinary performers.

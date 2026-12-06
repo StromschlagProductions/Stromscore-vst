@@ -7,7 +7,12 @@ class TransitionData(unittest.TestCase):
  def reject(self,edit):
   edit(self.data)
   with self.assertRaises((m.ValidationError,m.harmony.ValidationError)):m.validate(self.data)
- def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),14);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+ def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),30);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+ def test_sequence_role(self):self.reject(lambda d:d['families'][11]['sequence_states'][0].__setitem__('bass',1039))
+ def test_unknown_sequence(self):self.reject(lambda d:d['families'][11]['sequence_states'][0].__setitem__('arp',99999))
+ def test_no_sequence_alias(self):self.reject(lambda d:d['families'][11]['sequence_states'][0].__setitem__('arp','JC-Q039'))
+ def test_sequence_consumer(self):self.reject(lambda d:d['applications'][-1].__setitem__('profile','johnBarry'))
+ def test_no_sequence_bass_double_owner(self):self.reject(lambda d:d['families'][11]['bass_cells'].append({'period_ticks':0,'rest_ticks':0}))
  def test_colour_motion_required(self):self.reject(lambda d:d['families'][4].__setitem__('guide_motion','stepwise'))
  def test_no_invented_colour(self):self.reject(lambda d:d['families'][5]['guide'].__setitem__(1,5))
  def test_late_field_mask(self):

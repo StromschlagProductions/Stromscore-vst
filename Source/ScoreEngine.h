@@ -2410,7 +2410,7 @@ private:
         if (s.arpFigure != ArpAuto) return s.arpFigure;
         if(s.customField&&s.favorite.idea.arp>ArpAuto)return s.favorite.idea.arp;
         if(interpretation.valid&&interpretation.arp>ArpAuto)return interpretation.arp;
-        if(const auto* stock=morphStock())return stock->arp;
+        if(const auto* stock=morphStock();stock&&stock->arp!=ArpAuto)return stock->arp;
         // Barry's three-quarter movement is a circling ostinato, not a new meter.
         if(fieldAccompaniment(s)&&s.meterNum==3&&s.meterDen==4&&s.z>=.4f)return ArpCircle;
         return developmentStock(0,SW().arp[0],SW().arp[1],phrase,s);
@@ -2423,7 +2423,7 @@ private:
         if(s.customField&&s.favorite.idea.bass>BassAuto)return s.favorite.idea.bass;
         if(interpretation.valid&&interpretation.bass>BassAuto)return interpretation.bass;
         const float y = layerY (s, kBass);
-        if(const auto* stock=morphStock();stock&&s.follow[kBass]){
+        if(const auto* stock=morphStock();stock&&stock->bass!=BassAuto&&s.follow[kBass]){
             if(fieldAccompaniment(s)&&y>=.6f&&s.z>=.95f)return BassPendulum;
             return stock->bass;
         }
@@ -2636,7 +2636,7 @@ private:
         if(s.customField&&s.favorite.idea.pad>PadAuto)return s.favorite.idea.pad;
         if(interpretation.valid&&interpretation.pad>PadAuto)return interpretation.pad;
         const float y = layerY (s, kFlaeche);
-        if(const auto* stock=morphStock()){
+        if(const auto* stock=morphStock();stock&&stock->pad!=PadAuto){
             if(fieldAccompaniment(s)&&y>=.6f&&s.z>=.95f)return PadGated;
             return stock->pad;
         }
