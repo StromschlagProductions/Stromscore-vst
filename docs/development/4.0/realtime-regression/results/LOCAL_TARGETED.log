@@ -1,0 +1,19 @@
+Test project /workspace/work/stromscore-4-build
+    Start  39: PlanningQueryNeutrality
+1/7 Test  #39: PlanningQueryNeutrality ..........   Passed    0.26 sec
+    Start 113: ProcessorOwnership
+2/7 Test #113: ProcessorOwnership ...............   Passed    0.41 sec
+    Start 130: ProcessorRoleReentry
+3/7 Test #130: ProcessorRoleReentry .............   Passed    0.20 sec
+    Start 131: ProcessorTransport
+4/7 Test #131: ProcessorTransport ...............   Passed    0.34 sec
+    Start 138: ProcessorMusicalMorphM6
+5/7 Test #138: ProcessorMusicalMorphM6 ..........   Passed    3.28 sec
+    Start 146: ProcessorExpression
+6/7 Test #146: ProcessorExpression ..............   Passed    0.66 sec
+    Start 147: ProcessorCcOutput
+7/7 Test #147: ProcessorCcOutput ................   Passed    2.58 sec
+
+100% tests passed out of 7
+
+Total Test time (real) =   7.74 sec
