@@ -34,7 +34,7 @@ static std::vector<Row> render(const std::vector<Point>& points,int key=2,int bl
   s.harmonyLock=mode==4&&q>=17&&q<26;
   s.customMorph=prepared&&!s.harmonyLock?queryCustomMorph(points,plan,t>=.5f?1:0,s.x,s.y):CustomMorphRequest{};
   out->clear();{NoAllocations guard;g->process({true,mode==5&&q>=32?q-20:q,100,48000},s,n,*out);}collect(at);
-  if(prepared&&mode==4&&q>=17&&q<26){const int type=ExecutionTestAccess::harmony(*g).ch[0].type;if(heldType<0)heldType=type;CHECK(type==heldType);}
+  if(prepared&&mode==4&&q>=17&&q<26){const int type=ExecutionTestAccess::harmony(*g).ch[0].type;if(heldType<0)heldType=type;CHECK(type==heldType);CHECK(g->harmonyLockMaterial().chords[0].type==heldType);}
   if(prepared&&mode==0){CHECK(ExecutionTestAccess::harmonic(*g));const auto w=ExecutionTestAccess::harmony(*g);
    for(int i=0;i<w.n;++i){CHECK(w.ch[i].root==points[0].material.harmony.chords[i].root);CHECK(w.ch[i].bars==points[0].material.harmony.chords[i].bars);CHECK(w.ch[i].bass==points[0].material.harmony.chords[i].bass);}
    CHECK(ExecutionTestAccess::origin(*g)==musicaltime::Tick{});

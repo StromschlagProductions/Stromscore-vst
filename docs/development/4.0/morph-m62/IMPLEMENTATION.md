@@ -31,3 +31,7 @@ Die neuen gezielten Tests prüfen tatsächlich gespielte und gemerkte Barry-Endp
 ## Grenzen und Stopp
 
 Noch keine Übergänge zwischen unterschiedlichen harmonischen Phasenmodellen, keine neu erfundenen Modulationen, keine übergreifende Quellen-/Figurenübertragung. Eine normale Übergabe bleibt eine gültige musikalische Entscheidung. Musikalische Überzeugung ist bis zur Studio-One-Hörabnahme vorläufig. M6.3, M7 und ORCHESTRAL COLOURS werden nicht begonnen.
+
+### Gesicherter Zwischenklang bei HARMONIE HALTEN
+
+Die reine laufende Projektion wäre beim Wiederherstellen eines gehaltenen CUSTOM-Projekts unzureichend: Der bisherige gehaltene Favorit enthielt noch die native Endpunktfarbe. Beim bewussten Aktivieren von HARMONIE HALTEN wird deshalb der tatsächlich gehörte Zwischenklang in den vorhandenen gehaltenen Favoriten übernommen, einschließlich validierter Farbfamilien-Provenienz. Die Feldpunkte bleiben unverändert. Kein zweiter Hold-Speicher, keine zusätzliche Zeitbasis, keine neue Szene, keine erzwungene Artikulation. Ein zusätzlicher echter Prozessor-Projektrundlauf prüft genau diesen Fall.

@@ -195,6 +195,18 @@ std::array<bool,3> favoriteSequenceContinuations(const composition::CustomIdenti
 void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
 {
     s.customMorphHold=s.customField&&s.harmonyLock;
+    if(s.customMorphHold&&musicalMorph.customHarmonicActive&&activeFavorite.valid()){
+        // Freeze the heard idea through the EXISTING held-favorite document,
+        // so project reload also retains the intermediate colour. No private
+        // morph-only hold state or additional playback clock is required.
+        const auto frozen=captureCustomIdentity(s);
+        if(frozen.valid()){
+            const auto original=W();auto target=s;applyCustomMaterialSettings(target,frozen);
+            activeFavorite=frozen;locked=target.lockedHarmony;projectLockedHarmony(original,s.key);
+            interpretation=frozen.idea;interpretationNeedsEntry=false;
+            musicalMorph.customHarmonicActive=false;musicalMorph.customRequest={};
+        }
+    }
     s.customAddressX=s.x;s.customAddressY=s.y;
     const auto desired=s.customField&&(!s.customSelectionAvailable||s.harmonyLock)&&activeFavorite.valid()?activeFavorite:s.customField?s.favorite:composition::CustomIdentity{};
     const bool validTime=std::isfinite(t.ppq)&&std::abs(t.ppq)<=1.e9&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0;

@@ -15,6 +15,11 @@ static void testCustomHarmonicMorphProcessor(){
  auto same=field.points;same[1].material=c;CHECK(prepareCustomMorph(same).edges[0].harmony.count==1);
  using Row=std::tuple<long long,int,int,int,int>;
  const char* listening=std::getenv("STROMSCORE_M62_LISTENING");const juce::File folder{juce::String(listening?listening:"")};if(listening)CHECK(folder.createDirectory().wasOk());
+ // HARMONIE HALTEN must survive project save/reload as the actual middle
+ // colour, rather than silently returning to the nearest captured endpoint.
+ {auto p=std::make_unique<StromscoreProcessor>();CHECK(p->replaceCustomLibrary(library,error));setParam(*p,"komponist",8);setParam(*p,"aufbau",0);setParam(*p,"faerbung",.5f);setParam(*p,"intensitaet",.1f);setParam(*p,"unruhe",0);FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;p->setPlayHead(&host);p->prepareToPlay(48000,512);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(65536);
+  for(int at=0;at<4*28800;at+=512){host.ppq=at/28800.;midi.clear();p->processBlock(audio,midi);}CHECK(p->chordType.load()==Min7);setParam(*p,"harmonyLock",1);host.ppq=std::ceil(4*28800/512.)*512/28800.;midi.clear();p->processBlock(audio,midi);CHECK(p->chordType.load()==Min7);CHECK(p->customMaterialInUse().harmony.chords[0].type==Min7);
+  juce::MemoryBlock state;p->getStateInformation(state);p->setPlayHead(nullptr);auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));FakeHost resumed;resumed.bpm=100;resumed.numerator=4;resumed.denominator=4;restored->setPlayHead(&resumed);restored->prepareToPlay(48000,512);midi.clear();restored->processBlock(audio,midi);CHECK(restored->chordType.load()==Min7&&restored->customMaterialInUse().harmony.chords[0].type==Min7);restored->setPlayHead(nullptr);}
  int cases=0;
  for(bool prepared:{false,true})for(int route=0;route<2;++route)for(float swing:{0.f,.6f}){
   auto p=std::make_unique<StromscoreProcessor>();auto l=library;if(!prepared)l.fields[0].morph={};CHECK(p->replaceCustomLibrary(l,error));
