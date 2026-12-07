@@ -3397,7 +3397,7 @@ private:
             for(int n=72;n<108;++n)if(authoredPitch(c,n,s)&&authoredPitch(c,n+1,s)&&std::abs(n-t)<distance){best=n;distance=std::abs(n-t);}
             if(best<0)return;t=best;
         }
-        const int v = (int) (72 + 48 * r) - (second ? 10 : 0);
+        const int v = (int) (67 + 38 * r) - (second ? 10 : 0);
         noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
         noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
         if (r >= 0.75f && (!protectedColoration()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
