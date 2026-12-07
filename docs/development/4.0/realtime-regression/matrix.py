@@ -1,7 +1,7 @@
 """Paired actual processBlock measurements. No hard quota substitutes for MIDI identity."""
 from pathlib import Path
 import os,sys,subprocess,json,time
-old,new,out=sys.argv[1:4];output=Path(out);output.mkdir(exist_ok=True,parents=True);env=dict(os.environ);env.setdefault('DISPLAY',':99');env['STROMSCORE_RT_CUSTOM_FILE']=str((Path(__file__).parent/'../morph-m6/listening/M6-vorbereitet.stromscore-field').resolve())
+old,new,out=sys.argv[1:4];phase2='--phase2' in sys.argv[4:];output=Path(out);output.mkdir(exist_ok=True,parents=True);env=dict(os.environ);env.setdefault('DISPLAY',':99');env['STROMSCORE_RT_CUSTOM_FILE']=str((Path(__file__).parent/'../morph-m6/listening/M6-vorbereitet.stromscore-field').resolve())
 cases=[]
 for style in [2,3]:
  for rate in [44100,48000]:
@@ -14,6 +14,11 @@ for style in [0,1,4,5,6,7,8]:
 for style in [2,3]:
  for seed in [0,71]:
   for path in [0,4]:cases.append([style,path,128,48000,32,seed,0])
+if phase2:
+ for style in [2,3]:
+  for rate in [44100,48000]:
+   for block in [64,128]:
+    for z in [0,.5,1]:cases.append([style,0,block,rate,32,23,z])
 fail=[];start=time.time()
 with(output/'PAIRED.jsonl').open('w')as file:
  for i,args in enumerate(cases):

@@ -19,7 +19,7 @@ on:
         type: boolean
         default: false
       performance_check:
-        description: "Gepaarte Echtzeitmessung gegen ebc9dac (expliziter Performance-Meilenstein)"
+        description: "Gepaarte Echtzeitmessung gegen 71d9673 (Performance-Phase 2)"
         type: boolean
         default: false
       test_scope:
@@ -99,7 +99,7 @@ jobs:
       - name: Eingefrorene Performance-Referenz vorbereiten
         if: inputs.performance_check
         shell: pwsh
-        run: python docs/development/4.0/realtime-regression/export_source.py ebc9dac rt-baseline
+        run: python docs/development/4.0/realtime-regression/export_source.py 71d9673 rt-baseline
 
       - name: Konfigurieren
         shell: pwsh
@@ -126,10 +126,10 @@ jobs:
         if: inputs.performance_check
         run: cmake --build build --config Release --parallel 2 --target RealtimeRegressionProbe RealtimeRegressionBaseline
 
-      - name: Gepaarte Echtzeitmessung gegen ebc9dac
+      - name: Gepaarte Echtzeitmessung gegen 71d9673
         if: inputs.performance_check
         shell: pwsh
-        run: python docs/development/4.0/realtime-regression/matrix.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe performance-validation
+        run: python docs/development/4.0/realtime-regression/matrix.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe performance-validation --phase2
 
       - name: Performance-Messdaten sichern
         if: always() && inputs.performance_check

@@ -34,6 +34,7 @@
 #include "HarmonicPreferences.h"
 #include "DrivePath.h"
 #include "HarmonyRuntime.h"
+#include "HarmonyBindingLookup.h"
 #include "MusicalTransitions.generated.h"
 #include "MaterialDevelopment.h"
 #include "HarmonyLock.h"
@@ -802,10 +803,14 @@ public:
         bool inputEvent=configurationChanged||reenter;
         for(;;)
         {
-            auto nominal=std::min(nextBoundary(nominalCursor,s),nextOnset(nominalCursor,s));
+            const auto nominalOnset=nextOnset(nominalCursor,s);
+            auto nominal=std::min(nextBoundary(nominalCursor,s),nominalOnset);
             if(s.drive)nominal=std::min(nominal,execution::atOrAfter(nominalCursor,musicaltime::sixteenth));
             if(inputEvent)nominal=std::min(nominal,execution::floorTime(t.ppq));
-            auto pulse=nextOnset(rhythmCursor,s);
+            // Same cursor, same forecast: no preparation, recording or settings
+            // mutation occurs between these adjacent read-only lookups. Swing
+            // may give different cursors; that case still gets its own query.
+            auto pulse=rhythmCursor==nominalCursor?nominalOnset:nextOnset(rhythmCursor,s);
             const auto event=execution::first({nominal,execution::Timing::nominal,execution::Kind::planning,true},
                 {pulse,execution::Timing::groove,execution::Kind::rhythm,true},s.swing);
             const auto release=nextRelease();
@@ -2301,9 +2306,13 @@ private:
         // must establish its own authored context, not inherit a partial prefix.
         if(const auto* source=findHarmonyTemplate(w.id))
             for(int i=0;i<source->count;++i)if(source->voicings[static_cast<size_t>(i)].heldCount)return false;
-        for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];
+        const auto layer=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(w.id));
+        if(layer.indexed){if(const auto* b=layer.value;b&&(b->pedal>=0||b->highPedal>=0||b->upperRoot>=0||b->stages))return false;}
+        else for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];
             if(b.harmonyId==static_cast<int>(w.id)&&(b.pedal>=0||b.highPedal>=0||b.upperRoot>=0||b.stages))return false;}
-        for(int i=0;i<s.policy.sequences.harmonyCount;++i){const auto& b=s.policy.sequences.harmonies[i];
+        const auto sequence=composition::indexedSequenceBinding(s.policy.sequences,static_cast<int>(w.id));
+        if(sequence.indexed){if(sequence.value&&sequence.value->independentPedal)return false;}
+        else for(int i=0;i<s.policy.sequences.harmonyCount;++i){const auto& b=s.policy.sequences.harmonies[i];
             if(b.id==static_cast<int>(w.id)&&b.independentPedal)return false;}
         return !(s.profile==composition::ProfileId::johnWilliams&&s.policy.pedal.enabled&&williamsPedalSource(w.id));
     }

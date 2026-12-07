@@ -1,0 +1,15 @@
+{
+  "reference": "71d9673",
+  "source_tree": "41304e0c10848ab057cf10759d0bcf54ecc1e6d5",
+  "exact_probe": "ExactProbe.cpp, -std=c++17 -O3 -DNDEBUG, temporary friend-access source copies only",
+  "frozen_custom_pod_sha256": "833543993dd6577a7b43afcba4dfc4e3d79529372583f88829c8bdfecd707419",
+  "date": "2026-12-07",
+  "kernel": "6.18.64",
+  "affinity": [
+    0,
+    1,
+    2
+  ],
+  "cpu_max": "200000 100000",
+  "clock": "namespace(implementation='clock_gettime(CLOCK_THREAD_CPUTIME_ID)', monotonic=True, adjustable=False, resolution=1e-09)"
+}

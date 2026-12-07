@@ -9,6 +9,7 @@ bool layerStrategy(const Settings& s)const
 const composition::HarmonicLayerBinding* layerBinding(const Settings& s)const
 {
  if(!layerStrategy(s)||current<0)return nullptr;
+ const auto indexed=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(W().id));if(indexed.indexed)return indexed.value;
  for(int i=0;i<s.policy.layers.harmonyCount;++i)if(s.policy.layers.harmonies[i].harmonyId==static_cast<int>(W().id))return &s.policy.layers.harmonies[i];return nullptr;
 }
 bool layerOwns(int output,const Settings& s)const

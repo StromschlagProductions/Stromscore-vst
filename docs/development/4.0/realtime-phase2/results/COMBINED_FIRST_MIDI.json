@@ -1,0 +1,57 @@
+{
+  "not_performance_evidence": "Other verification processes active; compare MIDI only here",
+  "results": [
+    {
+      "input": [
+        2,
+        0,
+        128,
+        48000,
+        16,
+        23,
+        0.5
+      ],
+      "digest": "13459164107153546209",
+      "same": true
+    },
+    {
+      "input": [
+        2,
+        2,
+        128,
+        48000,
+        16,
+        23,
+        0.5
+      ],
+      "digest": "16388158886483631142",
+      "same": true
+    },
+    {
+      "input": [
+        3,
+        0,
+        128,
+        48000,
+        16,
+        23,
+        0.5
+      ],
+      "digest": "4487325919948535494",
+      "same": true
+    },
+    {
+      "input": [
+        3,
+        2,
+        128,
+        48000,
+        16,
+        23,
+        0.5
+      ],
+      "digest": "13899510482473672139",
+      "same": true
+    }
+  ]
+}

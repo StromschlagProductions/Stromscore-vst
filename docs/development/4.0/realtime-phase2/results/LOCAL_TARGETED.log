@@ -1,0 +1,25 @@
+Test project /workspace/work/stromscore-4-build
+      Start 113: ProcessorOwnership
+ 1/10 Test #113: ProcessorOwnership ................   Passed    0.35 sec
+      Start 124: ProcessorCustomStyle
+ 2/10 Test #124: ProcessorCustomStyle ..............   Passed    3.83 sec
+      Start 130: ProcessorRoleReentry
+ 3/10 Test #130: ProcessorRoleReentry ..............   Passed    0.20 sec
+      Start 131: ProcessorTransport
+ 4/10 Test #131: ProcessorTransport ................   Passed    0.26 sec
+      Start 133: ProcessorHarmonicResponsiveness
+ 5/10 Test #133: ProcessorHarmonicResponsiveness ...   Passed    1.29 sec
+      Start 138: ProcessorMusicalMorphM6
+ 6/10 Test #138: ProcessorMusicalMorphM6 ...........   Passed    2.83 sec
+      Start 140: ProcessorHerrmann
+ 7/10 Test #140: ProcessorHerrmann .................   Passed    7.90 sec
+      Start 146: ProcessorExpression
+ 8/10 Test #146: ProcessorExpression ...............   Passed    0.87 sec
+      Start 147: ProcessorCcOutput
+ 9/10 Test #147: ProcessorCcOutput .................   Passed    3.19 sec
+      Start 151: ProcessorWilliamsMotifs
+10/10 Test #151: ProcessorWilliamsMotifs ...........   Passed    3.60 sec
+
+100% tests passed out of 10
+
+Total Test time (real) =  24.36 sec
