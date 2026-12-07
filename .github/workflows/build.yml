@@ -19,7 +19,7 @@ on:
         type: boolean
         default: false
       performance_check:
-        description: "Gepaarte Echtzeitmessung gegen 71d9673 (Performance-Phase 2)"
+        description: "Gezielte M6.2-Echtzeitregression gegen die abgenommene Referenz 121671b"
         type: boolean
         default: false
       test_scope:
@@ -99,7 +99,7 @@ jobs:
       - name: Eingefrorene Performance-Referenz vorbereiten
         if: inputs.performance_check
         shell: pwsh
-        run: python docs/development/4.0/realtime-regression/export_source.py 71d9673 rt-baseline
+        run: python docs/development/4.0/realtime-regression/export_source.py 121671b rt-baseline
 
       - name: Konfigurieren
         shell: pwsh
@@ -120,25 +120,7 @@ jobs:
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
-          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests PlanningQueryTests
-
-      - name: Performance-Vergleichsprozessoren bauen
-        if: inputs.performance_check
-        run: cmake --build build --config Release --parallel 2 --target RealtimeRegressionProbe RealtimeRegressionBaseline
-
-      - name: Gepaarte Echtzeitmessung gegen 71d9673
-        if: inputs.performance_check
-        shell: pwsh
-        run: python docs/development/4.0/realtime-regression/matrix.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe performance-validation --phase2
-
-      - name: Performance-Messdaten sichern
-        if: always() && inputs.performance_check
-        uses: actions/upload-artifact@v4
-        with:
-          name: Stromscore-Realtime-Regression
-          path: performance-validation
-          if-no-files-found: error
-          retention-days: 30
+          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -161,6 +143,8 @@ jobs:
       - name: Gezielte DEV-Funktionspruefung und harmonische Reaktionsfaehigkeit
         id: dev_tests
         if: env.TARGETED_DEV == 'true'
+        env:
+          STROMSCORE_M62_LISTENING: ${{ github.workspace }}/dev-validation/m62-listening
         # A DEV listening artifact may be inspected despite a failed regression.
         # The final gate keeps the run RED; failures are never reported as passed.
         continue-on-error: true
@@ -182,6 +166,24 @@ jobs:
           Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
           ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
           if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }
+
+      - name: Performance-Vergleichsprozessoren bauen
+        if: inputs.performance_check
+        run: cmake --build build --config Release --parallel 2 --target RealtimeRegressionProbe RealtimeRegressionBaseline
+
+      - name: Gezielte Echtzeitmessung gegen 121671b
+        if: inputs.performance_check
+        shell: pwsh
+        run: python docs/development/4.0/morph-m62/performance_check.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe performance-validation dev-validation/m62-listening/M62-vorbereitet.stromscore-field
+
+      - name: Performance-Messdaten sichern
+        if: always() && inputs.performance_check
+        uses: actions/upload-artifact@v4
+        with:
+          name: Stromscore-Realtime-Regression
+          path: performance-validation
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Node fuer echten LIVE-Verbindungstest bereitstellen
         if: env.TARGETED_DEV == 'true'
