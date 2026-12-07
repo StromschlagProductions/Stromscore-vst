@@ -2,7 +2,7 @@
 // One harmonic projection, existing PPQ origin, dispatcher and physical owners.
 struct MusicalMorph {
     composition::CustomMorphRequest customRequest;
-    bool active=false;
+    bool active=false,customHarmonicActive=false;
     int corridor=0,bass=0,stock=0;unsigned retire=0,sequenceDirty=0,layerDirty=0;
     Wendung harmony{};
     musicaltime::Tick bassEnteredAt{};
@@ -150,19 +150,32 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
 bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
 {
     if(s.customField){
+        // HARMONIE HALTEN freezes the actually performed projection, not the
+        // unmodified captured endpoint. The button is still a user override.
+        if(s.customMorphHold){musicalMorphPending=false;return false;}
         const auto desired=s.musicalMorphing?s.customMorph.at(curX,curY):composition::CustomMorphRequest{};
-        if(desired==musicalMorph.customRequest){musicalMorphPending=false;return false;}
+        const bool eligible=desired.harmony.count&&locked.valid&&s.padPattern==PadAuto&&s.follow[kFlaeche]
+            &&activeFavorite.valid()&&(activeFavorite.id==desired.from||activeFavorite.id==desired.to);
+        if(desired==musicalMorph.customRequest&&eligible==musicalMorph.customHarmonicActive){musicalMorphPending=false;return false;}
         musicalMorphPending=true;
         if(!chase&&!isChangePoint(locate(time),s))return false;
+        const auto before=W();
         const int beforePad=choosePad(s),beforeBass=chooseBass(s,locate(time).phrase);
-        musicalMorph.customRequest=desired;musicalMorphPending=false;
+        musicalMorph.customRequest=desired;musicalMorph.customHarmonicActive=eligible;musicalMorphPending=false;
+        if(eligible){musicalMorph.harmony=lockedProjection;
+            for(int i=0;i<desired.harmony.count;++i)musicalMorph.harmony.ch[i].type=desired.colours[i];}
         const int afterPad=choosePad(s),afterBass=chooseBass(s,locate(time).phrase);
         if(beforePad==PadHeld&&afterPad!=PadHeld)musicalMorph.retire|=1u;
         if(bassOut(beforeBass)==OutBassLong&&bassOut(afterBass)==OutBassShort)musicalMorph.retire|=2u;
-        // This is a performer change, not a harmonic/scene restart. Existing
-        // stock transfer and onset queries acquire it; motives, independent
-        // figures, ARP phrasing and harmonic voicings keep their own state.
-        return false;
+        bool harmonic=false;const auto& after=W();
+        for(int i=0;i<after.n;++i)harmonic|=before.ch[i].type!=after.ch[i].type;
+        if(!harmonic)return false;
+        // Same saved ordered roots, bass anchors and durations: retain the
+        // existing PPQ phase. Only the prepared colour intention changes.
+        planValid=dispositionValid=false;authoredRhythmCache={};
+        const auto p=locate(time);rememberHarmonicEntry(time,current,s,p.chordIdx);
+        reconcileMorphForeground(p,s,offset,out);
+        return true;
     }
     const bool firstInput=!musicalMorphPoint;
     const bool unrestChanged=musicalMorphPoint&&(*musicalMorphPoint)[2]!=s.z;
@@ -260,6 +273,32 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
 }
 voiceleading::ChordVoicing morphVoicing(voiceleading::ChordVoicing original,const Settings& s,int output)const
 {
+    if(musicalMorph.customHarmonicActive){
+        if(output!=OutPadLong||!heardHarmony.pad.n)return original;
+        const auto p=locate(nowTime);const auto& slot=musicalMorph.customRequest.harmony.slots[p.chordIdx];
+        if(slot.family<0)return original;
+        const auto& f=composition::morphing::families[slot.family];
+        const auto chord=chordFor(p,kFlaeche,s);const int root=(s.key+chord.root)%12;
+        if(heardHarmony.root!=root)return original;
+        const int oct=12*octaveOf(output);auto previous=heardHarmony.pad;for(int i=0;i<previous.n;++i)previous.notes[i]-=oct;
+        const auto cap=outputDescription(s,output).track.instrument;const int lo=cap.range.low-oct,hi=cap.range.high-oct;
+        voiceleading::VoiceBinding binding;
+        int before=-1,after=-1;
+        for(int i=0;i<f.colourCount;++i){if(f.colours[i]==heardHarmony.type)before=i;if(f.colours[i]==chord.type)after=i;}
+        int oldGuide=-1;
+        for(int i=0;i<numActive;++i)if(active[i].out==output){const int n=active[i].note-oct,pc=(n-root+1200)%12;
+            if(before>=0&&pc==f.guides[before])oldGuide=n;
+            if((f.commonMask&(1u<<pc))&&n>=lo&&n<=hi&&voiceleading::contains(previous,n)&&binding.required.n<6)binding.required.notes[binding.required.n++]=n;
+        }
+        if(oldGuide>=0&&after>=0&&f.guides[after]>=0)for(int i=0;i<original.n;++i)if((original.notes[i]-root+1200)%12==f.guides[after]){
+            int nearest=original.notes[i];for(int n=lo;n<=hi;++n)if((n-root+1200)%12==f.guides[after]&&std::abs(n-oldGuide)<std::abs(nearest-oldGuide))nearest=n;
+            original.notes[i]=nearest;break;
+        }
+        // Existing voicing search and physical claim transfer retain common
+        // sounding MIDI keys, subject to the actual instrument capabilities.
+        const auto result=voiceleading::lead(original,previous,lo,hi,-1,-1,&binding);
+        return result.n?result:original;
+    }
     if(!musicalMorph.active||locked.valid||output!=OutPadLong||!heardHarmony.pad.n)return original;
     // Authored register/held-tone geometry is already resolved by planHarmony.
     // Never reinterpret it as a generic close voicing while crossing a family.

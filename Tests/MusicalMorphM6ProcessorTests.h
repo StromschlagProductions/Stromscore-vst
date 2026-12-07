@@ -1,6 +1,7 @@
 // Actual MERKEN/APVTS documents, immutable publication, project/file persistence
 // and the same real MIDI-file export used by users.
 static int testMusicalMorphM6Processor(){
+ testCustomHarmonicMorphProcessor();
  using namespace stromscore;using namespace stromscore::composition;using namespace stromscore::customstyle;
  auto heard=[](int style,float y){auto processor=std::make_unique<StromscoreProcessor>();auto& p=*processor;FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;p.setPlayHead(&host);p.prepareToPlay(48000,512);
   setParam(p,"komponist",style);setParam(p,"aufbau",0);setParam(p,"faerbung",.3f);setParam(p,"intensitaet",y);setParam(p,"unruhe",0);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;midi.ensureSize(65536);
@@ -8,6 +9,10 @@ static int testMusicalMorphM6Processor(){
  const auto a=heard(0,.2f),b=heard(3,.85f),c=heard(7,.2f),d=heard(6,.5f),e=heard(4,.85f);
  Library library;auto& field=library.fields[0];field.name="M6 gemischtes Merkfeld";field.points={{"Neutral",.1f,.1f,false,a},{"Williams",.9f,.1f,false,b},{"Pop",.45f,.85f,false,c},{"Goldsmith",.9f,.9f,false,d},{"Morricone",.05f,.8f,false,e}};
  field.morph=prepareCustomMorph(field.points);CHECK(!field.morph.edges.empty());juce::String error;Library decoded;auto tree=libraryState(library);CHECK(libraryFromState(tree,decoded,error));CHECK(morphState(decoded.fields[0].morph).isEquivalentTo(morphState(field.morph)));
+ // Existing version-1 texture documents upgrade without silently activating
+ // harmonic relationships, and remain stable on the next save/load.
+ {auto legacyLibrary=library;auto& legacyField=legacyLibrary.fields[0];legacyField.morph=prepareCustomMorph(legacyField.points,false,1);auto legacyTree=libraryState(legacyLibrary);auto saved=legacyTree.getChildWithName("FIELD").getChildWithName("MORPH");saved.setProperty("version",1,nullptr);saved.removeProperty("harmonic",nullptr);
+  CHECK(libraryFromState(legacyTree,decoded,error)&&decoded.fields[0].morph.fingerprint&&!decoded.fields[0].morph.harmonyEnabled);auto upgraded=libraryState(decoded);CHECK(libraryFromState(upgraded,decoded,error)&&!decoded.fields[0].morph.harmonyEnabled);}
  // Name-only edits retain the cache; position/order/material changes invalidate.
  auto renamed=library;renamed.fields[0].points[0].name="Neuer Name";CHECK(libraryFromState(libraryState(renamed),decoded,error)&&decoded.fields[0].morph.fingerprint);
  auto moved=library;moved.fields[0].points[0].x+=.001f;CHECK(libraryFromState(libraryState(moved),decoded,error)&&!decoded.fields[0].morph.fingerprint);

@@ -29,6 +29,8 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
     f.sourceSignature=customHarmonyReferenceHash(f.idea.profile,f.idea.borrowed);
     f.harmony.valid=true;f.harmony.custom=s.custom;f.harmony.profile=s.profile;f.harmony.source=W().id;
     f.harmony.customContent=f.idea.customContent;f.harmony.count=W().n;
+    if(locked.valid)f.harmony.colourFamilies=locked.colourFamilies;
+    if(musicalMorph.customHarmonicActive)for(int i=0;i<W().n;++i){const int family=musicalMorph.customRequest.harmony.slots[i].family;if(family>=0)f.harmony.colourFamilies[i]=static_cast<unsigned char>(family+1);}
     for(int i=0;i<W().n;++i){auto c=W().ch[i];c.type=coloredChordType(c.type,s.z,W().coloration);
         if(i==curChord&&c.root==curRoot)c.type=curType;
         f.harmony.chords[i]=c;}
@@ -192,6 +194,7 @@ std::array<bool,3> favoriteSequenceContinuations(const composition::CustomIdenti
 }
 void resolveFavoriteInput(Settings& s,const Transport& t,EventList& out)
 {
+    s.customMorphHold=s.customField&&s.harmonyLock;
     s.customAddressX=s.x;s.customAddressY=s.y;
     const auto desired=s.customField&&(!s.customSelectionAvailable||s.harmonyLock)&&activeFavorite.valid()?activeFavorite:s.customField?s.favorite:composition::CustomIdentity{};
     const bool validTime=std::isfinite(t.ppq)&&std::abs(t.ppq)<=1.e9&&std::isfinite(t.bpm)&&t.bpm>0&&std::isfinite(t.sampleRate)&&t.sampleRate>0;

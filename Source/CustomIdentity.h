@@ -36,6 +36,8 @@ inline uint64_t customFamilyHash(const CustomIdentity& f)
 {
     MaterialHash h;h.add(f.sourceSignature);h.add(static_cast<int>(f.idea.profile));h.add(f.idea.custom);h.add(static_cast<int>(f.idea.harmony));
     for(int i=0;i<f.harmony.count;++i){const auto& c=f.harmony.chords[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);}
+    // Existing identities retain their hashes when no derived-colour proof exists.
+    for(int i=0;i<f.harmony.count;++i)if(f.harmony.colourFamilies[i]){h.add(0x434f4c52);h.add(i);h.add(f.harmony.colourFamilies[i]);}
     h.add(f.idea.pad);h.add(f.idea.bass);h.add(f.idea.arp);h.add(f.idea.group);
     for(int id:f.idea.layers)h.add(id);for(int id:f.idea.sequences)h.add(id);
     for(auto m:f.performed){h.add(static_cast<int>(m.kind));h.add(m.id);h.add(m.content);}

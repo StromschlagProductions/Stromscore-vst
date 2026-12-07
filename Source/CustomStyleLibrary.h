@@ -95,9 +95,10 @@ inline bool materialFromState(const juce::ValueTree& t,CustomIdentity& f,juce::S
     error=validate(f);return error.isEmpty();
 }
 inline juce::ValueTree morphState(const composition::CustomMorphPreparation& plan){
-    juce::ValueTree t("MORPH");t.setProperty("version",1,nullptr);t.setProperty("fingerprint",hex(plan.fingerprint),nullptr);
+    juce::ValueTree t("MORPH");t.setProperty("version",2,nullptr);t.setProperty("fingerprint",hex(plan.fingerprint),nullptr);t.setProperty("harmonic",plan.harmonyEnabled,nullptr);
     for(const auto& e:plan.edges){juce::ValueTree edge("EDGE");edge.setProperty("from",e.from,nullptr);edge.setProperty("to",e.to,nullptr);edge.setProperty("id",hex(e.id),nullptr);
-        for(const auto& v:e.states){juce::ValueTree state("STOCK");state.setProperty("bass",v.bass,nullptr);state.setProperty("pad",v.pad,nullptr);edge.addChild(state,-1,nullptr);}t.addChild(edge,-1,nullptr);}return t;
+        for(const auto& v:e.states){juce::ValueTree state("STOCK");state.setProperty("bass",v.bass,nullptr);state.setProperty("pad",v.pad,nullptr);edge.addChild(state,-1,nullptr);}
+        for(int i=0;i<e.harmony.count;++i){const auto& h=e.harmony.slots[i];juce::ValueTree slot("HARMONY");slot.setProperty("root",h.chord.root,nullptr);slot.setProperty("type",h.chord.type,nullptr);slot.setProperty("bars",h.chord.bars,nullptr);slot.setProperty("bass",h.chord.bass,nullptr);slot.setProperty("family",h.family,nullptr);slot.setProperty("first",h.first,nullptr);slot.setProperty("last",h.last,nullptr);edge.addChild(slot,-1,nullptr);}t.addChild(edge,-1,nullptr);}return t;
 }
 inline juce::ValueTree libraryState(const Library& l){
     juce::ValueTree t("CUSTOM_LIBRARY");t.setProperty("version",1,nullptr);t.setProperty("ppq",960,nullptr);t.setProperty("active",l.active,nullptr);
@@ -116,8 +117,15 @@ inline bool libraryFromState(const juce::ValueTree& t,Library& l,juce::String& e
             // Cache validation/reconstruction is strictly on the document writer.
             // A stale/unknown/tampered derived cache falls back to regular play.
             const auto saved=child.getChildWithName("MORPH");int plans=0;for(auto c:child)plans+=c.hasType("MORPH");
-            if(plans==1&&static_cast<int>(saved.getProperty("version",0))==1&&number(saved,"fingerprint")==composition::customMorphFingerprint(f.points)){
-                auto prepared=composition::prepareCustomMorph(f.points);if(morphState(prepared).isEquivalentTo(saved))f.morph=std::move(prepared);
+            if(plans==1){const int version=saved.getProperty("version",0);
+                if(version==2&&number(saved,"fingerprint")==composition::customMorphFingerprint(f.points)){
+                    auto prepared=composition::prepareCustomMorph(f.points,static_cast<bool>(saved.getProperty("harmonic",true)));if(morphState(prepared).isEquivalentTo(saved))f.morph=std::move(prepared);
+                }else if(version==1&&number(saved,"fingerprint")==composition::customMorphFingerprint(f.points,1)){
+                    // Read an existing M6.1 document once, off-thread. Preserve
+                    // its exact textures; harmonic expansion needs the button.
+                    auto legacy=morphState(composition::prepareCustomMorph(f.points,false,1));legacy.setProperty("version",1,nullptr);legacy.removeProperty("harmonic",nullptr);
+                    if(legacy.isEquivalentTo(saved))f.morph=composition::prepareCustomMorph(f.points,false);
+                }
             }
             result.fields.push_back(std::move(f));
         }else{error="Unbekannter Bibliothekseintrag";return false;}}

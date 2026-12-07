@@ -92,7 +92,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 struct Settings
 {
     bool musicalMorphing=true; // Internal test seam; no host parameter/preset control.
-    bool customField=false,customSelectionAvailable=true;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;composition::CustomMorphRequest customMorph;
+    bool customField=false,customSelectionAvailable=true,customMorphHold=false;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;composition::CustomMorphRequest customMorph;
     composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
     composition::FreeCompositionPolicy policy = *composition::policyForProfile(composition::ProfileId::neutral); // Internal scene policy; no host parameter or preset switch.
     bool melodyLegato = true, melodyMotif = true;
@@ -885,7 +885,7 @@ public:
 private:
     static bool sameSettings(const Settings& a,const Settings& b)
     {
-        if(a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
+        if(a.customMorphHold!=b.customMorphHold||a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
         if(a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
             ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount)return false;
@@ -1060,7 +1060,7 @@ private:
     {
         // Rendering requires an initialized selection; never clamp an invalid index to template 0.
         assert(hasWendung());
-        if(locked.valid)return lockedProjection;
+        if(locked.valid)return musicalMorph.customHarmonicActive?musicalMorph.harmony:lockedProjection;
         if(musicalMorph.active)return musicalMorph.harmony;
         return current==kCustomWendung?custom:wendungTable(genre,lastProfile)[current];
     }
@@ -3184,7 +3184,7 @@ private:
         const int index = p.chordIdx * 2 + (p.passing ? 1 : 0);
         unavailablePad = harmonicPlan.slots[static_cast<size_t> (index)].unavailable;
         const auto original=entryVoicingValid&&index==entryVoicingIndex?entryVoicing.pad:harmonicPlan.slots[static_cast<size_t> (index)].pad;
-        if(musicalMorph.active)return morphVoicing(original,s,output);
+        if(musicalMorph.active||musicalMorph.customHarmonicActive)return morphVoicing(original,s,output);
         lastDisposition={};lastDisposition.notes=original;
         if(s.genre!=GenrePopRock||!s.policy.chords.enabled||s.padPattern!=PadAuto||!on[kFlaeche]||s.scene||s.sceneBars>0
             ||manualEndTime.has_value()||s.endRequested||(s.automaticDevelopment?p.passing:s.passing)||padShy||peak||padGrow||W().id==WendungId::popDrahtseil)return original;
@@ -3247,7 +3247,7 @@ private:
         };
         // A finite-polyphony instrument must not steal a bound common tone when
         // transiently receiving the old and new chords at the same sample.
-        if(orderedSource||favoriteReconciling||musicalMorph.active)releaseObsolete();
+        if(orderedSource||favoriteReconciling||musicalMorph.active||musicalMorph.customHarmonicActive)releaseObsolete();
         const bool saved = extendOnly;
         if (o == OutPadLong && (!peak||sequenceStrategy(s))) extendOnly = true;
         const auto chord = chordFor (p, kFlaeche, s);

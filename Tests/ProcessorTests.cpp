@@ -218,6 +218,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "MusicalMorphM3ProcessorTests.h"
 #include "MusicalMorphM4ProcessorTests.h"
 #include "MusicalMorphM5ProcessorTests.h"
+#include "CustomHarmonicMorphProcessorTests.h"
 #include "MusicalMorphM6ProcessorTests.h"
 #include "MusicalOpeningProcessorTests.h"
 #include "AlternativeProcessorTests.h"
