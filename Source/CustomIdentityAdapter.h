@@ -25,7 +25,9 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
     f.idea.valid=true;f.idea.profile=lastProfile;f.idea.genre=genre;f.idea.custom=s.custom;
     f.idea.customContent=s.custom?customInterpretationContent(s):0;
     f.idea.harmony=W().id;f.idea.borrowed=s.custom&&style>=0?SW().id:W().id;
-    f.x=curX;f.y=curY;f.z=s.z;f.seed=sceneSeed;f.seedReference=s.seed;
+    // A CUSTOM point's address is not the source's performed musical context.
+    // Keep the real artist intensity/register when recalling a derived snapshot.
+    f.x=activeFavorite.valid()?s.x:curX;f.y=activeFavorite.valid()?s.y:curY;f.z=s.z;f.seed=sceneSeed;f.seedReference=s.seed;
     f.sourceSignature=customHarmonyReferenceHash(f.idea.profile,f.idea.borrowed);
     f.harmony.valid=true;f.harmony.custom=s.custom;f.harmony.profile=s.profile;f.harmony.source=W().id;
     f.harmony.customContent=f.idea.customContent;f.harmony.count=W().n;

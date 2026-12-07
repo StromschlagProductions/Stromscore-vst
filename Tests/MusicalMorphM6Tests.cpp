@@ -22,7 +22,7 @@ static std::vector<Row> play(const std::vector<Point>& points,int block,int grid
   int owner=0;float best=1e20f;for(int i=0;i<int(points.size());++i){const float dx=points[i].x-s.x,dy=points[i].y-s.y;if(dx*dx+dy*dy<best){best=dx*dx+dy*dy;owner=i;}}
   s.favorite=points[owner].material;out->clear();{NoAllocations guard;s.customMorph=composition::queryCustomMorph(points,plan,owner,s.x,s.y);g->process({true,q,100,48000},s,n,*out);}CHECK(!out->overflow);
   for(int i=0;i<out->size;++i){auto e=out->events[i];result.emplace_back(at+e.offset,e.type,e.channel,e.note,e.velocity,e.out);if(e.type)continue;int& balance=ledger[e.channel-1][e.note];if(e.velocity){CHECK(!balance);balance=1;}else{CHECK(balance);balance=0;}}
-  if(grid==0&&!manual&&follow&&q>=8&&q<8.375){CHECK(g->customIdentityInUse()==first.id);CHECK(ExecutionTestAccess::bass(*g)==BassHalf);observedHalf=true;auto f=g->captureCustomIdentity(s);if(f.valid()&&f.idea.bass==BassHalf){CHECK(f.id==composition::customIdentityHash(f));capturedHalf=true;}}
+  if(grid==0&&!manual&&follow&&q>=8&&q<8.375){CHECK(g->customIdentityInUse()==first.id);CHECK(ExecutionTestAccess::bass(*g)==BassHalf);observedHalf=true;auto f=g->captureCustomIdentity(s);if(f.valid()&&f.idea.bass==BassHalf){CHECK(f.id==composition::customIdentityHash(f));CHECK(f.x==first.x&&f.y==first.y);capturedHalf=true;}}
   if(grid==0&&!manual&&follow&&q>=8.75&&q<9)beforeHeld=g->customObservationSerial();
   if(grid==0&&!manual&&follow&&q>=9&&q<9.375){auto f=g->captureCustomIdentity(s);CHECK(f.valid()&&f.idea.bass==BassHeld);if(q==9)CHECK(beforeHeld!=g->customObservationSerial());}
   CHECK(composition::customIdentityHash(points[0].material)==first.id);at+=n;

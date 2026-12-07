@@ -1,0 +1,6 @@
+#include "ScoreEngine.h"
+#include <memory>
+#include <iostream>
+using namespace stromscore;
+struct P{float x,y;composition::CustomIdentity material;};
+int main(){Settings s;s.seed=23;s.x=.3f;s.y=.2f;s.key=2;s.automaticDevelopment=true;auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();for(int at=0;at<16*28800;at+=512){out->clear();g->process({true,at/28800.,100,48000},s,512,*out);}auto a=g->captureCustomIdentity(s);selectStyle(s,composition::ProfileId::johnWilliams);s.y=.85f;g->reset();for(int at=0;at<16*28800;at+=512){out->clear();g->process({true,at/28800.,100,48000},s,512,*out);}auto b=g->captureCustomIdentity(s);std::vector<P> p{{.1f,.1f,a},{.9f,.1f,b}};auto plan=composition::prepareCustomMorph(p);s={};s.customField=true;s.key=2;s.seed=23;s.automaticDevelopment=true;s.favorite=a;g->reset();for(int at=0;at<9*28800;){int n=std::min({512,9*28800-at,3600-at%3600});auto q=at/28800.;s.x=q<7.375?.1f:.38f;s.y=.1f;s.customMorph=composition::queryCustomMorph(p,plan,0,s.x,s.y);out->clear();g->process({true,q,100,48000},s,n,*out);at+=n;}auto f=g->captureCustomIdentity(s);std::cout<<"actual source x/y="<<a.x<<'/'<<a.y<<" captured x/y="<<f.x<<'/'<<f.y<<" heard bass="<<f.idea.bass<<'\n';return f.x==a.x&&f.y==a.y?0:1;}

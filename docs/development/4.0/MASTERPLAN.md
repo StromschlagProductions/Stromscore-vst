@@ -170,3 +170,8 @@ Verbindliche Bezeichnung **DICHTE**; PRÄSENZ ist nur noch der historische Arbei
 Drei abschließende gezielte Gruppen bestanden; bereits bestandene unveränderte GUI-/100-%-ALT-/Lock-Prüfungen wiederverwendet. 32 bytegleiche 100-%-Referenzfälle, 128 echte Dichte-Produktionsfassungen aller acht Stile, maximale Y/Z bei 0 %, vollständige Motive und harmonische Komponenten, Automation/Transport/Blockgrößen/Register/Notenbilanz. Keine vollständigen CI-/Windows-/Sanitizerzyklen oder Installationspakete. Musikalische Hörabnahme weiterhin offen.
 
 Bereit für Auftrag 08 – MERKEN und Custom Style Builder. Noch keine Implementierung dieses Folgeauftrags; Expression, Remote und weitere vorgemerkte Funktionen bleiben unverändert im Fahrplan.
+
+
+## Vormerkung nach M6.2: ORCHESTRAL COLOURS
+
+Später die musikalische Machbarkeit optionaler Tremolo- und Glissando-Rollen (Harfe und weitere geeignete Instrumente) anhand vorhandenen Materials untersuchen. Seltene dramaturgische Einsätze, keine mechanische Wiederholung. Vorhandene DRUMS auf Kanal10 berücksichtigen;11/12 sind mögliche zusätzliche Ausgänge, keine beschlossene Belegung. [Projektentscheidung und Grenzen](ACCEPTED_REFERENCE_121671b.md). In M6.2 keine Implementierung; ebenso kein Vorgriff auf M6.3 oder M7.

@@ -26,7 +26,7 @@ Der vorbereitete Cache enthält die konkreten Slotabsichten und ist mit dem gesp
 
 ## Prüfstand
 
-Die neuen gezielten Tests prüfen tatsächlich gespielte und gemerkte Barry-Endpunkte, gleiche Ursprungs-ID mit anderer gehörter Farbe sowie vollständige Zweiklangfolgen mit unterschiedlichen Herkunftsprofilen. Zwölf Tonarten, alle Wechselraster, Swing, Richtungsumkehr, schnelle Sprünge, Hold, manuelle Eingriffe, Follow, eingeschränktes Register, geteilte MIDI-Kanäle, Seek, Blockgrößen, unveränderte Quellen und physische Note-on/off-Bilanz sind enthalten. Produktionspfad und Export werden gesondert geprüft; endgültige Belege und Performance-Messungen folgen im Abschlussbericht.
+Die neuen gezielten Tests prüfen tatsächlich gespielte und gemerkte Barry-Endpunkte, gleiche Ursprungs-ID mit anderer gehörter Farbe sowie vollständige Folgen aus zwei Akkorden mit unterschiedlichen Herkunftsprofilen. Zwölf Tonarten, alle Wechselraster, Swing, Richtungsumkehr, schnelle Sprünge, Hold, manuelle Eingriffe, Follow, eingeschränktes Register, geteilte MIDI-Kanäle, Seek, Blockgrößen, unveränderte Quellen und physische Note-on/off-Bilanz sind enthalten. Produktionspfad und Export werden gesondert geprüft; endgültige Belege und Performance-Messungen folgen im Abschlussbericht.
 
 ## Grenzen und Stopp
 
@@ -37,3 +37,10 @@ Noch keine Übergänge zwischen unterschiedlichen harmonischen Phasenmodellen, k
 Die reine laufende Projektion wäre beim Wiederherstellen eines gehaltenen CUSTOM-Projekts unzureichend: Der bisherige gehaltene Favorit enthielt noch die native Endpunktfarbe. Beim bewussten Aktivieren von HARMONIE HALTEN wird deshalb der tatsächlich gehörte Zwischenklang in den vorhandenen gehaltenen Favoriten übernommen, einschließlich validierter Farbfamilien-Provenienz. Die Feldpunkte bleiben unverändert. Kein zweiter Hold-Speicher, keine zusätzliche Zeitbasis, keine neue Szene, keine erzwungene Artikulation. Ein zusätzlicher echter Prozessor-Projektrundlauf prüft genau diesen Fall.
 
 Die portable Farbfamilien-Provenienz wird im Dokument und im Identitätshash durch den bestehenden stabilen Familiennamen beschrieben. Ein kompakter Index ist ausschließlich die daraus abgeleitete Laufzeitdarstellung. Eine spätere Umordnung der Familientabelle ändert damit nicht die musikalische Identität gespeicherter Zwischenklänge. Unbekannte Familiennamen werden beim Laden abgewiesen; die Prüfung liegt außerhalb des Audiothreads. Der gezielte Prozessor-Test prüft dies einschließlich positiver Projektrundläufe.
+
+
+### Tatsächlicher Quellkontext beim Merken
+
+Ein gezielter Produktionspfad-Vergleich zeigte einen unmittelbar zugehörigen M6-Erfassungsfehler: Bei einer abgeleiteten Spielart wurden die frei gewählten CUSTOM-Punktkoordinaten als musikalischer Quellkontext gespeichert. Reproduktion: tatsächliche QuelleX/Y=30/20, Feldposition38/10, gemerkter BassHalbe; zuvor enthielt der Snapshot fälschlich38/10. Beim Wiederaufruf konnte damit eine andere Intensität bzw. Registerpräferenz entstehen. `captureCustomIdentity()` übernimmt bei aktiver gespeicherter Quelle jetzt deren tatsächlich verwendete musikalische Koordinaten, getrennt von der Feldadresse. Danach wird korrekt30/20 gespeichert. Normale Stilaufnahmen behalten weiterhin ihre tatsächliche laufende XYZ-Position. Bestehende gespeicherte Favoriten werden nicht nachträglich umgedeutet.
+
+Dies verändert keine laufende Morphing-Tonfolge. Neu gemerkte Zwischenstände und der davon abhängige gehaltene Projektzustand behalten ihren wirklichen Quellkontext. Neue Assertions prüfen sowohl die tatsächlich gehörte rhythmische Zwischenstufe als auch HARMONIE HALTEN und Projektneuladung. Vorher-/Nachherbeleg und ausführbarer Diagnosequelltext sind erhalten.
