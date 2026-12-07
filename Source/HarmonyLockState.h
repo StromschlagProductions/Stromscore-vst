@@ -5,7 +5,7 @@ inline juce::ValueTree harmonyLockState(const stromscore::LockedHarmony& materia
     state.setProperty("profile",static_cast<int>(material.profile),nullptr);state.setProperty("source",static_cast<int>(material.source),nullptr);
     state.setProperty("custom",material.custom,nullptr);state.setProperty("customContent",juce::String::toHexString(static_cast<juce::int64>(material.customContent)),nullptr);
     for(int i=0;i<material.count;++i){const auto& c=material.chords[static_cast<size_t>(i)];juce::ValueTree slot("CHORD");
-        slot.setProperty("root",c.root,nullptr);slot.setProperty("type",c.type,nullptr);slot.setProperty("bars",c.bars,nullptr);slot.setProperty("bass",c.bass,nullptr);if(material.colourFamilies[i])slot.setProperty("colourFamily",material.colourFamilies[i],nullptr);state.addChild(slot,-1,nullptr);}
+        slot.setProperty("root",c.root,nullptr);slot.setProperty("type",c.type,nullptr);slot.setProperty("bars",c.bars,nullptr);slot.setProperty("bass",c.bass,nullptr);if(material.colourFamilies[i])slot.setProperty("colourFamily",juce::String(stromscore::composition::morphing::families[material.colourFamilies[i]-1].id),nullptr);state.addChild(slot,-1,nullptr);}
     return state;
 }
 inline stromscore::LockedHarmony harmonyLockFromState(const juce::ValueTree& state)
@@ -17,8 +17,11 @@ inline stromscore::LockedHarmony harmonyLockFromState(const juce::ValueTree& sta
     if(result.count<1||result.count>kCatalogChordSlots)return {};
     for(int i=0;i<result.count;++i){const auto slot=state.getChild(i);if(!slot.hasType("CHORD"))return {};
         result.chords[static_cast<size_t>(i)]={static_cast<int>(slot.getProperty("root",-1)),static_cast<int>(slot.getProperty("type",-1)),static_cast<int>(slot.getProperty("bars",0)),static_cast<int>(slot.getProperty("bass",-2))};}
-    for(int i=0;i<result.count;++i){const int family=state.getChild(i).getProperty("colourFamily",0);
-        if(family<0||family>static_cast<int>(std::size(composition::morphing::families)))return {};result.colourFamilies[i]=static_cast<unsigned char>(family);}
+    for(int i=0;i<result.count;++i)if(state.getChild(i).hasProperty("colourFamily")){
+        const auto id=state.getChild(i).getProperty("colourFamily").toString();
+        for(size_t n=0;n<std::size(composition::morphing::families);++n)if(id==composition::morphing::families[n].id)result.colourFamilies[i]=static_cast<unsigned char>(n+1);
+        if(!result.colourFamilies[i])return {};
+    }
     result.valid=true;if(!validLockedHarmony(result))return {};
     Settings context;selectStyle(context,result.profile);
     if(result.custom?result.source!=WendungId::custom:wendungIndex(context.genre,result.source,result.profile)<0)return {};
