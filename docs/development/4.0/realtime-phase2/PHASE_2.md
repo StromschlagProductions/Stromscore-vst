@@ -13,3 +13,9 @@ Weitere Reserven für schwächere Live-Laptops untersuchen. Ausgangsbasis71d9673
 Zunächst unveränderliche harmonische Bindungen untersuchen, bevor umfangreiche Zustands-Caches erwogen werden. Kontextprüfung und Schichtzugriff durchlaufen die gleichen statischen Bindungslisten millionenfach. Ein vorberechneter Index kann diese Arbeit vermeiden, ohne ein musikalisches Ergebnis oder eine Lebensdauer zu speichern. Dynamische/abweichende Policy-Daten müssen weiterhin korrekt über den vollständigen ursprünglichen Pfad ausgewertet werden.
 
 Abfrageübergreifende Motiv-/Einsatz-Caches werden nicht allein durch unverändertes XY autorisiert: Aufnahmepräfix, Harmoniehistorie, Phrasen-/Eintrittsposition, Stimme, Rollenkonflikte und Variantenplanung können sich unabhängig davon ändern. Umfang und Nutzen erst messen; keine zusätzliche Zustandsarchitektur vorsorglich einführen.
+
+## Dritter nachgewiesener Engpass
+
+Nach den ersten beiden Korrekturen bleiben bei Herrmann6,72Millionen volle Passing-Harmonieprüfungen im Beispiel. `locate` berechnet die Eignung vor `freeTransition`, obwohl dessen bestehende Intensitätsbedingung in diesen Fällen ohnehin einen direkten Übergang verlangt. Die unveränderte musikalische Bedingung wird jetzt zuerst ausgewertet; `motifHarmonyKey` verwendet dieselbe Kurzschlussreihenfolge. Keine neue Schwelle und keine globale Änderung von `allowsPassingHarmony` (insbesondere unabhängige Pedalregeln bleiben erhalten). 1.620 exakte Noten-/CC-Vergleiche inklusive unmittelbarer Nachbarn der bestehenden0,6-Grenze bestanden.
+
+Der Zwischenlauf47875798487 aufbd5c037 wurde vor einem Paketabschluss abgebrochen, damit nur ein gemeinsamer finaler Prüfbau geliefert wird. Vollständige Messdaten des Zwei-Korrekturen-Standes liegen unter results/TWO_FIXES. Abschließende Quellen werden jetzt eingefroren; weitere Runtime-Optimierungen sind in diesem Paket nicht vorgesehen.

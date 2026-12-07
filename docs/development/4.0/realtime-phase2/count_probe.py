@@ -23,4 +23,5 @@ if not old:
  # PluginProcessor.cpp is already defined, so its original archive member is
  # not extracted. Common JUCE/editor objects stay unchanged.
  link.insert(link.index('Stromscore_artefacts/Release/libStromscore_SharedCode.a'),str(obj))
+link=[a for a in link if not a.startswith('-flto')];link.insert(1,'-flto=2')
 subprocess.run(link,cwd=build,check=True)

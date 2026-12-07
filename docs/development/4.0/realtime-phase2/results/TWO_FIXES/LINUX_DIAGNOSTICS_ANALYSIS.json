@@ -1,0 +1,1186 @@
+[
+  {
+    "file": "2-0-before",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1810.552,
+      "wall": 1813.107,
+      "cycles": 0,
+      "q": 0,
+      "x": 0.1700000018,
+      "y": 0.3350000083,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "2-5-before",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1959.656,
+      "wall": 1969.089,
+      "cycles": 0,
+      "q": 0,
+      "x": 0.1700000018,
+      "y": 0.3350000083,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "6-2-before",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 2217.083,
+      "wall": 2219.955,
+      "cycles": 0,
+      "q": 59.81333333,
+      "x": 0.3465305567,
+      "y": 0.112804614,
+      "harmony": 58,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": [
+      {
+        "block": 26916,
+        "cpu_us": 2217.083,
+        "user_us": 2217.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-4-before",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 2335.138,
+      "wall": 2338.265,
+      "cycles": 0,
+      "q": 5.697777778,
+      "x": 0.164006412,
+      "y": 0.3615810871,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": [
+      {
+        "block": 1282,
+        "cpu_us": 2335.138,
+        "user_us": 2335.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-2-before",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 3239.2,
+      "wall": 3244.249,
+      "cycles": 0,
+      "q": 58.96444444,
+      "x": 0.1666330248,
+      "y": 0.3000099361,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": [
+      {
+        "block": 13267,
+        "cpu_us": 3239.2,
+        "user_us": 3232.0,
+        "system_us": 7.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "6-1-before",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 2346.662,
+      "wall": 2348.572,
+      "cycles": 0,
+      "q": 8.846666667,
+      "x": 0.5852557421,
+      "y": 0.01982478611,
+      "harmony": 22,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::layerPitch(stromscore::composition::LayerAttack const&, stromscore::Chord const&, stromscore::Settings const&, int, stromscore::musicaltime::Tick) const",
+        1
+      ],
+      [
+        "stromscore::Generator::layerFits(stromscore::composition::LayerFigure const&, stromscore::musicaltime::Tick, stromscore::Settings const&, int, int*) const",
+        1
+      ],
+      [
+        "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 3981,
+        "cpu_us": 2346.662,
+        "user_us": 2346.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "6-4-before",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 3737.13,
+      "wall": 3741.359,
+      "cycles": 0,
+      "q": 51.46,
+      "x": 0.4348705113,
+      "y": 0.9392966032,
+      "harmony": 3,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 23157,
+        "cpu_us": 3737.13,
+        "user_us": 3737.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "6-5-before",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 4620.38,
+      "wall": 4622.726,
+      "cycles": 0,
+      "q": 22.11777778,
+      "x": 0.2921702862,
+      "y": 0.02969590761,
+      "harmony": 58,
+      "chord": 0
+    },
+    "peak_sample_count": 2,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::W() const [clone .part.0] [clone .lto_priv.0]",
+        2
+      ],
+      [
+        "stromscore::Generator::allowsPassingHarmonyUncached(stromscore::Settings const&, int) const::{lambda(int)#1}::operator()(int) const [clone .isra.0]",
+        2
+      ],
+      [
+        "stromscore::Generator::locate(stromscore::musicaltime::Tick) const",
+        2
+      ],
+      [
+        "stromscore::Generator::layerPitch(stromscore::composition::LayerAttack const&, stromscore::Chord const&, stromscore::Settings const&, int, stromscore::musicaltime::Tick) const",
+        2
+      ],
+      [
+        "stromscore::Generator::layerFits(stromscore::composition::LayerFigure const&, stromscore::musicaltime::Tick, stromscore::Settings const&, int, int*) const",
+        2
+      ],
+      [
+        "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+        2
+      ],
+      [
+        "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+        2
+      ],
+      [
+        "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+        2
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        2
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        2
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        2
+      ],
+      [
+        "main",
+        2
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 9953,
+        "cpu_us": 4620.38,
+        "user_us": 4620.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-1-before",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1745.014,
+      "wall": 1791.693,
+      "cycles": 0,
+      "q": 0,
+      "x": 0.1700000018,
+      "y": 0.3350000083,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::authoredMotifUncached(stromscore::Generator::Pos const&, stromscore::Settings const&, int) const",
+        1
+      ],
+      [
+        "stromscore::Generator::planMotifNote(int, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::composition::RememberedMotif const*, bool, stromscore::composition::MotifOccurrence const*) const",
+        1
+      ],
+      [
+        "stromscore::Generator::motifVoiceWindow(stromscore::Generator::Pos const&, stromscore::Settings const&, int, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::melodicRoleWindow(int, stromscore::Generator::Pos const&, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::dialogueMayLead(stromscore::Generator::Pos const&, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::chase(double, stromscore::Settings const&, stromscore::EventList&, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": []
+  },
+  {
+    "file": "6-3-before",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 3118.504,
+      "wall": 3120.372,
+      "cycles": 0,
+      "q": 12.25777778,
+      "x": 0.7247928381,
+      "y": 0.4844604731,
+      "harmony": 55,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::layerOwns(int, stromscore::Settings const&) const",
+        1
+      ],
+      [
+        "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 5516,
+        "cpu_us": 3118.504,
+        "user_us": 3086.0,
+        "system_us": 32.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-3-before",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 4166.76,
+      "wall": 4168.509,
+      "cycles": 0,
+      "q": 17.79111111,
+      "x": 0.1691011637,
+      "y": 0.3609044552,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::motifVoiceWindow(stromscore::Generator::Pos const&, stromscore::Settings const&, int, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::melodicRoleWindow(int, stromscore::Generator::Pos const&, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::nextOnset(stromscore::musicaltime::Tick, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 4003,
+        "cpu_us": 4166.76,
+        "user_us": 4167.0,
+        "system_us": 0.0,
+        "minor_faults": 1,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "6-0-before",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 2718.367,
+      "wall": 2720.392,
+      "cycles": 0,
+      "q": 51.93777778,
+      "x": 0.6047632694,
+      "y": 0.9786900878,
+      "harmony": 3,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::motifOccurrence(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::motifVoiceWindow(stromscore::Generator::Pos const&, stromscore::Settings const&, int, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::melodicRoleWindow(int, stromscore::Generator::Pos const&, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::dialogueMayLead(stromscore::Generator::Pos const&, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::nextOnset(stromscore::musicaltime::Tick, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 23372,
+        "cpu_us": 2718.367,
+        "user_us": 2718.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "6-5-after",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 6578.413,
+      "wall": 6581.01,
+      "cycles": 0,
+      "q": 26.56444444,
+      "x": 0.7529717088,
+      "y": 0.907351613,
+      "harmony": 13,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::contextualEntrance(stromscore::Wendung const&, stromscore::Settings const&) const [clone .isra.0]",
+        1
+      ],
+      [
+        "stromscore::Generator::allowsPassingHarmony(stromscore::Settings const&, int) const",
+        1
+      ],
+      [
+        "stromscore::Generator::locate(stromscore::musicaltime::Tick) const",
+        1
+      ],
+      [
+        "stromscore::Generator::layerFits(stromscore::composition::LayerFigure const&, stromscore::musicaltime::Tick, stromscore::Settings const&, int, int*) const",
+        1
+      ],
+      [
+        "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 11954,
+        "cpu_us": 6578.413,
+        "user_us": 6579.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-0-after",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1432.336,
+      "wall": 1434.591,
+      "cycles": 0,
+      "q": 0,
+      "x": 0.1700000018,
+      "y": 0.3350000083,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "6-4-after",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 7588.197,
+      "wall": 7590.328,
+      "cycles": 0,
+      "q": 18.99111111,
+      "x": 0.9717667699,
+      "y": 0.3737044334,
+      "harmony": 15,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::locate(stromscore::musicaltime::Tick) const",
+        1
+      ],
+      [
+        "stromscore::Generator::layerFits(stromscore::composition::LayerFigure const&, stromscore::musicaltime::Tick, stromscore::Settings const&, int, int*) const",
+        1
+      ],
+      [
+        "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 8546,
+        "cpu_us": 7588.197,
+        "user_us": 7568.0,
+        "system_us": 20.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-3-after",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1530.198,
+      "wall": 1532.044,
+      "cycles": 0,
+      "q": 3.528888889,
+      "x": 0.174976483,
+      "y": 0.3695572019,
+      "harmony": 37,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "2-4-after",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1365.932,
+      "wall": 1368.557,
+      "cycles": 0,
+      "q": 0,
+      "x": 0.1700000018,
+      "y": 0.3350000083,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "2-2-after",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 1907.905,
+      "wall": 1911.84,
+      "cycles": 0,
+      "q": 31.81777778,
+      "x": 0.1677791923,
+      "y": 0.3406017423,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "2-1-after",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 2991.705,
+      "wall": 2993.458,
+      "cycles": 0,
+      "q": 61.40444444,
+      "x": 0.163271755,
+      "y": 0.3160845041,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::performanceMaterial(int, stromscore::Settings const&) const",
+        1
+      ],
+      [
+        "stromscore::Generator::melodicRoleWindow(int, stromscore::Generator::Pos const&, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::nextOnset(stromscore::musicaltime::Tick, stromscore::Settings const&)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 13816,
+        "cpu_us": 2991.705,
+        "user_us": 2992.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "2-5-after",
+    "input": [
+      2,
+      1,
+      128,
+      48000,
+      16,
+      23,
+      0
+    ],
+    "peak": {
+      "cpu": 4153.368,
+      "wall": 4167.984,
+      "cycles": 0,
+      "q": 0.1244444444,
+      "x": 0.1706960052,
+      "y": 0.3367415071,
+      "harmony": 48,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": [
+      {
+        "block": 28,
+        "cpu_us": 4153.368,
+        "user_us": 4154.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 1
+      }
+    ]
+  },
+  {
+    "file": "6-1-after",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 1200.179,
+      "wall": 1203.293,
+      "cycles": 0,
+      "q": 52.22666667,
+      "x": 0.7026417851,
+      "y": 0.9888696671,
+      "harmony": 13,
+      "chord": 1
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "6-0-after",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 952.464,
+      "wall": 955.4350002,
+      "cycles": 0,
+      "q": 3.562222222,
+      "x": 0.7524183989,
+      "y": 0.9752557278,
+      "harmony": 19,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": []
+  },
+  {
+    "file": "6-2-after",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 4700.179,
+      "wall": 4703.615,
+      "cycles": 0,
+      "q": 29.16444444,
+      "x": 0.8160802722,
+      "y": 0.8629380465,
+      "harmony": 19,
+      "chord": 0
+    },
+    "peak_sample_count": 1,
+    "peak_stack_symbols": [
+      [
+        "stromscore::Generator::locate(stromscore::musicaltime::Tick) const",
+        1
+      ],
+      [
+        "stromscore::Generator::layerFits(stromscore::composition::LayerFigure const&, stromscore::musicaltime::Tick, stromscore::Settings const&, int, int*) const",
+        1
+      ],
+      [
+        "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+        1
+      ],
+      [
+        "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+        1
+      ],
+      [
+        "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processSlice(juce::AudioBuffer<float>&, juce::MidiBuffer&, stromscore::Transport const&)",
+        1
+      ],
+      [
+        "StromscoreProcessor::processBlock(juce::AudioBuffer<float>&, juce::MidiBuffer&)",
+        1
+      ],
+      [
+        "main",
+        1
+      ],
+      [
+        "_start",
+        1
+      ]
+    ],
+    "accounting": [
+      {
+        "block": 13124,
+        "cpu_us": 4700.179,
+        "user_us": 4700.0,
+        "system_us": 0.0,
+        "minor_faults": 0,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  },
+  {
+    "file": "6-3-after",
+    "input": [
+      6,
+      5,
+      64,
+      48000,
+      16,
+      23,
+      0.5
+    ],
+    "peak": {
+      "cpu": 2058.911,
+      "wall": 2127.793,
+      "cycles": 0,
+      "q": 1.315555556,
+      "x": 0.9015037417,
+      "y": 0.8046414852,
+      "harmony": 19,
+      "chord": 0
+    },
+    "peak_sample_count": 0,
+    "peak_stack_symbols": [],
+    "accounting": [
+      {
+        "block": 592,
+        "cpu_us": 2058.911,
+        "user_us": 377.0,
+        "system_us": 1716.0,
+        "minor_faults": 2,
+        "major_faults": 0,
+        "voluntary_switches": 0,
+        "involuntary_switches": 0
+      }
+    ]
+  }
+]

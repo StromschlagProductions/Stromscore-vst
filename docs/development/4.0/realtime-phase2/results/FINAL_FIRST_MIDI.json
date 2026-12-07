@@ -1,0 +1,31 @@
+{
+  "midi_only": "Other builds active; not timing evidence",
+  "results": [
+    {
+      "input": [
+        2,
+        0,
+        128,
+        48000,
+        16,
+        23,
+        0
+      ],
+      "digest": "4050370110165219874",
+      "equal": true
+    },
+    {
+      "input": [
+        3,
+        0,
+        128,
+        48000,
+        16,
+        23,
+        0
+      ],
+      "digest": "1317028214127415526",
+      "equal": true
+    }
+  ]
+}

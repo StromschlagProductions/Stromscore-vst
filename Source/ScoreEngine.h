@@ -1395,7 +1395,7 @@ private:
         uint64_t key=1469598103934665603ull;
         auto add=[&](int64_t value){key^=static_cast<uint64_t>(value);key*=1099511628211ull;};
         for(auto value:{int64_t(current),wendungTime.value,int64_t(chordBase),int64_t(s.key),
-            int64_t(meter.len),int64_t(phraseBars),int64_t(allowsPassingHarmony(s)&&s.y>=.6f)})add(value);
+            int64_t(meter.len),int64_t(phraseBars),int64_t(s.y>=.6f&&allowsPassingHarmony(s))})add(value);
         const auto& w=W();for(int i=0;i<w.n;++i){add(w.ch[i].root);add(w.ch[i].type);add(w.ch[i].bars);}
         const auto tonal=modalContextFor(s);add(static_cast<int>(tonal.mode));add(tonal.mask);
         const auto c=outputDescription(s,output).track.instrument;
@@ -2227,7 +2227,10 @@ private:
         for(int i=0;i<w.n;++i)timeline.durations[static_cast<size_t>(i)]=musicaltime::fromGridStep(static_cast<int64_t>(w.ch[i].bars)*meter.len);
         const auto position=composition::locateChord(timeline,time);
         p.chordIdx=position.index;p.chordStartTime=position.begin;p.chordEndTime=position.end;
-        if (cur != nullptr)
+        // The existing transition rule can require a direct entry regardless
+        // of harmonic eligibility. Do not scan sources in that case. Keep the
+        // musical condition in freeTransition, not a second local threshold.
+        if (cur != nullptr&&composition::freeTransition(0,true,cur->y).kind==composition::TransitionKind::passingDominant)
         {
             const auto intent=composition::freeTransition(nextChordRoot(p),allowsPassingHarmony(*cur,p.chordIdx),cur->y);
             const auto transition=composition::placeTransition(intent,p.chordStartTime,p.chordEndTime,

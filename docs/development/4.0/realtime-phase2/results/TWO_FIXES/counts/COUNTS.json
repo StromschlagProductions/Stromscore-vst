@@ -1,0 +1,162 @@
+[
+  {
+    "style": 2,
+    "before": [
+      {
+        "function": "nextOnset",
+        "calls": 144465,
+        "inclusive_cpu_us": 859322.818
+      },
+      {
+        "function": "authoredMotif",
+        "calls": 433532,
+        "inclusive_cpu_us": 331435.671
+      },
+      {
+        "function": "authoredMotifUncached",
+        "calls": 59129,
+        "inclusive_cpu_us": 173896.939
+      },
+      {
+        "function": "allowsPassingHarmony",
+        "calls": 9487741,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "allowsPassingHarmonyUncached",
+        "calls": 6820079,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "locate",
+        "calls": 8941680,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "layerFits",
+        "calls": 304374,
+        "inclusive_cpu_us": null
+      }
+    ],
+    "before_digest": "8664234500921588502",
+    "after": [
+      {
+        "function": "nextOnset",
+        "calls": 86677,
+        "inclusive_cpu_us": 426758.536
+      },
+      {
+        "function": "authoredMotif",
+        "calls": 260356,
+        "inclusive_cpu_us": 158673.472
+      },
+      {
+        "function": "authoredMotifUncached",
+        "calls": 35680,
+        "inclusive_cpu_us": 92050.306
+      },
+      {
+        "function": "allowsPassingHarmony",
+        "calls": 8318487,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "allowsPassingHarmonyUncached",
+        "calls": 6717752,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "locate",
+        "calls": 7948309,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "layerFits",
+        "calls": 304374,
+        "inclusive_cpu_us": null
+      }
+    ],
+    "after_digest": "8664234500921588502",
+    "midi_cc_equal": true
+  },
+  {
+    "style": 3,
+    "before": [
+      {
+        "function": "nextOnset",
+        "calls": 144170,
+        "inclusive_cpu_us": 857005.573
+      },
+      {
+        "function": "authoredMotif",
+        "calls": 367086,
+        "inclusive_cpu_us": 331004.201
+      },
+      {
+        "function": "authoredMotifUncached",
+        "calls": 42142,
+        "inclusive_cpu_us": 240284.955
+      },
+      {
+        "function": "allowsPassingHarmony",
+        "calls": 4083888,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "allowsPassingHarmonyUncached",
+        "calls": 487466,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "locate",
+        "calls": 3631243,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "layerFits",
+        "calls": 0,
+        "inclusive_cpu_us": null
+      }
+    ],
+    "before_digest": "18059487900953685142",
+    "after": [
+      {
+        "function": "nextOnset",
+        "calls": 86506,
+        "inclusive_cpu_us": 511262.349
+      },
+      {
+        "function": "authoredMotif",
+        "calls": 220644,
+        "inclusive_cpu_us": 198495.928
+      },
+      {
+        "function": "authoredMotifUncached",
+        "calls": 25506,
+        "inclusive_cpu_us": 146332.998
+      },
+      {
+        "function": "allowsPassingHarmony",
+        "calls": 2543440,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "allowsPassingHarmonyUncached",
+        "calls": 384216,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "locate",
+        "calls": 2259386,
+        "inclusive_cpu_us": null
+      },
+      {
+        "function": "layerFits",
+        "calls": 0,
+        "inclusive_cpu_us": null
+      }
+    ],
+    "after_digest": "18059487900953685142",
+    "midi_cc_equal": true
+  }
+]

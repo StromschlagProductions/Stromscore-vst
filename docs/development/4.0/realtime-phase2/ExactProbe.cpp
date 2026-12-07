@@ -35,7 +35,7 @@ int main(int argc,char** argv){std::cout.precision(17);
  std::array<composition::CustomIdentity,8> favorites{};if(profile==8){if(argc>5){std::ifstream f(argv[5],std::ios::binary);f.read(reinterpret_cast<char*>(favorites.data()),sizeof(favorites));CHECK(f.gcount()==sizeof(favorites));for(const auto& v:favorites)CHECK(v.valid()&&v.id==composition::customIdentityHash(v));}else for(int i=0;i<8;++i)favorites[i]=capture(i,.15f+.1f*i,.8f);}
  auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();int ledger[16][128]{};
  auto emit=[&](int at){CHECK(!out->overflow);for(int i=0;i<out->size;++i){const auto e=out->events[i];if(e.type){if(s.dynamics)std::cout<<"C,"<<(at+e.offset)/28800.<<','<<int(e.type)<<','<<int(e.channel)<<','<<int(e.note)<<','<<int(e.velocity)<<'\n';continue;}int& n=ledger[e.channel-1][e.note];if(e.velocity){CHECK(!n);n=1;}else{CHECK(n);n=0;}std::cout<<"E,"<<(at+e.offset)/28800.<<','<<int(e.out)<<','<<int(e.channel)<<','<<int(e.note)<<','<<int(e.velocity)<<'\n';}};
- for(int at=0;at<64*28800;){int n=std::min({512,64*28800-at,3600-at%3600});const double q=at/28800.;point(s,path,std::floor(q*8)/8.);s.z=z;
+ for(int at=0;at<64*28800;){int n=std::min({512,64*28800-at,3600-at%3600});const double q=at/28800.;point(s,path,std::floor(q*8)/8.);s.z=z;if(const char* y=std::getenv("STROMSCORE_AUDIT_Y"))s.y=std::atof(y);
   if(profile==8){s.customField=true;s.favorite=favorites[std::clamp(int(s.x*4)+4*int(s.y>=.5f),0,7)];}
   out->clear();{NoAllocations guard;g->process({true,q,100,48000},s,n,*out);}emit(at);at+=n;
   if(at%3600==0)ExecutionTestAccess::snapshot(*g,at/28800.,std::cout);
