@@ -1,0 +1,18 @@
+{
+  "accepted_runtime": "121671b3e2561b659ac719ea328b9d8736ed6ae7",
+  "first_measured_runtime": "c2d7936a1549b062a633de3f7898c34fb984431a",
+  "first_runtime_source_tree": "c468cd90c653fd52c201c4b5543192f512a550cc",
+  "reference_source_tree": "f2e58b6a3b241d2f22f673f5fed4740ca50b65a1",
+  "reference_probe_sha256": "88d4695dede4377c39799f702c1ba8b2a405dfd8a4e8cd0dc97e0b11d8697374",
+  "control_pairs": 84,
+  "complete_riss_trace_pairs": 9,
+  "harmonic_performance_pairs": 18,
+  "outlier_repeat_pairs": 9,
+  "rates": [
+    44100,
+    48000
+  ],
+  "samples": 64,
+  "musical_change": "RISS velocity and explicitly prepared new harmonic CUSTOM relationships only",
+  "first_runtime_binary_not_retained": "Relinked by the subsequent provenance-format build; runtime source tree and raw measurements are preserved."
+}

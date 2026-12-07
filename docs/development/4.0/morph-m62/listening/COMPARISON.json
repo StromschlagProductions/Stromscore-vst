@@ -1,0 +1,296 @@
+[
+  {
+    "path": "01-hinweg",
+    "identical_notes": false,
+    "identical_cc": true,
+    "colour_entries": [
+      {
+        "quarter": 12,
+        "physically_held_lf_midi": [
+          65,
+          57,
+          50
+        ],
+        "new_lf_midi": [
+          72
+        ],
+        "released_lf_midi": [
+          73
+        ]
+      },
+      {
+        "quarter": 25,
+        "physically_held_lf_midi": [
+          72,
+          65,
+          57,
+          50
+        ],
+        "new_lf_midi": [],
+        "released_lf_midi": []
+      },
+      {
+        "quarter": 36,
+        "physically_held_lf_midi": [
+          65,
+          57,
+          50
+        ],
+        "new_lf_midi": [
+          71
+        ],
+        "released_lf_midi": [
+          72
+        ]
+      }
+    ],
+    "roles": [
+      {
+        "role": "LF",
+        "A": {
+          "ons": 9,
+          "summed_gate_ticks": 368640
+        },
+        "B": {
+          "ons": 6,
+          "summed_gate_ticks": 368640
+        }
+      },
+      {
+        "role": "KF",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "LB",
+        "A": {
+          "ons": 36,
+          "summed_gate_ticks": 91200
+        },
+        "B": {
+          "ons": 36,
+          "summed_gate_ticks": 91200
+        }
+      },
+      {
+        "role": "KB",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "AR",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "TU",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "ST",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "GS",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "HM",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      }
+    ]
+  },
+  {
+    "path": "02-rueckwaerts",
+    "identical_notes": false,
+    "identical_cc": true,
+    "colour_entries": [
+      {
+        "quarter": 13,
+        "physically_held_lf_midi": [
+          77,
+          69,
+          62
+        ],
+        "new_lf_midi": [
+          84
+        ],
+        "released_lf_midi": [
+          83
+        ]
+      },
+      {
+        "quarter": 25,
+        "physically_held_lf_midi": [
+          84,
+          77,
+          69,
+          62
+        ],
+        "new_lf_midi": [],
+        "released_lf_midi": []
+      },
+      {
+        "quarter": 37,
+        "physically_held_lf_midi": [
+          77,
+          69,
+          62
+        ],
+        "new_lf_midi": [
+          85
+        ],
+        "released_lf_midi": [
+          84
+        ]
+      }
+    ],
+    "roles": [
+      {
+        "role": "LF",
+        "A": {
+          "ons": 9,
+          "summed_gate_ticks": 368640
+        },
+        "B": {
+          "ons": 6,
+          "summed_gate_ticks": 368640
+        }
+      },
+      {
+        "role": "KF",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "LB",
+        "A": {
+          "ons": 15,
+          "summed_gate_ticks": 92160
+        },
+        "B": {
+          "ons": 15,
+          "summed_gate_ticks": 92160
+        }
+      },
+      {
+        "role": "KB",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "AR",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "TU",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "ST",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "GS",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      },
+      {
+        "role": "HM",
+        "A": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        },
+        "B": {
+          "ons": 0,
+          "summed_gate_ticks": 0
+        }
+      }
+    ]
+  }
+]

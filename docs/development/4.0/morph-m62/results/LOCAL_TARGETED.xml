@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="4"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="8"
+	timestamp="2026-12-07T21:03:45"
+	>
+	<testcase name="RissVelocity" classname="RissVelocity" time="0.0255756" status="run">
+		<properties/>
+		<system-out>0.75 base=67 hits=0
+0.8 base=67 hits=2
+0.82 base=70 hits=2
+0.9 base=85 hits=8
+0.95 base=95 hits=28
+1 base=105 hits=32
+</system-out>
+	</testcase>
+	<testcase name="CustomHarmonicMorph" classname="CustomHarmonicMorph" time="2.96078" status="run">
+		<properties/>
+		<system-out>heard 30001:5 -&gt; 30002:14
+actual remembered colour families, full saved phases/bass, mixed profiles, reverse, keys, grids, Swing, Hold, manual/Follow, blocks, physical ledger, zero RT allocations passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalMorphM6" classname="MusicalMorphM6" time="1.60233" status="run">
+		<properties/>
+		<system-out>prepare points=3 edges=3 microseconds=3
+prepare points=5 edges=5 microseconds=4
+prepare points=10 edges=9 microseconds=9
+prepare points=20 edges=10 microseconds=24
+prepare points=30 edges=29 microseconds=58
+prepare points=50 edges=45 microseconds=121
+prepare points=100 edges=46 microseconds=448
+M6 real remembered mixed field, immutable source/actual stored harmony fingerprints, actual remembered intermediate, keys, grids, Swing, manual/Follow, blocks, physical ledger and no RT allocation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalMorphM6" classname="ProcessorMusicalMorphM6" time="3.78436" status="run">
+		<properties/>
+		<system-out>Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error: No writable cache directories
+Fontconfig error...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+</testsuite>

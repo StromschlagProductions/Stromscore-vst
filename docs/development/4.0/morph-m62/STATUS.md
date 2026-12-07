@@ -1,8 +1,10 @@
-# M6.2 – gesicherter Zwischenstand
+# Gesicherter M6.2-Abschlussstand
 
-- Anwenderabnahme121671b dauerhaft dokumentiert und gepusht; Performance-Arbeit vorläufig abgeschlossen.
-- RISS separat in93ce564 korrigiert und gezielt an tatsächlichen MIDI-Velocities geprüft.
-- Gemeinsame harmonische Vorbereitung/Performer in532d2e3 gesichert. Erste Generatorprüfungen und tatsächlicher Pluginpfad erfolgreich; finale erneute Prüfungen nach Ergänzung der Dokumentmigration laufen.
-- Windows-DEV-Workflow beauftragt: gezielte Tests, Paketprüfung, pluginval8; kein Release.
-- Noch offen: abschließende gezielte Regressionen, Performance-Gegenprüfung64Samples/44,1 und48kHz, dauerhafte MIDI-A/B-Hörbeispiele, geprüfter Installer/Prüfnachweise.
-- Keine UmsetzungM6.3/M7/ORCHESTRAL COLOURS.
+- Abgenommene Referenz121671b vollständig auf `reference/accepted-121671b` gesichert, einschließlich Installer und Belegen; kein Tag/Release.
+- RISS separat93ce564:67–105; tatsächlich ausgegebene Werte geprüft, kein eigener Windows-Build.
+- Gemeinsame harmonische CUSTOM-Vorbereitung und Performer umgesetzt. Endgültiger Runtime-Commitf8bb321; keine weiteren Produktänderungen vorgesehen.
+- Tatsächliche MIDI-A/B-Hörbeispiele, vorbereitete persönliche Felder und physisch gehaltene Töne dokumentiert/gesichert. Zwanzig Live-/Export-Paare, zwölf Tonarten, vier lokale Testgruppen und begrenzter ASan/UBSan-Pfad bestanden. Ergänzende Source-Kontext-Korrektur separat reproduziert und geprüft.
+- Linux:84+18+18 MIDI-/CC-identische Kontrollpaare gegen121671b; genaue Quellenpins/Rohdaten erhalten. Windows-Vorläuferb6accd5:70/70 Tests, LIVE/Paket/pluginval8 sowie84 unveränderte Kontrollpaare und18 neue harmonische Langlaufpaare bestanden.
+- Endgültiger Windows-Lauff8bb321:47907351022. Freigabe des Installers erst nach dessen erfolgreichem Abschluss und zusätzlicher Downloadprüfung.
+- [Bericht](REPORT.md), [Performance](PERFORMANCE.md), [Höranleitung](listening/HOERANLEITUNG.txt).
+- Startlast, Linux-Ausreißer und späterer Laptop-Test offen. M6.3/M7/ORCHESTRAL COLOURS nicht implementiert, Release4.0 unverändert.

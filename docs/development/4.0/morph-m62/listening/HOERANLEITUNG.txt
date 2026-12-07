@@ -1,0 +1,48 @@
+M6.2 – tatsächliche CUSTOM-Produktion, 4/4, D, 100 BPM, UNRUHE 0
+
+Dateien paarweise vergleichen, mit identischem Routing und denselben Klängen:
+01-hinweg-A-regulaer.mid / 01-hinweg-B-M62.mid
+02-rueckwaerts-A-regulaer.mid / 02-rueckwaerts-B-M62.mid
+
+A: reguläre gespeicherte Wendungsübergabe. B: dieselben tatsächlich gemerkten
+Spielarten und derselbe Feldweg, mit vorbereiteter harmonischer Beziehung.
+Keine synthetisch komponierten MIDI-Ersatzbeispiele. Jeder Export enthält
+24 Takte und echte MIDI-Noten sowie CC1/CC11 der Engine.
+
+Die Fläche auf Kanal 1 besonders beachten. Vorwärts bleiben D/F/A
+(MIDI 50/65/57) durchgehend liegen, während C# (73) nach 12 Vierteln zu
+C (72) und nach 36 Vierteln zu H (71) geführt wird. Rückwärts bleibt die
+vorhandene höhere Lage erhalten: H (83) -> C (84) nach 13 Vierteln ->
+C# (85) nach 37 Vierteln, mit D/F/A (62/77/69) als durchgehaltenen Tönen.
+Das Wechselraster bleibt maßgeblich; die diskreten Stufen sind keine
+kontinuierlichen Pitchbend-Glissandi. Rundung an einer geometrischen
+Stufengrenze kann vorwärts/rückwärts einen benachbarten Schlag ergeben.
+
+Regulär entsteht die native neue Farbe erst beim eigentlichen Punktwechsel.
+Mit M6.2 wird die Farbstimme bereits auf dem Weg entwickelt; die vorhandene
+Lage wird durch den gemeinsamen MIDI-Notenbesitz erhalten. AR und melodische
+Stimmen laufen weiter über ihre vorhandenen Regeln und den gemeinsamen
+harmonischen Kontext, keine zweite Komposition.
+
+Interaktiv im DEV-Build:
+CUSTOM / Field Builder öffnen, M62-vorbereitet.stromscore-field laden.
+AUTO für Fläche/Bass/Arpeggio, DICHTE 100, Aufbau/Fahrt/Harmonie halten AUS,
+WECHSEL NÄCHSTER SCHLAG, UNRUHE 0. Zunächst X/Y=10/10, langsam horizontal
+nach 90/10, dann zurück. Der Zwischenbereich um X=50 zeigt Moll7; die
+Endpunkte enthalten Moll-Major7 bzw. Moll6. Mit Richtungsumkehr und schnellen
+Sprüngen gegenhören. Bewusste manuelle Spielweisen behalten Vorrang.
+
+Eigene Felder: Nach Laden eines bisherigen M6.1-Felds MORPHING BERECHNEN
+betätigen. Der Button analysiert die tatsächlich gespeicherten Akkordfolgen.
+Nicht jede Nachbarschaft erhält eine harmonische Überleitung. In diesem
+Schritt müssen Grundtonfolge, Dauern und Bassanker phasengleich sein und
+die Farbänderung einer bereits geprüften Übergangsfamilie entsprechen.
+Unabhängige Schichten/Sequenzen/Pedale und gebundene Quelllagen werden
+nicht harmonisch umgedeutet; dort bleibt der reguläre Übergang erhalten.
+
+Keine praktische musikalische Abnahme vorweggenommen. Release 4.0 unverändert.
+
+Beim Merken werden musikalischer Quellkontext und frei gewählte Feldadresse
+getrennt gespeichert. Bereits vorhandene Favoriten werden nicht verändert.
+HARMONIE HALTEN zum exakten Sichern einer Zwischenfarbe während der laufenden
+Wiedergabe aktivieren, bevor STOP betätigt wird; Projektneuladung ist dafür geprüft.
