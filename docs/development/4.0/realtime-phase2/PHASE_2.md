@@ -1,0 +1,15 @@
+# Echtzeit-Performance Phase 2 – gesicherter Arbeitsstand
+
+## Praktische Abnahme von 71d9673
+
+Anwenderbericht vom 7. Dezember 2026: Studio One Pro8,64Samples, Dropout-SchutzNiedrig. Keine erneuten massiven CPU-Spitzen, keine aufgefallenen Knackser/Wiedergabeunterbrechungen. Meiste Stile0–1%, Williams/Herrmann gelegentlich etwa5%, auch bei statischem XY während autonomer Entwicklung. Erste Korrektur praktisch sehr positiv bewertet. Kein Anspruch auf exhaustive Prüfung aller Projekte/Parameter.
+
+## Auftrag und Grenzen
+
+Weitere Reserven für schwächere Live-Laptops untersuchen. Ausgangsbasis71d9673/06725a4; Musik, Morphing, Vokabular, Reaktionszeiten und Release4.0 unverändert. Kein unsicherer Cache. Nur nachgewiesen wirksame, exakt MIDI-/CC-neutrale Optimierungen übernehmen. M6.2/M7 gestoppt. Vorhandene Diagnostik/Messdaten bleiben erhalten. Bei substanzieller Verbesserung ein gemeinsamer geprüfter Windows-DEV-Meilenstein.
+
+## Untersuchung
+
+Zunächst unveränderliche harmonische Bindungen untersuchen, bevor umfangreiche Zustands-Caches erwogen werden. Kontextprüfung und Schichtzugriff durchlaufen die gleichen statischen Bindungslisten millionenfach. Ein vorberechneter Index kann diese Arbeit vermeiden, ohne ein musikalisches Ergebnis oder eine Lebensdauer zu speichern. Dynamische/abweichende Policy-Daten müssen weiterhin korrekt über den vollständigen ursprünglichen Pfad ausgewertet werden.
+
+Abfrageübergreifende Motiv-/Einsatz-Caches werden nicht allein durch unverändertes XY autorisiert: Aufnahmepräfix, Harmoniehistorie, Phrasen-/Eintrittsposition, Stimme, Rollenkonflikte und Variantenplanung können sich unabhängig davon ändern. Umfang und Nutzen erst messen; keine zusätzliche Zustandsarchitektur vorsorglich einführen.
