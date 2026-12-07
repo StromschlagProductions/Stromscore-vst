@@ -1,0 +1,18 @@
+{
+  "checked_on": "2026-12-07",
+  "installer": {
+    "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/2c5a0c1/docs/development/4.0/morph-m62/windows/Stromscore-v4.0-DEV-f8bb321-Windows-VST3.zip",
+    "sha256": "f84ca488434640fd738884afa48f8de1e34eb00c8ea48ba39d49b616d588fc1b",
+    "http_download_and_exact_bytes_verified": true,
+    "crc_verified": true
+  },
+  "listening": {
+    "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/2c5a0c1/docs/development/4.0/morph-m62/listening/M62_LISTENING.zip",
+    "sha256": "a6af9a55b560c4eeddb6e11cee737a645a9462e5e3f8d6c99a05f134dc92a9a6",
+    "http_download_and_exact_bytes_verified": true,
+    "crc_verified": true
+  },
+  "runtime_commit": "f8bb321f39341d61f004c982de5e96ee67a34857",
+  "final_run_id": 47907351022,
+  "release_changed": false
+}

@@ -3,5 +3,11 @@
   "commit": "c8fd0a9",
   "status": "startup_failure",
   "jobs_started": 0,
-  "github_annotation": "An unexpected error has occurred and we've been automatically notified. Errors are sometimes temporary, so please try again. If the problem persists, please check whether the Actions service is operating normally at https://githubstatus.com . If not, please try again once the outage has been resolved. Should you need to contact Support, please visit https://support.github.com/contact and include request ID: ffaa75b8-f272-11f1-880e-26140ae67a09 "
+  "github_annotation": "An unexpected error has occurred and we've been automatically notified. Errors are sometimes temporary, so please try again. If the problem persists, please check whether the Actions service is operating normally at https://githubstatus.com . If not, please try again once the outage has been resolved. Should you need to contact Support, please visit https://support.github.com/contact and include request ID: ffaa75b8-f272-11f1-880e-26140ae67a09 ",
+  "resolution": {
+    "final_run": 47907351022,
+    "conclusion": "success",
+    "runtime": "f8bb321f39341d61f004c982de5e96ee67a34857",
+    "note": "Final native tests, LIVE, package and pluginval8 completed successfully; no musical workaround for infrastructure errors."
+  }
 }
