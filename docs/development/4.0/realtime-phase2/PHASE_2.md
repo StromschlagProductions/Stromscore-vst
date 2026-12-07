@@ -23,3 +23,7 @@ Der Zwischenlauf47875798487 aufbd5c037 wurde vor einem Paketabschluss abgebroche
 ## Abschließende lokale Prüfung
 
 Laufzeitquellen eingefroren auf121671b, finaler Windows-Prüflauf47881336983 gestartet. 1.620 exakte Noten-/CC-Vergleiche, zehn gezielte tatsächliche Prozessortests und die Abfrage-Zustandsprüfungen einschließlich54weiter64-Takt-Feldfahrten bestanden. Finale194Linux-Vergleichspaare und24gepaarte128-Takt-Langläufe ebenfalls ohne MIDI-/CC-Abweichung abgeschlossen. Rohdaten und Limits im PERFORMANCE_REPORT.md. Keine weiteren Runtime-Änderungen vorgesehen; Windows-Nachweise folgen im selben Dokumentationspfad.
+
+## Abschluss
+
+121671b vollständig geprüft:Windows-Lauf47881336983 grün,68/68 native CTests ohne Skip, neun LIVE-Gruppen, sieben Paketprüfer-Tests, pluginval Strictness8, heruntergeladenes Installations-ZIP zusätzlich verifiziert.412 tatsächliche Plugin-Vergleichspaare und1.620 exakte Generator-MIDI-/CC-Vergleiche ohne Abweichung. Quelle121671b bleibt eingefroren; spätere Commits ausschließlich Befunde/Artefakte. Download/Anleitung unter windows/README.md. Startlast bei64Samples und seltene Linux-Spitzen als Grenzen ausdrücklich dokumentiert. Keine weiteren Runtime-Änderungen in diesem Paket. Entwicklungsstopp, keine Fortsetzung M6.2/M7, Release4.0 unverändert.

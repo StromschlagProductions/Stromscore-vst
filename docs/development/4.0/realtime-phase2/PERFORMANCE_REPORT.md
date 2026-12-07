@@ -85,7 +85,7 @@ Linux bestätigt die typische Entlastung mit rund40,4% bei Herrmann und36,9% bei
 
 **Vollständige Ergebnisse:** [MEASUREMENTS.md](MEASUREMENTS.md), [jede Einstellung/Uhr/Version mit Mittel, Median, p95, p99, p99,9, Maximum und Überschreitungen](results/BLOCK_METRICS.csv). Rohdaten speichern zusätzlich die128 langsamsten musikalischen Zustände jedes Laufs, einschließlich Zeit, XYZ, Katalogindex und Akkordslot. Die Index-/ID-Zuordnung bleibt [gegenüber Phase1 unverändert](../realtime-regression/results/CATALOG_INDEX_MAP.csv).
 
-Die abschließenden Windows-Zahlen und der vollständige Buildnachweis werden nach Abschluss des eingefrorenen Prüflaufs unter [windows/VERIFICATION.json](windows/VERIFICATION.json) hinterlegt. Ein Artefakt allein gilt nicht als bestanden.
+Windows-Prüflauf47881336983 auf121671b vollständig erfolgreich abgeschlossen:68/68 native CTests ohne Fehler oder ausgelassene Tests, neun echte LIVE-Gruppen, sieben Paketprüfer-Tests und pluginval Strictness8 bestanden. Das heruntergeladene Installations-ZIP wurde zusätzlich auf CRC, Struktur, AMD64, Version und SHA-256 geprüft. Source-/Daten-/Prüfquellbäume entsprechen dem eingefrorenen Build. [Prüfnachweis](windows/VERIFICATION.json), [Download und Anleitung](windows/README.md).
 
 ## Seltene Linux-Spitzen: weiter offen ausweisen
 
@@ -100,7 +100,7 @@ Diagnose des Zwischenstands: [Stapel, Symboltabellen und Ressourcenwerte](result
 ## Musikalische Neutralität und technische Sicherheit
 
 - **1.620 vollständige Noten-/CC-Vergleiche gegen71d9673:** direkte Byte-Gleichheit vor SHA-256,17-stellige Ereigniszeit, acht Profile und dasselbe tatsächlich gespeicherte CUSTOM-Material, verschiedene Feldwege/Wechselraster, Swing0/.37. Zusätzlich direkte Nachbarn der vorhandenen0,6-Floatgrenze, auf/unter/über der Grenze. [Nachweis](results/EXACT_MIDI_CC.json).
-- Uninstrumentierte tatsächliche Plugin-Vergleichspaare der Standard-/Langläufe: jeweils gleicher vollständiger MIDI-/CC-Digest einschließlich zeitgestempelter Bytes und STOP-Freigaben. Vier64-Takt-Plugintraces außerdem vollständig Byte für Byte verglichen: [EXACT_PROCESSOR_TRACES.zip](results/EXACT_PROCESSOR_TRACES.zip).
+- **412 uninstrumentierte tatsächliche Plugin-Vergleichspaare** (194Linux,194Windows,24Langläufe): jeweils gleicher vollständiger MIDI-/CC-Digest einschließlich zeitgestempelter Bytes und STOP-Freigaben. Vier64-Takt-Plugintraces außerdem vollständig Byte für Byte verglichen: [EXACT_PROCESSOR_TRACES.zip](results/EXACT_PROCESSOR_TRACES.zip).
 - Exhaustive Prüfung der statischen Indizes gegen die ursprüngliche Suche über sämtliche Katalog-IDs; dynamische, verkürzte und doppelte Testbindungen behalten den vollständigen alten Pfad.96 Stil-/Tonartkontexte über alle zwölf Tonarten;24 warme32-Takt-Kontexte; zusätzliche54 weite64-Takt-Kontexte einschließlich CUSTOM und Swing. [Abfragenachweis](results/QUERY_TEST.log), [weitere Zustandsprüfung](results/QUERY_STRESS.log).
 - Zehn gezielte lokale tatsächliche Prozessortests: Ownership, Rollenwiedereinstieg, Transport, M6, Ausdruck, CC, CUSTOM, harmonische Reaktion, Herrmann und Williams-Motive einschließlich der dortigen Live-/Export-, Register- und Note-on/off-Prüfungen. Keine Fehler oder ausgelassenen Tests. [JUnit](results/LOCAL_TARGETED.xml), [Protokoll](results/LOCAL_TARGETED.log).
 - Keine neuen Heap-Allokationen, Dateioperationen, Locks oder musikalischen Datenvalidierungen im Audiothread. Die Ressourcen-/Samplinginstrumente werden ausschließlich in eigenen Offlineprozessen verwendet und nicht ins Plugin eingebaut.

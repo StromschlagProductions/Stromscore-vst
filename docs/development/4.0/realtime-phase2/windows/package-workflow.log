@@ -1,0 +1,25 @@
+build	Release-Pruefer testen	﻿2026-12-07T18:11:46.6114633Z ##[group]Run python Tests/ReleaseTests.py
+build	Release-Pruefer testen	2026-12-07T18:11:46.6115054Z [36;1mpython Tests/ReleaseTests.py[0m
+build	Release-Pruefer testen	2026-12-07T18:11:46.6185961Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Release-Pruefer testen	2026-12-07T18:11:46.6186355Z env:
+build	Release-Pruefer testen	2026-12-07T18:11:46.6186553Z   RELEASE_COMMIT: 
+build	Release-Pruefer testen	2026-12-07T18:11:46.6186771Z   TARGETED_DEV: true
+build	Release-Pruefer testen	2026-12-07T18:11:46.6187004Z   STROMSCORE_VERSION: 4.0
+build	Release-Pruefer testen	2026-12-07T18:11:46.6187324Z   ZIP_NAME: Stromscore-v4.0-DEV-121671b-Windows-VST3.zip
+build	Release-Pruefer testen	2026-12-07T18:11:46.6187663Z ##[endgroup]
+build	Release-Pruefer testen	2026-12-07T18:11:47.4936673Z .......
+build	Release-Pruefer testen	2026-12-07T18:11:47.4937565Z ----------------------------------------------------------------------
+build	Release-Pruefer testen	2026-12-07T18:11:47.4938146Z Ran 7 tests in 0.037s
+build	Release-Pruefer testen	2026-12-07T18:11:47.4938382Z 
+build	Release-Pruefer testen	2026-12-07T18:11:47.4938511Z OK
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	﻿2026-12-07T18:11:48.6211559Z ##[group]Run python scripts/validate_release.py "Stromscore-v4.0-DEV-121671b-Windows-VST3.zip" "4.0"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6212601Z [36;1mpython scripts/validate_release.py "Stromscore-v4.0-DEV-121671b-Windows-VST3.zip" "4.0"[0m
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6281252Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6281647Z env:
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6281849Z   RELEASE_COMMIT: 
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6282073Z   TARGETED_DEV: true
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6282299Z   STROMSCORE_VERSION: 4.0
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6282618Z   ZIP_NAME: Stromscore-v4.0-DEV-121671b-Windows-VST3.zip
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:48.6282963Z ##[endgroup]
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:49.0670352Z ZIP structure, CRC, Windows x64 identity and version verified.
+build	Installations-ZIP pruefen und Pruefsumme erzeugen	2026-12-07T18:11:49.0671718Z a5d0a681e0ce8cc720272364e7525757d7ce14ad45dcaec4bfcbe932b9c19bdb  Stromscore-v4.0-DEV-121671b-Windows-VST3.zip
