@@ -1,0 +1,102 @@
+[
+ {
+  "profil": "T_schneestille",
+  "modell": "H03",
+  "motiv": "M27",
+  "rhythmen": [
+   "R01",
+   "R03",
+   "R05"
+  ],
+  "motiv_offset_takt": 0,
+  "datei": "Szene_Schneestille_H03.mid"
+ },
+ {
+  "profil": "T_spieluhr_nacht",
+  "modell": "H10",
+  "motiv": "M01",
+  "rhythmen": [
+   "R08",
+   "R05"
+  ],
+  "motiv_offset_takt": 0,
+  "datei": "Szene_Spieluhr-Nacht_H10.mid"
+ },
+ {
+  "profil": "T_kerzenlicht",
+  "modell": "H14",
+  "motiv": "M07",
+  "rhythmen": [
+   "R01",
+   "R14"
+  ],
+  "motiv_offset_takt": 1,
+  "datei": "Szene_Kerzenlicht-Klavier_H14.mid"
+ },
+ {
+  "profil": "T_bittersuess",
+  "modell": "H17",
+  "motiv": "M09",
+  "rhythmen": [
+   "R14",
+   "R01"
+  ],
+  "motiv_offset_takt": 1,
+  "datei": "Szene_Bittersuesse_Erinnerung_H17.mid"
+ },
+ {
+  "profil": "T_spukhaus",
+  "modell": "H25",
+  "motiv": "M21",
+  "rhythmen": [
+   "R17",
+   "R18"
+  ],
+  "motiv_offset_takt": 0,
+  "datei": "Szene_Spukhaus_H25.mid"
+ },
+ {
+  "profil": "T_walzerzauber",
+  "modell": "H27",
+  "motiv": "M18",
+  "rhythmen": [
+   "R22",
+   "R08"
+  ],
+  "motiv_offset_takt": 0,
+  "datei": "Szene_Walzerzauber_H27.mid"
+ },
+ {
+  "profil": "T_familien_scherzo",
+  "modell": "H36",
+  "motiv": "M23",
+  "rhythmen": [
+   "R19",
+   "R18"
+  ],
+  "motiv_offset_takt": 1,
+  "datei": "Szene_Familien-Scherzo_H36.mid"
+ },
+ {
+  "profil": "T_sturm",
+  "modell": "H38",
+  "motiv": "M25",
+  "rhythmen": [
+   "R36",
+   "R34"
+  ],
+  "motiv_offset_takt": 0,
+  "datei": "Szene_Lokomotive_Sturm_H38.mid"
+ },
+ {
+  "profil": "T_hymnus",
+  "modell": "H46",
+  "motiv": "M13",
+  "rhythmen": [
+   "R31",
+   "R14"
+  ],
+  "motiv_offset_takt": 0,
+  "datei": "Szene_Hymnus-Tutti_H46.mid"
+ }
+]

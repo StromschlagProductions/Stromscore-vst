@@ -1,0 +1,13 @@
+﻿id;name;band_von;band_bis;stufe;regel
+XU01;Farbton-Trübung;5;25;A;Zwilling „leicht“ eines hellen Modells wird mit wachsendem Anteil eingeblendet (je Akkord genau ein verschobener Ton: 5→♯5, 5→♭5, 9→♭9 oder 3→♭3, siehe Zwillingsdaten).
+XU02;Offener Schluss;10;30;A;"Die letzte Akkordposition jeder Periode wird durch ♭VI(maj7) bzw. IV ersetzt (vorberechnete Variante); kein Grundton auf der letzten Zählzeit der Melodie."
+XU03;Driftende Innenstimme;15;40;A;Eine Innenstimme der Langen Fläche wandert chromatisch (3–♭3–2 oder 5–♯5) über die Periode und kehrt nicht zurück.
+XU04;Bedrohter Zwilling „stark“;30;60;A;"Zwilling „stark“ (zwei verschobene Töne je Akkord) wird eingeblendet; Register, Rolle und Rhythmus bleiben identisch."
+XU05;Spieluhr verstimmt sich;30;55;B;"Arpeggio-Rolle wechselt auf einen unabhängigen Zyklus (spieluhr_3achtel bzw. spieluhr_5achtel), Tonfunktionen bleiben; Quinte wird Tritonus über den Zwilling."
+XU06;Tritonus-Glocke;40;65;B;Tupfer/Stich erhalten zusätzlich den Ton Tonika+6 (♯4) in hoher Lage über dem Pedal.
+XU07;Hexatonischer Pol-Einschub;45;70;B;Ein Akkord der Periode (nie der erste) wird durch seinen hexatonischen Pol ersetzt (Dur ↔ Moll eine große Terz tiefer: C → a♭-Moll, c-Moll → E-Dur).
+XU08;Verfremdete Carol-Kadenz;50;75;B;"V⁷ der Kadenz wird durch ♭II⁷ (Tritonus-Vertreter) oder vii°7 ersetzt; Auflösung in die Moll-Variante der Tonika."
+XU09;Instabiler Bass;55;80;A;"Kurzer Bass: NX-Hinführungen chromatisch, zusätzlicher Tritonus-Sprung je Takt; Pedal kann auf ♭2 wechseln (nur Langer Bass, Oberstimmen unverändert)."
+XU10;Dreier gegen Vierer;60;85;B;Wenn Bass oder Tupfer aktiv sind: walzer_zyklus bzw. spieluhr_3achtel läuft mit halber Velocity zusätzlich. Keine neue Rolle wird erzwungen.
+XU11;Bitonale Schicht;70;90;C;Kurze Fläche (falls aktiv) spielt einen Dur-Dreiklang auf Grundton+6 parallel.
+XU12;RISS (vorhandene Engine-Funktion);80;100;A;Bestehende RISS-Funktion der Engine (extreme dissonante Streichereinwürfe) bleibt unverändert. Empfehlung: Tonmaterial aus dem Zwilling „stark“ beziehen.

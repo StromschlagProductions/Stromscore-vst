@@ -1,0 +1,777 @@
+{
+ "T_schneestille": {
+  "name": "Schneestille",
+  "beschreibung": "Fläche und Bordun, einzelne hohe Tupfer mit viel Hall; Solostimme sehr früh, aber sparsam.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 1.0
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Tupfer": {
+    "ein": [
+     0.01,
+     0.08
+    ],
+    "max": 0.5
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.04,
+     0.14
+    ],
+    "max": 0.5
+   },
+   "Drums": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.25
+   },
+   "Arpeggio": {
+    "ein": [
+     0.1,
+     0.26
+    ],
+    "max": 0.4
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.14,
+     0.3
+    ],
+    "max": 0.4
+   },
+   "Stich": {
+    "ein": [
+     0.2,
+     0.4
+    ],
+    "max": 0.2
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.35,
+     0.55
+    ],
+    "max": 0.3
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.38,
+     0.58
+    ],
+    "max": 0.3
+   }
+  },
+  "instrumentierung": {
+   "Lange Fläche": "gedämpfte Streicher, leiser Chor „ooh“",
+   "Langer Bass": "Kontrabass, Orgelpedal leise",
+   "Tupfer": "Glockenspiel, Crotales",
+   "Hauptmelodie": "Solo-Flöte, Solo-Klarinette, Knabenstimme",
+   "Drums": "Windspiel, leise Glocke",
+   "Arpeggio": "Harfe, Celesta"
+  }
+ },
+ "T_spieluhr_nacht": {
+  "name": "Spieluhr-Nacht",
+  "beschreibung": "Spieluhr- und Celesta-Figuren tragen; Fläche bleibt leise darunter.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.8
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.03
+    ],
+    "max": 0.7
+   },
+   "Arpeggio": {
+    "ein": [
+     0.0,
+     0.1
+    ],
+    "max": 0.9
+   },
+   "Tupfer": {
+    "ein": [
+     0.03,
+     0.12
+    ],
+    "max": 0.6
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.08,
+     0.22
+    ],
+    "max": 0.6
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.16,
+     0.32
+    ],
+    "max": 0.5
+   },
+   "Drums": {
+    "ein": [
+     0.12,
+     0.3
+    ],
+    "max": 0.3
+   },
+   "Stich": {
+    "ein": [
+     0.25,
+     0.45
+    ],
+    "max": 0.2
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.32,
+     0.5
+    ],
+    "max": 0.4
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.35,
+     0.55
+    ],
+    "max": 0.4
+   }
+  },
+  "instrumentierung": {
+   "Arpeggio": "Spieluhr, Celesta, Glockenspiel",
+   "Tupfer": "Crotales, Triangel",
+   "Lange Fläche": "Streicher-Flageolett, Chor",
+   "Hauptmelodie": "Flöte, Celesta",
+   "Drums": "Glocken, Schellenkranz leise"
+  }
+ },
+ "T_kerzenlicht": {
+  "name": "Kerzenlicht-Klavier",
+  "beschreibung": "Enge, warme Mittellage; Klavierarpeggio und Gegenstimme, Bass atmet.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.3,
+     0.5
+    ],
+    "max": 0.8
+   },
+   "Arpeggio": {
+    "ein": [
+     0.02,
+     0.12
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.05,
+     0.18
+    ],
+    "max": 0.8
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.1,
+     0.25
+    ],
+    "max": 0.7
+   },
+   "Tupfer": {
+    "ein": [
+     0.04,
+     0.14
+    ],
+    "max": 0.3
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.22,
+     0.4
+    ],
+    "max": 0.7
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.28,
+     0.46
+    ],
+    "max": 0.6
+   },
+   "Drums": {
+    "ein": [
+     0.25,
+     0.45
+    ],
+    "max": 0.4
+   },
+   "Stich": {
+    "ein": [
+     0.4,
+     0.6
+    ],
+    "max": 0.2
+   }
+  },
+  "instrumentierung": {
+   "Arpeggio": "Klavier, Harfe",
+   "Lange Fläche": "warme Streicher, Orgel leise",
+   "Hauptmelodie": "Oboe, Violinen, Klavier oben",
+   "Gegenstimme": "Klarinette, Cello, Horn",
+   "Drums": "Schlittenschellen leise, Triangel"
+  }
+ },
+ "T_bittersuess": {
+  "name": "Bittersüße Erinnerung",
+  "beschreibung": "Lyrische Gegenstimmen; Melodie mit offenen Schlüssen; Bass bewegt sich dezent.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.35,
+     0.55
+    ],
+    "max": 0.8
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.03,
+     0.14
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.8
+   },
+   "Arpeggio": {
+    "ein": [
+     0.08,
+     0.24
+    ],
+    "max": 0.6
+   },
+   "Tupfer": {
+    "ein": [
+     0.05,
+     0.16
+    ],
+    "max": 0.3
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.25,
+     0.45
+    ],
+    "max": 0.6
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.3,
+     0.5
+    ],
+    "max": 0.5
+   },
+   "Drums": {
+    "ein": [
+     0.35,
+     0.6
+    ],
+    "max": 0.3
+   },
+   "Stich": {
+    "ein": [
+     0.45,
+     0.65
+    ],
+    "max": 0.2
+   }
+  },
+  "instrumentierung": {
+   "Gegenstimme": "Cello, Englischhorn, Horn",
+   "Hauptmelodie": "Oboe, Solo-Violine, Klavier",
+   "Arpeggio": "Harfe, Klavier",
+   "Lange Fläche": "Streicher"
+  }
+ },
+ "T_spukhaus": {
+  "name": "Spukhaus",
+  "beschreibung": "Pizzicato-Schleichen, Celesta im tiefen oder schrägen Register, Stiche; Fläche dünn.",
+  "rollen": {
+   "Kurzer Bass": {
+    "ein": [
+     0.05,
+     0.2
+    ],
+    "max": 0.9
+   },
+   "Tupfer": {
+    "ein": [
+     0.02,
+     0.12
+    ],
+    "max": 0.7
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.6
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.05
+    ],
+    "aus": [
+     0.35,
+     0.55
+    ],
+    "max": 0.6
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.12,
+     0.28
+    ],
+    "max": 0.7
+   },
+   "Stich": {
+    "ein": [
+     0.15,
+     0.35
+    ],
+    "max": 0.6
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.2,
+     0.38
+    ],
+    "max": 0.6
+   },
+   "Arpeggio": {
+    "ein": [
+     0.25,
+     0.45
+    ],
+    "max": 0.4
+   },
+   "Drums": {
+    "ein": [
+     0.2,
+     0.42
+    ],
+    "max": 0.5
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.4,
+     0.6
+    ],
+    "max": 0.5
+   }
+  },
+  "instrumentierung": {
+   "Kurzer Bass": "Pizzicato-Celli/Bässe, Fagott staccato",
+   "Tupfer": "Celesta, Xylophon",
+   "Gegenstimme": "Piccolo, Klarinette staccato",
+   "Stich": "Orchesterschlag, Glissando-Ersatz (Harfe)",
+   "Drums": "Holzblock, Triangel"
+  }
+ },
+ "T_walzerzauber": {
+  "name": "Walzerzauber",
+  "beschreibung": "Walzer- oder Triolenbewegung mit Harfe und Celesta; Melodie im Vordergrund.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.8
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.1,
+     0.25
+    ],
+    "max": 0.9
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.14,
+     0.3
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.12,
+     0.28
+    ],
+    "max": 0.9
+   },
+   "Arpeggio": {
+    "ein": [
+     0.08,
+     0.22
+    ],
+    "max": 0.7
+   },
+   "Tupfer": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.5
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.25,
+     0.42
+    ],
+    "max": 0.6
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.2,
+     0.38
+    ],
+    "max": 0.7
+   },
+   "Drums": {
+    "ein": [
+     0.22,
+     0.42
+    ],
+    "max": 0.5
+   },
+   "Stich": {
+    "ein": [
+     0.45,
+     0.65
+    ],
+    "max": 0.3
+   }
+  },
+  "instrumentierung": {
+   "Kurzer Bass": "Pizzicato-Bässe, Harfe tief",
+   "Kurze Fläche": "Streicher pizz., Harfe",
+   "Hauptmelodie": "Violinen, Flöte, Chor",
+   "Arpeggio": "Celesta, Harfe",
+   "Drums": "Schellen, Triangel"
+  }
+ },
+ "T_familien_scherzo": {
+  "name": "Familien-Scherzo",
+  "beschreibung": "Staccato-Holz, Tuba-Tapsen, Pizzicati, freie Stiche.",
+  "rollen": {
+   "Kurzer Bass": {
+    "ein": [
+     0.2,
+     0.34
+    ],
+    "max": 1.0
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.22,
+     0.36
+    ],
+    "max": 0.9
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.25,
+     0.4
+    ],
+    "max": 0.8
+   },
+   "Stich": {
+    "ein": [
+     0.3,
+     0.48
+    ],
+    "max": 0.7
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.3,
+     0.45
+    ],
+    "max": 0.8
+   },
+   "Tupfer": {
+    "ein": [
+     0.2,
+     0.34
+    ],
+    "max": 0.6
+   },
+   "Drums": {
+    "ein": [
+     0.32,
+     0.5
+    ],
+    "max": 0.7
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.5,
+     0.75
+    ],
+    "max": 0.6
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.25,
+     0.4
+    ],
+    "max": 0.6
+   },
+   "Arpeggio": {
+    "ein": [
+     0.45,
+     0.65
+    ],
+    "max": 0.5
+   }
+  },
+  "instrumentierung": {
+   "Kurzer Bass": "Tuba, Fagott, Pizzicato",
+   "Gegenstimme": "Klarinette, Piccolo, Oboe staccato",
+   "Stich": "Xylophon, Orchesterschlag, Becken-Swell",
+   "Drums": "Schellen, Tamburin, kleine Trommel ab mittlerer Intensität"
+  }
+ },
+ "T_sturm": {
+  "name": "Lokomotive / Sturm",
+  "beschreibung": "Tiefe Ostinati, Paukenwirbel, Blechstiche; Trommeln ausdrücklich erlaubt.",
+  "rollen": {
+   "Kurzer Bass": {
+    "ein": [
+     0.4,
+     0.55
+    ],
+    "max": 1.0
+   },
+   "Drums": {
+    "ein": [
+     0.42,
+     0.58
+    ],
+    "max": 1.0
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.8
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.55,
+     0.7
+    ],
+    "max": 0.8
+   },
+   "Stich": {
+    "ein": [
+     0.5,
+     0.66
+    ],
+    "max": 0.8
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.5,
+     0.65
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.55,
+     0.72
+    ],
+    "max": 0.8
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.6,
+     0.78
+    ],
+    "max": 0.6
+   },
+   "Arpeggio": {
+    "ein": [
+     0.62,
+     0.8
+    ],
+    "max": 0.5
+   },
+   "Tupfer": {
+    "ein": [
+     0.45,
+     0.6
+    ],
+    "max": 0.4
+   }
+  },
+  "instrumentierung": {
+   "Kurzer Bass": "Celli/Bässe spiccato, Fagott, tiefes Blech",
+   "Drums": "Pauken, große Trommel, Becken, Schellen",
+   "Stich": "Hörner, Posaunen",
+   "Hauptmelodie": "Hörner, Trompeten",
+   "Lange Fläche": "Streichertremolo (als Fläche gespielt)"
+  }
+ },
+ "T_hymnus": {
+  "name": "Hymnus-Tutti",
+  "beschreibung": "Choralsatz mit Chor, Glocken und Schellen; Lage öffnet sich mit der Intensität.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 1.0
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.4,
+     0.55
+    ],
+    "max": 0.9
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.35,
+     0.5
+    ],
+    "max": 1.0
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.45,
+     0.6
+    ],
+    "max": 0.8
+   },
+   "Drums": {
+    "ein": [
+     0.45,
+     0.6
+    ],
+    "max": 0.9
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.5,
+     0.65
+    ],
+    "max": 0.8
+   },
+   "Arpeggio": {
+    "ein": [
+     0.5,
+     0.68
+    ],
+    "max": 0.6
+   },
+   "Tupfer": {
+    "ein": [
+     0.4,
+     0.55
+    ],
+    "max": 0.6
+   },
+   "Stich": {
+    "ein": [
+     0.6,
+     0.78
+    ],
+    "max": 0.6
+   }
+  },
+  "instrumentierung": {
+   "Lange Fläche": "Chor SATB, Orgel, Streicher",
+   "Hauptmelodie": "Kinderchor, Trompete, Violinen",
+   "Drums": "Röhrenglocken, Schlittenschellen, Becken",
+   "Gegenstimme": "Hörner",
+   "Tupfer": "Glockenspiel",
+   "Stich": "Pauke, Becken"
+  }
+ }
+}

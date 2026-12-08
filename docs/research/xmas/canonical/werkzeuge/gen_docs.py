@@ -1,0 +1,377 @@
+"""X-MAS – erzeugt die Katalog-Dokumente und füllt die Platzhalter der Texte (texte/*.md)."""
+import os as _os
+BASE = _os.path.dirname(_os.path.abspath(__file__))
+import pickle, re, glob, math
+from collections import Counter
+import data_harm, data_tex, proc
+from theory import pname, QUAL_DE, QUAL, SCALES
+
+S = pickle.load(open(_os.path.join(BASE, 'state.pkl'), 'rb'))
+OUT = _os.path.join(BASE, 'out', 'STROMSCORE_XMAS')
+models, rhythms, motifs, mfs = S['models'], S['rhythms'], S['motifs'], S['mfs']
+byid = {m['id']: m for m in models}
+bykey = {m['key']: m for m in models}
+rby = {r['id']: r for r in rhythms}
+moid = {m['id']: m for m in motifs}
+rkey, mkey = S['rkey'], S['mkey']
+REG = data_harm.REGIONS
+REF = 48
+SICH = {'B': 'B – Klasse belegt', 'A': 'A – eigene Analyse', 'D': 'D – freie Ableitung'}
+STUFE = {'A': 'A – Grundmaterial', 'B': 'B – Erweiterung', 'C': 'C – experimentell'}
+PROF = {'X': 'X-MAS', 'XA': 'X-MAS + AMERICANA'}
+
+
+def nm(p):
+    return pname(p % 12)
+
+
+def vtxt(b, o):
+    return f'{REF+b} ({nm(b)}) ‖ ' + ' '.join(str(REF + p) for p in o) + '  [' + ' '.join(nm(p) for p in o) + ']'
+
+
+def table(h, rows):
+    out = ['| ' + ' | '.join(h) + ' |', '|' + '|'.join('---' for _ in h) + '|']
+    for r in rows:
+        out.append('| ' + ' | '.join(str(x).replace('|', '/') for x in r) + ' |')
+    return '\n'.join(out)
+
+
+def write(name, text):
+    open(f'{OUT}/{name}', 'w', encoding='utf-8').write(text.strip() + '\n')
+
+
+def f2(x):
+    return f'{x:.2f}'.replace('.', ',')
+
+
+# ============================================================ 03 Harmonik
+def harm_catalog():
+    L = ['# 03 · Harmonischer Materialkatalog X-MAS', '',
+         f'{len(models)} eigenständige, transponierbare Modelle; {sum(1 for m in models if m["profil"] == "XA")} davon auch für AMERICANA geeignet (Profil XA).', '',
+         '## Lesehilfe', '',
+         '- **Tonzentrum = Offset 0** = die vom Anwender gewählte globale Tonart. Kein Modell verschiebt sie dauerhaft; lokale Medianten und umgelenkte Kadenzen kehren innerhalb der Periode zurück (geprüft: jedes Modell enthält Tonika-Grundton oder Tonika-Bass).',
+         '- **Akkord-Code** `Grundton:Qualität[/Bass]`, Akkordsymbole beispielhaft in C. Dauern in Vierteln (4/4).',
+         '- **Symmetrische Akkorde** (übermäßig `aug`, vollvermindert `o7`) werden immer mit **Grundton = Bass** notiert. Gleiche Tonmenge bedeutet gleichen Tonvorrat – C+, E+ und A♭+ sind derselbe Klang; ein Wechsel zwischen ihnen wäre nur eine Bassbewegung. Funktionsnamen (z. B. „♯ii°7“) stehen nur im Text.',
+         '- **o7 ≠ ø7:** `o7` = vollvermindert (0, 3, 6, 9), `ø7` = halbvermindert (0, 3, 6, 10).',
+         '- **Voicing** als MIDI-Noten im Beispiel C (Offset 0 = MIDI 48): `Bass ‖ Oberstimmen`. Voicings sind so gewählt, dass auch der Rücksprung vom Periodenende zum Anfang glatt ist.',
+         '- **Zeitlich kompatible Motive** = Motive, deren Töne an allen Schwerpunkten und Akkordwechseln zum tatsächlichen Akkordverlauf dieses Modells passen (Taktversatz in Klammern).',
+         '- **Bedrohter Zwilling** = vorberechnete UNRUHE-Variante mit identischem Register: je Akkord ein („leicht“) oder zwei („stark“) Töne um einen Halbton verschoben.', '',
+         '### Qualitätscodes', '',
+         table(['Code', 'Intervalle', 'Bedeutung'], [[k, ','.join(map(str, v)), QUAL_DE[k]] for k, v in QUAL.items()]), '',
+         '## Übersicht', '',
+         table(['ID', 'Name', 'Profil', 'Region', 'X', 'Y', 'System', 'Folge in C', 'Takte', 'Prio', 'Zwilling'],
+               [[m['id'], m['name'], m['profil'], REG[m['region']][0], f2(m['x']), f2(m['y']), m['system'], ' – '.join(c.name_c() for c in m['chords']),
+                 f"{m['periode_takte']:g}", m['prio'], 'ja' if m['zwilling'] else '–'] for m in models]), '']
+    for rk, (rn, rx, ry, rt) in REG.items():
+        L += [f'## {rk} · {rn}', '', f'*Zentrum X {f2(rx)} · Y {f2(ry)} — {rt}*', '']
+        for m in [x for x in models if x['region'] == rk]:
+            L += [f'### {m["id"]} · {m["name"]}', '',
+                  f'- **Profil:** {PROF[m["profil"]]} · **Ausdruck:** {m["ausdruck"]} · **Erststand-Priorität:** {m["prio"]}',
+                  f'- **XY:** X {f2(m["x"])} · Y {f2(m["y"])} · σ {m["sigma"]:.3f}'.replace('.', ','),
+                  f'- **System / Modus:** {m["system"]} · {m["modus"]}',
+                  '- **Pedal:** ' + (', '.join(f'{nm(p)}' for p in m['pedal']) + ' (MIDI ' + ', '.join(str(REF + p) for p in m['pedal_pitches']) + ')' if m['pedal'] else 'keins'),
+                  f'- **Periode:** {m["periode_takte"]:g} Takte · `' + ' '.join(f'{c.code()}@{c.beats}' for c in m['chords']) + '`', '']
+            rows, t = [], 0
+            for c, v in zip(m['chords'], m['voicings']):
+                rows.append([t, c.beats, f'`{c.code()}`', c.name_c(), QUAL_DE[c.q], ','.join(map(str, c.pcs)), nm(c.bass_pc), vtxt(v['bass'], v['ober'])])
+                t += c.beats
+            L.append(table(['Start', 'Dauer', 'Code', 'in C', 'Qualität', 'Tonklassen', 'Bass', 'Voicing (MIDI)'], rows))
+            mv = [f'{i+1}→{(i+1) % len(m["chords"]) + 1}: ' + ','.join(f'{d:+d}' if d else '0' for d in x) for i, x in enumerate(m['stimmbewegung']) if x is not None]
+            comp = [f'{mo["id"]} {mo["name"]} ({",".join(str(o) for o in dict(mo["kompatible_modelle"])[m["id"]])})' for mo in motifs if m['id'] in dict(mo['kompatible_modelle'])]
+            L += ['', '- **Stimmbewegung (HT je Oberstimme):** ' + '; '.join(mv),
+                  '- **Begründung:** ' + m['begruendung'],
+                  '- **Rhythmen:** ' + ', '.join(f'{rkey[k]} {rby[rkey[k]]["name"]}' for k in m['rhythmen']) + f' · **Texturprofil:** {data_tex.PROFILE[m["textur"]][0]}',
+                  '- **Zeitlich kompatible Motive:** ' + ('; '.join(comp[:8]) + (f' … (+{len(comp)-8})' if len(comp) > 8 else '') if comp else '– (Motive über eigene Stütze verwenden)'),
+                  '- **Morph-Nachbarn:** ' + '; '.join(f'{n["id"]} {byid[n["id"]]["name"]} ({n["pivot_von"]}→{n["pivot_nach"]}, {n["stimmfuehrungsdistanz"]} HT, {n["empfehlung"]})' for n in m['nachbarn'])]
+            if m['zwillinge']:
+                L.append('- **Bedrohter Zwilling** (' + ', '.join(m['zwilling']) + '): leicht = ' +
+                         ' · '.join(f'{c["basis"]}→{{' + ','.join(nm(p) for p in c['tonklassen']) + '}' for c in m['zwillinge']['leicht']))
+            L.append(f'- **Quelle:** {m["quelle"]} · **Sicherheit:** {SICH[m["sicherheit"]]} · **Stufe:** {STUFE[m["stufe"]]}')
+            L.append('')
+    write('03_Harmonischer_Materialkatalog.md', '\n'.join(L))
+
+
+# ============================================================ 04 Rhythmik
+def grid(r, role, evs):
+    per = r['lane_perioden'].get(role, r['periode'])
+    cells = ['.'] * per
+    for (a, b, c, d) in evs:
+        for k in range(a + 1, min(per, a + b)):
+            if cells[k] == '.':
+                cells[k] = '-'
+    for (a, b, c, d) in evs:
+        cells[a] = 'X' if c >= 90 else ('x' if c >= 60 else 'g')
+    unit = r['raster'] // 4
+    out = ''
+    for i, ch in enumerate(cells):
+        if i and i % r['raster'] == 0 and not r['art'].startswith('Zyklus'):
+            out += '|'
+        elif i and i % unit == 0:
+            out += ' '
+        out += ch
+    return out
+
+
+def rhythm_catalog():
+    L = ['# 04 · Rhythmischer Materialkatalog X-MAS', '',
+         f'{len(rhythms)} vollständige rhythmische Modelle mit exakten Einsätzen, Dauern, Velocities und Tonfunktionen.', '',
+         '## Drei Zeitarten – streng unterschieden', '',
+         table(['Zeitart', 'Raster', 'Was passiert', 'Schwerpunkte', 'Beispiel'], [
+             ['**Triolen**', '12 oder 24', 'ternäre Unterteilung **innerhalb** des binären 4/4-Takts', 'auf jeder Viertel', 'Harfen-Triolen, Schneller Walzer im Triolenraster, Celesta-Triolen'],
+             ['**6/8-Gefühl**', '12', 'zwei 6/8-Gruppen pro 4/4-Takt, lang–kurz-Wiegen', 'Gruppenbeginn (Schritt 0 und 6)', 'Wiege im 6/8-Gefühl'],
+             ['**Unabhängiger Zyklus**', '16', 'eigene Periode (3/4 = 12, 3/8 = 6, 5/8 = 10 Sechzehntel), läuft über den Takt hinweg weiter', 'Eins des eigenen Zyklus', 'Walzer (3/4-Zyklus), Spieluhr gegen den Takt']]), '',
+         'Kein Modell setzt eine Änderung von DAW-Tempo oder -Taktart voraus. Zyklen werden nicht auf 4/4 gekürzt; „Wiederkehr“ gibt an, nach wie vielen 4/4-Takten die Zyklus-Eins wieder auf die Takt-Eins fällt.', '',
+         '**Rasterbild:** `X` Akzent (≥ 90) · `x` normal (60–89) · `g` leise (< 60) · `-` Haltedauer · `.` Pause · Leerzeichen = Viertel · `|` = Taktstrich.', '',
+         '## Tonfunktionen', '',
+         table(['Code', 'Bedeutung'], [['B, B±12, B+24', 'Basston, oktaviert'], ['B+1 / B-1', 'chromatischer Nachbar des Basses (Schleichen)'],
+                                       ['Q', 'Quinte über dem Bass (sonst nächster Akkordton um +7)'], ['T / T+12', 'Terz bzw. Dezime über dem Bass'],
+                                       ['A1…A6, A*', 'Oberstimmen des aktuellen Voicings von unten, höchste Stimme'],
+                                       ['A*+1 / A*-1', 'diatonischer Nachbar der höchsten Stimme im Tonvorrat des Modells (Celesta-Umspielung)'],
+                                       ['P', 'tiefster Pedalton'], ['NX', 'Skalenschritt zum Basston des nächsten Akkords'], ['V / V-', 'alle Oberstimmen / ohne höchste'],
+                                       ['DR:schelle, DR:glocke, DR:triangel, DR:holz, DR:tamburin, DR:tief, DR:fell, DR:snare, DR:pauke, DR:becken', 'Perkussionsfunktionen; Instrument wählt der Anwender (keine Familie gesperrt)']]), '',
+         '## Übersicht', '',
+         table(['ID', 'Name', 'Profil', 'Zeitart', 'Raster', 'Periode', 'Wiederkehr', 'Spuren', 'Stufe'],
+               [[r['id'], r['name'], r['profil'], r['art'], r['raster'], r['periode'], r['wiederkehr_takte'], ', '.join(r['lanes']), r['stufe']] for r in rhythms]), '']
+    for r in rhythms:
+        L += [f'### {r["id"]} · {r["name"]}', '',
+              f'- **Zeitart:** {r["art"]} · Raster {r["raster"]} · Periode {r["periode"]} Schritte · Wiederkehr nach {r["wiederkehr_takte"]} Takt(en)',
+              f'- **Funktion:** {r["funktion"]}', f'- **Ausdruck:** {r["ausdruck"]} · **Profil:** {PROF[r["profil"]]}',
+              f'- **Harmonische Voraussetzung:** {r["voraussetzung"]}',
+              f'- **Hörprobe:** realisiert über {r["hoerprobe_modell"]} {byid[r["hoerprobe_modell"]]["name"]}',
+              f'- **Quelle / Sicherheit / Stufe:** {r["quelle"]} · {SICH[r["sicherheit"]]} · {STUFE[r["stufe"]]}', '', '```']
+        for role, evs in r['lanes'].items():
+            L.append(f'{role:<13} {grid(r, role, sorted(evs))}')
+        L += ['```', '']
+        rows = [[role, a, b, c, d] for role, evs in r['lanes'].items() for (a, b, c, d) in sorted(evs)]
+        L.append(table(['Spur', 'Einsatz', 'Dauer', 'Velocity', 'Funktion'], rows) if len(rows) <= 36 else f'*{len(rows)} Ereignisse – vollständig in `daten/rhythmus_ereignisse.csv`.*')
+        L.append('')
+    L += ['## Rhythmus-Morphs mit Phasenerhalt', '',
+          '**Regel:** Wechselt eine Rolle das Muster, übernimmt das neue Muster die **aktuelle Position** (Schrittzähler modulo neuer Periode). '
+          'Es wird nie auf das Ende eines Zyklus gewartet. Die Tabelle zeigt, welche Taktpositionen (48 Teile je Takt, exakt für 16er-, 12er- und 24er-Raster) über den Wechsel erhalten bleiben.', '']
+    for rm in S['rmorphs']:
+        L += [f'**{rm["id"]} · {rm["name"]}:** ' + ' → '.join(f'{i} {rby[i]["name"]}' for i in rm['kette']), '',
+              table(['Schritt', 'erhaltene Positionen', 'Anteil erhalten', 'neu', 'entfallen'],
+                    [[f'{s["von"]}→{s["nach"]}', ','.join(map(str, s['gemeinsame_taktpositionen_48'])) or '–', f'{int(s["anteil_erhalten"]*100)} %',
+                      ','.join(map(str, s['neu'])) or '–', ','.join(map(str, s['entfallen'])) or '–'] for s in rm['schritte']]), '']
+    write('04_Rhythmischer_Materialkatalog.md', '\n'.join(L))
+
+
+# ============================================================ 05 Motivik
+def dn(d, r):
+    if r == 12:
+        return {1: '♪³', 2: '♩³', 3: '♩', 4: '♩+♪³', 6: '𝅗𝅥', 12: '𝅝'}.get(d, f'{d}/12')
+    return {1: '𝅘𝅥𝅯', 2: '♪', 3: '♪.', 4: '♩', 6: '♩.', 8: '𝅗𝅥', 12: '𝅗𝅥.', 16: '𝅝'}.get(d, f'{d}/16')
+
+
+def motif_catalog():
+    L = ['# 05 · Motivischer Materialkatalog X-MAS', '',
+         f'{len(motifs)} vollständige Motivzellen (Entwicklungsoperatoren sind nicht mitgezählt). Paare für Call-and-Response, Endungsvarianten und Walzer-Zyklus-Motive inklusive.', '',
+         '## Verträglichkeit über den zeitlichen Harmonieverlauf', '',
+         'Für jedes Motiv und jedes Harmoniemodell wird das Motiv an jeder Taktposition des Modells angesetzt und geprüft:', '',
+         '1. An jedem Schwerpunkt des Motivs **und** an jedem Akkordwechsel des Modells während des Motivs muss der klingende Ton Akkordton sein.',
+         '2. Kein Ton darf der Qualität des gerade klingenden Akkords widersprechen (große Terz über Moll, kleine Terz über Dur; ♭5/♯5 über reiner Quinte bei Werten ab einer Viertel).',
+         '3. Die eigene Stütze jedes Motivs (und jede Endung) wird ebenso geprüft.', '',
+         'Ergebnis: Liste „Modell (Taktversätze)“. Das ist strenger als „Akkordton kommt irgendwo vor“.', '',
+         '## Ähnlichkeitsprüfung (offline)', '',
+         'Ein Vergleich mit Originalpartituren war **nicht möglich** (keine Partituren zugänglich) und wird nicht behauptet. Geprüft wurde jedes Motiv und jede Endung gegen beschreibend formulierte Risikomuster '
+         '(keine Melodien hinterlegt), außerdem die Unterscheidbarkeit der Motive untereinander. Treffer: **' +
+         str(sum(1 for m in motifs if m['risikomuster'])) + '**. Allgemeine Topoi (Walzer, Celesta-Arpeggien, Moll-Plagal) sind ausdrücklich erlaubt.', '',
+         table(['Muster', 'Beschreibung'], [list(x) for x in proc.RISIKO]), '',
+         '## Entwicklungsoperatoren', '', table(['ID', 'Operator', 'Regel', 'Vorbild'], [list(o) for o in S['ops']]), '',
+         '## Übersicht', '',
+         table(['ID', 'Name', 'Profil', 'Rolle', 'Skala', 'Kontur', 'Partner', 'kompatible Modelle'],
+               [[m['id'], m['name'], m['profil'], m['rolle'], m['skala'], f'`{m["kontur"]}`', mkey.get(m['paar'], '–') if m['paar'] else '–', len(m['kompatible_modelle'])] for m in motifs]), '']
+    for m in motifs:
+        L += [f'### {m["id"]} · {m["name"]}', '',
+              f'- **Ausdruck / Rolle / Profil:** {m["ausdruck"]} · {m["rolle"]} · {PROF[m["profil"]]}',
+              f'- **Raster / Länge:** {m["raster"]} · {m["laenge_schritte"]} Schritte' + (f' · Walzer-Zyklus (Eins alle {m["zyklus"]} Schritte)' if m['zyklus'] else ''),
+              f'- **Tonfolge in C:** ' + ' '.join(f'{nm(p)}{dn(d, m["raster"])}' for (p, o, d) in m['noten']),
+              f'- **Intervalle:** {", ".join(f"{i:+d}" for i in m["intervalle"])} · Ambitus {m["ambitus"]} HT · Skala {m["skala"]}', '',
+              table(['Offset', 'in C', 'Einsatz', 'Dauer', 'Stütze'], [[p, nm(p), o, d, proc.chord_at(m['stuetze'], o)] for (p, o, d) in m['noten']]), '',
+              '- **Stütze:** ' + ' · '.join(f'{a}–{a+b}: {proc.tok_chord(t).name_c()}' for (a, b, t) in m['stuetze'])]
+        for k, e in m['endungen'].items():
+            L.append(f'- **Endung „{k}“** (ab {e["ab"]}, geprüft): ' + ' '.join(f'{nm(p)}{dn(d, m["raster"])}' for (p, o, d) in e['noten']) +
+                     ' über ' + ', '.join(proc.tok_chord(t).name_c() for (_, _, t) in e['stuetze']))
+        if m['paar']:
+            L.append(f'- **Call-and-Response-Partner:** {mkey[m["paar"]]}')
+        comp = m['kompatible_modelle']
+        L.append('- **Zeitlich kompatible Modelle:** ' + ('; '.join(f'{i} ({",".join(map(str, o))})' for i, o in comp[:14]) + (f' … (+{len(comp)-14})' if len(comp) > 14 else '') if comp else '–'))
+        L += [f'- **Operatoren:** {", ".join(m["operatoren"])} · **Quelle:** {m["quelle"]} · **Risikomuster:** {", ".join(m["risikomuster"]) or "keins"}', '']
+    write('05_Motivischer_Materialkatalog.md', '\n'.join(L))
+
+
+# ============================================================ 08 Morphing
+def morph_catalog():
+    L = ['# 08 · Morphing-Katalog X-MAS', '',
+         f'{len(mfs)} Familien (davon {sum(1 for f in mfs if f["pflicht"])} ausdrücklich geforderte), {len(S["ladders"])} Intensitätsleitern, '
+         f'{len(S["rmorphs"])} Rhythmus-Morphs, berechnete Nachbarschaften aller Modelle.', '',
+         '## Regeln', '',
+         '- **Zwischenzustände sind optional.** Jede Familie enthält den berechneten **Direktsprung** vom Start- zum Zielklang. Der Anwender kann jederzeit springen, umkehren oder abbrechen – es gibt keine Pflichtsequenz.',
+         '- **Gemeinsame Töne klingen physisch weiter** (gleiche Tonhöhe in derselben Stimme). Hinzukommende Farbtöne setzen als neue Stimme ein, statt eine liegende Stimme zu verdrängen.',
+         '- **Rhythmus:** Phasenerhalt statt Warten auf das Zyklusende (siehe 04).',
+         '- **Ungeeignete Nachbarschaften:** regulärer Wechsel an der nächsten Akkord- bzw. Taktgrenze, ohne erzwungene Zwischenharmonie und ohne Pause.',
+         '- Alles funktioniert bei **UNRUHE 0**.',
+         '- Alle Angaben (gehalten, bewegt, endet, setzt ein, gemeinsame Tonklassen) sind aus den tatsächlichen Tonhöhen berechnet und werden von `pruefe_export.py` aus den Exportdateien erneut nachgerechnet.', '',
+         '## Übersicht', '',
+         table(['ID', 'Name', 'von', 'nach', 'Zustände (in C)', 'Direktsprung: gehalten', 'Plausibilität'],
+               [[f['key'], f['name'] + (' ★' if f['pflicht'] else ''), f'{f["von_id"]} {byid[f["von_id"]]["name"]}', f'{f["nach_id"]} {byid[f["nach_id"]]["name"]}',
+                 ' → '.join(c.name_c() for c in f['chords']), ', '.join(nm(p) for p in f['direktsprung']['gehaltene_toene']) or '–', f['plausibilitaet']] for f in mfs]),
+         '', '★ = ausdrücklich geforderte Beziehung.', '']
+    for f in mfs:
+        L += [f'### {f["key"]} · {f["name"]}', '',
+              f'- **Ausgang:** {f["von_id"]} {byid[f["von_id"]]["name"]}, Akkord {f["start_akkord_index"]} · **Ziel:** {f["nach_id"]} {byid[f["nach_id"]]["name"]}, Akkord {f["ziel_akkord_index"]}',
+              f'- **Typ:** {f["typ"]}' + (f' · Pedal {",".join(nm(p) for p in f["pedal"])}' if f['pedal'] else ''), '',
+              table(['Zustand', 'in C', 'Dauer', 'Voicing (MIDI)'], [[f'`{c.code()}`', c.name_c(), c.beats, vtxt(v['bass'], v['ober'])] for c, v in zip(f['chords'], f['voicings'])]), '',
+              table(['Schritt', 'Wechsel', 'gehalten', 'bewegt (HT)', 'endet', 'setzt ein', 'gemeinsame Tonklassen', 'Bass'],
+                    [[i + 1, f'{proc.tok_chord(s["von"]).name_c()} → {proc.tok_chord(s["nach"]).name_c()}', ', '.join(nm(p) for p in s['gehaltene_toene']) or '–',
+                      ', '.join(f'{nm(a)}→{nm(b)} ({d:+d})' for a, b, d in s['bewegte_stimmen']) or '–', ', '.join(nm(p) for p in s['endende_stimmen']) or '–',
+                      ', '.join(nm(p) for p in s['einsetzende_stimmen']) or '–', ', '.join(nm(p) for p in s['gemeinsame_tonklassen']) or '–',
+                      'liegt' if s['bass_gehalten'] else f'{nm(s["bass_von"])}→{nm(s["bass_nach"])}'] for i, s in enumerate(f['schritte'])]), '']
+        d = f['direktsprung']
+        L += [f'- **Direktsprung** {proc.tok_chord(d["von"]).name_c()} → {proc.tok_chord(d["nach"]).name_c()}: gehalten ' + (', '.join(nm(p) for p in d['gehaltene_toene']) or '–') +
+              ' · bewegt ' + (', '.join(f'{nm(a)}→{nm(b)} ({x:+d})' for a, b, x in d['bewegte_stimmen']) or '–') +
+              (' · setzt ein ' + ', '.join(nm(p) for p in d['einsetzende_stimmen']) if d['einsetzende_stimmen'] else ''),
+              f'- **Kommentar:** {f["kommentar"]}', f'- **Rhythmische Entwicklung:** {f["rhythmus"]}', f'- **Motivisch / textural:** {f["motivik"]}',
+              f'- **Zeitliche Verträglichkeit:** {"ja" if f["dauern_vereinbar"] else "nein"} · **Plausibilität:** {f["plausibilitaet"]} · **Stufe:** {STUFE[f["stufe"]]}', '']
+    L += ['## Intensitätsleitern', '', 'Jedes Modell einer Leiter enthält den Ankerkern (Tonmenge) – er bleibt beim Wechsel zur nächsten Stufe als Drehpunkt liegen.', '']
+    for ld in S['ladders']:
+        L.append(f'- **{ld["id"]} {ld["name"]}** (Ankerkern {{' + ', '.join(nm(p) for p in ld['ankerkern']) + '}): ' +
+                 ' → '.join(f'{i} {byid[i]["name"]} (Y {f2(y)})' for i, y in zip(ld['kette'], ld['y'])))
+    L += ['', '## Nachbarschaften aller Modelle', '',
+          table(['Modell', 'Nachbar 1', 'Nachbar 2', 'Nachbar 3', 'Nachbar 4'],
+                [[f'{m["id"]} {m["name"]}'] + [f'{n["id"]} ({n["pivot_von"]}→{n["pivot_nach"]}, {n["stimmfuehrungsdistanz"]} HT, {n["empfehlung"]})' for n in m['nachbarn']] for m in models]), '',
+          f'## Regulärer Wechsel empfohlen', '', f'{len(S["regular"])} weit entfernte Paare ohne glatten Drehpunkt (Liste in `daten/morphing.json`). Beispiele: ' +
+          '; '.join(f'{a} {byid[a]["name"]} ↔ {b} {byid[b]["name"]}' for a, b, d, v in S['regular'][:10])]
+    write('08_Morphing_Katalog.md', '\n'.join(L))
+
+
+# ============================================================ 10 Erststand
+def erststand():
+    p1 = [m for m in models if m['prio'] == 1]
+    rused = sorted({rkey[k] for m in p1 for k in m['rhythmen']}, key=lambda x: int(x[1:]))
+    mused = sorted({mo['id'] for mo in motifs for m in p1 if m['id'] in dict(mo['kompatible_modelle'])}, key=lambda x: int(x[1:]))
+    fam = [f for f in mfs if byid[f['von_id']]['prio'] == 1 and byid[f['nach_id']]['prio'] == 1]
+    L = ['# 10 · Priorisierter X-MAS-Erststand (Dezember 2026)', '',
+         f'Ziel: ein musikalisch überzeugender erster Hörstand, der alle emotionalen und dramaturgischen Bereiche erschließt – von Schneestille bis Festlichkeit, einschließlich Einsamkeit, Spuk, Sturm und Rettung. Die vollständige Bibliothek bleibt erhalten.', '',
+         f'- **{len(p1)} Harmoniemodelle** (Priorität 1) – alle 17 Regionen abgedeckt, {sum(1 for m in p1 if m["y"] < 0.2)} davon unter Y 0,20.',
+         f'- **{len(rused)} Rhythmusmodelle**, die diese Modelle direkt verwenden: {", ".join(rused)}.',
+         f'- **{len(mused)} Motive**, die zu mindestens einem Erststand-Modell zeitlich verträglich sind.',
+         f'- **{len(fam)} Morphing-Familien** zwischen Erststand-Modellen, darunter alle acht geforderten: ' + ', '.join(f['key'] for f in fam if f['pflicht']) + '.',
+         f'- **9 Texturprofile** und **{sum(1 for m in p1 if m["zwilling"])} bedrohte Zwillinge** für UNRUHE.', '',
+         '## Modelle nach Region', '',
+         table(['Region', 'Erststand-Modelle', 'später'], [[f'{k} {v[0]}', ', '.join(f'{m["id"]} {m["name"]}' for m in p1 if m['region'] == k),
+                                                         ', '.join(f'{m["id"]}' for m in models if m['region'] == k and m['prio'] == 2) or '–'] for k, v in REG.items()]), '',
+         '## Empfohlene Reihenfolge der Implementierung', '',
+         '1. Harmoniemodelle Priorität 1 mit ihren Voicings und Pedalen (Stufe A).',
+         '2. Texturprofile als Dichtekurven je Rolle; Rhythmen der Liste oben.',
+         '3. Nachbarschaften und Morph-Familien (vorberechnet).',
+         '4. Zwillinge „leicht“ und „stark“ als UNRUHE-Varianten; RISS bleibt unverändert.',
+         '5. Motive mit zeitlicher Verträglichkeitsliste; Fragmentierung (O01) bei niedriger Intensität.',
+         '6. Danach Priorität 2 und die Stufe-B-Elemente (Zyklen, CMCR-Wende, Mediantketten).', '',
+         '## Hörproben zum Einstieg', '',
+         'Die neun Szenen in `midi/szenen/` kombinieren je ein Modell mit seinen Rhythmen und einem zeitlich verträglichen Motiv; zu jedem Zwillings-Modell gibt es die bedrohte Fassung.', '',
+         table(['Profil', 'Modell', 'Motiv', 'Rhythmen', 'Datei'], [[data_tex.PROFILE[s['profil']][0], f'{s["modell"]} {byid[s["modell"]]["name"]}', f'{s["motiv"]} {moid[s["motiv"]]["name"]}',
+                                                                    ', '.join(s['rhythmen']), s['datei']] for s in S['szenen']])]
+    write('10_Erststand_XMAS.md', '\n'.join(L))
+
+
+# ============================================================ 11 Konsistenz (Generatorseite)
+def consistency():
+    iss = S['issues']
+    cnt = Counter(i[0] for i in iss)
+    L = ['# 11 · Musikalischer Konsistenzprüfbericht', '',
+         'Zwei unabhängige Prüfungen: (1) die Prüfung im Generator während der Erzeugung (dieser Bericht), (2) die **unabhängige Exportprüfung** `pruefe_export.py`, die nur die exportierten JSON-/CSV-Dateien liest und alles neu berechnet (Bericht 11b).', '',
+         f'## Generatorprüfung: Fehler {cnt.get("FEHLER", 0)} · Warnungen {cnt.get("WARNUNG", 0)} · Hinweise {cnt.get("HINWEIS", 0)}', '']
+    if iss:
+        L += [table(['Schwere', 'Bereich', 'ID', 'Befund'], [list(i) for i in iss]), '']
+    L += [table(['Bereich', 'Prüfung'], [
+        ['Akkorde', 'Tonmenge = Grundton + Qualitätsintervalle; Voicing-Tonklassen = Tonmenge; o7/ø7 getrennt'],
+        ['Symmetrische Akkorde', 'aug/o7 kanonisch mit Grundton = Bass; gleiche Tonmenge wird nie als Wechsel gezählt'],
+        ['Bass', 'Basston = Bass-Tonklasse, tiefste Stimme; bei Pedal = Pedal'],
+        ['Tonartanker', 'jedes Modell enthält Tonika-Grundton oder Tonika-Bass; keine dauerhafte Verschiebung'],
+        ['Dauern', 'Akkorddauern lückenlos, Periode taktgleich'],
+        ['Stimmführung', 'zyklisch optimierte Voicings; Sprünge > 5 HT in ruhigen Modellen werden gemeldet'],
+        ['Eigenständigkeit', 'keine identischen Folgen (auch transponiert/rotiert); verwandte Paare unten'],
+        ['Zwillinge', 'nur Halbtonverschiebungen, Bass unverändert, Gemeinsamtonmenge berechnet'],
+        ['Rhythmik', 'Perioden, Zyklen (Wiederkehr = kgV), Akzentlage je Zeitart (Triolen/6/8), Überlappungen, Funktionscodes'],
+        ['Motive', 'Skala, Stütze, Endungen, Qualitätskonflikte, zeitliche Verträglichkeit mit allen Modellen, Risikomuster'],
+        ['Morphing', 'Start im Quellmodell, Ziel im Zielmodell, Schrittanalyse aus Tonhöhen, Direktsprung, Dauern'],
+        ['XY', 'Region ↔ Koordinate, 5×5-Raster ohne Lücke, Abdeckung, Systemverteilung über X'],
+        ['Szenen', 'jede Szene nutzt ein laut Zeitprüfung verträgliches Motiv an einer verträglichen Taktposition'],
+        ['Verweise', 'Rhythmus-, Motiv-, Profil- und Modellverweise existieren']]), '',
+          '## Verwandte Modellpaare (gemeinsame Akkorde, aber eigenständige Folge)', '']
+    def bigr(m):
+        ch = m['chords']
+        return {(frozenset(a.pcs), frozenset(b.pcs)) for a, b in zip(ch, ch[1:] + ch[:1])}
+    rows = []
+    for a, b, j in S['sims']:
+        A, B = byid[a], byid[b]
+        rows.append([f'{a} {A["name"]}', f'{b} {B["name"]}', j, round(len(bigr(A) & bigr(B)) / len(bigr(A) | bigr(B)), 2)])
+    L += [table(['Modell A', 'Modell B', 'Akkordmengen (Jaccard)', 'Übergänge (Jaccard)'], rows), '',
+          f'Kritische Paare (Akkordmengen ≥ 0,75 **und** Übergänge ≥ 0,4): **{sum(1 for r in rows if r[2] >= 0.75 and r[3] >= 0.4)}**.', '',
+          '## Korrekturen gegenüber dem Grundlagenbericht', '',
+          table(['Stelle im Bericht', 'Problem', 'Umsetzung im Material'], [
+              ['Klasse 35 „Übermäßige Kette C+–E+–A♭+“', 'drei Namen für **dieselbe** Tonmenge; kein harmonischer Wechsel', 'aug kanonisch (Grundton = Bass); Übermäßiges nur als Farbstufe (K33) und in Zwillingen (5→♯5)'],
+              ['Morph-Familie 2 „C+/Ganztonfeld → Cmaj7: C, E bleiben; G♯→G“', 'Gemeinsamtonangabe nicht an konkreten Tonhöhen geprüft', 'XF02 neu berechnet (A♭-Klang + große Septime, alle Töne gehalten, G setzt ein)'],
+              ['Morph-Regel 4 „Rhythmen wechseln am nächsten Zyklusbeginn“', 'erzwingt Wartezeit', 'Phasenerhalt: sofortiger Wechsel an der aktuellen Position'],
+              ['Klasse 29 „C–D♯°7(C liegt)–C“', 'D♯°7 und C°7 sind dieselbe Tonmenge', 'kanonisch C°7 über C, Funktion ♯ii°7 nur im Text'],
+              ['Negativliste in STROMSCORE (Bericht §6, §13)', 'Echtzeitprüfung nicht gewünscht', 'nur offline bei der Erzeugung (Risikomuster)'],
+              ['Trommeln bei X-MAS bis Y 50 % meiden', 'pauschale Sperre nicht gewünscht', 'keine Sperre; Profile setzen Metall in ruhigen Zuständen, Trommeln in Abenteuer/Sturm/Fest']]), '',
+          '## Nicht geprüft', '',
+          '- **Keine Hörabnahme.** Die MIDI-Hörproben wurden erzeugt, aber nicht von Menschen angehört. Alle Wirkungsbeschreibungen sind musiktheoretisch begründet, nicht empirisch geprüft.',
+          '- **Kein Vergleich mit Originalpartituren** (nicht zugänglich); nur Risikomuster und interne Unterscheidbarkeit.',
+          '- **Gewichtungen, σ, Texturkurven, UNRUHE-Bänder** sind Empfehlungen und nicht im Spielbetrieb kalibriert.',
+          '- **Tonfunktionen NX, Q, T, A*±1** werden in den Hörproben nach den hier dokumentierten Regeln realisiert; die Engine kann eigene Regeln anwenden.']
+    write('11_Konsistenzpruefbericht.md', '\n'.join(L))
+
+
+# ============================================================ Platzhalter
+def fill():
+    xy = S['xy']
+    prof_t = table(['Profil', 'Name', 'Beschreibung', 'Modelle'], [[k, v[0], v[1], ', '.join(m['id'] for m in models if m['textur'] == k)] for k, v in data_tex.PROFILE.items()])
+    curves = table(['Profil', 'Rolle', 'Einblendung Y', 'Ausblendung Y', 'max. Dichte', 'Instrumentierungsempfehlung'],
+                   [[v[0], role, f'{f2(p["ein"][0])}–{f2(p["ein"][1])}', (f'{f2(p["aus"][0])}–{f2(p["aus"][1])}' if 'aus' in p else '–'), f2(p['max']), v[3].get(role, '–')]
+                    for k, v in data_tex.PROFILE.items() for role, p in v[2].items()])
+    regs = table(['Region', 'Name', 'Zentrum X/Y', 'Ausdruck', 'Modelle (★ = Erststand)'],
+                 [[k, v[0], f'{f2(v[1])} / {f2(v[2])}', v[3], ', '.join(m['id'] + ('★' if m['prio'] == 1 else '') for m in models if m['region'] == k)] for k, v in REG.items()])
+    g = xy['raster5x5']
+    raster = table(['', 'X 0–0,2', 'X 0,2–0,4', 'X 0,4–0,6', 'X 0,6–0,8', 'X 0,8–1'],
+                   [[f'Y {f2(gy/5)}–{f2((gy+1)/5)}'] + [g[f'{gx},{gy}'] for gx in range(5)] for gy in range(4, -1, -1)])
+    syst = table(['Harmoniesystem', 'X-Spanne', 'Anzahl'], [[k, f'{f2(v[0])}–{f2(v[1])}', v[2]] for k, v in xy['system_x'].items()])
+    stats = (f'- Modelle: **{xy["gesamt"]}** · davon Y < 0,10: **{xy["y_unter_010"]}** · Y < 0,20: **{xy["y_unter_020"]}** · unten links (X < 0,33, Y < 0,33): **{xy["unten_links"]}** · obere Zone (Y ≥ 0,66): **{xy["oben"]}**\n'
+             f'- mittlerer Abstand zum nächsten Modell im Band Y < 0,20: **{f2(xy["nn_abstand_y_unter_020"])}**\n'
+             f'- Feldabdeckung (21×21 Prüfpunkte, max. Gewicht ≥ 0,3): **{xy["abdeckung_ge_03"]*100:.1f} %**, ≥ 0,5: **{xy["abdeckung_ge_05"]*100:.1f} %**\n'.replace('.', ',') +
+             f'- leere 5×5-Zellen: **{len(xy["leere_zellen"])}**\n- Erststand (Priorität 1): **{xy["prio1"]["anzahl"]}** Modelle in allen **{len(xy["prio1"]["regionen"])}** Regionen, **{xy["prio1"]["y_unter_020"]}** unter Y 0,20')
+    uops = table(['ID', 'Operator', 'Band', 'Regel', 'Färbung (X)', 'Intensität (Y)', 'Stufe', 'Vorbild'],
+                 [[u['id'], u['name'], f'{u["band"][0]}–{u["band"][1]}', u['regel'], u['x_regel'], u['y_regel'], u['stufe'], u['vorbild']] for u in data_tex.UNRUHE])
+    tw = []
+    for m in [x for x in models if x['zwillinge']]:
+        tw.append([f'{m["id"]} {m["name"]}', ', '.join(m['zwilling']),
+                   ' · '.join(c.name_c() for c in m['chords']),
+                   ' · '.join('{' + ' '.join(nm(p) for p in c['tonklassen']) + '}' for c in m['zwillinge']['leicht']),
+                   ' · '.join('{' + ' '.join(nm(p) for p in c['tonklassen']) + '}' for c in m['zwillinge']['stark'])])
+    twins = table(['Modell', 'Operationen', 'Original (C)', 'Zwilling leicht (Tonmengen)', 'Zwilling stark (Tonmengen)'], tw)
+    rep = {'{{PROFILE}}': prof_t, '{{KURVEN}}': curves, '{{REGIONEN}}': regs, '{{RASTER}}': raster, '{{SYSTEME}}': syst, '{{STATISTIK}}': stats,
+           '{{UNRUHE_OPS}}': uops, '{{ZWILLINGE}}': twins, '{{N_H}}': str(len(models)), '{{N_R}}': str(len(rhythms)), '{{N_M}}': str(len(motifs)),
+           '{{N_F}}': str(len(mfs)), '{{N_P1}}': str(xy['prio1']['anzahl']), '{{N_XA}}': str(sum(1 for m in models if m['profil'] == 'XA')),
+           '{{N_TW}}': str(sum(1 for m in models if m['zwilling'])), '{{N_Y20}}': str(xy['y_unter_020']), '{{N_Y10}}': str(xy['y_unter_010'])}
+    for p in glob.glob(_os.path.join(BASE, 'texte', '*.md')):
+        s = open(p, encoding='utf-8').read()
+        for k, v in rep.items():
+            s = s.replace(k, v)
+        s = re.sub(r'\{\{IDN:([a-z_0-9]+)\}\}', lambda mm: f'{bykey[mm.group(1)]["id"]} „{bykey[mm.group(1)]["name"]}“', s)
+        s = re.sub(r'\{\{ID:([a-z_0-9]+)\}\}', lambda mm: bykey[mm.group(1)]['id'], s)
+        left = re.findall(r'\{\{[^}]+\}\}', s)
+        if left:
+            raise SystemExit(f'offene Platzhalter in {p}: {left}')
+        write(_os.path.basename(p), s)
+
+
+harm_catalog()
+rhythm_catalog()
+motif_catalog()
+morph_catalog()
+erststand()
+consistency()
+fill()
+print('Dokumente erzeugt')

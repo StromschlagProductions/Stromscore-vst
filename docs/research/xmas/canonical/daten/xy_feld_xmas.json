@@ -1,0 +1,659 @@
+{
+ "regionen": {
+  "W01": {
+   "name": "Schneestille",
+   "x": 0.08,
+   "y": 0.05,
+   "ausdruck": "stille Winterlandschaft, Leere"
+  },
+  "W02": {
+   "name": "Einsame Laterne",
+   "x": 0.27,
+   "y": 0.11,
+   "ausdruck": "Einsamkeit, winterliche Melancholie"
+  },
+  "W03": {
+   "name": "Magische Nacht",
+   "x": 0.46,
+   "y": 0.08,
+   "ausdruck": "magische Nacht, schwebende Winteratmosphäre"
+  },
+  "W04": {
+   "name": "Schneefeld im Mondlicht",
+   "x": 0.63,
+   "y": 0.08,
+   "ausdruck": "Staunen, kindliche Neugier, Schneefall"
+  },
+  "W05": {
+   "name": "Kerzenlicht",
+   "x": 0.83,
+   "y": 0.06,
+   "ausdruck": "Geborgenheit, Kerzenlicht"
+  },
+  "W06": {
+   "name": "Kaminzimmer",
+   "x": 0.9,
+   "y": 0.22,
+   "ausdruck": "Kindheitserinnerung, Nostalgie, Wärme"
+  },
+  "W07": {
+   "name": "Wintermärchen",
+   "x": 0.18,
+   "y": 0.32,
+   "ausdruck": "geheimnisvolles Wintermärchen, unterschwellige Spannung"
+  },
+  "W08": {
+   "name": "Spukhaus",
+   "x": 0.28,
+   "y": 0.5,
+   "ausdruck": "Schleichen, Spuk mit Augenzwinkern"
+  },
+  "W09": {
+   "name": "Weihnachtszauber",
+   "x": 0.5,
+   "y": 0.4,
+   "ausdruck": "Weihnachtszauber, märchenhafte Entwicklung"
+  },
+  "W10": {
+   "name": "Bittersüße Erinnerung",
+   "x": 0.64,
+   "y": 0.24,
+   "ausdruck": "Nostalgie, bittersüße Sehnsucht"
+  },
+  "W11": {
+   "name": "Vorfreude",
+   "x": 0.85,
+   "y": 0.42,
+   "ausdruck": "Familienidylle, Vorfreude"
+  },
+  "W12": {
+   "name": "Scherzo",
+   "x": 0.74,
+   "y": 0.58,
+   "ausdruck": "humorvolle Verspieltheit, Trubel"
+  },
+  "W13": {
+   "name": "Wintersturm",
+   "x": 0.1,
+   "y": 0.82,
+   "ausdruck": "Sturm, Gefahr"
+  },
+  "W14": {
+   "name": "Abenteuer",
+   "x": 0.32,
+   "y": 0.72,
+   "ausdruck": "kindliches Abenteuer, Verfolgung"
+  },
+  "W15": {
+   "name": "Wunder und Wende",
+   "x": 0.52,
+   "y": 0.85,
+   "ausdruck": "Aufregung, emotionale Wende, Weihnachtswunder"
+  },
+  "W16": {
+   "name": "Heimkehr",
+   "x": 0.68,
+   "y": 0.7,
+   "ausdruck": "emotionale Heimkehr, Versöhnung"
+  },
+  "W17": {
+   "name": "Festlichkeit",
+   "x": 0.88,
+   "y": 0.88,
+   "ausdruck": "Festlichkeit, große Auflösung"
+  }
+ },
+ "modelle": [
+  {
+   "id": "H01",
+   "name": "Schneestille",
+   "x": 0.06,
+   "y": 0.03,
+   "sigma": 0.146,
+   "region": "W01",
+   "prioritaet": 1
+  },
+  {
+   "id": "H02",
+   "name": "Gefrorener See",
+   "x": 0.11,
+   "y": 0.09,
+   "sigma": 0.091,
+   "region": "W01",
+   "prioritaet": 2
+  },
+  {
+   "id": "H03",
+   "name": "Leere Straße",
+   "x": 0.17,
+   "y": 0.06,
+   "sigma": 0.086,
+   "region": "W01",
+   "prioritaet": 1
+  },
+  {
+   "id": "H04",
+   "name": "Frostlinie",
+   "x": 0.22,
+   "y": 0.14,
+   "sigma": 0.08,
+   "region": "W02",
+   "prioritaet": 1
+  },
+  {
+   "id": "H05",
+   "name": "Offener Winterschluss",
+   "x": 0.32,
+   "y": 0.12,
+   "sigma": 0.076,
+   "region": "W02",
+   "prioritaet": 1
+  },
+  {
+   "id": "H06",
+   "name": "Einsame Laterne",
+   "x": 0.3,
+   "y": 0.07,
+   "sigma": 0.098,
+   "region": "W02",
+   "prioritaet": 1
+  },
+  {
+   "id": "H07",
+   "name": "Magische Nacht",
+   "x": 0.44,
+   "y": 0.05,
+   "sigma": 0.104,
+   "region": "W03",
+   "prioritaet": 1
+  },
+  {
+   "id": "H08",
+   "name": "Mondglanz",
+   "x": 0.5,
+   "y": 0.12,
+   "sigma": 0.078,
+   "region": "W03",
+   "prioritaet": 1
+  },
+  {
+   "id": "H09",
+   "name": "Sternenkette",
+   "x": 0.4,
+   "y": 0.16,
+   "sigma": 0.088,
+   "region": "W03",
+   "prioritaet": 2
+  },
+  {
+   "id": "H10",
+   "name": "Funkelnder Stern",
+   "x": 0.58,
+   "y": 0.07,
+   "sigma": 0.071,
+   "region": "W04",
+   "prioritaet": 1
+  },
+  {
+   "id": "H11",
+   "name": "Schneefeld",
+   "x": 0.66,
+   "y": 0.04,
+   "sigma": 0.094,
+   "region": "W04",
+   "prioritaet": 2
+  },
+  {
+   "id": "H12",
+   "name": "Aufziehende Spieluhr",
+   "x": 0.62,
+   "y": 0.17,
+   "sigma": 0.074,
+   "region": "W04",
+   "prioritaet": 1
+  },
+  {
+   "id": "H13",
+   "name": "Schneekugel",
+   "x": 0.6,
+   "y": 0.15,
+   "sigma": 0.078,
+   "region": "W04",
+   "prioritaet": 2
+  },
+  {
+   "id": "H14",
+   "name": "Kerzenlicht",
+   "x": 0.84,
+   "y": 0.04,
+   "sigma": 0.078,
+   "region": "W05",
+   "prioritaet": 1
+  },
+  {
+   "id": "H15",
+   "name": "Stilles Zuhause",
+   "x": 0.78,
+   "y": 0.12,
+   "sigma": 0.075,
+   "region": "W05",
+   "prioritaet": 1
+  },
+  {
+   "id": "H16",
+   "name": "Amen-Heimat",
+   "x": 0.92,
+   "y": 0.09,
+   "sigma": 0.121,
+   "region": "W05",
+   "prioritaet": 2
+  },
+  {
+   "id": "H17",
+   "name": "Moll-Plagal-Seufzer",
+   "x": 0.74,
+   "y": 0.07,
+   "sigma": 0.078,
+   "region": "W05",
+   "prioritaet": 1
+  },
+  {
+   "id": "H18",
+   "name": "Kirchenlicht",
+   "x": 0.8,
+   "y": 0.2,
+   "sigma": 0.084,
+   "region": "W05",
+   "prioritaet": 1
+  },
+  {
+   "id": "H19",
+   "name": "Kaminzimmer-Kreis",
+   "x": 0.9,
+   "y": 0.25,
+   "sigma": 0.121,
+   "region": "W06",
+   "prioritaet": 1
+  },
+  {
+   "id": "H20",
+   "name": "Tritonus-Wärme",
+   "x": 0.96,
+   "y": 0.38,
+   "sigma": 0.121,
+   "region": "W06",
+   "prioritaet": 2
+  },
+  {
+   "id": "H21",
+   "name": "Wintermärchen",
+   "x": 0.18,
+   "y": 0.3,
+   "sigma": 0.124,
+   "region": "W07",
+   "prioritaet": 1
+  },
+  {
+   "id": "H22",
+   "name": "Eulenruf",
+   "x": 0.12,
+   "y": 0.24,
+   "sigma": 0.113,
+   "region": "W07",
+   "prioritaet": 1
+  },
+  {
+   "id": "H23",
+   "name": "Nordlicht",
+   "x": 0.24,
+   "y": 0.38,
+   "sigma": 0.128,
+   "region": "W07",
+   "prioritaet": 2
+  },
+  {
+   "id": "H24",
+   "name": "Schleichende Celesta",
+   "x": 0.26,
+   "y": 0.46,
+   "sigma": 0.085,
+   "region": "W08",
+   "prioritaet": 1
+  },
+  {
+   "id": "H25",
+   "name": "Einbrecher-Schleichen",
+   "x": 0.32,
+   "y": 0.54,
+   "sigma": 0.105,
+   "region": "W08",
+   "prioritaet": 1
+  },
+  {
+   "id": "H26",
+   "name": "Knarrende Treppe",
+   "x": 0.18,
+   "y": 0.54,
+   "sigma": 0.127,
+   "region": "W08",
+   "prioritaet": 2
+  },
+  {
+   "id": "H27",
+   "name": "Zauberwalzer",
+   "x": 0.48,
+   "y": 0.34,
+   "sigma": 0.106,
+   "region": "W09",
+   "prioritaet": 1
+  },
+  {
+   "id": "H28",
+   "name": "Glanzschleife",
+   "x": 0.56,
+   "y": 0.44,
+   "sigma": 0.096,
+   "region": "W09",
+   "prioritaet": 1
+  },
+  {
+   "id": "H29",
+   "name": "Wunderwende",
+   "x": 0.46,
+   "y": 0.48,
+   "sigma": 0.114,
+   "region": "W09",
+   "prioritaet": 1
+  },
+  {
+   "id": "H30",
+   "name": "Lichtwechsel",
+   "x": 0.76,
+   "y": 0.34,
+   "sigma": 0.109,
+   "region": "W11",
+   "prioritaet": 2
+  },
+  {
+   "id": "H31",
+   "name": "Bittersüßer Stich",
+   "x": 0.58,
+   "y": 0.26,
+   "sigma": 0.096,
+   "region": "W10",
+   "prioritaet": 1
+  },
+  {
+   "id": "H32",
+   "name": "Goldene Leinwand",
+   "x": 0.7,
+   "y": 0.18,
+   "sigma": 0.076,
+   "region": "W10",
+   "prioritaet": 1
+  },
+  {
+   "id": "H33",
+   "name": "Standardbogen",
+   "x": 0.74,
+   "y": 0.3,
+   "sigma": 0.087,
+   "region": "W10",
+   "prioritaet": 2
+  },
+  {
+   "id": "H34",
+   "name": "Schritt ins Licht",
+   "x": 0.84,
+   "y": 0.48,
+   "sigma": 0.121,
+   "region": "W11",
+   "prioritaet": 1
+  },
+  {
+   "id": "H35",
+   "name": "Tin-Pan-Wärme",
+   "x": 0.8,
+   "y": 0.4,
+   "sigma": 0.087,
+   "region": "W11",
+   "prioritaet": 1
+  },
+  {
+   "id": "H36",
+   "name": "Familien-Scherzo",
+   "x": 0.72,
+   "y": 0.6,
+   "sigma": 0.109,
+   "region": "W12",
+   "prioritaet": 1
+  },
+  {
+   "id": "H37",
+   "name": "Schelmenkadenz",
+   "x": 0.66,
+   "y": 0.52,
+   "sigma": 0.106,
+   "region": "W12",
+   "prioritaet": 2
+  },
+  {
+   "id": "H38",
+   "name": "Wintersturm",
+   "x": 0.1,
+   "y": 0.8,
+   "sigma": 0.16,
+   "region": "W13",
+   "prioritaet": 1
+  },
+  {
+   "id": "H39",
+   "name": "Eisige Jagd",
+   "x": 0.24,
+   "y": 0.9,
+   "sigma": 0.16,
+   "region": "W13",
+   "prioritaet": 2
+  },
+  {
+   "id": "H40",
+   "name": "Frostklirren",
+   "x": 0.04,
+   "y": 0.7,
+   "sigma": 0.16,
+   "region": "W13",
+   "prioritaet": 2
+  },
+  {
+   "id": "H41",
+   "name": "Nachtzug",
+   "x": 0.3,
+   "y": 0.66,
+   "sigma": 0.127,
+   "region": "W14",
+   "prioritaet": 1
+  },
+  {
+   "id": "H42",
+   "name": "Kindliches Abenteuer",
+   "x": 0.42,
+   "y": 0.74,
+   "sigma": 0.16,
+   "region": "W14",
+   "prioritaet": 1
+  },
+  {
+   "id": "H43",
+   "name": "Wunder über der Dominante",
+   "x": 0.5,
+   "y": 0.8,
+   "sigma": 0.16,
+   "region": "W15",
+   "prioritaet": 1
+  },
+  {
+   "id": "H44",
+   "name": "Rettung",
+   "x": 0.64,
+   "y": 0.86,
+   "sigma": 0.127,
+   "region": "W15",
+   "prioritaet": 1
+  },
+  {
+   "id": "H45",
+   "name": "Sternenwunder",
+   "x": 0.7,
+   "y": 0.92,
+   "sigma": 0.142,
+   "region": "W15",
+   "prioritaet": 2
+  },
+  {
+   "id": "H46",
+   "name": "Heimkehr",
+   "x": 0.68,
+   "y": 0.66,
+   "sigma": 0.106,
+   "region": "W16",
+   "prioritaet": 1
+  },
+  {
+   "id": "H47",
+   "name": "Hymnenbass",
+   "x": 0.76,
+   "y": 0.74,
+   "sigma": 0.121,
+   "region": "W16",
+   "prioritaet": 1
+  },
+  {
+   "id": "H48",
+   "name": "Festliche Ankunft",
+   "x": 0.86,
+   "y": 0.92,
+   "sigma": 0.128,
+   "region": "W17",
+   "prioritaet": 1
+  },
+  {
+   "id": "H49",
+   "name": "Carol-Tutti",
+   "x": 0.92,
+   "y": 0.76,
+   "sigma": 0.138,
+   "region": "W17",
+   "prioritaet": 1
+  },
+  {
+   "id": "H50",
+   "name": "Glockenjubel",
+   "x": 0.96,
+   "y": 0.94,
+   "sigma": 0.16,
+   "region": "W17",
+   "prioritaet": 2
+  }
+ ],
+ "gewichtung": "w_i = exp(-d_i^2/(2 sigma_i^2)) – Empfehlung; Umsetzung durch Codex",
+ "statistik": {
+  "gesamt": 50,
+  "y_unter_010": 10,
+  "y_unter_020": 18,
+  "unten_links": 8,
+  "oben": 13,
+  "raster5x5": {
+   "0,0": 3,
+   "0,1": 2,
+   "0,2": 1,
+   "0,3": 1,
+   "0,4": 1,
+   "1,0": 3,
+   "1,1": 1,
+   "1,2": 2,
+   "1,3": 1,
+   "1,4": 1,
+   "2,0": 4,
+   "2,1": 2,
+   "2,2": 2,
+   "2,3": 1,
+   "2,4": 1,
+   "3,0": 6,
+   "3,1": 2,
+   "3,2": 1,
+   "3,3": 3,
+   "3,4": 2,
+   "4,0": 2,
+   "4,1": 3,
+   "4,2": 2,
+   "4,3": 1,
+   "4,4": 2
+  },
+  "leere_zellen": [],
+  "system_x": {
+   "modal": [
+    0.06,
+    0.86,
+    7
+   ],
+   "diatonisch": [
+    0.1,
+    0.96,
+    33
+   ],
+   "chromatisch-mediantisch": [
+    0.12,
+    0.76,
+    8
+   ],
+   "chromatisch-dissonant": [
+    0.04,
+    0.04,
+    1
+   ],
+   "hybrid": [
+    0.64,
+    0.64,
+    1
+   ]
+  },
+  "abdeckung_ge_03": 0.995,
+  "abdeckung_ge_05": 0.961,
+  "schwach": [
+   [
+    0.0,
+    0.4,
+    0.25
+   ],
+   [
+    0.0,
+    0.45,
+    0.29
+   ]
+  ],
+  "nn_abstand_y_unter_020": 0.073,
+  "prio1": {
+   "anzahl": 35,
+   "regionen": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08",
+    "W09",
+    "W10",
+    "W11",
+    "W12",
+    "W13",
+    "W14",
+    "W15",
+    "W16",
+    "W17"
+   ],
+   "y_unter_020": 13
+  }
+ }
+}

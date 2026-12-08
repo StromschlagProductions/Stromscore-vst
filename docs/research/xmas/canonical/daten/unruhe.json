@@ -1,0 +1,4970 @@
+{
+ "operatoren": [
+  {
+   "id": "XU01",
+   "name": "Farbton-Trübung",
+   "band": [
+    5,
+    25
+   ],
+   "stufe": "A",
+   "regel": "Zwilling „leicht“ eines hellen Modells wird mit wachsendem Anteil eingeblendet (je Akkord genau ein verschobener Ton: 5→♯5, 5→♭5, 9→♭9 oder 3→♭3, siehe Zwillingsdaten).",
+   "x_regel": "hell: Ziel-Zwilling „leicht“ bleibt bis UNRUHE 40 vorherrschend.",
+   "y_regel": "bei Y < 0,2 nur in Langer Fläche und Arpeggio.",
+   "vorbild": "Q8/Q11 (Celesta-Doppelgebrauch: Zauber und Spuk)"
+  },
+  {
+   "id": "XU02",
+   "name": "Offener Schluss",
+   "band": [
+    10,
+    30
+   ],
+   "stufe": "A",
+   "regel": "Die letzte Akkordposition jeder Periode wird durch ♭VI(maj7) bzw. IV ersetzt (vorberechnete Variante); kein Grundton auf der letzten Zählzeit der Melodie.",
+   "x_regel": "unabhängig",
+   "y_regel": "unabhängig",
+   "vorbild": "K46 (Q19 Elfman [FAN])"
+  },
+  {
+   "id": "XU03",
+   "name": "Driftende Innenstimme",
+   "band": [
+    15,
+    40
+   ],
+   "stufe": "A",
+   "regel": "Eine Innenstimme der Langen Fläche wandert chromatisch (3–♭3–2 oder 5–♯5) über die Periode und kehrt nicht zurück.",
+   "x_regel": "hell: 5–♯5; dunkel: 3–♭3–2.",
+   "y_regel": "bei Y < 0,2 in Ganzen.",
+   "vorbild": "K33/K34, Q8 (Schurkenmotiv)"
+  },
+  {
+   "id": "XU04",
+   "name": "Bedrohter Zwilling „stark“",
+   "band": [
+    30,
+    60
+   ],
+   "stufe": "A",
+   "regel": "Zwilling „stark“ (zwei verschobene Töne je Akkord) wird eingeblendet; Register, Rolle und Rhythmus bleiben identisch.",
+   "x_regel": "—",
+   "y_regel": "—",
+   "vorbild": "Grundlagenbericht Abschnitt 11"
+  },
+  {
+   "id": "XU05",
+   "name": "Spieluhr verstimmt sich",
+   "band": [
+    30,
+    55
+   ],
+   "stufe": "B",
+   "regel": "Arpeggio-Rolle wechselt auf einen unabhängigen Zyklus (spieluhr_3achtel bzw. spieluhr_5achtel), Tonfunktionen bleiben; Quinte wird Tritonus über den Zwilling.",
+   "x_regel": "—",
+   "y_regel": "nur wenn Arpeggio aktiv ist.",
+   "vorbild": "R2/R19, Ableitung"
+  },
+  {
+   "id": "XU06",
+   "name": "Tritonus-Glocke",
+   "band": [
+    40,
+    65
+   ],
+   "stufe": "B",
+   "regel": "Tupfer/Stich erhalten zusätzlich den Ton Tonika+6 (♯4) in hoher Lage über dem Pedal.",
+   "x_regel": "hell: erst ab UNRUHE 55.",
+   "y_regel": "bei Y < 0,2 einmal pro 2 Takte.",
+   "vorbild": "Q4 (Murphy 2006), Gremlins [FAN]"
+  },
+  {
+   "id": "XU07",
+   "name": "Hexatonischer Pol-Einschub",
+   "band": [
+    45,
+    70
+   ],
+   "stufe": "B",
+   "regel": "Ein Akkord der Periode (nie der erste) wird durch seinen hexatonischen Pol ersetzt (Dur ↔ Moll eine große Terz tiefer: C → a♭-Moll, c-Moll → E-Dur).",
+   "x_regel": "hell: höchstens einmal je zwei Perioden.",
+   "y_regel": "unabhängig",
+   "vorbild": "Q4 (Murphy 2014)"
+  },
+  {
+   "id": "XU08",
+   "name": "Verfremdete Carol-Kadenz",
+   "band": [
+    50,
+    75
+   ],
+   "stufe": "B",
+   "regel": "V⁷ der Kadenz wird durch ♭II⁷ (Tritonus-Vertreter) oder vii°7 ersetzt; Auflösung in die Moll-Variante der Tonika.",
+   "x_regel": "—",
+   "y_regel": "—",
+   "vorbild": "Q23 (A Christmas Carol: Carol-Kadenzen unheimlich umgedeutet)"
+  },
+  {
+   "id": "XU09",
+   "name": "Instabiler Bass",
+   "band": [
+    55,
+    80
+   ],
+   "stufe": "A",
+   "regel": "Kurzer Bass: NX-Hinführungen chromatisch, zusätzlicher Tritonus-Sprung je Takt; Pedal kann auf ♭2 wechseln (nur Langer Bass, Oberstimmen unverändert).",
+   "x_regel": "—",
+   "y_regel": "nur bei aktivem Bass.",
+   "vorbild": "Grundlagenbericht Abschnitt 11"
+  },
+  {
+   "id": "XU10",
+   "name": "Dreier gegen Vierer",
+   "band": [
+    60,
+    85
+   ],
+   "stufe": "B",
+   "regel": "Wenn Bass oder Tupfer aktiv sind: walzer_zyklus bzw. spieluhr_3achtel läuft mit halber Velocity zusätzlich. Keine neue Rolle wird erzwungen.",
+   "x_regel": "—",
+   "y_regel": "—",
+   "vorbild": "Gremlins/Grinch [FAN]"
+  },
+  {
+   "id": "XU11",
+   "name": "Bitonale Schicht",
+   "band": [
+    70,
+    90
+   ],
+   "stufe": "C",
+   "regel": "Kurze Fläche (falls aktiv) spielt einen Dur-Dreiklang auf Grundton+6 parallel.",
+   "x_regel": "hell: erst ab UNRUHE 85.",
+   "y_regel": "bei Y < 0,3 nur ein gehaltener Klang pro Periode.",
+   "vorbild": "Ableitung"
+  },
+  {
+   "id": "XU12",
+   "name": "RISS (vorhandene Engine-Funktion)",
+   "band": [
+    80,
+    100
+   ],
+   "stufe": "A",
+   "regel": "Bestehende RISS-Funktion der Engine (extreme dissonante Streichereinwürfe) bleibt unverändert. Empfehlung: Tonmaterial aus dem Zwilling „stark“ beziehen.",
+   "x_regel": "—",
+   "y_regel": "—",
+   "vorbild": "STROMSCORE-Bestand"
+  }
+ ],
+ "zwillinge": {
+  "H07": {
+   "operationen": [
+    "9>b9",
+    "5>#5"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       7
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       7,
+       12,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "8:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       8
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       7
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       7,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "8:maj7/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       7,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       19
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       7,
+       8
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "9>b9",
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "8:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       8
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "9>b9",
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       8,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "8:maj7/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       7,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       19
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       7,
+       8
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H08": {
+   "operationen": [
+    "5>#5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       20,
+       23
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "2:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       2,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       10,
+       14,
+       18,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       6
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:69",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       4,
+       8,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       14,
+       16,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       2,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       10,
+       14,
+       18,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       6
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       4,
+       8,
+       12,
+       20,
+       23
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "2:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       2,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       10,
+       14,
+       18,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       6
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:69",
+      "operationen": [
+       "5>#5",
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       8,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       13,
+       16,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       2,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       10,
+       14,
+       18,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       6
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  "H10": {
+   "operationen": [
+    "5>b5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:o7",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       3,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       9,
+       15,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       3,
+       6,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       14,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:o7",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       3,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       9,
+       15,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       3,
+       6,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>b5",
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       13,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       -1,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H11": {
+   "operationen": [
+    "9>b9",
+    "5>b5"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:sus2",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       7
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       19,
+       24,
+       25,
+       31
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       7
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       7
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       19,
+       24,
+       28,
+       31
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:sus2/0",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       5,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       18,
+       24,
+       29,
+       30
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:69",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       7,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       19,
+       25,
+       28,
+       33
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:sus2",
+      "operationen": [
+       "9>b9",
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       18,
+       24,
+       25,
+       30
+      ],
+      "gemeinsame_tonklassen": [
+       0
+      ],
+      "bewegung": [
+       -1,
+       -1,
+       0,
+       -1,
+       -1
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "9>b9",
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       18,
+       24,
+       28,
+       30
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "5:sus2/0",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       5,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       18,
+       24,
+       29,
+       30
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:69",
+      "operationen": [
+       "9>b9",
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       18,
+       25,
+       28,
+       33
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       -1,
+       -1,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H12": {
+   "operationen": [
+    "5>b5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:aug",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:M6",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       10
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       5,
+       11,
+       17,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:m",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       8,
+       11
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       5,
+       11,
+       17,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       8
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:aug",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:M6",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       10
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       5,
+       11,
+       17,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:m",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       8,
+       11
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       5,
+       11,
+       17,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       8
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H14": {
+   "operationen": [
+    "5>#5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       8,
+       11,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:M6",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       8,
+       9,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       4,
+       8,
+       12,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:maj9/0",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       5,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       6,
+       9,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       8,
+       11,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:M6",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       8,
+       9,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>#5",
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       1,
+       4,
+       8,
+       12,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       1,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:maj9/0",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       5,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       6,
+       9,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H15": {
+   "operationen": [
+    "5>#5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:M/0",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       9,
+       12,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       10,
+       14,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "10:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       2,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       -2,
+       10,
+       14,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       10
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:m/0",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       12,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       14,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       4
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:M/0",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       9,
+       12,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       10,
+       14,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "10:M/0",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       2,
+       6,
+       10
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       -2,
+       10,
+       14,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       10
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:m/0",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       12,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>#5",
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       1,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       8,
+       13,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       1,
+       -1,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H16": {
+   "operationen": [
+    "5>#5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M6",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       9,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:add9/0",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       5,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       9,
+       12,
+       17,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:M6",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       2,
+       5,
+       9
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       5,
+       13,
+       14,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M6",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       9,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:add9/0",
+      "operationen": [
+       "9>b9"
+      ],
+      "tonklassen": [
+       0,
+       5,
+       6,
+       9
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       9,
+       12,
+       17,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:M6",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       2,
+       5,
+       9
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       5,
+       13,
+       14,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  "H17": {
+   "operationen": [
+    "5>#5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       4,
+       8,
+       12
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       9
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       1,
+       5,
+       9,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:m",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       8
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       1,
+       5,
+       8,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       8
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       8,
+       12
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:add9",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       2,
+       4,
+       8,
+       12
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       9
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       1,
+       5,
+       9,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "5:m",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       8
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       1,
+       5,
+       8,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       8
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       8,
+       12
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H18": {
+   "operationen": [
+    "5>b5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       6,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:m/8",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       8,
+       11
+      ],
+      "voicing_bass": -16,
+      "voicing_ober": [
+       -1,
+       8,
+       11,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       8
+      ],
+      "bewegung": [
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:M/7",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       0,
+       7,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       6,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:m/8",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       8,
+       11
+      ],
+      "voicing_bass": -16,
+      "voicing_ober": [
+       -1,
+       8,
+       11,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       8
+      ],
+      "bewegung": [
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:M/7",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       0,
+       7,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H19": {
+   "operationen": [
+    "5>b5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       11,
+       16,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "9:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       3,
+       7,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       1,
+       9,
+       15,
+       19
+      ],
+      "gemeinsame_tonklassen": [
+       1,
+       7,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       8
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       0,
+       8,
+       14,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       11,
+       16,
+       18
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "9:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       3,
+       7,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       1,
+       9,
+       15,
+       19
+      ],
+      "gemeinsame_tonklassen": [
+       1,
+       7,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       8
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       0,
+       8,
+       14,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H27": {
+   "operationen": [
+    "5>b5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       6,
+       12
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "3:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       3,
+       7,
+       9
+      ],
+      "voicing_bass": -9,
+      "voicing_ober": [
+       -3,
+       3,
+       7,
+       9
+      ],
+      "gemeinsame_tonklassen": [
+       3,
+       7
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       -1,
+       5,
+       9,
+       11
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       5,
+       7,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       4,
+       6,
+       12
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "3:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       3,
+       7,
+       9
+      ],
+      "voicing_bass": -9,
+      "voicing_ober": [
+       -3,
+       3,
+       7,
+       9
+      ],
+      "gemeinsame_tonklassen": [
+       3,
+       7
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -7,
+      "voicing_ober": [
+       -1,
+       5,
+       9,
+       11
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       5,
+       7,
+       13
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     }
+    ]
+   }
+  },
+  "H28": {
+   "operationen": [
+    "5>#5",
+    "9>b9"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       23
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "8:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       7,
+       8
+      ],
+      "voicing_bass": -16,
+      "voicing_ober": [
+       7,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       7,
+       8
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "5:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       4,
+       5,
+       9
+      ],
+      "voicing_bass": -19,
+      "voicing_ober": [
+       5,
+       13,
+       16,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       4,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7sus4",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       3,
+       5,
+       7
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       5,
+       12,
+       15,
+       19
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8,
+       11
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       8,
+       12,
+       16,
+       23
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       11
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "8:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       7,
+       8
+      ],
+      "voicing_bass": -16,
+      "voicing_ober": [
+       7,
+       12,
+       16,
+       20
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       7,
+       8
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "5:maj7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       4,
+       5,
+       9
+      ],
+      "voicing_bass": -19,
+      "voicing_ober": [
+       5,
+       13,
+       16,
+       21
+      ],
+      "gemeinsame_tonklassen": [
+       4,
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7sus4",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       3,
+       5,
+       7
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       5,
+       12,
+       15,
+       19
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       5,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H36": {
+   "operationen": [
+    "5>b5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       6,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7/11",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -13,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       6,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:M/9",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       -1,
+       9,
+       11,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:M/7",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       0,
+       7,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       8
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       0,
+       8,
+       14,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       6,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7/11",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -13,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       0,
+       6,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "5:M/9",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       -1,
+       9,
+       11,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "0:M/7",
+      "operationen": [],
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       0,
+       7,
+       12,
+       16
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       8
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       0,
+       8,
+       14,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       -1,
+       7,
+       13,
+       17
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       0
+      ]
+     }
+    ]
+   }
+  },
+  "H47": {
+   "operationen": [
+    "5>b5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:M/11",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       7,
+       11
+      ],
+      "voicing_bass": -13,
+      "voicing_ober": [
+       7,
+       11,
+       13,
+       25
+      ],
+      "gemeinsame_tonklassen": [
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       -1
+      ]
+     },
+     {
+      "basis": "9:m",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       3,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       3,
+       9,
+       15,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "4:m/7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       4,
+       7,
+       10
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       4,
+       7,
+       16,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -19,
+      "voicing_ober": [
+       5,
+       9,
+       17,
+       23
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:M/4",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -8,
+      "voicing_ober": [
+       4,
+       6,
+       18,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "2:m",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       2,
+       5,
+       8
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       5,
+       8,
+       20,
+       26
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "7:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       7,
+       11,
+       19,
+       25
+      ],
+      "gemeinsame_tonklassen": [
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       6,
+       12,
+       16,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       -1,
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "7:M/11",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       7,
+       11
+      ],
+      "voicing_bass": -13,
+      "voicing_ober": [
+       7,
+       11,
+       13,
+       25
+      ],
+      "gemeinsame_tonklassen": [
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       -1,
+       -1
+      ]
+     },
+     {
+      "basis": "9:m",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       3,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       3,
+       9,
+       15,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       9
+      ],
+      "bewegung": [
+       -1,
+       0,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "4:m/7",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       4,
+       7,
+       10
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       4,
+       7,
+       16,
+       22
+      ],
+      "gemeinsame_tonklassen": [
+       4,
+       7
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "5:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       5,
+       9,
+       11
+      ],
+      "voicing_bass": -19,
+      "voicing_ober": [
+       5,
+       9,
+       17,
+       23
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     },
+     {
+      "basis": "0:M/4",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       6
+      ],
+      "voicing_bass": -8,
+      "voicing_ober": [
+       4,
+       6,
+       18,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       -1,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "2:m",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       2,
+       5,
+       8
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       5,
+       8,
+       20,
+       26
+      ],
+      "gemeinsame_tonklassen": [
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       -1,
+       -1,
+       0
+      ]
+     },
+     {
+      "basis": "7:M",
+      "operationen": [
+       "5>b5"
+      ],
+      "tonklassen": [
+       1,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       7,
+       11,
+       19,
+       25
+      ],
+      "gemeinsame_tonklassen": [
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       -1
+      ]
+     }
+    ]
+   }
+  },
+  "H49": {
+   "operationen": [
+    "5>#5",
+    "3>b3"
+   ],
+   "stufen": {
+    "leicht": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       12,
+       16,
+       20,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "5:M/9",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       13,
+       17,
+       21,
+       25
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "7:M/11",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       3,
+       7,
+       11
+      ],
+      "voicing_bass": -13,
+      "voicing_ober": [
+       15,
+       19,
+       23,
+       27
+      ],
+      "gemeinsame_tonklassen": [
+       7,
+       11
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       12,
+       16,
+       20,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "9:m",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       12,
+       17,
+       21,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       10
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       12,
+       17,
+       22,
+       26
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       3,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       11,
+       17,
+       19,
+       27
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       1
+      ]
+     }
+    ],
+    "stark": [
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       12,
+       16,
+       20,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "5:M/9",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       1,
+       5,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       13,
+       17,
+       21,
+       25
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       9
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "7:M/11",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       3,
+       7,
+       11
+      ],
+      "voicing_bass": -13,
+      "voicing_ober": [
+       15,
+       19,
+       23,
+       27
+      ],
+      "gemeinsame_tonklassen": [
+       7,
+       11
+      ],
+      "bewegung": [
+       1,
+       0,
+       0,
+       1
+      ]
+     },
+     {
+      "basis": "0:M",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "voicing_bass": -12,
+      "voicing_ober": [
+       12,
+       16,
+       20,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       4
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "9:m",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "voicing_bass": -15,
+      "voicing_ober": [
+       12,
+       17,
+       21,
+       24
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       9
+      ],
+      "bewegung": [
+       0,
+       1,
+       0,
+       0
+      ]
+     },
+     {
+      "basis": "2:m7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       0,
+       2,
+       5,
+       10
+      ],
+      "voicing_bass": -10,
+      "voicing_ober": [
+       12,
+       17,
+       22,
+       26
+      ],
+      "gemeinsame_tonklassen": [
+       0,
+       2,
+       5
+      ],
+      "bewegung": [
+       0,
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "basis": "7:7",
+      "operationen": [
+       "5>#5"
+      ],
+      "tonklassen": [
+       3,
+       5,
+       7,
+       11
+      ],
+      "voicing_bass": -17,
+      "voicing_ober": [
+       11,
+       17,
+       19,
+       27
+      ],
+      "gemeinsame_tonklassen": [
+       5,
+       7,
+       11
+      ],
+      "bewegung": [
+       0,
+       0,
+       0,
+       1
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

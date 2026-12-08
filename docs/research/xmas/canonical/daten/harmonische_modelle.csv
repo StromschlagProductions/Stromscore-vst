@@ -1,0 +1,51 @@
+﻿id;name;profil;region;x;y;sigma;system;modus;pedal;periode_takte;folge_code;folge_c;rhythmen;textur;prioritaet;stufe;sicherheit;zwilling
+H01;Schneestille;XA;W01;0.06;0.03;0.146;modal;offen, Bordun aus Grundton und Quinte;0,7;8.0;0:5@8 0:sus2@8 5:sus2/0@8 10:sus2/0@8;C5 | Csus2 | Fsus2/C | B♭sus2/C;R01,R03,R06;T_schneestille;1;A;B;
+H02;Gefrorener See;X;W01;0.11;0.09;0.091;diatonisch;äolisch mit Septimenfarben;;8.0;0:madd9@8 3:maj7@8 8:maj7@8 7:sus4@8;Cm(add9) | E♭maj7 | A♭maj7 | Gsus4;R01,R05;T_schneestille;2;A;D;
+H03;Leere Straße;XA;W01;0.17;0.06;0.086;modal;äolisch über Pedal;0;8.0;0:m@8 5:m/0@8 8:maj7/0@8 0:madd9@8;Cm | Fm/C | A♭maj7/C | Cm(add9);R01,R03,R05;T_schneestille;1;A;A;
+H04;Frostlinie;XA;W02;0.22;0.14;0.08;diatonisch;Moll mit chromatischer Innenstimme 1–7–♭7–6;;8.0;0:m@8 0:mMaj7@8 0:m7@8 0:m6@8;Cm | Cm(maj7) | Cm7 | Cm6;R01,R13;T_bittersuess;1;A;A;
+H05;Offener Winterschluss;X;W02;0.32;0.12;0.076;diatonisch;äolisch, Schluss auf ♭VI;;4.0;0:m@4 3:M@4 10:M@4 8:maj7@4;Cm | E♭ | B♭ | A♭maj7;R13,R02;T_bittersuess;1;A;A;
+H06;Einsame Laterne;X;W02;0.3;0.07;0.098;diatonisch;Dur mit Moll-Plagal, terzloser Ausklang;0;8.0;0:add9@8 5:m/0@8 0:sus2@8 0:5@8;Cadd9 | Fm/C | Csus2 | C5;R01,R06;T_schneestille;1;A;D;
+H07;Magische Nacht;X;W03;0.44;0.05;0.104;chromatisch-mediantisch;I–♭VI über liegendem Grundton;0;8.0;0:add9@8 8:M/0@8 0:add9@8 8:maj7/0@8;Cadd9 | A♭/C | Cadd9 | A♭maj7/C;R01,R09;T_spieluhr_nacht;1;A;B;9>b9,5>#5
+H08;Mondglanz;XA;W03;0.5;0.12;0.078;modal;lydisch über Pedal;0;8.0;0:maj7@8 2:M/0@8 0:69@8 2:M/0@8;Cmaj7 | D/C | C6/9 | D/C;R15,R05;T_spieluhr_nacht;1;A;B;5>#5,9>b9
+H09;Sternenkette;X;W03;0.4;0.16;0.088;chromatisch-mediantisch;Großterz-Medianten über Pedal;0;8.0;0:M@8 8:M/0@8 4:M/0@8 0:add9@8;C | A♭/C | E/C | Cadd9;R15,R01;T_spieluhr_nacht;2;B;A;
+H10;Funkelnder Stern;X;W04;0.58;0.07;0.071;diatonisch;Dur mit gemeinsamtönigem °7;0;4.0;0:M@4 0:o7@4 0:M@4 0:add9@4;C | C°7 | C | Cadd9;R08,R05;T_spieluhr_nacht;1;A;A;5>b5,9>b9
+H11;Schneefeld;XA;W04;0.66;0.04;0.094;diatonisch;pentatonisch-offen über Pedal;0;8.0;0:sus2@8 0:add9@8 5:sus2/0@8 0:69@8;Csus2 | Cadd9 | Fsus2/C | C6/9;R01,R33;T_schneestille;2;A;A;9>b9,5>b5
+H12;Aufziehende Spieluhr;X;W04;0.62;0.17;0.074;diatonisch;Dur, chromatische Linie 5–♯5–6–♭7;;8.0;0:M@4 0:aug@4 0:M6@4 0:7@4 5:M@8 5:m@8;C | C+ | C6 | C7 | F | Fm;R08,R11;T_spieluhr_nacht;1;A;A;5>b5,3>b3
+H13;Schneekugel;X;W04;0.6;0.15;0.078;diatonisch;Dur mit chromatisch fallendem Bass;;4.0;0:add9@4 9:m@4 8:M@4 7:sus4@4;Cadd9 | Am | A♭ | Gsus4;R10,R13;T_spieluhr_nacht;2;A;D;
+H14;Kerzenlicht;X;W05;0.84;0.04;0.078;diatonisch;Dur-Tonika mit Farbstimme 7–6–9 über Pedal;0;8.0;0:maj7@8 0:M6@8 0:add9@8 5:maj9/0@8;Cmaj7 | C6 | Cadd9 | Fmaj9/C;R01,R14;T_kerzenlicht;1;A;A;5>#5,9>b9
+H15;Stilles Zuhause;XA;W05;0.78;0.12;0.075;diatonisch;Pedal mit rotierender Oberharmonie;0;6.0;0:M@4 5:M/0@4 2:m7/0@4 10:M/0@4 5:m/0@4 0:add9@4;C | F/C | Dm7/C | B♭/C | Fm/C | Cadd9;R04,R13;T_kerzenlicht;1;A;A;5>#5,9>b9
+H16;Amen-Heimat;XA;W05;0.92;0.09;0.121;diatonisch;plagal mit Sexten und Nonen;;8.0;0:M6@8 5:add9/0@8 0:M@8 5:M6@4 0:M@4;C6 | Fadd9/C | C | F6 | C;R31,R01;T_kerzenlicht;2;A;A;5>#5,9>b9
+H17;Moll-Plagal-Seufzer;X;W05;0.74;0.07;0.078;diatonisch;gemischter Plagalschluss IV–iv–I;;4.0;0:add9@4 5:M@4 5:m@4 0:M@4;Cadd9 | F | Fm | C;R14,R01;T_kerzenlicht;1;A;B;5>#5,3>b3
+H18;Kirchenlicht;X;W05;0.8;0.2;0.084;diatonisch;Choralkadenz mit iv⁶;;4.0;0:M@4 5:m/8@4 0:M/7@4 7:7@4;C | Fm/A♭ | C/G | G7;R31,R01;T_hymnus;1;A;A;5>b5,3>b3
+H19;Kaminzimmer-Kreis;X;W06;0.9;0.25;0.121;diatonisch;Tin-Pan-Alley-Turnaround I–VI⁷–ii⁷–V⁷;;4.0;0:maj7@4 9:7@4 2:m7@4 7:7@4;Cmaj7 | A7 | Dm7 | G7;R14,R04;T_kerzenlicht;1;A;A;5>b5,9>b9
+H20;Tritonus-Wärme;X;W06;0.96;0.38;0.121;diatonisch;Tritonus-Substitution;;4.0;0:M@4 1:7@4 0:M@4 8:7@2 7:7@2;C | D♭7 | C | A♭7 | G7;R04,R18;T_familien_scherzo;2;B;A;
+H21;Wintermärchen;X;W07;0.18;0.3;0.124;diatonisch;harmonisch Moll (Märchenmoll);;4.0;0:m@4 3:M@4 8:M@4 7:M@4;Cm | E♭ | A♭ | G;R22,R17;T_spukhaus;1;A;A;
+H22;Eulenruf;X;W07;0.12;0.24;0.113;chromatisch-mediantisch;hexatonischer Pol über Moll;;4.0;0:m@4 4:M@4 0:m@4 8:M@4;Cm | E | Cm | A♭;R01,R06;T_spukhaus;1;A;B;
+H23;Nordlicht;X;W07;0.24;0.38;0.128;chromatisch-mediantisch;Moll-Medianten mit gemeinsamem Ton;;4.0;0:m@4 8:m@4 0:m@4 3:m@4;Cm | A♭m | Cm | E♭m;R15,R10;T_spukhaus;2;B;B;
+H24;Schleichende Celesta;X;W08;0.26;0.46;0.085;diatonisch;Moll-Klischee mit Kadenz;;4.0;0:m@2 0:mMaj7@2 0:m7@2 0:m6@2 8:M@4 7:7@4;Cm | Cm(maj7) | Cm7 | Cm6 | A♭ | G7;R17,R11;T_spukhaus;1;A;A;
+H25;Einbrecher-Schleichen;X;W08;0.32;0.54;0.105;diatonisch;harmonisch Moll mit ♭II;;4.0;0:m@2 2:ø7@2 7:7@2 0:m@2 8:M@2 1:M@2 7:7@4;Cm | Dø7 | G7 | Cm | A♭ | D♭ | G7;R17,R18;T_spukhaus;1;A;A;
+H26;Knarrende Treppe;X;W08;0.18;0.54;0.127;diatonisch;Moll mit vollvermindertem Durchgang;;4.0;0:m@4 11:o7@2 0:m@2 6:o7@2 7:sus4@2 7:7@4;Cm | B°7 | Cm | F♯°7 | Gsus4 | G7;R21,R17;T_spukhaus;2;A;D;
+H27;Zauberwalzer;X;W09;0.48;0.34;0.106;diatonisch;Dur mit I–♭III–IV;;4.0;0:M@4 3:M@4 5:M@4 7:7@4;C | E♭ | F | G7;R22,R08;T_walzerzauber;1;A;A;5>b5,3>b3
+H28;Glanzschleife;X;W09;0.56;0.44;0.096;chromatisch-mediantisch;maj7-Klänge in Medianten;;4.0;0:maj7@4 8:maj7@4 5:maj7@4 7:7sus4@4;Cmaj7 | A♭maj7 | Fmaj7 | G7sus4;R23,R15;T_walzerzauber;1;A;D;5>#5,9>b9
+H29;Wunderwende;X;W09;0.46;0.48;0.114;chromatisch-mediantisch;umgelenkte Kadenz (CMCR);;4.0;0:M@4 2:m7@2 7:7@2 8:maj7@4 7:sus4@2 7:7@2;C | Dm7 | G7 | A♭maj7 | Gsus4 | G7;R23,R15;T_walzerzauber;1;B;B;
+H30;Lichtwechsel;XA;W11;0.76;0.34;0.109;chromatisch-mediantisch;Dur-Medianten III und VI;;4.0;0:M@4 4:M@4 0:M@4 9:M@4;C | E | C | A;R15,R01;T_walzerzauber;2;A;B;
+H31;Bittersüßer Stich;XA;W10;0.58;0.26;0.096;diatonisch;III⁷–vi mit Moll-Plagal;;4.0;0:M@4 4:7@4 9:m@4 5:M@2 5:m@2;C | E7 | Am | F | Fm;R14,R13;T_bittersuess;1;A;A;
+H32;Goldene Leinwand;X;W10;0.7;0.18;0.076;diatonisch;ii⁷–iiø⁷–V⁷(♭9)–I;;4.0;2:m7@4 2:ø7@4 7:7b9@4 0:maj9@4;Dm7 | Dø7 | G7(♭9) | Cmaj9;R14,R02;T_bittersuess;1;A;B;
+H33;Standardbogen;X;W10;0.74;0.3;0.087;diatonisch;Imaj⁷–I⁷–IVmaj⁷–iv⁶;;4.0;0:maj7@4 0:7@4 5:maj7@4 5:m6@4;Cmaj7 | C7 | Fmaj7 | Fm6;R14,R04;T_bittersuess;2;A;A;
+H34;Schritt ins Licht;X;W11;0.84;0.48;0.121;diatonisch;steigender Bass mit ♯i°7;;4.0;0:M@4 1:o7@4 2:m7@4 7:7@4;C | C♯°7 | Dm7 | G7;R18,R08;T_familien_scherzo;1;A;A;
+H35;Tin-Pan-Wärme;X;W11;0.8;0.4;0.087;diatonisch;IV–♯iv°7–I⁶₄–V⁷–I;;4.0;5:M@4 6:o7@4 0:M/7@4 7:7@2 0:M@2;F | F♯°7 | C/G | G7 | C;R14,R22;T_kerzenlicht;1;A;A;
+H36;Familien-Scherzo;X;W12;0.72;0.6;0.109;diatonisch;Dur mit stufigem Bass;;4.0;0:M@2 7:7/11@2 0:M@2 5:M/9@2 0:M/7@2 2:m7@2 7:7@4;C | G7/B | C | F/A | C/G | Dm7 | G7;R19,R18;T_familien_scherzo;1;A;A;5>b5,3>b3
+H37;Schelmenkadenz;X;W12;0.66;0.52;0.106;diatonisch;Dur mit chromatischen Dominanten;;4.0;0:M@2 8:7@2 7:7@2 0:M@2 4:7@2 9:m@2 2:7@2 7:7@2;C | A♭7 | G7 | C | E7 | Am | D7 | G7;R19,R20;T_familien_scherzo;2;B;D;
+H38;Wintersturm;X;W13;0.1;0.8;0.16;diatonisch;Moll mit absteigendem Bass und Dur-V;;2.0;0:m@2 10:M@2 8:M@2 7:M@2;Cm | B♭ | A♭ | G;R36,R34;T_sturm;1;A;A;
+H39;Eisige Jagd;X;W13;0.24;0.9;0.16;modal;phrygisch;;2.0;0:m@2 1:M@2 10:m@2 8:M@2;Cm | D♭ | B♭m | A♭;R36,R35;T_sturm;2;A;D;
+H40;Frostklirren;X;W13;0.04;0.7;0.16;chromatisch-dissonant;Tritonus- und ♭II-Klänge über Pedal;0;4.0;0:m@4 6:M/0@4 0:m@4 1:M/0@4;Cm | F♯/C | Cm | D♭/C;R36,R06;T_sturm;2;B;B;
+H41;Nachtzug;X;W14;0.3;0.66;0.127;modal;äolisch über Pedal;0;4.0;0:m@4 5:m/0@4 8:M/0@4 10:M/0@4;Cm | Fm/C | A♭/C | B♭/C;R34,R26;T_sturm;1;A;A;
+H42;Kindliches Abenteuer;X;W14;0.42;0.74;0.16;modal;mixolydisch mit ♭III;;2.0;0:M@2 3:M@2 10:M@2 5:M@2;C | E♭ | B♭ | F;R27,R35;T_familien_scherzo;1;A;A;
+H43;Wunder über der Dominante;X;W15;0.5;0.8;0.16;diatonisch;Dominantpedal mit wechselnden Oberklängen;7;4.0;7:M@4 8:M/7@4 5:M/7@2 0:M/7@2 7:7@4;G | A♭/G | F/G | C/G | G7;R29,R28;T_hymnus;1;A;B;
+H44;Rettung;X;W15;0.64;0.86;0.127;hybrid;Moll → Dur über Mediante;;4.0;0:m@4 8:M@4 10:M@4 0:M@4;Cm | A♭ | B♭ | C;R29,R30;T_hymnus;1;A;A;
+H45;Sternenwunder;X;W15;0.7;0.92;0.142;chromatisch-mediantisch;Dur-Medianten im Tutti;;4.0;0:M@4 4:M@4 8:M@4 10:M@2 7:7@2;C | E | A♭ | B♭ | G7;R28,R29;T_hymnus;2;B;B;
+H46;Heimkehr;XA;W16;0.68;0.66;0.106;diatonisch;Choralbogen mit Moll-Plagal;;8.0;0:add9@4 4:m/11@4 9:m@4 5:M@2 5:m@2 0:M/7@4 7:sus4@2 7:7@2 0:M@8;Cadd9 | Em/B | Am | F | Fm | C/G | Gsus4 | G7 | C;R31,R14;T_hymnus;1;A;A;
+H47;Hymnenbass;XA;W16;0.76;0.74;0.121;diatonisch;Hymnen-/Romanesca-Bass;;4.0;0:M@2 7:M/11@2 9:m@2 4:m/7@2 5:M@2 0:M/4@2 2:m@2 7:M@2;C | G/B | Am | Em/G | F | C/E | Dm | G;R31,R32;T_hymnus;1;A;B;5>b5,3>b3
+H48;Festliche Ankunft;X;W17;0.86;0.92;0.128;modal;I–♭VI–♭VII–I mit plagaler Bestätigung;;4.0;0:M@4 8:M@2 10:M@2 0:M@4 5:m/0@4;C | A♭ | B♭ | C | Fm/C;R28,R30;T_hymnus;1;A;A;
+H49;Carol-Tutti;X;W17;0.92;0.76;0.138;diatonisch;Choral-Ganzschluss;;4.0;0:M@4 5:M/9@2 7:M/11@2 0:M@2 9:m@2 2:m7@2 7:7@2;C | F/A | G/B | C | Am | Dm7 | G7;R31,R26;T_hymnus;1;A;A;5>#5,3>b3
+H50;Glockenjubel;X;W17;0.96;0.94;0.16;diatonisch;Dur mit chromatischer Quintlinie im Tutti;;4.0;0:M@2 0:aug@2 0:M6@2 0:7@2 5:M@2 6:o7@2 0:M/7@2 7:7@2;C | C+ | C6 | C7 | F | F♯°7 | C/G | G7;R28,R31;T_hymnus;2;A;A;

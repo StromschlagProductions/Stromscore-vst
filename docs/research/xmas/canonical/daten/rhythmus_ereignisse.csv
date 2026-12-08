@@ -1,0 +1,370 @@
+﻿rhythmus;spur;spur_periode;einsatz;dauer;velocity;tonfunktion
+R01;Lange Fläche;32;0;32;58;V
+R02;Lange Fläche;32;6;26;52;V
+R02;Langer Bass;32;0;32;56;B
+R03;Langer Bass;32;0;32;60;B
+R04;Langer Bass;16;0;10;64;B
+R04;Langer Bass;16;10;6;52;Q
+R05;Tupfer;32;5;3;46;A*
+R05;Tupfer;32;19;2;40;A3
+R05;Tupfer;32;29;3;44;A*+1
+R06;Drums;64;0;8;46;DR:glocke
+R06;Stich;64;40;12;40;B+24
+R07;Tupfer;10;0;2;50;A*
+R07;Tupfer;10;6;2;42;A3
+R08;Arpeggio;16;0;2;62;A2
+R08;Arpeggio;16;2;2;52;A4
+R08;Arpeggio;16;4;2;58;A*
+R08;Arpeggio;16;6;2;50;A3
+R08;Arpeggio;16;8;2;60;A2
+R08;Arpeggio;16;10;2;50;A4
+R08;Arpeggio;16;12;2;56;A*+1
+R08;Arpeggio;16;14;2;48;A*
+R09;Arpeggio;6;0;2;60;A2
+R09;Arpeggio;6;2;2;50;A*
+R09;Arpeggio;6;4;2;54;A3
+R10;Arpeggio;10;0;2;60;A1
+R10;Arpeggio;10;2;2;50;A3
+R10;Arpeggio;10;4;2;54;A*
+R10;Arpeggio;10;6;2;48;A3
+R10;Arpeggio;10;8;2;52;A2
+R11;Tupfer;16;0;1;66;A*
+R11;Tupfer;16;1;1;50;A*+1
+R11;Tupfer;16;2;2;58;A*
+R11;Tupfer;16;8;1;60;A*
+R11;Tupfer;16;9;1;46;A*-1
+R11;Tupfer;16;10;2;54;A*
+R11;Tupfer;16;12;1;50;A3
+R11;Tupfer;16;13;3;44;A*
+R12;Tupfer;24;0;1;64;A*
+R12;Tupfer;24;1;1;50;A*+1
+R12;Tupfer;24;2;1;54;A*
+R12;Tupfer;24;6;2;52;A3
+R12;Tupfer;24;12;1;60;A*
+R12;Tupfer;24;13;1;48;A*-1
+R12;Tupfer;24;14;1;52;A*
+R12;Tupfer;24;18;4;46;A4
+R13;Arpeggio;16;0;2;58;A1
+R13;Arpeggio;16;2;2;50;A2
+R13;Arpeggio;16;4;2;54;A3
+R13;Arpeggio;16;6;2;50;A4
+R13;Arpeggio;16;8;2;56;A*
+R13;Arpeggio;16;10;2;50;A4
+R13;Arpeggio;16;12;2;52;A3
+R13;Arpeggio;16;14;2;48;A2
+R14;Arpeggio;16;0;2;62;B
+R14;Arpeggio;16;2;2;50;Q
+R14;Arpeggio;16;4;2;54;B+12
+R14;Arpeggio;16;6;2;50;A2
+R14;Arpeggio;16;8;2;58;A3
+R14;Arpeggio;16;10;2;52;A*
+R14;Arpeggio;16;12;2;54;A3
+R14;Arpeggio;16;14;2;48;A2
+R15;Arpeggio;12;0;1;60;A1
+R15;Arpeggio;12;1;1;50;A2
+R15;Arpeggio;12;2;1;52;A3
+R15;Arpeggio;12;3;1;56;A4
+R15;Arpeggio;12;4;1;50;A*
+R15;Arpeggio;12;5;1;48;A4
+R15;Arpeggio;12;6;1;58;A1
+R15;Arpeggio;12;7;1;48;A3
+R15;Arpeggio;12;8;1;52;A*
+R15;Arpeggio;12;9;1;54;A4
+R15;Arpeggio;12;10;1;48;A3
+R15;Arpeggio;12;11;1;46;A2
+R16;Arpeggio;32;0;6;52;A1
+R16;Arpeggio;32;6;6;46;A3
+R16;Arpeggio;32;12;8;50;A*
+R16;Arpeggio;32;20;6;44;A2
+R16;Arpeggio;32;26;6;46;A4
+R17;Kurzer Bass;16;0;1;74;B
+R17;Kurzer Bass;16;4;1;60;B+1
+R17;Kurzer Bass;16;6;1;66;B
+R17;Kurzer Bass;16;10;1;58;Q
+R17;Kurzer Bass;16;12;1;64;B-1
+R17;Kurzer Bass;16;14;1;70;B
+R17;Tupfer;16;3;1;52;A*
+R17;Tupfer;16;11;1;48;A*+1
+R18;Kurzer Bass;16;0;3;84;B
+R18;Kurzer Bass;16;3;1;50;B-1
+R18;Kurzer Bass;16;4;3;70;Q
+R18;Kurzer Bass;16;8;3;80;B
+R18;Kurzer Bass;16;11;1;50;NX
+R18;Kurzer Bass;16;12;3;70;Q
+R19;Gegenstimme;16;0;1;78;A*
+R19;Gegenstimme;16;1;1;60;A*-1
+R19;Gegenstimme;16;2;1;66;A*
+R19;Gegenstimme;16;3;1;60;A3
+R19;Gegenstimme;16;6;1;70;A*+1
+R19;Gegenstimme;16;7;1;58;A*
+R19;Gegenstimme;16;8;1;76;A3
+R19;Gegenstimme;16;10;1;62;A*
+R19;Gegenstimme;16;12;1;72;A*+1
+R19;Gegenstimme;16;13;1;60;A*
+R19;Gegenstimme;16;14;2;66;A3
+R19;Kurze Fläche;16;4;1;70;V-
+R19;Kurze Fläche;16;12;1;66;V-
+R20;Stich;32;7;1;96;B+12
+R20;Stich;32;13;2;84;A*
+R20;Stich;32;26;1;100;V
+R21;Drums;16;0;1;80;DR:holz
+R21;Drums;16;4;1;64;DR:holz
+R21;Drums;16;8;1;80;DR:holz
+R21;Drums;16;12;1;64;DR:holz
+R21;Kurzer Bass;16;4;1;66;B
+R21;Kurzer Bass;16;12;1;66;B
+R22;Kurzer Bass;12;0;4;78;B
+R22;Kurze Fläche;12;4;3;56;V-
+R22;Kurze Fläche;12;8;3;52;V-
+R23;Kurzer Bass;12;0;1;76;B
+R23;Kurzer Bass;12;3;1;70;Q
+R23;Kurzer Bass;12;6;1;74;B
+R23;Kurzer Bass;12;9;1;68;Q
+R23;Kurze Fläche;12;1;1;52;V-
+R23;Kurze Fläche;12;2;1;48;V-
+R23;Kurze Fläche;12;4;1;50;V-
+R23;Kurze Fläche;12;5;1;46;V-
+R23;Kurze Fläche;12;7;1;52;V-
+R23;Kurze Fläche;12;8;1;48;V-
+R23;Kurze Fläche;12;10;1;50;V-
+R23;Kurze Fläche;12;11;1;46;V-
+R24;Langer Bass;12;0;6;62;B
+R24;Langer Bass;12;6;6;54;Q
+R24;Arpeggio;12;0;2;56;A1
+R24;Arpeggio;12;2;1;44;A2
+R24;Arpeggio;12;3;2;50;A3
+R24;Arpeggio;12;5;1;42;A2
+R24;Arpeggio;12;6;2;54;A1
+R24;Arpeggio;12;8;1;44;A3
+R24;Arpeggio;12;9;2;48;A*
+R24;Arpeggio;12;11;1;40;A3
+R25;Kurze Fläche;12;0;1;60;V-
+R25;Kurze Fläche;12;1;1;44;A*
+R25;Kurze Fläche;12;2;1;46;A3
+R25;Kurze Fläche;12;3;1;58;V-
+R25;Kurze Fläche;12;4;1;44;A*
+R25;Kurze Fläche;12;5;1;46;A3
+R25;Kurze Fläche;12;6;1;58;V-
+R25;Kurze Fläche;12;7;1;44;A*
+R25;Kurze Fläche;12;8;1;46;A3
+R25;Kurze Fläche;12;9;1;56;V-
+R25;Kurze Fläche;12;10;1;44;A*
+R25;Kurze Fläche;12;11;1;46;A3
+R26;Drums;16;0;1;104;DR:schelle
+R26;Drums;16;2;1;64;DR:schelle
+R26;Drums;16;4;1;80;DR:schelle
+R26;Drums;16;6;1;64;DR:schelle
+R26;Drums;16;8;1;104;DR:schelle
+R26;Drums;16;10;1;64;DR:schelle
+R26;Drums;16;12;1;80;DR:schelle
+R26;Drums;16;14;1;64;DR:schelle
+R27;Drums;16;0;1;96;DR:schelle
+R27;Drums;16;2;1;62;DR:schelle
+R27;Drums;16;3;1;66;DR:schelle
+R27;Drums;16;4;1;88;DR:schelle
+R27;Drums;16;6;1;62;DR:schelle
+R27;Drums;16;7;1;66;DR:schelle
+R27;Drums;16;8;1;94;DR:schelle
+R27;Drums;16;10;1;62;DR:schelle
+R27;Drums;16;11;1;66;DR:schelle
+R27;Drums;16;12;1;88;DR:schelle
+R27;Drums;16;14;1;62;DR:schelle
+R27;Drums;16;15;1;66;DR:schelle
+R27;Kurzer Bass;16;0;2;84;B
+R27;Kurzer Bass;16;2;1;60;Q
+R27;Kurzer Bass;16;3;1;62;B+12
+R27;Kurzer Bass;16;4;2;76;Q
+R27;Kurzer Bass;16;8;2;82;B
+R27;Kurzer Bass;16;10;1;60;Q
+R27;Kurzer Bass;16;11;1;62;B+12
+R27;Kurzer Bass;16;12;2;74;NX
+R28;Drums;16;0;1;82;DR:schelle
+R28;Drums;16;0;2;104;DR:glocke
+R28;Drums;16;1;1;58;DR:schelle
+R28;Drums;16;2;1;58;DR:schelle
+R28;Drums;16;3;1;58;DR:schelle
+R28;Drums;16;4;1;82;DR:schelle
+R28;Drums;16;5;1;58;DR:schelle
+R28;Drums;16;6;1;58;DR:schelle
+R28;Drums;16;7;1;58;DR:schelle
+R28;Drums;16;8;1;82;DR:schelle
+R28;Drums;16;8;2;96;DR:glocke
+R28;Drums;16;9;1;58;DR:schelle
+R28;Drums;16;10;1;58;DR:schelle
+R28;Drums;16;11;1;58;DR:schelle
+R28;Drums;16;12;1;82;DR:schelle
+R28;Drums;16;13;1;58;DR:schelle
+R28;Drums;16;14;1;58;DR:schelle
+R28;Drums;16;15;1;58;DR:schelle
+R28;Kurze Fläche;16;0;6;92;V
+R28;Kurze Fläche;16;8;6;86;V
+R29;Drums;64;0;2;70;DR:glocke
+R29;Drums;64;16;1;66;DR:schelle
+R29;Drums;64;20;1;66;DR:schelle
+R29;Drums;64;24;1;66;DR:schelle
+R29;Drums;64;28;1;66;DR:schelle
+R29;Drums;64;32;1;72;DR:schelle
+R29;Drums;64;34;1;72;DR:schelle
+R29;Drums;64;36;1;72;DR:schelle
+R29;Drums;64;38;1;72;DR:schelle
+R29;Drums;64;40;1;72;DR:schelle
+R29;Drums;64;42;1;72;DR:schelle
+R29;Drums;64;44;1;72;DR:schelle
+R29;Drums;64;46;1;72;DR:schelle
+R29;Drums;64;48;1;96;DR:schelle
+R29;Drums;64;49;1;70;DR:schelle
+R29;Drums;64;50;1;70;DR:schelle
+R29;Drums;64;51;1;70;DR:schelle
+R29;Drums;64;52;1;96;DR:schelle
+R29;Drums;64;53;1;70;DR:schelle
+R29;Drums;64;54;1;70;DR:schelle
+R29;Drums;64;55;1;70;DR:schelle
+R29;Drums;64;56;1;96;DR:schelle
+R29;Drums;64;57;1;70;DR:schelle
+R29;Drums;64;58;1;70;DR:schelle
+R29;Drums;64;59;1;70;DR:schelle
+R29;Drums;64;60;1;96;DR:schelle
+R29;Drums;64;61;1;70;DR:schelle
+R29;Drums;64;62;1;70;DR:schelle
+R29;Drums;64;63;1;70;DR:schelle
+R29;Kurzer Bass;64;0;16;70;B
+R29;Kurzer Bass;64;16;8;74;B
+R29;Kurzer Bass;64;24;8;76;Q
+R29;Kurzer Bass;64;32;4;80;B
+R29;Kurzer Bass;64;36;4;78;Q
+R29;Kurzer Bass;64;40;4;82;B
+R29;Kurzer Bass;64;44;4;80;NX
+R29;Kurzer Bass;64;48;2;88;B
+R29;Kurzer Bass;64;50;2;80;Q
+R29;Kurzer Bass;64;52;2;86;B
+R29;Kurzer Bass;64;54;2;80;Q
+R29;Kurzer Bass;64;56;2;90;B
+R29;Kurzer Bass;64;58;2;82;Q
+R29;Kurzer Bass;64;60;2;92;B
+R29;Kurzer Bass;64;62;2;84;NX
+R30;Kurze Fläche;12;0;6;98;V
+R30;Kurze Fläche;12;6;3;80;V
+R30;Kurze Fläche;12;9;1;72;A*
+R30;Kurze Fläche;12;10;1;76;A*
+R30;Kurze Fläche;12;11;1;82;A*
+R30;Drums;12;0;1;100;DR:pauke
+R30;Drums;12;6;1;80;DR:pauke
+R30;Drums;12;9;1;70;DR:snare
+R30;Drums;12;10;1;74;DR:snare
+R30;Drums;12;11;1;80;DR:snare
+R31;Kurze Fläche;16;0;8;66;V
+R31;Kurze Fläche;16;8;8;60;V
+R31;Langer Bass;16;0;16;62;B
+R32;Kurzer Bass;16;0;2;82;B
+R32;Kurzer Bass;16;2;2;64;Q
+R32;Kurzer Bass;16;4;2;72;B+12
+R32;Kurzer Bass;16;6;2;62;Q
+R32;Kurzer Bass;16;8;2;80;B
+R32;Kurzer Bass;16;10;2;64;Q
+R32;Kurzer Bass;16;12;2;70;B+12
+R32;Kurzer Bass;16;14;2;64;NX
+R33;Kurzer Bass;32;0;4;66;B
+R33;Kurzer Bass;32;4;4;54;Q
+R33;Kurzer Bass;32;8;4;58;B+12
+R33;Kurzer Bass;32;12;4;52;T+12
+R33;Kurzer Bass;32;16;4;64;B
+R33;Kurzer Bass;32;20;4;52;Q
+R33;Kurzer Bass;32;24;8;56;B+12
+R34;Kurzer Bass;32;0;2;88;B
+R34;Kurzer Bass;32;2;2;66;B
+R34;Kurzer Bass;32;4;2;66;B
+R34;Kurzer Bass;32;6;2;66;B
+R34;Kurzer Bass;32;8;2;88;B
+R34;Kurzer Bass;32;10;2;66;B
+R34;Kurzer Bass;32;12;2;66;B
+R34;Kurzer Bass;32;14;2;66;B
+R34;Kurzer Bass;32;16;1;92;B
+R34;Kurzer Bass;32;17;1;68;Q
+R34;Kurzer Bass;32;18;1;68;B
+R34;Kurzer Bass;32;19;1;68;Q
+R34;Kurzer Bass;32;20;1;92;B
+R34;Kurzer Bass;32;21;1;68;Q
+R34;Kurzer Bass;32;22;1;68;B
+R34;Kurzer Bass;32;23;1;68;Q
+R34;Kurzer Bass;32;24;1;92;B
+R34;Kurzer Bass;32;25;1;68;Q
+R34;Kurzer Bass;32;26;1;68;B
+R34;Kurzer Bass;32;27;1;68;Q
+R34;Kurzer Bass;32;28;1;92;B
+R34;Kurzer Bass;32;29;1;68;Q
+R34;Kurzer Bass;32;30;1;68;B
+R34;Kurzer Bass;32;31;1;68;Q
+R34;Drums;32;0;1;80;DR:schelle
+R34;Drums;32;4;1;60;DR:schelle
+R34;Drums;32;8;1;76;DR:schelle
+R34;Drums;32;12;1;60;DR:schelle
+R34;Drums;32;16;1;84;DR:schelle
+R34;Drums;32;18;1;62;DR:schelle
+R34;Drums;32;20;1;84;DR:schelle
+R34;Drums;32;22;1;62;DR:schelle
+R34;Drums;32;24;1;84;DR:schelle
+R34;Drums;32;26;1;62;DR:schelle
+R34;Drums;32;28;1;84;DR:schelle
+R34;Drums;32;30;1;62;DR:schelle
+R35;Drums;16;0;1;100;DR:tief
+R35;Drums;16;3;1;70;DR:snare
+R35;Drums;16;4;1;84;DR:snare
+R35;Drums;16;6;1;66;DR:snare
+R35;Drums;16;8;1;96;DR:tief
+R35;Drums;16;11;1;70;DR:snare
+R35;Drums;16;12;1;86;DR:snare
+R35;Drums;16;14;1;70;DR:snare
+R35;Drums;16;15;1;74;DR:snare
+R36;Drums;32;0;1;90;DR:pauke
+R36;Drums;32;0;8;96;DR:becken
+R36;Drums;32;1;1;61;DR:pauke
+R36;Drums;32;2;1;64;DR:pauke
+R36;Drums;32;3;1;67;DR:pauke
+R36;Drums;32;4;1;70;DR:pauke
+R36;Drums;32;5;1;73;DR:pauke
+R36;Drums;32;6;1;76;DR:pauke
+R36;Drums;32;7;1;79;DR:pauke
+R36;Drums;32;8;1;90;DR:pauke
+R36;Drums;32;9;1;61;DR:pauke
+R36;Drums;32;10;1;64;DR:pauke
+R36;Drums;32;11;1;67;DR:pauke
+R36;Drums;32;12;1;70;DR:pauke
+R36;Drums;32;13;1;73;DR:pauke
+R36;Drums;32;14;1;76;DR:pauke
+R36;Drums;32;15;1;79;DR:pauke
+R36;Drums;32;16;1;90;DR:pauke
+R36;Drums;32;17;1;61;DR:pauke
+R36;Drums;32;18;1;64;DR:pauke
+R36;Drums;32;19;1;67;DR:pauke
+R36;Drums;32;20;1;70;DR:pauke
+R36;Drums;32;21;1;73;DR:pauke
+R36;Drums;32;22;1;76;DR:pauke
+R36;Drums;32;23;1;79;DR:pauke
+R36;Drums;32;24;1;90;DR:pauke
+R36;Drums;32;25;1;61;DR:pauke
+R36;Drums;32;26;1;64;DR:pauke
+R36;Drums;32;27;1;67;DR:pauke
+R36;Drums;32;28;1;70;DR:pauke
+R36;Drums;32;29;1;73;DR:pauke
+R36;Drums;32;30;1;76;DR:pauke
+R36;Drums;32;31;1;79;DR:pauke
+R36;Kurzer Bass;32;0;1;96;B
+R36;Kurzer Bass;32;2;1;70;B
+R36;Kurzer Bass;32;4;1;96;B
+R36;Kurzer Bass;32;6;1;70;B
+R36;Kurzer Bass;32;8;1;96;B
+R36;Kurzer Bass;32;10;1;70;B
+R36;Kurzer Bass;32;12;1;96;B
+R36;Kurzer Bass;32;14;1;70;B
+R36;Kurzer Bass;32;16;1;96;B
+R36;Kurzer Bass;32;18;1;70;B
+R36;Kurzer Bass;32;20;1;96;B
+R36;Kurzer Bass;32;22;1;70;B
+R36;Kurzer Bass;32;24;1;96;B
+R36;Kurzer Bass;32;26;1;70;B
+R36;Kurzer Bass;32;28;1;96;B
+R36;Kurzer Bass;32;30;1;70;B
+R37;Drums;16;0;1;64;DR:triangel
+R37;Drums;16;2;1;48;DR:triangel
+R37;Drums;16;8;1;64;DR:triangel
+R37;Drums;16;10;1;48;DR:triangel

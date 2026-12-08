@@ -1,0 +1,38 @@
+﻿id;name;profil;raster;zeitart;periode;wiederkehr_takte;spuren;hauptakzente;voraussetzung;stufe;sicherheit
+R01;Atemfläche;XA;16;4/4;32;2;Lange Fläche;0;Akkordwechsel nicht öfter als alle 2 Takte;A;A
+R02;Versetzte Winterfläche;XA;16;4/4;32;2;Lange Fläche,Langer Bass;0;Akkordwechsel alle 2 Takte;A;A
+R03;Liegender Bass;XA;16;4/4;32;2;Langer Bass;0;beliebiger Akkordwechsel;A;A
+R04;Atmender Bass;XA;16;4/4;16;1;Langer Bass;0;beliebiger Akkordwechsel;A;A
+R05;Schneetupfer;X;16;4/4;32;2;Tupfer;5;beliebiger Akkordwechsel;A;A
+R06;Stille Glocke;X;16;4/4;64;4;Drums,Stich;0;beliebiger Akkordwechsel;A;A
+R07;Schneefall (5er-Zyklus);X;16;Zyklus 5/8;10;5;Tupfer;0;beliebig (nur Akkordtöne);B;D
+R08;Spieluhr-Ostinato;X;16;4/4;16;1;Arpeggio;0;beliebiger Akkordwechsel;A;A
+R09;Spieluhr gegen den Takt (3er-Zyklus);X;16;Zyklus 3/8;6;3;Arpeggio;0;Akkordwechsel ≥ 1 Takt;B;D
+R10;Spieluhr gegen den Takt (5er-Zyklus);X;16;Zyklus 5/8;10;5;Arpeggio;0;Akkordwechsel ≥ 1 Takt;B;D
+R11;Celesta-Figur;X;16;4/4;16;1;Tupfer;0;beliebiger Akkordwechsel;A;A
+R12;Celesta-Triolen;X;24;Triolen;24;1;Tupfer;0;beliebiger Akkordwechsel;A;D
+R13;Lyrische Welle;XA;16;4/4;16;1;Arpeggio;0;beliebiger Akkordwechsel;A;A
+R14;Klavier-Arpeggio;XA;16;4/4;16;1;Arpeggio;0;beliebiger Akkordwechsel;A;B
+R15;Harfen-Triolen;X;12;Triolen;12;1;Arpeggio;0;beliebiger Akkordwechsel;A;A
+R16;Schwebendes Arpeggio;X;16;4/4;32;2;Arpeggio;0;beliebiger Akkordwechsel;A;D
+R17;Pizzicato-Schleichen;X;16;4/4;16;1;Kurzer Bass,Tupfer;0;beliebiger Akkordwechsel;A;A
+R18;Tuba-Tapsen;X;16;4/4;16;1;Kurzer Bass;0;beliebiger Akkordwechsel;A;B
+R19;Scherzo-Holz;X;16;4/4;16;1;Gegenstimme,Kurze Fläche;0;beliebiger Akkordwechsel;A;D
+R20;Mickey-Mousing-Stiche;X;16;4/4;32;2;Stich;26;beliebiger Akkordwechsel;A;A
+R21;Countdown-Tick;X;16;4/4;16;1;Drums,Kurzer Bass;0,8;beliebiger Akkordwechsel;A;B
+R22;Walzer (3/4-Zyklus über 4/4);X;16;Zyklus 3/4;12;3;Kurzer Bass,Kurze Fläche;0;"Akkordwechsel ≥ 1 Takt; Akkordwechsel fallen auf 4/4-Taktgrenzen, der Walzer läuft unabhängig";B;B
+R23;Schneller Walzer im Triolenraster;X;12;Triolen;12;1;Kurzer Bass,Kurze Fläche;0;beliebiger Akkordwechsel;A;D
+R24;Wiege im 6/8-Gefühl;XA;12;6/8-Gefühl;12;1;Langer Bass,Arpeggio;0;beliebiger Akkordwechsel;A;B
+R25;Triolen-Begleitung (binär);XA;12;Triolen;12;1;Kurze Fläche;0;beliebiger Akkordwechsel;A;D
+R26;Schlittenschellen-Achtel;X;16;4/4;16;1;Drums;0,8;beliebiger Akkordwechsel;A;B
+R27;Schlittengalopp;X;16;4/4;16;1;Drums,Kurzer Bass;0;beliebiger Akkordwechsel;A;A
+R28;Festliche Glocken;X;16;4/4;16;1;Drums,Kurze Fläche;0;beliebiger Akkordwechsel;A;A
+R29;Festliche Steigerung;X;16;4/4;64;4;Drums,Kurzer Bass;48,52,56,60;beliebiger Akkordwechsel;A;A
+R30;Heroischer Auftakt;XA;12;Triolen;12;1;Kurze Fläche,Drums;0;beliebiger Akkordwechsel;A;D
+R31;Choral-Puls;XA;16;4/4;16;1;Kurze Fläche,Langer Bass;0;beliebiger Akkordwechsel;A;A
+R32;Feierliches Bassostinato;XA;16;4/4;16;1;Kurzer Bass;0;beliebiger Akkordwechsel;A;D
+R33;Pastoraler Bass;XA;16;4/4;32;2;Kurzer Bass;0;beliebiger Akkordwechsel;A;D
+R34;Lokomotiv-Ostinato;X;16;4/4;32;2;Kurzer Bass,Drums;16,20,24,28;beliebiger Akkordwechsel;A;A
+R35;Abenteuer-Trommeln;XA;16;4/4;16;1;Drums;0;beliebiger Akkordwechsel;A;D
+R36;Sturmwirbel;X;16;4/4;32;2;Drums,Kurzer Bass;0,4,8,12,16,20,24,28;beliebiger Akkordwechsel;A;D
+R37;Metallischer Herzschlag;X;16;4/4;16;1;Drums;0,8;beliebiger Akkordwechsel;A;D

@@ -1,0 +1,27 @@
+﻿id;name;von;nach;zustaende;dauer_takte;direkt_gehalten;direkt_bewegt;plausibilitaet;pflicht
+XF01;Melancholie → Geborgenheit;H03;H14;Cm(add9) → Cadd9;4.0;2,7,12;15>16;sehr hoch;True
+XF02;Mystik → Weihnachtszauber;H22;H28;A♭ → A♭maj7;2.0;0,8,12,15;;hoch;True
+XF03;Einsamkeit → Hoffnung;H06;H46;C5 → Csus2 → Cadd9;4.0;0,7,19;12>14;sehr hoch;True
+XF04;Spieluhr → orchestrales Scherzo;H10;H36;Cadd9 → C;2.0;7,16,24;14>12;hoch;True
+XF05;Pastorale Ruhe → lyrische Bewegung;H11;H33;C6/9 → Cmaj7 → C7;4.0;0,19,28;26>24 33>34;hoch;True
+XF06;Ruhige Wärme → große Festlichkeit;H16;H48;C → A♭ → B♭ → C;3.0;7,12,16,19;;hoch;True
+XF07;Bedrohung → Rettung;H25;H44;A♭ → B♭ → C;4.0;0,12;3>4 8>7;sehr hoch;True
+XF08;Nostalgie → emotionale Heimkehr;H32;H46;Dm7 → Dø7 → G7 → Cadd9;4.0;12,14;9>7 17>16 21>19;sehr hoch;True
+XF09;Wintermärchen → Spuk;H21;H24;Cm → Cm(maj7) → Cm7;3.0;3,7,12,19;;hoch;False
+XF10;Magische Nacht → Sternenkette;H07;H09;A♭/C → E/C;4.0;8;3>4 12>11 15>16;hoch;False
+XF11;Kerzenlicht → Moll-Plagal-Seufzer;H14;H17;Cadd9 → F → Fm;3.0;12;2>0 4>5 7>8 19>17;hoch;False
+XF12;Schneestille → Magische Nacht;H01;H07;Csus2 → Cadd9;4.0;0,7,14,19;;sehr hoch;False
+XF13;Frostlinie → Kirchenlicht;H04;H18;Cm6 → Fm/A♭ → C/G;4.0;7,12;-3>-5 15>16;mittel;False
+XF14;Wunderwende → Sternenwunder;H29;H45;G7 → A♭maj7 → A♭;3.0;;2>3 5>8 11>12 19>20;hoch;False
+XF15;Dominantpedal → Festlichkeit;H43;H49;C/G → G7 → C;3.0;7,16,19,24;;sehr hoch;False
+XF16;Scherzo → Abenteuer;H36;H42;C → E♭ → B♭;2.0;;0>-2 7>5 12>14 16>17;hoch;False
+XF17;Abenteuer → Wintersturm;H42;H38;C → Cm → B♭ → A♭;2.0;12;4>3 7>8 19>20;hoch;False
+XF18;Wintersturm → Rettung;H38;H44;A♭ → B♭ → C;2.0;12;-4>-5 3>4 15>16;sehr hoch;False
+XF19;Nachtzug → festliche Ankunft;H41;H48;A♭/C → B♭/C → C;3.0;0,12;8>7 15>16;hoch;False
+XF20;Bittersüß → Heimkehr;H31;H46;F → Fm → C/G → Gsus4 → G7;3.0;17;-3>-5 9>7 12>11;hoch;False
+XF21;Mondglanz → Kerzenlicht;H08;H14;D/C → Cmaj7 → C6;6.0;9,21;2>0 14>12 18>19;sehr hoch;False
+XF22;Tin-Pan-Wärme → Zauberwalzer;H35;H27;G7 → C → E♭;2.0;19;5>3 11>10 26>27;hoch;False
+XF23;Gefrorener See → Nordlicht;H02;H23;Cm(add9) → Cm → A♭m;4.0;3;7>8 12>11 14>15;hoch;False
+XF24;Kaminzimmer → Vorfreude;H19;H34;G7 → C → C♯°7;3.0;7;-1>-2 14>13 17>16;hoch;False
+XF25;Heimkehr → Hymnenbass;H46;H47;G7 → C → G/B;2.0;11,14,19;5>7;sehr hoch;False
+XF26;Stilles Zuhause → Spukhaus (dunkle Nachbarschaft);H15;H24;Fm/C → Cm → Cm(maj7);3.0;12;0>-1 8>7 17>15;mittel;False

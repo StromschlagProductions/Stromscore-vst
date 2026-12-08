@@ -1,0 +1,91 @@
+﻿profil;rolle;ein_von;ein_voll;aus_von;aus_weg;max;instrumentierung
+T_schneestille;Lange Fläche;0.0;0.0;;;1.0;gedämpfte Streicher, leiser Chor „ooh“
+T_schneestille;Langer Bass;0.0;0.0;;;0.9;Kontrabass, Orgelpedal leise
+T_schneestille;Tupfer;0.01;0.08;;;0.5;Glockenspiel, Crotales
+T_schneestille;Hauptmelodie;0.04;0.14;;;0.5;Solo-Flöte, Solo-Klarinette, Knabenstimme
+T_schneestille;Drums;0.06;0.18;;;0.25;Windspiel, leise Glocke
+T_schneestille;Arpeggio;0.1;0.26;;;0.4;Harfe, Celesta
+T_schneestille;Gegenstimme;0.14;0.3;;;0.4;
+T_schneestille;Stich;0.2;0.4;;;0.2;
+T_schneestille;Kurze Fläche;0.35;0.55;;;0.3;
+T_schneestille;Kurzer Bass;0.38;0.58;;;0.3;
+T_spieluhr_nacht;Lange Fläche;0.0;0.0;;;0.8;Streicher-Flageolett, Chor
+T_spieluhr_nacht;Langer Bass;0.0;0.03;;;0.7;
+T_spieluhr_nacht;Arpeggio;0.0;0.1;;;0.9;Spieluhr, Celesta, Glockenspiel
+T_spieluhr_nacht;Tupfer;0.03;0.12;;;0.6;Crotales, Triangel
+T_spieluhr_nacht;Hauptmelodie;0.08;0.22;;;0.6;Flöte, Celesta
+T_spieluhr_nacht;Gegenstimme;0.16;0.32;;;0.5;
+T_spieluhr_nacht;Drums;0.12;0.3;;;0.3;Glocken, Schellenkranz leise
+T_spieluhr_nacht;Stich;0.25;0.45;;;0.2;
+T_spieluhr_nacht;Kurze Fläche;0.32;0.5;;;0.4;
+T_spieluhr_nacht;Kurzer Bass;0.35;0.55;;;0.4;
+T_kerzenlicht;Lange Fläche;0.0;0.0;;;0.9;warme Streicher, Orgel leise
+T_kerzenlicht;Langer Bass;0.0;0.0;0.3;0.5;0.8;
+T_kerzenlicht;Arpeggio;0.02;0.12;;;0.8;Klavier, Harfe
+T_kerzenlicht;Hauptmelodie;0.05;0.18;;;0.8;Oboe, Violinen, Klavier oben
+T_kerzenlicht;Gegenstimme;0.1;0.25;;;0.7;Klarinette, Cello, Horn
+T_kerzenlicht;Tupfer;0.04;0.14;;;0.3;
+T_kerzenlicht;Kurzer Bass;0.22;0.4;;;0.7;
+T_kerzenlicht;Kurze Fläche;0.28;0.46;;;0.6;
+T_kerzenlicht;Drums;0.25;0.45;;;0.4;Schlittenschellen leise, Triangel
+T_kerzenlicht;Stich;0.4;0.6;;;0.2;
+T_bittersuess;Lange Fläche;0.0;0.0;;;0.9;Streicher
+T_bittersuess;Langer Bass;0.0;0.0;0.35;0.55;0.8;
+T_bittersuess;Gegenstimme;0.03;0.14;;;0.8;Cello, Englischhorn, Horn
+T_bittersuess;Hauptmelodie;0.06;0.18;;;0.8;Oboe, Solo-Violine, Klavier
+T_bittersuess;Arpeggio;0.08;0.24;;;0.6;Harfe, Klavier
+T_bittersuess;Tupfer;0.05;0.16;;;0.3;
+T_bittersuess;Kurzer Bass;0.25;0.45;;;0.6;
+T_bittersuess;Kurze Fläche;0.3;0.5;;;0.5;
+T_bittersuess;Drums;0.35;0.6;;;0.3;
+T_bittersuess;Stich;0.45;0.65;;;0.2;
+T_spukhaus;Kurzer Bass;0.05;0.2;;;0.9;Pizzicato-Celli/Bässe, Fagott staccato
+T_spukhaus;Tupfer;0.02;0.12;;;0.7;Celesta, Xylophon
+T_spukhaus;Lange Fläche;0.0;0.0;;;0.6;
+T_spukhaus;Langer Bass;0.0;0.05;0.35;0.55;0.6;
+T_spukhaus;Gegenstimme;0.12;0.28;;;0.7;Piccolo, Klarinette staccato
+T_spukhaus;Stich;0.15;0.35;;;0.6;Orchesterschlag, Glissando-Ersatz (Harfe)
+T_spukhaus;Hauptmelodie;0.2;0.38;;;0.6;
+T_spukhaus;Arpeggio;0.25;0.45;;;0.4;
+T_spukhaus;Drums;0.2;0.42;;;0.5;Holzblock, Triangel
+T_spukhaus;Kurze Fläche;0.4;0.6;;;0.5;
+T_walzerzauber;Lange Fläche;0.0;0.0;;;0.8;
+T_walzerzauber;Kurzer Bass;0.1;0.25;;;0.9;Pizzicato-Bässe, Harfe tief
+T_walzerzauber;Kurze Fläche;0.14;0.3;;;0.8;Streicher pizz., Harfe
+T_walzerzauber;Hauptmelodie;0.12;0.28;;;0.9;Violinen, Flöte, Chor
+T_walzerzauber;Arpeggio;0.08;0.22;;;0.7;Celesta, Harfe
+T_walzerzauber;Tupfer;0.06;0.18;;;0.5;
+T_walzerzauber;Gegenstimme;0.25;0.42;;;0.6;
+T_walzerzauber;Langer Bass;0.0;0.0;0.2;0.38;0.7;
+T_walzerzauber;Drums;0.22;0.42;;;0.5;Schellen, Triangel
+T_walzerzauber;Stich;0.45;0.65;;;0.3;
+T_familien_scherzo;Kurzer Bass;0.2;0.34;;;1.0;Tuba, Fagott, Pizzicato
+T_familien_scherzo;Gegenstimme;0.22;0.36;;;0.9;Klarinette, Piccolo, Oboe staccato
+T_familien_scherzo;Kurze Fläche;0.25;0.4;;;0.8;
+T_familien_scherzo;Stich;0.3;0.48;;;0.7;Xylophon, Orchesterschlag, Becken-Swell
+T_familien_scherzo;Hauptmelodie;0.3;0.45;;;0.8;
+T_familien_scherzo;Tupfer;0.2;0.34;;;0.6;
+T_familien_scherzo;Drums;0.32;0.5;;;0.7;Schellen, Tamburin, kleine Trommel ab mittlerer Intensität
+T_familien_scherzo;Lange Fläche;0.0;0.0;0.5;0.75;0.6;
+T_familien_scherzo;Langer Bass;0.0;0.0;0.25;0.4;0.6;
+T_familien_scherzo;Arpeggio;0.45;0.65;;;0.5;
+T_sturm;Kurzer Bass;0.4;0.55;;;1.0;Celli/Bässe spiccato, Fagott, tiefes Blech
+T_sturm;Drums;0.42;0.58;;;1.0;Pauken, große Trommel, Becken, Schellen
+T_sturm;Lange Fläche;0.0;0.0;;;0.8;Streichertremolo (als Fläche gespielt)
+T_sturm;Langer Bass;0.0;0.0;0.55;0.7;0.8;
+T_sturm;Stich;0.5;0.66;;;0.8;Hörner, Posaunen
+T_sturm;Kurze Fläche;0.5;0.65;;;0.8;
+T_sturm;Hauptmelodie;0.55;0.72;;;0.8;Hörner, Trompeten
+T_sturm;Gegenstimme;0.6;0.78;;;0.6;
+T_sturm;Arpeggio;0.62;0.8;;;0.5;
+T_sturm;Tupfer;0.45;0.6;;;0.4;
+T_hymnus;Lange Fläche;0.0;0.0;;;1.0;Chor SATB, Orgel, Streicher
+T_hymnus;Langer Bass;0.0;0.0;;;0.9;
+T_hymnus;Kurze Fläche;0.4;0.55;;;0.9;
+T_hymnus;Hauptmelodie;0.35;0.5;;;1.0;Kinderchor, Trompete, Violinen
+T_hymnus;Gegenstimme;0.45;0.6;;;0.8;Hörner
+T_hymnus;Drums;0.45;0.6;;;0.9;Röhrenglocken, Schlittenschellen, Becken
+T_hymnus;Kurzer Bass;0.5;0.65;;;0.8;
+T_hymnus;Arpeggio;0.5;0.68;;;0.6;
+T_hymnus;Tupfer;0.4;0.55;;;0.6;Glockenspiel
+T_hymnus;Stich;0.6;0.78;;;0.6;Pauke, Becken
