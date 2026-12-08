@@ -30,7 +30,7 @@ static int testRevision11Gui(const char* directory){
     steps.push_back([this,mode]{theme=mode;p=std::make_unique<StromscoreProcessor>();p->uiTheme=mode;
      for(int ch=1;ch<=16;++ch){setParam(*p,("cc0Lo"+juce::String(ch)).toRawUTF8(),float(ch));setParam(*p,("cc0Hi"+juce::String(ch)).toRawUTF8(),float(100+ch));setParam(*p,("cc1Lo"+juce::String(ch)).toRawUTF8(),float(20+ch));setParam(*p,("cc1Hi"+juce::String(ch)).toRawUTF8(),float(127-ch));}
      juce::String error;CHECK(p->loadCustomField(juce::File(STROMSCORE_TEST_SOURCE_DIR).getChildFile("docs/development/4.0/auftrag08/validation/BEST_OF_TEST.stromscore-field"),error));
-     auto l=p->customLibrary();CHECK(l.favorites.size()==8);extra=l.favorites.back();l.favorites.pop_back();CHECK(p->replaceCustomLibrary(l,error));setParam(*p,"komponist",8);
+     auto l=p->customLibrary();CHECK(l.favorites.size()==8);extra=l.favorites.back();l.favorites.pop_back();CHECK(p->replaceCustomLibrary(l,error));setParam(*p,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));
      editor.reset(dynamic_cast<StromscoreEditor*>(p->createEditor()));CHECK(editor);editor->addToDesktop(0);editor->setTopLeftPosition(8,8);editor->setSize(mode?1000:960,mode?547:525);editor->setVisible(true);editor->toFront(true);editor->getPeer()->grabFocus();mouse.button(false);
     });
     steps.push_back([]{});steps.push_back([]{});

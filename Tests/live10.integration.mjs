@@ -29,7 +29,9 @@ try {
   first = new StromscoreClient(d1.file); second = new StromscoreClient(d2.file);
   await Promise.all([first.connect(), second.connect()]);
   await wait(() => first.state?.performed.observed && second.state?.performed.observed);
-  assert.equal(first.state.simulated, false); assert.equal(first.state.roles.length, 9); assert.equal(first.state.styles.length, 9);
+  assert.equal(first.state.simulated, false); assert.equal(first.state.roles.length, 9); assert.equal(first.state.styles.length, 10);
+  const customStyle = first.state.styles.find(s => s.name === 'CUSTOM');
+  assert(customStyle); assert(first.state.styles.some(s => s.name === 'Howard Shore' && s.id === 8));
   assert(first.state.roles.some(r => r.attacks > 0));
   assert.equal(first.state.capabilities.customUnrest, true);
   const normalZ = first.state.parameters.z;
@@ -62,7 +64,7 @@ try {
   await local({ type: 'freeze', value: false }); await wait(() => Math.abs(first.state?.performed.density - .23) < 1e-5);
   results.push('requested parameters versus coherent actual audio snapshot');
   // Actual geometry, not the LIVE prototype's rectangular simulator regions.
-  await first.command({ op: 'set', values: { style: 8, x: .1, y: .2, harmonyLock: false, density: 1 } });
+  await first.command({ op: 'set', values: { style: customStyle.id, x: .1, y: .2, harmonyLock: false, density: 1 } });
   await wait(() => first.state?.performed.customIdentity !== '0');
   const golden = JSON.parse(await fs.readFile(path.join(root, 'geometry.json'), 'utf8'));
   assert.equal(first.state.customField.schema, 'stromscore.custom-field.live/1'); assert.deepEqual(first.state.customField.points, golden.points);
