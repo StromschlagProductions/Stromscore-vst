@@ -2337,7 +2337,7 @@ private:
         // A composed held line, independent pedal or multi-component object
         // must establish its own authored context, not inherit a partial prefix.
         if(const auto* source=findHarmonyTemplate(w.id))
-            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,W().ch[i].type).heldCount)return false;
+            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,w.ch[i].type).heldCount)return false;
         const auto layer=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(w.id));
         if(layer.indexed){if(const auto* b=layer.value;b&&(b->pedal>=0||b->highPedal>=0||b->upperRoot>=0||b->stages))return false;}
         else for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];

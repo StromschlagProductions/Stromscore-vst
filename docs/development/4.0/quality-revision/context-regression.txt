@@ -1,0 +1,5 @@
+Original W()-based context lookup, expected failure (nonzero exit):
+1
+Tests/QualityRevisionTests.cpp:11: g->contextualEntrance(target,s)
+Corrected target-type lookup: /tmp/quality-tests exits 0.
+Actual synthetic-free counterexample: XM-H47 strong frame has no held voices; the still-playing base frame does. Neutral policy deliberately isolates the target-context predicate from later musical preferences. The wrong W() lookup rejects the passed target. This confirms a real context bug, not that it alone explains the complete musical hearing complaint.
