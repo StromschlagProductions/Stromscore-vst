@@ -13,6 +13,6 @@ Ausgangs-Hörstand 397b6d1/c53d9ed ist unverändert erhalten. Runtime der Revisi
 - [Lokale Prüfungen und Provenienz](validation/README.md)
 - [Shore-P2-Einzelzuordnung aller Harmonievorlagen](../../../research/howard-shore/P2_ADOPTION.json)
 
-Der gemeinsame Windows-DEV-Abschlusslauf baut genau 600748d. Sein endgültiger Paket-/Prüfnachweis wird unter WINDOWS.md ergänzt. Es wird kein erfolgreicher Windows-Abschluss vorweggenommen.
+**[Geprüfter Windows-x64-DEV-Testbuild und Installation](WINDOWS.md)**: 84/84 Windows-Funktionsgruppen, 9/9 LIVE-Gruppen, pluginval Strictness 8 und Paketprüfung bestanden. Installations-ZIP und Originalnachweise sind dauerhaft unter windows/ gesichert.
 
 Die Bibliotheken sind keine akustische Abnahme. Eine Orchester-Hörprüfung in der Cloud fand nicht statt. Der nächste Entscheidungsschritt ist freies Spielen in Studio One mit denselben Instrumenten für A und B, zunächst bei UNRUHE 0 und ohne Hauptmelodie/Gegenstimme. Die acht bewährten Stile und CUSTOM/M6.2 bleiben Kontrollreferenzen.

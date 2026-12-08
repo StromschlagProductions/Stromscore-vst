@@ -1,0 +1,41 @@
+{
+  "runtime_commit": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+  "source_tree": "eea87a92a4342fce7e09f9bcbe97f75579d29670",
+  "data_tree": "6b82fea28c21f913ef27b4f8913b064efc9e0c93",
+  "workflow_run": 48097701315,
+  "workflow_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48097701315",
+  "windows_tests": {
+    "expected_inventory": 84,
+    "executed": 84,
+    "failures": 0,
+    "skipped": 0,
+    "seconds": 675.0
+  },
+  "live": {
+    "groups": 9,
+    "passed": true
+  },
+  "pluginval": {
+    "strictness": 8,
+    "result": "SUCCESS"
+  },
+  "package": {
+    "file": "Stromscore-v4.0-DEV-600748d-Windows-VST3.zip",
+    "sha256": "3e4baa0c269fdd8e064797d37921bbedc7c2caacea83970410df825ced4c1cd8",
+    "crc": true,
+    "windows_machine": "AMD64",
+    "version": "4.0",
+    "package_validator_unit_tests": 7
+  },
+  "artifacts": {
+    "package": 16186469786,
+    "checks": 16186524501,
+    "pluginval": 16187092612
+  },
+  "limits": [
+    "No new full Linux/JUCE sanitizer suite; targeted ASan/UBSan core proof preserved.",
+    "Separate optional Steinberg validator not asserted.",
+    "Rare Linux CPU/wall budget overruns remain documented.",
+    "Acoustic musical approval pending Studio One."
+  ]
+}
