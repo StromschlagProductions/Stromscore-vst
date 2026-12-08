@@ -397,7 +397,7 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
   layerEmit(OutBassLong,pitch,static_cast<int>(48+35*layerY(s,kBass)),sceneEndTime?std::min(end,*sceneEndTime):end,offset,s,out,true);
  }
 }
-bool layerPhraseAllows(const composition::LayerUse& use,musicaltime::Tick time,const Settings& s)const
+bool layerPhraseAllows(const composition::LayerUse& use,musicaltime::Tick time,const Settings& s)
 {
  if(!coherentLayerSources(s)||!s.policy.arpeggioPhrase.enabled||!use.source)return true;
  const auto& source=*use.source;
@@ -408,10 +408,11 @@ bool layerPhraseAllows(const composition::LayerUse& use,musicaltime::Tick time,c
  const bool companion=(layerUses[OutBassLong].source&&layerUses[OutBassLong].source->count>1)
      ||layerUses[OutBassShort].source||layerUses[OutPadShort].source;
  const auto begin=wendungTime+duration*std::max<int64_t>(0,(time-wendungTime)/duration);
- const auto phrase=composition::planArpeggioPhrase(s.policy.arpeggioPhrase,begin,begin+duration,
+ if(arpPhrase.count==0||arpPhrase.begin!=begin||arpPhrase.end!=begin+duration)
+  arpPhrase=composition::planArpeggioPhrase(s.policy.arpeggioPhrase,begin,begin+duration,
      musicaltime::sixteenth*meter.len,layerY(s,kArp),s.z,companion,static_cast<uint32_t>(hashInt(1873u,begin.value)));
  const auto cycle=use.origin+source.period*((time-use.origin)/source.period);
- for(int i=0;i<phrase.count;++i)if(std::max(begin,cycle)>=phrase.figures[i].begin&&cycle+source.period<=phrase.figures[i].end)return true;
+ for(int i=0;i<arpPhrase.count;++i)if(cycle>=arpPhrase.figures[i].begin&&cycle+source.period<=arpPhrase.figures[i].end)return true;
  return false;
 }
 void renderLayerFigures(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out,bool join=false,unsigned mask=0x1ffu)
