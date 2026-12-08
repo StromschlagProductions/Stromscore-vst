@@ -25,7 +25,7 @@ static bool interpretationAllowed(const composition::Interpretation& idea,const 
         if(!(fit>0.f)||fit<ratio*bestWeight(s)-1e-9f)return false;}
     if((s.padPattern!=PadAuto&&idea.pad!=s.padPattern)||(s.bassPattern!=BassAuto&&idea.bass!=s.bassPattern)
         ||(s.arpFigure!=ArpAuto&&idea.arp!=s.arpFigure))return false;
-    if(idea.group){bool found=false;for(int i=0;i<s.policy.layers.count;++i)found|=s.policy.layers.figures[i].group==idea.group;if(!found)return false;}
+    if(idea.group){bool found=false;for(int i=0;i<s.policy.layers.count;++i)found|=s.policy.layers.figures[i].group==idea.group||(s.policy.layers.coherentSources&&s.policy.layers.figures[i].bundle==idea.group);if(!found)return false;}
     for(int output=0;output<9;++output)if(idea.layers[output]){bool found=false;for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];found|=source.id==idea.layers[output]&&static_cast<int>(source.part)==output;}if(!found)return false;}
     for(int slot=0;slot<3;++slot)if(idea.sequences[slot]){bool found=false;const int output=slot==0?OutBassShort:slot==1?OutArp:OutCounter;
         for(int i=0;i<s.policy.sequences.count;++i){const auto& source=s.policy.sequences.sources[i];found|=source.id==idea.sequences[slot]&&source.bass==(slot==0)&&(!source.outputs||(source.outputs&(1u<<output)));}if(!found)return false;}

@@ -1,0 +1,33 @@
+Test project /workspace/work/stromscore-4-build
+      Start 122: ProcessorOwnership
+ 1/11 Test #122: ProcessorOwnership ...............   Passed    0.33 sec
+      Start 125: ProcessorState
+ 2/11 Test #125: ProcessorState ...................   Passed    4.76 sec
+      Start 129: ProcessorStylesV4
+ 3/11 Test #129: ProcessorStylesV4 ................   Passed    0.89 sec
+      Start 133: ProcessorCustomStyle
+ 4/11 Test #133: ProcessorCustomStyle .............   Passed    5.51 sec
+      Start 135: ProcessorHarmonyLock
+ 5/11 Test #135: ProcessorHarmonyLock .............   Passed    1.04 sec
+      Start 140: ProcessorTransport
+ 6/11 Test #140: ProcessorTransport ...............   Passed    0.36 sec
+      Start 147: ProcessorAmericana
+ 7/11 Test #147: ProcessorAmericana ...............***Failed    5.75 sec
+/workspace/work/stromscore-final/Tests/AmericanaProcessorTests.h:34: p->rememberCurrent()
+
+      Start 148: ProcessorXmas
+ 8/11 Test #148: ProcessorXmas ....................   Passed    5.94 sec
+      Start 149: ProcessorShore
+ 9/11 Test #149: ProcessorShore ...................   Passed    4.72 sec
+      Start 154: ProcessorCustomJam
+10/11 Test #154: ProcessorCustomJam ...............   Passed    1.44 sec
+      Start 159: ProcessorCcOutput
+11/11 Test #159: ProcessorCcOutput ................   Passed    2.24 sec
+
+91% tests passed, 1 tests failed out of 11
+
+Total Test time (real) =  32.99 sec
+
+The following tests FAILED:
+	147 - ProcessorAmericana (Failed)
+Errors while running CTest

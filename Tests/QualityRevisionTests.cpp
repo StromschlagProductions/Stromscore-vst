@@ -14,7 +14,9 @@ namespace stromscore {struct ExecutionTestAccess {
  static void contracts(){
   for(auto id:{composition::ProfileId::howardShore,composition::ProfileId::xmas,composition::ProfileId::americana}){auto s=setting(id);CHECK(s.policy.layers.coherentSources);
    for(int i=0;i<s.policy.layers.count;++i){const auto& f=s.policy.layers.figures[i];CHECK(f.bundle>0&&std::isfinite(f.x)&&f.x>=0&&f.x<=1);CHECK(composition::valid(f));}
-   auto g=std::make_unique<Generator>();s.customField=true;s.favorite.idea.group=0;
+   auto g=std::make_unique<Generator>();
+   composition::Interpretation idea;idea.valid=true;idea.profile=id;idea.genre=GenreScore;idea.harmony=idea.borrowed=wendungAt(GenreScore,0,id).id;idea.pad=PadHeld;idea.bass=BassHeld;idea.arp=ArpUp;idea.group=s.policy.layers.figures[0].bundle;s.harmonyLock=true;CHECK(g->interpretationAllowed(idea,s,true));idea.group=999999;CHECK(!g->interpretationAllowed(idea,s,true));
+   s.customField=true;s.favorite.idea.group=0;
    for(int i=0;i<s.policy.layers.count;++i){const auto& f=s.policy.layers.figures[i];CHECK(g->layerFigureGroup(f,s)==f.group);CHECK(g->layerColourDistance(f,s)==0);}
   }
   for(auto id:{composition::ProfileId::neutral,composition::ProfileId::johnBarry,composition::ProfileId::bernardHerrmann,composition::ProfileId::johnWilliams,composition::ProfileId::ennioMorricone,composition::ProfileId::johnCarpenter,composition::ProfileId::jerryGoldsmith,composition::ProfileId::popRock80s})CHECK(!setting(id).policy.layers.coherentSources);
