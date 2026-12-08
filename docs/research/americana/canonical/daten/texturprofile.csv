@@ -1,0 +1,101 @@
+﻿profil;rolle;ein_von;ein_voll;aus_von;aus_weg;max;instrumentierung
+T_weite;Langer Bass;0.0;0.0;;;0.9;Kontrabass, tiefe Streicher, Orgelpedal leise
+T_weite;Lange Fläche;0.0;0.02;;;0.9;hohe Streicher in weiter Lage, Synth-Fläche
+T_weite;Hauptmelodie;0.03;0.12;;;0.6;Solo-Trompete (gedämpft oder offen), Solo-Horn, Flöte
+T_weite;Gegenstimme;0.06;0.18;;;0.5;Horn, Klarinette
+T_weite;Tupfer;0.05;0.16;;;0.3;Harfe, Klavier hoch
+T_weite;Arpeggio;0.12;0.3;;;0.4;
+T_weite;Drums;0.1;0.3;;;0.25;Pauke weich, große Trommel gedämpft
+T_weite;Kurze Fläche;0.3;0.5;;;0.6;
+T_weite;Kurzer Bass;0.32;0.52;;;0.6;
+T_weite;Stich;0.45;0.65;;;0.3;
+T_synth;Lange Fläche;0.0;0.0;;;1.0;Synth-Pad (warm, langsamer Attack), später Streicher
+T_synth;Langer Bass;0.0;0.02;;;0.8;
+T_synth;Arpeggio;0.0;0.1;;;0.8;Klavier, E-Piano
+T_synth;Hauptmelodie;0.05;0.16;;;0.6;Trompete, Shakuhachi-artige Flöte, Klavier
+T_synth;Kurze Fläche;0.08;0.22;;;0.6;Synth-Puls, Streicher leise
+T_synth;Tupfer;0.06;0.18;;;0.3;
+T_synth;Gegenstimme;0.15;0.32;;;0.5;Cello, Horn
+T_synth;Drums;0.3;0.5;;;0.3;
+T_synth;Kurzer Bass;0.35;0.55;;;0.5;
+T_synth;Stich;0.5;0.7;;;0.2;
+T_veranda;Arpeggio;0.0;0.05;;;0.9;Klavier
+T_veranda;Lange Fläche;0.0;0.02;;;0.7;Streichquartett, Streicher leise
+T_veranda;Langer Bass;0.0;0.0;0.3;0.5;0.8;
+T_veranda;Kurze Fläche;0.02;0.1;;;0.7;Klavier (linke Hand), Gitarre
+T_veranda;Hauptmelodie;0.04;0.14;;;0.8;Klavier oben, Oboe, Solo-Violine
+T_veranda;Gegenstimme;0.08;0.22;;;0.7;Cello, Klarinette
+T_veranda;Kurzer Bass;0.18;0.36;;;0.7;
+T_veranda;Tupfer;0.1;0.25;;;0.3;
+T_veranda;Drums;0.3;0.5;;;0.3;Besen, weiche Perkussion
+T_veranda;Stich;0.5;0.7;;;0.2;
+T_erinnerung;Lange Fläche;0.0;0.0;;;0.9;Streicher
+T_erinnerung;Langer Bass;0.0;0.0;0.35;0.55;0.8;
+T_erinnerung;Arpeggio;0.02;0.1;;;0.7;Klavier, Harfe
+T_erinnerung;Gegenstimme;0.03;0.14;;;0.8;Cello, Englischhorn, Horn
+T_erinnerung;Hauptmelodie;0.06;0.18;;;0.8;Oboe, Klarinette, Solo-Violine, Klavier
+T_erinnerung;Tupfer;0.06;0.18;;;0.3;
+T_erinnerung;Kurzer Bass;0.22;0.42;;;0.6;
+T_erinnerung;Kurze Fläche;0.28;0.48;;;0.5;
+T_erinnerung;Drums;0.4;0.62;;;0.3;
+T_erinnerung;Stich;0.5;0.7;;;0.2;
+T_folk;Arpeggio;0.0;0.06;;;0.8;akustische Gitarre (Picking), Harfe
+T_folk;Kurzer Bass;0.02;0.1;;;0.8;Kontrabass pizzicato, Gitarren-Bass
+T_folk;Lange Fläche;0.0;0.04;;;0.6;
+T_folk;Gegenstimme;0.06;0.18;;;0.6;Akkordeon, Harmonium, Klarinette
+T_folk;Hauptmelodie;0.05;0.16;;;0.8;Flöte, Fiddle sehr sparsam, Mundharmonika dezent
+T_folk;Kurze Fläche;0.12;0.28;;;0.7;Gitarre (Anschlag), Streicher pizz.
+T_folk;Langer Bass;0.0;0.0;0.1;0.25;0.6;
+T_folk;Tupfer;0.1;0.25;;;0.4;
+T_folk;Drums;0.25;0.45;;;0.4;Besen, Shaker
+T_folk;Stich;0.55;0.75;;;0.2;
+T_kleinstadt;Kurzer Bass;0.15;0.3;;;0.9;Pizzicato-Bässe, Fagott
+T_kleinstadt;Gegenstimme;0.15;0.3;;;0.8;Klarinette, Piccolo, Oboe staccato
+T_kleinstadt;Kurze Fläche;0.18;0.34;;;0.7;
+T_kleinstadt;Hauptmelodie;0.2;0.36;;;0.8;Flöte, Violinen, Blockflöte
+T_kleinstadt;Tupfer;0.12;0.26;;;0.6;Glockenspiel, Xylophon, Zimbal
+T_kleinstadt;Arpeggio;0.1;0.26;;;0.6;
+T_kleinstadt;Lange Fläche;0.0;0.0;0.5;0.75;0.6;
+T_kleinstadt;Langer Bass;0.0;0.0;0.25;0.4;0.6;
+T_kleinstadt;Drums;0.28;0.45;;;0.5;Besen, Holzblock, Triangel
+T_kleinstadt;Stich;0.4;0.58;;;0.4;Xylophon, kleiner Orchesterakzent
+T_unheimlich;Lange Fläche;0.0;0.0;;;0.7;Synth-Dröhnen, Streicher sul tasto
+T_unheimlich;Langer Bass;0.0;0.02;;;0.8;Kontrabass, Synth-Sub
+T_unheimlich;Drums;0.04;0.16;;;0.5;Holzblock (Uhr), große Trommel (Herzschlag)
+T_unheimlich;Tupfer;0.06;0.18;;;0.5;verstimmtes Klavier, Celesta tief
+T_unheimlich;Arpeggio;0.1;0.25;;;0.5;
+T_unheimlich;Gegenstimme;0.14;0.3;;;0.6;Bassklarinette, Bratsche
+T_unheimlich;Stich;0.2;0.4;;;0.5;Klavier-Cluster, Harfen-Bisbigliando
+T_unheimlich;Kurzer Bass;0.25;0.45;;;0.6;
+T_unheimlich;Hauptmelodie;0.3;0.48;;;0.5;
+T_unheimlich;Kurze Fläche;0.4;0.6;;;0.4;
+T_aufbruch;Kurze Fläche;0.25;0.42;;;1.0;Streicher spiccato/détaché
+T_aufbruch;Kurzer Bass;0.25;0.42;;;0.9;Celli/Bässe, Fagott
+T_aufbruch;Lange Fläche;0.0;0.0;0.55;0.8;0.7;
+T_aufbruch;Langer Bass;0.0;0.0;0.4;0.6;0.7;
+T_aufbruch;Hauptmelodie;0.3;0.48;;;0.9;Hörner, Trompete, Violinen
+T_aufbruch;Gegenstimme;0.38;0.55;;;0.7;
+T_aufbruch;Arpeggio;0.15;0.32;;;0.6;Harfe, Klavier
+T_aufbruch;Drums;0.4;0.58;;;0.9;kleine Trommel, große Trommel, Becken
+T_aufbruch;Stich;0.45;0.62;;;0.8;Blech, Xylophon
+T_aufbruch;Tupfer;0.3;0.48;;;0.4;
+T_drama;Langer Bass;0.0;0.0;;;1.0;Kontrabässe, Tuba, Synth-Sub
+T_drama;Lange Fläche;0.0;0.0;;;0.9;Streichertremolo (als Fläche gespielt)
+T_drama;Kurzer Bass;0.4;0.55;;;1.0;Celli/Bässe, Fagotte
+T_drama;Drums;0.42;0.58;;;1.0;Pauken, große Trommel, Tamtam
+T_drama;Stich;0.48;0.64;;;0.8;Hörner, Posaunen
+T_drama;Kurze Fläche;0.5;0.65;;;0.8;
+T_drama;Hauptmelodie;0.45;0.62;;;0.9;Streicher unisono, Hörner
+T_drama;Gegenstimme;0.55;0.72;;;0.7;
+T_drama;Arpeggio;0.6;0.78;;;0.5;
+T_drama;Tupfer;0.5;0.68;;;0.3;
+T_hymnus;Lange Fläche;0.0;0.0;;;1.0;Streicher, Orgel, Chor „ah“ optional
+T_hymnus;Langer Bass;0.0;0.0;;;0.9;
+T_hymnus;Hauptmelodie;0.3;0.46;;;1.0;Trompete, Horn, Violinen
+T_hymnus;Kurze Fläche;0.35;0.52;;;0.9;
+T_hymnus;Gegenstimme;0.4;0.56;;;0.8;Hörner, Posaunen
+T_hymnus;Kurzer Bass;0.45;0.6;;;0.8;
+T_hymnus;Arpeggio;0.45;0.62;;;0.6;Harfe, Klavier
+T_hymnus;Drums;0.5;0.66;;;0.9;Pauke, Becken, große Trommel
+T_hymnus;Tupfer;0.5;0.66;;;0.4;
+T_hymnus;Stich;0.58;0.76;;;0.6;Blechakkorde

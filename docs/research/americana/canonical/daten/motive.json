@@ -1,0 +1,10466 @@
+{
+ "operatoren": [
+  {
+   "id": "O01",
+   "name": "Fragmentierung",
+   "regel": "Nur der Kopf (die ersten 2–4 Noten) erklingt, der Rest pausiert. Bei niedriger Intensität bevorzugt: das Thema enthüllt sich schrittweise.",
+   "vorbild": "Prinzip; QA14 (Orchesterthema erst am Ende)"
+  },
+  {
+   "id": "O02",
+   "name": "Intervalldehnung",
+   "regel": "Größter Sprung +1/+2 HT auf den nächsten Skalenton.",
+   "vorbild": "Prinzip"
+  },
+  {
+   "id": "O03",
+   "name": "Endungstausch",
+   "regel": "Noten ab „ab“ durch eine hinterlegte Endung ersetzen (offen, geschlossen, aufgehellt, Amen, Heimkehr).",
+   "vorbild": "Prinzip"
+  },
+  {
+   "id": "O04",
+   "name": "Reharmonisierung",
+   "regel": "Gleiche Noten über einem anderen Modell, das laut Zeitprüfung verträglich ist (zeitlich_kompatible_modelle).",
+   "vorbild": "K10/K23"
+  },
+  {
+   "id": "O05",
+   "name": "Modus-Umfärbung",
+   "regel": "Tonklassen abbilden: ionisch → mixolydisch (11→10) → dorisch (4→3) → äolisch (9→8); lydisch: 5→6.",
+   "vorbild": "K4"
+  },
+  {
+   "id": "O06",
+   "name": "Augmentation / Diminution",
+   "regel": "Einsätze und Dauern ×2 bzw. ×½ (Raster bleibt).",
+   "vorbild": "Standard"
+  },
+  {
+   "id": "O07",
+   "name": "Gegenbewegung",
+   "regel": "Diatonische Spiegelung um den ersten Ton innerhalb der Motivskala; als Gegenstimme mit Versatz 8 oder 16 Schritte.",
+   "vorbild": "Standard"
+  },
+  {
+   "id": "O08",
+   "name": "Instrumentaler Aufbau",
+   "regel": "Gleiche Linie über Rollen verdichten: Solo → Oktave → Terzparallele → Tutti (von Intimität zu orchestraler Größe).",
+   "vorbild": "QA14, QA4"
+  },
+  {
+   "id": "O09",
+   "name": "Sequenz",
+   "regel": "Diatonische Versetzung um eine Skalenstufe aufwärts (bzw. als Oktav-Echo im Tupfer).",
+   "vorbild": "Standard"
+  },
+  {
+   "id": "O10",
+   "name": "Zurücknehmen",
+   "regel": "Ambitus halbieren, Dauern ×½, Velocity −20 (leise, intime Fassung).",
+   "vorbild": "QA26 (Zurückhaltung)"
+  },
+  {
+   "id": "O11",
+   "name": "Frage und Antwort",
+   "regel": "Frage in der Hauptmelodie, Antwort (Partner-Motiv) in der Gegenstimme mit 2 Takten Versatz.",
+   "vorbild": "Prinzip"
+  },
+  {
+   "id": "O12",
+   "name": "Verfremdung",
+   "regel": "Ein Ton pro Takt ±1 HT (nur über UNRUHE bzw. Zwilling).",
+   "vorbild": "Grundlagenbericht (bedrohte Zwillinge)"
+  },
+  {
+   "id": "O13",
+   "name": "Pentatonisierung",
+   "regel": "Töne außerhalb der Dur-Pentatonik (0, 2, 4, 7, 9) entfallen; der vorige Ton wird verlängert.",
+   "vorbild": "QA33 (Folk- und Pentatonikbezug), eigene Ableitung"
+  },
+  {
+   "id": "O14",
+   "name": "Weitung",
+   "regel": "Melodische Quarten werden zu Quinten, Sexten zu Oktaven (Copland-Weite); nachfolgende Töne verschieben sich mit und rasten auf den nächsten Skalenton ein.",
+   "vorbild": "QA11/QA33"
+  },
+  {
+   "id": "O15",
+   "name": "Hymnisierung",
+   "regel": "Alle Dauern werden auf ganze Viertel gerundet und nacheinander gereiht: aus einer Melodie wird eine Choralzeile.",
+   "vorbild": "QA4/QA7"
+  },
+  {
+   "id": "O16",
+   "name": "Seufzer-Anhang",
+   "regel": "Der Schlusston (mindestens eine Viertel) erhält einen chromatischen Vorhalt einen Halbton darüber (halbe Dauer), der sich in den Schlusston löst; bewusst skalenfremd.",
+   "vorbild": "K10, eigene Ableitung"
+  }
+ ],
+ "operator_beispiele": [
+  {
+   "operator": "O01",
+   "motiv": "M01",
+   "ziel_skala": "pentatonik-dur",
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O06",
+   "motiv": "M01",
+   "ziel_skala": "pentatonik-dur",
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 16
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 32,
+     "dauer": 16
+    },
+    {
+     "offset": 2,
+     "einsatz": 48,
+     "dauer": 8
+    },
+    {
+     "offset": 0,
+     "einsatz": 56,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O13",
+   "motiv": "M01",
+   "ziel_skala": "pentatonik-dur",
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O14",
+   "motiv": "M01",
+   "ziel_skala": "pentatonik-dur",
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": -3,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O05",
+   "motiv": "M05",
+   "ziel_skala": "mixolydisch",
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O07",
+   "motiv": "M05",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 11,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 11,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O09",
+   "motiv": "M05",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 11,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 9,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 9,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 11,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O15",
+   "motiv": "M05",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 12,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 20,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 28,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 32,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O16",
+   "motiv": "M05",
+   "ziel_skala": "chromatisch",
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 10,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O01",
+   "motiv": "M08",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O06",
+   "motiv": "M08",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 14,
+     "einsatz": 16,
+     "dauer": 16
+    },
+    {
+     "offset": 12,
+     "einsatz": 32,
+     "dauer": 12
+    },
+    {
+     "offset": 11,
+     "einsatz": 44,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 48,
+     "dauer": 16
+    },
+    {
+     "offset": 7,
+     "einsatz": 64,
+     "dauer": 12
+    },
+    {
+     "offset": 4,
+     "einsatz": 76,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 80,
+     "dauer": 16
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O15",
+   "motiv": "M08",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 11,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 28,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 36,
+     "dauer": 8
+    },
+    {
+     "offset": 4,
+     "einsatz": 44,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 48,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O13",
+   "motiv": "M06",
+   "ziel_skala": "pentatonik-dur",
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O14",
+   "motiv": "M06",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O09",
+   "motiv": "M06",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 5,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 16,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 14,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 11,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O15",
+   "motiv": "M23",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 12,
+     "dauer": 8
+    },
+    {
+     "offset": 16,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 28,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O16",
+   "motiv": "M23",
+   "ziel_skala": "chromatisch",
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 9,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 16,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 13,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "alle_toene_in_skala": true
+  },
+  {
+   "operator": "O07",
+   "motiv": "M23",
+   "ziel_skala": "ionisch",
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 5,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": -1,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "alle_toene_in_skala": true
+  }
+ ],
+ "risikomuster": [
+  {
+   "id": "P1",
+   "beschreibung": "Kopf aus drei gleichen Tönen in gleichem Rhythmus"
+  },
+  {
+   "id": "P2",
+   "beschreibung": "Vierton-Ostinato (Sekunde ab, Sekunde auf, Terz ab) in gleichen Werten, mehrfach"
+  },
+  {
+   "id": "P3",
+   "beschreibung": "Choralkopf Ganzton auf – Ganzton ab – kleine Terz ab mit gedehntem Anfangston"
+  },
+  {
+   "id": "P4",
+   "beschreibung": "vier oder mehr Halbtonschritte abwärts in kurzen Werten (Staccato-Chromatik)"
+  },
+  {
+   "id": "P5",
+   "beschreibung": "Stufenkopf Ton–Ton–Sekunde–Sekunde aufwärts (Tonwiederholung + Skala)"
+  }
+ ],
+ "motive": [
+  {
+   "id": "M01",
+   "schluessel": "weite_quinte",
+   "name": "Weite Quinte",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "pentatonik-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 32,
+     "akkord": "0:sus2",
+     "symbol_c": "Csus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ]
+    }
+   ],
+   "endungen": {
+    "offen": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 7,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "0:sus2",
+       "tonklassen": [
+        0,
+        2,
+        7
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    7,
+    2,
+    -2,
+    -5,
+    -2
+   ],
+   "kontur": "++---",
+   "ambitus": 9,
+   "ausdruck": "Weite, Ruhe, offener Himmel",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.38,
+    0.05
+   ],
+   "operatoren": [
+    "O01",
+    "O13",
+    "O14",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H02",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H05",
+     "takt_offsets": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      0,
+      6
+     ]
+    },
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H12",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H13",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      1,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      0,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H30",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      0,
+      6
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      0,
+      6
+     ]
+    },
+    {
+     "modell": "H34",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      7
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H56",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H59",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      1,
+      3,
+      7
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA33/QA11 (Quinten der Weite), QA35 (Solotrompete)",
+   "hinweis": ""
+  },
+  {
+   "id": "M02",
+   "schluessel": "praerie_ruf",
+   "name": "Prärie-Ruf",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 10,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 10,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:sus4",
+     "symbol_c": "Csus4",
+     "tonklassen": [
+      0,
+      5,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "10:sus2/0",
+     "symbol_c": "B♭sus2/C",
+     "tonklassen": [
+      0,
+      5,
+      10
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    5,
+    -2,
+    2,
+    -7,
+    5
+   ],
+   "kontur": "+-+-+",
+   "ambitus": 7,
+   "ausdruck": "Ruf über die Ebene",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.32,
+    0.06
+   ],
+   "operatoren": [
+    "O01",
+    "O09",
+    "O14"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H02",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H12",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H59",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA5 (Horn im Pastoraltopos), QA11",
+   "hinweis": ""
+  },
+  {
+   "id": "M03",
+   "schluessel": "einsames_horn",
+   "name": "Einsames Horn",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 3,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 8,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 3,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "dur-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "8:maj7/0",
+     "symbol_c": "A♭maj7/C",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      8
+     ]
+    }
+   ],
+   "endungen": {
+    "aufgehellt": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 9,
+       "einsatz": 16,
+       "dauer": 8
+      },
+      {
+       "offset": 7,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 16,
+       "akkord": "5:add9/0",
+       "tonklassen": [
+        0,
+        5,
+        7,
+        9
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    -1,
+    -2,
+    7,
+    1,
+    -1,
+    -4
+   ],
+   "kontur": "--++--",
+   "ambitus": 8,
+   "ausdruck": "Einsamkeit, Frage ins Leere",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.2,
+    0.1
+   ],
+   "operatoren": [
+    "O03",
+    "O05",
+    "O11"
+   ],
+   "partner": "M04",
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H30",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H34",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H56",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H63",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA5 (lyrisches Horn), eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M04",
+   "schluessel": "hoffnungsantwort",
+   "name": "Hoffnungsantwort",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "5:add9",
+     "symbol_c": "Fadd9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    5,
+    2,
+    -2,
+    -3,
+    -2
+   ],
+   "kontur": "++---",
+   "ambitus": 7,
+   "ausdruck": "Antwort, Hoffnung",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.6,
+    0.18
+   ],
+   "operatoren": [
+    "O11",
+    "O08",
+    "O06"
+   ],
+   "partner": "M03",
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H02",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H05",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H12",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H13",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H30",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H34",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      7
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H54",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H56",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      7
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung (Frage–Antwort)",
+   "hinweis": ""
+  },
+  {
+   "id": "M05",
+   "schluessel": "abendlied",
+   "name": "Abendlied am Fluss",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M6",
+     "symbol_c": "C6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "5:add9/0",
+     "symbol_c": "Fadd9/C",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    -2,
+    -3,
+    1,
+    2,
+    2
+   ],
+   "kontur": "--+++",
+   "ambitus": 5,
+   "ausdruck": "Ruhe, Abendlicht",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.66,
+    0.05
+   ],
+   "operatoren": [
+    "O06",
+    "O10",
+    "O15"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M06",
+   "schluessel": "veranda_frage",
+   "name": "Veranda-Frage",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ]
+    }
+   ],
+   "endungen": {
+    "offen": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 2,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "7:sus4",
+       "tonklassen": [
+        0,
+        2,
+        7
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    3,
+    7,
+    -2,
+    -3,
+    -2
+   ],
+   "kontur": "++---",
+   "ambitus": 10,
+   "ausdruck": "Erzählen am Abend",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.8,
+    0.12
+   ],
+   "operatoren": [
+    "O03",
+    "O11",
+    "O04"
+   ],
+   "partner": "M07",
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M07",
+   "schluessel": "veranda_antwort",
+   "name": "Veranda-Antwort",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 2,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 4,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "5:add9",
+     "symbol_c": "Fadd9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    3,
+    -5,
+    -5,
+    2,
+    -4
+   ],
+   "kontur": "+--+-",
+   "ambitus": 12,
+   "ausdruck": "Antwort, Geborgenheit",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.82,
+    0.14
+   ],
+   "operatoren": [
+    "O11",
+    "O07"
+   ],
+   "partner": "M06",
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M08",
+   "schluessel": "sehnsuchtsbogen",
+   "name": "Sehnsuchtsbogen",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 48,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 11,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 32,
+     "dauer": 6
+    },
+    {
+     "offset": 4,
+     "einsatz": 38,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 40,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "9:m7",
+     "symbol_c": "Am7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ]
+    },
+    {
+     "einsatz": 32,
+     "dauer": 16,
+     "akkord": "4:m7",
+     "symbol_c": "Em7",
+     "tonklassen": [
+      2,
+      4,
+      7,
+      11
+     ]
+    }
+   ],
+   "endungen": {
+    "heimkehr": {
+     "ab": 32,
+     "noten": [
+      {
+       "offset": 5,
+       "einsatz": 32,
+       "dauer": 8
+      },
+      {
+       "offset": 4,
+       "einsatz": 40,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 32,
+       "dauer": 8,
+       "akkord": "5:M",
+       "tonklassen": [
+        0,
+        5,
+        9
+       ]
+      },
+      {
+       "einsatz": 40,
+       "dauer": 8,
+       "akkord": "0:M",
+       "tonklassen": [
+        0,
+        4,
+        7
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    2,
+    5,
+    -2,
+    -1,
+    -2,
+    -2,
+    -3,
+    -2
+   ],
+   "kontur": "++------",
+   "ambitus": 12,
+   "ausdruck": "Sehnsucht, weiter Bogen",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.52,
+    0.14
+   ],
+   "operatoren": [
+    "O01",
+    "O03",
+    "O06",
+    "O08"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA25/QA26 (Horner: lyrische Bögen, Zurückhaltung), eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M09",
+   "schluessel": "erinnerungssexte_am",
+   "name": "Fragende Sexte",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "5:maj7",
+     "symbol_c": "Fmaj7",
+     "tonklassen": [
+      0,
+      4,
+      5,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    8,
+    -3
+   ],
+   "kontur": "+-",
+   "ambitus": 8,
+   "ausdruck": "Erinnerung, die fragt",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.56,
+    0.26
+   ],
+   "operatoren": [
+    "O09",
+    "O14",
+    "O03"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0,
+      1,
+      6
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0,
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H28",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      0,
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      0,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      0,
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H57",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H63",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      0,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M10",
+   "schluessel": "warme_gegenstimme",
+   "name": "Warme Gegenstimme",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": -8,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": -5,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": -3,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": -5,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": -1,
+     "einsatz": 28,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 30,
+     "dauer": 2
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "9:m7",
+     "symbol_c": "Am7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    3,
+    2,
+    -2,
+    4,
+    1
+   ],
+   "kontur": "++-++",
+   "ambitus": 8,
+   "ausdruck": "Cello oder Horn unter der Melodie",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.62,
+    0.2
+   ],
+   "operatoren": [
+    "O07",
+    "O08"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA5 (Horn als lyrische Stimme)",
+   "hinweis": ""
+  },
+  {
+   "id": "M11",
+   "schluessel": "chromatischer_seufzer",
+   "name": "Chromatischer Seufzer",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 12,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 8,
+     "einsatz": 8,
+     "dauer": 8
+    }
+   ],
+   "skala": "dur-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:m",
+     "symbol_c": "Fm",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    -3,
+    -1
+   ],
+   "kontur": "--",
+   "ambitus": 4,
+   "ausdruck": "Wehmut, sanfter Schmerz",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.56,
+    0.24
+   ],
+   "operatoren": [
+    "O16",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H08",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H28",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H30",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H54",
+     "takt_offsets": [
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H56",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H63",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "K10 (Moll-Plagal)",
+   "hinweis": ""
+  },
+  {
+   "id": "M12",
+   "schluessel": "klischee_gegenstimme",
+   "name": "Klischee-Gegenstimme",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 8,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 10,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "dur-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 4,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 4,
+     "dauer": 4,
+     "akkord": "0:aug",
+     "symbol_c": "C+",
+     "tonklassen": [
+      0,
+      4,
+      8
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 4,
+     "akkord": "0:M6",
+     "symbol_c": "C6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ]
+    },
+    {
+     "einsatz": 12,
+     "dauer": 4,
+     "akkord": "0:7",
+     "symbol_c": "C7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      10
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    1,
+    1,
+    1
+   ],
+   "kontur": "+++",
+   "ambitus": 3,
+   "ausdruck": "sentimentale Innenstimme",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.76,
+    0.17
+   ],
+   "operatoren": [
+    "O06",
+    "O07"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      2,
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      1
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "K34 (Klischee), QA20",
+   "hinweis": ""
+  },
+  {
+   "id": "M13",
+   "schluessel": "regen_motiv",
+   "name": "Regentropfen",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 14,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 15,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 10,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 8,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m9",
+     "symbol_c": "Cm9",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "5:m9",
+     "symbol_c": "Fm9",
+     "tonklassen": [
+      0,
+      3,
+      5,
+      7,
+      8
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    1,
+    -1,
+    -4,
+    2,
+    -4
+   ],
+   "kontur": "+--+-",
+   "ambitus": 7,
+   "ausdruck": "Grübeln, intime Klavierlinie",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.26,
+    0.16
+   ],
+   "operatoren": [
+    "O10",
+    "O05",
+    "O04"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H05",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H08",
+     "takt_offsets": [
+      1,
+      3
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H30",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA16",
+   "hinweis": ""
+  },
+  {
+   "id": "M14",
+   "schluessel": "sommerflug",
+   "name": "Sommerflug",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 14,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 16,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 19,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 21,
+     "einsatz": 8,
+     "dauer": 2
+    },
+    {
+     "offset": 19,
+     "einsatz": 10,
+     "dauer": 2
+    },
+    {
+     "offset": 16,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "pentatonik-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:69",
+     "symbol_c": "C6/9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    2,
+    3,
+    2,
+    -2,
+    -3
+   ],
+   "kontur": "+++--",
+   "ambitus": 7,
+   "ausdruck": "Sommer, Leichtigkeit",
+   "rolle": "Tupfer",
+   "xy": [
+    0.93,
+    0.05
+   ],
+   "operatoren": [
+    "O09",
+    "O13"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      1,
+      3
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      1,
+      3,
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M15",
+   "schluessel": "kinderlied_hell",
+   "name": "Helles Kinderlied",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 12,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "7:M",
+     "symbol_c": "G",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    4,
+    3,
+    2,
+    -2,
+    -2,
+    -3,
+    5,
+    -3
+   ],
+   "kontur": "+++---+-",
+   "ambitus": 9,
+   "ausdruck": "kindliche Unbeschwertheit",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.95,
+    0.1
+   ],
+   "operatoren": [
+    "O06",
+    "O09",
+    "O12"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA12 (Kinderperspektive), eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M16",
+   "schluessel": "kleinstadt_pfiff",
+   "name": "Kleinstadt-Pfiff",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 12,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 16,
+     "einsatz": 2,
+     "dauer": 1
+    },
+    {
+     "offset": 14,
+     "einsatz": 3,
+     "dauer": 1
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 16,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "9:m7",
+     "symbol_c": "Am7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    4,
+    -2,
+    -2,
+    -3,
+    7,
+    -4
+   ],
+   "kontur": "+---+-",
+   "ambitus": 7,
+   "ausdruck": "Kleinstadtmorgen, Schmunzeln",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.78,
+    0.32
+   ],
+   "operatoren": [
+    "O09",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0,
+      1,
+      6
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0,
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H28",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      0,
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      0,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      0,
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H57",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H63",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      0,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3,
+      4,
+      5,
+      7
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA21",
+   "hinweis": ""
+  },
+  {
+   "id": "M17",
+   "schluessel": "drachen_fragment",
+   "name": "Drachen im Wind",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 16,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 14,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "pentatonik-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:69",
+     "symbol_c": "C6/9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    -2,
+    -5,
+    -2,
+    2,
+    -5
+   ],
+   "kontur": "---+-",
+   "ambitus": 12,
+   "ausdruck": "Spiel, Wind, Lebensfreude",
+   "rolle": "Tupfer",
+   "xy": [
+    0.97,
+    0.36
+   ],
+   "operatoren": [
+    "O09",
+    "O13",
+    "O01"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H57",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M18",
+   "schluessel": "entdeckung_lydisch",
+   "name": "Lydische Entdeckung",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 6,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 9,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "lydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "2:M/0",
+     "symbol_c": "D/C",
+     "tonklassen": [
+      2,
+      6,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    4,
+    3,
+    2,
+    -3,
+    3,
+    5
+   ],
+   "kontur": "+++-++",
+   "ambitus": 14,
+   "ausdruck": "Staunen, Neugier",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.92,
+    0.44
+   ],
+   "operatoren": [
+    "O01",
+    "O09",
+    "O08"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA2, QA31",
+   "hinweis": ""
+  },
+  {
+   "id": "M19",
+   "schluessel": "lagerfeuer_lied",
+   "name": "Lagerfeuer-Weise",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 10,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 8,
+     "dauer": 6
+    },
+    {
+     "offset": 10,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "dorisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m7",
+     "symbol_c": "Cm7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      10
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "5:M/0",
+     "symbol_c": "F/C",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    3,
+    2,
+    -2,
+    -1,
+    3,
+    -3
+   ],
+   "kontur": "++--+-",
+   "ambitus": 5,
+   "ausdruck": "Gemeinschaft, Erzählung",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.46,
+    0.1
+   ],
+   "operatoren": [
+    "O05",
+    "O13",
+    "O15"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H28",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      0,
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      0,
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA27",
+   "hinweis": ""
+  },
+  {
+   "id": "M20",
+   "schluessel": "praerie_hymne",
+   "name": "Prärie-Hymne",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 2,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M/9",
+     "symbol_c": "F/A",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "9:m",
+     "symbol_c": "Am",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ]
+    }
+   ],
+   "endungen": {
+    "amen": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 0,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "5:add9/0",
+       "tonklassen": [
+        0,
+        5,
+        7,
+        9
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    1,
+    4,
+    -2,
+    -3,
+    -2,
+    -2,
+    2
+   ],
+   "kontur": "++----+",
+   "ambitus": 9,
+   "ausdruck": "Choral, Gemeinschaft",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.6,
+    0.48
+   ],
+   "operatoren": [
+    "O15",
+    "O08",
+    "O04"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA4, QA7",
+   "hinweis": ""
+  },
+  {
+   "id": "M21",
+   "schluessel": "ferne_trompete",
+   "name": "Ferne Trompete",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 4,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 4,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ]
+    }
+   ],
+   "endungen": {
+    "geschlossen": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 0,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "0:M",
+       "tonklassen": [
+        0,
+        4,
+        7
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    7,
+    -3,
+    1,
+    -1,
+    -2
+   ],
+   "kontur": "+-+--",
+   "ambitus": 7,
+   "ausdruck": "Gedenken, Würde",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.66,
+    0.56
+   ],
+   "operatoren": [
+    "O01",
+    "O08",
+    "O03"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      0,
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA35 (elegische Solotrompete), QA3",
+   "hinweis": ""
+  },
+  {
+   "id": "M22",
+   "schluessel": "wuerde_melodie",
+   "name": "Würdige Melodie",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 5,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 4,
+     "akkord": "5:M/9",
+     "symbol_c": "F/A",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 12,
+     "dauer": 4,
+     "akkord": "2:m7",
+     "symbol_c": "Dm7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "9:m",
+     "symbol_c": "Am",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    -2,
+    4,
+    -4,
+    -1,
+    -2,
+    -2
+   ],
+   "kontur": "-+----",
+   "ambitus": 9,
+   "ausdruck": "Würde, Aufrichtigkeit",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.6,
+    0.5
+   ],
+   "operatoren": [
+    "O15",
+    "O08"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA4/QA35",
+   "hinweis": ""
+  },
+  {
+   "id": "M23",
+   "schluessel": "heimkehr_hymne",
+   "name": "Heimkehr-Hymne",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 9,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 16,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "9:m7",
+     "symbol_c": "Am7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "5:m",
+     "symbol_c": "Fm",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ]
+    }
+   ],
+   "endungen": {
+    "offen": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 17,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "5:m",
+       "tonklassen": [
+        0,
+        5,
+        8
+       ]
+      }
+     ]
+    },
+    "aufgeloest": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 12,
+       "einsatz": 24,
+       "dauer": 4
+      },
+      {
+       "offset": 16,
+       "einsatz": 28,
+       "dauer": 4
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "0:M/7",
+       "tonklassen": [
+        0,
+        4,
+        7
+       ]
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    2,
+    3,
+    4,
+    -2,
+    -2
+   ],
+   "kontur": "+++--",
+   "ambitus": 9,
+   "ausdruck": "Heimkehr, Rührung",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.72,
+    0.7
+   ],
+   "operatoren": [
+    "O03",
+    "O08",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      1,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      0,
+      5
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      0,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA4/QA5",
+   "hinweis": ""
+  },
+  {
+   "id": "M24",
+   "schluessel": "erfuellungsbogen",
+   "name": "Erfüllungsbogen",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 16,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 17,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 16,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:69",
+     "symbol_c": "C6/9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      9
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "5:maj7",
+     "symbol_c": "Fmaj7",
+     "tonklassen": [
+      0,
+      4,
+      5,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    5,
+    7,
+    1,
+    -1,
+    -4
+   ],
+   "kontur": "+++--",
+   "ambitus": 13,
+   "ausdruck": "große Erfüllung",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.94,
+    0.86
+   ],
+   "operatoren": [
+    "O08",
+    "O06",
+    "O14"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      1,
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      0,
+      5
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      0,
+      2,
+      6
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M25",
+   "schluessel": "aufbruchsruf",
+   "name": "Aufbruchsruf",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 16,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 17,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    5,
+    4,
+    1,
+    -3
+   ],
+   "kontur": "+++-",
+   "ambitus": 10,
+   "ausdruck": "Aufbruch, Mut",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.42,
+    0.76
+   ],
+   "operatoren": [
+    "O09",
+    "O08",
+    "O01"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H02",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H04",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H12",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H54",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H59",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      5
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA3, QA35",
+   "hinweis": ""
+  },
+  {
+   "id": "M26",
+   "schluessel": "triumph_ruf",
+   "name": "Triumphruf",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 8,
+     "dauer": 6
+    },
+    {
+     "offset": 12,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 12,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    7,
+    7,
+    -2,
+    -3,
+    3
+   ],
+   "kontur": "++--+",
+   "ambitus": 14,
+   "ausdruck": "Triumph, menschliche Größe",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.9,
+    0.88
+   ],
+   "operatoren": [
+    "O08",
+    "O14",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      1,
+      6
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      1,
+      3
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      3,
+      6
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA23 (aufsteigende Blechfanfare als Topos), eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M27",
+   "schluessel": "kinderlied_verzerrt",
+   "name": "Verzerrtes Kinderlied",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 6,
+     "einsatz": 12,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 14,
+     "dauer": 2
+    }
+   ],
+   "skala": "lydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    6,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M/6",
+     "symbol_c": "C/F♯",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    -3,
+    3,
+    -1,
+    -2
+   ],
+   "kontur": "-+--",
+   "ambitus": 3,
+   "ausdruck": "Unschuld mit Schatten",
+   "rolle": "Tupfer",
+   "xy": [
+    0.14,
+    0.48
+   ],
+   "operatoren": [
+    "O12",
+    "O10"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H01",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "modell": "H02",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H04",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H08",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H09",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H12",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H13",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H20",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      1,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      0,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H34",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      0,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      0,
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      0,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      0,
+      1,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      0,
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      0,
+      1,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      0,
+      2,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      0,
+      1,
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H54",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H56",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      1,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H59",
+     "takt_offsets": [
+      2,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      0,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      0,
+      3,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H63",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      0,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      0,
+      2,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      0,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      0,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M28",
+   "schluessel": "schatten_motiv",
+   "name": "Schatten über der Hauptstraße",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 3,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 11,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 8,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "dur-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "4:M/0",
+     "symbol_c": "E/C",
+     "tonklassen": [
+      4,
+      8,
+      11
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    3,
+    4,
+    -5,
+    9,
+    -3
+   ],
+   "kontur": "++-+-",
+   "ambitus": 11,
+   "ausdruck": "unheimliche Stille",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.06,
+    0.36
+   ],
+   "operatoren": [
+    "O05",
+    "O12"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H28",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H34",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "QA2 (hexatonische Pole)",
+   "hinweis": ""
+  },
+  {
+   "id": "M29",
+   "schluessel": "gewitter_motiv",
+   "name": "Gewitter",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 3,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 10,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 8,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "8:M",
+     "symbol_c": "A♭",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    3,
+    4,
+    3,
+    -2,
+    -1
+   ],
+   "kontur": "+++--",
+   "ambitus": 10,
+   "ausdruck": "aufziehendes Unwetter",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.3,
+    0.72
+   ],
+   "operatoren": [
+    "O09",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H05",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H07",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H08",
+     "takt_offsets": [
+      2,
+      4
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H30",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      3,
+      5
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H52",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H54",
+     "takt_offsets": [
+      1,
+      2,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "modell": "H56",
+     "takt_offsets": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H63",
+     "takt_offsets": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      6
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M30",
+   "schluessel": "schicksal_motiv",
+   "name": "Schicksalsmotiv",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 3,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 11,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "harmonisch-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "1:M/5",
+     "symbol_c": "D♭/F",
+     "tonklassen": [
+      1,
+      5,
+      8
+     ]
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:7",
+     "symbol_c": "G7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    -4,
+    -1,
+    3,
+    -3,
+    9
+   ],
+   "kontur": "--+-+",
+   "ambitus": 9,
+   "ausdruck": "Schicksal, Schwere",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.08,
+    0.8
+   ],
+   "operatoren": [
+    "O06",
+    "O08"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H06",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H08",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H11",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      1
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M31",
+   "schluessel": "gefahr_motiv",
+   "name": "Gefahr",
+   "profil": "A",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "walzer_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 3,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 6,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 3,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 6,
+     "einsatz": 12,
+     "dauer": 4
+    }
+   ],
+   "skala": "oktatonisch-HG",
+   "skala_tonklassen": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ]
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "6:o7",
+     "symbol_c": "F♯°7",
+     "tonklassen": [
+      0,
+      3,
+      6,
+      9
+     ]
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    3,
+    3,
+    -3,
+    6,
+    -3
+   ],
+   "kontur": "++-+-",
+   "ambitus": 9,
+   "ausdruck": "Gefahr, Bedrohung",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.24,
+    0.64
+   ],
+   "operatoren": [
+    "O09",
+    "O06"
+   ],
+   "partner": null,
+   "zeitlich_kompatible_modelle": [
+    {
+     "modell": "H03",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H10",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H14",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H15",
+     "takt_offsets": [
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H16",
+     "takt_offsets": [
+      0,
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H17",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H18",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H19",
+     "takt_offsets": [
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H21",
+     "takt_offsets": [
+      2,
+      4,
+      7
+     ]
+    },
+    {
+     "modell": "H22",
+     "takt_offsets": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H23",
+     "takt_offsets": [
+      2,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H24",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H25",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H26",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H27",
+     "takt_offsets": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H29",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "modell": "H31",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H32",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H33",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H35",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H36",
+     "takt_offsets": [
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "modell": "H37",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H38",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "modell": "H39",
+     "takt_offsets": [
+      1,
+      7
+     ]
+    },
+    {
+     "modell": "H40",
+     "takt_offsets": [
+      1,
+      6
+     ]
+    },
+    {
+     "modell": "H41",
+     "takt_offsets": [
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H42",
+     "takt_offsets": [
+      1,
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H43",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H44",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H45",
+     "takt_offsets": [
+      1,
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H46",
+     "takt_offsets": [
+      1,
+      4
+     ]
+    },
+    {
+     "modell": "H47",
+     "takt_offsets": [
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H48",
+     "takt_offsets": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "modell": "H49",
+     "takt_offsets": [
+      4,
+      6
+     ]
+    },
+    {
+     "modell": "H50",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "modell": "H51",
+     "takt_offsets": [
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H53",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H55",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "modell": "H57",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H58",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "modell": "H59",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "modell": "H60",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "modell": "H61",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "modell": "H62",
+     "takt_offsets": [
+      1,
+      2
+     ]
+    },
+    {
+     "modell": "H64",
+     "takt_offsets": [
+      1,
+      2,
+      7
+     ]
+    },
+    {
+     "modell": "H65",
+     "takt_offsets": [
+      0,
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H66",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "modell": "H67",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "modell": "H68",
+     "takt_offsets": [
+      1,
+      6,
+      7
+     ]
+    },
+    {
+     "modell": "H69",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "modell": "H70",
+     "takt_offsets": [
+      1,
+      3,
+      7
+     ]
+    },
+    {
+     "modell": "H71",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    }
+   ],
+   "risikomuster": [],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "eigene Ableitung",
+   "hinweis": ""
+  }
+ ]
+}

@@ -1,0 +1,9728 @@
+{
+ "regeln": {
+  "zwischenzustaende": "optional; nie verpflichtend",
+  "sprung": "Direktsprung jederzeit; gemeinsame Töne klingen weiter",
+  "rhythmus": "Phasenerhalt: neues Muster übernimmt die aktuelle Position (Schritt mod Periode); kein Warten auf Zyklusende",
+  "ungeeignet": "regulärer Wechsel an der nächsten Akkord- bzw. Taktgrenze, keine Zwischenharmonie, keine Pause",
+  "unruhe": "funktioniert bei UNRUHE 0"
+ },
+ "familien": [
+  {
+   "id": "AF01",
+   "name": "Einsamkeit → Geborgenheit",
+   "typ": "Moll → Dur über Pedal (Terzwechsel)",
+   "von": "H05",
+   "nach": "H22",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": [
+    0
+   ],
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:madd9",
+     "symbol_c": "Cm(add9)",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      3,
+      7,
+      12,
+      14
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      14
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:madd9",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      7,
+      12,
+      14
+     ],
+     "bewegte_stimmen": [
+      [
+       3,
+       4,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:madd9",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     7,
+     12,
+     14
+    ],
+    "bewegte_stimmen": [
+     [
+      3,
+      4,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 1,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     0,
+     2,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      14
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R01 Prärie-Atem bleibt → R13 Gitarren-Picking blendet ein",
+   "motivisch_textural": "M03 Einsames Horn → M04 Hoffnungsantwort (Frage–Antwort)",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "Nur die Terz steigt (E♭ → E); Grundton, None und Quinte klingen weiter, das Pedal C bleibt.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF01_Einsamkeit_-_Geborgenheit.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF02",
+   "name": "Verlust → Hoffnung",
+   "typ": "terzlos → ausformuliert",
+   "von": "H01",
+   "nach": "H14",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:5",
+     "symbol_c": "C5",
+     "tonklassen": [
+      0,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      -5,
+      12,
+      24,
+      31
+     ]
+    },
+    {
+     "code": "0:sus2",
+     "symbol_c": "Csus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      -5,
+      12,
+      14,
+      24,
+      31
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      -5,
+      12,
+      14,
+      16,
+      24,
+      31
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:5",
+     "nach": "0:sus2",
+     "gehaltene_toene": [
+      -5,
+      12,
+      24,
+      31
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      14
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:sus2",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      -5,
+      12,
+      14,
+      24,
+      31
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      16
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:5",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     -5,
+     12,
+     31
+    ],
+    "bewegte_stimmen": [
+     [
+      24,
+      26,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     28
+    ],
+    "summe_ht": 2,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      -5,
+      12,
+      26,
+      28,
+      31
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": false,
+   "rhythmische_entwicklung": "R02 Quint-Bordun → R11 Klavierteppich",
+   "motivisch_textural": "M01 Weite Quinte (Fragment O01) → M08 Sehnsuchtsbogen",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "Aus der leeren Quinte wächst erst die None (D), dann die große Terz (E); keine Stimme springt.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF02_Verlust_-_Hoffnung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF03",
+   "name": "Weite Landschaft → Bewegung",
+   "typ": "Farbton hinzu, Bass beginnt zu gehen",
+   "von": "H09",
+   "nach": "H35",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:sus2",
+     "symbol_c": "Csus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      2,
+      19,
+      24,
+      26,
+      31
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      19,
+      24,
+      26,
+      31
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      0,
+      4,
+      19,
+      24,
+      28,
+      31
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:sus2",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      2,
+      19,
+      24,
+      26,
+      31
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      4
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:add9",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      4,
+      19,
+      24,
+      31
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       26,
+       28,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:sus2",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     19,
+     24,
+     31
+    ],
+    "bewegte_stimmen": [
+     [
+      2,
+      4,
+      2
+     ],
+     [
+      26,
+      28,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 4,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      19,
+      24,
+      28,
+      31
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R01 Prärie-Atem → R12 Weiche 3+3+2-Gruppen → R28 Aufbruch-Achtel",
+   "motivisch_textural": "M01 Weite Quinte → M25 Aufbruchsruf (Diminution O06)",
+   "plausibilitaet": "hoch",
+   "kommentar": "Die Terz kommt zum Sekundklang hinzu, dann fällt die None weg; die Bewegung entsteht im Rhythmus, nicht in der Harmonie.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF03_Weite_Landschaft_-_Bewegung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF04",
+   "name": "Kindheitserinnerung → Familienidylle",
+   "typ": "Dominantpedal löst sich",
+   "von": "H41",
+   "nach": "H24",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:M/7",
+     "symbol_c": "C/G",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 2,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "7:M",
+     "symbol_c": "G",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "dauer_viertel": 2,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      11,
+      19
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:M/7",
+     "nach": "7:sus4",
+     "gehaltene_toene": [
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       4,
+       2,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -17,
+     "bass_gehalten": true
+    },
+    {
+     "von": "7:sus4",
+     "nach": "7:M",
+     "gehaltene_toene": [
+      2,
+      7,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       12,
+       11,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      2,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -17,
+     "bass_gehalten": true
+    },
+    {
+     "von": "7:M",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      7,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       4,
+       2
+      ],
+      [
+       11,
+       12,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:M/7",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     4,
+     7,
+     12,
+     19
+    ],
+    "bewegte_stimmen": [],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 0,
+    "max_ht": 0,
+    "gemeinsame_tonklassen": [
+     0,
+     4,
+     7
+    ],
+    "bass_von": -17,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": false,
+   "rhythmische_entwicklung": "R09 Klavier-Wiege bleibt → R06 Dezimenbass",
+   "motivisch_textural": "M08 Sehnsuchtsbogen (Endung „heimkehr“) → M12 Klischee-Gegenstimme",
+   "plausibilitaet": "hoch",
+   "kommentar": "Der erinnerte Quartsextklang wird über den Quartvorhalt zur echten Tonika: der Bass fällt von G nach C.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF04_Kindheitserinnerung_-_Familienidylle.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF05",
+   "name": "Melancholie → emotionale Wärme",
+   "typ": "Farbton weg, Terz hellt auf",
+   "von": "H06",
+   "nach": "H21",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:m9",
+     "symbol_c": "Cm9",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7,
+      10
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      3,
+      10,
+      12,
+      14,
+      19
+     ]
+    },
+    {
+     "code": "0:madd9",
+     "symbol_c": "Cm(add9)",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      3,
+      7,
+      12,
+      14,
+      19
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      14,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:m9",
+     "nach": "0:madd9",
+     "gehaltene_toene": [
+      3,
+      12,
+      14,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       10,
+       7,
+       -3
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 3,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:madd9",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      7,
+      12,
+      14,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       3,
+       4,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:m9",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     12,
+     14,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      10,
+      7,
+      -3
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 4,
+    "max_ht": 3,
+    "gemeinsame_tonklassen": [
+     0,
+     2,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      14,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R10 Klavier-Ballade (synkopiert) → R09 Klavier-Wiege",
+   "motivisch_textural": "M13 Regentropfen → M05 Abendlied am Fluss",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "Zuerst verschwindet die Septime B♭, dann steigt die Terz E♭ nach E; C, D und G klingen durch.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF05_Melancholie_-_emotionale_Waerme.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF06",
+   "name": "Pastorale Ruhe → kindliches Abenteuer",
+   "typ": "Farbton weg, Textur und Rhythmus wechseln",
+   "von": "H25",
+   "nach": "H50",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:69",
+     "symbol_c": "C6/9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      9,
+      12
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      12,
+      14
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      0,
+      4,
+      7,
+      12,
+      16
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:69",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      2,
+      4,
+      7
+     ],
+     "bewegte_stimmen": [
+      [
+       9,
+       12,
+       3
+      ],
+      [
+       12,
+       14,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 3,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:add9",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      4,
+      7,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       14,
+       16,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:69",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     4,
+     7
+    ],
+    "bewegte_stimmen": [
+     [
+      2,
+      0,
+      -2
+     ],
+     [
+      9,
+      12,
+      3
+     ],
+     [
+      12,
+      16,
+      4
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 9,
+    "max_ht": 4,
+    "gemeinsame_tonklassen": [
+     0,
+     4,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      4,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R13 Gitarren-Picking → R24 Kinder-Pizzicato → R25 Holzbläser-Staccato",
+   "motivisch_textural": "M14 Sommerflug → M15 Helles Kinderlied (Sequenz O09)",
+   "plausibilitaet": "hoch",
+   "kommentar": "Die Sexte A weicht (eine Stimme nach C, eine nach D), dann teilt sich die None D nach C und E: die Harmonie wird schlichter, das Abenteuer kommt aus Register und Artikulation.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF06_Pastorale_Ruhe_-_kindliches_Abenteuer.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF07",
+   "name": "Heimkehr → große emotionale Auflösung",
+   "typ": "Dominant-Vorhalte → 6/9-Tonika",
+   "von": "H64",
+   "nach": "H71",
+   "start_akkord": 6,
+   "ziel_akkord": 4,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 2,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "7:7",
+     "symbol_c": "G7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "dauer_viertel": 2,
+     "bass": -17,
+     "ober": [
+      2,
+      5,
+      7,
+      11,
+      19
+     ]
+    },
+    {
+     "code": "0:69",
+     "symbol_c": "C6/9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      9,
+      12,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "7:sus4",
+     "nach": "7:7",
+     "gehaltene_toene": [
+      2,
+      7,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       12,
+       11,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      5
+     ],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      2,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -17,
+     "bass_gehalten": true
+    },
+    {
+     "von": "7:7",
+     "nach": "0:69",
+     "gehaltene_toene": [
+      2,
+      7,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       5,
+       4,
+       -1
+      ],
+      [
+       11,
+       12,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      9
+     ],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      2,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "7:sus4",
+    "nach": "0:69",
+    "gehaltene_toene": [
+     2,
+     7,
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      19,
+      21,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     4
+    ],
+    "summe_ht": 2,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     2,
+     7
+    ],
+    "bass_von": -17,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      12,
+      21
+     ]
+    }
+   },
+   "dauer_takte": 2.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R37 Choral in Halben → R39 Große Auflösung",
+   "motivisch_textural": "M23 Heimkehr-Hymne (Endung „aufgeloest“) → M24 Erfüllungsbogen (Aufbau O08)",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "Der Quartvorhalt löst sich in die Terz B, die Septime F tritt dazu; die Auflösung öffnet in C6/9.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF07_Heimkehr_-_grosse_emotionale_Aufloesung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF08",
+   "name": "Intime Klaviermusik → orchestrale Entwicklung",
+   "typ": "Kadenz bei gleichbleibender Tonika, Lage öffnet sich",
+   "von": "H21",
+   "nach": "H70",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      14,
+      19
+     ]
+    },
+    {
+     "code": "5:add9",
+     "symbol_c": "Fadd9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -7,
+     "ober": [
+      5,
+      7,
+      9,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      12,
+      14,
+      19
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:add9",
+     "nach": "5:add9",
+     "gehaltene_toene": [
+      7,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       12,
+       9,
+       -3
+      ],
+      [
+       14,
+       12,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 6,
+     "max_ht": 3,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -7,
+     "bass_gehalten": false
+    },
+    {
+     "von": "5:add9",
+     "nach": "7:sus4",
+     "gehaltene_toene": [
+      7,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       5,
+       2,
+       -3
+      ],
+      [
+       9,
+       12,
+       3
+      ],
+      [
+       12,
+       14,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 8,
+     "max_ht": 3,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -7,
+     "bass_nach": -17,
+     "bass_gehalten": false
+    },
+    {
+     "von": "7:sus4",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       14,
+       16,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:add9",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     4,
+     7,
+     12,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      14,
+      16,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 2,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     4,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R09 Klavier-Wiege → R38 Choral in Vierteln → R39 Große Auflösung",
+   "motivisch_textural": "M05 Abendlied am Fluss → M20 Prärie-Hymne (Hymnisierung O15, Aufbau O08)",
+   "plausibilitaet": "hoch",
+   "kommentar": "Harmonisch eine schlichte Kadenz mit Vorhalt; die Verwandlung geschieht durch Schichten (Rollenkurven), nicht durch neue Akkorde.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF08_Intime_Klaviermusik_-_orchestrale_Entwicklung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF09",
+   "name": "Ruhige Bordunharmonik → lyrische Bassbewegung",
+   "typ": "Pedal löst sich in stufigen Bass",
+   "von": "H18",
+   "nach": "H15",
+   "start_akkord": 1,
+   "ziel_akkord": 3,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:M6",
+     "symbol_c": "C6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      7,
+      9,
+      12,
+      16
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      16
+     ]
+    },
+    {
+     "code": "7:M/2",
+     "symbol_c": "G/D",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -10,
+     "ober": [
+      2,
+      7,
+      11,
+      14
+     ]
+    },
+    {
+     "code": "0:M/4",
+     "symbol_c": "C/E",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -8,
+     "ober": [
+      0,
+      7,
+      12,
+      16
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:M6",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      12,
+      16
+     ],
+     "bewegte_stimmen": [
+      [
+       7,
+       4,
+       -3
+      ],
+      [
+       9,
+       7,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 3,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:M",
+     "nach": "7:M/2",
+     "gehaltene_toene": [
+      7
+     ],
+     "bewegte_stimmen": [
+      [
+       4,
+       2,
+       -2
+      ],
+      [
+       12,
+       11,
+       -1
+      ],
+      [
+       16,
+       14,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -10,
+     "bass_gehalten": false
+    },
+    {
+     "von": "7:M/2",
+     "nach": "0:M/4",
+     "gehaltene_toene": [
+      7
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       11,
+       12,
+       1
+      ],
+      [
+       14,
+       16,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      7
+     ],
+     "bass_von": -10,
+     "bass_nach": -8,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:M6",
+    "nach": "0:M/4",
+    "gehaltene_toene": [
+     12,
+     16
+    ],
+    "bewegte_stimmen": [
+     [
+      7,
+      4,
+      -3
+     ],
+     [
+      9,
+      7,
+      -2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 5,
+    "max_ht": 3,
+    "gemeinsame_tonklassen": [
+     0,
+     4,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -8,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -8,
+     "ober": [
+      4,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R02 Quint-Bordun → R05 Pastoraler Bass → R06 Dezimenbass",
+   "motivisch_textural": "M05 Abendlied am Fluss → M08 Sehnsuchtsbogen",
+   "plausibilitaet": "hoch",
+   "kommentar": "Die Sexte A sinkt nach G (eine weitere Stimme rückt von G nach E), dann beginnt der Bass zu steigen (C–D–E); G bleibt in den Oberstimmen durchgehend liegen.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF09_Ruhige_Bordunharmonik_-_lyrische_Bassbewegung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF10",
+   "name": "Offene Quinten → warme ausformulierte Akkorde",
+   "typ": "terzlos → add9",
+   "von": "H12",
+   "nach": "H22",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:5",
+     "symbol_c": "C5",
+     "tonklassen": [
+      0,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "0:sus2",
+     "symbol_c": "Csus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      2,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      0,
+      2,
+      4,
+      7,
+      12,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:5",
+     "nach": "0:sus2",
+     "gehaltene_toene": [
+      0,
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      2
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:sus2",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      0,
+      2,
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      4
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:5",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     0,
+     7,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      12,
+      14,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     4
+    ],
+    "summe_ht": 2,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      4,
+      7,
+      14,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R02 Quint-Bordun → R13 Gitarren-Picking",
+   "motivisch_textural": "M02 Prärie-Ruf → M06 Veranda-Frage",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "Zur leeren Quinte treten nacheinander None und Terz; Grundton und Quinte bleiben, das Pedal bleibt.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF10_Offene_Quinten_-_warme_ausformulierte_Akkorde.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF11",
+   "name": "Moll-Plagalharmonik → hymnische Erhebung",
+   "typ": "iv⁶ → I⁶₄ → Vorhalt → I",
+   "von": "H38",
+   "nach": "H70",
+   "start_akkord": 4,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "5:m6",
+     "symbol_c": "Fm6",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -7,
+     "ober": [
+      5,
+      8,
+      12,
+      14
+     ]
+    },
+    {
+     "code": "0:M/7",
+     "symbol_c": "C/G",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      4,
+      7,
+      12,
+      16
+     ]
+    },
+    {
+     "code": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      12,
+      14
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "5:m6",
+     "nach": "0:M/7",
+     "gehaltene_toene": [
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       5,
+       4,
+       -1
+      ],
+      [
+       8,
+       7,
+       -1
+      ],
+      [
+       14,
+       16,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0
+     ],
+     "bass_von": -7,
+     "bass_nach": -17,
+     "bass_gehalten": false
+    },
+    {
+     "von": "0:M/7",
+     "nach": "7:sus4",
+     "gehaltene_toene": [
+      7,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       4,
+       2,
+       -2
+      ],
+      [
+       16,
+       14,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -17,
+     "bass_gehalten": true
+    },
+    {
+     "von": "7:sus4",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      7,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       14,
+       16,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "5:m6",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      5,
+      4,
+      -1
+     ],
+     [
+      8,
+      7,
+      -1
+     ],
+     [
+      14,
+      16,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 4,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0
+    ],
+    "bass_von": -7,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R11 Klavierteppich → R38 Choral in Vierteln",
+   "motivisch_textural": "M11 Chromatischer Seufzer → M20 Prärie-Hymne",
+   "plausibilitaet": "hoch",
+   "kommentar": "A♭ sinkt nach G, F nach E, D nach C; C bleibt liegen. Danach Quartvorhalt D–E über dem Bass F–G–G–C: Moll-Schatten wird Choral.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF11_Moll-Plagalharmonik_-_hymnische_Erhebung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF12",
+   "name": "Unsicherheit → Entschlossenheit",
+   "typ": "P-Wechsel → ♭VI–♭VII–I",
+   "von": "H33",
+   "nach": "H60",
+   "start_akkord": 2,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:madd9",
+     "symbol_c": "Cm(add9)",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      3,
+      7,
+      12,
+      14
+     ]
+    },
+    {
+     "code": "8:M",
+     "symbol_c": "A♭",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      3,
+      8,
+      12,
+      15
+     ]
+    },
+    {
+     "code": "10:M",
+     "symbol_c": "B♭",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "dauer_viertel": 4,
+     "bass": -14,
+     "ober": [
+      5,
+      10,
+      14,
+      17
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:madd9",
+     "nach": "8:M",
+     "gehaltene_toene": [
+      3,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       14,
+       15,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      3
+     ],
+     "bass_von": -12,
+     "bass_nach": -16,
+     "bass_gehalten": false
+    },
+    {
+     "von": "8:M",
+     "nach": "10:M",
+     "gehaltene_toene": [],
+     "bewegte_stimmen": [
+      [
+       3,
+       5,
+       2
+      ],
+      [
+       8,
+       10,
+       2
+      ],
+      [
+       12,
+       14,
+       2
+      ],
+      [
+       15,
+       17,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 8,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [],
+     "bass_von": -16,
+     "bass_nach": -14,
+     "bass_gehalten": false
+    },
+    {
+     "von": "10:M",
+     "nach": "0:M",
+     "gehaltene_toene": [],
+     "bewegte_stimmen": [
+      [
+       5,
+       7,
+       2
+      ],
+      [
+       10,
+       12,
+       2
+      ],
+      [
+       14,
+       16,
+       2
+      ],
+      [
+       17,
+       19,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 8,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [],
+     "bass_von": -14,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:madd9",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     7,
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      3,
+      0,
+      -3
+     ],
+     [
+      14,
+      16,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 5,
+    "max_ht": 3,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R12 Weiche 3+3+2-Gruppen → R28 Aufbruch-Achtel",
+   "motivisch_textural": "M03 Einsames Horn → M25 Aufbruchsruf",
+   "plausibilitaet": "hoch",
+   "kommentar": "Der Moll-Klang wird über die äolischen Stufen A♭ und B♭ in Dur geführt; die Terz hellt sich erst im letzten Schritt auf.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF12_Unsicherheit_-_Entschlossenheit.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF13",
+   "name": "Persönliche Krise → emotionale Überwindung",
+   "typ": "hexatonischer Weg Moll → Dur",
+   "von": "H52",
+   "nach": "H61",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": true,
+   "zustaende": [
+    {
+     "code": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      15,
+      19
+     ]
+    },
+    {
+     "code": "8:M",
+     "symbol_c": "A♭",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      0,
+      8,
+      12,
+      15,
+      20
+     ]
+    },
+    {
+     "code": "4:M",
+     "symbol_c": "E",
+     "tonklassen": [
+      4,
+      8,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -8,
+     "ober": [
+      -1,
+      8,
+      11,
+      16,
+      20
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:m",
+     "nach": "8:M",
+     "gehaltene_toene": [
+      0,
+      12,
+      15
+     ],
+     "bewegte_stimmen": [
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       19,
+       20,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      3
+     ],
+     "bass_von": -12,
+     "bass_nach": -16,
+     "bass_gehalten": false
+    },
+    {
+     "von": "8:M",
+     "nach": "4:M",
+     "gehaltene_toene": [
+      8,
+      20
+     ],
+     "bewegte_stimmen": [
+      [
+       0,
+       -1,
+       -1
+      ],
+      [
+       12,
+       11,
+       -1
+      ],
+      [
+       15,
+       16,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      8
+     ],
+     "bass_von": -16,
+     "bass_nach": -8,
+     "bass_gehalten": false
+    },
+    {
+     "von": "4:M",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      16
+     ],
+     "bewegte_stimmen": [
+      [
+       -1,
+       0,
+       1
+      ],
+      [
+       8,
+       7,
+       -1
+      ],
+      [
+       11,
+       12,
+       1
+      ],
+      [
+       20,
+       19,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      4
+     ],
+     "bass_von": -8,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:m",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     0,
+     7,
+     12,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      15,
+      16,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 1,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R33 Pauken-Drama → R39 Große Auflösung",
+   "motivisch_textural": "M30 Schicksalsmotiv → M26 Triumphruf (Endung, Aufbau O08)",
+   "plausibilitaet": "hoch",
+   "kommentar": "c-Moll – A♭ – E – C: jeder Schritt hält einen Ton (C, dann G♯/A♭, dann E); die Krise öffnet sich über das Staunen.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF13_Persoenliche_Krise_-_emotionale_Ueberwindung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF14",
+   "name": "Prärie → Morgendämmerung",
+   "typ": "Farbton hinzu",
+   "von": "H09",
+   "nach": "H10",
+   "start_akkord": 1,
+   "ziel_akkord": 2,
+   "pedal": [
+    0
+   ],
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:sus2",
+     "symbol_c": "Csus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      2,
+      19,
+      24,
+      26,
+      31
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      19,
+      24,
+      26,
+      31
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:sus2",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      2,
+      19,
+      24,
+      26,
+      31
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      4
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:sus2",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     2,
+     19,
+     24,
+     26,
+     31
+    ],
+    "bewegte_stimmen": [],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     4
+    ],
+    "summe_ht": 0,
+    "max_ht": 0,
+    "gemeinsame_tonklassen": [
+     0,
+     2,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      19,
+      24,
+      26,
+      31
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R01 Prärie-Atem → R15 Harfenwelle",
+   "motivisch_textural": "M01 Weite Quinte → M18 Lydische Entdeckung (Fragment)",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "Die Terz E tritt als neue Stimme hinzu; alle anderen Töne bleiben.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF14_Praerie_-_Morgendaemmerung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF15",
+   "name": "Landstraße → Zugfenster",
+   "typ": "Moll → Dur",
+   "von": "H05",
+   "nach": "H36",
+   "start_akkord": 4,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      3,
+      7,
+      12,
+      15
+     ]
+    },
+    {
+     "code": "0:madd9",
+     "symbol_c": "Cm(add9)",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      2,
+      7,
+      12,
+      15
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      0,
+      2,
+      7,
+      12,
+      16
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:m",
+     "nach": "0:madd9",
+     "gehaltene_toene": [
+      7,
+      12,
+      15
+     ],
+     "bewegte_stimmen": [
+      [
+       3,
+       2,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      0
+     ],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:madd9",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      0,
+      2,
+      7,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       15,
+       16,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:m",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     7,
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      3,
+      2,
+      -1
+     ],
+     [
+      15,
+      14,
+      -1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     4
+    ],
+    "summe_ht": 2,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      12,
+      14
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R08 Einzelne Klaviertöne → R11 Klavierteppich",
+   "motivisch_textural": "M03 Einsames Horn (Endung „aufgehellt“)",
+   "plausibilitaet": "hoch",
+   "kommentar": "Eine Stimme gleitet von E♭ zur None D, eine neue Stimme verdoppelt C; danach steigt die verbliebene Terz E♭ nach E.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF15_Landstrasse_-_Zugfenster.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF16",
+   "name": "Kleinstadt → unheimliche Kleinstadt",
+   "typ": "Dur → übermäßig → hexatonischer Pol",
+   "von": "H45",
+   "nach": "H28",
+   "start_akkord": 1,
+   "ziel_akkord": 2,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "0:aug",
+     "symbol_c": "C+",
+     "tonklassen": [
+      0,
+      4,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      4,
+      8,
+      12,
+      20
+     ]
+    },
+    {
+     "code": "4:M/0",
+     "symbol_c": "E/C",
+     "tonklassen": [
+      4,
+      8,
+      11
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      4,
+      8,
+      11,
+      20
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:M",
+     "nach": "0:aug",
+     "gehaltene_toene": [
+      4,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       19,
+       20,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      4
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:aug",
+     "nach": "4:M/0",
+     "gehaltene_toene": [
+      4,
+      8,
+      20
+     ],
+     "bewegte_stimmen": [
+      [
+       12,
+       11,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      4,
+      8
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:M",
+    "nach": "4:M/0",
+    "gehaltene_toene": [
+     4
+    ],
+    "bewegte_stimmen": [
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      12,
+      11,
+      -1
+     ],
+     [
+      19,
+      20,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 3,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     4
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      8,
+      11,
+      20
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R26 Kleinstadt-Schritt → R36 Uhr im Flur",
+   "motivisch_textural": "M16 Kleinstadt-Pfiff → M28 Schatten über der Hauptstraße",
+   "plausibilitaet": "mittel",
+   "kommentar": "G steigt nach G♯, dann C nach B: aus C-Dur wird über C+ ein E-Dur-Klang über C – die vertraute Straße verfremdet sich. Mittlere Plausibilität: großer Farbsprung.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF16_Kleinstadt_-_unheimliche_Kleinstadt.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF17",
+   "name": "Zweifel → innerer Konflikt",
+   "typ": "Moll-Subdominante → ♭VI maj7",
+   "von": "H33",
+   "nach": "H32",
+   "start_akkord": 4,
+   "ziel_akkord": 4,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "5:m",
+     "symbol_c": "Fm",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -7,
+     "ober": [
+      5,
+      8,
+      12,
+      17
+     ]
+    },
+    {
+     "code": "8:maj7",
+     "symbol_c": "A♭maj7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      3,
+      8,
+      12,
+      15,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "5:m",
+     "nach": "8:maj7",
+     "gehaltene_toene": [
+      8,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       5,
+       3,
+       -2
+      ],
+      [
+       17,
+       15,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      19
+     ],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      8
+     ],
+     "bass_von": -7,
+     "bass_nach": -16,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "5:m",
+    "nach": "8:maj7",
+    "gehaltene_toene": [
+     8,
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      5,
+      3,
+      -2
+     ],
+     [
+      17,
+      15,
+      -2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     19
+    ],
+    "summe_ht": 4,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     8
+    ],
+    "bass_von": -7,
+    "bass_nach": -16,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -16,
+     "ober": [
+      3,
+      8,
+      12,
+      15,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 2.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R05 Pastoraler Bass → R06 Dezimenbass",
+   "motivisch_textural": "M11 Chromatischer Seufzer",
+   "plausibilitaet": "hoch",
+   "kommentar": "A♭ und C bleiben liegen, F sinkt nach E♭ und die große Septime G tritt als neue Stimme hinzu; der Bass geht von F nach A♭.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF17_Zweifel_-_innerer_Konflikt.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF18",
+   "name": "Gefahr → Abenteuer",
+   "typ": "Moll → Dur über ♭VII",
+   "von": "H55",
+   "nach": "H58",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      15,
+      19
+     ]
+    },
+    {
+     "code": "10:M",
+     "symbol_c": "B♭",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "dauer_viertel": 4,
+     "bass": -14,
+     "ober": [
+      -2,
+      5,
+      10,
+      14,
+      17
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:m",
+     "nach": "10:M",
+     "gehaltene_toene": [],
+     "bewegte_stimmen": [
+      [
+       0,
+       -2,
+       -2
+      ],
+      [
+       7,
+       5,
+       -2
+      ],
+      [
+       12,
+       10,
+       -2
+      ],
+      [
+       15,
+       14,
+       -1
+      ],
+      [
+       19,
+       17,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 9,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [],
+     "bass_von": -12,
+     "bass_nach": -14,
+     "bass_gehalten": false
+    },
+    {
+     "von": "10:M",
+     "nach": "0:M",
+     "gehaltene_toene": [],
+     "bewegte_stimmen": [
+      [
+       -2,
+       0,
+       2
+      ],
+      [
+       5,
+       7,
+       2
+      ],
+      [
+       10,
+       12,
+       2
+      ],
+      [
+       14,
+       16,
+       2
+      ],
+      [
+       17,
+       19,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 10,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [],
+     "bass_von": -14,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:m",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     0,
+     7,
+     12,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      15,
+      16,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 1,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R32 Drama-Ostinato → R29 Copland-Akzentgruppen",
+   "motivisch_textural": "M31 Gefahr → M25 Aufbruchsruf",
+   "plausibilitaet": "hoch",
+   "kommentar": "c-Moll über B♭-Dur nach C-Dur: kein gemeinsamer Ton, alle Stimmen gleiten in Ganz- und Halbtonschritten; die Terz kehrt als E zurück.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF18_Gefahr_-_Abenteuer.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF19",
+   "name": "Abenteuer → Triumph",
+   "typ": "subtonale Kadenz",
+   "von": "H58",
+   "nach": "H69",
+   "start_akkord": 2,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "10:M",
+     "symbol_c": "B♭",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "dauer_viertel": 4,
+     "bass": -14,
+     "ober": [
+      -7,
+      2,
+      5,
+      10
+     ]
+    },
+    {
+     "code": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -19,
+     "ober": [
+      -7,
+      0,
+      5,
+      9
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      -5,
+      0,
+      4,
+      7
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "10:M",
+     "nach": "5:M",
+     "gehaltene_toene": [
+      -7,
+      5
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       10,
+       9,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      5
+     ],
+     "bass_von": -14,
+     "bass_nach": -19,
+     "bass_gehalten": false
+    },
+    {
+     "von": "5:M",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      0
+     ],
+     "bewegte_stimmen": [
+      [
+       -7,
+       -5,
+       2
+      ],
+      [
+       5,
+       4,
+       -1
+      ],
+      [
+       9,
+       7,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0
+     ],
+     "bass_von": -19,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "10:M",
+    "nach": "0:M",
+    "gehaltene_toene": [],
+    "bewegte_stimmen": [
+     [
+      -7,
+      -5,
+      2
+     ],
+     [
+      2,
+      0,
+      -2
+     ],
+     [
+      5,
+      4,
+      -1
+     ],
+     [
+      10,
+      12,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 7,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [],
+    "bass_von": -14,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      -5,
+      0,
+      4,
+      12
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R29 Copland-Akzentgruppen → R39 Große Auflösung",
+   "motivisch_textural": "M25 Aufbruchsruf → M26 Triumphruf",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "♭VII–IV–I: dieselbe Geste, größer gesetzt.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF19_Abenteuer_-_Triumph.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF20",
+   "name": "Sturm → Kampf um die Farm",
+   "typ": "äolischer Anlauf → Dur",
+   "von": "H56",
+   "nach": "H63",
+   "start_akkord": 2,
+   "ziel_akkord": 8,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "8:M",
+     "symbol_c": "A♭",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      0,
+      8,
+      12,
+      15
+     ]
+    },
+    {
+     "code": "10:M",
+     "symbol_c": "B♭",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "dauer_viertel": 4,
+     "bass": -14,
+     "ober": [
+      -2,
+      10,
+      14,
+      17
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      0,
+      12,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "8:M",
+     "nach": "10:M",
+     "gehaltene_toene": [],
+     "bewegte_stimmen": [
+      [
+       0,
+       -2,
+       -2
+      ],
+      [
+       8,
+       10,
+       2
+      ],
+      [
+       12,
+       14,
+       2
+      ],
+      [
+       15,
+       17,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 8,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [],
+     "bass_von": -16,
+     "bass_nach": -14,
+     "bass_gehalten": false
+    },
+    {
+     "von": "10:M",
+     "nach": "0:M",
+     "gehaltene_toene": [],
+     "bewegte_stimmen": [
+      [
+       -2,
+       0,
+       2
+      ],
+      [
+       10,
+       12,
+       2
+      ],
+      [
+       14,
+       16,
+       2
+      ],
+      [
+       17,
+       19,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 8,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [],
+     "bass_von": -14,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "8:M",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     0,
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      8,
+      7,
+      -1
+     ],
+     [
+      15,
+      16,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 2,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     0
+    ],
+    "bass_von": -16,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R33 Pauken-Drama → R29 Copland-Akzentgruppen",
+   "motivisch_textural": "M29 Gewitter → M26 Triumphruf",
+   "plausibilitaet": "hoch",
+   "kommentar": "Der Anlauf ♭VI–♭VII endet diesmal in Dur statt in Moll.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF20_Sturm_-_Kampf_um_die_Farm.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF21",
+   "name": "Uhr im Flur → Verfolgung",
+   "typ": "Moll → Kleinterzkette",
+   "von": "H29",
+   "nach": "H57",
+   "start_akkord": 1,
+   "ziel_akkord": 2,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      15,
+      19
+     ]
+    },
+    {
+     "code": "3:m",
+     "symbol_c": "E♭m",
+     "tonklassen": [
+      3,
+      6,
+      10
+     ],
+     "dauer_viertel": 4,
+     "bass": -9,
+     "ober": [
+      -2,
+      6,
+      10,
+      15,
+      18
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:m",
+     "nach": "3:m",
+     "gehaltene_toene": [
+      15
+     ],
+     "bewegte_stimmen": [
+      [
+       0,
+       -2,
+       -2
+      ],
+      [
+       7,
+       6,
+       -1
+      ],
+      [
+       12,
+       10,
+       -2
+      ],
+      [
+       19,
+       18,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 6,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      3
+     ],
+     "bass_von": -12,
+     "bass_nach": -9,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:m",
+    "nach": "3:m",
+    "gehaltene_toene": [
+     15
+    ],
+    "bewegte_stimmen": [
+     [
+      0,
+      -2,
+      -2
+     ],
+     [
+      7,
+      6,
+      -1
+     ],
+     [
+      12,
+      10,
+      -2
+     ],
+     [
+      19,
+      18,
+      -1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 6,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     3
+    ],
+    "bass_von": -12,
+    "bass_nach": -9,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -9,
+     "ober": [
+      -2,
+      6,
+      10,
+      15,
+      18
+     ]
+    }
+   },
+   "dauer_takte": 2.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R36 Uhr im Flur → R32 Drama-Ostinato",
+   "motivisch_textural": "M28 Schatten über der Hauptstraße → M31 Gefahr",
+   "plausibilitaet": "hoch",
+   "kommentar": "c-Moll nach es-Moll: E♭ bleibt, die anderen Stimmen gleiten.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF21_Uhr_im_Flur_-_Verfolgung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF22",
+   "name": "Flussnebel → Abendlicht",
+   "typ": "lydisch → ionisch über Pedal",
+   "von": "H20",
+   "nach": "H18",
+   "start_akkord": 2,
+   "ziel_akkord": 1,
+   "pedal": [
+    0
+   ],
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "2:add9/0",
+     "symbol_c": "Dadd9/C",
+     "tonklassen": [
+      2,
+      4,
+      6,
+      9
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      2,
+      6,
+      9,
+      16,
+      21
+     ]
+    },
+    {
+     "code": "0:maj7",
+     "symbol_c": "Cmaj7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      11,
+      16,
+      19
+     ]
+    },
+    {
+     "code": "0:M6",
+     "symbol_c": "C6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      9,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "2:add9/0",
+     "nach": "0:maj7",
+     "gehaltene_toene": [
+      16
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       0,
+       -2
+      ],
+      [
+       6,
+       7,
+       1
+      ],
+      [
+       9,
+       11,
+       2
+      ],
+      [
+       21,
+       19,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 7,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      4
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    },
+    {
+     "von": "0:maj7",
+     "nach": "0:M6",
+     "gehaltene_toene": [
+      0,
+      7,
+      16,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       11,
+       9,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "2:add9/0",
+    "nach": "0:M6",
+    "gehaltene_toene": [
+     9,
+     16,
+     21
+    ],
+    "bewegte_stimmen": [
+     [
+      2,
+      0,
+      -2
+     ],
+     [
+      6,
+      7,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 3,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     4,
+     9
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      9,
+      16,
+      21
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": false,
+   "rhythmische_entwicklung": "R15 Harfenwelle → R11 Klavierteppich",
+   "motivisch_textural": "M18 Lydische Entdeckung → M05 Abendlied am Fluss",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "E bleibt liegen, F♯ löst sich nach G, D sinkt nach C, A teilt sich nach B und G; danach weicht die Septime B der Sexte A.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF22_Flussnebel_-_Abendlicht.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF23",
+   "name": "Kornfeld → Würde",
+   "typ": "gleicher Klang, neuer Bass, dann Choral",
+   "von": "H13",
+   "nach": "H42",
+   "start_akkord": 4,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:sus2/7",
+     "symbol_c": "Csus2/G",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "7:sus4",
+     "symbol_c": "Gsus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      2,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:sus2/7",
+     "nach": "7:sus4",
+     "gehaltene_toene": [
+      2,
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -17,
+     "bass_gehalten": true
+    },
+    {
+     "von": "7:sus4",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       2,
+       4,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -17,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:sus2/7",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     7,
+     12,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      2,
+      4,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 2,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -17,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R16 Synthesizer-Puls → R37 Choral in Halben",
+   "motivisch_textural": "M01 Weite Quinte → M22 Würdige Melodie",
+   "plausibilitaet": "hoch",
+   "kommentar": "Über G liegt die Fläche, der Quartvorhalt bündelt sie, dann der Choral auf C.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF23_Kornfeld_-_Wuerde.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF24",
+   "name": "Leere Straße → Schicksal",
+   "typ": "Moll-Medianten → Neapolitaner",
+   "von": "H28",
+   "nach": "H52",
+   "start_akkord": 1,
+   "ziel_akkord": 3,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:m",
+     "symbol_c": "Cm",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      3,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "8:M",
+     "symbol_c": "A♭",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      3,
+      8,
+      12,
+      20
+     ]
+    },
+    {
+     "code": "1:M/5",
+     "symbol_c": "D♭/F",
+     "tonklassen": [
+      1,
+      5,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -19,
+     "ober": [
+      5,
+      8,
+      13,
+      20
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:m",
+     "nach": "8:M",
+     "gehaltene_toene": [
+      3,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       7,
+       8,
+       1
+      ],
+      [
+       19,
+       20,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      3
+     ],
+     "bass_von": -12,
+     "bass_nach": -16,
+     "bass_gehalten": false
+    },
+    {
+     "von": "8:M",
+     "nach": "1:M/5",
+     "gehaltene_toene": [
+      8,
+      20
+     ],
+     "bewegte_stimmen": [
+      [
+       3,
+       5,
+       2
+      ],
+      [
+       12,
+       13,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      8
+     ],
+     "bass_von": -16,
+     "bass_nach": -19,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:m",
+    "nach": "1:M/5",
+    "gehaltene_toene": [],
+    "bewegte_stimmen": [
+     [
+      3,
+      5,
+      2
+     ],
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      12,
+      13,
+      1
+     ],
+     [
+      19,
+      20,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 5,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [],
+    "bass_von": -12,
+    "bass_nach": -19,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -19,
+     "ober": [
+      5,
+      8,
+      13,
+      20
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R35 Tiefer Herzschlag → R33 Pauken-Drama",
+   "motivisch_textural": "M28 Schatten über der Hauptstraße → M30 Schicksalsmotiv",
+   "plausibilitaet": "mittel",
+   "kommentar": "Vom Pedal-Moll über ♭VI in den neapolitanischen Sextakkord – die Bedrohung wird Tragödie.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF24_Leere_Strasse_-_Schicksal.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF25",
+   "name": "Veranda → Kleinstadt",
+   "typ": "Pedal löst sich, Bass beginnt zu gehen",
+   "von": "H22",
+   "nach": "H45",
+   "start_akkord": 5,
+   "ziel_akkord": 4,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "9:m7",
+     "symbol_c": "Am7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -15,
+     "ober": [
+      4,
+      7,
+      9,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "2:m7",
+     "symbol_c": "Dm7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -10,
+     "ober": [
+      2,
+      5,
+      9,
+      12,
+      21
+     ]
+    },
+    {
+     "code": "7:7",
+     "symbol_c": "G7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      2,
+      5,
+      7,
+      11,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:M",
+     "nach": "9:m7",
+     "gehaltene_toene": [
+      4,
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      9
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -15,
+     "bass_gehalten": false
+    },
+    {
+     "von": "9:m7",
+     "nach": "2:m7",
+     "gehaltene_toene": [
+      9,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       4,
+       2,
+       -2
+      ],
+      [
+       7,
+       5,
+       -2
+      ],
+      [
+       19,
+       21,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 6,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      9
+     ],
+     "bass_von": -15,
+     "bass_nach": -10,
+     "bass_gehalten": false
+    },
+    {
+     "von": "2:m7",
+     "nach": "7:7",
+     "gehaltene_toene": [
+      2,
+      5
+     ],
+     "bewegte_stimmen": [
+      [
+       9,
+       7,
+       -2
+      ],
+      [
+       12,
+       11,
+       -1
+      ],
+      [
+       21,
+       19,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      2,
+      5
+     ],
+     "bass_von": -10,
+     "bass_nach": -17,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:M",
+    "nach": "7:7",
+    "gehaltene_toene": [
+     7,
+     19
+    ],
+    "bewegte_stimmen": [
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      12,
+      11,
+      -1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     2
+    ],
+    "summe_ht": 2,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -17,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -17,
+     "ober": [
+      2,
+      5,
+      7,
+      11,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R13 Gitarren-Picking → R26 Kleinstadt-Schritt",
+   "motivisch_textural": "M06 Veranda-Frage → M16 Kleinstadt-Pfiff",
+   "plausibilitaet": "hoch",
+   "kommentar": "Zur Tonika tritt A als neue Stimme (Am7 über A), dann Quintfallkette mit Sekundschritten; der Bass verlässt das Pedal.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF25_Veranda_-_Kleinstadt.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF26",
+   "name": "Lamento → Versöhnung",
+   "typ": "Moll-Klage → Dur-Septnonklang",
+   "von": "H03",
+   "nach": "H65",
+   "start_akkord": 5,
+   "ziel_akkord": 7,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "8:maj7",
+     "symbol_c": "A♭maj7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      3,
+      8,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "5:maj9",
+     "symbol_c": "Fmaj9",
+     "tonklassen": [
+      0,
+      4,
+      5,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -19,
+     "ober": [
+      4,
+      9,
+      12,
+      17,
+      19
+     ]
+    },
+    {
+     "code": "0:M/4",
+     "symbol_c": "C/E",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -8,
+     "ober": [
+      4,
+      7,
+      12,
+      16,
+      19
+     ]
+    },
+    {
+     "code": "0:add9",
+     "symbol_c": "Cadd9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      12,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "8:maj7",
+     "nach": "5:maj9",
+     "gehaltene_toene": [
+      12,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       8,
+       9,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      17
+     ],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      7
+     ],
+     "bass_von": -16,
+     "bass_nach": -19,
+     "bass_gehalten": false
+    },
+    {
+     "von": "5:maj9",
+     "nach": "0:M/4",
+     "gehaltene_toene": [
+      4,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [
+      [
+       9,
+       7,
+       -2
+      ],
+      [
+       17,
+       16,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -19,
+     "bass_nach": -8,
+     "bass_gehalten": false
+    },
+    {
+     "von": "0:M/4",
+     "nach": "0:add9",
+     "gehaltene_toene": [
+      4,
+      7,
+      12,
+      16,
+      19
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      2
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -8,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "8:maj7",
+    "nach": "0:add9",
+    "gehaltene_toene": [
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      3,
+      2,
+      -1
+     ],
+     [
+      8,
+      7,
+      -1
+     ],
+     [
+      19,
+      16,
+      -3
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 5,
+    "max_ht": 3,
+    "gemeinsame_tonklassen": [
+     0,
+     7
+    ],
+    "bass_von": -16,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      2,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R08 Einzelne Klaviertöne → R09 Klavier-Wiege",
+   "motivisch_textural": "M03 Einsames Horn → M04 Hoffnungsantwort",
+   "plausibilitaet": "hoch",
+   "kommentar": "A♭maj7 und Fmaj9 teilen C und G; A♭ steigt nach A, E♭ nach E – der Schmerz wird weich.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF26_Lamento_-_Versoehnung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF27",
+   "name": "Würde → Heimkehr",
+   "typ": "Choral → Hymnus mit Moll-Plagal",
+   "von": "H42",
+   "nach": "H64",
+   "start_akkord": 6,
+   "ziel_akkord": 5,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "9:m",
+     "symbol_c": "Am",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -15,
+     "ober": [
+      0,
+      9,
+      16,
+      21
+     ]
+    },
+    {
+     "code": "5:M",
+     "symbol_c": "F",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -19,
+     "ober": [
+      0,
+      9,
+      17,
+      21
+     ]
+    },
+    {
+     "code": "5:m",
+     "symbol_c": "Fm",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -19,
+     "ober": [
+      0,
+      8,
+      17,
+      20
+     ]
+    },
+    {
+     "code": "0:M/7",
+     "symbol_c": "C/G",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      0,
+      7,
+      16,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "9:m",
+     "nach": "5:M",
+     "gehaltene_toene": [
+      0,
+      9,
+      21
+     ],
+     "bewegte_stimmen": [
+      [
+       16,
+       17,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 1,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      9
+     ],
+     "bass_von": -15,
+     "bass_nach": -19,
+     "bass_gehalten": false
+    },
+    {
+     "von": "5:M",
+     "nach": "5:m",
+     "gehaltene_toene": [
+      0,
+      17
+     ],
+     "bewegte_stimmen": [
+      [
+       9,
+       8,
+       -1
+      ],
+      [
+       21,
+       20,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0,
+      5
+     ],
+     "bass_von": -19,
+     "bass_nach": -19,
+     "bass_gehalten": true
+    },
+    {
+     "von": "5:m",
+     "nach": "0:M/7",
+     "gehaltene_toene": [
+      0
+     ],
+     "bewegte_stimmen": [
+      [
+       8,
+       7,
+       -1
+      ],
+      [
+       17,
+       16,
+       -1
+      ],
+      [
+       20,
+       19,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0
+     ],
+     "bass_von": -19,
+     "bass_nach": -17,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "9:m",
+    "nach": "0:M/7",
+    "gehaltene_toene": [
+     0,
+     16
+    ],
+    "bewegte_stimmen": [
+     [
+      9,
+      7,
+      -2
+     ],
+     [
+      21,
+      19,
+      -2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 4,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     4
+    ],
+    "bass_von": -15,
+    "bass_nach": -17,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -17,
+     "ober": [
+      0,
+      7,
+      16,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R37 Choral in Halben → R38 Choral in Vierteln",
+   "motivisch_textural": "M22 Würdige Melodie → M23 Heimkehr-Hymne",
+   "plausibilitaet": "sehr hoch",
+   "kommentar": "a-Moll und F-Dur teilen A und C, E steigt nach F; dann sinkt A nach A♭ (iv) und weiter nach G (I⁶₄).",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF27_Wuerde_-_Heimkehr.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF28",
+   "name": "Schaukelstuhl → Album der Großeltern",
+   "typ": "Dreier bleibt, Harmonik wird jazzig",
+   "von": "H23",
+   "nach": "H39",
+   "start_akkord": 3,
+   "ziel_akkord": 4,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "9:m",
+     "symbol_c": "Am",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -15,
+     "ober": [
+      4,
+      9,
+      12,
+      21
+     ]
+    },
+    {
+     "code": "9:m7",
+     "symbol_c": "Am7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -15,
+     "ober": [
+      4,
+      7,
+      9,
+      12,
+      21
+     ]
+    },
+    {
+     "code": "2:m7",
+     "symbol_c": "Dm7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "dauer_viertel": 4,
+     "bass": -10,
+     "ober": [
+      2,
+      5,
+      9,
+      12,
+      21
+     ]
+    },
+    {
+     "code": "7:7",
+     "symbol_c": "G7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -17,
+     "ober": [
+      2,
+      5,
+      7,
+      11,
+      19
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "9:m",
+     "nach": "9:m7",
+     "gehaltene_toene": [
+      4,
+      9,
+      12,
+      21
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      7
+     ],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "bass_von": -15,
+     "bass_nach": -15,
+     "bass_gehalten": true
+    },
+    {
+     "von": "9:m7",
+     "nach": "2:m7",
+     "gehaltene_toene": [
+      9,
+      12,
+      21
+     ],
+     "bewegte_stimmen": [
+      [
+       4,
+       2,
+       -2
+      ],
+      [
+       7,
+       5,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 4,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      9
+     ],
+     "bass_von": -15,
+     "bass_nach": -10,
+     "bass_gehalten": false
+    },
+    {
+     "von": "2:m7",
+     "nach": "7:7",
+     "gehaltene_toene": [
+      2,
+      5
+     ],
+     "bewegte_stimmen": [
+      [
+       9,
+       7,
+       -2
+      ],
+      [
+       12,
+       11,
+       -1
+      ],
+      [
+       21,
+       19,
+       -2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 5,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      2,
+      5
+     ],
+     "bass_von": -10,
+     "bass_nach": -17,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "9:m",
+    "nach": "7:7",
+    "gehaltene_toene": [],
+    "bewegte_stimmen": [
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      9,
+      7,
+      -2
+     ],
+     [
+      12,
+      11,
+      -1
+     ],
+     [
+      21,
+      19,
+      -2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     2
+    ],
+    "summe_ht": 6,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [],
+    "bass_von": -15,
+    "bass_nach": -17,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -17,
+     "ober": [
+      2,
+      5,
+      7,
+      11,
+      19
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R19 Veranda-Walzer (3/4-Zyklus) bleibt",
+   "motivisch_textural": "M09 Fragende Sexte → M10 Warme Gegenstimme",
+   "plausibilitaet": "hoch",
+   "kommentar": "Zur a-Moll-Tonika tritt die Septime G, dann führt die Quintfallkette weiter.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF28_Schaukelstuhl_-_Album_der_Grosseltern.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF29",
+   "name": "Unheimliches Kinderlied → Sommernachmittag (Rückweg)",
+   "typ": "Tritonus-Pedal → Tonika-Pedal",
+   "von": "H31",
+   "nach": "H25",
+   "start_akkord": 1,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:M/6",
+     "symbol_c": "C/F♯",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -18,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      4,
+      7,
+      12,
+      19
+     ]
+    },
+    {
+     "code": "0:69",
+     "symbol_c": "C6/9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      9
+     ],
+     "dauer_viertel": 8,
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      12,
+      21
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:M/6",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      4,
+      7,
+      12,
+      19
+     ],
+     "bewegte_stimmen": [],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 0,
+     "max_ht": 0,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -18,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    },
+    {
+     "von": "0:M",
+     "nach": "0:69",
+     "gehaltene_toene": [
+      4,
+      7,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       19,
+       21,
+       2
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [
+      2
+     ],
+     "summe_ht": 2,
+     "max_ht": 2,
+     "gemeinsame_tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass_von": -12,
+     "bass_nach": -12,
+     "bass_gehalten": true
+    }
+   ],
+   "direktsprung": {
+    "von": "0:M/6",
+    "nach": "0:69",
+    "gehaltene_toene": [
+     4,
+     7,
+     12
+    ],
+    "bewegte_stimmen": [
+     [
+      19,
+      21,
+      2
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [
+     2
+    ],
+    "summe_ht": 2,
+    "max_ht": 2,
+    "gemeinsame_tonklassen": [
+     0,
+     4,
+     7
+    ],
+    "bass_von": -18,
+    "bass_nach": -12,
+    "bass_gehalten": false,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      2,
+      4,
+      7,
+      12,
+      21
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R36 Uhr im Flur → R13 Gitarren-Picking",
+   "motivisch_textural": "M27 Verzerrtes Kinderlied → M14 Sommerflug",
+   "plausibilitaet": "mittel",
+   "kommentar": "Nur der Bass wechselt (F♯ → C), dann treten Sexte und None hinzu. Die Oberstimmen bleiben.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF29_Unheimliches_Kinderlied_-_Sommernachmittag_Rueckweg.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  },
+  {
+   "id": "AF30",
+   "name": "Entdeckung → Überwindung",
+   "typ": "lydisch → Medianten",
+   "von": "H49",
+   "nach": "H61",
+   "start_akkord": 3,
+   "ziel_akkord": 1,
+   "pedal": null,
+   "pflichtfamilie": false,
+   "zustaende": [
+    {
+     "code": "0:maj7",
+     "symbol_c": "Cmaj7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      11,
+      16
+     ]
+    },
+    {
+     "code": "4:M",
+     "symbol_c": "E",
+     "tonklassen": [
+      4,
+      8,
+      11
+     ],
+     "dauer_viertel": 4,
+     "bass": -8,
+     "ober": [
+      -1,
+      8,
+      11,
+      16
+     ]
+    },
+    {
+     "code": "8:M",
+     "symbol_c": "A♭",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "dauer_viertel": 4,
+     "bass": -16,
+     "ober": [
+      0,
+      8,
+      12,
+      15
+     ]
+    },
+    {
+     "code": "0:M",
+     "symbol_c": "C",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "dauer_viertel": 4,
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16
+     ]
+    }
+   ],
+   "schritte": [
+    {
+     "von": "0:maj7",
+     "nach": "4:M",
+     "gehaltene_toene": [
+      11,
+      16
+     ],
+     "bewegte_stimmen": [
+      [
+       0,
+       -1,
+       -1
+      ],
+      [
+       7,
+       8,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      4,
+      11
+     ],
+     "bass_von": -12,
+     "bass_nach": -8,
+     "bass_gehalten": false
+    },
+    {
+     "von": "4:M",
+     "nach": "8:M",
+     "gehaltene_toene": [
+      8
+     ],
+     "bewegte_stimmen": [
+      [
+       -1,
+       0,
+       1
+      ],
+      [
+       11,
+       12,
+       1
+      ],
+      [
+       16,
+       15,
+       -1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 3,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      8
+     ],
+     "bass_von": -8,
+     "bass_nach": -16,
+     "bass_gehalten": false
+    },
+    {
+     "von": "8:M",
+     "nach": "0:M",
+     "gehaltene_toene": [
+      0,
+      12
+     ],
+     "bewegte_stimmen": [
+      [
+       8,
+       7,
+       -1
+      ],
+      [
+       15,
+       16,
+       1
+      ]
+     ],
+     "endende_stimmen": [],
+     "einsetzende_stimmen": [],
+     "summe_ht": 2,
+     "max_ht": 1,
+     "gemeinsame_tonklassen": [
+      0
+     ],
+     "bass_von": -16,
+     "bass_nach": -12,
+     "bass_gehalten": false
+    }
+   ],
+   "direktsprung": {
+    "von": "0:maj7",
+    "nach": "0:M",
+    "gehaltene_toene": [
+     0,
+     7,
+     16
+    ],
+    "bewegte_stimmen": [
+     [
+      11,
+      12,
+      1
+     ]
+    ],
+    "endende_stimmen": [],
+    "einsetzende_stimmen": [],
+    "summe_ht": 1,
+    "max_ht": 1,
+    "gemeinsame_tonklassen": [
+     0,
+     4,
+     7
+    ],
+    "bass_von": -12,
+    "bass_nach": -12,
+    "bass_gehalten": true,
+    "voicing_ziel": {
+     "bass": -12,
+     "ober": [
+      0,
+      7,
+      12,
+      16
+     ]
+    }
+   },
+   "dauer_takte": 4.0,
+   "dauern_vereinbar": true,
+   "rhythmische_entwicklung": "R15 Harfenwelle → R39 Große Auflösung",
+   "motivisch_textural": "M18 Lydische Entdeckung → M24 Erfüllungsbogen",
+   "plausibilitaet": "hoch",
+   "kommentar": "Cmaj7 enthält E und B – daraus wird E-Dur; dann die Großterzkette zurück nach C.",
+   "umsetzungsstufe": "A",
+   "midi": {
+    "datei": "AF30_Entdeckung_-_Ueberwindung.mid",
+    "kanal_zustaende": 1,
+    "kanal_bass": 3,
+    "kanal_direktsprung": 2,
+    "kanal_direktsprung_bass": 4,
+    "pause_vor_direktsprung_viertel": 0,
+    "direktsprung_je_klang_viertel": 4
+   }
+  }
+ ],
+ "intensitaetsleitern": [
+  {
+   "id": "AL1",
+   "name": "Geborgenheit → Erfüllung",
+   "ankerkern": [
+    0,
+    4,
+    7
+   ],
+   "kette": [
+    "H22",
+    "H24",
+    "H45",
+    "H42",
+    "H64",
+    "H69",
+    "H70"
+   ],
+   "y": [
+    0.1,
+    0.17,
+    0.32,
+    0.48,
+    0.7,
+    0.88,
+    0.94
+   ],
+   "ankerakkorde": [
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     3,
+     4,
+     7
+    ],
+    [
+     1,
+     2,
+     5
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     3,
+     5,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     5
+    ]
+   ]
+  },
+  {
+   "id": "AL2",
+   "name": "Weite → Abenteuer",
+   "ankerkern": [
+    0,
+    7
+   ],
+   "kette": [
+    "H09",
+    "H10",
+    "H13",
+    "H35",
+    "H58",
+    "H59"
+   ],
+   "y": [
+    0.03,
+    0.07,
+    0.11,
+    0.36,
+    0.76,
+    0.82
+   ],
+   "ankerakkorde": [
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ],
+    [
+     1,
+     4,
+     6,
+     7
+    ],
+    [
+     1,
+     3,
+     7,
+     11
+    ],
+    [
+     1,
+     8,
+     10,
+     11
+    ]
+   ]
+  },
+  {
+   "id": "AL3",
+   "name": "Einsamkeit → Überwindung",
+   "ankerkern": [
+    0,
+    7
+   ],
+   "kette": [
+    "H01",
+    "H05",
+    "H32",
+    "H33",
+    "H60",
+    "H61"
+   ],
+   "y": [
+    0.03,
+    0.1,
+    0.28,
+    0.36,
+    0.7,
+    0.9
+   ],
+   "ankerakkorde": [
+    [
+     1
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4,
+     5,
+     7
+    ],
+    [
+     1,
+     2,
+     7
+    ],
+    [
+     1,
+     5,
+     8
+    ],
+    [
+     1,
+     4,
+     7
+    ]
+   ]
+  },
+  {
+   "id": "AL4",
+   "name": "Unheimlich → Gefahr → Schicksal",
+   "ankerkern": [
+    0,
+    3,
+    7
+   ],
+   "kette": [
+    "H28",
+    "H29",
+    "H55",
+    "H52",
+    "H53"
+   ],
+   "y": [
+    0.36,
+    0.46,
+    0.64,
+    0.8,
+    0.9
+   ],
+   "ankerakkorde": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     3,
+     7
+    ],
+    [
+     1,
+     3,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "AL5",
+   "name": "Intimes Klavier → Orchester",
+   "ankerkern": [
+    0,
+    4,
+    7
+   ],
+   "kette": [
+    "H21",
+    "H15",
+    "H38",
+    "H46",
+    "H42",
+    "H64",
+    "H71",
+    "H70"
+   ],
+   "y": [
+    0.08,
+    0.18,
+    0.26,
+    0.4,
+    0.48,
+    0.7,
+    0.8,
+    0.94
+   ],
+   "ankerakkorde": [
+    [
+     1,
+     3,
+     4,
+     6
+    ],
+    [
+     1,
+     3,
+     5,
+     6
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     1,
+     3,
+     7
+    ],
+    [
+     1
+    ],
+    [
+     1,
+     3,
+     5,
+     8
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     1,
+     5
+    ]
+   ]
+  }
+ ],
+ "rhythmus_morphs": [
+  {
+   "id": "AR1",
+   "name": "Weite → Bewegung",
+   "kette": [
+    "R01",
+    "R02",
+    "R11",
+    "R28",
+    "R29"
+   ],
+   "schritte": [
+    {
+     "von": "R01",
+     "nach": "R02",
+     "gemeinsame_taktpositionen_48": [
+      0
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [],
+     "entfallen": []
+    },
+    {
+     "von": "R02",
+     "nach": "R11",
+     "gemeinsame_taktpositionen_48": [
+      0
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "entfallen": []
+    },
+    {
+     "von": "R11",
+     "nach": "R28",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [],
+     "entfallen": []
+    },
+    {
+     "von": "R28",
+     "nach": "R29",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [],
+     "entfallen": []
+    }
+   ]
+  },
+  {
+   "id": "AR2",
+   "name": "Intimes Klavier → Orchester",
+   "kette": [
+    "R08",
+    "R09",
+    "R15",
+    "R28",
+    "R39"
+   ],
+   "schritte": [
+    {
+     "von": "R08",
+     "nach": "R09",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      12,
+      18,
+      36
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      6,
+      24,
+      30,
+      42
+     ],
+     "entfallen": []
+    },
+    {
+     "von": "R09",
+     "nach": "R15",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      3,
+      9,
+      15,
+      21,
+      27,
+      33,
+      39,
+      45
+     ],
+     "entfallen": []
+    },
+    {
+     "von": "R15",
+     "nach": "R28",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 0.5,
+     "neu": [],
+     "entfallen": [
+      3,
+      9,
+      15,
+      21,
+      27,
+      33,
+      39,
+      45
+     ]
+    },
+    {
+     "von": "R28",
+     "nach": "R39",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      24
+     ],
+     "anteil_erhalten": 0.25,
+     "neu": [],
+     "entfallen": [
+      6,
+      12,
+      18,
+      30,
+      36,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AR3",
+   "name": "Bordun → lyrischer Bass",
+   "kette": [
+    "R02",
+    "R05",
+    "R06",
+    "R07"
+   ],
+   "schritte": [
+    {
+     "von": "R02",
+     "nach": "R05",
+     "gemeinsame_taktpositionen_48": [
+      0
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      36
+     ],
+     "entfallen": []
+    },
+    {
+     "von": "R05",
+     "nach": "R06",
+     "gemeinsame_taktpositionen_48": [
+      0
+     ],
+     "anteil_erhalten": 0.5,
+     "neu": [
+      24
+     ],
+     "entfallen": [
+      36
+     ]
+    },
+    {
+     "von": "R06",
+     "nach": "R07",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      24
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      12,
+      36
+     ],
+     "entfallen": []
+    }
+   ]
+  },
+  {
+   "id": "AR4",
+   "name": "Folk: Gitarre → Kleinstadt",
+   "kette": [
+    "R13",
+    "R23",
+    "R26"
+   ],
+   "schritte": [
+    {
+     "von": "R13",
+     "nach": "R23",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      12,
+      24
+     ],
+     "anteil_erhalten": 0.3,
+     "neu": [],
+     "entfallen": [
+      6,
+      15,
+      18,
+      30,
+      36,
+      39,
+      42
+     ]
+    },
+    {
+     "von": "R23",
+     "nach": "R26",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      12,
+      24
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      36
+     ],
+     "entfallen": []
+    }
+   ]
+  },
+  {
+   "id": "AR5",
+   "name": "Hymnus wächst",
+   "kette": [
+    "R37",
+    "R38",
+    "R39"
+   ],
+   "schritte": [
+    {
+     "von": "R37",
+     "nach": "R38",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      24
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      12,
+      36
+     ],
+     "entfallen": []
+    },
+    {
+     "von": "R38",
+     "nach": "R39",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      24
+     ],
+     "anteil_erhalten": 0.5,
+     "neu": [],
+     "entfallen": [
+      12,
+      36
+     ]
+    }
+   ]
+  },
+  {
+   "id": "AR6",
+   "name": "Unsicherheit → Entschlossenheit",
+   "kette": [
+    "R35",
+    "R12",
+    "R32",
+    "R31"
+   ],
+   "schritte": [
+    {
+     "von": "R35",
+     "nach": "R12",
+     "gemeinsame_taktpositionen_48": [
+      0
+     ],
+     "anteil_erhalten": 0.5,
+     "neu": [
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "entfallen": [
+      9
+     ]
+    },
+    {
+     "von": "R12",
+     "nach": "R32",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [],
+     "entfallen": []
+    },
+    {
+     "von": "R32",
+     "nach": "R31",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      9,
+      33
+     ],
+     "entfallen": []
+    }
+   ]
+  },
+  {
+   "id": "AR7",
+   "name": "Triolisch: Wiege → Harfe",
+   "kette": [
+    "R20",
+    "R21"
+   ],
+   "schritte": [
+    {
+     "von": "R20",
+     "nach": "R21",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      8,
+      12,
+      20,
+      24,
+      32,
+      36,
+      44
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      4,
+      16,
+      28,
+      40
+     ],
+     "entfallen": []
+    }
+   ]
+  },
+  {
+   "id": "AR8",
+   "name": "Langsame Verdichtung",
+   "kette": [
+    "R11",
+    "R40",
+    "R28"
+   ],
+   "schritte": [
+    {
+     "von": "R11",
+     "nach": "R40",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 1.0,
+     "neu": [
+      3,
+      9,
+      15,
+      21,
+      27,
+      33,
+      39,
+      45
+     ],
+     "entfallen": []
+    },
+    {
+     "von": "R40",
+     "nach": "R28",
+     "gemeinsame_taktpositionen_48": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42
+     ],
+     "anteil_erhalten": 0.5,
+     "neu": [],
+     "entfallen": [
+      3,
+      9,
+      15,
+      21,
+      27,
+      33,
+      39,
+      45
+     ]
+    }
+   ]
+  }
+ ],
+ "regulaere_wechsel": [
+  {
+   "a": "H01",
+   "b": "H14",
+   "xy_abstand": 0.46,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H18",
+   "xy_abstand": 0.59,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H19",
+   "xy_abstand": 0.53,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H20",
+   "xy_abstand": 0.65,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H22",
+   "xy_abstand": 0.75,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H25",
+   "xy_abstand": 0.88,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H36",
+   "xy_abstand": 0.58,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H01",
+   "b": "H38",
+   "xy_abstand": 0.56,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H39",
+   "xy_abstand": 0.55,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H40",
+   "xy_abstand": 0.66,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H49",
+   "xy_abstand": 0.96,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H51",
+   "xy_abstand": 0.98,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H01",
+   "b": "H67",
+   "xy_abstand": 0.95,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H02",
+   "b": "H51",
+   "xy_abstand": 0.9,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H04",
+   "b": "H19",
+   "xy_abstand": 0.55,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H05",
+   "b": "H59",
+   "xy_abstand": 0.74,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H06",
+   "b": "H59",
+   "xy_abstand": 0.67,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H07",
+   "b": "H59",
+   "xy_abstand": 0.74,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H10",
+   "b": "H59",
+   "xy_abstand": 0.75,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H11",
+   "b": "H59",
+   "xy_abstand": 0.68,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H13",
+   "b": "H51",
+   "xy_abstand": 0.6,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H14",
+   "b": "H59",
+   "xy_abstand": 0.71,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H16",
+   "b": "H52",
+   "xy_abstand": 0.72,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H16",
+   "b": "H53",
+   "xy_abstand": 0.79,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H16",
+   "b": "H56",
+   "xy_abstand": 0.56,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H16",
+   "b": "H57",
+   "xy_abstand": 0.49,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H16",
+   "b": "H59",
+   "xy_abstand": 0.64,
+   "stimmfuehrungsdistanz": 6
+  },
+  {
+   "a": "H17",
+   "b": "H59",
+   "xy_abstand": 0.73,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H18",
+   "b": "H59",
+   "xy_abstand": 0.83,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H19",
+   "b": "H59",
+   "xy_abstand": 0.79,
+   "stimmfuehrungsdistanz": 6
+  },
+  {
+   "a": "H20",
+   "b": "H59",
+   "xy_abstand": 0.81,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H22",
+   "b": "H59",
+   "xy_abstand": 0.84,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H25",
+   "b": "H59",
+   "xy_abstand": 0.97,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H33",
+   "b": "H59",
+   "xy_abstand": 0.46,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H38",
+   "b": "H59",
+   "xy_abstand": 0.59,
+   "stimmfuehrungsdistanz": 5
+  },
+  {
+   "a": "H39",
+   "b": "H59",
+   "xy_abstand": 0.52,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H40",
+   "b": "H59",
+   "xy_abstand": 0.53,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H51",
+   "b": "H59",
+   "xy_abstand": 0.76,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H59",
+   "b": "H66",
+   "xy_abstand": 0.47,
+   "stimmfuehrungsdistanz": 4
+  },
+  {
+   "a": "H59",
+   "b": "H67",
+   "xy_abstand": 0.52,
+   "stimmfuehrungsdistanz": 5
+  }
+ ],
+ "modell_nachbarn": {
+  "H01": [
+   {
+    "id": "H04",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.092,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H08",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.198,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H02",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 2,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.078,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H12",
+    "pivot_von": 4,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.27,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H02": [
+   {
+    "id": "H03",
+    "pivot_von": 2,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.041,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H04",
+    "pivot_von": 4,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 2,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.092,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H34",
+    "pivot_von": 2,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.175,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H03": [
+   {
+    "id": "H02",
+    "pivot_von": 6,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.041,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.058,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H06",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.142,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H08",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.114,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H04": [
+   {
+    "id": "H02",
+    "pivot_von": 3,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H01",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.092,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H08",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.162,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H30",
+    "pivot_von": 2,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.18,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H05": [
+   {
+    "id": "H03",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.058,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H07",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.102,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H08",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.082,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H11",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.146,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H06": [
+   {
+    "id": "H11",
+    "pivot_von": 5,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.082,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H03",
+    "pivot_von": 2,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.142,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H09",
+    "pivot_von": 5,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.17,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H17",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.209,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H07": [
+   {
+    "id": "H12",
+    "pivot_von": 5,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.054,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H09",
+    "pivot_von": 1,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.086,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.102,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H10",
+    "pivot_von": 1,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.14,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H08": [
+   {
+    "id": "H34",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.06,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.082,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H03",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.114,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H32",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H09": [
+   {
+    "id": "H12",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.05,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H10",
+    "pivot_von": 2,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.081,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H07",
+    "pivot_von": 2,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.086,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H11",
+    "pivot_von": 4,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.114,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H10": [
+   {
+    "id": "H13",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.045,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H14",
+    "pivot_von": 2,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.078,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H09",
+    "pivot_von": 2,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.081,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H16",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.124,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H11": [
+   {
+    "id": "H06",
+    "pivot_von": 3,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.082,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H09",
+    "pivot_von": 3,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.114,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.146,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H07",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H12": [
+   {
+    "id": "H09",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.05,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H07",
+    "pivot_von": 4,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.054,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H10",
+    "pivot_von": 4,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H13",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.128,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H13": [
+   {
+    "id": "H10",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.045,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H09",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.094,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H07",
+    "pivot_von": 1,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.124,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H12",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.128,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H14": [
+   {
+    "id": "H10",
+    "pivot_von": 1,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.078,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H15",
+    "pivot_von": 2,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H19",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H21",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H15": [
+   {
+    "id": "H41",
+    "pivot_von": 4,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H38",
+    "pivot_von": 7,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.08,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H14",
+    "pivot_von": 6,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H21",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H16": [
+   {
+    "id": "H10",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.124,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H39",
+    "pivot_von": 4,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.139,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H19",
+    "pivot_von": 3,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.17,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H21",
+    "pivot_von": 4,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.17,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H17": [
+   {
+    "id": "H10",
+    "pivot_von": 4,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.036,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H15",
+    "pivot_von": 4,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.128,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H14",
+    "pivot_von": 2,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.045,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H16",
+    "pivot_von": 4,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.091,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H18": [
+   {
+    "id": "H21",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.057,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H20",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.078,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H19",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H15",
+    "pivot_von": 1,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.161,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H19": [
+   {
+    "id": "H21",
+    "pivot_von": 6,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.028,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H14",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H10",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.14,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H16",
+    "pivot_von": 5,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.17,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H20": [
+   {
+    "id": "H18",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.078,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H24",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H21",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H22",
+    "pivot_von": 1,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H21": [
+   {
+    "id": "H19",
+    "pivot_von": 8,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.028,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H18",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.057,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H14",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H15",
+    "pivot_von": 3,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H22": [
+   {
+    "id": "H23",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H24",
+    "pivot_von": 2,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.081,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H26",
+    "pivot_von": 1,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.113,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H25",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.143,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H23": [
+   {
+    "id": "H22",
+    "pivot_von": 8,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H26",
+    "pivot_von": 8,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H25",
+    "pivot_von": 8,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.081,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H27",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.112,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H24": [
+   {
+    "id": "H22",
+    "pivot_von": 1,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.081,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H41",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.149,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H45",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.151,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H23",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.135,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H25": [
+   {
+    "id": "H26",
+    "pivot_von": 2,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.054,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H23",
+    "pivot_von": 2,
+    "pivot_nach": 9,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.081,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H27",
+    "pivot_von": 4,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H22",
+    "pivot_von": 2,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.143,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H26": [
+   {
+    "id": "H25",
+    "pivot_von": 2,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.054,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H23",
+    "pivot_von": 2,
+    "pivot_nach": 9,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H22",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.113,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H27",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.12,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H27": [
+   {
+    "id": "H25",
+    "pivot_von": 7,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H23",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.112,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H26",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.12,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H22",
+    "pivot_von": 1,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.17,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H28": [
+   {
+    "id": "H30",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H29",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H34",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.17,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H32",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.197,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H29": [
+   {
+    "id": "H31",
+    "pivot_von": 8,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.028,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H28",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H57",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.134,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H55",
+    "pivot_von": 6,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.216,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H30": [
+   {
+    "id": "H28",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.063,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H34",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.152,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H29",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.179,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H08",
+    "pivot_von": 3,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H31": [
+   {
+    "id": "H29",
+    "pivot_von": 4,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.028,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H57",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H37",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.221,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H28",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.144,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H32": [
+   {
+    "id": "H34",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H33",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H08",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H33": [
+   {
+    "id": "H32",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H35",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H37",
+    "pivot_von": 3,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H36",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.179,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H34": [
+   {
+    "id": "H08",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.06,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H32",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H05",
+    "pivot_von": 1,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.141,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H30",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.152,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H35": [
+   {
+    "id": "H33",
+    "pivot_von": 2,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H37",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H38",
+    "pivot_von": 5,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.189,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H32",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.179,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H36": [
+   {
+    "id": "H39",
+    "pivot_von": 8,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.134,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H42",
+    "pivot_von": 7,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.146,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H40",
+    "pivot_von": 5,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.179,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H33",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.179,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H37": [
+   {
+    "id": "H35",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H33",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H36",
+    "pivot_von": 6,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.102,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H32",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.216,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H38": [
+   {
+    "id": "H39",
+    "pivot_von": 2,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H15",
+    "pivot_von": 3,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.08,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H41",
+    "pivot_von": 5,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H40",
+    "pivot_von": 3,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H39": [
+   {
+    "id": "H38",
+    "pivot_von": 5,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H36",
+    "pivot_von": 8,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.134,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H40",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H16",
+    "pivot_von": 8,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.139,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H40": [
+   {
+    "id": "H39",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H38",
+    "pivot_von": 4,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H42",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.122,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H46",
+    "pivot_von": 3,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H41": [
+   {
+    "id": "H15",
+    "pivot_von": 2,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H38",
+    "pivot_von": 1,
+    "pivot_nach": 5,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H40",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.14,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H39",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.141,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H42": [
+   {
+    "id": "H44",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H40",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.122,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H43",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H36",
+    "pivot_von": 3,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.146,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H43": [
+   {
+    "id": "H65",
+    "pivot_von": 1,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.08,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H44",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H42",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H66",
+    "pivot_von": 1,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.134,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H44": [
+   {
+    "id": "H42",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H43",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H65",
+    "pivot_von": 1,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.128,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H60",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.161,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H45": [
+   {
+    "id": "H46",
+    "pivot_von": 3,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H47",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H48",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H24",
+    "pivot_von": 2,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.151,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H46": [
+   {
+    "id": "H45",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H40",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H48",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.122,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H42",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.161,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H47": [
+   {
+    "id": "H45",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.072,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H48",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.102,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H24",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.136,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H51",
+    "pivot_von": 2,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.153,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H48": [
+   {
+    "id": "H49",
+    "pivot_von": 3,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H45",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H47",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.102,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H51",
+    "pivot_von": 2,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.112,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H49": [
+   {
+    "id": "H51",
+    "pivot_von": 5,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.094,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H48",
+    "pivot_von": 6,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H67",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.172,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H45",
+    "pivot_von": 5,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H50": [
+   {
+    "id": "H67",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H66",
+    "pivot_von": 1,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.141,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H48",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.141,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 3,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.181,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H51": [
+   {
+    "id": "H49",
+    "pivot_von": 2,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.094,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H48",
+    "pivot_von": 4,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.112,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H47",
+    "pivot_von": 4,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.153,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H45",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.194,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H52": [
+   {
+    "id": "H54",
+    "pivot_von": 4,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H53",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H55",
+    "pivot_von": 8,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.226,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.234,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H53": [
+   {
+    "id": "H52",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H54",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.215,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H59",
+    "pivot_von": 7,
+    "pivot_nach": 11,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.253,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.255,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H54": [
+   {
+    "id": "H52",
+    "pivot_von": 4,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.108,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H57",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H55",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.209,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H53",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.215,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H55": [
+   {
+    "id": "H57",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H29",
+    "pivot_von": 8,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.216,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H52",
+    "pivot_von": 8,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.226,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H56": [
+   {
+    "id": "H55",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H59",
+    "pivot_von": 7,
+    "pivot_nach": 11,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H58",
+    "pivot_von": 3,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H60",
+    "pivot_von": 2,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.181,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H57": [
+   {
+    "id": "H55",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H29",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.134,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H54",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H58": [
+   {
+    "id": "H59",
+    "pivot_von": 11,
+    "pivot_nach": 11,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H60",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H63",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 2,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H59": [
+   {
+    "id": "H58",
+    "pivot_von": 11,
+    "pivot_nach": 11,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 11,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H61",
+    "pivot_von": 11,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.215,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H63",
+    "pivot_von": 8,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 1,
+    "gemeinsame_toene": 2,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H60": [
+   {
+    "id": "H58",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H63",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.16,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H44",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.161,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H56",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.181,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H61": [
+   {
+    "id": "H62",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H63",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H58",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.198,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H59",
+    "pivot_von": 7,
+    "pivot_nach": 11,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.215,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H62": [
+   {
+    "id": "H61",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H63",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.172,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H70",
+    "pivot_von": 6,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.221,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H64",
+    "pivot_von": 8,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.279,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H63": [
+   {
+    "id": "H61",
+    "pivot_von": 2,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.089,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H58",
+    "pivot_von": 4,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.117,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H60",
+    "pivot_von": 3,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.16,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H62",
+    "pivot_von": 8,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.172,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H64": [
+   {
+    "id": "H65",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H66",
+    "pivot_von": 8,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 3,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.14,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H67",
+    "pivot_von": 8,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.156,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H65": [
+   {
+    "id": "H64",
+    "pivot_von": 3,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H43",
+    "pivot_von": 2,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.08,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H66",
+    "pivot_von": 7,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.122,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H44",
+    "pivot_von": 2,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.128,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H66": [
+   {
+    "id": "H67",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.057,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H64",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.113,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H65",
+    "pivot_von": 1,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.122,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H67": [
+   {
+    "id": "H66",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.057,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H50",
+    "pivot_von": 2,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H64",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.156,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H68": [
+   {
+    "id": "H71",
+    "pivot_von": 8,
+    "pivot_nach": 2,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.141,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H66",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.113,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H67",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.126,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H64",
+    "pivot_von": 1,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.14,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H69": [
+   {
+    "id": "H71",
+    "pivot_von": 8,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H70",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 1,
+    "pivot_nach": 3,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H64",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.255,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H70": [
+   {
+    "id": "H69",
+    "pivot_von": 1,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.085,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H71",
+    "pivot_von": 7,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H62",
+    "pivot_von": 6,
+    "pivot_nach": 6,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.221,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 6,
+    "pivot_nach": 4,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.241,
+    "empfehlung": "Morph"
+   }
+  ],
+  "H71": [
+   {
+    "id": "H69",
+    "pivot_von": 3,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.1,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H68",
+    "pivot_von": 2,
+    "pivot_nach": 8,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 5,
+    "xy_abstand": 0.141,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H70",
+    "pivot_von": 1,
+    "pivot_nach": 7,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 3,
+    "xy_abstand": 0.184,
+    "empfehlung": "Morph"
+   },
+   {
+    "id": "H66",
+    "pivot_von": 7,
+    "pivot_nach": 1,
+    "stimmfuehrungsdistanz": 0,
+    "gemeinsame_toene": 4,
+    "xy_abstand": 0.255,
+    "empfehlung": "Morph"
+   }
+  ]
+ }
+}

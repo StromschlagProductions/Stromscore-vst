@@ -1,0 +1,31 @@
+﻿id;name;von;nach;zustaende;dauer_takte;direkt_gehalten;direkt_bewegt;plausibilitaet;pflicht
+AF01;Einsamkeit → Geborgenheit;H05;H22;Cm(add9) → Cadd9;4.0;7,12,14;3>4;sehr hoch;True
+AF02;Verlust → Hoffnung;H01;H14;C5 → Csus2 → Cadd9;4.0;-5,12,31;24>26;sehr hoch;True
+AF03;Weite Landschaft → Bewegung;H09;H35;Csus2 → Cadd9 → C;4.0;19,24,31;2>4 26>28;hoch;True
+AF04;Kindheitserinnerung → Familienidylle;H41;H24;C/G → Gsus4 → G → C;4.0;4,7,12,19;;hoch;True
+AF05;Melancholie → emotionale Wärme;H06;H21;Cm9 → Cm(add9) → Cadd9;4.0;12,14,19;3>4 10>7;sehr hoch;True
+AF06;Pastorale Ruhe → kindliches Abenteuer;H25;H50;C6/9 → Cadd9 → C;4.0;4,7;2>0 9>12 12>16;hoch;True
+AF07;Heimkehr → große emotionale Auflösung;H64;H71;Gsus4 → G7 → C6/9;2.0;2,7,12;19>21;sehr hoch;True
+AF08;Intime Klaviermusik → orchestrale Entwicklung;H21;H70;Cadd9 → Fadd9 → Gsus4 → C;4.0;4,7,12,19;14>16;hoch;True
+AF09;Ruhige Bordunharmonik → lyrische Bassbewegung;H18;H15;C6 → C → G/D → C/E;4.0;12,16;7>4 9>7;hoch;True
+AF10;Offene Quinten → warme ausformulierte Akkorde;H12;H22;C5 → Csus2 → Cadd9;4.0;0,7,19;12>14;sehr hoch;True
+AF11;Moll-Plagalharmonik → hymnische Erhebung;H38;H70;Fm6 → C/G → Gsus4 → C;4.0;12;5>4 8>7 14>16;hoch;True
+AF12;Unsicherheit → Entschlossenheit;H33;H60;Cm(add9) → A♭ → B♭ → C;4.0;7,12;3>0 14>16;hoch;True
+AF13;Persönliche Krise → emotionale Überwindung;H52;H61;Cm → A♭ → E → C;4.0;0,7,12,19;15>16;hoch;True
+AF14;Prärie → Morgendämmerung;H09;H10;Csus2 → Cadd9;4.0;2,19,24,26,31;;sehr hoch;False
+AF15;Landstraße → Zugfenster;H05;H36;Cm → Cm(add9) → Cadd9;4.0;7,12;3>2 15>14;hoch;False
+AF16;Kleinstadt → unheimliche Kleinstadt;H45;H28;C → C+ → E/C;4.0;4;7>8 12>11 19>20;mittel;False
+AF17;Zweifel → innerer Konflikt;H33;H32;Fm → A♭maj7;2.0;8,12;5>3 17>15;hoch;False
+AF18;Gefahr → Abenteuer;H55;H58;Cm → B♭ → C;4.0;0,7,12,19;15>16;hoch;False
+AF19;Abenteuer → Triumph;H58;H69;B♭ → F → C;4.0;;-7>-5 2>0 5>4 10>12;sehr hoch;False
+AF20;Sturm → Kampf um die Farm;H56;H63;A♭ → B♭ → C;4.0;0,12;8>7 15>16;hoch;False
+AF21;Uhr im Flur → Verfolgung;H29;H57;Cm → E♭m;2.0;15;0>-2 7>6 12>10 19>18;hoch;False
+AF22;Flussnebel → Abendlicht;H20;H18;Dadd9/C → Cmaj7 → C6;4.0;9,16,21;2>0 6>7;sehr hoch;False
+AF23;Kornfeld → Würde;H13;H42;Csus2/G → Gsus4 → C;4.0;7,12,19;2>4;hoch;False
+AF24;Leere Straße → Schicksal;H28;H52;Cm → A♭ → D♭/F;4.0;;3>5 7>8 12>13 19>20;mittel;False
+AF25;Veranda → Kleinstadt;H22;H45;C → Am7 → Dm7 → G7;4.0;7,19;4>5 12>11;hoch;False
+AF26;Lamento → Versöhnung;H03;H65;A♭maj7 → Fmaj9 → C/E → Cadd9;4.0;12;3>2 8>7 19>16;hoch;False
+AF27;Würde → Heimkehr;H42;H64;Am → F → Fm → C/G;4.0;0,16;9>7 21>19;sehr hoch;False
+AF28;Schaukelstuhl → Album der Großeltern;H23;H39;Am → Am7 → Dm7 → G7;4.0;;4>5 9>7 12>11 21>19;hoch;False
+AF29;Unheimliches Kinderlied → Sommernachmittag (Rückweg);H31;H25;C/F♯ → C → C6/9;4.0;4,7,12;19>21;mittel;False
+AF30;Entdeckung → Überwindung;H49;H61;Cmaj7 → E → A♭ → C;4.0;0,7,16;11>12;hoch;False

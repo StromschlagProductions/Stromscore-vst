@@ -1,0 +1,41 @@
+﻿id;name;profil;raster;zeitart;periode;wiederkehr_takte;spuren;hauptakzente;voraussetzung;stufe;sicherheit
+R01;Prärie-Atem;A;16;4/4;32;2;Lange Fläche;0;Akkordwechsel nicht öfter als alle 2 Takte;A;A
+R02;Quint-Bordun;A;16;4/4;64;4;Langer Bass,Lange Fläche;0;Pedalmodelle oder Wechsel alle 4 Takte;A;B
+R03;Fernruf;A;16;4/4;64;4;Gegenstimme;8;beliebiger Akkordwechsel;A;B
+R04;Weiter Himmel;A;16;4/4;64;4;Lange Fläche,Tupfer;0;beliebiger Akkordwechsel;A;A
+R05;Pastoraler Bass;A;16;4/4;32;2;Langer Bass;0;beliebiger Akkordwechsel;A;A
+R06;Dezimenbass;A;16;4/4;16;1;Kurzer Bass,Gegenstimme;0;beliebiger Akkordwechsel;A;A
+R07;Stufenbass;A;16;4/4;16;1;Kurzer Bass;0;beliebiger Akkordwechsel;A;A
+R08;Einzelne Klaviertöne;A;16;4/4;32;2;Arpeggio;0;beliebiger Akkordwechsel;A;B
+R09;Klavier-Wiege;A;16;4/4;16;1;Arpeggio,Kurzer Bass;0;beliebiger Akkordwechsel;A;A
+R10;Klavier-Ballade (synkopiert);A;16;4/4;16;1;Kurze Fläche,Langer Bass;0;beliebiger Akkordwechsel;A;A
+R11;Klavierteppich;A;16;4/4;32;2;Arpeggio;0,16;beliebiger Akkordwechsel;A;B
+R12;Weiche 3+3+2-Gruppen;A;16;4/4;16;1;Arpeggio;0;beliebiger Akkordwechsel;A;A
+R13;Gitarren-Picking;A;16;4/4;16;1;Kurzer Bass,Arpeggio;0;beliebiger Akkordwechsel;A;B
+R14;Sanfter Gitarrenanschlag;A;16;4/4;16;1;Kurze Fläche;0;beliebiger Akkordwechsel;A;A
+R15;Harfenwelle;A;16;4/4;16;1;Arpeggio;0;beliebiger Akkordwechsel;A;A
+R16;Synthesizer-Puls;A;16;4/4;16;1;Kurze Fläche;0;beliebiger Akkordwechsel;A;B
+R17;Atmende Gegenstimme;A;16;4/4;32;2;Gegenstimme;0;beliebiger Akkordwechsel;B;B
+R18;Fernes Grollen;A;16;4/4;64;4;Drums;0;beliebiger Akkordwechsel;A;A
+R19;Veranda-Walzer (3/4-Zyklus);A;16;Zyklus 3/4;12;3;Kurzer Bass,Kurze Fläche;0;Akkordwechsel ≥ 1 Takt;B;B
+R20;Wiege (6/8-Gefühl);A;12;6/8-Gefühl;12;1;Arpeggio,Langer Bass;0;beliebiger Akkordwechsel;A;A
+R21;Harfentriolen;A;12;Triolen;12;1;Arpeggio;0;beliebiger Akkordwechsel;A;A
+R22;Klavier gegen den Takt (5/8-Zyklus);A;16;Zyklus 5/8;10;5;Arpeggio;0;Akkordwechsel ≥ 1 Takt;B;D
+R23;Folk-Schaukel;A;16;4/4;16;1;Kurzer Bass,Kurze Fläche;0;beliebiger Akkordwechsel;A;A
+R24;Kinder-Pizzicato;A;16;4/4;16;1;Kurzer Bass;0;beliebiger Akkordwechsel;A;A
+R25;Holzbläser-Staccato;A;16;4/4;16;1;Gegenstimme;4;beliebiger Akkordwechsel;A;A
+R26;Kleinstadt-Schritt;A;16;4/4;16;1;Kurzer Bass,Kurze Fläche,Drums;0;beliebiger Akkordwechsel;A;A
+R27;Besen-Puls;A;16;4/4;16;1;Drums;4,12;beliebiger Akkordwechsel;A;A
+R28;Aufbruch-Achtel;A;16;4/4;16;1;Kurze Fläche,Langer Bass;0;beliebiger Akkordwechsel;A;A
+R29;Copland-Akzentgruppen;A;16;4/4;16;1;Kurze Fläche,Kurzer Bass;0;beliebiger Akkordwechsel;A;B
+R30;Prärie-Galopp;A;16;4/4;16;1;Kurzer Bass;0;beliebiger Akkordwechsel;B;B
+R31;Abenteuer-Trommel;A;16;4/4;16;1;Drums;0;beliebiger Akkordwechsel;A;A
+R32;Drama-Ostinato;A;16;4/4;16;1;Kurzer Bass;0;beliebiger Akkordwechsel;A;A
+R33;Pauken-Drama;A;16;4/4;32;2;Drums,Langer Bass;0;beliebiger Akkordwechsel;A;A
+R34;Blechruf;A;16;4/4;32;2;Stich;0;beliebiger Akkordwechsel;A;B
+R35;Tiefer Herzschlag;A;16;4/4;16;1;Drums;0;beliebiger Akkordwechsel;A;A
+R36;Uhr im Flur;A;16;4/4;16;1;Drums,Tupfer;0;beliebiger Akkordwechsel;A;A
+R37;Choral in Halben;A;16;4/4;16;1;Lange Fläche,Langer Bass;0;beliebiger Akkordwechsel;A;B
+R38;Choral in Vierteln;A;16;4/4;16;1;Kurze Fläche,Kurzer Bass;0;beliebiger Akkordwechsel;A;B
+R39;Große Auflösung;A;16;4/4;64;4;Lange Fläche,Langer Bass,Drums;0;beliebiger Akkordwechsel;A;A
+R40;Langsame Verdichtung (8 Takte);A;16;4/4;128;8;Arpeggio,Kurzer Bass;112;beliebiger Akkordwechsel;B;D

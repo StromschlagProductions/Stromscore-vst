@@ -1,0 +1,867 @@
+{
+ "T_weite": {
+  "name": "Prärie-Weite",
+  "beschreibung": "Bordun und leere Quinten, weite Lage; ein Solo-Blechbläser oder Holzbläser sehr früh, Schichten kommen einzeln hinzu.",
+  "rollen": {
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.02
+    ],
+    "max": 0.9
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.03,
+     0.12
+    ],
+    "max": 0.6
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.5
+   },
+   "Tupfer": {
+    "ein": [
+     0.05,
+     0.16
+    ],
+    "max": 0.3
+   },
+   "Arpeggio": {
+    "ein": [
+     0.12,
+     0.3
+    ],
+    "max": 0.4
+   },
+   "Drums": {
+    "ein": [
+     0.1,
+     0.3
+    ],
+    "max": 0.25
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.3,
+     0.5
+    ],
+    "max": 0.6
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.32,
+     0.52
+    ],
+    "max": 0.6
+   },
+   "Stich": {
+    "ein": [
+     0.45,
+     0.65
+    ],
+    "max": 0.3
+   }
+  },
+  "instrumentierung": {
+   "Langer Bass": "Kontrabass, tiefe Streicher, Orgelpedal leise",
+   "Lange Fläche": "hohe Streicher in weiter Lage, Synth-Fläche",
+   "Hauptmelodie": "Solo-Trompete (gedämpft oder offen), Solo-Horn, Flöte",
+   "Gegenstimme": "Horn, Klarinette",
+   "Tupfer": "Harfe, Klavier hoch",
+   "Drums": "Pauke weich, große Trommel gedämpft"
+  }
+ },
+ "T_synth": {
+  "name": "Elektronische Felder",
+  "beschreibung": "Synthesizerflächen und ein einzelnes Klavier; Orchester erst bei höherer Intensität (Field-of-Dreams-Prinzip).",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 1.0
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.02
+    ],
+    "max": 0.8
+   },
+   "Arpeggio": {
+    "ein": [
+     0.0,
+     0.1
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.05,
+     0.16
+    ],
+    "max": 0.6
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.08,
+     0.22
+    ],
+    "max": 0.6
+   },
+   "Tupfer": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.3
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.15,
+     0.32
+    ],
+    "max": 0.5
+   },
+   "Drums": {
+    "ein": [
+     0.3,
+     0.5
+    ],
+    "max": 0.3
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.35,
+     0.55
+    ],
+    "max": 0.5
+   },
+   "Stich": {
+    "ein": [
+     0.5,
+     0.7
+    ],
+    "max": 0.2
+   }
+  },
+  "instrumentierung": {
+   "Lange Fläche": "Synth-Pad (warm, langsamer Attack), später Streicher",
+   "Arpeggio": "Klavier, E-Piano",
+   "Hauptmelodie": "Trompete, Shakuhachi-artige Flöte, Klavier",
+   "Kurze Fläche": "Synth-Puls, Streicher leise",
+   "Gegenstimme": "Cello, Horn"
+  }
+ },
+ "T_veranda": {
+  "name": "Veranda-Klavier",
+  "beschreibung": "Intime Klavier- und Kammermusiklage; Bass atmet, Gegenstimme in Cello oder Klarinette.",
+  "rollen": {
+   "Arpeggio": {
+    "ein": [
+     0.0,
+     0.05
+    ],
+    "max": 0.9
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.02
+    ],
+    "max": 0.7
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.3,
+     0.5
+    ],
+    "max": 0.8
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.02,
+     0.1
+    ],
+    "max": 0.7
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.04,
+     0.14
+    ],
+    "max": 0.8
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.08,
+     0.22
+    ],
+    "max": 0.7
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.18,
+     0.36
+    ],
+    "max": 0.7
+   },
+   "Tupfer": {
+    "ein": [
+     0.1,
+     0.25
+    ],
+    "max": 0.3
+   },
+   "Drums": {
+    "ein": [
+     0.3,
+     0.5
+    ],
+    "max": 0.3
+   },
+   "Stich": {
+    "ein": [
+     0.5,
+     0.7
+    ],
+    "max": 0.2
+   }
+  },
+  "instrumentierung": {
+   "Arpeggio": "Klavier",
+   "Kurze Fläche": "Klavier (linke Hand), Gitarre",
+   "Hauptmelodie": "Klavier oben, Oboe, Solo-Violine",
+   "Gegenstimme": "Cello, Klarinette",
+   "Lange Fläche": "Streichquartett, Streicher leise",
+   "Drums": "Besen, weiche Perkussion"
+  }
+ },
+ "T_erinnerung": {
+  "name": "Bittersüße Erinnerung",
+  "beschreibung": "Lyrische Gegenstimmen, offene Schlüsse; Klavier und Streicher, Holzbläser-Soli.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.35,
+     0.55
+    ],
+    "max": 0.8
+   },
+   "Arpeggio": {
+    "ein": [
+     0.02,
+     0.1
+    ],
+    "max": 0.7
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.03,
+     0.14
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.8
+   },
+   "Tupfer": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.3
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.22,
+     0.42
+    ],
+    "max": 0.6
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.28,
+     0.48
+    ],
+    "max": 0.5
+   },
+   "Drums": {
+    "ein": [
+     0.4,
+     0.62
+    ],
+    "max": 0.3
+   },
+   "Stich": {
+    "ein": [
+     0.5,
+     0.7
+    ],
+    "max": 0.2
+   }
+  },
+  "instrumentierung": {
+   "Gegenstimme": "Cello, Englischhorn, Horn",
+   "Hauptmelodie": "Oboe, Klarinette, Solo-Violine, Klavier",
+   "Arpeggio": "Klavier, Harfe",
+   "Lange Fläche": "Streicher"
+  }
+ },
+ "T_folk": {
+  "name": "Dezente Folk-Wärme",
+  "beschreibung": "Akustische Gitarre, Flöte, Akkordeon oder Mundharmonika sparsam; Pizzicato-Bass; kein Country-Backbeat.",
+  "rollen": {
+   "Arpeggio": {
+    "ein": [
+     0.0,
+     0.06
+    ],
+    "max": 0.8
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.02,
+     0.1
+    ],
+    "max": 0.8
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.04
+    ],
+    "max": 0.6
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.6
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.05,
+     0.16
+    ],
+    "max": 0.8
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.12,
+     0.28
+    ],
+    "max": 0.7
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.1,
+     0.25
+    ],
+    "max": 0.6
+   },
+   "Tupfer": {
+    "ein": [
+     0.1,
+     0.25
+    ],
+    "max": 0.4
+   },
+   "Drums": {
+    "ein": [
+     0.25,
+     0.45
+    ],
+    "max": 0.4
+   },
+   "Stich": {
+    "ein": [
+     0.55,
+     0.75
+    ],
+    "max": 0.2
+   }
+  },
+  "instrumentierung": {
+   "Arpeggio": "akustische Gitarre (Picking), Harfe",
+   "Kurzer Bass": "Kontrabass pizzicato, Gitarren-Bass",
+   "Hauptmelodie": "Flöte, Fiddle sehr sparsam, Mundharmonika dezent",
+   "Gegenstimme": "Akkordeon, Harmonium, Klarinette",
+   "Kurze Fläche": "Gitarre (Anschlag), Streicher pizz.",
+   "Drums": "Besen, Shaker"
+  }
+ },
+ "T_kleinstadt": {
+  "name": "Kleinstadt und Kinder",
+  "beschreibung": "Staccato-Holzbläser, Pizzicato, Klavier; Humor und Neugier, leichte Perkussion.",
+  "rollen": {
+   "Kurzer Bass": {
+    "ein": [
+     0.15,
+     0.3
+    ],
+    "max": 0.9
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.15,
+     0.3
+    ],
+    "max": 0.8
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.18,
+     0.34
+    ],
+    "max": 0.7
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.2,
+     0.36
+    ],
+    "max": 0.8
+   },
+   "Tupfer": {
+    "ein": [
+     0.12,
+     0.26
+    ],
+    "max": 0.6
+   },
+   "Arpeggio": {
+    "ein": [
+     0.1,
+     0.26
+    ],
+    "max": 0.6
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.5,
+     0.75
+    ],
+    "max": 0.6
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.25,
+     0.4
+    ],
+    "max": 0.6
+   },
+   "Drums": {
+    "ein": [
+     0.28,
+     0.45
+    ],
+    "max": 0.5
+   },
+   "Stich": {
+    "ein": [
+     0.4,
+     0.58
+    ],
+    "max": 0.4
+   }
+  },
+  "instrumentierung": {
+   "Kurzer Bass": "Pizzicato-Bässe, Fagott",
+   "Gegenstimme": "Klarinette, Piccolo, Oboe staccato",
+   "Hauptmelodie": "Flöte, Violinen, Blockflöte",
+   "Tupfer": "Glockenspiel, Xylophon, Zimbal",
+   "Drums": "Besen, Holzblock, Triangel",
+   "Stich": "Xylophon, kleiner Orchesterakzent"
+  }
+ },
+ "T_unheimlich": {
+  "name": "Unheimliche Kleinstadt",
+  "beschreibung": "Dünne Fläche, einzelne Klaviertöne in tiefer Lage, Uhrticken und Herzschlag; Synth-Dröhnen.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.7
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.02
+    ],
+    "max": 0.8
+   },
+   "Drums": {
+    "ein": [
+     0.04,
+     0.16
+    ],
+    "max": 0.5
+   },
+   "Tupfer": {
+    "ein": [
+     0.06,
+     0.18
+    ],
+    "max": 0.5
+   },
+   "Arpeggio": {
+    "ein": [
+     0.1,
+     0.25
+    ],
+    "max": 0.5
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.14,
+     0.3
+    ],
+    "max": 0.6
+   },
+   "Stich": {
+    "ein": [
+     0.2,
+     0.4
+    ],
+    "max": 0.5
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.25,
+     0.45
+    ],
+    "max": 0.6
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.3,
+     0.48
+    ],
+    "max": 0.5
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.4,
+     0.6
+    ],
+    "max": 0.4
+   }
+  },
+  "instrumentierung": {
+   "Lange Fläche": "Synth-Dröhnen, Streicher sul tasto",
+   "Langer Bass": "Kontrabass, Synth-Sub",
+   "Drums": "Holzblock (Uhr), große Trommel (Herzschlag)",
+   "Tupfer": "verstimmtes Klavier, Celesta tief",
+   "Gegenstimme": "Bassklarinette, Bratsche",
+   "Stich": "Klavier-Cluster, Harfen-Bisbigliando"
+  }
+ },
+ "T_aufbruch": {
+  "name": "Aufbruch und Abenteuer",
+  "beschreibung": "Streicherachtel, Copland-Akzente, Blechrufe, Trommeln; Optimismus ohne Western-Klischee.",
+  "rollen": {
+   "Kurze Fläche": {
+    "ein": [
+     0.25,
+     0.42
+    ],
+    "max": 1.0
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.25,
+     0.42
+    ],
+    "max": 0.9
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.55,
+     0.8
+    ],
+    "max": 0.7
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "aus": [
+     0.4,
+     0.6
+    ],
+    "max": 0.7
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.3,
+     0.48
+    ],
+    "max": 0.9
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.38,
+     0.55
+    ],
+    "max": 0.7
+   },
+   "Arpeggio": {
+    "ein": [
+     0.15,
+     0.32
+    ],
+    "max": 0.6
+   },
+   "Drums": {
+    "ein": [
+     0.4,
+     0.58
+    ],
+    "max": 0.9
+   },
+   "Stich": {
+    "ein": [
+     0.45,
+     0.62
+    ],
+    "max": 0.8
+   },
+   "Tupfer": {
+    "ein": [
+     0.3,
+     0.48
+    ],
+    "max": 0.4
+   }
+  },
+  "instrumentierung": {
+   "Kurze Fläche": "Streicher spiccato/détaché",
+   "Kurzer Bass": "Celli/Bässe, Fagott",
+   "Hauptmelodie": "Hörner, Trompete, Violinen",
+   "Stich": "Blech, Xylophon",
+   "Drums": "kleine Trommel, große Trommel, Becken",
+   "Arpeggio": "Harfe, Klavier"
+  }
+ },
+ "T_drama": {
+  "name": "Schicksal und Gefahr",
+  "beschreibung": "Tiefe Ostinati, Pauken, schwere Streicher; Blech als Klage oder Warnung.",
+  "rollen": {
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 1.0
+   },
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.4,
+     0.55
+    ],
+    "max": 1.0
+   },
+   "Drums": {
+    "ein": [
+     0.42,
+     0.58
+    ],
+    "max": 1.0
+   },
+   "Stich": {
+    "ein": [
+     0.48,
+     0.64
+    ],
+    "max": 0.8
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.5,
+     0.65
+    ],
+    "max": 0.8
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.45,
+     0.62
+    ],
+    "max": 0.9
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.55,
+     0.72
+    ],
+    "max": 0.7
+   },
+   "Arpeggio": {
+    "ein": [
+     0.6,
+     0.78
+    ],
+    "max": 0.5
+   },
+   "Tupfer": {
+    "ein": [
+     0.5,
+     0.68
+    ],
+    "max": 0.3
+   }
+  },
+  "instrumentierung": {
+   "Langer Bass": "Kontrabässe, Tuba, Synth-Sub",
+   "Kurzer Bass": "Celli/Bässe, Fagotte",
+   "Drums": "Pauken, große Trommel, Tamtam",
+   "Stich": "Hörner, Posaunen",
+   "Hauptmelodie": "Streicher unisono, Hörner",
+   "Lange Fläche": "Streichertremolo (als Fläche gespielt)"
+  }
+ },
+ "T_hymnus": {
+  "name": "Hymnus und Erfüllung",
+  "beschreibung": "Choralsatz, der sich mit der Intensität öffnet: von Streichern leise bis Blechchoral und Tutti.",
+  "rollen": {
+   "Lange Fläche": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 1.0
+   },
+   "Langer Bass": {
+    "ein": [
+     0.0,
+     0.0
+    ],
+    "max": 0.9
+   },
+   "Hauptmelodie": {
+    "ein": [
+     0.3,
+     0.46
+    ],
+    "max": 1.0
+   },
+   "Kurze Fläche": {
+    "ein": [
+     0.35,
+     0.52
+    ],
+    "max": 0.9
+   },
+   "Gegenstimme": {
+    "ein": [
+     0.4,
+     0.56
+    ],
+    "max": 0.8
+   },
+   "Kurzer Bass": {
+    "ein": [
+     0.45,
+     0.6
+    ],
+    "max": 0.8
+   },
+   "Arpeggio": {
+    "ein": [
+     0.45,
+     0.62
+    ],
+    "max": 0.6
+   },
+   "Drums": {
+    "ein": [
+     0.5,
+     0.66
+    ],
+    "max": 0.9
+   },
+   "Tupfer": {
+    "ein": [
+     0.5,
+     0.66
+    ],
+    "max": 0.4
+   },
+   "Stich": {
+    "ein": [
+     0.58,
+     0.76
+    ],
+    "max": 0.6
+   }
+  },
+  "instrumentierung": {
+   "Lange Fläche": "Streicher, Orgel, Chor „ah“ optional",
+   "Hauptmelodie": "Trompete, Horn, Violinen",
+   "Gegenstimme": "Hörner, Posaunen",
+   "Drums": "Pauke, Becken, große Trommel",
+   "Arpeggio": "Harfe, Klavier",
+   "Stich": "Blechakkorde"
+  }
+ }
+}

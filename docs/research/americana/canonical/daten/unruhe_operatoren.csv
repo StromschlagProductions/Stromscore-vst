@@ -1,0 +1,15 @@
+﻿id;name;band_von;band_bis;stufe;regel
+AU01;Bitterer Farbton;5;25;A;"Zwilling „leicht“ eines warmen Modells wird mit wachsendem Anteil eingeblendet (je Akkord genau ein verschobener Ton, z. B. 5→♯5, 9→♭9, 6→♭6; siehe Zwillingsdaten)."
+AU02;Erinnerung verdunkelt sich;10;35;A;Dur-Akkorde der Periode werden von hinten nach vorn durch ihre Moll-Variante ersetzt (P-Transformation, vorberechnet: Zwillingsoperation 3>♭3). Bei UNRUHE 10 nur der letzte Akkord der Periode, bei 35 alle außer dem ersten.
+AU03;Sinkende Innenstimme;15;40;A;Eine Innenstimme der Langen Fläche sinkt über die Periode chromatisch (1–7–♭7–6 bzw. 5–♭5) und kehrt nicht zurück.
+AU04;Bedrohter Zwilling „stark“;30;60;A;"Zwilling „stark“ (zwei verschobene Töne je Akkord) wird eingeblendet; Register, Rolle und Rhythmus bleiben identisch."
+AU05;Verstimmtes Klavier;30;60;B;Arpeggio und Tupfer erhalten pro Anschlag mit wachsender Wahrscheinlichkeit einen zweiten, sehr leisen Ton einen Halbton tiefer (nie im Bass). Die Rolle wird nicht aktiviert, wenn sie stumm ist.
+AU06;Instabiler Bass;40;70;A;"Langer bzw. Kurzer Bass weicht auf schwachen Zählzeiten zum Tritonus oder zur kleinen None über dem Grundton aus; Oberstimmen bleiben unverändert."
+AU07;Hexatonischer Pol-Einschub;45;70;B;"Ein Akkord der Periode (nie der erste) wird durch seinen hexatonischen Pol ersetzt (Dur ↔ Moll eine große Terz tiefer: C → as-Moll; c-Moll → E-Dur)."
+AU08;Tritonus-Pedal;50;75;B;"Langer Bass wechselt auf die übermäßige Quarte unter der Tonika (vgl. Modell „Unheimliches Kinderlied“); Oberstimmen bleiben."
+AU09;Dissonante Innenstimme;55;80;A;Die Lange Fläche erhält zusätzlich die kleine None über dem Bass bzw. die große Septime über Moll-Klängen als liegende Reibung.
+AU10;Dreier gegen Vierer;60;85;B;Wenn Bass oder Tupfer aktiv sind: walzer_veranda bzw. zyklus_5_klavier läuft mit halber Velocity zusätzlich. Keine Rolle wird erzwungen.
+AU11;Bitonale Schicht;70;90;C;Kurze Fläche (falls aktiv) spielt einen Dur-Dreiklang auf Grundton+6 parallel.
+AU12;Verzerrtes Wiegenlied;55;85;B;"Ein aktives Motiv der Hauptmelodie oder des Tupfers erscheint in Augmentation (O06) über dem Zwilling „stark“; je Takt wird ein Ton um einen Halbton verschoben (O12). Die Melodie bleibt erkennbar, kämpft sich aber durch die fremde Harmonie."
+AU13;Jahrmarktsschatten;65;90;C;Wenn Kurze Fläche oder Tupfer aktiv sind: eine Walzerschicht (Zyklus 3/4) mit Akkorden einen Halbton über der Harmonie, sehr leise – Kalliope-/Drehorgel-Assoziation. Keine Rolle wird erzwungen.
+AU14;RISS (vorhandene Engine-Funktion);80;100;A;Bestehende RISS-Funktion der Engine bleibt unverändert. Empfehlung: Tonmaterial aus dem Zwilling „stark“ beziehen.
