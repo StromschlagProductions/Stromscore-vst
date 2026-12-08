@@ -1,0 +1,59 @@
+Test project /workspace/work/stromscore-4-build
+    Start 29: MusicalTransitionData
+1/8 Test #29: MusicalTransitionData ............   Passed    4.34 sec
+    Start 42: AmericanaData
+2/8 Test #42: AmericanaData ....................   Passed    0.92 sec
+    Start 43: MusicalQualityRevision
+Could not find executable /workspace/work/stromscore-4-build/QualityRevisionTests
+Looked in the following places:
+/workspace/work/stromscore-4-build/QualityRevisionTests
+/workspace/work/stromscore-4-build/QualityRevisionTests
+/workspace/work/stromscore-4-build/Release/QualityRevisionTests
+/workspace/work/stromscore-4-build/Release/QualityRevisionTests
+/workspace/work/stromscore-4-build/Debug/QualityRevisionTests
+/workspace/work/stromscore-4-build/Debug/QualityRevisionTests
+/workspace/work/stromscore-4-build/MinSizeRel/QualityRevisionTests
+/workspace/work/stromscore-4-build/MinSizeRel/QualityRevisionTests
+/workspace/work/stromscore-4-build/RelWithDebInfo/QualityRevisionTests
+/workspace/work/stromscore-4-build/RelWithDebInfo/QualityRevisionTests
+/workspace/work/stromscore-4-build/Deployment/QualityRevisionTests
+/workspace/work/stromscore-4-build/Deployment/QualityRevisionTests
+/workspace/work/stromscore-4-build/Development/QualityRevisionTests
+/workspace/work/stromscore-4-build/Development/QualityRevisionTests
+workspace/work/stromscore-4-build/QualityRevisionTests
+workspace/work/stromscore-4-build/QualityRevisionTests
+workspace/work/stromscore-4-build/Release/QualityRevisionTests
+workspace/work/stromscore-4-build/Release/QualityRevisionTests
+workspace/work/stromscore-4-build/Debug/QualityRevisionTests
+workspace/work/stromscore-4-build/Debug/QualityRevisionTests
+workspace/work/stromscore-4-build/MinSizeRel/QualityRevisionTests
+workspace/work/stromscore-4-build/MinSizeRel/QualityRevisionTests
+workspace/work/stromscore-4-build/RelWithDebInfo/QualityRevisionTests
+workspace/work/stromscore-4-build/RelWithDebInfo/QualityRevisionTests
+workspace/work/stromscore-4-build/Deployment/QualityRevisionTests
+workspace/work/stromscore-4-build/Deployment/QualityRevisionTests
+workspace/work/stromscore-4-build/Development/QualityRevisionTests
+workspace/work/stromscore-4-build/Development/QualityRevisionTests
+Unable to find executable: /workspace/work/stromscore-4-build/QualityRevisionTests
+3/8 Test #43: MusicalQualityRevision ...........***Not Run   0.00 sec
+    Start 44: MusicalQualityRevisionData
+4/8 Test #44: MusicalQualityRevisionData .......   Passed    0.21 sec
+    Start 45: AmericanaProduction
+5/8 Test #45: AmericanaProduction ..............   Passed   10.61 sec
+    Start 46: XmasData
+6/8 Test #46: XmasData .........................   Passed    0.64 sec
+    Start 48: XmasProduction
+7/8 Test #48: XmasProduction ...................***Failed    0.01 sec
+/workspace/work/stromscore-final/Tests/XmasTests.cpp:18: !g->layerBinding(s)
+
+    Start 49: ShoreProduction
+8/8 Test #49: ShoreProduction ..................   Passed    7.79 sec
+
+75% tests passed, 2 tests failed out of 8
+
+Total Test time (real) =  24.52 sec
+
+The following tests FAILED:
+	 43 - MusicalQualityRevision (Not Run)
+	 48 - XmasProduction (Failed)
+Errors while running CTest

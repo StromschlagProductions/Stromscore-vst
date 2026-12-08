@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="8"
+	failures="1"
+	disabled="0"
+	skipped="1"
+	hostname="765a1f6c736e"
+	time="24"
+	timestamp="2026-12-08T16:26:59"
+	>
+	<testcase name="MusicalTransitionData" classname="MusicalTransitionData" time="4.33832" status="run">
+		<properties/>
+		<system-out>....................................................
+----------------------------------------------------------------------
+Ran 52 tests in 4.194s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="AmericanaData" classname="AmericanaData" time="0.918433" status="run">
+		<properties/>
+		<system-out>...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.770s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="MusicalQualityRevision" classname="MusicalQualityRevision" time="0" status="notrun">
+		<skipped message="Unable to find executable"/>
+		<properties/>
+		<system-out>Unable to find executable: /workspace/work/stromscore-4-build/QualityRevisionTests</system-out>
+	</testcase>
+	<testcase name="MusicalQualityRevisionData" classname="MusicalQualityRevisionData" time="0.208863" status="run">
+		<properties/>
+		<system-out>.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.104s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="AmericanaProduction" classname="AmericanaProduction" time="10.6123" status="run">
+		<properties/>
+		<system-out>Natural exact-anchor source cases=213 (71 harmonies, original/mild/strong Z), source cells=121010,121020,121084,121093,121094,121101,121102,121114,121124,121133,121134,121141,121154,121161,121191,121193,121202,121204,121214,121224,121231,121233,121261,121263,121281,121282,121291,121293,121303,121323,121332,121370,121372,121381,121510,121520,121593,121594,121614,121633,121634,121654,121761,121763,123014,123017, motif sources=122001,122005,122006,122018,122023,122025,122026,122030,
+Natural UNRUHE0 morph paths=18 preferred actual bass attacks=468 preferred actual AR attacks=999
+actual figure IDs=121010,121084,121101,121102,121114,121124,121133,121134,121141,121154,121161,121191,121193,121214,121224,121231,121233,121281,121282,121291,121293,121303,121323,121332,121370,121372,121381,121510,121552,121614,121633,121634,121654,123014,123017, actual motif IDs=122001,122006,122018,122023,122026,122030,
+Americana natural production grid: 180 positions, all audible; quiet=15 actual rhythm figures=35 actual motif sources=...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="XmasData" classname="XmasData" time="0.636835" status="run">
+		<properties/>
+		<system-out>..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.514s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="XmasProduction" classname="XmasProduction" time="0.00624244" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>/workspace/work/stromscore-final/Tests/XmasTests.cpp:18: !g-&gt;layerBinding(s)
+</system-out>
+	</testcase>
+	<testcase name="ShoreProduction" classname="ShoreProduction" time="7.78548" status="run">
+		<properties/>
+		<system-out>actual figure IDs=101010,101032,101065,101081,101083,101154,101174,101203,101223,101244,101273,101293,101313,101344,101362,101374, actual motif IDs=102001,102006,102009,102023,102031,
+Shore natural production grid: 126 positions, all audible; quiet=18 actual rhythm figures=16 actual motif sources=5 roles=2677,3858,679,1004,2371,88,481,280,708,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+</system-out>
+	</testcase>
+</testsuite>
