@@ -79,12 +79,13 @@ int layerPitch(const composition::LayerAttack& hit,const Chord& c,const Settings
   const auto mask=layerChordMask(c,s);for(int d:{4,3,5,2,7})if(mask&composition::pitchBit(s.key+bass+d))return s.key+bass+d+hit.pitch;
   return -1000;
  }
- if(hit.reference==R::bassFifth){
+ if(hit.reference==R::bassFifth||hit.reference==R::nearestBassFifth){
   const auto* binding=layerBinding(s);const auto pos=locate(at);
   const int bass=binding?binding->bassNotes[pos.chordIdx]:36+bassRoot(c);
   int best=-1,cost=1000;for(int n=0;n<shape.n;++n)for(int octave=-1;octave<=2;++octave){
    const int pitch=36+c.root+shape.iv[n]+12*octave,delta=pitch-(bass+7);
-   if(delta>=0&&delta<cost){best=pitch;cost=delta;}}
+   const bool nearest=hit.reference==R::nearestBassFifth;const int distance=nearest?std::abs(delta):delta;
+   if((nearest||delta>=0)&&(distance<cost||(nearest&&distance==cost&&pitch<best))){best=pitch;cost=distance;}}
   return s.key+(best>=0?best:bass);
  }
  if(hit.reference==R::chordThird){

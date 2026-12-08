@@ -67,7 +67,7 @@ def outputs():
    for e in ev:
     fn=e['tonfunktion'];ref='root';pitch=0;function='A';target=-1
     if fn.startswith('B'):ref='bass';pitch=int(fn[1:]or'0')
-    elif fn=='Q':ref='bassFifth'
+    elif fn=='Q':ref='nearestBassFifth'
     elif fn.startswith('T'):ref='bassThird';pitch=12+int(fn[1:]or'0')
     elif fn=='V':ref='chord'
     elif fn=='V-':ref='chordWithoutTop'

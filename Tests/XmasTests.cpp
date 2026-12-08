@@ -15,7 +15,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static void rootBassContract(){
   Settings s;selectStyle(s,ProfileId::xmas);s.key=0;s.x=.6f;s.y=.2f;s.z=0;s.variety=0;s.automaticDevelopment=true;
   auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();g->process({true,0,100,48000},s,64,*out);g->musicalMorph={};g->current=wendungIndex(GenreScore,static_cast<WendungId>(110046),ProfileId::xmas);g->style=g->current;g->cur=&s;
-  CHECK(g->W().n==9);CHECK(!g->layerBinding(s));CHECK(g->W().ch[3].barDivisor==2);
+  CHECK(g->W().n==9);{LayerAttack q;q.reference=PitchReference::nearestBassFifth;CHECK(g->layerPitch(q,{0,Colour0_4_6,1,0},s,OutBassShort,Tick{})==42);CHECK(g->layerPitch(q,{0,Maj,1,0},s,OutBassShort,Tick{})==43);q.reference=PitchReference::bassFifth;CHECK(g->layerPitch(q,{0,Colour0_4_6,1,0},s,OutBassShort,Tick{})==48);}CHECK(!g->layerBinding(s));CHECK(g->W().ch[3].barDivisor==2);
   for(const auto& h:harmonyTemplates)if(h.colours>=0){auto w=playbackTemplate(int(&h-harmonyTemplates.data()));
    for(float z:{0.f,.2f,.6f}){const auto& c=preparedColour(w,z);CHECK(c.id==w.id&&c.n==w.n);
     for(int i=0;i<c.n;++i){CHECK(c.ch[i].root==w.ch[i].root&&c.ch[i].bass==w.ch[i].bass&&sameChordSpan(c.ch[i],w.ch[i]));const auto& v=sourceVoicing(h,i,c.ch[i].type);unsigned heard=0;for(int n=0;n<v.count;++n)heard|=pitchBit(v.notes[n]);unsigned expected=0;const auto& shape=kShapes[c.ch[i].type];for(int n=0;n<shape.n;++n)expected|=pitchBit(c.ch[i].root+shape.iv[n]);CHECK(heard==expected);}

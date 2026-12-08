@@ -3,7 +3,7 @@
 namespace stromscore::composition {
 // Musical target kinds, never channel numbers or external patch identities.
 enum class FigurePart { harmonyLong,harmonyShort,bassLong,bassShort,movement,impulse,effect,dialog,melody };
-enum class PitchReference { fixed,root,bass,fifth,octave,chord,brokenChord,voicingTone,bassFifth,chordThird,chordWithoutTop,bassThird,voicingNeighbor };
+enum class PitchReference { fixed,root,bass,fifth,octave,chord,brokenChord,voicingTone,bassFifth,chordThird,chordWithoutTop,bassThird,voicingNeighbor,nearestBassFifth };
 struct ToneIntent { char function='A'; int resolution=-1,targetEvent=-1; };
 struct LayerAttack { Tick at{},duration{};int pitch=0,velocity=72;PitchReference reference=PitchReference::fixed;ToneIntent intent; };
 struct LayerFigure {
