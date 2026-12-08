@@ -35,7 +35,7 @@ struct CustomIdentity {
 inline uint64_t customFamilyHash(const CustomIdentity& f)
 {
     MaterialHash h;h.add(f.sourceSignature);h.add(static_cast<int>(f.idea.profile));h.add(f.idea.custom);h.add(static_cast<int>(f.idea.harmony));
-    for(int i=0;i<f.harmony.count;++i){const auto& c=f.harmony.chords[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);}
+    for(int i=0;i<f.harmony.count;++i){const auto& c=f.harmony.chords[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);if(c.barDivisor!=1){h.add(-1900);h.add(c.barDivisor);}}
     // Existing identities retain their hashes when no derived-colour proof exists.
     for(int i=0;i<f.harmony.count;++i)if(const auto family=f.harmony.colourFamilies[i]){h.add(0x434f4c52);h.add(i);
         // Persisted identities refer to stable family names, never array order.

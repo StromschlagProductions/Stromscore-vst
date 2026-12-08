@@ -9,7 +9,7 @@ composition::MaterialUse experienceHarmony;
 static uint64_t developmentHarmonyContent(const Wendung& w,const Settings& s)
 {
     composition::MaterialHash h;h.add(w.n);h.add(static_cast<int>(w.coloration));
-    for(int i=0;i<w.n;++i){const auto& c=w.ch[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);}
+    for(int i=0;i<w.n;++i){const auto& c=w.ch[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);if(c.barDivisor!=1){h.add(-1900);h.add(c.barDivisor);}}
     if(const auto* source=findHarmonyTemplate(w.id)){
         h.add(source->tonality.center);h.add(static_cast<int>(source->tonality.mode));
         for(int i=0;i<source->count;++i){const auto& v=source->voicings[i];h.add(v.count);h.add(v.heldCount);

@@ -170,7 +170,7 @@ static bool sameFavoriteHarmony(const composition::CustomIdentity& a,const compo
     if(!a.valid()||!b.valid()||a.idea.profile!=b.idea.profile||a.harmony.source!=b.harmony.source
         ||a.harmony.count!=b.harmony.count||a.sourceSignature!=b.sourceSignature)return false;
     for(int i=0;i<b.harmony.count;++i){const auto& x=a.harmony.chords[i];const auto& y=b.harmony.chords[i];
-        if(x.root!=y.root||x.type!=y.type||x.bass!=y.bass||x.bars!=y.bars)return false;}
+        if(x.root!=y.root||x.type!=y.type||x.bass!=y.bass||!sameChordSpan(x,y))return false;}
     return true;
 }
 static bool sameFavoriteCarrier(int output,const composition::CustomIdentity& a,const composition::CustomIdentity& b)

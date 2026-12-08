@@ -702,7 +702,7 @@ private:
             stromscore::chordName (tonic, w.ch[c].root, w.ch[c].type, chord, 96);
             t << (c > 0 ? " → " : "") << u8 (chord);
             if (w.ch[c].bass >= 0) t << " / Bass " << StromscoreProcessor::keyNames()[(tonic + w.ch[c].bass) % 12];
-            t << " (" << w.ch[c].bars << (w.ch[c].bars == 1 ? " Takt)" : " Takte)");
+            t << " (" << juce::String(static_cast<double>(w.ch[c].bars)/w.ch[c].barDivisor,w.ch[c].barDivisor==1?0:1) << (w.ch[c].bars == w.ch[c].barDivisor ? " Takt)" : " Takte)");
         }
         t << "\n\nIdee und Bezug:\n" << u8 (info.idea) << "\n\nInstrumentierung:\n" << u8 (info.instruments);
         t << "\n\nAuto-Muster:\nFläche: " << StromscoreProcessor::padPatternNames()[w.pad]

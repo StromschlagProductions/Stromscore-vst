@@ -14,7 +14,7 @@ struct AuthoredMotifSource {
  unsigned harmony[2]{}, melodic[2]{};int bass[2]{};
  bool dialogOnly=false,octatonic=false,singleIntroduction=false;
  char functions[8]{};int targets[8]{};float xLow=0.f,xHigh=1.f;bool registerByColor=false; // Optional explicit A/T/V/F/U source intent.
- const AuthoredHarmonyContext* contexts=nullptr;int contextCount=0;unsigned collectionMask=0; // Immutable source contexts; musical time is checked by the existing consumer.
+ const AuthoredHarmonyContext* contexts=nullptr;int contextCount=0;unsigned collectionMask=0;musicaltime::Tick unit=musicaltime::sixteenth; // Immutable source contexts; musical time is checked by the existing consumer.
 };
 struct AuthoredPlacement { int base=-1,cost=10000; };
 // Exact placement of an unchanged cell. Intersect permissible root pitch classes

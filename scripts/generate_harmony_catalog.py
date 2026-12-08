@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate editable harmony sources offline; emit immutable C++17 catalog views."""
 import argparse, collections, hashlib, json, math, pathlib, re, struct, sys
+from fractions import Fraction
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 FILES=('chord_types.json','catalog.json','arrangements.json','profiles.json','notes.json')
 ENGINE_TYPES='Maj Min Maj7 Min7 Dom7 MinMaj7 MinMaj9 Dim7 HalfDim Sus4 Quartal Add9 Min9 Aug Min6 Dom7b9 Sus2 Fifth'.split()
@@ -58,10 +59,10 @@ def _validate(data):
   require(t['source_ref'] in sources,p,'unknown source reference');sequence(t['chords'],p+'.chords');require(1<=len(t['chords'])<=0x7fff,p,'representable nonempty slot list required')
   duration=0;vocabulary=set()
   for j,c in enumerate(t['chords']):
-   q=f'{p}.chords[{j}]';obj(c,['root','type','bars','bass'],q);integer(c['root'],0,11,q+'.root');require(c['type'] in definitions,q,'unknown chord type; no aliases/substitution');integer(c['bars'],1,0x7fff,q+'.bars');duration+=c['bars']
+   q=f'{p}.chords[{j}]';obj(c,['root','type','bars','bass']+(['bar_divisor'] if 'bar_divisor' in c else []),q);integer(c['root'],0,11,q+'.root');require(c['type'] in definitions,q,'unknown chord type; no aliases/substitution');integer(c['bars'],1,0x7fff,q+'.bars');divisor=c.get('bar_divisor',1);require(type(divisor)is int and divisor in (1,2) and math.gcd(c['bars'],divisor)==1,q,'normalized exact whole/half-bar span required');duration+=Fraction(c['bars'],divisor)
    if c['bass'] is not None:integer(c['bass'],0,11,q+'.bass')
    vocabulary|={(c['root']+n)%12 for n in definitions[c['type']]['intervals']};vocabulary.add(c['root'] if c['bass'] is None else c['bass'])
-  period=t.get('period_bars',8);integer(period,1,0x7fffffff,p+'.period_bars');require(duration==period,p,'total duration must equal declared period (default eight integer bars)')
+  period=t.get('period_bars',8);integer(period,1,0x7fffffff,p+'.period_bars');require(duration==period,p,'total duration must equal declared period (default eight bars; exact rational source spans)')
   # Exact source geometry and held-tone validity are local contracts, independent of automatic coloration.
   if 'voicings' in t:
    vs=t['voicings'];sequence(vs,p+'.voicings');require(len(vs)==len(t['chords']),p,'one authored voicing per chord required')
@@ -126,7 +127,7 @@ def _validate(data):
  for t in templates.values():
   frames=[]
   for c in t['chords']:
-   frame=(c['root'],tuple(sorted({(c['root']+n)%12 for n in definitions[c['type']]['intervals']})),c['root'] if c['bass'] is None else c['bass']);frames += [frame]*c['bars']
+   frame=(c['root'],tuple(sorted({(c['root']+n)%12 for n in definitions[c['type']]['intervals']})),c['root'] if c['bass'] is None else c['bass']);frames += [frame]*(2*c['bars']//c.get('bar_divisor',1))
   fingerprint=min(tuple(frames[j:]+frames[:j]) for j in range(len(frames)));groups[fingerprint].append(t['id'])
  duplicates=[sorted(ids) for ids in groups.values() if len(ids)>1]
  return {'templates':templates,'definitions':definitions,'recipes':recipes,'bindings':bindings,'profiles':sorted(profiles['profiles'],key=lambda p:p['id']),'prefs':prefs,'sources':sources,'notes':noteMap,'duplicate_groups':sorted(duplicates)}
@@ -148,7 +149,7 @@ def emit(data):
  shapes=banner+'namespace stromscore {\nenum ChordType {'+','.join(t['id']+'='+str(t['value']) for t in sh['types'])+',kNumChordTypes};\nstruct ChordShape {int n;int iv[5];const char* suffix;bool minor;};\ninline constexpr ChordShape kShapes[kNumChordTypes]={\n'+''.join('{'+str(len(t['intervals']))+',{'+','.join(map(str,t['intervals']))+'},'+string(t['suffix'])+','+str(t['minor']).lower()+'},\n' for t in sh['types'])+'};\ninline constexpr const char* kChordTypeNames[]={'+','.join(string(t['id']) for t in sh['types'])+'};\ninline constexpr int kCustomTypes[]={'+','.join(sh['custom_choice_order'])+'};\ninline constexpr int kNumCustomTypes=sizeof(kCustomTypes)/sizeof(kCustomTypes[0]);\n}\n';out['Source/ChordTypes.generated.h']=shapes
  pure=banner+'#include "HarmonyTypes.h"\nnamespace stromscore {\ninline constexpr std::array<HarmonyTemplate,'+str(len(ts))+'> harmonyTemplates {{\n'
  for t in ts:
-  chords=','.join('{'+','.join([str(c['root']),c['type'],str(c['bars']),'-1' if c['bass']is None else str(c['bass'])])+'}' for c in t['chords'])
+  chords=','.join('{'+','.join([str(c['root']),c['type'],str(c['bars']),'-1' if c['bass']is None else str(c['bass'])]+([str(c['bar_divisor'])]if c.get('bar_divisor',1)!=1 else []))+'}' for c in t['chords'])
   pure+='{WendungId::'+t['symbol']+','+string(t['name'])+','+','.join(flt(v) for v in t['xyz'])+','+str(len(t['chords']))+',{{'+chords+'}},{'+str(t['tonality']['center_pc'])+',composition::Mode::'+t['tonality']['mode']+'},'+str(sum(1 if g=='score' else 2 for g in t['genres']))+','+string(t['source_ref'])+',ChordColoration::'+('flexible' if t['coloration']=='flexible' else 'protectedColor')+(' ,{{'+','.join('{'+str(len(v['notes']))+',{'+','.join(map(str,v['notes']))+'},'+str(len(v['held']))+',{'+','.join(map(str,v['held']))+'},'+str(v['bass'])+'}' for v in t['voicings'])+'}}' if 'voicings' in t else '')+'},\n'
  pure+='}};\ninline constexpr int harmonyIndex(WendungId id){\n int lo=0,hi=static_cast<int>(harmonyTemplates.size());while(lo<hi){int mid=lo+(hi-lo)/2;if(static_cast<uint32_t>(harmonyTemplates[mid].id)<static_cast<uint32_t>(id))lo=mid+1;else hi=mid;}return lo<static_cast<int>(harmonyTemplates.size())&&harmonyTemplates[lo].id==id?lo:-1;\n}\ninline constexpr const HarmonyTemplate* findHarmonyTemplate(WendungId id){int i=harmonyIndex(id);return i<0?nullptr:&harmonyTemplates[i];}\n}\n';out['Source/HarmonyCatalog.generated.h']=pure
  arr=banner+'#include "ArrangementTypes.h"\n#include "HarmonyCatalog.generated.h"\nnamespace stromscore {\ninline constexpr std::array<ArrangementRecipe,'+str(len(ts))+'> defaultArrangements {{\n'

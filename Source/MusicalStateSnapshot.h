@@ -23,7 +23,7 @@ inline composition::MusicalState Generator::musicalState()const
         const auto& w=W();idea.harmony=w.id;idea.coloration=w.coloration;idea.chordCount=w.n;
         MaterialHash h;h.add(static_cast<int>(w.coloration));h.add(w.n);
         for(int i=0;i<w.n;++i){const auto& c=w.ch[i];idea.chords[i]=c;
-            h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);}
+            h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);if(c.barDivisor!=1){h.add(-1900);h.add(c.barDivisor);}}
         if(const auto* source=findHarmonyTemplate(w.id))for(int i=0;i<source->count;++i){
             const auto& v=source->voicings[i];unsigned held=0;
             for(int j=0;j<v.heldCount;++j)held|=pitchBit(v.held[j]);idea.boundTones[i]=held;h.add(held);

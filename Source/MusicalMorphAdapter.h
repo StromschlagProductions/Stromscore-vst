@@ -204,7 +204,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         const auto& app=composition::morphing::applications[corridor-1];const auto& family=composition::morphing::families[app.family];
         const auto id=composition::morphing::source(app,t);const auto* base=morphSource(id,s);if(!base)return false;
         bool sameTimeline=before.n==base->n;
-        for(int i=0;i<before.n&&sameTimeline;++i){const auto& a=before.ch[i];const auto& b=base->ch[i];sameTimeline=a.root==b.root&&a.bass==b.bass&&a.bars==b.bars;}
+        for(int i=0;i<before.n&&sameTimeline;++i){const auto& a=before.ch[i];const auto& b=base->ch[i];sameTimeline=a.root==b.root&&a.bass==b.bass&&sameChordSpan(a,b);}
         const bool contextual=family.contextual&&!sameTimeline;
         const auto entry=contextual?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),*base,s):composition::HarmonicEntrance{};
         musicalMorph.active=true;musicalMorph.corridor=corridor;musicalMorph.harmony=*base;
@@ -237,7 +237,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     }
     const auto& after=W();bool harmonic=before.n!=after.n||before.coloration!=after.coloration;
     for(int i=0;i<before.n&&!harmonic;++i){const auto& a=before.ch[i];const auto& b=after.ch[i];
-        harmonic=a.root!=b.root||a.type!=b.type||a.bass!=b.bass||a.bars!=b.bars;}
+        harmonic=a.root!=b.root||a.type!=b.type||a.bass!=b.bass||!sameChordSpan(a,b);}
     const bool bassChanged=old.active!=musicalMorph.active||old.bass!=musicalMorph.bass;
     const bool stockChanged=(old.active&&composition::morphing::families[composition::morphing::applications[old.corridor-1].family].stockCount)
         ||(musicalMorph.active&&morphFamily().stockCount);

@@ -68,7 +68,7 @@ inline CustomHarmonicMorph prepareCustomHarmony(const CustomIdentity& a,const Cu
  for(int i=0;i<a.harmony.count;++i){const auto& x=a.harmony.chords[i];const auto& y=b.harmony.chords[i];
   // Same ordered harmonic anchors AND durations establish an exact phase map.
   // Unequal timelines/root or slash-bass functions retain the regular entrance.
-  if(x.root!=y.root||x.bass!=y.bass||x.bars!=y.bars)return {};
+  if(x.root!=y.root||x.bass!=y.bass||!sameChordSpan(x,y))return {};
   auto& slot=result.slots[i];slot.chord=x;if(x.type==y.type)continue;
   bool found=false;
   for(size_t n=0;n<std::size(morphing::families)&&!found;++n){const auto& f=morphing::families[n];if(f.operation!=morphing::Operation::colourVoice)continue;

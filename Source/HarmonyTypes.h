@@ -3,12 +3,19 @@
 #include "HarmonyLimits.generated.h"
 #include "ChordTypes.generated.h"
 #include "ModalContext.h"
+#include "MusicalTime.h"
 #include <array>
 namespace stromscore
 {
-// Renderer limits, not catalog-size limits. Time remains whole bars in this first step.
+// User chord-editor limit; validated catalog slot capacity is derived from data.
 inline constexpr int kMaxChords=8;
-struct Chord {int root;int type;int bars;int bass=-1;};
+// Exact rational source-bar span. Runtime positions/durations remain 960-PPQ Tick.
+// A denominator of two represents half bars without tempo or meter changes.
+struct Chord {int root;int type;int bars;int bass=-1;int barDivisor=1;};
+inline constexpr musicaltime::Tick chordDuration(const Chord& c,musicaltime::Tick bar)
+{return bar*c.bars/c.barDivisor;}
+inline constexpr bool sameChordSpan(const Chord& a,const Chord& b)
+{return static_cast<int64_t>(a.bars)*b.barDivisor==static_cast<int64_t>(b.bars)*a.barDivisor;}
 enum class ChordColoration { flexible, protectedColor };
 // Only the flexible strategy changes the authored chord vocabulary.
 inline constexpr int coloredChordType(int type,float unrest,ChordColoration strategy)

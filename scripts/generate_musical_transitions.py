@@ -133,7 +133,7 @@ def _validate(d,hd=None):
    require(len(f['colours'])==2 or not any(t.get('voicings') for t in ends),'authored source voicings require exact endpoint colour states')
    changed=0
    for c,e in zip(x,y):
-    require((c['root'],c['bass'],c['bars'])==(e['root'],e['bass'],e['bars']),'incompatible colour roots/basses/durations')
+    require((c['root'],c['bass'],c['bars'],c.get('bar_divisor',1))==(e['root'],e['bass'],e['bars'],e.get('bar_divisor',1)),'incompatible colour roots/basses/durations')
     if c['type']!=e['type']:
      changed+=1;require(c['type']==f['colours'][0] and e['type']==f['colours'][-1],'endpoints do not match colour states')
    require(changed>0,'colour application changes no harmonic field')

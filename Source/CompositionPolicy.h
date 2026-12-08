@@ -106,7 +106,7 @@ inline bool valid(const SequencePolicy& p)
     for(int i=0;i<p.leadCount;++i)if(!valid(p.leads[i])||p.leads[i].period+4*musicaltime::quarter>p.eventSpacing)return false;
     return true;
 }
-struct FreeCompositionPolicy { MaterialDevelopmentPolicy material; LayerPolicy layers; const AuthoredMotifSource* authoredSources=nullptr;int authoredCount=0; bool authoredXAffinity=false,temporalMotifSources=false; SequencePolicy sequences; PedalPolicy pedal; ArpeggioPhrasePolicy arpeggioPhrase; AutoAccompanimentPolicy accompaniment; TexturePolicy texture; PopRolePolicy popRoles; MotifRecurrencePolicy motif; HookPolicy popHooks; PassingPolicy passing; BassPhrasePolicy bass; RhythmCoordinationPolicy rhythm; ChordDispositionPolicy chords; };
+struct FreeCompositionPolicy { MaterialDevelopmentPolicy material; LayerPolicy layers; const AuthoredMotifSource* authoredSources=nullptr;int authoredCount=0; bool authoredXAffinity=false,temporalMotifSources=false,ownHarmonyPeriod=false; SequencePolicy sequences; PedalPolicy pedal; ArpeggioPhrasePolicy arpeggioPhrase; AutoAccompanimentPolicy accompaniment; TexturePolicy texture; PopRolePolicy popRoles; MotifRecurrencePolicy motif; HookPolicy popHooks; PassingPolicy passing; BassPhrasePolicy bass; RhythmCoordinationPolicy rhythm; ChordDispositionPolicy chords; };
 inline constexpr FreeCompositionPolicy neutralFreePolicy {};
 inline constexpr auto barryPolicy=[] {
     auto p=neutralFreePolicy;p.accompaniment.fieldAndOstinato=true;p.accompaniment.authoredCells=true;
