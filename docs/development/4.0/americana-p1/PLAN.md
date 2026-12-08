@@ -1,0 +1,11 @@
+# Cinematic Americana – begrenzter Implementierungsplan
+
+Grundlage3b52c76. Eigenständiges elftes Profil, bestehende IDs0–9 sowie CUSTOM10 bleiben unverändert; Americana11. Nur die Menüpräsentation wird separat sortiert. Dokumentationscommit der vollständigen unveränderten Quellen36fffea.
+
+1. Vollständige unabhängige Quellenprüfung sichern; vorhandene gemeinsame Span-/Farbframe-/Motiv-/Layerarchitektur verwenden.
+2. Alle71 vollständigen Harmoniemodelle mit480 Feldern und38 vorberechneten Farbframes bereitstellen. Exakte fehlende Tonmengen registrieren; charakteristische Quelllagen und Polyakkordkomponenten erhalten. Bis zwölf Slots: vorhandene statische Source-Voicings auch für Basszugriffe jenseits der achtstelligen Layer-Bassliste wiederverwenden, keine Verbreiterung alter CUSTOM-Hashes.
+3. Vollständige geeignete Rhythmusspuren und Motive importieren, vorhandene zeitliche Motivprüfung/Wiederkehr benutzen. Lange Formen und fehlende Auflösungsverträge ungekürzt zurückstellen. Eigenständige Dreier-/Fünferzyklen erhalten. Geeignete vorbereitete rhythmische Zwillinge mit phasegleicher Auswahl qualifizieren.
+4. Substanzielle Nachbarschaftsabdeckung durch vorhandene gemeinsame Morphfamilien; Harmonie-Pivots nur bei wirklicher zeitlicher Kompatibilität, sonst reguläre harmonische Eintrittsentscheidung und gebundene Quellstimmführung. Keine Pflichtketten, Latenz oder zweite Komposition.
+5. Menüsortierung separat committen: Neutral; FILMMUSIK Barry/Goldsmith/Herrmann/Morricone/Shore/Williams; MUSIKALISCHE STILE Americana/X-MAS/Dark Synth/80s Pop-Rock; CUSTOM. Nicht auswählbare Überschriften/Trenner. Zustand/Automation/LIVE auf stabile IDs prüfen.
+6. Tatsächlicher Plugin-Prozessor, natürliche Feldwege einschließlich Y0–20 und UNRUHE0, zwölf Tonarten, MIDI/CC-Live-/Export, Ownership, Transport, manuelle Eingriffe und Profile/CUSTOM prüfen. Exakte Kontrolle gegen eingefrorenen X-MAS-Prozessor; gezielte64-Sample-Performance44,1/48kHz mit Rohspitzen.
+7. Gemeinsamen geprüften Windows-x64-DEV-Hörbuild samt Paketprüfung/pluginval8 und deutscher Höranleitung bereitstellen. Release4.0 unverändert, kein Tag. Danach Entwicklungsstopp. Keine ShoreP2-, weitere Profil- oder neue Orchestralfarben-Implementierung.
