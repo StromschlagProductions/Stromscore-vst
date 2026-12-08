@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent original-data and direct SMF audit; supplied generators are not executed."""
 from pathlib import Path
-import sys,json,collections,hashlib,csv,math,importlib.util
+import sys,json,collections,hashlib,csv,math,importlib.util,subprocess
 ROOT=Path(__file__).resolve().parents[2];DIR=ROOT/'docs/research/americana';DATA=DIR/'canonical/daten'
 spec=importlib.util.spec_from_file_location('americana_smf_decoder',ROOT/'scripts/shore/audit.py');decoder=importlib.util.module_from_spec(spec);spec.loader.exec_module(decoder)
 IV=dict(decoder.IV,**{'69':[0,2,4,7,9],'maj9':[0,2,4,7,11],'9':[0,2,4,7,10],'7b9':[0,1,4,7,10],'m9':[0,2,3,7,10],'maj7#5':[0,4,8,11],'7#5':[0,4,8,10],'maj7#11':[0,4,6,7,11],'add#11':[0,4,6,7],'9sus4':[0,2,5,7,10],'sus24':[0,2,5,7],'m11':[0,3,5,7,10],'m69':[0,2,3,7,9],'maj7sus2':[0,2,7,11],'add4':[0,4,5,7],'Q3':[0,5,10],'Q4':[0,3,5,10]})
@@ -13,7 +13,7 @@ def chord(code):
 
 def audit():
  H=read('harmonische_modelle')['modelle'];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive'];MF=read('morphing');records=[];errors=[]
- registry=json.loads((ROOT/'data/harmony/chord_types.json').read_text())['types'];sets={tuple(sorted({i%12 for i in t['intervals']})):t['id']for t in registry}
+ registry=json.loads(subprocess.check_output(['git','show','3b52c76:data/harmony/chord_types.json'],cwd=ROOT,text=True))['types'];sets={tuple(sorted({i%12 for i in t['intervals']})):t['id']for t in registry}
  def row(id,category,status,reason,**kw):records.append(dict(id='AM-'+id,category=category,status=status,reason=reason,**kw))
  for h in H:
   why=[];at=0;slots=[]
@@ -25,7 +25,7 @@ def audit():
    if c['dauer_viertel']%4:why.append('Requires exact fractional-bar duration in the common validated harmony path')
    assert len(c['voicing_ober'])<=6
   assert at==h['periode_takte']*4
-  if len(slots)>8:why.append('Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object')
+  if len(slots)>8:why.append('More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required')
   row(h['id'],'harmony','bounded_extension'if why else'direct_projection','; '.join(dict.fromkeys(why))or'Exact existing chord definitions, bass and authored voice geometry; no duration or pitch replacement.',xy=[h['x'],h['y']],period_quarters=at,slots=len(slots),types=slots,source_priority=h['prioritaet_erststand'])
   if h['zwillinge']:
    for name,variant in h['zwillinge'].items():
@@ -85,7 +85,8 @@ def audit():
  for i,x in enumerate(read('unruhe')['rhythmische_zwillinge']):row('RT'+str(i+1),'rhythmic_twin','bounded_projection','Prepared whole event lanes; exact phase-preserving source selection required; no attack interpolation.',source_data=x)
  for x in read('unruhe')['bedrohte_varianten']:row(x['id'],'threatened_study','reference','Combined study, not a mandatory additional scene or arbitrary foreign-tone license.',source_data=x)
  for id,x in read('texturprofile').items():row(id,'texture','metadata_preference','No hard density quotas, roles or instruments are mandated.',source_data=x)
- for i,x in enumerate(read('szenen')):row('SC'+str(i+1).zfill(2),'scene','listening_reference','Illustrative combination; real engine listening files will be separate.',source_data=x)
+ for group,scenes in read('szenen').items():
+  for i,x in enumerate(scenes):row(group+'-'+str(i+1).zfill(2),'scene','listening_reference','Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.',source_data=x)
  decoder.DIR=DIR;midi=[];overlaps=0
  for p in sorted((DIR/'canonical/midi').rglob('*.mid')):
   r=decoder.smf(p);active=collections.defaultdict(list);count=0

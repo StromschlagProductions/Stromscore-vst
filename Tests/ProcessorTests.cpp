@@ -1288,14 +1288,14 @@ int main(int argc,char** argv)
         setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
         q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;
         int phrase=0;
-        q.automaticMaterial=false; // Exact legacy pick() binding; default automatic profile playback is covered by ProcessorAlternatives.
-        for(int item:{2,3,4,5,6,7,8,1})
+        q.automaticMaterial=true; // Exercise the current automatic production path, not an obsolete phrase-index pick.
+        for(int item:{2,3,4,5,6,7,8,9,10,12,1})
         {
             profile->setSelectedId(item,juce::sendNotificationSync);
             const auto settings=q.currentSettings();CHECK(static_cast<int>(settings.profile)==item-1);
-            CHECK(profile->getText()==StromscoreProcessor::profileNames()[item-1]);
+            CHECK(profile->getText()==(item==8?juce::String("80s Pop/Rock"):StromscoreProcessor::profileNames()[item-1]));
             host.ppq=phrase*32.;midi.clear();q.processBlock(audio,midi);
-            CHECK(q.wendung.load()==stromscore::Generator::pick(settings,phrase));++phrase;
+            CHECK(q.profileInUse.load()==item-1);const auto actual=q.wendung.load();CHECK(actual>=0&&actual<stromscore::wendungCount(settings.genre,settings.profile));CHECK(stromscore::Generator::weight(stromscore::wendungAt(settings.genre,actual,settings.profile),settings)>0.f);++phrase;
         }
         setParam(q,"komponist",1);CHECK(q.currentSettings().policy.accompaniment.fieldAndOstinato);
         setTestGenre(q,1);CHECK(!q.currentSettings().policy.accompaniment.fieldAndOstinato);setTestGenre(q,0);

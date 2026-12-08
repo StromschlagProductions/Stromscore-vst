@@ -15,7 +15,7 @@
     "rhythmic_twin": 11,
     "threatened_study": 6,
     "texture": 10,
-    "scene": 2
+    "scene": 22
   },
   "records": [
     {
@@ -653,7 +653,7 @@
       "id": "AM-H23",
       "category": "harmony",
       "status": "bounded_extension",
-      "reason": "Requires exact fractional-bar duration in the common validated harmony path; Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object",
+      "reason": "Requires exact fractional-bar duration in the common validated harmony path; More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required",
       "xy": [
         0.86,
         0.08
@@ -1187,7 +1187,7 @@
       "id": "AM-H42",
       "category": "harmony",
       "status": "bounded_extension",
-      "reason": "Requires exact fractional-bar duration in the common validated harmony path; Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object",
+      "reason": "Requires exact fractional-bar duration in the common validated harmony path; More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required",
       "xy": [
         0.6,
         0.48
@@ -1656,7 +1656,7 @@
       "id": "AM-H58",
       "category": "harmony",
       "status": "bounded_extension",
-      "reason": "Requires exact fractional-bar duration in the common validated harmony path; Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object",
+      "reason": "Requires exact fractional-bar duration in the common validated harmony path; More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required",
       "xy": [
         0.42,
         0.76
@@ -1683,7 +1683,7 @@
       "id": "AM-H59",
       "category": "harmony",
       "status": "bounded_extension",
-      "reason": "Requires exact fractional-bar duration in the common validated harmony path; Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object",
+      "reason": "Requires exact fractional-bar duration in the common validated harmony path; More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required",
       "xy": [
         0.36,
         0.82
@@ -1801,7 +1801,7 @@
       "id": "AM-H64",
       "category": "harmony",
       "status": "bounded_extension",
-      "reason": "Requires exact fractional-bar duration in the common validated harmony path; Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object",
+      "reason": "Requires exact fractional-bar duration in the common validated harmony path; More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required",
       "xy": [
         0.72,
         0.7
@@ -1999,7 +1999,7 @@
       "id": "AM-H70",
       "category": "harmony",
       "status": "bounded_extension",
-      "reason": "Requires exact fractional-bar duration in the common validated harmony path; Nine slots: data-derived catalog limit supports this; current eight-slot layer bass binding is not used for this object",
+      "reason": "Requires exact fractional-bar duration in the common validated harmony path; More than eight slots: data-derived catalog supports them; bounded common layer-bass consumer adjustment required",
       "xy": [
         0.84,
         0.94
@@ -7015,18 +7015,385 @@
       }
     },
     {
-      "id": "AM-SC01",
+      "id": "AM-szenen-01",
       "category": "scene",
       "status": "listening_reference",
-      "reason": "Illustrative combination; real engine listening files will be separate.",
-      "source_data": "szenen"
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_weite",
+        "modell": "H09",
+        "motiv": "M01",
+        "rhythmen": [
+          "R02",
+          "R01",
+          "R03"
+        ],
+        "motiv_offset_takt": 0,
+        "takte": 8,
+        "datei_a": "Szene_Praerie-Weite_H09_A_Original.mid",
+        "datei_b": "Szene_Praerie-Weite_H09_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
     },
     {
-      "id": "AM-SC02",
+      "id": "AM-szenen-02",
       "category": "scene",
       "status": "listening_reference",
-      "reason": "Illustrative combination; real engine listening files will be separate.",
-      "source_data": "unruhe_ab"
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_synth",
+        "modell": "H18",
+        "motiv": "M05",
+        "rhythmen": [
+          "R11",
+          "R02"
+        ],
+        "motiv_offset_takt": 1,
+        "takte": 8,
+        "datei_a": "Szene_Elektronische_Felder_H18_A_Original.mid",
+        "datei_b": "Szene_Elektronische_Felder_H18_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
+    },
+    {
+      "id": "AM-szenen-03",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_veranda",
+        "modell": "H21",
+        "motiv": "M09",
+        "rhythmen": [
+          "R09",
+          "R10"
+        ],
+        "motiv_offset_takt": 0,
+        "takte": 8,
+        "datei_a": "Szene_Veranda-Klavier_H21_A_Original.mid",
+        "datei_b": "Szene_Veranda-Klavier_H21_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
+    },
+    {
+      "id": "AM-szenen-04",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_erinnerung",
+        "modell": "H38",
+        "motiv": "M11",
+        "rhythmen": [
+          "R11",
+          "R06"
+        ],
+        "motiv_offset_takt": 5,
+        "takte": 8,
+        "datei_a": "Szene_Bittersuesse_Erinnerung_H38_A_Original.mid",
+        "datei_b": "Szene_Bittersuesse_Erinnerung_H38_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
+    },
+    {
+      "id": "AM-szenen-05",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_folk",
+        "modell": "H22",
+        "motiv": "M06",
+        "rhythmen": [
+          "R13",
+          "R05"
+        ],
+        "motiv_offset_takt": 0,
+        "takte": 8,
+        "datei_a": "Szene_Dezente_Folk-Waerme_H22_A_Original.mid",
+        "datei_b": "Szene_Dezente_Folk-Waerme_H22_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
+    },
+    {
+      "id": "AM-szenen-06",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_kleinstadt",
+        "modell": "H45",
+        "motiv": "M16",
+        "rhythmen": [
+          "R26",
+          "R25"
+        ],
+        "motiv_offset_takt": 0,
+        "takte": 8,
+        "datei_a": "Szene_Kleinstadt_und_Kinder_H45_A_Original.mid",
+        "datei_b": "Szene_Kleinstadt_und_Kinder_H45_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
+    },
+    {
+      "id": "AM-szenen-07",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_unheimlich",
+        "modell": "H28",
+        "motiv": "M28",
+        "rhythmen": [
+          "R35",
+          "R36"
+        ],
+        "motiv_offset_takt": 1,
+        "takte": 8,
+        "datei_a": "Szene_Unheimliche_Kleinstadt_H28.mid",
+        "datei_b": null,
+        "zwilling_stufe": null
+      }
+    },
+    {
+      "id": "AM-szenen-08",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_aufbruch",
+        "modell": "H58",
+        "motiv": "M25",
+        "rhythmen": [
+          "R29",
+          "R31"
+        ],
+        "motiv_offset_takt": 0,
+        "takte": 8,
+        "datei_a": "Szene_Aufbruch_und_Abenteuer_H58.mid",
+        "datei_b": null,
+        "zwilling_stufe": null
+      }
+    },
+    {
+      "id": "AM-szenen-09",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_drama",
+        "modell": "H55",
+        "motiv": "M31",
+        "rhythmen": [
+          "R32",
+          "R31"
+        ],
+        "motiv_offset_takt": 1,
+        "takte": 8,
+        "datei_a": "Szene_Schicksal_und_Gefahr_H55.mid",
+        "datei_b": null,
+        "zwilling_stufe": null
+      }
+    },
+    {
+      "id": "AM-szenen-10",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "profil": "T_hymnus",
+        "modell": "H64",
+        "motiv": "M26",
+        "rhythmen": [
+          "R37",
+          "R14"
+        ],
+        "motiv_offset_takt": 6,
+        "takte": 8,
+        "datei_a": "Szene_Hymnus_und_Erfuellung_H64_A_Original.mid",
+        "datei_b": "Szene_Hymnus_und_Erfuellung_H64_B_bedrohter_Zwilling.mid",
+        "zwilling_stufe": "stark"
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-01",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H09",
+        "dateien": [
+          "H09_Weite_Praerie_A_Original.mid",
+          "H09_Weite_Praerie_B_Zwilling_leicht.mid",
+          "H09_Weite_Praerie_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-02",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H14",
+        "dateien": [
+          "H14_Stille_Sehnsucht_A_Original.mid",
+          "H14_Stille_Sehnsucht_B_Zwilling_leicht.mid",
+          "H14_Stille_Sehnsucht_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-03",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H15",
+        "dateien": [
+          "H15_Brief_von_zuhause_A_Original.mid",
+          "H15_Brief_von_zuhause_B_Zwilling_leicht.mid",
+          "H15_Brief_von_zuhause_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-04",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H18",
+        "dateien": [
+          "H18_Abendlicht_am_Fluss_A_Original.mid",
+          "H18_Abendlicht_am_Fluss_B_Zwilling_leicht.mid",
+          "H18_Abendlicht_am_Fluss_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-05",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H21",
+        "dateien": [
+          "H21_Stiller_Teich_A_Original.mid",
+          "H21_Stiller_Teich_B_Zwilling_leicht.mid",
+          "H21_Stiller_Teich_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-06",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H22",
+        "dateien": [
+          "H22_Veranda_am_Abend_A_Original.mid",
+          "H22_Veranda_am_Abend_B_Zwilling_leicht.mid",
+          "H22_Veranda_am_Abend_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-07",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H24",
+        "dateien": [
+          "H24_Grossmutters_Kueche_A_Original.mid",
+          "H24_Grossmutters_Kueche_B_Zwilling_leicht.mid",
+          "H24_Grossmutters_Kueche_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-08",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H25",
+        "dateien": [
+          "H25_Sommernachmittag_A_Original.mid",
+          "H25_Sommernachmittag_B_Zwilling_leicht.mid",
+          "H25_Sommernachmittag_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-09",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H38",
+        "dateien": [
+          "H38_Bittersuesse_Nostalgie_A_Original.mid",
+          "H38_Bittersuesse_Nostalgie_B_Zwilling_leicht.mid",
+          "H38_Bittersuesse_Nostalgie_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-10",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H45",
+        "dateien": [
+          "H45_Kleinstadt_am_Morgen_A_Original.mid",
+          "H45_Kleinstadt_am_Morgen_B_Zwilling_leicht.mid",
+          "H45_Kleinstadt_am_Morgen_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-11",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H49",
+        "dateien": [
+          "H49_Entdeckungsfreude_A_Original.mid",
+          "H49_Entdeckungsfreude_B_Zwilling_leicht.mid",
+          "H49_Entdeckungsfreude_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
+    },
+    {
+      "id": "AM-unruhe_ab-12",
+      "category": "scene",
+      "status": "listening_reference",
+      "reason": "Complete illustrative research combination; actual engine listening files remain separate. No mandatory scene macro.",
+      "source_data": {
+        "modell": "H64",
+        "dateien": [
+          "H64_Heimkehr_A_Original.mid",
+          "H64_Heimkehr_B_Zwilling_leicht.mid",
+          "H64_Heimkehr_C_Zwilling_stark.mid"
+        ],
+        "takte": 16
+      }
     }
   ],
   "midi": [

@@ -1,0 +1,113 @@
+{
+  "scope": "Latest result per targeted group after documented test-only corrections; no runtime changes during retries. Not an additional full Linux test cycle.",
+  "groups": {
+    "Drums": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.0782957"
+    },
+    "MusicalTransitionData": {
+      "status": "passed",
+      "evidence": "local-retry.xml",
+      "seconds": "3.95059"
+    },
+    "AmericanaData": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.547974"
+    },
+    "AmericanaProduction": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "10.9188"
+    },
+    "XmasData": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.535048"
+    },
+    "XmasProduction": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "7.04007"
+    },
+    "ShoreProduction": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "4.16324"
+    },
+    "ProcessorOwnership": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.38983"
+    },
+    "ProcessorState": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "2.28162"
+    },
+    "Processor": {
+      "status": "passed",
+      "evidence": "final-local.xml",
+      "seconds": "12.7413"
+    },
+    "ProcessorStylesV4": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "1.30232"
+    },
+    "ProcessorCustomStyle": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "2.62343"
+    },
+    "ProcessorHarmonyLock": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.700245"
+    },
+    "ProcessorTransport": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.260517"
+    },
+    "ProcessorTooltipsGui": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "2.05104"
+    },
+    "ProcessorAmericana": {
+      "status": "passed",
+      "evidence": "local-retry.xml",
+      "seconds": "5.22514"
+    },
+    "ProcessorXmas": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "4.14726"
+    },
+    "ProcessorShore": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "2.42215"
+    },
+    "ProcessorCustomJam": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "0.941778"
+    },
+    "ProcessorCcOutput": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "2.61751"
+    },
+    "ProcessorDrumGui": {
+      "status": "passed",
+      "evidence": "local.xml",
+      "seconds": "9.46333"
+    }
+  },
+  "passed": 21,
+  "failed": 0,
+  "skipped": 0
+}

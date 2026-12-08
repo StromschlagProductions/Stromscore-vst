@@ -1,0 +1,18 @@
+Test project /workspace/work/stromscore-4-build
+    Start 126: Processor
+1/1 Test #126: Processor ........................***Failed   12.43 sec
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Large block: 866 on, 866 off, broken=0
+/workspace/work/stromscore-final/Tests/ProcessorTests.cpp:1298: q.wendung.load()==stromscore::Generator::pick(settings,phrase)
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =  12.43 sec
+
+The following tests FAILED:
+	126 - Processor (Failed)
+Errors while running CTest
