@@ -1013,6 +1013,105 @@
         8,
         10
       ]
+    },
+    {
+      "id": "Colour0_1_4_7_8",
+      "value": 86,
+      "suffix": "(0,1,4,7,8)",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "Colour0_1_5_7",
+      "value": 87,
+      "suffix": "(0,1,5,7)",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "Colour0_1_5_8_10",
+      "value": 88,
+      "suffix": "(0,1,5,8,10)",
+      "minor": false,
+      "intervals": [
+        0,
+        1,
+        5,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "Colour0_2_4_7_8",
+      "value": 89,
+      "suffix": "(0,2,4,7,8)",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "Colour0_2_5_7",
+      "value": 90,
+      "suffix": "(0,2,5,7)",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "Colour0_2_5_8_10",
+      "value": 91,
+      "suffix": "(0,2,5,8,10)",
+      "minor": false,
+      "intervals": [
+        0,
+        2,
+        5,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "Colour0_3_8_9",
+      "value": 92,
+      "suffix": "(0,3,8,9)",
+      "minor": true,
+      "intervals": [
+        0,
+        3,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "Colour0_5_8",
+      "value": 93,
+      "suffix": "(0,5,8)",
+      "minor": false,
+      "intervals": [
+        0,
+        5,
+        8
+      ]
     }
   ],
   "custom_choice_order": [

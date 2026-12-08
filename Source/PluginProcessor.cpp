@@ -51,8 +51,7 @@ juce::AudioParameterFloatAttributes percent()
 juce::StringArray StromscoreProcessor::profileNames()
 {
     juce::StringArray names;
-    for(const auto& profile:stromscore::composition::compositionProfiles)names.add(profile.name);
-    names.add("CUSTOM");
+    for(int id=0;id<stromscore::composition::styleChoiceCount;++id){const auto* p=stromscore::composition::findProfile(static_cast<stromscore::composition::ProfileId>(id));names.add(id==stromscore::composition::customStyleIndex?"CUSTOM":p?p->name:"Neutral");}
     return names;
 }
 
@@ -333,8 +332,8 @@ stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64
 {
     stromscore::Settings s;if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;if(fieldRevision)*fieldRevision=0;
     const int requestedProfile=juce::roundToInt(pProfile->load());
-    const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,requestedProfile);
-    stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
+    const auto* profile=stromscore::composition::findProfile(static_cast<stromscore::composition::ProfileId>(requestedProfile));
+    stromscore::selectStyle(s,profile?profile->id:requestedProfile==stromscore::composition::customStyleIndex?stromscore::composition::ProfileId::xmas:stromscore::composition::ProfileId::neutral);
     s.customField=requestedProfile==stromscore::composition::customStyleIndex;
     if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];if(fieldIndex)*fieldIndex=document.value->active;if(fieldRevision)*fieldRevision=document.revision;
         const bool driven=pDrive->load()>=.5f&&customInUse.load()&&sceneBar.load()>=0&&(hostPlaying.load()||pPreview->load()>=.5f);

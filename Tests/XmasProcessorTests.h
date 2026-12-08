@@ -1,6 +1,6 @@
 static int testXmasProcessor(){
  using namespace stromscore;using namespace stromscore::composition;
- CHECK(StromscoreProcessor::profileNames().size()==11);CHECK(StromscoreProcessor::profileNames()[9]=="X-MAS");CHECK(StromscoreProcessor::profileNames()[customStyleIndex]=="CUSTOM");
+ CHECK(StromscoreProcessor::profileNames().size()==12);CHECK(StromscoreProcessor::profileNames()[9]=="X-MAS");CHECK(StromscoreProcessor::profileNames()[customStyleIndex]=="CUSTOM");
  // Actual selector, project restore, and former CUSTOM migration.
  {auto p=std::make_unique<StromscoreProcessor>();setParam(*p,"komponist",9);CHECK(p->currentSettings().profile==ProfileId::xmas&&!p->currentSettings().customField);
   juce::MemoryBlock state;p->getStateInformation(state);auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));CHECK(restored->currentSettings().profile==ProfileId::xmas&&!restored->currentSettings().customField);

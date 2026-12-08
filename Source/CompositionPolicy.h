@@ -7,6 +7,7 @@
 #include "GoldsmithVocabulary.generated.h"
 #include "ShoreVocabulary.generated.h"
 #include "XmasVocabulary.generated.h"
+#include "AmericanaVocabulary.generated.h"
 #include "ArpeggioPhrase.h"
 #include "RhythmPlan.h"
 #include "ChordDisposition.h"
@@ -154,6 +155,14 @@ inline constexpr auto xmasPolicy=[] {auto p=shorePolicy;
     p.texture.activityStart[static_cast<size_t>(TexturePart::accents)]=.035f;
     p.authoredSources=xmas::motifs;p.authoredCount=static_cast<int>(std::size(xmas::motifs));p.ownHarmonyPeriod=true;
     return p;}();
+inline constexpr auto americanaPolicy=[] {auto p=shorePolicy;
+    p.layers={true,americana::figures,static_cast<int>(std::size(americana::figures)),americana::harmonies,static_cast<int>(std::size(americana::harmonies)),63u,.15f,true,true};p.layers.unrestAffinity=0.f;
+    p.layers.impulseMaxDuration=2*musicaltime::quarter;
+    p.layers.shortHarmonyMaxDuration=3*musicaltime::quarter;p.layers.shortBassMaxDuration=4*musicaltime::quarter;
+    p.texture.activityStart[static_cast<size_t>(TexturePart::movement)]=.025f;
+    p.texture.activityStart[static_cast<size_t>(TexturePart::accents)]=.04f;
+    p.authoredSources=americana::motifs;p.authoredCount=static_cast<int>(std::size(americana::motifs));p.ownHarmonyPeriod=true;
+    return p;}();
 // Each profile supplies data to the same planning and rendering mechanisms.
 struct CompositionProfile
 {
@@ -165,10 +174,12 @@ struct CompositionProfile
 };
 inline constexpr auto compositionProfiles=[] {
     std::array<CompositionProfile,profileIdentities.size()> result {};
-    for(size_t i=0;i<result.size();++i){const auto& p=profileIdentities[i];result[i]={p.id,p.name,p.id==ProfileId::xmas?&xmasPolicy:p.id==ProfileId::howardShore?&shorePolicy:p.id==ProfileId::jerryGoldsmith?&goldsmithPolicy:p.id==ProfileId::bernardHerrmann?&herrmannPolicy:p.id==ProfileId::johnCarpenter?&carpenterPolicy:p.id==ProfileId::johnBarry?&barryPolicy:p.id==ProfileId::johnWilliams?&williamsPolicy:&neutralFreePolicy,p.harmonySelectionOnly,p.strategy};}
+    for(size_t i=0;i<result.size();++i){const auto& p=profileIdentities[i];result[i]={p.id,p.name,p.id==ProfileId::americana?&americanaPolicy:p.id==ProfileId::xmas?&xmasPolicy:p.id==ProfileId::howardShore?&shorePolicy:p.id==ProfileId::jerryGoldsmith?&goldsmithPolicy:p.id==ProfileId::bernardHerrmann?&herrmannPolicy:p.id==ProfileId::johnCarpenter?&carpenterPolicy:p.id==ProfileId::johnBarry?&barryPolicy:p.id==ProfileId::johnWilliams?&williamsPolicy:&neutralFreePolicy,p.harmonySelectionOnly,p.strategy};}
     return result;
 }();
-inline constexpr int customStyleIndex=static_cast<int>(compositionProfiles.size());
+// Published parameter identities: CUSTOM remains 10; new profiles append beyond it.
+inline constexpr int customStyleIndex=10;
+inline constexpr int styleChoiceCount=12;
 inline constexpr const CompositionProfile* findProfile(ProfileId id)
 {
     for(const auto& p:compositionProfiles)if(p.id==id)return &p;

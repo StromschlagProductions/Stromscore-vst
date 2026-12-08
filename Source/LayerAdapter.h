@@ -12,6 +12,14 @@ const composition::HarmonicLayerBinding* layerBinding(const Settings& s)const
  const auto indexed=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(W().id));if(indexed.indexed)return indexed.value;
  for(int i=0;i<s.policy.layers.harmonyCount;++i)if(s.policy.layers.harmonies[i].harmonyId==static_cast<int>(W().id))return &s.policy.layers.harmonies[i];return nullptr;
 }
+// The immutable authored timeline is the bass reference for extended catalogs.
+// Keep the established eight-slot binding representation and its CUSTOM hashes.
+int layerBass(const composition::HarmonicLayerBinding& b,int slot)const
+{
+ if(slot>=0&&slot<static_cast<int>(b.bassNotes.size()))return b.bassNotes[static_cast<size_t>(slot)];
+ if(const auto* source=findHarmonyTemplate(W().id);source&&slot>=0&&slot<source->count){const auto& v=sourceVoicing(*source,slot,W().ch[slot].type);if(v.count)return 60+v.bass;}
+ return 36+bassRoot(W().ch[std::clamp(slot,0,W().n-1)]);
+}
 bool layerOwns(int output,const Settings& s)const
 {
  if(!layerBinding(s))return false;
@@ -75,13 +83,13 @@ int layerPitch(const composition::LayerAttack& hit,const Chord& c,const Settings
  }
  if(hit.reference==R::bassThird){
   const auto* binding=layerBinding(s);const auto pos=locate(at);
-  const int bass=binding?binding->bassNotes[pos.chordIdx]:36+bassRoot(c);
+  const int bass=binding?layerBass(*binding,pos.chordIdx):36+bassRoot(c);
   const auto mask=layerChordMask(c,s);for(int d:{4,3,5,2,7})if(mask&composition::pitchBit(s.key+bass+d))return s.key+bass+d+hit.pitch;
   return -1000;
  }
  if(hit.reference==R::bassFifth||hit.reference==R::nearestBassFifth){
   const auto* binding=layerBinding(s);const auto pos=locate(at);
-  const int bass=binding?binding->bassNotes[pos.chordIdx]:36+bassRoot(c);
+  const int bass=binding?layerBass(*binding,pos.chordIdx):36+bassRoot(c);
   int best=-1,cost=1000;for(int n=0;n<shape.n;++n)for(int octave=-1;octave<=2;++octave){
    const int pitch=36+c.root+shape.iv[n]+12*octave,delta=pitch-(bass+7);
    const bool nearest=hit.reference==R::nearestBassFifth;const int distance=nearest?std::abs(delta):delta;
@@ -93,8 +101,8 @@ int layerPitch(const composition::LayerAttack& hit,const Chord& c,const Settings
   return 60+s.key+c.root+tone;
  }
  int root=(output==OutBassLong||output==OutBassShort?36:output==OutTupfer?72:60)+s.key+c.root;
- if(output==OutBassLong||output==OutBassShort)if(const auto* b=layerBinding(s)){const auto pos=locate(at);const int wanted=b->bassNotes[pos.chordIdx]+s.key;while(root-wanted>6)root-=12;while(root-wanted< -6)root+=12;}
- if(hit.reference==R::bass){if(const auto* b=layerBinding(s);b&&(output==OutBassLong||output==OutBassShort))return b->bassNotes[locate(at).chordIdx]+s.key+hit.pitch;return 60+s.key+bassRoot(c)+hit.pitch;}
+ if(output==OutBassLong||output==OutBassShort)if(const auto* b=layerBinding(s)){const auto pos=locate(at);const int wanted=layerBass(*b,pos.chordIdx)+s.key;while(root-wanted>6)root-=12;while(root-wanted< -6)root+=12;}
+ if(hit.reference==R::bass){if(const auto* b=layerBinding(s);b&&(output==OutBassLong||output==OutBassShort))return layerBass(*b,locate(at).chordIdx)+s.key+hit.pitch;return 60+s.key+bassRoot(c)+hit.pitch;}
  if(hit.reference==R::fifth)return root+7;
  if(hit.reference==R::octave)return root+(hit.pitch<0?-12:12);
  if(hit.reference==R::brokenChord)return 60+s.key+c.root+shape.iv[hit.pitch%shape.n]+12*(hit.pitch/shape.n);
@@ -142,7 +150,7 @@ std::optional<int> layerBoundBassShift(const composition::HarmonicLayerBinding& 
 {
  if(!s.rangeOn[kOutputRange[OutBassLong]])return 0;
  int low=128,high=-1;const int count=b.pedal>=0?1:W().n;
- for(int i=0;i<count;++i){const int pitch=(b.pedal>=0?b.bassRegister+b.pedal:b.bassNotes[i])+s.key+12*octaveOf(OutBassLong);low=std::min(low,pitch);high=std::max(high,pitch);}
+ for(int i=0;i<count;++i){const int pitch=(b.pedal>=0?b.bassRegister+b.pedal:layerBass(b,i))+s.key+12*octaveOf(OutBassLong);low=std::min(low,pitch);high=std::max(high,pitch);}
  return layerRangeShift(OutBassLong,low,high,s);
 }
 bool layerFits(const composition::LayerFigure& source,musicaltime::Tick begin,const Settings& s,int output,int* placement=nullptr)const
@@ -157,8 +165,8 @@ bool layerFits(const composition::LayerFigure& source,musicaltime::Tick begin,co
   // A moving authored bass lane is one register contract across consumers:
   // even a shorter figure must not pick a conflicting octave before handover.
   if(output==OutBassLong||output==OutBassShort)if(const auto* b=layerBinding(s);b&&b->pedal<0){
-   bool moving=false;for(int slot=1;slot<W().n;++slot)moving|=b->bassNotes[slot]!=b->bassNotes[0];
-   if(moving)for(int slot=0;slot<W().n;++slot){const int pitch=b->bassNotes[slot]+s.key+octave;low=std::min(low,pitch);high=std::max(high,pitch);}
+   bool moving=false;for(int slot=1;slot<W().n;++slot)moving|=layerBass(*b,slot)!=layerBass(*b,0);
+   if(moving)for(int slot=0;slot<W().n;++slot){const int pitch=layerBass(*b,slot)+s.key+octave;low=std::min(low,pitch);high=std::max(high,pitch);}
   }
   const auto registerShift=layerRangeShift(output,low,high,s);if(!registerShift)return false;shift=*registerShift;
  }
@@ -219,9 +227,9 @@ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,Event
  // A declared bundle is preflighted as a unit. Failure delegates to native
  // figures; it never silences another role or licenses new pitch intentions.
  if(morph&&binding)for(int output=0;output<kNumOutputs;++output)if(morph->sources[output]&&on[kOutputLayer[output]]&&layerOwns(output,s)){
-  const composition::LayerFigure* source=nullptr;for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].id==morph->sources[output])source=&s.policy.layers.figures[i];
-  const auto origin=source&&previous[output].source==source?previous[output].origin:time;
-  if(!source||s.x<source->xLow||s.x>source->xHigh||!layerFits(*source,origin+source->period*std::max<int64_t>(0,(time-origin)/source->period),s,output)){morph=nullptr;break;}
+  const composition::LayerFigure* source=nullptr;for(int i=0;i<s.policy.layers.count;++i)if(composition::layerSourceFamily(s.policy.layers.figures[i])==morph->sources[output]&&composition::layerUnrestAllows(s.policy.layers.figures[i],s.z))source=&s.policy.layers.figures[i];
+  const auto origin=source&&previous[output].source&&composition::layerSourceFamily(*previous[output].source)==composition::layerSourceFamily(*source)?previous[output].origin:time;
+  if(!source||!composition::layerUnrestAllows(*source,s.z)||s.x<source->xLow||s.x>source->xHigh||!layerFits(*source,origin+source->period*std::max<int64_t>(0,(time-origin)/source->period),s,output)){morph=nullptr;break;}
  }
 
  // Clear old owned claims on handover, but keep identical harmonic notes until
@@ -233,7 +241,7 @@ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,Event
  int group=layerGroup;float groupBest=-1;
  if(requested||!layerGroup||time>=layerGroupEnd)for(int i=0;i<s.policy.layers.count;++i){const auto& candidate=s.policy.layers.figures[i];if(s.customField&&s.favorite.idea.group&&candidate.group!=s.favorite.idea.group)continue;if(!candidate.group||(i>0&&s.policy.layers.figures[i-1].group==candidate.group))continue;
   const float dy=s.y-candidate.y,dz=s.z-candidate.z;float rank=std::exp(-(dy*dy+s.policy.layers.unrestAffinity*dz*dz)/.06f);
-  bool fits=s.x>=candidate.xLow&&s.x<=candidate.xHigh;
+  bool fits=composition::layerUnrestAllows(candidate,s.z)&&s.x>=candidate.xLow&&s.x<=candidate.xHigh;
   for(int j=0;j<s.policy.layers.count;++j){const auto& part=s.policy.layers.figures[j];if(part.group!=candidate.group)continue;
    const int output=static_cast<int>(part.part);if(!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
    const auto begin=sceneTime+part.period*std::max<int64_t>(0,(time-sceneTime)/part.period);fits&=layerFits(part,begin,s,output);}
@@ -251,13 +259,13 @@ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,Event
  for(int output=0;output<kNumOutputs;++output){auto& use=layerUses[output];if(binding->sustainedOnly&&(output==OutPadLong||output==OutPadShort)){use={};continue;}if((output==OutBassLong&&(binding->pedal>=0||binding->bassMode!=0))||(output==OutBassShort&&binding->bassMode!=0)){use={};continue;}if(!layerOwns(output,s)||!on[kOutputLayer[output]]||!layerRoute(output,s)||sceneEnded){use={};continue;}
   if(use.source&&!requested){const auto begin=use.origin+use.source->period*std::max<int64_t>(0,(time-use.origin)/use.source->period);
    int placement=0;
-   if(layerGroupAllows(*use.source,group,output,s)&&layerFits(*use.source,begin,s,output,&placement)&&placement==use.placement&&s.x>=use.source->xLow&&s.x<=use.source->xHigh){if((time-use.origin)%use.source->period!=musicaltime::Tick{}||hashInt(1901+output,(time-sceneTime)/use.source->period)%4!=0)continue;}}
+   if(layerGroupAllows(*use.source,group,output,s)&&layerFits(*use.source,begin,s,output,&placement)&&placement==use.placement&&composition::layerUnrestAllows(*use.source,s.z)&&s.x>=use.source->xLow&&s.x<=use.source->xHigh){if((time-use.origin)%use.source->period!=musicaltime::Tick{}||hashInt(1901+output,(time-sceneTime)/use.source->period)%4!=0)continue;}}
   float best=s.policy.layers.minimumAffinity;composition::LayerUse chosen;
   for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];
-   if(s.customField&&s.favorite.idea.layers[output]&&source.id!=s.favorite.idea.layers[output])continue;if(static_cast<int>(source.part)!=output||!layerGroupAllows(source,group,output,s)||s.x<source.xLow||s.x>source.xHigh)continue;
-   const bool preferred=morph&&(morph->sources[output]==source.id||(morph->group&&source.group==morph->group));
+   if(s.customField&&s.favorite.idea.layers[output]&&source.id!=s.favorite.idea.layers[output])continue;if(static_cast<int>(source.part)!=output||!layerGroupAllows(source,group,output,s)||!composition::layerUnrestAllows(source,s.z)||s.x<source.xLow||s.x>source.xHigh)continue;
+   const bool preferred=morph&&(morph->sources[output]==composition::layerSourceFamily(source)||(morph->group&&source.group==morph->group));
    auto origin=sceneTime;
-   if(morph||requested){if(previous[output].source==&source)origin=previous[output].origin;else if(preferred)origin=time;}
+   if(morph||requested){if(previous[output].source&&composition::layerSourceFamily(*previous[output].source)==composition::layerSourceFamily(source))origin=previous[output].origin;else if(preferred)origin=time;}
    const auto begin=origin+source.period*std::max<int64_t>(0,(time-origin)/source.period);
    int placement=0;if(!layerFits(source,begin,s,output,&placement))continue;
    const float dy=layerY(s,kOutputLayer[output])-source.y,dz=s.z-source.z;const float distance=dy*dy+s.policy.layers.unrestAffinity*dz*dz;
@@ -357,7 +365,7 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
    &&(s.channel[OutBassLong]!=s.channel[OutBassShort]||!layerUses[OutBassShort].source)){
   const auto placement=layerBoundBassShift(*b,s);
   if(!placement){for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;return;}
-  const int pitch=(b->pedal>=0?b->bassRegister+b->pedal:b->bassNotes[p.chordIdx])+s.key+*placement;
+  const int pitch=(b->pedal>=0?b->bassRegister+b->pedal:layerBass(*b,p.chordIdx))+s.key+*placement;
   // Every independent pedal must be explicitly licensed by this source context.
   const auto end=(b->pedal>=0)?time+32*musicaltime::quarter:p.chordEndTime;
   for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong&&active[i].note!=pitch+12*octaveOf(OutBassLong))removeActive(i,offset,out);else ++i;

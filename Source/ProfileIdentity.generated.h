@@ -2,10 +2,10 @@
 #pragma once
 #include <array>
 namespace stromscore::composition {
-enum class ProfileId { neutral=0,johnBarry=1,bernardHerrmann=2,johnWilliams=3,ennioMorricone=4,johnCarpenter=5,jerryGoldsmith=6,popRock80s=7,howardShore=8,xmas=9 };
+enum class ProfileId { neutral=0,johnBarry=1,bernardHerrmann=2,johnWilliams=3,ennioMorricone=4,johnCarpenter=5,jerryGoldsmith=6,popRock80s=7,howardShore=8,xmas=9,americana=11 };
 enum class StyleStrategy { score, popRock };
 struct ProfileIdentity {ProfileId id;const char* name;bool harmonySelectionOnly;StyleStrategy strategy=StyleStrategy::score;};
-inline constexpr std::array<ProfileIdentity,10> profileIdentities {{
+inline constexpr std::array<ProfileIdentity,11> profileIdentities {{
 {ProfileId::neutral,"Neutral",false,StyleStrategy::score},
 {ProfileId::johnBarry,"John Barry",false,StyleStrategy::score},
 {ProfileId::bernardHerrmann,"Bernard Herrmann",false,StyleStrategy::score},
@@ -16,5 +16,6 @@ inline constexpr std::array<ProfileIdentity,10> profileIdentities {{
 {ProfileId::popRock80s,"80s Pop-Rock",false,StyleStrategy::popRock},
 {ProfileId::howardShore,"Howard Shore",false,StyleStrategy::score},
 {ProfileId::xmas,"X-MAS",false,StyleStrategy::score},
+{ProfileId::americana,"Cinematic Americana",false,StyleStrategy::score},
 }};
 }

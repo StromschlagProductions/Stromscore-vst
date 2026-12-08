@@ -22,10 +22,11 @@ template<size_t N> constexpr bool unique(const std::array<Entry,N>& index)
 inline constexpr auto herrmann=prepare(composition::herrmann::harmonies);
 inline constexpr auto goldsmith=prepare(composition::goldsmith::harmonies);
 inline constexpr auto darkSequences=prepare(darkSynth::harmonies);
+inline constexpr auto americanaLayers=prepare(composition::americana::harmonies);
 inline constexpr auto xmasLayers=prepare(composition::xmas::harmonies);
 inline constexpr auto shoreLayers=prepare(composition::shore::harmonies);
 inline constexpr auto goldSequences=prepare(composition::goldsmith::sequenceHarmonies);
-static_assert(unique(xmasLayers)&&unique(shoreLayers)&&unique(herrmann)&&unique(goldsmith)&&unique(darkSequences)&&unique(goldSequences));
+static_assert(unique(americanaLayers)&&unique(xmasLayers)&&unique(shoreLayers)&&unique(herrmann)&&unique(goldsmith)&&unique(darkSequences)&&unique(goldSequences));
 template<class B> struct Result {bool indexed=false;const B* value=nullptr;};
 template<class B,size_t N> inline Result<B> find(const B* bindings,const std::array<Entry,N>& index,int id)
 {
@@ -35,6 +36,7 @@ template<class B,size_t N> inline Result<B> find(const B* bindings,const std::ar
 }
 inline bindingLookup::Result<HarmonicLayerBinding> indexedLayerBinding(const LayerPolicy& p,int id)
 {
+    if(p.harmonies==americana::harmonies&&p.harmonyCount==static_cast<int>(std::size(americana::harmonies)))return bindingLookup::find(p.harmonies,bindingLookup::americanaLayers,id);
     if(p.harmonies==xmas::harmonies&&p.harmonyCount==static_cast<int>(std::size(xmas::harmonies)))return bindingLookup::find(p.harmonies,bindingLookup::xmasLayers,id);
     if(p.harmonies==shore::harmonies&&p.harmonyCount==static_cast<int>(std::size(shore::harmonies)))return bindingLookup::find(p.harmonies,bindingLookup::shoreLayers,id);
     if(p.harmonies==herrmann::harmonies&&p.harmonyCount==static_cast<int>(std::size(herrmann::harmonies)))return bindingLookup::find(p.harmonies,bindingLookup::herrmann,id);

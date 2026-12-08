@@ -947,6 +947,106 @@
           ]
         }
       ]
+    },
+    {
+      "id": "americana_lyrical_motion",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "AM R02/R05: held -> complete pastoral bass, shared spatial performer, no mandatory chain.",
+      "layer_states": [
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            121052,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_celesta_motion",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "AM R08/R11: sparse individual piano tones -> complete piano texture.",
+      "layer_states": [
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121084,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121114,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
     }
   ],
   "applications": [
@@ -1637,6 +1737,214 @@
       "from": 110015,
       "to": 110024,
       "family": "xmas_lyrical_motion"
+    },
+    {
+      "id": "americana_AF01",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120005,
+      "to": 120022,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF02",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120001,
+      "to": 120014,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF03",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120009,
+      "to": 120035,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF05",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120006,
+      "to": 120021,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF06",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120025,
+      "to": 120050,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF08",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120021,
+      "to": 120070,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF09",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120018,
+      "to": 120015,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF10",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120012,
+      "to": 120022,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF11",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120038,
+      "to": 120070,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF12",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120033,
+      "to": 120060,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF13",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120052,
+      "to": 120061,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF14",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120009,
+      "to": 120010,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF15",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120005,
+      "to": 120036,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF16",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120045,
+      "to": 120028,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF17",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120033,
+      "to": 120032,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF18",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120055,
+      "to": 120058,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF19",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120058,
+      "to": 120069,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF20",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120056,
+      "to": 120063,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF21",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120029,
+      "to": 120057,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF22",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120020,
+      "to": 120018,
+      "family": "americana_celesta_motion"
+    },
+    {
+      "id": "americana_AF23",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120013,
+      "to": 120042,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF24",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120028,
+      "to": 120052,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF25",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120022,
+      "to": 120045,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF27",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120042,
+      "to": 120064,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF28",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120023,
+      "to": 120039,
+      "family": "americana_lyrical_motion"
+    },
+    {
+      "id": "americana_AF30",
+      "profile": "americana",
+      "genre": "score",
+      "from": 120049,
+      "to": 120061,
+      "family": "americana_lyrical_motion"
     }
   ]
 }

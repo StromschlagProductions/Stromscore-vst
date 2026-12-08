@@ -7,7 +7,7 @@ juce::String liveSetError(const juce::var& values){
  for(const auto& value:object->getProperties()){
   const auto key=value.name.toString();const auto& v=value.value;
   if(key=="harmonyLock"){if(!v.isBool())return "invalid_harmony_lock";}
-  else if(key=="style"){if(!(v.isInt()||v.isInt64())||juce::int64(v)<0||juce::int64(v)>stromscore::composition::customStyleIndex)return "invalid_style";}
+  else if(key=="style"){if(!(v.isInt()||v.isInt64())||juce::int64(v)<0||juce::int64(v)>=stromscore::composition::styleChoiceCount)return "invalid_style";}
   else if(key=="x"||key=="y"||key=="z"||key=="density"||key=="customUnrest"){if(!liveNumber(v)||double(v)<0||double(v)>1)return "invalid_unit_value";}
   else return "unknown_parameter";
  }

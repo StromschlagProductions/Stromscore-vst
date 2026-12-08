@@ -116,7 +116,7 @@ def _validate(data):
    require(o['coloration'] in ('flexible','protected') and o['source_ref'] in sources,'profile.override','invalid coloration/source');text(o['name'],'override.name')
   # Derived numeric safety, not a fixed artistic weight cap.
   require(sum(max(1.,weights.get(i,1.)) for i in templates)<3.4028234663852886e38/4,'profile.weights','unsafe floating-point accumulator total');prefs[p['symbol']]=weights
- require(pids==set(range(len(pids))) and profiles['profiles'][0]['id']==0 and profiles['profiles'][0]['symbol']=='neutral','profiles','contiguous stable runtime indices with neutral=0 required')
+ require(profiles['profiles'][0]['id']==0 and profiles['profiles'][0]['symbol']=='neutral','profiles','stable unique identities with neutral=0 required')
  for t in templates.values():
   for g in t['genres']:require(t['id'] in cat['pools'][g] or (g=='score' and any(t['id'] in p.get('score_pool',[]) for p in profiles['profiles'])),t['symbol'],'genre suitability and published pools disagree')
  notes=data['notes.json'];obj(notes,['schema_version','entries'],'notes');noteMap={}
@@ -216,7 +216,7 @@ def emit(data):
 
  pref=banner+'#include "WendungId.h"\n#include "ProfileIdentity.generated.h"\n#include <array>\nnamespace stromscore::composition {\nstruct TemplatePreference {WendungId id;std::array<float,'+str(len(ps))+'> weights;};\ninline constexpr std::array<TemplatePreference,'+str(len(ts))+'> templatePreferences {{\n'
  for t in ts:pref+='{WendungId::'+t['symbol']+',{{'+','.join(flt(m['prefs'][p['symbol']].get(t['id'],1.)) for p in ps)+'}}},\n'
- pref+='}};\ninline constexpr float harmonicPreference(ProfileId p,WendungId id){int index=static_cast<int>(p);if(index<0||index>=static_cast<int>(profileIdentities.size()))return 1.f;int lo=0,hi=static_cast<int>(templatePreferences.size());while(lo<hi){int mid=lo+(hi-lo)/2;if(static_cast<uint32_t>(templatePreferences[mid].id)<static_cast<uint32_t>(id))lo=mid+1;else hi=mid;}return lo<static_cast<int>(templatePreferences.size())&&templatePreferences[lo].id==id?templatePreferences[lo].weights[index]:1.f;}\n}\n';out['Source/HarmonyPreferences.generated.h']=pref
+ pref+='}};\ninline constexpr float harmonicPreference(ProfileId p,WendungId id){int index=-1;for(size_t i=0;i<profileIdentities.size();++i)if(profileIdentities[i].id==p){index=static_cast<int>(i);break;}if(index<0)return 1.f;int lo=0,hi=static_cast<int>(templatePreferences.size());while(lo<hi){int mid=lo+(hi-lo)/2;if(static_cast<uint32_t>(templatePreferences[mid].id)<static_cast<uint32_t>(id))lo=mid+1;else hi=mid;}return lo<static_cast<int>(templatePreferences.size())&&templatePreferences[lo].id==id?templatePreferences[lo].weights[index]:1.f;}\n}\n';out['Source/HarmonyPreferences.generated.h']=pref
  notes=banner+'// Editorial descriptions, independent of playback and instrument assignment.\nstruct WendungInfo {const char* idea;const char* instruments;const char* source;};\n'
  for genre,var in [('score','kScoreInfo'),('pop_rock','kPopInfo')]:
   notes+='inline constexpr WendungInfo '+var+'[]={\n'

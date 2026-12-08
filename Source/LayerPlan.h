@@ -12,9 +12,11 @@ struct LayerFigure {
  float y=.4f,z=.4f,xLow=0,xHigh=1;bool sparse=false;
  // F/U are valid only in one of these authored harmonic objects, not globally.
  unsigned context[2]{};int group=0;bool heldCycle=false;std::array<int,4> harmonicReferences{};
+ float unrestLow=0.f,unrestHigh=1.f;int unrestBase=0; // Optional exact prepared event-list variant.
  bool bassDegrees=false; // explicit source degrees relative to the authored inversion bass
 };
 inline bool valid(const LayerFigure& s) {
+ if(!std::isfinite(s.unrestLow)||!std::isfinite(s.unrestHigh)||s.unrestLow<0||s.unrestHigh>1||s.unrestLow>=s.unrestHigh)return false;
  if(!s.reference||s.id<=0||s.count<1||s.count>64||s.period<Tick{1}||s.xLow<0||s.xHigh>1||s.xLow>s.xHigh)return false;
  for(int i=0;i<s.count;++i){const auto& a=s.attacks[i];if(a.at<Tick{}||a.duration<Tick{1}||(i&&a.at<s.attacks[i-1].at)||a.velocity<1||a.velocity>127)return false;
   if(a.intent.function!='A'&&a.intent.function!='T'&&a.intent.function!='V'&&a.intent.function!='F'&&a.intent.function!='U')return false;
@@ -25,6 +27,9 @@ inline bool valid(const LayerFigure& s) {
  }
  return true;
 }
+inline bool layerUnrestAllows(const LayerFigure& s,float z)
+{return z>=s.unrestLow&&(z<s.unrestHigh||s.unrestHigh==1.f);}
+inline int layerSourceFamily(const LayerFigure& s){return s.unrestBase?s.unrestBase:s.id;}
 struct HarmonicLayerBinding {
  int harmonyId=0,sourceId=0,pedal=-1,highPedal=-1;
  // An independent second harmonic object, not a union masquerading as one chord.
