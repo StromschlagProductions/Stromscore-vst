@@ -1,0 +1,32 @@
+﻿id;name;raster;laenge_schritte;skala;rolle;x;y;intervalle;kontur;ambitus;operatoren;partner;kompatible_modelle_vollstaendig;stufe;sicherheit;quelle
+M01;Feldweg (Frage);16;32;ionisch;Hauptmelodie;0.88;0.15;2,-2,-3,-2,2,3,-5;+---++-;7;O01,O05,O08;M02;H22,H25,H41,H44,H57,H59,H72;A;D;Q1 (diatonisch-pentatonische Hobbit-Melodik), freie Ableitung
+M02;Feldweg (Antwort);16;32;ionisch;Hauptmelodie;0.88;0.15;-2,-3,1,-1,-2,-2;--+---;9;O05,O06;M01;H25,H72;A;D;freie Ableitung
+M03;Hügelchen;12;24;pentatonik-dur;Hauptmelodie;0.92;0.32;2,2,3,-3,-2,-2,2,-2;+++---+-;7;O06,O09;;H22,H25,H41,H44,H57,H59,H72;A;D;Q2 (Tanzfiguren Auenland), freie Ableitung
+M04;Kaminlied;16;32;ionisch;Hauptmelodie;0.94;0.05;1,-1,-2,-2;+---;5;O06,O04;;H22,H41,H43,H44;A;D;freie Ableitung
+M05;Erinnerungsbogen;16;32;harmonisch-dur;Hauptmelodie;0.76;0.1;9,-2,-2,2,-3,1;+--+-+;9;O03,O05,O10;;H22,H25,H41,H44,H57,H59,H72;A;D;freie Ableitung
+M06;Klagebogen;16;32;äolisch;Hauptmelodie;0.3;0.22;-2,-2,-1,1,-3;---+-;7;O01,O06,O10;;H32,H43,H53,H78,H80;A;D;freie Ableitung (Phase-1-Zelle M13 überarbeitet)
+M07;Seufzerkette;16;32;äolisch;Gegenstimme;0.35;0.25;-1,-2,-2,-1,-2,-2;------;10;O07,O11;;H51;A;D;freie Ableitung
+M08;Verlorene Frage;16;32;dorisch;Hauptmelodie;0.48;0.22;3,2,2,2,-2,-2;++++--;9;O02,O03;;H32,H36,H43,H49,H52,H58,H68,H75,H80;A;D;Q1 (dorische Färbung), freie Ableitung
+M09;Schmerzliche Sexte;16;32;äolisch;Hauptmelodie;0.25;0.15;-1,-2,8,-1;--+-;8;O02,O06;;H05,H06,H32,H33,H49;A;D;freie Ableitung
+M10;Abschiedswendung;16;32;dur-moll;Hauptmelodie;0.72;0.14;3,2,-1,-1;++--;5;O04,O06;;H24;A;D;Q6 (Moll-Plagal), freie Ableitung
+M11;Wächterruf;16;32;mixolydisch;Hauptmelodie;0.4;0.4;7,-2,-5,-5,5;+---+;12;O02,O08,O09;M12;H79;A;D;Q2 (Hornrufe, Quarten/Quinten), freie Ableitung
+M12;Gegenruf;16;16;mixolydisch;Gegenstimme;0.4;0.4;2,-7;+-;7;O01,O07;M11;H79;A;D;freie Ableitung
+M13;Steinerne Inschrift;16;32;dorisch;Hauptmelodie;0.45;0.35;5,-2,2,2,3,-1,-2;+-+++--;10;O02,O03,O07;;H06,H49,H50,H51,H58,H79;A;D;Q1 (modale Menschen-Melodik), freie Ableitung
+M14;Quintenpfad;16;32;äolisch;Hauptmelodie;0.32;0.46;-2,-2,-1,3,2;---++;5;O06,O07;;H35,H45,H79;A;D;Q2 (offene Quinten Moria), freie Ableitung
+M15;Mixolydischer Gruß;16;32;mixolydisch;Hauptmelodie;0.8;0.45;3,2,-2,-1,-2,-2,2;++----+;7;O05,O09;;H42,H44,H58,H59,H71;A;D;Q6 (♭VII = folk), freie Ableitung
+M16;Hijaz-Seufzer;16;32;hijaz;Hauptmelodie;0.36;0.1;1,-3,-1,-3,-1;+----;8;O01,O06;;H09,H47;A;D;Q2 (Hijaz, FOTR CR D3/T2), freie Ableitung
+M17;Kleinterz-Spiegel;16;32;oktatonisch-HG;Hauptmelodie;0.32;0.12;-4,1,5,-3;-++-;6;O01,O11;;H08;A;D;Q1 (Kleinterz-Achsen), freie Ableitung
+M18;Glimmen;16;16;pentatonik-dur;Tupfer;0.7;0.06;-2,7;-+;7;O01,O09;;H19,H22,H23,H24,H74;A;D;freie Ableitung
+M19;Ungelöste Frage;16;32;äolisch;Hauptmelodie;0.5;0.06;2,-5,-2,2;+--+;7;O03,O06;;H13;A;D;freie Ableitung
+M20;Halbtonkreis;16;32;chromatisch;Gegenstimme;0.16;0.24;1,-1,-1,1;+--+;2;O06,O12;;;A;D;Q5 (Halbtonbewegung des Ring-Materials, nur Prinzip), freie Ableitung
+M21;Sekundpfahl;16;32;chromatisch;Gegenstimme;0.08;0.5;1,-1,1,-1,-1,1;+-+--+;2;O06,O12;;H31,H34,H51,H53,H63,H68;A;D;freie Ableitung
+M22;Schmiedestoß (5er-Zyklus);16;20;chromatisch;Stich;0.06;0.78;3,-2,-1,0,-1,1;+--=-+;4;O06,O12;;H01,H02,H04,H05,H06,H08,H10,H27,H28,H29,H31,H32,H33,H34,H36,H43,H46,H48,H49,H50,H51,H52,H53,H54,H58,H60,H63,H65,H67,H68,H69,H75,H77,H78,H79,H80;A;D;Q2 (Five Beat Pattern), freie Ableitung
+M23;Abstiegsfluch;16;16;chromatisch;Hauptmelodie;0.18;0.56;-7,6;-+;7;O02,O06;;H45;A;D;Q9 [FAN] (Quinte → Tritonus als Prinzip), freie Ableitung
+M24;Aufbruchsprung;16;32;mixolydisch;Hauptmelodie;0.8;0.58;7,2,1,2,2,-2,-2;+++++--;14;O03,O08,O02;;H42,H44,H58,H59,H71;A;D;freie Ableitung
+M25;Bannerlinie;16;32;ionisch;Hauptmelodie;0.82;0.7;0,7,-2,-1,1,4,-2;=+--++-;9;O02,O08,O07;;H22,H24,H25,H41,H42,H43,H44,H52,H57,H58,H59,H71,H72,H73;A;D;freie Ableitung
+M26;Krönungsplateau;16;32;mixolydisch;Hauptmelodie;0.9;0.9;0,2,2,-2,-2;=++--;4;O06,O08;;H18,H39,H42,H44,H56,H58,H59,H71;A;D;freie Ableitung (Phase-1-Zelle M16 überarbeitet)
+M27;Heldenwende (Moll → Dur);16;32;dur-moll;Hauptmelodie;0.64;0.62;3,4,-7,4,3;++-++;7;O04,O05;;H10,H43,H52,H54,H58,H69;A;D;Q5 (Moll→Dur-Erlösung als Prinzip), freie Ableitung
+M28;Innere Stimme;16;32;ionisch;Gegenstimme;0.82;0.3;1,2,-2;++-;3;O07;;H25,H41;A;D;Q2 (Holzbläser-Gegenstimmen), freie Ableitung
+M29;Klarinettenlinie;16;32;äolisch;Gegenstimme;0.36;0.3;-1,-2,-2,-2,-1;-----;8;O07,O11;;H50,H51,H79;A;D;freie Ableitung
+M30;Wellenlinie;16;32;pentatonik-dur;Hauptmelodie;0.86;0.18;2,2,3,2,-2,-3,-2,2,-2,-2;++++---+--;9;O06,O10;;H23;A;D;Q2 (Nature’s Reclamation: stufiges Auf- und Absteigen, nur Prinzip), freie Ableitung
+M31;Trauerruf;16;32;dorisch;Hauptmelodie;0.3;0.3;-4,-1,-2,-5;----;12;O02,O06,O10;;H32,H36,H43,H49,H52,H58,H68,H75,H80;A;D;freie Ableitung

@@ -1,0 +1,2622 @@
+{
+ "konventionen": {
+  "tonfunktionen": {
+   "B": "Basston des aktuellen Akkords",
+   "B+12": "Bass eine Oktave höher",
+   "B-12": "Bass eine Oktave tiefer",
+   "Q": "Quinte über dem Bass (fehlt sie: nächster Akkordton über Bass+7)",
+   "T": "Terz (terzlos: None bzw. Vorhaltston)",
+   "A1..A6": "Oberstimmen der aktuellen Voicing von unten",
+   "A*": "höchste Oberstimme",
+   "P": "tiefster Pedalton",
+   "NX": "Skalenschritt zum Basston des nächsten Akkords (nächstgelegen); ohne Wechsel: B",
+   "V": "alle Oberstimmen",
+   "V-": "Oberstimmen ohne höchste",
+   "DR:tief/mittel/hoch/metall/fell": "Drum-Funktionsspuren, Instrument wählt der Anwender"
+  },
+  "velocity": "X ≈ 100–110 Akzent, x ≈ 70–90 normal, g ≈ 40–55 Geisterschlag"
+ },
+ "modelle": [
+  {
+   "id": "R01",
+   "schluessel": "atem",
+   "name": "Atemfläche",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Lange Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 32,
+      "velocity": 60,
+      "tonfunktion": "V"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Lange Fläche": []
+   },
+   "funktion": "Gehaltene Fläche über 2 Takte; Lautstärkeverlauf (Swell) per CC oder Velocity-Kurve der DAW.",
+   "ausdruck": "Ruhe, Atem",
+   "variation": "Dauer 64 (4 Takte) bei Y<0,05; Einsatz auf Schritt 8 als „spät atmende“ Variante (siehe atem_spaet).",
+   "harmonische_voraussetzung": "Akkordwechsel nicht öfter als alle 2 Takte",
+   "umsetzungsstufe": "A",
+   "sicherheit": "B",
+   "quellenbezug": "Q2 (Atem-/Swell-Flächen, FOTR CR D3/T6)"
+  },
+  {
+   "id": "R02",
+   "schluessel": "atem_spaet",
+   "name": "Spät einsetzende Fläche",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Lange Fläche": [
+     {
+      "einsatz": 8,
+      "dauer": 24,
+      "velocity": 54,
+      "tonfunktion": "V"
+     }
+    ],
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 32,
+      "velocity": 58,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Lange Fläche": [],
+    "Langer Bass": []
+   },
+   "funktion": "Fläche setzt erst auf Zählzeit 3 ein, Bass trägt allein den Anfang.",
+   "ausdruck": "Zögern, Nachklang",
+   "variation": "",
+   "harmonische_voraussetzung": "Akkordwechsel alle 2 Takte",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R03",
+   "schluessel": "bass_lang",
+   "name": "Liegender Bass",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 32,
+      "velocity": 62,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Langer Bass": []
+   },
+   "funktion": "Ganze Doppeltakt-Note im Bass; bei Pedalmodellen identisch mit dem Pedal.",
+   "ausdruck": "Grund, Bordun",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "B",
+   "quellenbezug": "Q2/Q4 (Bordune, Pedale)"
+  },
+  {
+   "id": "R04",
+   "schluessel": "bass_auftakt",
+   "name": "Bass mit Auftakt",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 14,
+      "velocity": 66,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "NX"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Langer Bass": []
+   },
+   "funktion": "Halteton mit leiser Achtel-Hinführung zum nächsten Basston.",
+   "ausdruck": "sanfte Bewegung",
+   "variation": "Hinführung nur vor Akkordwechsel aktiv; sonst Halteton über 16.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R05",
+   "schluessel": "bass_wandernd",
+   "name": "Wandernder Bass",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 64,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 6,
+      "velocity": 56,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "NX"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": []
+   },
+   "funktion": "Halbe auf Grundton, Halbe auf Quinte, Achtel-Hinführung: dezent unabhängige Bassbewegung.",
+   "ausdruck": "Gehen, Erzählen",
+   "variation": "Q durch B+12 ersetzen (Oktave) für hellere Farbe.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R06",
+   "schluessel": "musette",
+   "name": "Musette-Bordun",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 32,
+      "velocity": 60,
+      "tonfunktion": "P"
+     }
+    ],
+    "Tupfer": [
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 22,
+      "dauer": 2,
+      "velocity": 42,
+      "tonfunktion": "A3"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Langer Bass": [],
+    "Tupfer": []
+   },
+   "funktion": "Bordun mit zwei leisen Farbtupfern pro Doppeltakt.",
+   "ausdruck": "ländliche Ruhe",
+   "variation": "",
+   "harmonische_voraussetzung": "Pedalmodell empfohlen",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Musette, Bordun, Auenland-Instrumente)"
+  },
+  {
+   "id": "R07",
+   "schluessel": "herzschlag",
+   "name": "Herzschlag",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "DR:fell"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0
+    ]
+   },
+   "funktion": "Doppelschlag auf 1 und 3 (Rahmentrommel-Funktion), zweiter Schlag leiser.",
+   "ausdruck": "Wärme, Leben",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Bodhrán-Funktion), eigene Analyse"
+  },
+  {
+   "id": "R08",
+   "schluessel": "dorfschritt",
+   "name": "Dorfschritt",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 3,
+      "velocity": 82,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 3,
+      "velocity": 72,
+      "tonfunktion": "Q"
+     }
+    ],
+    "Kurze Fläche": [
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "V"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": [],
+    "Kurze Fläche": []
+   },
+   "funktion": "Bass auf 1 und 3, Akkord auf 2 und 4 – Two-Step-Typ ohne Synkopen.",
+   "ausdruck": "Alltag, Tanz",
+   "variation": "Achtel-Auftakt im Bass auf Schritt 14 (NX).",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (keine Synkopen), eigene Analyse"
+  },
+  {
+   "id": "R09",
+   "schluessel": "pastorale_128",
+   "name": "Pastorale im 12/8-Gefühl",
+   "raster_pro_takt": 12,
+   "raster_name": "Achteltriolen",
+   "taktbezug": "4/4",
+   "periode_schritte": 12,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 5,
+      "velocity": 70,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 5,
+      "velocity": 60,
+      "tonfunktion": "Q"
+     }
+    ],
+    "Kurze Fläche": [
+     {
+      "einsatz": 3,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 9,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "V-"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": [],
+    "Kurze Fläche": []
+   },
+   "funktion": "Wiegende Viertel-Achtel-Bewegung im Triolenraster des 4/4-Takts.",
+   "ausdruck": "Wiegen, Landschaft",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q3 (Rohan 6er-Lilt), eigene Ableitung"
+  },
+  {
+   "id": "R10",
+   "schluessel": "lyrisch_begl",
+   "name": "Lyrische Begleitung",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 6,
+      "velocity": 56,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 6,
+      "velocity": 52,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 44,
+      "tonfunktion": "A*"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurze Fläche": []
+   },
+   "funktion": "Akkord und hineingesetzter Oberton im Wechsel; keine Synkope, nur Nachschlag der Oberstimme.",
+   "ausdruck": "Lyrik, Innigkeit",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R11",
+   "schluessel": "hymnenpuls",
+   "name": "Hymnenpuls",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 62,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 50,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 56,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 50,
+      "tonfunktion": "V"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurze Fläche": []
+   },
+   "funktion": "Choralartige Viertel ohne Pause (legato).",
+   "ausdruck": "Feierlichkeit",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Hymn-Setting)"
+  },
+  {
+   "id": "R12",
+   "schluessel": "schreitbass",
+   "name": "Schreitbass",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 76,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 60,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 70,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 58,
+      "tonfunktion": "NX"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": []
+   },
+   "funktion": "Vierteln im Bass mit Hinführung auf 4.",
+   "ausdruck": "Schreiten, Zuversicht",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R13",
+   "schluessel": "glocken",
+   "name": "Glockenschläge",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 64,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 4,
+   "spuren": {
+    "Stich": [
+     {
+      "einsatz": 0,
+      "dauer": 16,
+      "velocity": 92,
+      "tonfunktion": "B+12"
+     }
+    ],
+    "Tupfer": [
+     {
+      "einsatz": 40,
+      "dauer": 8,
+      "velocity": 56,
+      "tonfunktion": "A*"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Stich": [
+     0
+    ],
+    "Tupfer": []
+   },
+   "funktion": "Ein Stich alle 4 Takte, ein Nachklang-Tupfer in Takt 3.",
+   "ausdruck": "Zeremonie, Zeit",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Einzelereignisse Glocke/Tamtam)"
+  },
+  {
+   "id": "R14",
+   "schluessel": "welle_8",
+   "name": "Langsame Wellenarpeggien",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 56,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A4"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A4"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A2"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Arpeggio": []
+   },
+   "funktion": "Achtel auf- und abwärts durch die Oberstimmen; Kontur als Welle.",
+   "ausdruck": "Fluss, Magie",
+   "variation": "Halbe Dichte (nur gerade Achtel 0,4,8,12) bei sehr geringer Intensität.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Bruchtal-Arpeggien)"
+  },
+  {
+   "id": "R15",
+   "schluessel": "welle_tri",
+   "name": "Triolische Welle",
+   "raster_pro_takt": 12,
+   "raster_name": "Achteltriolen",
+   "taktbezug": "4/4",
+   "periode_schritte": 12,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 58,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 1,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 1,
+      "velocity": 52,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 56,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 5,
+      "dauer": 1,
+      "velocity": 48,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 56,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 7,
+      "dauer": 1,
+      "velocity": 48,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 9,
+      "dauer": 1,
+      "velocity": 54,
+      "tonfunktion": "A4"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 1,
+      "velocity": 48,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 11,
+      "dauer": 1,
+      "velocity": 46,
+      "tonfunktion": "A2"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Arpeggio": []
+   },
+   "funktion": "Achteltriolen; zweite Takthälfte mit veränderter Kontur gegen Gleichförmigkeit.",
+   "ausdruck": "Glanz, Wasser, Elben",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R16",
+   "schluessel": "harfe_sparsam",
+   "name": "Harfen-Tupfer",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Tupfer": [
+     {
+      "einsatz": 6,
+      "dauer": 4,
+      "velocity": 52,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 44,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 26,
+      "dauer": 6,
+      "velocity": 48,
+      "tonfunktion": "A4"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Tupfer": []
+   },
+   "funktion": "Wenige gebrochene Einzeltöne pro Doppeltakt.",
+   "ausdruck": "Funkeln, Geheimnis",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Harfe, Celesta als Glanzfarbe)"
+  },
+  {
+   "id": "R17",
+   "schluessel": "anschwellen",
+   "name": "Sanftes Anschwellen",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 64,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 4,
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 48,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 50,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 4,
+      "velocity": 52,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 20,
+      "dauer": 4,
+      "velocity": 52,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 24,
+      "dauer": 4,
+      "velocity": 54,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 28,
+      "dauer": 4,
+      "velocity": 54,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 32,
+      "dauer": 2,
+      "velocity": 56,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 34,
+      "dauer": 2,
+      "velocity": 56,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 36,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 38,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 40,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 42,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 44,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 46,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 48,
+      "dauer": 1,
+      "velocity": 62,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 49,
+      "dauer": 1,
+      "velocity": 60,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 50,
+      "dauer": 1,
+      "velocity": 62,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 51,
+      "dauer": 1,
+      "velocity": 64,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 52,
+      "dauer": 1,
+      "velocity": 62,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 53,
+      "dauer": 1,
+      "velocity": 64,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 54,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 55,
+      "dauer": 1,
+      "velocity": 64,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 56,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 57,
+      "dauer": 1,
+      "velocity": 68,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 58,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 59,
+      "dauer": 1,
+      "velocity": 68,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 60,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 61,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 62,
+      "dauer": 1,
+      "velocity": 72,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 63,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "A*"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Arpeggio": []
+   },
+   "funktion": "Vier Takte Verdichtung: Halbe → Viertel → Achtel → Sechzehntel, ohne Tempoänderung.",
+   "ausdruck": "sanfte rhythmische Entwicklung",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung (Q2: Schichtdramaturgie statt Synkopen)"
+  },
+  {
+   "id": "R18",
+   "schluessel": "stoerung",
+   "name": "Ferne Störung",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "DR:tief"
+     }
+    ],
+    "Stich": [
+     {
+      "einsatz": 27,
+      "dauer": 4,
+      "velocity": 40,
+      "tonfunktion": "B-12"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [],
+    "Stich": []
+   },
+   "funktion": "Ein tiefer Schlag pro Doppeltakt, ein verschobener leiser Stich.",
+   "ausdruck": "ferne Bedrohung",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "B",
+   "quellenbezug": "Q2 (tiefe, ferne Störung als Einzelereignis)"
+  },
+  {
+   "id": "R19",
+   "schluessel": "prozession",
+   "name": "Prozession",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 84,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "DR:tief"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 72,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 60,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [],
+    "Kurzer Bass": []
+   },
+   "funktion": "Halbe-Puls, schwer und gleichmäßig.",
+   "ausdruck": "Würde, Trauerzug",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q4 (Trauermarsch, ROTK D2/T4)"
+  },
+  {
+   "id": "R20",
+   "schluessel": "archaisch332",
+   "name": "Archaischer Puls 3+3+2",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 11,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 3,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 3,
+      "velocity": 62,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 66,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 3,
+      "velocity": 76,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 11,
+      "dauer": 3,
+      "velocity": 60,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 64,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0,
+     8
+    ],
+    "Kurzer Bass": []
+   },
+   "funktion": "3+3+2-Gruppierung im 4/4-Takt: archaisch, ohne Taktartwechsel.",
+   "ausdruck": "Archaik, Stein",
+   "variation": "Akzente nur auf Schritt 0 und 8 (ruhigere Stufe).",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R21",
+   "schluessel": "trauermarsch",
+   "name": "Trauermarsch",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 6,
+      "velocity": 64,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 58,
+      "tonfunktion": "V"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0,
+     8
+    ],
+    "Kurze Fläche": []
+   },
+   "funktion": "Punktierte Marschfigur, langsam.",
+   "ausdruck": "Trauer, Opfer",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q4 (Faramirs Ritt als Trauermarsch)"
+  },
+  {
+   "id": "R22",
+   "schluessel": "luecke",
+   "name": "Lauernde Lücke",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 2,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": []
+   },
+   "funktion": "Puls ohne Downbeat: Erwartung ohne Halt.",
+   "ausdruck": "Lauern",
+   "variation": "Dichte steigt: Takt 1 nur Schritt 2 und 10, Takt 2 vollständig.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q9 [FAN] (Prinzip des ausgelassenen Schlags), eigene Ableitung"
+  },
+  {
+   "id": "R23",
+   "schluessel": "ostinato8",
+   "name": "Achtel-Ostinato",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 84,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 70,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "B+12"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 78,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 66,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "NX"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": []
+   },
+   "funktion": "Durchgehende Achtel mit Quinte und Oktave; Reisepuls.",
+   "ausdruck": "Reise, Entschlossenheit",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R24",
+   "schluessel": "machina",
+   "name": "Machina",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 1,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 5,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 7,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 9,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 11,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 13,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 15,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Arpeggio": [
+     0,
+     3,
+     6,
+     8,
+     11,
+     14
+    ]
+   },
+   "funktion": "Durchgehende Sechzehntel, Akzente 3+3+2 / 3+3+2.",
+   "ausdruck": "Maschinenhaftigkeit, Drängen",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q4 (Leuchtfeuer: maschinenartige Bewegung)"
+  },
+  {
+   "id": "R25",
+   "schluessel": "reiter",
+   "name": "Reiterpuls",
+   "raster_pro_takt": 12,
+   "raster_name": "Achteltriolen",
+   "taktbezug": "4/4",
+   "periode_schritte": 12,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 92,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 1,
+      "velocity": 64,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 2,
+      "velocity": 82,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 5,
+      "dauer": 1,
+      "velocity": 62,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 90,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 64,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 9,
+      "dauer": 2,
+      "velocity": 80,
+      "tonfunktion": "B+12"
+     },
+     {
+      "einsatz": 11,
+      "dauer": 1,
+      "velocity": 60,
+      "tonfunktion": "NX"
+     }
+    ],
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 92,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 88,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 9,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "DR:fell"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": [
+     0,
+     6
+    ],
+    "Drums": [
+     0
+    ]
+   },
+   "funktion": "Galopp im Triolenraster (lang-kurz).",
+   "ausdruck": "Ritt, Angriff",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "B",
+   "quellenbezug": "Q3 (Rohan 6er-Takt)"
+  },
+  {
+   "id": "R26",
+   "schluessel": "heldengeste",
+   "name": "Heldengeste",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 3,
+      "velocity": 100,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 76,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 92,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 86,
+      "tonfunktion": "V"
+     }
+    ],
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 84,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 92,
+      "tonfunktion": "DR:metall"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurze Fläche": [
+     0,
+     4
+    ],
+    "Drums": [
+     0,
+     8
+    ]
+   },
+   "funktion": "Punktierte Fanfarenfigur, dann Halteklang.",
+   "ausdruck": "Heroik",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung (Q2: heroische Blechgesten)"
+  },
+  {
+   "id": "R27",
+   "schluessel": "marsch",
+   "name": "Marsch",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 16,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 88,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 80,
+      "tonfunktion": "Q"
+     }
+    ],
+    "Kurze Fläche": [
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 64,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "V-"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0,
+     8
+    ],
+    "Kurzer Bass": [],
+    "Kurze Fläche": []
+   },
+   "funktion": "Gerader Marsch mit Nachschlag auf 2 und 4.",
+   "ausdruck": "Mobilisierung",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (keine Synkopen), eigene Analyse"
+  },
+  {
+   "id": "R28",
+   "schluessel": "kriegsverdichtung",
+   "name": "Kriegsverdichtung",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 64,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 4,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 24,
+      "dauer": 1,
+      "velocity": 88,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 32,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 36,
+      "dauer": 1,
+      "velocity": 78,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 40,
+      "dauer": 1,
+      "velocity": 96,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 44,
+      "dauer": 1,
+      "velocity": 78,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 48,
+      "dauer": 1,
+      "velocity": 110,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 49,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 50,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 51,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 52,
+      "dauer": 1,
+      "velocity": 110,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 53,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 54,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 55,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 56,
+      "dauer": 1,
+      "velocity": 110,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 57,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 58,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 59,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 60,
+      "dauer": 1,
+      "velocity": 110,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 61,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 62,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 63,
+      "dauer": 1,
+      "velocity": 74,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 90,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 4,
+      "velocity": 92,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 24,
+      "dauer": 4,
+      "velocity": 86,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 32,
+      "dauer": 2,
+      "velocity": 96,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 36,
+      "dauer": 2,
+      "velocity": 84,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 40,
+      "dauer": 2,
+      "velocity": 94,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 44,
+      "dauer": 2,
+      "velocity": 84,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 48,
+      "dauer": 2,
+      "velocity": 104,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 50,
+      "dauer": 2,
+      "velocity": 82,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 52,
+      "dauer": 2,
+      "velocity": 104,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 54,
+      "dauer": 2,
+      "velocity": 82,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 56,
+      "dauer": 2,
+      "velocity": 104,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 58,
+      "dauer": 2,
+      "velocity": 82,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 60,
+      "dauer": 2,
+      "velocity": 104,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 62,
+      "dauer": 2,
+      "velocity": 82,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0,
+     16,
+     32,
+     40,
+     48,
+     52,
+     56,
+     60
+    ],
+    "Kurzer Bass": [
+     0,
+     16,
+     32,
+     40,
+     48,
+     52,
+     56,
+     60
+    ]
+   },
+   "funktion": "Vier Takte Verdichtung: Ganze → Halbe → Viertel → Sechzehntel (Drums) / Achtel (Bass).",
+   "ausdruck": "Krieg, Steigerung",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "A",
+   "quellenbezug": "Q2 (Schichtverdichtung)"
+  },
+  {
+   "id": "R29",
+   "schluessel": "schmiede32",
+   "name": "Schmiede 3+2 (5er-Zyklus)",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "Zyklus 5/4 über 4/4",
+   "periode_schritte": 20,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 5,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 108,
+      "tonfunktion": "DR:metall"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 72,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 72,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 1,
+      "velocity": 104,
+      "tonfunktion": "DR:metall"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 1,
+      "velocity": 72,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 92,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 88,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0,
+     12
+    ],
+    "Kurzer Bass": [
+     0
+    ]
+   },
+   "funktion": "Fünf Viertel als unabhängiger Zyklus, Akzente auf Viertel 1 und 4 (3+2). Läuft gegen den 4/4-Takt und trifft nach 5 Takten wieder die 1.",
+   "ausdruck": "mechanische Bedrohung, Isengart-Prinzip",
+   "variation": "",
+   "harmonische_voraussetzung": "statische oder pedalgebundene Harmonik (Akkordwechsel nicht an den Zyklus koppeln)",
+   "umsetzungsstufe": "B",
+   "sicherheit": "B",
+   "quellenbezug": "Q2 (Five Beat Pattern, Akzente 1 und 4; FOTR CR D2/T2)"
+  },
+  {
+   "id": "R30",
+   "schluessel": "schmiede23",
+   "name": "Schmiede 2+3 (5er-Zyklus)",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "Zyklus 5/4 über 4/4",
+   "periode_schritte": 20,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 5,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 108,
+      "tonfunktion": "DR:metall"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "DR:metall"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 1,
+      "velocity": 70,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 3,
+      "velocity": 90,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 3,
+      "velocity": 86,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 2,
+      "velocity": 70,
+      "tonfunktion": "NX"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0,
+     8
+    ],
+    "Kurzer Bass": [
+     0
+    ]
+   },
+   "funktion": "Gegenform 2+3; zusammen mit schmiede32 im Wechsel ergibt sich ein rotierender Akzent.",
+   "ausdruck": "Maschine",
+   "variation": "",
+   "harmonische_voraussetzung": "statische Harmonik",
+   "umsetzungsstufe": "B",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R31",
+   "schluessel": "hinkend7",
+   "name": "Hinkender Zug (7er-Zyklus)",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "Zyklus 7/8 über 4/4",
+   "periode_schritte": 14,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 7,
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 92,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 76,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 3,
+      "velocity": 84,
+      "tonfunktion": "Q"
+     }
+    ],
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 96,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 80,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 88,
+      "tonfunktion": "DR:fell"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Kurzer Bass": [
+     0
+    ],
+    "Drums": [
+     0
+    ]
+   },
+   "funktion": "7/8 als Achtel-Zyklus (2+2+3) über 4/4; Wiederkehr nach 7 Takten.",
+   "ausdruck": "Unruhe, Fremdheit in Bewegung",
+   "variation": "",
+   "harmonische_voraussetzung": "statische Harmonik oder Akkordwechsel ≥ 2 Takte",
+   "umsetzungsstufe": "B",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R32",
+   "schluessel": "hemiole3",
+   "name": "Hemiolen-Trommel (3er-Zyklus)",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "Zyklus 6/4 über 4/4",
+   "periode_schritte": 24,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 3,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 76,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 60,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 1,
+      "velocity": 66,
+      "tonfunktion": "DR:tief"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": []
+   },
+   "funktion": "Halbe Noten in 2×3/4 (24 Sechzehntel) gegen 4/4: Hemiole; Wiederkehr nach 3 Takten.",
+   "ausdruck": "Fremdheit, Ritual",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "B",
+   "sicherheit": "B",
+   "quellenbezug": "Q1 (Hemiole der großen Trommel, Abschied von Lórien)"
+  },
+  {
+   "id": "R33",
+   "schluessel": "poly35",
+   "name": "Polymeter 3:5",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "Zyklus 3:5 über 4/4",
+   "periode_schritte": 60,
+   "spur_perioden": {
+    "Drums": 12,
+    "Gegenstimme": 20
+   },
+   "wiederkehr_nach_takten": 15,
+   "spuren": {
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 92,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 58,
+      "tonfunktion": "DR:fell"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 58,
+      "tonfunktion": "DR:fell"
+     }
+    ],
+    "Gegenstimme": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 70,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 6,
+      "velocity": 60,
+      "tonfunktion": "A3"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Drums": [
+     0
+    ],
+    "Gegenstimme": []
+   },
+   "funktion": "Spur A wiederholt eine 3/4-Periode (12 Sechzehntel), Spur B eine 5/4-Periode (20); gemeinsamer Zyklus 60 Sechzehntel = 3,75 Takte 4/4.",
+   "ausdruck": "Kollision zweier Welten",
+   "variation": "",
+   "harmonische_voraussetzung": "statische Harmonik",
+   "umsetzungsstufe": "C",
+   "sicherheit": "B",
+   "quellenbezug": "Q2 (Balins Grab: 3/4 gegen 5/4, FOTR CR D2/T14)"
+  },
+  {
+   "id": "R34",
+   "schluessel": "fuenfer_arp",
+   "name": "Fünfer-Arpeggio",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "Zyklus 5/8 über 4/4",
+   "periode_schritte": 10,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 5,
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 80,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 66,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 64,
+      "tonfunktion": "A3"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Arpeggio": []
+   },
+   "funktion": "5/8-Achtelzyklus als Arpeggio-Ostinato über 4/4; Wiederkehr nach 5 Takten.",
+   "ausdruck": "Unruhe ohne Gewalt",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "B",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R35",
+   "schluessel": "tropfen",
+   "name": "Tropfen",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 48,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 3,
+   "spuren": {
+    "Tupfer": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 44,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 22,
+      "dauer": 4,
+      "velocity": 40,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 38,
+      "dauer": 6,
+      "velocity": 42,
+      "tonfunktion": "A3"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Tupfer": []
+   },
+   "funktion": "Drei Einzeltöne in drei Takten, unregelmäßig wirkend, aber quantisiert.",
+   "ausdruck": "Stille, Tau, Einsamkeit",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R36",
+   "schluessel": "pendelbass",
+   "name": "Sanfter Pendelbass",
+   "raster_pro_takt": 16,
+   "raster_name": "Sechzehntel",
+   "taktbezug": "4/4",
+   "periode_schritte": 32,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 2,
+   "spuren": {
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 16,
+      "velocity": 60,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 16,
+      "velocity": 52,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Langer Bass": []
+   },
+   "funktion": "Grundton und Quinte im Ganztaktwechsel.",
+   "ausdruck": "ruhige Bewegung, Landschaft",
+   "variation": "",
+   "harmonische_voraussetzung": "Akkordwechsel alle 2 Takte",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  },
+  {
+   "id": "R37",
+   "schluessel": "wiege",
+   "name": "Wiegenfigur",
+   "raster_pro_takt": 12,
+   "raster_name": "Achteltriolen",
+   "taktbezug": "4/4",
+   "periode_schritte": 12,
+   "spur_perioden": {},
+   "wiederkehr_nach_takten": 1,
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 1,
+      "velocity": 42,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 5,
+      "dauer": 1,
+      "velocity": 40,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 42,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 9,
+      "dauer": 3,
+      "velocity": 46,
+      "tonfunktion": "A*"
+     }
+    ]
+   },
+   "akzente_ge_90": {
+    "Arpeggio": []
+   },
+   "funktion": "Lang-kurz-Wiegen im Triolenraster, sehr leise.",
+   "ausdruck": "Geborgenheit, Schlaf",
+   "variation": "",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung"
+  }
+ ]
+}

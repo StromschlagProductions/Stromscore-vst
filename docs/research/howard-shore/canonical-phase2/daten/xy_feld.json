@@ -1,0 +1,844 @@
+{
+ "regionen": {
+  "L01": {
+   "name": "Verlorene Hallen",
+   "x": 0.1,
+   "y": 0.07,
+   "ausdruck": "Trauer, Ruinen, dunkle Stille, Einsamkeit"
+  },
+  "L02": {
+   "name": "Fremder Wald",
+   "x": 0.33,
+   "y": 0.1,
+   "ausdruck": "Mystik, Fremdheit, alte Magie"
+  },
+  "L03": {
+   "name": "Mythos-Schwebe",
+   "x": 0.5,
+   "y": 0.08,
+   "ausdruck": "Geheimnis, Archaik, harmonische Schwebe"
+  },
+  "L04": {
+   "name": "Elbenwehmut",
+   "x": 0.65,
+   "y": 0.1,
+   "ausdruck": "Sehnsucht, Abschied, geheimnisvolle Schönheit"
+  },
+  "L05": {
+   "name": "Herdfeuer",
+   "x": 0.88,
+   "y": 0.09,
+   "ausdruck": "Heimat, Geborgenheit, Nostalgie"
+  },
+  "L06": {
+   "name": "Lauernde Schatten",
+   "x": 0.16,
+   "y": 0.33,
+   "ausdruck": "unterschwellige Bedrohung, Beklemmung, Verführung"
+  },
+  "L07": {
+   "name": "Würde und Klage",
+   "x": 0.36,
+   "y": 0.32,
+   "ausdruck": "Trauer, archaische Melancholie, Würde"
+  },
+  "L08": {
+   "name": "Weite Lande",
+   "x": 0.6,
+   "y": 0.32,
+   "ausdruck": "Reise, Natur, Sehnsucht, Erhabenheit"
+  },
+  "L09": {
+   "name": "Aufbruch",
+   "x": 0.84,
+   "y": 0.38,
+   "ausdruck": "Zuversicht, Wanderschaft, Hymne"
+  },
+  "L10": {
+   "name": "Abgrund",
+   "x": 0.18,
+   "y": 0.56,
+   "ausdruck": "Bedrohung, Tiefe, Fremdheit in Bewegung"
+  },
+  "L11": {
+   "name": "Entschlossenheit",
+   "x": 0.52,
+   "y": 0.56,
+   "ausdruck": "Mobilisierung, Opferbereitschaft, Trotz"
+  },
+  "L12": {
+   "name": "Heroische Entwicklung",
+   "x": 0.74,
+   "y": 0.66,
+   "ausdruck": "Heroik, Wende zum Licht, Gemeinschaft"
+  },
+  "L13": {
+   "name": "Maschine",
+   "x": 0.07,
+   "y": 0.82,
+   "ausdruck": "Industrie, Krieg, mechanische Gewalt"
+  },
+  "L14": {
+   "name": "Übermacht",
+   "x": 0.26,
+   "y": 0.88,
+   "ausdruck": "Zerstörung, Verzweiflung, Belagerung"
+  },
+  "L15": {
+   "name": "Konflikt",
+   "x": 0.52,
+   "y": 0.85,
+   "ausdruck": "Konflikt, Opfer, dramatische Spannung"
+  },
+  "L16": {
+   "name": "Triumph",
+   "x": 0.88,
+   "y": 0.88,
+   "ausdruck": "Triumph, monumentale Erhabenheit"
+  }
+ },
+ "modelle": [
+  {
+   "id": "H01",
+   "name": "Versunkene Halle",
+   "x": 0.08,
+   "y": 0.04,
+   "sigma": 0.076,
+   "region": "L01"
+  },
+  {
+   "id": "H02",
+   "name": "Aschenatem",
+   "x": 0.04,
+   "y": 0.08,
+   "sigma": 0.094,
+   "region": "L01"
+  },
+  {
+   "id": "H03",
+   "name": "Leere Ebene",
+   "x": 0.16,
+   "y": 0.02,
+   "sigma": 0.078,
+   "region": "L01"
+  },
+  {
+   "id": "H04",
+   "name": "Tarnhelm-Dämmer",
+   "x": 0.14,
+   "y": 0.13,
+   "sigma": 0.063,
+   "region": "L01"
+  },
+  {
+   "id": "H05",
+   "name": "Grabgesang",
+   "x": 0.22,
+   "y": 0.09,
+   "sigma": 0.06,
+   "region": "L01"
+  },
+  {
+   "id": "H06",
+   "name": "Verlassene Kapelle",
+   "x": 0.27,
+   "y": 0.05,
+   "sigma": 0.06,
+   "region": "L01"
+  },
+  {
+   "id": "H07",
+   "name": "Sumpflicht",
+   "x": 0.2,
+   "y": 0.17,
+   "sigma": 0.06,
+   "region": "L01"
+  },
+  {
+   "id": "H08",
+   "name": "Kleinterz-Rotation",
+   "x": 0.32,
+   "y": 0.12,
+   "sigma": 0.06,
+   "region": "L02"
+  },
+  {
+   "id": "H09",
+   "name": "Hijaz-Bordun",
+   "x": 0.36,
+   "y": 0.05,
+   "sigma": 0.063,
+   "region": "L02"
+  },
+  {
+   "id": "H10",
+   "name": "Hexatonischer Zyklus",
+   "x": 0.42,
+   "y": 0.18,
+   "sigma": 0.078,
+   "region": "L02"
+  },
+  {
+   "id": "H11",
+   "name": "Quartenturm",
+   "x": 0.4,
+   "y": 0.07,
+   "sigma": 0.066,
+   "region": "L02"
+  },
+  {
+   "id": "H12",
+   "name": "Moos und Stein",
+   "x": 0.3,
+   "y": 0.21,
+   "sigma": 0.066,
+   "region": "L02"
+  },
+  {
+   "id": "H13",
+   "name": "Terzlose Schwebe",
+   "x": 0.48,
+   "y": 0.04,
+   "sigma": 0.07,
+   "region": "L03"
+  },
+  {
+   "id": "H14",
+   "name": "Necker-Würfel",
+   "x": 0.52,
+   "y": 0.12,
+   "sigma": 0.063,
+   "region": "L03"
+  },
+  {
+   "id": "H15",
+   "name": "Nebelmediante",
+   "x": 0.46,
+   "y": 0.15,
+   "sigma": 0.07,
+   "region": "L03"
+  },
+  {
+   "id": "H16",
+   "name": "Ferne Mediante",
+   "x": 0.66,
+   "y": 0.14,
+   "sigma": 0.06,
+   "region": "L04"
+  },
+  {
+   "id": "H17",
+   "name": "Sternenlicht über Ruinen",
+   "x": 0.6,
+   "y": 0.08,
+   "sigma": 0.063,
+   "region": "L04"
+  },
+  {
+   "id": "H18",
+   "name": "Abschiedsglanz",
+   "x": 0.72,
+   "y": 0.16,
+   "sigma": 0.07,
+   "region": "L04"
+  },
+  {
+   "id": "H19",
+   "name": "Wehmütiger Abstieg",
+   "x": 0.64,
+   "y": 0.22,
+   "sigma": 0.07,
+   "region": "L04"
+  },
+  {
+   "id": "H20",
+   "name": "Lydische Lichtung",
+   "x": 0.7,
+   "y": 0.05,
+   "sigma": 0.073,
+   "region": "L04"
+  },
+  {
+   "id": "H21",
+   "name": "Mondlicht-Pedal",
+   "x": 0.58,
+   "y": 0.03,
+   "sigma": 0.076,
+   "region": "L04"
+  },
+  {
+   "id": "H22",
+   "name": "Herdfeuer-Bordun",
+   "x": 0.9,
+   "y": 0.05,
+   "sigma": 0.099,
+   "region": "L05"
+  },
+  {
+   "id": "H23",
+   "name": "Pentatonische Weide",
+   "x": 0.84,
+   "y": 0.12,
+   "sigma": 0.079,
+   "region": "L05"
+  },
+  {
+   "id": "H24",
+   "name": "Erinnerungsdämmerung",
+   "x": 0.76,
+   "y": 0.07,
+   "sigma": 0.069,
+   "region": "L05"
+  },
+  {
+   "id": "H25",
+   "name": "Hobbit-Pastorale",
+   "x": 0.92,
+   "y": 0.2,
+   "sigma": 0.106,
+   "region": "L05"
+  },
+  {
+   "id": "H26",
+   "name": "Kaminglut",
+   "x": 0.96,
+   "y": 0.02,
+   "sigma": 0.129,
+   "region": "L05"
+  },
+  {
+   "id": "H27",
+   "name": "Halbton-Sog",
+   "x": 0.14,
+   "y": 0.24,
+   "sigma": 0.065,
+   "region": "L06"
+  },
+  {
+   "id": "H28",
+   "name": "Schattenplagal",
+   "x": 0.2,
+   "y": 0.34,
+   "sigma": 0.069,
+   "region": "L06"
+  },
+  {
+   "id": "H29",
+   "name": "Chromatische Innenstimme",
+   "x": 0.26,
+   "y": 0.3,
+   "sigma": 0.06,
+   "region": "L06"
+  },
+  {
+   "id": "H30",
+   "name": "Ringgeister-Sekunden",
+   "x": 0.08,
+   "y": 0.4,
+   "sigma": 0.102,
+   "region": "L06"
+  },
+  {
+   "id": "H31",
+   "name": "Verminderte Schlinge",
+   "x": 0.22,
+   "y": 0.44,
+   "sigma": 0.082,
+   "region": "L06"
+  },
+  {
+   "id": "H32",
+   "name": "Edle Trauer",
+   "x": 0.37,
+   "y": 0.3,
+   "sigma": 0.077,
+   "region": "L07"
+  },
+  {
+   "id": "H33",
+   "name": "Ruinenkönig",
+   "x": 0.33,
+   "y": 0.26,
+   "sigma": 0.06,
+   "region": "L07"
+  },
+  {
+   "id": "H34",
+   "name": "Neapolitanische Klage",
+   "x": 0.29,
+   "y": 0.38,
+   "sigma": 0.069,
+   "region": "L07"
+  },
+  {
+   "id": "H35",
+   "name": "Grenzwacht-Quintsäulen",
+   "x": 0.34,
+   "y": 0.47,
+   "sigma": 0.087,
+   "region": "L07"
+  },
+  {
+   "id": "H36",
+   "name": "Dorischer Horizont",
+   "x": 0.48,
+   "y": 0.26,
+   "sigma": 0.078,
+   "region": "L07"
+  },
+  {
+   "id": "H37",
+   "name": "Sehnsuchtsweite",
+   "x": 0.55,
+   "y": 0.24,
+   "sigma": 0.087,
+   "region": "L08"
+  },
+  {
+   "id": "H38",
+   "name": "Lydische Weite",
+   "x": 0.7,
+   "y": 0.31,
+   "sigma": 0.085,
+   "region": "L08"
+  },
+  {
+   "id": "H39",
+   "name": "Würdiges Ankommen",
+   "x": 0.72,
+   "y": 0.43,
+   "sigma": 0.085,
+   "region": "L08"
+  },
+  {
+   "id": "H40",
+   "name": "Tritonus-Pendel",
+   "x": 0.44,
+   "y": 0.38,
+   "sigma": 0.094,
+   "region": "L08"
+  },
+  {
+   "id": "H41",
+   "name": "Hymnische Wärme",
+   "x": 0.82,
+   "y": 0.3,
+   "sigma": 0.099,
+   "region": "L09"
+  },
+  {
+   "id": "H42",
+   "name": "Ländliches Kreisen",
+   "x": 0.8,
+   "y": 0.41,
+   "sigma": 0.095,
+   "region": "L09"
+  },
+  {
+   "id": "H43",
+   "name": "Morgengrauen",
+   "x": 0.67,
+   "y": 0.45,
+   "sigma": 0.095,
+   "region": "L09"
+  },
+  {
+   "id": "H44",
+   "name": "Aufbruchsfanfare",
+   "x": 0.84,
+   "y": 0.54,
+   "sigma": 0.095,
+   "region": "L09"
+  },
+  {
+   "id": "H45",
+   "name": "Abgrund-Abstieg",
+   "x": 0.18,
+   "y": 0.56,
+   "sigma": 0.085,
+   "region": "L10"
+  },
+  {
+   "id": "H46",
+   "name": "Phrygische Drohung",
+   "x": 0.12,
+   "y": 0.5,
+   "sigma": 0.082,
+   "region": "L10"
+  },
+  {
+   "id": "H47",
+   "name": "Wüstenzug",
+   "x": 0.3,
+   "y": 0.54,
+   "sigma": 0.076,
+   "region": "L10"
+  },
+  {
+   "id": "H48",
+   "name": "Bedrohte Wacht",
+   "x": 0.24,
+   "y": 0.63,
+   "sigma": 0.076,
+   "region": "L10"
+  },
+  {
+   "id": "H49",
+   "name": "Dorischer Aufstieg",
+   "x": 0.54,
+   "y": 0.52,
+   "sigma": 0.09,
+   "region": "L11"
+  },
+  {
+   "id": "H50",
+   "name": "Äolischer Schub",
+   "x": 0.46,
+   "y": 0.62,
+   "sigma": 0.09,
+   "region": "L11"
+  },
+  {
+   "id": "H51",
+   "name": "Hoffnung im Moll",
+   "x": 0.56,
+   "y": 0.45,
+   "sigma": 0.085,
+   "region": "L11"
+  },
+  {
+   "id": "H52",
+   "name": "Fall und Erlösung",
+   "x": 0.58,
+   "y": 0.57,
+   "sigma": 0.066,
+   "region": "L11"
+  },
+  {
+   "id": "H53",
+   "name": "Edles Opfer",
+   "x": 0.48,
+   "y": 0.72,
+   "sigma": 0.094,
+   "region": "L11"
+  },
+  {
+   "id": "H54",
+   "name": "Dur-Erlösung",
+   "x": 0.66,
+   "y": 0.62,
+   "sigma": 0.063,
+   "region": "L12"
+  },
+  {
+   "id": "H55",
+   "name": "Pantriadische Brücke",
+   "x": 0.72,
+   "y": 0.58,
+   "sigma": 0.089,
+   "region": "L12"
+  },
+  {
+   "id": "H56",
+   "name": "Ganztonbund",
+   "x": 0.62,
+   "y": 0.7,
+   "sigma": 0.063,
+   "region": "L12"
+  },
+  {
+   "id": "H57",
+   "name": "Gefährten-Sammlung",
+   "x": 0.76,
+   "y": 0.64,
+   "sigma": 0.071,
+   "region": "L12"
+  },
+  {
+   "id": "H58",
+   "name": "Reiter im Morgenlicht",
+   "x": 0.66,
+   "y": 0.76,
+   "sigma": 0.082,
+   "region": "L12"
+  },
+  {
+   "id": "H59",
+   "name": "Aufsteigender Bass zum Licht",
+   "x": 0.8,
+   "y": 0.7,
+   "sigma": 0.101,
+   "region": "L12"
+  },
+  {
+   "id": "H60",
+   "name": "Hammer-Wechsel",
+   "x": 0.06,
+   "y": 0.78,
+   "sigma": 0.099,
+   "region": "L13"
+  },
+  {
+   "id": "H61",
+   "name": "Eisenschritt",
+   "x": 0.1,
+   "y": 0.7,
+   "sigma": 0.11,
+   "region": "L13"
+  },
+  {
+   "id": "H62",
+   "name": "Sekundmacht",
+   "x": 0.04,
+   "y": 0.92,
+   "sigma": 0.146,
+   "region": "L13"
+  },
+  {
+   "id": "H63",
+   "name": "Dunkler Marsch",
+   "x": 0.2,
+   "y": 0.76,
+   "sigma": 0.082,
+   "region": "L13"
+  },
+  {
+   "id": "H64",
+   "name": "Pedal-Pyramide",
+   "x": 0.26,
+   "y": 0.7,
+   "sigma": 0.112,
+   "region": "L14"
+  },
+  {
+   "id": "H65",
+   "name": "Untergang",
+   "x": 0.12,
+   "y": 0.96,
+   "sigma": 0.133,
+   "region": "L14"
+  },
+  {
+   "id": "H66",
+   "name": "Bitonale Mauer",
+   "x": 0.24,
+   "y": 0.86,
+   "sigma": 0.109,
+   "region": "L14"
+  },
+  {
+   "id": "H67",
+   "name": "Belagerung",
+   "x": 0.32,
+   "y": 0.9,
+   "sigma": 0.129,
+   "region": "L14"
+  },
+  {
+   "id": "H68",
+   "name": "Verzweifelter Widerstand",
+   "x": 0.44,
+   "y": 0.84,
+   "sigma": 0.094,
+   "region": "L15"
+  },
+  {
+   "id": "H69",
+   "name": "Wende (Konvergenz)",
+   "x": 0.56,
+   "y": 0.88,
+   "sigma": 0.109,
+   "region": "L15"
+  },
+  {
+   "id": "H70",
+   "name": "Sieg mit Narben",
+   "x": 0.7,
+   "y": 0.86,
+   "sigma": 0.12,
+   "region": "L15"
+  },
+  {
+   "id": "H71",
+   "name": "Äolische Krönung",
+   "x": 0.9,
+   "y": 0.9,
+   "sigma": 0.115,
+   "region": "L16"
+  },
+  {
+   "id": "H72",
+   "name": "Lichtdurchbruch",
+   "x": 0.86,
+   "y": 0.8,
+   "sigma": 0.082,
+   "region": "L16"
+  },
+  {
+   "id": "H73",
+   "name": "Triumph-Mediante",
+   "x": 0.96,
+   "y": 0.96,
+   "sigma": 0.15,
+   "region": "L16"
+  },
+  {
+   "id": "H74",
+   "name": "Krönungsglocken",
+   "x": 0.94,
+   "y": 0.74,
+   "sigma": 0.115,
+   "region": "L16"
+  },
+  {
+   "id": "H75",
+   "name": "Einsamer Wanderer",
+   "x": 0.24,
+   "y": 0.12,
+   "sigma": 0.06,
+   "region": "L01"
+  },
+  {
+   "id": "H76",
+   "name": "Nebelhorn",
+   "x": 0.26,
+   "y": 0.11,
+   "sigma": 0.06,
+   "region": "L02"
+  },
+  {
+   "id": "H77",
+   "name": "Lauernde Stille",
+   "x": 0.1,
+   "y": 0.2,
+   "sigma": 0.073,
+   "region": "L06"
+  },
+  {
+   "id": "H78",
+   "name": "Ahnung",
+   "x": 0.22,
+   "y": 0.26,
+   "sigma": 0.06,
+   "region": "L06"
+  },
+  {
+   "id": "H79",
+   "name": "Trotzige Wacht",
+   "x": 0.4,
+   "y": 0.58,
+   "sigma": 0.088,
+   "region": "L11"
+  },
+  {
+   "id": "H80",
+   "name": "Weite der Reiter",
+   "x": 0.6,
+   "y": 0.66,
+   "sigma": 0.065,
+   "region": "L11"
+  }
+ ],
+ "gewichtung": "w_i = exp(-d_i^2 / (2 sigma_i^2)); normiert; Hysterese empfohlen",
+ "statistik": {
+  "gesamt": 80,
+  "y_unter_010": 14,
+  "y_unter_020": 25,
+  "unten_links": 15,
+  "oben": 20,
+  "raster5x5": {
+   "0,0": 4,
+   "0,1": 2,
+   "0,2": 3,
+   "0,3": 2,
+   "0,4": 2,
+   "1,0": 7,
+   "1,1": 7,
+   "1,2": 3,
+   "1,3": 3,
+   "1,4": 2,
+   "2,0": 6,
+   "2,1": 3,
+   "2,2": 4,
+   "2,3": 2,
+   "2,4": 2,
+   "3,0": 5,
+   "3,1": 2,
+   "3,2": 3,
+   "3,3": 5,
+   "3,4": 1,
+   "4,0": 3,
+   "4,1": 2,
+   "4,2": 2,
+   "4,3": 2,
+   "4,4": 3
+  },
+  "leere_zellen": [],
+  "system_x": {
+   "modal": [
+    0.04,
+    0.94,
+    33
+   ],
+   "chromatisch-mediantisch": [
+    0.14,
+    0.96,
+    13
+   ],
+   "diatonisch": [
+    0.2,
+    0.96,
+    19
+   ],
+   "chromatisch-dissonant": [
+    0.04,
+    0.26,
+    9
+   ],
+   "hybrid": [
+    0.44,
+    0.7,
+    6
+   ]
+  },
+  "abdeckung_max_w_ge_05": 0.946,
+  "abdeckung_max_w_ge_03": 0.984,
+  "schwach_abgedeckt": [
+   [
+    1.0,
+    0.35,
+    0.28
+   ],
+   [
+    0.95,
+    0.4,
+    0.29
+   ],
+   [
+    1.0,
+    0.4,
+    0.13
+   ],
+   [
+    1.0,
+    0.45,
+    0.15
+   ],
+   [
+    1.0,
+    0.5,
+    0.22
+   ],
+   [
+    0.0,
+    0.55,
+    0.28
+   ],
+   [
+    1.0,
+    0.55,
+    0.24
+   ]
+  ]
+ }
+}

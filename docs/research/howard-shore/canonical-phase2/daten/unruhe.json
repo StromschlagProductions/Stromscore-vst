@@ -1,0 +1,376 @@
+{
+ "operatoren": [
+  {
+   "id": "U01",
+   "name": "Terzverschleierung",
+   "band": [
+    8,
+    25
+   ],
+   "stufe": "A",
+   "regel": "Lange Fläche: Terz → Sekunde (sus2) bei X < 0,5 bzw. → Quarte (sus4) bei X ≥ 0,5. Anteil der betroffenen Akkorde wächst im Band von 0 auf 100 %.",
+   "x_regel": "hell: Vorhalt löst nach 2 Vierteln in die Terz auf; dunkel: keine Auflösung.",
+   "y_regel": "bei Y < 0,2 nur in der Langen Fläche; bei höherem Y auch in der Kurzen Fläche.",
+   "vorbild": "Q2: offene Quarten/Quinten, Terz als „spät gesetzte Schicht“ (eigene Ableitung)"
+  },
+  {
+   "id": "U02",
+   "name": "Bass auf der Quinte",
+   "band": [
+    15,
+    35
+   ],
+   "stufe": "A",
+   "regel": "Bei jedem zweiten Akkordwechsel spielt der Bass die Quinte des Akkords statt des Grundtons (Quartsextlage). Pedalmodelle: Pedal bleibt, zusätzlicher Bass entfällt.",
+   "x_regel": "unabhängig",
+   "y_regel": "unabhängig",
+   "vorbild": "eigene Ableitung (Instabilität durch Umkehrung)"
+  },
+  {
+   "id": "U03",
+   "name": "Tongeschlecht-Tausch (P)",
+   "band": [
+    25,
+    45
+   ],
+   "stufe": "A",
+   "regel": "Akkorde, die nicht auf dem Tonzentrum stehen, wechseln Dur ↔ Moll (nur M und m). Pro Periode zuerst ein Akkord, am Bandende alle.",
+   "x_regel": "hell: zuerst Dur → Moll; dunkel: zuerst Moll → Dur (Fremdlicht).",
+   "y_regel": "unabhängig",
+   "vorbild": "Q1 (Necker-Würfel, P/L-Mehrdeutigkeit)"
+  },
+  {
+   "id": "U04",
+   "name": "Halbton-Nebennote",
+   "band": [
+    28,
+    50
+   ],
+   "stufe": "A",
+   "regel": "Eine Innenstimme (A2) pendelt in Halben zur oberen chromatischen Nebennote und zurück (Dauer je 8 Sechzehntel).",
+   "x_regel": "hell: Nebennote unten (Leittoncharakter); dunkel: Nebennote oben (♭2-Charakter).",
+   "y_regel": "bei Y < 0,2 in Ganzen statt Halben.",
+   "vorbild": "Q5 (Halbtonbewegung als Bedrohungsfarbe)"
+  },
+  {
+   "id": "U05",
+   "name": "♭9-Zusatz",
+   "band": [
+    40,
+    60
+   ],
+   "stufe": "A",
+   "regel": "Zusätzlicher Ton Grundton+1 eine Oktave über der höchsten Flächenstimme, Velocity −20 gegenüber der Fläche.",
+   "x_regel": "hell: nur auf Nicht-Tonika-Akkorden; dunkel: überall.",
+   "y_regel": "bei Y < 0,2 sehr leise und lang.",
+   "vorbild": "Q4 (secundal/close-spaced harmonies)"
+  },
+  {
+   "id": "U06",
+   "name": "Tritonus-Zusatz",
+   "band": [
+    45,
+    65
+   ],
+   "stufe": "B",
+   "regel": "Zusätzliche Mittelstimme Grundton+6.",
+   "x_regel": "hell: als ♯11 (lydische Schärfe) über Dur; dunkel: als ♭5 in Moll.",
+   "y_regel": "unabhängig",
+   "vorbild": "Q9 [FAN] (Tritonus-Färbungen), eigene Ableitung"
+  },
+  {
+   "id": "U07",
+   "name": "Rhythmische Verschiebung",
+   "band": [
+    40,
+    60
+   ],
+   "stufe": "A",
+   "regel": "Kurzer Bass und Kurze Fläche: jedes zweite Ereignis um +1 Sechzehntel versetzt; Ereignisse auf Schritt 0 entfallen (Lückenpuls). Kein Tempo- oder Taktartwechsel.",
+   "x_regel": "unabhängig",
+   "y_regel": "bei Y < 0,3 nur Tupfer und Stich betroffen.",
+   "vorbild": "Q9 [FAN] (Skip Beat), eigene Ableitung"
+  },
+  {
+   "id": "U08",
+   "name": "Tarnhelm-Einschub",
+   "band": [
+    55,
+    75
+   ],
+   "stufe": "B",
+   "regel": "In der harmonischen Periode wird ein Akkord (nie der erste) durch einen Moll-Dreiklang eine große Terz tiefer als das Tonzentrum ersetzt (vorberechnete Variante des Modells).",
+   "x_regel": "hell: Einschub nur einmal pro zwei Perioden.",
+   "y_regel": "unabhängig",
+   "vorbild": "Q5 Kap. 6, Q8, Q11 (Tarnhelm-Klasse)"
+  },
+  {
+   "id": "U09",
+   "name": "Gegenpedal",
+   "band": [
+    55,
+    75
+   ],
+   "stufe": "B",
+   "regel": "Langer Bass erhält einen zweiten gehaltenen Ton: Tritonus (dunkel) bzw. ♭2 (sehr dunkel, X < 0,2) über dem Bass, eine Oktave höher gelegt.",
+   "x_regel": "hell: Tritonus nur bei UNRUHE > 65.",
+   "y_regel": "bei Y < 0,2 einzige Maßnahme neben U01–U05.",
+   "vorbild": "Q4 (Pedal gegen Harmonie), eigene Ableitung"
+  },
+  {
+   "id": "U10",
+   "name": "Zyklus-Überlagerung",
+   "band": [
+    60,
+    80
+   ],
+   "stufe": "B",
+   "regel": "Wenn Drums oder Tupfer ohnehin aktiv sind: ein unabhängiger Zyklus (hemiole3 oder schmiede32) läuft mit halber Velocity mit. Keine Zwangsaktivierung neuer Rollen.",
+   "x_regel": "dunkel: schmiede32; hell/mittel: hemiole3.",
+   "y_regel": "bei Y < 0,3 nur Tupfer.",
+   "vorbild": "Q2 (Five Beat, Balins Grab 3/4 gegen 5/4)"
+  },
+  {
+   "id": "U11",
+   "name": "Chromatischer Bassgang",
+   "band": [
+    60,
+    80
+   ],
+   "stufe": "B",
+   "regel": "Kurzer Bass: NX-Hinführungen werden chromatisch (Halbton von oben bzw. unten); zusätzlich ein chromatischer Durchgang pro Takt.",
+   "x_regel": "unabhängig",
+   "y_regel": "nur bei aktivem Kurzen Bass.",
+   "vorbild": "eigene Ableitung"
+  },
+  {
+   "id": "U12",
+   "name": "Cluster aus dem Unisono",
+   "band": [
+    70,
+    90
+   ],
+   "stufe": "B",
+   "regel": "Lange Fläche ergänzt Sekundnachbarn: zuerst Grundton+1, dann Terz±1, dann Quinte+1 – jeweils hinzugefügt, nie ersetzt (Spreizung).",
+   "x_regel": "hell: Nachbarn als Ganztöne (+2) zuerst.",
+   "y_regel": "bei Y < 0,2: leise, lang, wenige Stimmen – Beklemmung statt Lärm.",
+   "vorbild": "Q2 („Howard Divisi“: Unisono → Akkord → Cluster), Q4 (Pyramiden-Cluster)"
+  },
+  {
+   "id": "U13",
+   "name": "Bitonale Schicht",
+   "band": [
+    75,
+    95
+   ],
+   "stufe": "C",
+   "regel": "Wenn die Kurze Fläche aktiv ist: Dur-Dreiklang auf Grundton+6 (dunkel) bzw. +1 (sehr dunkel) parallel zur Harmonie.",
+   "x_regel": "hell: +6 nur oberhalb UNRUHE 85.",
+   "y_regel": "bei Y < 0,3 nur als einzelner gehaltener Klang pro Periode.",
+   "vorbild": "Q9 [FAN] (Totenheer bitonal), Q2 (überlagerte Tonalitäten)"
+  },
+  {
+   "id": "U14",
+   "name": "Vorhandene Streicher-Einwürfe der Engine",
+   "band": [
+    80,
+    100
+   ],
+   "stufe": "A",
+   "regel": "Bestehende extreme dissonante Einwürfe der STROMSCORE-Engine (nicht neu definiert). Empfehlung: Tonmaterial an die Töne von U12 koppeln.",
+   "x_regel": "—",
+   "y_regel": "—",
+   "vorbild": "STROMSCORE-Bestand"
+  }
+ ],
+ "beispiele": [
+  {
+   "modell": "H22",
+   "name": "Herdfeuer-Bordun (hell, X ≥ 0,5)",
+   "basis": [
+    "C",
+    "F/C",
+    "C",
+    "Cadd9",
+    "Gsus4/C",
+    "G/C"
+   ],
+   "U01": [
+    "Csus4→C",
+    "Fsus4/C→F/C",
+    "Csus4→C",
+    "Cadd9",
+    "Gsus4/C",
+    "Gsus4/C→G/C"
+   ],
+   "U03": [
+    "C",
+    "Fm/C",
+    "C",
+    "Cadd9",
+    "Gsus4/C",
+    "Gm/C"
+   ],
+   "U05": [
+    "C",
+    "F/C + G♭ (♭9)",
+    "C",
+    "Cadd9",
+    "Gsus4/C + A♭ (♭9)",
+    "G/C + A♭ (♭9)"
+   ],
+   "U08": [
+    "C",
+    "F/C",
+    "A♭m (Einschub, nur jede 2. Periode)",
+    "Cadd9",
+    "Gsus4/C",
+    "G/C"
+   ],
+   "U09": "Gegenpedal F♯ (Tritonus) über C – bei hellem X erst ab UNRUHE 65",
+   "U12": [
+    "C + D (Ganzton)",
+    "F/C + G (Ganzton)",
+    "C + D (Ganzton)",
+    "Cadd9 + D (Ganzton)",
+    "Gsus4/C + A (Ganzton)",
+    "G/C + A (Ganzton)"
+   ],
+   "U13": [
+    "C ‖ F♯-Dur",
+    "F/C ‖ B-Dur",
+    "C ‖ F♯-Dur",
+    "Cadd9 ‖ F♯-Dur",
+    "Gsus4/C ‖ D♭-Dur",
+    "G/C ‖ D♭-Dur"
+   ]
+  },
+  {
+   "modell": "H36",
+   "name": "Dorischer Horizont (dunkel/mittel, X < 0,5)",
+   "basis": [
+    "Cm",
+    "F"
+   ],
+   "U01": [
+    "Csus2",
+    "Fsus2"
+   ],
+   "U03": [
+    "Cm",
+    "Fm"
+   ],
+   "U05": [
+    "Cm + D♭ (♭9)",
+    "F + G♭ (♭9)"
+   ],
+   "U08": [
+    "Cm",
+    "A♭m (Einschub)"
+   ],
+   "U09": "Gegenpedal F♯ (Tritonus) über C",
+   "U12": [
+    "Cm + D♭ (Halbton)",
+    "F + G♭ (Halbton)"
+   ],
+   "U13": [
+    "Cm ‖ F♯-Dur",
+    "F ‖ B-Dur"
+   ]
+  },
+  {
+   "modell": "H18",
+   "name": "Abschiedsglanz (hell, X ≥ 0,5)",
+   "basis": [
+    "C",
+    "B♭",
+    "Dø7",
+    "C"
+   ],
+   "U01": [
+    "Csus4→C",
+    "B♭sus4→B♭",
+    "Dø7",
+    "Csus4→C"
+   ],
+   "U03": [
+    "C",
+    "B♭m",
+    "Dø7",
+    "C"
+   ],
+   "U05": [
+    "C",
+    "B♭ + C♭ (♭9)",
+    "Dø7 + E♭ (♭9)",
+    "C"
+   ],
+   "U08": [
+    "C",
+    "B♭",
+    "A♭m (Einschub, nur jede 2. Periode)",
+    "C"
+   ],
+   "U09": "Gegenpedal F♯ (Tritonus) über C – bei hellem X erst ab UNRUHE 65",
+   "U12": [
+    "C + D (Ganzton)",
+    "B♭ + C (Ganzton)",
+    "Dø7 + E (Ganzton)",
+    "C + D (Ganzton)"
+   ],
+   "U13": [
+    "C ‖ F♯-Dur",
+    "B♭ ‖ E-Dur",
+    "Dø7 ‖ A♭-Dur",
+    "C ‖ F♯-Dur"
+   ]
+  },
+  {
+   "modell": "H08",
+   "name": "Kleinterz-Rotation (dunkel/mittel, X < 0,5)",
+   "basis": [
+    "Cm",
+    "Am",
+    "F♯m",
+    "E♭m"
+   ],
+   "U01": [
+    "Csus2",
+    "Asus2",
+    "F♯sus2",
+    "E♭sus2"
+   ],
+   "U03": [
+    "Cm",
+    "A",
+    "F♯",
+    "E♭"
+   ],
+   "U05": [
+    "Cm + D♭ (♭9)",
+    "Am + B♭ (♭9)",
+    "F♯m + G (♭9)",
+    "E♭m + E (♭9)"
+   ],
+   "U08": [
+    "Cm",
+    "Am",
+    "A♭m (Einschub)",
+    "E♭m"
+   ],
+   "U09": "Gegenpedal F♯ (Tritonus) über C",
+   "U12": [
+    "Cm + D♭ (Halbton)",
+    "Am + B♭ (Halbton)",
+    "F♯m + G (Halbton)",
+    "E♭m + E (Halbton)"
+   ],
+   "U13": [
+    "Cm ‖ F♯-Dur",
+    "Am ‖ E♭-Dur",
+    "F♯m ‖ C-Dur",
+    "E♭m ‖ A-Dur"
+   ]
+  }
+ ]
+}

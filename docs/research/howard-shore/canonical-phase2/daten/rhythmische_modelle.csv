@@ -1,0 +1,38 @@
+﻿id;name;raster;taktbezug;periode_schritte;wiederkehr_takte;spuren;funktion;voraussetzung;stufe;sicherheit;quelle
+R01;Atemfläche;16;4/4;32;2;Lange Fläche;"Gehaltene Fläche über 2 Takte; Lautstärkeverlauf (Swell) per CC oder Velocity-Kurve der DAW.";Akkordwechsel nicht öfter als alle 2 Takte;A;B;Q2 (Atem-/Swell-Flächen, FOTR CR D3/T6)
+R02;Spät einsetzende Fläche;16;4/4;32;2;Lange Fläche,Langer Bass;Fläche setzt erst auf Zählzeit 3 ein, Bass trägt allein den Anfang.;Akkordwechsel alle 2 Takte;A;D;freie Ableitung
+R03;Liegender Bass;16;4/4;32;2;Langer Bass;"Ganze Doppeltakt-Note im Bass; bei Pedalmodellen identisch mit dem Pedal.";beliebiger Akkordwechsel;A;B;Q2/Q4 (Bordune, Pedale)
+R04;Bass mit Auftakt;16;4/4;16;1;Langer Bass;Halteton mit leiser Achtel-Hinführung zum nächsten Basston.;beliebiger Akkordwechsel;A;D;freie Ableitung
+R05;Wandernder Bass;16;4/4;16;1;Kurzer Bass;Halbe auf Grundton, Halbe auf Quinte, Achtel-Hinführung: dezent unabhängige Bassbewegung.;beliebiger Akkordwechsel;A;D;freie Ableitung
+R06;Musette-Bordun;16;4/4;32;2;Langer Bass,Tupfer;Bordun mit zwei leisen Farbtupfern pro Doppeltakt.;Pedalmodell empfohlen;A;A;Q2 (Musette, Bordun, Auenland-Instrumente)
+R07;Herzschlag;16;4/4;16;1;Drums;Doppelschlag auf 1 und 3 (Rahmentrommel-Funktion), zweiter Schlag leiser.;beliebiger Akkordwechsel;A;A;Q2 (Bodhrán-Funktion), eigene Analyse
+R08;Dorfschritt;16;4/4;16;1;Kurzer Bass,Kurze Fläche;Bass auf 1 und 3, Akkord auf 2 und 4 – Two-Step-Typ ohne Synkopen.;beliebiger Akkordwechsel;A;A;Q2 (keine Synkopen), eigene Analyse
+R09;Pastorale im 12/8-Gefühl;12;4/4;12;1;Kurzer Bass,Kurze Fläche;Wiegende Viertel-Achtel-Bewegung im Triolenraster des 4/4-Takts.;beliebiger Akkordwechsel;A;A;Q3 (Rohan 6er-Lilt), eigene Ableitung
+R10;Lyrische Begleitung;16;4/4;16;1;Kurze Fläche;"Akkord und hineingesetzter Oberton im Wechsel; keine Synkope, nur Nachschlag der Oberstimme.";beliebiger Akkordwechsel;A;D;freie Ableitung
+R11;Hymnenpuls;16;4/4;16;1;Kurze Fläche;Choralartige Viertel ohne Pause (legato).;beliebiger Akkordwechsel;A;A;Q2 (Hymn-Setting)
+R12;Schreitbass;16;4/4;16;1;Kurzer Bass;Vierteln im Bass mit Hinführung auf 4.;beliebiger Akkordwechsel;A;D;freie Ableitung
+R13;Glockenschläge;16;4/4;64;4;Stich,Tupfer;Ein Stich alle 4 Takte, ein Nachklang-Tupfer in Takt 3.;beliebiger Akkordwechsel;A;A;Q2 (Einzelereignisse Glocke/Tamtam)
+R14;Langsame Wellenarpeggien;16;4/4;16;1;Arpeggio;"Achtel auf- und abwärts durch die Oberstimmen; Kontur als Welle.";beliebiger Akkordwechsel;A;A;Q2 (Bruchtal-Arpeggien)
+R15;Triolische Welle;12;4/4;12;1;Arpeggio;"Achteltriolen; zweite Takthälfte mit veränderter Kontur gegen Gleichförmigkeit.";beliebiger Akkordwechsel;A;D;freie Ableitung
+R16;Harfen-Tupfer;16;4/4;32;2;Tupfer;Wenige gebrochene Einzeltöne pro Doppeltakt.;beliebiger Akkordwechsel;A;A;Q2 (Harfe, Celesta als Glanzfarbe)
+R17;Sanftes Anschwellen;16;4/4;64;4;Arpeggio;Vier Takte Verdichtung: Halbe → Viertel → Achtel → Sechzehntel, ohne Tempoänderung.;beliebiger Akkordwechsel;A;D;freie Ableitung (Q2: Schichtdramaturgie statt Synkopen)
+R18;Ferne Störung;16;4/4;32;2;Drums,Stich;Ein tiefer Schlag pro Doppeltakt, ein verschobener leiser Stich.;beliebiger Akkordwechsel;A;B;Q2 (tiefe, ferne Störung als Einzelereignis)
+R19;Prozession;16;4/4;16;1;Drums,Kurzer Bass;Halbe-Puls, schwer und gleichmäßig.;beliebiger Akkordwechsel;A;A;Q4 (Trauermarsch, ROTK D2/T4)
+R20;Archaischer Puls 3+3+2;16;4/4;16;1;Drums,Kurzer Bass;3+3+2-Gruppierung im 4/4-Takt: archaisch, ohne Taktartwechsel.;beliebiger Akkordwechsel;A;D;freie Ableitung
+R21;Trauermarsch;16;4/4;16;1;Drums,Kurze Fläche;Punktierte Marschfigur, langsam.;beliebiger Akkordwechsel;A;A;Q4 (Faramirs Ritt als Trauermarsch)
+R22;Lauernde Lücke;16;4/4;16;1;Kurzer Bass;Puls ohne Downbeat: Erwartung ohne Halt.;beliebiger Akkordwechsel;A;A;Q9 [FAN] (Prinzip des ausgelassenen Schlags), eigene Ableitung
+R23;Achtel-Ostinato;16;4/4;16;1;Kurzer Bass;"Durchgehende Achtel mit Quinte und Oktave; Reisepuls.";beliebiger Akkordwechsel;A;D;freie Ableitung
+R24;Machina;16;4/4;16;1;Arpeggio;Durchgehende Sechzehntel, Akzente 3+3+2 / 3+3+2.;beliebiger Akkordwechsel;A;A;Q4 (Leuchtfeuer: maschinenartige Bewegung)
+R25;Reiterpuls;12;4/4;12;1;Kurzer Bass,Drums;Galopp im Triolenraster (lang-kurz).;beliebiger Akkordwechsel;A;B;Q3 (Rohan 6er-Takt)
+R26;Heldengeste;16;4/4;16;1;Kurze Fläche,Drums;Punktierte Fanfarenfigur, dann Halteklang.;beliebiger Akkordwechsel;A;D;freie Ableitung (Q2: heroische Blechgesten)
+R27;Marsch;16;4/4;16;1;Drums,Kurzer Bass,Kurze Fläche;Gerader Marsch mit Nachschlag auf 2 und 4.;beliebiger Akkordwechsel;A;A;Q2 (keine Synkopen), eigene Analyse
+R28;Kriegsverdichtung;16;4/4;64;4;Drums,Kurzer Bass;Vier Takte Verdichtung: Ganze → Halbe → Viertel → Sechzehntel (Drums) / Achtel (Bass).;beliebiger Akkordwechsel;A;A;Q2 (Schichtverdichtung)
+R29;Schmiede 3+2 (5er-Zyklus);16;Zyklus 5/4 über 4/4;20;5;Drums,Kurzer Bass;Fünf Viertel als unabhängiger Zyklus, Akzente auf Viertel 1 und 4 (3+2). Läuft gegen den 4/4-Takt und trifft nach 5 Takten wieder die 1.;statische oder pedalgebundene Harmonik (Akkordwechsel nicht an den Zyklus koppeln);B;B;"Q2 (Five Beat Pattern, Akzente 1 und 4; FOTR CR D2/T2)"
+R30;Schmiede 2+3 (5er-Zyklus);16;Zyklus 5/4 über 4/4;20;5;Drums,Kurzer Bass;"Gegenform 2+3; zusammen mit schmiede32 im Wechsel ergibt sich ein rotierender Akzent.";statische Harmonik;B;D;freie Ableitung
+R31;Hinkender Zug (7er-Zyklus);16;Zyklus 7/8 über 4/4;14;7;Kurzer Bass,Drums;"7/8 als Achtel-Zyklus (2+2+3) über 4/4; Wiederkehr nach 7 Takten.";statische Harmonik oder Akkordwechsel ≥ 2 Takte;B;D;freie Ableitung
+R32;Hemiolen-Trommel (3er-Zyklus);16;Zyklus 6/4 über 4/4;24;3;Drums;"Halbe Noten in 2×3/4 (24 Sechzehntel) gegen 4/4: Hemiole; Wiederkehr nach 3 Takten.";beliebiger Akkordwechsel;B;B;Q1 (Hemiole der großen Trommel, Abschied von Lórien)
+R33;Polymeter 3:5;16;Zyklus 3:5 über 4/4;60;15;Drums,Gegenstimme;"Spur A wiederholt eine 3/4-Periode (12 Sechzehntel), Spur B eine 5/4-Periode (20); gemeinsamer Zyklus 60 Sechzehntel = 3,75 Takte 4/4.";statische Harmonik;C;B;Q2 (Balins Grab: 3/4 gegen 5/4, FOTR CR D2/T14)
+R34;Fünfer-Arpeggio;16;Zyklus 5/8 über 4/4;10;5;Arpeggio;"5/8-Achtelzyklus als Arpeggio-Ostinato über 4/4; Wiederkehr nach 5 Takten.";beliebiger Akkordwechsel;B;D;freie Ableitung
+R35;Tropfen;16;4/4;48;3;Tupfer;Drei Einzeltöne in drei Takten, unregelmäßig wirkend, aber quantisiert.;beliebiger Akkordwechsel;A;D;freie Ableitung
+R36;Sanfter Pendelbass;16;4/4;32;2;Langer Bass;Grundton und Quinte im Ganztaktwechsel.;Akkordwechsel alle 2 Takte;A;D;freie Ableitung
+R37;Wiegenfigur;12;4/4;12;1;Arpeggio;Lang-kurz-Wiegen im Triolenraster, sehr leise.;beliebiger Akkordwechsel;A;D;freie Ableitung

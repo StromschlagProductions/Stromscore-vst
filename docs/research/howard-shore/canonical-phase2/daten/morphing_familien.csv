@@ -1,0 +1,31 @@
+﻿id;name;typ;von;nach;zustaende;dauer_takte;rhythmus;plausibilitaet;stufe
+MF01;Heimat → Nostalgie;Moll-Dur / Moll-Plagal;H22;H24;C → F/C → Fm/C → C;6.0;"R07 Herzschlag dünnt aus → R01 Atemfläche; Quinte im Bordun tritt zurück";sehr hoch;A
+MF02;Nostalgie → Elbenwehmut;Neo-Riemann L, P;H24;H16;C → Em → E;4.0;R01 Atemfläche → R14 Langsame Wellenarpeggien (halbe Dichte);hoch;A
+MF03;Wunder → Fremdheit (korrigiert);Neo-Riemann P, R, P;H16;H08;C → Cm → E♭ → E♭m;8.0;R14 Langsame Wellenarpeggien → R01 Atemfläche, Arpeggio zieht sich zurück;hoch;A
+MF04;Mystik → Bedrohung;Neo-Riemann L, P (Tarnhelm-Klasse);H08;H04;Cm → A♭ → A♭m;6.0;R01 Atemfläche + R18 Ferne Störung kommt hinzu;hoch;A
+MF05;Bedrohung → Aktion;Neo-Riemann R, P + Rhythmusaufbau;H27;H60;Cm → E♭ → E♭m;4.0;R18 Ferne Störung → R22 Lauernde Lücke → R29 Schmiede 3+2 (5er-Zyklus);hoch;A
+MF06;Landschaft → Monument;modal → Dur, Oberstimme steigt;H36;H71;Cm → F → A♭ → B♭ → C;8.0;R25 Reiterpuls → R27 Marsch → R28 Kriegsverdichtung;sehr hoch;A
+MF07;Melancholie → Hoffnung;Vorhalt, Moll-v → Dur-V;H32;H54;Cm → Gsus4 → G → C;4.0;R19 Prozession → R11 Hymnenpuls;hoch;A
+MF08;Mobilisierung ↔ Maschine;Kleinterz-Rückung + Metrumwechsel als Überlagerung;H50;H60;Cm → E♭m;4.0;R27 Marsch → R27 Marsch + R29 Schmiede 3+2 (5er-Zyklus) (leise) → R29 Schmiede 3+2 (5er-Zyklus);mittel;A
+MF09;Würde → Abgrund;Parallelität, Quinte → Tritonus;H35;H45;B♭5 → A♭5 → G5 → F♯–C (Tritonus);3.0;R20 Archaischer Puls 3+3+2 bleibt, R18 Ferne Störung kommt hinzu;hoch;A
+MF10;Niedergang → Verzweiflung;Cluster kollabiert in Mollklang;H64;H65;Cluster{D♭ E♭ F G A♭ B♭}/C → Cm → Bm/C;2.0;R18 Ferne Störung → R28 Kriegsverdichtung;hoch;B
+MF11;Hymne ↔ Wandern;P, R;H41;H42;G → Gm → B♭;2.0;R11 Hymnenpuls → R08 Dorfschritt;sehr hoch;A
+MF12;Alte Fremde → Übermacht;additive Sekunden;H09;H62;C → D♭/C → Cluster{C D♭ E G} → Cluster{C D♭ E♭ G};4.0;R16 Harfen-Tupfer → R32 Hemiolen-Trommel (3er-Zyklus) → R28 Kriegsverdichtung;hoch;B
+MF13;Elbenlicht → Zwielicht;hexatonische Brücke;H16;H10;C → Em → E;4.0;R14 Langsame Wellenarpeggien bleibt;hoch;A
+MF14;Terzlos → Dur;offen → ausformuliert;H13;H22;Csus2 → Cadd9 → C;4.0;R01 Atemfläche → R06 Musette-Bordun;sehr hoch;A
+MF15;Terzlos → Moll;offen → ausformuliert;H03;H01;C5 → Csus4 → Cm;6.0;R01 Atemfläche bleibt;hoch;A
+MF16;Quarten → Dreiklang;quartal → tertial;H11;H20;C7sus4 → Csus4 → C;6.0;R13 Glockenschläge → R16 Harfen-Tupfer;hoch;A
+MF17;Moll → Dur mit None-Polster;P mit Farbton;H37;H23;Cm(add9) → Cadd9;4.0;R14 Langsame Wellenarpeggien bleibt;sehr hoch;A
+MF18;Modale Verdunkelung (dorisch → äolisch → phrygisch);modale Umfärbung;H36;H02;Cm → F/C → Fm/C → D♭/C;8.0;R15 Triolische Welle → R01 Atemfläche;hoch;A
+MF19;Modale Aufhellung (ionisch → mixolydisch → lydisch);modale Umfärbung;H42;H20;C → B♭/C → C → D/C;4.0;R08 Dorfschritt → R01 Atemfläche;hoch;A
+MF20;Pedal mit wandernder Oberstruktur;Pedaltransformation;H22;H21;C → Em/C → Am/C → F/C;8.0;R06 Musette-Bordun → R01 Atemfläche;sehr hoch;A
+MF21;Chromatische Innenstimme → dorische Öffnung;chromatische Innenstimme;H29;H36;Cm → Cm(maj7) → Cm7 → Cm6 → F;5.0;R10 Lyrische Begleitung → R15 Triolische Welle;hoch;A
+MF22;Lyrisch → heroisch;Texturwechsel bei gemeinsamer Harmonik;H41;H44;Gsus4 → G → C → B♭;3.0;R11 Hymnenpuls → R26 Heldengeste;hoch;A
+MF23;Verdunkelung durch Terzentzug;Dur → terzlos → Moll;H24;H06;C → C5 → Cm;4.0;R01 Atemfläche bleibt;hoch;A
+MF24;Hexatonischer Pol-Umweg (Dunkel → Licht);Neo-Riemann L, P, L;H08;H16;Cm → A♭ → A♭m → E;8.0;R01 Atemfläche → R14 Langsame Wellenarpeggien;hoch;A
+MF25;Sekundreibung wächst;Farbton → Sekundklang;H01;H30;Cm → Cm(add9) → Fm(add9);4.0;R01 Atemfläche → R22 Lauernde Lücke;hoch;A
+MF26;Krieg → Triumph (Endungstausch);gleicher Anlauf, andere Endung;H50;H71;A♭ → B♭ → C;4.0;R27 Marsch → R28 Kriegsverdichtung;sehr hoch;A
+MF27;Weite → Angriff;Intensivierung innerhalb dorischer Farbe;H80;H58;F → Cm → B♭ → F → C;3.0;R25 Reiterpuls → R28 Kriegsverdichtung;hoch;A
+MF28;Natur → monumentale Erhabenheit;Farbton weg, L, P;H23;H72;Cadd9 → C → Em → E;4.0;R14 Langsame Wellenarpeggien → R17 Sanftes Anschwellen → R26 Heldengeste;hoch;A
+MF29;Bedrängnis → Klage;Auflösung verminderter Spannung;H31;H34;B°7 → Cm → Fm → D♭/F;4.0;R22 Lauernde Lücke → R21 Trauermarsch;hoch;A
+MF30;Fremdheit → Würde (Hijaz → dorisch);modale Umfärbung;H47;H32;C → Fm → Cm → F;4.0;R20 Archaischer Puls 3+3+2 → R19 Prozession;mittel;A

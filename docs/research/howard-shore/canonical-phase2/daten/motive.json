@@ -1,0 +1,6883 @@
+{
+ "operatoren": [
+  {
+   "id": "O01",
+   "name": "Fragmentierung",
+   "regel": "Nur die ersten 2–3 Noten, Rest Pause; Fragment darf auf jedem Schwerpunkt neu ansetzen.",
+   "vorbild": "Q2 (Fragmente des Mitleid-Themas)"
+  },
+  {
+   "id": "O02",
+   "name": "Intervalldehnung",
+   "regel": "Größter Sprung wird um 1–2 HT auf den nächsten Skalenton vergrößert (z. B. kl. Terz → Quarte).",
+   "vorbild": "Q4 (Rohan in Dunharrow: kl. Terz → Quarte)"
+  },
+  {
+   "id": "O03",
+   "name": "Endungstausch",
+   "regel": "Noten ab Schritt „ab“ durch eine hinterlegte Endung ersetzen (steigend ↔ fallend, offen ↔ geschlossen).",
+   "vorbild": "Q4 (Gondor in Decline/Ascension)"
+  },
+  {
+   "id": "O04",
+   "name": "Reharmonisierung",
+   "regel": "Gleiche Noten, alternative Stütze; Schwerpunkttöne müssen Akkordtöne bleiben (geprüft).",
+   "vorbild": "Q4 (Beacons)"
+  },
+  {
+   "id": "O05",
+   "name": "Modus-Umfärbung",
+   "regel": "Tonklassen schrittweise abbilden: ionisch → mixolydisch (11→10) → dorisch (4→3) → äolisch (9→8) → phrygisch (2→1).",
+   "vorbild": "Q1 (Kulturstufen), eigene Ableitung"
+  },
+  {
+   "id": "O06",
+   "name": "Augmentation / Diminution",
+   "regel": "Alle Dauern ×2 bzw. ×½ (Raster bleibt).",
+   "vorbild": "Standardverfahren"
+  },
+  {
+   "id": "O07",
+   "name": "Kanon / Gegenbewegung",
+   "regel": "Kopie in der Gegenstimme mit 8 oder 16 Schritten Versatz, −5 oder −12 HT; alternativ Spiegelung um den Anfangston.",
+   "vorbild": "Q4 (Gondor-Kanon)"
+  },
+  {
+   "id": "O08",
+   "name": "Instrumentaler Aufbau",
+   "regel": "Gleiche Linie: 1 Stimme → Oktavverdopplung → Terz-/Sextparallele → Tutti (über Rollen, nicht über Instrumente).",
+   "vorbild": "Q2 (Fellowship: 1 Horn → 3 Hörner → Tutti)"
+  },
+  {
+   "id": "O09",
+   "name": "Sequenzierung",
+   "regel": "Motiv auf der nächsten Skalenstufe wiederholen (diatonisch), höchstens zweimal.",
+   "vorbild": "Standardverfahren"
+  },
+  {
+   "id": "O10",
+   "name": "Pinched / eingeengt",
+   "regel": "Ambitus halbieren (Sprünge → Schritte), Dauern ×½, Velocity −20, enges Register.",
+   "vorbild": "Q4 (eingeengte Fassungen des History-Themas)"
+  },
+  {
+   "id": "O11",
+   "name": "Hybridisierung",
+   "regel": "Kopf von Motiv A + Schluss von Motiv B, wenn der Anschlusston ≤ 2 HT entfernt ist.",
+   "vorbild": "Q4 (Konvergenz im dritten Film)"
+  },
+  {
+   "id": "O12",
+   "name": "Chromatische Verzerrung",
+   "regel": "Ein Ton pro Takt um ±1 HT alteriert (Verstümmelung), nur bei UNRUHE ≥ 40.",
+   "vorbild": "Q14 (Gollum-Thema bewusst verstümmelt)"
+  }
+ ],
+ "motive": [
+  {
+   "id": "M01",
+   "schluessel": "feldweg",
+   "name": "Feldweg (Frage)",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 8,
+     "dauer": 6
+    },
+    {
+     "offset": 2,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 24,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:M",
+     "symbol_c": "G"
+    }
+   ],
+   "reharmonisierung": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "9:m",
+     "symbol_c": "Am"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "4:m",
+     "symbol_c": "Em"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4"
+    }
+   ],
+   "endungen": {},
+   "intervalle": [
+    2,
+    -2,
+    -3,
+    -2,
+    2,
+    3,
+    -5
+   ],
+   "kontur": "+---++-",
+   "ambitus": 7,
+   "ausdruck": "Heimat, Frage",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.88,
+    0.15
+   ],
+   "operatoren": [
+    "O01",
+    "O05",
+    "O08"
+   ],
+   "partner": "M02",
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "vollständig"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "vollständig"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "vollständig"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "vollständig"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H74",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q1 (diatonisch-pentatonische Hobbit-Melodik), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M02",
+   "schluessel": "feldweg_antwort",
+   "name": "Feldweg (Antwort)",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 9,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 10,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 16
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "9:m",
+     "symbol_c": "Am"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {
+    "offen": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 2,
+       "einsatz": 16,
+       "dauer": 16
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 16,
+       "akkord": "7:sus4"
+      }
+     ]
+    },
+    "moll_plagal": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 0,
+       "einsatz": 16,
+       "dauer": 16
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 16,
+       "akkord": "5:m/0"
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    -2,
+    -3,
+    1,
+    -1,
+    -2,
+    -2
+   ],
+   "kontur": "--+---",
+   "ambitus": 9,
+   "ausdruck": "Heimkehr, Antwort",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.88,
+    0.15
+   ],
+   "operatoren": [
+    "O05",
+    "O06"
+   ],
+   "partner": "M01",
+   "kompatible_modelle": [
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H19",
+     "teilweise"
+    ],
+    [
+     "H21",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "vollständig"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "vollständig"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M03",
+   "schluessel": "huegelchen",
+   "name": "Hügelchen",
+   "raster_pro_takt": 12,
+   "laenge_schritte": 24,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 2,
+     "dauer": 1
+    },
+    {
+     "offset": 4,
+     "einsatz": 3,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 5,
+     "dauer": 1
+    },
+    {
+     "offset": 4,
+     "einsatz": 6,
+     "dauer": 3
+    },
+    {
+     "offset": 2,
+     "einsatz": 9,
+     "dauer": 3
+    },
+    {
+     "offset": 0,
+     "einsatz": 12,
+     "dauer": 6
+    },
+    {
+     "offset": 2,
+     "einsatz": 18,
+     "dauer": 3
+    },
+    {
+     "offset": 0,
+     "einsatz": 21,
+     "dauer": 3
+    }
+   ],
+   "skala": "pentatonik-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 18,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 18,
+     "dauer": 6,
+     "akkord": "7:M",
+     "symbol_c": "G"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    2,
+    2,
+    3,
+    -3,
+    -2,
+    -2,
+    2,
+    -2
+   ],
+   "kontur": "+++---+-",
+   "ambitus": 7,
+   "ausdruck": "Tanz, Unbeschwertheit",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.92,
+    0.32
+   ],
+   "operatoren": [
+    "O06",
+    "O09"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "vollständig"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "vollständig"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "vollständig"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "vollständig"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H74",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (Tanzfiguren Auenland), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M04",
+   "schluessel": "kaminlied",
+   "name": "Kaminlied",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M/0",
+     "symbol_c": "F/C"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    1,
+    -1,
+    -2,
+    -2
+   ],
+   "kontur": "+---",
+   "ambitus": 5,
+   "ausdruck": "Geborgenheit, Ruhe",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.94,
+    0.05
+   ],
+   "operatoren": [
+    "O06",
+    "O04"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H21",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "vollständig"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": "Sehr einfache Linie; trägt durch Dauer und Harmonik, nicht durch Kontur."
+  },
+  {
+   "id": "M05",
+   "schluessel": "erinnerungsbogen",
+   "name": "Erinnerungsbogen",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": -5,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 2,
+     "einsatz": 12,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": -1,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "harmonisch-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "7:M",
+     "symbol_c": "G"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {
+    "getruebt": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 8,
+       "einsatz": 16,
+       "dauer": 6
+      },
+      {
+       "offset": 7,
+       "einsatz": 22,
+       "dauer": 2
+      },
+      {
+       "offset": 4,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 8,
+       "akkord": "5:m"
+      },
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "0:M"
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    9,
+    -2,
+    -2,
+    2,
+    -3,
+    1
+   ],
+   "kontur": "+--+-+",
+   "ambitus": 9,
+   "ausdruck": "Nostalgie",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.76,
+    0.1
+   ],
+   "operatoren": [
+    "O03",
+    "O05",
+    "O10"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "vollständig"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "vollständig"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "vollständig"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "vollständig"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H74",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M06",
+   "schluessel": "klagebogen",
+   "name": "Klagebogen",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 3,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 3,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 16
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "7:sus4",
+     "symbol_c": "Gsus4"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -2,
+    -2,
+    -1,
+    1,
+    -3
+   ],
+   "kontur": "---+-",
+   "ambitus": 7,
+   "ausdruck": "Trauer",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.3,
+    0.22
+   ],
+   "operatoren": [
+    "O01",
+    "O06",
+    "O10"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H03",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H07",
+     "teilweise"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H13",
+     "teilweise"
+    ],
+    [
+     "H15",
+     "teilweise"
+    ],
+    [
+     "H21",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "vollständig"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "vollständig"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "vollständig"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung (Phase-1-Zelle M13 überarbeitet)",
+   "hinweis": ""
+  },
+  {
+   "id": "M07",
+   "schluessel": "seufzerkette",
+   "name": "Seufzerkette",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 8,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 6
+    },
+    {
+     "offset": 3,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 0,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": -2,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "8:M",
+     "symbol_c": "A♭"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:m",
+     "symbol_c": "Fm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -1,
+    -2,
+    -2,
+    -1,
+    -2,
+    -2
+   ],
+   "kontur": "------",
+   "ambitus": 10,
+   "ausdruck": "Melancholie",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.35,
+    0.25
+   ],
+   "operatoren": [
+    "O07",
+    "O11"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "vollständig"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M08",
+   "schluessel": "verlorene_frage",
+   "name": "Verlorene Frage",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 3,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 10,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 12
+    },
+    {
+     "offset": 5,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "dorisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {
+    "antwort_abwaerts": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 7,
+       "einsatz": 16,
+       "dauer": 4
+      },
+      {
+       "offset": 3,
+       "einsatz": 20,
+       "dauer": 4
+      },
+      {
+       "offset": 2,
+       "einsatz": 24,
+       "dauer": 4
+      },
+      {
+       "offset": 0,
+       "einsatz": 28,
+       "dauer": 4
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 8,
+       "akkord": "0:m"
+      },
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "7:sus4"
+      }
+     ]
+    },
+    "antwort_hell": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 9,
+       "einsatz": 16,
+       "dauer": 8
+      },
+      {
+       "offset": 12,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 8,
+       "akkord": "5:M"
+      },
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "5:M"
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    3,
+    2,
+    2,
+    2,
+    -2,
+    -2
+   ],
+   "kontur": "++++--",
+   "ambitus": 9,
+   "ausdruck": "Sehnsucht, offene Frage",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.48,
+    0.22
+   ],
+   "operatoren": [
+    "O02",
+    "O03"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H19",
+     "teilweise"
+    ],
+    [
+     "H21",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "vollständig"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "vollständig"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "vollständig"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "vollständig"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "vollständig"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "vollständig"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q1 (dorische Färbung), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M09",
+   "schluessel": "schmerzliche_sexte",
+   "name": "Schmerzliche Sexte",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 3,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 2,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 8,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 16
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "3:M/7",
+     "symbol_c": "E♭/G"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -1,
+    -2,
+    8,
+    -1
+   ],
+   "kontur": "--+-",
+   "ambitus": 8,
+   "ausdruck": "Schmerz, Erinnerung",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.25,
+    0.15
+   ],
+   "operatoren": [
+    "O02",
+    "O06"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "vollständig"
+    ],
+    [
+     "H06",
+     "vollständig"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "vollständig"
+    ],
+    [
+     "H33",
+     "vollständig"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H37",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "vollständig"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H76",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M10",
+   "schluessel": "abschiedswendung",
+   "name": "Abschiedswendung",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 8,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 16
+    }
+   ],
+   "skala": "dur-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 4,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 12,
+     "dauer": 4,
+     "akkord": "5:m",
+     "symbol_c": "Fm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    3,
+    2,
+    -1,
+    -1
+   ],
+   "kontur": "++--",
+   "ambitus": 5,
+   "ausdruck": "Abschied, bittersüß",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.72,
+    0.14
+   ],
+   "operatoren": [
+    "O04",
+    "O06"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H19",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "vollständig"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q6 (Moll-Plagal), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M11",
+   "schluessel": "waechterruf",
+   "name": "Wächterruf",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": -5,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    7,
+    -2,
+    -5,
+    -5,
+    5
+   ],
+   "kontur": "+---+",
+   "ambitus": 12,
+   "ausdruck": "Ruf, Wacht, Archaik",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.4,
+    0.4
+   ],
+   "operatoren": [
+    "O02",
+    "O08",
+    "O09"
+   ],
+   "partner": "M12",
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H03",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H13",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H35",
+     "teilweise"
+    ],
+    [
+     "H37",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H45",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H61",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H76",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (Hornrufe, Quarten/Quinten), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M12",
+   "schluessel": "gegenruf",
+   "name": "Gegenruf",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 5,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 4,
+     "dauer": 12
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 4,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    },
+    {
+     "einsatz": 4,
+     "dauer": 12,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    2,
+    -7
+   ],
+   "kontur": "+-",
+   "ambitus": 7,
+   "ausdruck": "Antwort aus der Ferne",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.4,
+    0.4
+   ],
+   "operatoren": [
+    "O01",
+    "O07"
+   ],
+   "partner": "M11",
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H03",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H13",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H35",
+     "teilweise"
+    ],
+    [
+     "H37",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H45",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H61",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H76",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M13",
+   "schluessel": "steinerne_inschrift",
+   "name": "Steinerne Inschrift",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 3,
+     "einsatz": 8,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 10,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 10,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 9,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "dorisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {
+    "aufgehellt": {
+     "ab": 24,
+     "noten": [
+      {
+       "offset": 9,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "5:M"
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    5,
+    -2,
+    2,
+    2,
+    3,
+    -1,
+    -2
+   ],
+   "kontur": "+-+++--",
+   "ambitus": 10,
+   "ausdruck": "Würde, alte Völker",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.45,
+    0.35
+   ],
+   "operatoren": [
+    "O02",
+    "O03",
+    "O07"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "vollständig"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "teilweise"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H37",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "vollständig"
+    ],
+    [
+     "H50",
+     "vollständig"
+    ],
+    [
+     "H51",
+     "vollständig"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "vollständig"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q1 (modale Menschen-Melodik), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M14",
+   "schluessel": "quintenpfad",
+   "name": "Quintenpfad",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": -2,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": -4,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": -5,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": -2,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 4,
+     "akkord": "10:5",
+     "symbol_c": "B♭5"
+    },
+    {
+     "einsatz": 12,
+     "dauer": 4,
+     "akkord": "8:5",
+     "symbol_c": "A♭5"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "10:5",
+     "symbol_c": "B♭5"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -2,
+    -2,
+    -1,
+    3,
+    2
+   ],
+   "kontur": "---++",
+   "ambitus": 5,
+   "ausdruck": "Zwergenwürde, Tiefe",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.32,
+    0.46
+   ],
+   "operatoren": [
+    "O06",
+    "O07"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H03",
+     "teilweise"
+    ],
+    [
+     "H13",
+     "teilweise"
+    ],
+    [
+     "H35",
+     "vollständig"
+    ],
+    [
+     "H45",
+     "vollständig"
+    ],
+    [
+     "H61",
+     "teilweise"
+    ],
+    [
+     "H76",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (offene Quinten Moria), freie Ableitung",
+   "hinweis": "Für Parallelführung in Quinten (Gegenstimme = Motiv −5 bzw. +7) geeignet."
+  },
+  {
+   "id": "M15",
+   "schluessel": "mixolydischer_gruss",
+   "name": "Mixolydischer Gruß",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 10,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 10,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 5,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    3,
+    2,
+    -2,
+    -1,
+    -2,
+    -2,
+    2
+   ],
+   "kontur": "++----+",
+   "ambitus": 7,
+   "ausdruck": "Aufbruch, Volkston",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.8,
+    0.45
+   ],
+   "operatoren": [
+    "O05",
+    "O09"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "vollständig"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H71",
+     "vollständig"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q6 (♭VII = folk), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M16",
+   "schluessel": "hijaz_seufzer",
+   "name": "Hijaz-Seufzer",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 8,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 12,
+     "dauer": 8
+    },
+    {
+     "offset": 1,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "hijaz",
+   "skala_tonklassen": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "1:M",
+     "symbol_c": "D♭"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    1,
+    -3,
+    -1,
+    -3,
+    -1
+   ],
+   "kontur": "+----",
+   "ambitus": 8,
+   "ausdruck": "Fremdheit, Klage",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.36,
+    0.1
+   ],
+   "operatoren": [
+    "O01",
+    "O06"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H09",
+     "vollständig"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H47",
+     "vollständig"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (Hijaz, FOTR CR D3/T2), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M17",
+   "schluessel": "kleinterz_spiegel",
+   "name": "Kleinterz-Spiegel",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 3,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 6,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "oktatonisch-HG",
+   "skala_tonklassen": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 12,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 12,
+     "dauer": 12,
+     "akkord": "9:m",
+     "symbol_c": "Am"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "6:m",
+     "symbol_c": "F♯m"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -4,
+    1,
+    5,
+    -3
+   ],
+   "kontur": "-++-",
+   "ambitus": 6,
+   "ausdruck": "Mystik, Zauber",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.32,
+    0.12
+   ],
+   "operatoren": [
+    "O01",
+    "O11"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H08",
+     "vollständig"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q1 (Kleinterz-Achsen), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M18",
+   "schluessel": "glimmen",
+   "name": "Glimmen",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 14,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 19,
+     "einsatz": 8,
+     "dauer": 8
+    }
+   ],
+   "skala": "pentatonik-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -2,
+    7
+   ],
+   "kontur": "-+",
+   "ambitus": 7,
+   "ausdruck": "Funkeln, Hoffnungsschimmer",
+   "rolle": "Tupfer",
+   "xy": [
+    0.7,
+    0.06
+   ],
+   "operatoren": [
+    "O01",
+    "O09"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H19",
+     "vollständig"
+    ],
+    [
+     "H22",
+     "vollständig"
+    ],
+    [
+     "H23",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "vollständig"
+    ],
+    [
+     "H74",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M19",
+   "schluessel": "ungeloeste_frage",
+   "name": "Ungelöste Frage",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 5,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 20,
+     "dauer": 12
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "5:sus2",
+     "symbol_c": "Fsus2"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:sus2",
+     "symbol_c": "Csus2"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    2,
+    -5,
+    -2,
+    2
+   ],
+   "kontur": "+--+",
+   "ambitus": 7,
+   "ausdruck": "Geheimnis, Erwartung",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.5,
+    0.06
+   ],
+   "operatoren": [
+    "O03",
+    "O06"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H03",
+     "teilweise"
+    ],
+    [
+     "H13",
+     "vollständig"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M20",
+   "schluessel": "halbtonkreis",
+   "name": "Halbtonkreis",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 8,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 6,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 20,
+     "dauer": 12
+    }
+   ],
+   "skala": "chromatisch",
+   "skala_tonklassen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "8:m",
+     "symbol_c": "A♭m"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "11:m",
+     "symbol_c": "Bm"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "kontur": "+--+",
+   "ambitus": 2,
+   "ausdruck": "Verführung, Beklemmung",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.16,
+    0.24
+   ],
+   "operatoren": [
+    "O06",
+    "O12"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "teilweise"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q5 (Halbtonbewegung des Ring-Materials, nur Prinzip), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M21",
+   "schluessel": "sekundpfahl",
+   "name": "Sekundpfahl",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 1,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 8,
+     "dauer": 2
+    },
+    {
+     "offset": 1,
+     "einsatz": 10,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": -1,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 20,
+     "dauer": 12
+    }
+   ],
+   "skala": "chromatisch",
+   "skala_tonklassen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "7:M",
+     "symbol_c": "G"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    1,
+    -1,
+    1,
+    -1,
+    -1,
+    1
+   ],
+   "kontur": "+-+--+",
+   "ambitus": 2,
+   "ausdruck": "Bedrohung, Starre",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.08,
+    0.5
+   ],
+   "operatoren": [
+    "O06",
+    "O12"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "vollständig"
+    ],
+    [
+     "H32",
+     "teilweise"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "vollständig"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "vollständig"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H53",
+     "vollständig"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "vollständig"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "vollständig"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H74",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M22",
+   "schluessel": "schmiedestoss",
+   "name": "Schmiedestoß (5er-Zyklus)",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 20,
+   "unabhaengiger_zyklus": 20,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 3,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 1,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 12,
+     "dauer": 2
+    },
+    {
+     "offset": -1,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 4
+    }
+   ],
+   "skala": "chromatisch",
+   "skala_tonklassen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 20,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    3,
+    -2,
+    -1,
+    0,
+    -1,
+    1
+   ],
+   "kontur": "+--=-+",
+   "ambitus": 4,
+   "ausdruck": "Maschine",
+   "rolle": "Stich",
+   "xy": [
+    0.06,
+    0.78
+   ],
+   "operatoren": [
+    "O06",
+    "O12"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "vollständig"
+    ],
+    [
+     "H02",
+     "vollständig"
+    ],
+    [
+     "H04",
+     "vollständig"
+    ],
+    [
+     "H05",
+     "vollständig"
+    ],
+    [
+     "H06",
+     "vollständig"
+    ],
+    [
+     "H08",
+     "vollständig"
+    ],
+    [
+     "H10",
+     "vollständig"
+    ],
+    [
+     "H27",
+     "vollständig"
+    ],
+    [
+     "H28",
+     "vollständig"
+    ],
+    [
+     "H29",
+     "vollständig"
+    ],
+    [
+     "H31",
+     "vollständig"
+    ],
+    [
+     "H32",
+     "vollständig"
+    ],
+    [
+     "H33",
+     "vollständig"
+    ],
+    [
+     "H34",
+     "vollständig"
+    ],
+    [
+     "H36",
+     "vollständig"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H46",
+     "vollständig"
+    ],
+    [
+     "H48",
+     "vollständig"
+    ],
+    [
+     "H49",
+     "vollständig"
+    ],
+    [
+     "H50",
+     "vollständig"
+    ],
+    [
+     "H51",
+     "vollständig"
+    ],
+    [
+     "H52",
+     "vollständig"
+    ],
+    [
+     "H53",
+     "vollständig"
+    ],
+    [
+     "H54",
+     "vollständig"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H60",
+     "vollständig"
+    ],
+    [
+     "H63",
+     "vollständig"
+    ],
+    [
+     "H65",
+     "vollständig"
+    ],
+    [
+     "H67",
+     "vollständig"
+    ],
+    [
+     "H68",
+     "vollständig"
+    ],
+    [
+     "H69",
+     "vollständig"
+    ],
+    [
+     "H75",
+     "vollständig"
+    ],
+    [
+     "H77",
+     "vollständig"
+    ],
+    [
+     "H78",
+     "vollständig"
+    ],
+    [
+     "H79",
+     "vollständig"
+    ],
+    [
+     "H80",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (Five Beat Pattern), freie Ableitung",
+   "hinweis": "Unabhängiger 5/4-Zyklus; Schwerpunkte Viertel 1 und 4 (Schritt 0 und 12)."
+  },
+  {
+   "id": "M23",
+   "schluessel": "abstiegsfluch",
+   "name": "Abstiegsfluch",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 16,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 6,
+     "einsatz": 8,
+     "dauer": 8
+    }
+   ],
+   "skala": "chromatisch",
+   "skala_tonklassen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:5",
+     "symbol_c": "C5"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "6:tt",
+     "symbol_c": "F♯–C (Tritonus)"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -7,
+    6
+   ],
+   "kontur": "-+",
+   "ambitus": 7,
+   "ausdruck": "Abgrund",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.18,
+    0.56
+   ],
+   "operatoren": [
+    "O02",
+    "O06"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H03",
+     "teilweise"
+    ],
+    [
+     "H13",
+     "teilweise"
+    ],
+    [
+     "H35",
+     "teilweise"
+    ],
+    [
+     "H45",
+     "vollständig"
+    ],
+    [
+     "H61",
+     "teilweise"
+    ],
+    [
+     "H76",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q9 [FAN] (Quinte → Tritonus als Prinzip), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M24",
+   "schluessel": "aufbruchsprung",
+   "name": "Aufbruchsprung",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 6
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 2
+    },
+    {
+     "offset": 10,
+     "einsatz": 10,
+     "dauer": 2
+    },
+    {
+     "offset": 12,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 14,
+     "einsatz": 16,
+     "dauer": 6
+    },
+    {
+     "offset": 12,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 10,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {
+    "ankunft": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 14,
+       "einsatz": 16,
+       "dauer": 4
+      },
+      {
+       "offset": 16,
+       "einsatz": 20,
+       "dauer": 4
+      },
+      {
+       "offset": 19,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 4,
+       "akkord": "10:M"
+      },
+      {
+       "einsatz": 20,
+       "dauer": 12,
+       "akkord": "0:M"
+      }
+     ]
+    },
+    "rueckzug": {
+     "ab": 16,
+     "noten": [
+      {
+       "offset": 10,
+       "einsatz": 16,
+       "dauer": 4
+      },
+      {
+       "offset": 9,
+       "einsatz": 20,
+       "dauer": 4
+      },
+      {
+       "offset": 7,
+       "einsatz": 24,
+       "dauer": 8
+      }
+     ],
+     "stuetze": [
+      {
+       "einsatz": 16,
+       "dauer": 8,
+       "akkord": "10:M"
+      },
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akkord": "0:M"
+      }
+     ]
+    }
+   },
+   "intervalle": [
+    7,
+    2,
+    1,
+    2,
+    2,
+    -2,
+    -2
+   ],
+   "kontur": "+++++--",
+   "ambitus": 14,
+   "ausdruck": "Aufbruch, Mut",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.8,
+    0.58
+   ],
+   "operatoren": [
+    "O03",
+    "O08",
+    "O02"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "vollständig"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H71",
+     "vollständig"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M25",
+   "schluessel": "bannerlinie",
+   "name": "Bannerlinie",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 3
+    },
+    {
+     "offset": 0,
+     "einsatz": 3,
+     "dauer": 1
+    },
+    {
+     "offset": 7,
+     "einsatz": 4,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 12,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 5,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 9,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    0,
+    7,
+    -2,
+    -1,
+    1,
+    4,
+    -2
+   ],
+   "kontur": "=+--++-",
+   "ambitus": 9,
+   "ausdruck": "Heroik, Fanfare",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.82,
+    0.7
+   ],
+   "operatoren": [
+    "O02",
+    "O08",
+    "O07"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H19",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H21",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "vollständig"
+    ],
+    [
+     "H25",
+     "vollständig"
+    ],
+    [
+     "H32",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "vollständig"
+    ],
+    [
+     "H42",
+     "vollständig"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "vollständig"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "vollständig"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "vollständig"
+    ],
+    [
+     "H72",
+     "vollständig"
+    ],
+    [
+     "H73",
+     "vollständig"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M26",
+   "schluessel": "kroenungsplateau",
+   "name": "Krönungsplateau",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 12,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 14,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 16,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 14,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 12,
+     "einsatz": 20,
+     "dauer": 12
+    }
+   ],
+   "skala": "mixolydisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    0,
+    2,
+    2,
+    -2,
+    -2
+   ],
+   "kontur": "=++--",
+   "ambitus": 4,
+   "ausdruck": "Triumph",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.9,
+    0.9
+   ],
+   "operatoren": [
+    "O06",
+    "O08"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "vollständig"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H37",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "vollständig"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "vollständig"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "vollständig"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "vollständig"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "vollständig"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "vollständig"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung (Phase-1-Zelle M16 überarbeitet)",
+   "hinweis": ""
+  },
+  {
+   "id": "M27",
+   "schluessel": "heldenwende",
+   "name": "Heldenwende (Moll → Dur)",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 3,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 20,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "dur-moll",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 16,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 16,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    3,
+    4,
+    -7,
+    4,
+    3
+   ],
+   "kontur": "++-++",
+   "ambitus": 7,
+   "ausdruck": "Wende zum Licht",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.64,
+    0.62
+   ],
+   "operatoren": [
+    "O04",
+    "O05"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "vollständig"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "teilweise"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "teilweise"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "vollständig"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "vollständig"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "vollständig"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q5 (Moll→Dur-Erlösung als Prinzip), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M28",
+   "schluessel": "innere_stimme",
+   "name": "Innere Stimme",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 4,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": 7,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": 5,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "ionisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:M",
+     "symbol_c": "C"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "5:M",
+     "symbol_c": "F"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "0:M/4",
+     "symbol_c": "C/E"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "2:m7",
+     "symbol_c": "Dm7"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    1,
+    2,
+    -2
+   ],
+   "kontur": "++-",
+   "ambitus": 3,
+   "ausdruck": "Wärme, Gegenbewegung",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.82,
+    0.3
+   ],
+   "operatoren": [
+    "O07"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H09",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H14",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H18",
+     "teilweise"
+    ],
+    [
+     "H20",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "vollständig"
+    ],
+    [
+     "H38",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H40",
+     "teilweise"
+    ],
+    [
+     "H41",
+     "vollständig"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "teilweise"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H47",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H70",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (Holzbläser-Gegenstimmen), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M29",
+   "schluessel": "klarinettenlinie",
+   "name": "Klarinettenlinie",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 3,
+     "einsatz": 0,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 4,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 8,
+     "dauer": 8
+    },
+    {
+     "offset": -2,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": -4,
+     "einsatz": 24,
+     "dauer": 4
+    },
+    {
+     "offset": -5,
+     "einsatz": 28,
+     "dauer": 4
+    }
+   ],
+   "skala": "äolisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "8:M",
+     "symbol_c": "A♭"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "10:M",
+     "symbol_c": "B♭"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "8:M",
+     "symbol_c": "A♭"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -1,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "kontur": "-----",
+   "ambitus": 8,
+   "ausdruck": "Melancholie, Innenleben",
+   "rolle": "Gegenstimme",
+   "xy": [
+    0.36,
+    0.3
+   ],
+   "operatoren": [
+    "O07",
+    "O11"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H16",
+     "teilweise"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H39",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "teilweise"
+    ],
+    [
+     "H50",
+     "vollständig"
+    ],
+    [
+     "H51",
+     "vollständig"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H55",
+     "teilweise"
+    ],
+    [
+     "H56",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H76",
+     "teilweise"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M30",
+   "schluessel": "wellenlinie",
+   "name": "Wellenlinie",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 0,
+     "einsatz": 0,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 2,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 4,
+     "dauer": 2
+    },
+    {
+     "offset": 7,
+     "einsatz": 6,
+     "dauer": 2
+    },
+    {
+     "offset": 9,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 7,
+     "einsatz": 12,
+     "dauer": 2
+    },
+    {
+     "offset": 4,
+     "einsatz": 14,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 16,
+     "dauer": 4
+    },
+    {
+     "offset": 4,
+     "einsatz": 20,
+     "dauer": 2
+    },
+    {
+     "offset": 2,
+     "einsatz": 22,
+     "dauer": 2
+    },
+    {
+     "offset": 0,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "pentatonik-dur",
+   "skala_tonklassen": [
+    0,
+    2,
+    4,
+    7,
+    9
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "9:m7",
+     "symbol_c": "Am7"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "2:7sus4",
+     "symbol_c": "D7sus4"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:add9",
+     "symbol_c": "Cadd9"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    2,
+    2,
+    3,
+    2,
+    -2,
+    -3,
+    -2,
+    2,
+    -2,
+    -2
+   ],
+   "kontur": "++++---+--",
+   "ambitus": 9,
+   "ausdruck": "Natur, Reinheit",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.86,
+    0.18
+   ],
+   "operatoren": [
+    "O06",
+    "O10"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H19",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H23",
+     "vollständig"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H74",
+     "teilweise"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "Q2 (Nature’s Reclamation: stufiges Auf- und Absteigen, nur Prinzip), freie Ableitung",
+   "hinweis": ""
+  },
+  {
+   "id": "M31",
+   "schluessel": "trauerruf",
+   "name": "Trauerruf",
+   "raster_pro_takt": 16,
+   "laenge_schritte": 32,
+   "unabhaengiger_zyklus": null,
+   "noten": [
+    {
+     "offset": 7,
+     "einsatz": 0,
+     "dauer": 8
+    },
+    {
+     "offset": 3,
+     "einsatz": 8,
+     "dauer": 4
+    },
+    {
+     "offset": 2,
+     "einsatz": 12,
+     "dauer": 4
+    },
+    {
+     "offset": 0,
+     "einsatz": 16,
+     "dauer": 8
+    },
+    {
+     "offset": -5,
+     "einsatz": 24,
+     "dauer": 8
+    }
+   ],
+   "skala": "dorisch",
+   "skala_tonklassen": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10
+   ],
+   "stuetzakkorde": [
+    {
+     "einsatz": 0,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 8,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    },
+    {
+     "einsatz": 16,
+     "dauer": 8,
+     "akkord": "5:M/0",
+     "symbol_c": "F/C"
+    },
+    {
+     "einsatz": 24,
+     "dauer": 8,
+     "akkord": "0:m",
+     "symbol_c": "Cm"
+    }
+   ],
+   "reharmonisierung": [],
+   "endungen": {},
+   "intervalle": [
+    -4,
+    -1,
+    -2,
+    -5
+   ],
+   "kontur": "----",
+   "ambitus": 12,
+   "ausdruck": "Totenklage, Würde",
+   "rolle": "Hauptmelodie",
+   "xy": [
+    0.3,
+    0.3
+   ],
+   "operatoren": [
+    "O02",
+    "O06",
+    "O10"
+   ],
+   "partner": null,
+   "kompatible_modelle": [
+    [
+     "H01",
+     "teilweise"
+    ],
+    [
+     "H02",
+     "teilweise"
+    ],
+    [
+     "H04",
+     "teilweise"
+    ],
+    [
+     "H05",
+     "teilweise"
+    ],
+    [
+     "H06",
+     "teilweise"
+    ],
+    [
+     "H08",
+     "teilweise"
+    ],
+    [
+     "H10",
+     "teilweise"
+    ],
+    [
+     "H19",
+     "teilweise"
+    ],
+    [
+     "H21",
+     "teilweise"
+    ],
+    [
+     "H22",
+     "teilweise"
+    ],
+    [
+     "H24",
+     "teilweise"
+    ],
+    [
+     "H25",
+     "teilweise"
+    ],
+    [
+     "H27",
+     "teilweise"
+    ],
+    [
+     "H28",
+     "teilweise"
+    ],
+    [
+     "H29",
+     "teilweise"
+    ],
+    [
+     "H31",
+     "teilweise"
+    ],
+    [
+     "H32",
+     "vollständig"
+    ],
+    [
+     "H33",
+     "teilweise"
+    ],
+    [
+     "H34",
+     "teilweise"
+    ],
+    [
+     "H36",
+     "vollständig"
+    ],
+    [
+     "H41",
+     "teilweise"
+    ],
+    [
+     "H42",
+     "teilweise"
+    ],
+    [
+     "H43",
+     "vollständig"
+    ],
+    [
+     "H44",
+     "teilweise"
+    ],
+    [
+     "H46",
+     "teilweise"
+    ],
+    [
+     "H48",
+     "teilweise"
+    ],
+    [
+     "H49",
+     "vollständig"
+    ],
+    [
+     "H50",
+     "teilweise"
+    ],
+    [
+     "H51",
+     "teilweise"
+    ],
+    [
+     "H52",
+     "vollständig"
+    ],
+    [
+     "H53",
+     "teilweise"
+    ],
+    [
+     "H54",
+     "teilweise"
+    ],
+    [
+     "H57",
+     "teilweise"
+    ],
+    [
+     "H58",
+     "vollständig"
+    ],
+    [
+     "H59",
+     "teilweise"
+    ],
+    [
+     "H60",
+     "teilweise"
+    ],
+    [
+     "H63",
+     "teilweise"
+    ],
+    [
+     "H65",
+     "teilweise"
+    ],
+    [
+     "H67",
+     "teilweise"
+    ],
+    [
+     "H68",
+     "vollständig"
+    ],
+    [
+     "H69",
+     "teilweise"
+    ],
+    [
+     "H71",
+     "teilweise"
+    ],
+    [
+     "H72",
+     "teilweise"
+    ],
+    [
+     "H73",
+     "teilweise"
+    ],
+    [
+     "H75",
+     "vollständig"
+    ],
+    [
+     "H77",
+     "teilweise"
+    ],
+    [
+     "H78",
+     "teilweise"
+    ],
+    [
+     "H79",
+     "teilweise"
+    ],
+    [
+     "H80",
+     "vollständig"
+    ]
+   ],
+   "umsetzungsstufe": "A",
+   "sicherheit": "D",
+   "quellenbezug": "freie Ableitung",
+   "hinweis": ""
+  }
+ ]
+}
