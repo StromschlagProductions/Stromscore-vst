@@ -34,7 +34,7 @@ class QualityData(unittest.TestCase):
      used=[fs[id]for id in state['sources']if id];self.assertTrue(used);self.assertEqual({f['bundle']for f in used},{state['group']});self.assertEqual(len({f['source']for f in used}),1)
  def test_old_eight_data_unchanged(self):
   for name,key,idkey in [('catalog','templates','id'),('profiles','profiles','id'),('arrangements','recipes','id'),('transitions','families','id'),('transitions','applications','id')]:
-   old=json.loads(subprocess.check_output(['git','show','397b6d1:data/harmony/'+name+'.json'],cwd=ROOT,text=True));new=read('data/harmony/'+name+'.json');by={x[idkey]:x for x in new[key]}
+   old=json.loads(subprocess.check_output(['git','show','397b6d1:data/harmony/'+name+'.json'],cwd=ROOT,text=True,encoding='utf-8'));new=read('data/harmony/'+name+'.json');by={x[idkey]:x for x in new[key]}
    for x in old[key]:
     if name=='catalog'and 100000<x['id']<130000:continue
     if name=='profiles'and x['id']in (8,9,11):continue
@@ -42,5 +42,5 @@ class QualityData(unittest.TestCase):
     if name=='transitions'and (str(x['id']).startswith(('shore_','xmas_','americana_'))or x.get('profile')in ('howardShore','xmas','americana')):continue
     self.assertEqual(x,by[x[idkey]])
  def test_only_exact_new_tritone_shape(self):
-  old=json.loads(subprocess.check_output(['git','show','397b6d1:data/harmony/chord_types.json'],cwd=ROOT,text=True))['types'];new=read('data/harmony/chord_types.json')['types'];self.assertEqual(new[:len(old)],old);self.assertEqual([t['intervals']for t in new[len(old):]],[[0,6]])
+  old=json.loads(subprocess.check_output(['git','show','397b6d1:data/harmony/chord_types.json'],cwd=ROOT,text=True,encoding='utf-8'))['types'];new=read('data/harmony/chord_types.json')['types'];self.assertEqual(new[:len(old)],old);self.assertEqual([t['intervals']for t in new[len(old):]],[[0,6]])
 if __name__=='__main__':unittest.main()

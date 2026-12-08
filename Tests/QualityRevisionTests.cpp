@@ -9,7 +9,9 @@ namespace stromscore {struct ExecutionTestAccess {
  const auto& target=preparedColour(wendungAt(GenreScore,g->current,s.profile),.6f);
  CHECK(target.ch[0].type!=findHarmonyTemplate(target.id)->chords[0].type);
  CHECK(g->contextualEntrance(target,s)); // Strong XM-H47 has no held line, irrespective of the still-playing source types.
- CHECK(!g->contextualEntrance(wendungAt(GenreScore,g->current,s.profile),s));g->cur=nullptr;
+ CHECK(!g->contextualEntrance(wendungAt(GenreScore,g->current,s.profile),s));
+ s.policy=composition::xmasPolicy;CHECK(!g->contextualEntrance(wendungAt(GenreScore,g->current,s.profile),s));CHECK(g->contextualEntrance(wendungAt(GenreScore,g->current,s.profile),s,true)); // Entry preferences never grant a new passing-harmony licence.
+ g->cur=nullptr;
  } static Settings setting(composition::ProfileId profile){Settings s;selectStyle(s,profile);s.automaticDevelopment=true;s.seed=23;s.x=.2f;s.y=.1f;s.z=0;s.melody=true;s.melodyMotif=s.motif=true;s.change=ChangeBeat;return s;}
  static void contracts(){
   for(auto id:{composition::ProfileId::howardShore,composition::ProfileId::xmas,composition::ProfileId::americana}){auto s=setting(id);CHECK(s.policy.layers.coherentSources);

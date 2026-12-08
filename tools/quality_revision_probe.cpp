@@ -5,7 +5,7 @@
 #include <iomanip>
 using namespace stromscore;
 namespace stromscore {struct ExecutionTestAccess {
- static void state(Generator& g,const Settings& s,double q,std::ostream& out){const auto saved=g.cur;g.cur=&s;auto p=g.locate(musicaltime::fromQuarters(q));out<<std::setprecision(9)<<q<<','<<static_cast<int>(g.W().id)<<','<<p.chordIdx<<','<<g.W().ch[p.chordIdx].root<<','<<g.W().ch[p.chordIdx].type<<','<<g.W().ch[p.chordIdx].bass<<','<<g.wendungTime.value<<','<<g.chordBase<<','<<g.musicalMorph.active;
+ static void state(Generator& g,const Settings& s,double q,std::ostream& out){const auto saved=g.cur;g.cur=&s;auto p=g.locate(musicaltime::fromQuarters(q));const auto c=g.chordFor(p,kFlaeche,s);out<<std::setprecision(9)<<q<<','<<static_cast<int>(g.W().id)<<','<<p.chordIdx<<','<<c.root<<','<<c.type<<','<<c.bass<<','<<g.wendungTime.value<<','<<g.chordBase<<','<<g.musicalMorph.active;
  for(const auto& u:g.layerUses)out<<','<<(u.source?u.source->id:0)<<','<<u.origin.value;
  for(int o:{OutMelody,OutCounter})out<<','<<g.voice(o).motif.material(g.motifCatalog).vocabularyId;
  out<<'\n';g.cur=saved;}

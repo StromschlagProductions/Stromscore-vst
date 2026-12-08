@@ -2348,12 +2348,12 @@ private:
         return span*(-floorDiv(-at.value,span.value));
     }
 
-    bool contextualEntrance(const Wendung& w,const Settings& s)const
+    bool contextualEntrance(const Wendung& w,const Settings& s,bool flexibleEntry=false)const
     {
         // A composed held line, independent pedal or multi-component object
         // must establish its own authored context, not inherit a partial prefix.
         if(const auto* source=findHarmonyTemplate(w.id))
-            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,w.ch[i].type).heldCount&&!s.policy.layers.coherentSources)return false;
+            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,w.ch[i].type).heldCount&&!(flexibleEntry&&s.policy.layers.coherentSources))return false;
         const auto layer=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(w.id));
         if(layer.indexed){if(const auto* b=layer.value;b&&(b->pedal>=0||b->highPedal>=0||b->upperRoot>=0||b->stages))return false;}
         else for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];
@@ -2370,7 +2370,7 @@ private:
         const auto& previous=W();
         if(oldPosition.passing
             ||previous.ch[0].root!=target.ch[0].root||bassRoot(previous.ch[0])!=bassRoot(target.ch[0])
-            ||!contextualEntrance(previous,s)||!contextualEntrance(target,s))return {};
+            ||!contextualEntrance(previous,s,true)||!contextualEntrance(target,s,true))return {};
         const auto& chord=previous.ch[oldPosition.chordIdx];
         auto same=[&](const Chord& candidate){return candidate.root==chord.root
             &&bassRoot(candidate)==bassRoot(chord);};
