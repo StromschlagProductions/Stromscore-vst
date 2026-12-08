@@ -120,7 +120,7 @@ jobs:
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
-          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests HarmonicSpanTests DrumTests
+          MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests AmericanaTests HarmonicSpanTests DrumTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -150,12 +150,12 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Drums|DrumGui|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 79) { throw "Erwartet: genau 79 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 82) { throw "Erwartet: genau 82 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }
@@ -163,6 +163,10 @@ jobs:
           Copy-Item docs/development/4.0/xmas-p1/*.md dev-validation/xmas-p1/
           Copy-Item docs/development/4.0/xmas-p1/validation dev-validation/xmas-p1/ -Recurse
           Copy-Item docs/development/4.0/xmas-p1/listening dev-validation/xmas-p1/ -Recurse
+          New-Item -ItemType Directory -Force dev-validation/americana-p1 | Out-Null
+          Copy-Item docs/development/4.0/americana-p1/*.md dev-validation/americana-p1/
+          Copy-Item docs/development/4.0/americana-p1/validation dev-validation/americana-p1/ -Recurse
+          Copy-Item docs/development/4.0/americana-p1/listening dev-validation/americana-p1/ -Recurse
           Copy-Item docs/development/4.0/IMPLEMENTATION_15.md dev-validation/
           Copy-Item docs/development/4.0/HARMONIC_RESPONSIVENESS_STEP1.md dev-validation/
           Copy-Item docs/development/4.0/ROLE_DROPOUT_AUDIT.md dev-validation/

@@ -29,9 +29,13 @@ try {
   first = new StromscoreClient(d1.file); second = new StromscoreClient(d2.file);
   await Promise.all([first.connect(), second.connect()]);
   await wait(() => first.state?.performed.observed && second.state?.performed.observed);
-  assert.equal(first.state.simulated, false); assert.equal(first.state.roles.length, 9); assert.equal(first.state.styles.length, 11);
+  assert.equal(first.state.simulated, false); assert.equal(first.state.roles.length, 9); assert.equal(first.state.styles.length, 12);
   const customStyle = first.state.styles.find(s => s.name === 'CUSTOM');
-  assert(customStyle); assert(first.state.styles.some(s => s.name === 'Howard Shore' && s.id === 8));
+  assert(customStyle && customStyle.id === 10); assert(first.state.styles.some(s => s.name === 'Cinematic Americana' && s.id === 11)); assert(first.state.styles.some(s => s.name === 'Howard Shore' && s.id === 8));
+  let americanaAck = await first.command({ op: 'set', values: { style: 11 } }); assert.equal(americanaAck.status, 'accepted');
+  await wait(() => first.state?.parameters.style === 11 && first.state.performed.sourceStyle === 11);
+  americanaAck = await first.command({ op: 'set', values: { style: 0 } }); assert.equal(americanaAck.status, 'accepted');
+  await wait(() => first.state?.parameters.style === 0 && first.state.performed.sourceStyle === 0);
   assert(first.state.roles.some(r => r.attacks > 0));
   assert.equal(first.state.capabilities.customUnrest, true);
   const normalZ = first.state.parameters.z;

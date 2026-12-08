@@ -59,7 +59,7 @@ static int testStichProcessor(const char* trace=nullptr,bool recordOnly=false)
 {
  std::ofstream log;if(trace)log.open(trace);int cases=0;
  const int profileCount=static_cast<int>(stromscore::composition::compositionProfiles.size());
- for(int context=0;context<=profileCount;++context)for(int key=0;key<12;++key){const int profile=context==profileCount?0:context,genre=context==profileCount?1:0;
+ for(int context=0;context<=profileCount;++context)for(int key=0;key<12;++key){const int profile=context==profileCount?0:static_cast<int>(stromscore::composition::compositionProfiles[static_cast<size_t>(context)].id),genre=context==profileCount?1:0;
   const int octave=key%3-1,range=key%2;std::vector<std::tuple<long long,int,int>> fixedTimes;
   for(bool fixed:{true,false}){
    const auto run=renderStichProcessor(profile,genre,key,fixed,octave,range,512,true);
@@ -71,7 +71,7 @@ static int testStichProcessor(const char* trace=nullptr,bool recordOnly=false)
    ++cases;
   }
  }
- if(!recordOnly)for(int context=0;context<=profileCount;++context){const int profile=context==profileCount?0:context,genre=context==profileCount?1:0;
+ if(!recordOnly)for(int context=0;context<=profileCount;++context){const int profile=context==profileCount?0:static_cast<int>(stromscore::composition::compositionProfiles[static_cast<size_t>(context)].id),genre=context==profileCount?1:0;
   const auto a=renderStichProcessor(profile,genre,2,false,0,0,64,false,true,true);
   const auto b=renderStichProcessor(profile,genre,2,false,0,0,1024,false,true,true);CHECK(a.notes==b.notes);
   renderStichProcessor(profile,genre,2,false,1,2,128,false);

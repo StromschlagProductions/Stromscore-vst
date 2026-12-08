@@ -116,4 +116,8 @@ bleibt die musikalische Abnahme; die technische Prüfung ersetzt ihn nicht.
 
 ## X-MAS
 
-`xmas/README.md` verweist auf das vollständig unverändert archivierte Forschungspaket, seine unabhängige Einzelzuordnung und den eigenständigen X-MAS-P1-Entwicklungsstand. Die ursprünglichen MIDI-Beispiele sind keine Laufzeitvorgabe; tatsächliche Engine-Hörvergleiche und zurückgestellte Vorlagen werden getrennt ausgewiesen. AMERICANA bleibt Forschungsausblick.
+`xmas/README.md` verweist auf das vollständig unverändert archivierte Forschungspaket, seine unabhängige Einzelzuordnung und den eigenständigen X-MAS-P1-Entwicklungsstand. Die ursprünglichen MIDI-Beispiele sind keine Laufzeitvorgabe; tatsächliche Engine-Hörvergleiche und zurückgestellte Vorlagen werden getrennt ausgewiesen. Americana wird separat auf Grundlage des geprüften X-MAS-Standes integriert.
+
+## Cinematic Americana
+
+[americana/README.md](americana/README.md) dokumentiert die unveränderte vollständige kanonische Bibliothek, die unabhängige Bestandsaufnahme und die endgültige Quellenzuordnung. Der eigene Entwicklungsbranch ergänzt Americana als elftes Profil; X-MAS und die bisherigen Referenzen bleiben musikalisch erhalten. Tatsächliche Engine-MIDIs, natürliche Quellverwendung und zurückgestellte Formen sind vom Forschungsarchiv getrennt.

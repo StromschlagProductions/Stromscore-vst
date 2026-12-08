@@ -474,15 +474,15 @@ int main(int argc,char** argv)
 
     // Zustand speichern und laden
     {
-        setParam (*p, "key", 3.0f); setParam (*p, "faerbung", 0.8f); setParam (*p, "intensitaet", 0.62f); setParam (*p, "variation", 7.0f);
+        setParam (*p, "key", 3.0f); setParam (*p, "faerbung", 0.8f); setParam (*p, "intensitaet", 0.62f); setParam (*p, "wurf", 7.0f);
         setParam (*p, "takt", 4.0f); setParam (*p, "bassPattern", 7.0f);
         p->uiTheme.store (1); p->uiWidth.store (1000); p->ccNumber[1].store (2);
         juce::MemoryBlock state; p->getStateInformation (state);
         auto q = std::make_unique<StromscoreProcessor>();
         q->setStateInformation (state.getData(), (int) state.getSize());
         CHECK (q->uiTheme.load() == 1 && q->uiWidth.load() == 1000 && q->ccNumber[1].load() == 2 && q->ccNumber[0].load() == 11);
-        for (auto* id : { "key", "faerbung", "intensitaet", "unruhe", "takt", "variation", "preview", "bassPattern" })
-            CHECK (q->apvts.getRawParameterValue (id)->load() == p->apvts.getRawParameterValue (id)->load());
+        for (auto* id : { "key", "faerbung", "intensitaet", "unruhe", "takt", "wurf", "preview", "bassPattern" })
+            {auto* loaded=q->apvts.getRawParameterValue(id);auto* original=p->apvts.getRawParameterValue(id);CHECK(loaded&&original);CHECK(loaded->load()==original->load());}
         const char junk[] = "not a state";
         q->setStateInformation (junk, (int) sizeof (junk));
         CHECK ((int) q->apvts.getRawParameterValue ("takt")->load() == 4);
@@ -542,7 +542,7 @@ int main(int argc,char** argv)
         auto q = std::make_unique<StromscoreProcessor>();
         q->setStateInformation (state.getData(), (int) state.getSize());
         for (auto* id : { "eigeneFolge", "wechsel", "oct2", "slotType2", "slotRoot3", "slotBars4" })
-            CHECK (q->apvts.getRawParameterValue (id)->load() == p->apvts.getRawParameterValue (id)->load());
+            {auto* loaded=q->apvts.getRawParameterValue(id);auto* original=p->apvts.getRawParameterValue(id);CHECK(loaded&&original);CHECK(loaded->load()==original->load());}
         setParam (*p, "oct2", 2.0f); setParam (*p, "slotType2", 0.0f); setParam (*p, "eigeneFolge", 0.0f); setParam (*p, "wechsel", 0.0f);
     }
 
@@ -1246,7 +1246,7 @@ int main(int argc,char** argv)
         StromscoreProcessor restored;restored.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));restored.uiTheme=theme;
         std::unique_ptr<juce::AudioProcessorEditor> editor(restored.createEditor());juce::ComboBox* choice=nullptr;
         std::function<void(juce::Component&)> find=[&](juce::Component& c){if(c.getComponentID()=="komponist")choice=dynamic_cast<juce::ComboBox*>(&c);for(auto* child:c.getChildren())find(*child);};find(*editor);
-        CHECK(choice&&choice->getSelectedId()==id+1&&choice->getText()==StromscoreProcessor::profileNames()[id]);CHECK(static_cast<int>(restored.currentSettings().profile)==id);
+        CHECK(choice&&choice->getSelectedId()==id+1&&choice->getText()==(id==7?juce::String("80s Pop/Rock"):StromscoreProcessor::profileNames()[id]));CHECK(static_cast<int>(restored.currentSettings().profile)==id);
         auto* parameter=restored.apvts.getParameter("komponist");CHECK(parameter->getValue()==parameter->convertTo0to1(static_cast<float>(id)));
     }
     // Composer choice uses APVTS, persists, and leaves the square mood pad/genre controls untouched.
@@ -1283,7 +1283,7 @@ int main(int argc,char** argv)
         for(auto* c:profile->getParentComponent()->getChildren())
             if(c->isVisible()&&c->getX()>=252&&c->getRight()<=404&&c->getY()>=82&&c->getBottom()<=310)
                 column.push_back(c->getBounds());
-        CHECK(column.size()==12); // Variation slider replaced by Alternative, Back and expert menu.
+        CHECK(column.size()==11); // Existing 06B layout: Alternative/Back, no removed expert menu.
         for(size_t i=0;i<column.size();++i)for(size_t j=0;j<i;++j)CHECK(!column[i].intersects(column[j]));
         setParam(q,"aufbau",0);setParam(q,"faerbung",.2f);setParam(q,"intensitaet",.45f);setParam(q,"unruhe",.45f);
         q.prepareToPlay(48000,512);FakeHost host;q.setPlayHead(&host);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;

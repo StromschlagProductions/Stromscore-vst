@@ -1,0 +1,10 @@
+2 0 48000 0 exact
+2 0 48000 1 exact
+6 5 44100 0 exact
+6 5 44100 1 exact
+7 5 44100 0 exact
+7 5 44100 1 exact
+CUSTOM 0 44100 byte-identical event stream
+CUSTOM 0 48000 byte-identical event stream
+CUSTOM 5 44100 byte-identical event stream
+CUSTOM 5 48000 byte-identical event stream

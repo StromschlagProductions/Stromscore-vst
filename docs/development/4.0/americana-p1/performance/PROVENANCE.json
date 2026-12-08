@@ -1,0 +1,18 @@
+{
+  "source_commit": "b964945",
+  "source_tree": "a0412eb2c34aa4bed1888dc214d942b45b014aff",
+  "data_tree": "a999afa2f7f2bf4374cd17ce7e7d6b225e50faab",
+  "before_commit": "3b52c76165be1c4b71b2857dfca6a2782858af97",
+  "binaries": {
+    "/tmp/americana-reference-xmas-3b52c76": "dcc5a21b5e79e0a142fa2008225c8f528cc60fc1ba4f96584b2893ad673f7a3f",
+    "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe": "f12f87993d0c308690009d269188af9dbe545e80bcfa5da3a0bdcc2fcac3e205",
+    "/tmp/americana-asan": "f812ea21327acdfa88b4d27a3b5143e03aeb0aa62df45ad0f92141c8388a8fdd"
+  },
+  "sanitizer": "g++ -std=c++17 -O1 -g0 -fsanitize=address,undefined -fno-omit-frame-pointer -DSTROMSCORE_DIAGNOSTIC_EVENTS=1 -I <fresh execution-fixture> Tests/AmericanaTests.cpp; ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1",
+  "sanitizer_scope": "targeted shared harmony/motif/figure/ownership core, not full instrumented JUCE/Linux suite",
+  "musical_controls": {
+    "existing_profile_pairs": 40,
+    "custom_exact_complete_event_pairs": 4,
+    "repeat_128bar_americana": 6
+  }
+}

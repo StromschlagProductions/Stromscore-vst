@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="1"
+	failures="1"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="12"
+	timestamp="2026-12-08T13:24:25"
+	>
+	<testcase name="Processor" classname="Processor" time="12.4732" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Imported catalog real processor live/export: 54 cases passed
+Large block: 866 on, 866 off, broken=0
+/workspace/work/stromscore-final/Tests/ProcessorTests.cpp:1286: column.size()==12
+</system-out>
+	</testcase>
+</testsuite>

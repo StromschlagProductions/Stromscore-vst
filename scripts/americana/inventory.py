@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""Final source-to-runtime ledger; original audit remains a dated pre-implementation inventory."""
+from pathlib import Path
+import json,subprocess
+root=Path(__file__).resolve().parents[2];out=root/'docs/research/americana';raw=out/'canonical/daten';read=lambda name:json.loads((raw/(name+'.json')).read_text());v=json.loads((root/'data/americana/vocabulary.json').read_text());byH={h['source'][3:]:h for h in v['harmonies']};byM={m['source'][3:]:m for m in v['motifs']};fig=v['figures'];rows=[]
+for h in read('harmonische_modelle')['modelle']:
+ t=byH[h['id']]['template'];rows.append(dict(id=h['id'],kind='harmony',status='active_complete',runtime_id=t['id'],slots=len(t['chords']),period_bars=t['period_bars'],xy=t['xyz'][:2],half_bar=any(c.get('bar_divisor',1)==2 for c in t['chords']),performer='shared_layer_and_motif_performers; extended slots read exact immutable source bass'))
+ for name in (h['zwillinge']or{}):rows.append(dict(id=h['id']+'-'+name,kind='unrest_frame',status='active_prepared_complete',runtime_owner=t['id'],reason='Same source ID, roots, bass, durations, voice count; exact registered tone sets.'))
+for r in read('rhythmische_modelle')['modelle']:
+ rows.append(dict(id=r['id'],kind='rhythm',status='complete_lanes_only',automatic=[dict(runtime_id=f['id'],role=f['part'],period_ticks=f['period'],events=len(f['events']))for f in fig if f['source']=='AM-'+r['id']],manual_drums=[dict(name=d['name'],period_steps=d['period'],events=len(d['events']))for d in v['drums']if d['source']=='AM-'+r['id']],deferred=[d for d in v['deferred_rhythm_lanes']if d['id']=='AM-'+r['id']]))
+for m in read('motive')['motive']:
+ id=m['id'];f=next((f for f in fig if f['source']=='AM-'+id),None)
+ rows.append(dict(id=id,kind='motif',status='common_motif_memory'if id in byM else'native_layer_cell'if f else'deferred_complete',runtime_id=byM[id]['id']if id in byM else f['id']if f else None,role=m['rolle'],notes=len(m['noten']),reason=next((d['reason']for d in v['deferred_motifs']if d['id']=='AM-'+id),'Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately.')))
+for f in v['morphing']:rows.append(dict(id=f['source'],kind='morph_family',status='regular_entry'if f['mode']=='regular'else'shared_spatial_texture',source=f['from_id'],target=f['to_id'],runtime_family=f['mode'],reason=f['reason'],exact_research_pivot_chain_imported=False))
+for i,twin in enumerate(v['rhythmic_twins']):rows.append(dict(id='RT'+str(i+1),kind='rhythmic_twin_lane',status='exact_prepared_lane',**twin))
+for id in read('texturprofile'):rows.append(dict(id=id,kind='texture',status='qualitative_research_and_bounded_policy_preferences',reason='No literal research density quotas/instrument assignments or hard region gates.'))
+result=dict(source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=root,text=True).strip(),originals_unmodified=True,original_audit='TECHNICAL_INVENTORY.json',runtime_data='data/americana/vocabulary.json',records=rows,limitations=['Two complete longer motifs exceed eight-note memory; native M27 needs exact temporal nonchord authorization and remains deferred.','Specific NX resolution, GS/ST and long/ternary drum lanes plus 72-attack R40 AR remain deferred as individually listed.','AF pivot examples are not identical full harmonic timelines;26 shared spatial texture applications plus four regular transitions, not30 new complete colour-chain performers.','No corpus-based theme similarity validation or acoustic hearing approval.'])
+(out/'RUNTIME_ID_MAP.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n');print('Final ledger:',len(rows),'source objects; harmony71, rhythms40, motifs31, morphs30, harmonic twins38, textures10')

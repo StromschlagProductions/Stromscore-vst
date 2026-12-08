@@ -4,7 +4,7 @@ static int testCcOutputProcessor()
  auto controls=[](const juce::MidiBuffer& midi){std::map<std::pair<int,int>,int> result;for(auto e:midi){const auto m=e.getMessage();if(m.isController()&&!m.isAllNotesOff()){CHECK(!result.count({m.getChannel(),m.getControllerNumber()}));result[{m.getChannel(),m.getControllerNumber()}]=m.getControllerValue();}}return result;};
  for(int profile=0;profile<static_cast<int>(composition::compositionProfiles.size());++profile)for(int genre=0;genre<2;++genre)for(bool playing:{false,true}){
   StromscoreProcessor q,independent;FakeHost host;host.playing=playing;q.setPlayHead(&host);q.prepareToPlay(48000,128);independent.prepareToPlay(48000,128);
-  setParam(q,"aufbau",0);setParam(q,"intensitaet",.8f);setParam(q,"komponist",static_cast<float>(profile));setTestGenre(q,static_cast<float>(genre));
+  setParam(q,"aufbau",0);setParam(q,"intensitaet",.8f);setParam(q,"komponist",static_cast<float>(composition::compositionProfiles[static_cast<size_t>(profile)].id));setTestGenre(q,static_cast<float>(genre));
   // Three destinations, shared by the nine outputs; mute does not remove a
   // configured controller destination from the global reset.
   for(int o=0;o<kNumOutputs;++o)setParam(q,("kanal"+std::to_string(o+1)).c_str(),static_cast<float>(o%3));

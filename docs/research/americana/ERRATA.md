@@ -1,0 +1,8 @@
+# Präzisierungen der unabhängigen Integration
+
+Originaldaten bleiben unverändert. Kein ungeklärter Befund wird still umgedeutet.
+
+- R06 „Dezimenbass“: Die Prosa bezeichnet T+12 als Dezime. Der gelieferte Generator `werkzeuge/build.py:130–133` setzt den gewählten Terzabstand dagegen zusätzlich um24Halbtöne über den bereits tiefen Bass, T alleine um12. Diese Benennung ist musikalisch nicht deckungsgleich. T+12 kommt hier nur in der ohnehin zurückgestellten GS-Spur R06 vor; es gibt keinen tatsächlich aktivierten T+12-Konsumenten im ersten Hörstand. Die parallele KB-Spur enthält NX und bleibt mangels genauer zukünftiger Bassauflösung ebenfalls als ganze Spur zurückgestellt. Keine erfundene Ersatzfigur oder stille Oktavkorrektur.
+- 30 AF-Familien beschreiben teilweise einzelne Pivotakkorde verschiedener vollständiger Verläufe. Keine besitzt identische vollständige Grundton-/Bass-/Dauertimeline. Deshalb werden26 räumliche Texturbeziehungen plus vier reguläre Übergänge angebunden; das ist keine vollständige Implementierung30 harmonischer Pivotketten.
+- Importierte Quellen, tatsächliche Eignung und beobachtete natürliche MIDI-Ausführung sind getrennte Größen. Das dichte Auswahlraster mit Seed23 wählt69 unterschiedliche Harmonien; zusätzliche213 exakte natürliche Ankerfälle weisen alle71 nach. Nicht sämtliche26 importierten HM-/GS-Motive erscheinen in der begrenzten Seed-/Feldstichprobe.
+- Die Recherche-Aussage „Keine neue Engine-Funktion ist Voraussetzung“ ersetzt keine Prüfung tatsächlicher Verträge. Quellen über acht Motivnoten oder64 Figurenanschlägen werden nicht gekürzt; nicht vorhandene Auflösungs- und Rollenverträge sind individuell zurückgestellt.

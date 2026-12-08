@@ -3,7 +3,7 @@ import copy,importlib.util,json,pathlib,shutil,sys
 root=pathlib.Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('harmony_generator',root/'scripts/generate_harmony_catalog.py');gen=importlib.util.module_from_spec(spec);spec.loader.exec_module(gen)
 def create(destination):
- d=gen.load(root/'data/harmony');profileBase=len(d['profiles.json']['profiles']);cat=d['catalog.json'];arr=d['arrangements.json'];base=cat['templates'][0]
+ d=gen.load(root/'data/harmony');profileBase=max(p['id'] for p in d['profiles.json']['profiles'])+1;cat=d['catalog.json'];arr=d['arrangements.json'];base=cat['templates'][0]
  # Equal distances permit the full real XYZ range while test profiles select a fixture explicitly.
  for t in cat['templates']:t['xyz']=[.5,.5,.5]
  for i,kind in enumerate(t['id'] for t in d['chord_types.json']['types']):

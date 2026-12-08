@@ -1,3 +1,4 @@
+#include "AmericanaDrums.generated.h"
 #include "TestSupport.h"
 #include "DrumSequencer.h"
 #include "DrumMidiMerge.h"
@@ -62,6 +63,9 @@ int main(){
  for(int preset=0;preset<int(std::size(drums::xmasPresets));++preset){const auto& source=drums::xmasPresets[preset];drums::Settings program;program.enabled=true;program.channel=13;program.length=source.length;program.lanes[4].note=91;program.lanes[4].velocity=127;program.lanes[0].setStep(3,2);program.lanes[0].mute=true;const auto other=program.lanes[0].steps;CHECK(drums::applyAuthoredPreset(program,preset,4));CHECK(program.lanes[4].note==91&&program.channel==13&&program.lanes[0].steps==other&&program.lanes[0].mute);
   for(int velocity:{127,63}){program.lanes[4].velocity=velocity;const auto rows=render(program,64);CHECK(rows==render(program,512));for(const auto& row:rows)if(std::get<3>(row)){const int step=int(std::get<0>(row)/6000)%source.length;CHECK(std::get<1>(row)==13&&std::get<2>(row)==91);CHECK(std::get<3>(row)==std::clamp((int(source.velocity[step])*velocity+63)/127,1,127));}}
   program.lanes[4].setStep(0,1);CHECK(program.lanes[4].stepVelocity[0]==0);CHECK(!drums::applyAuthoredPreset(program,-1,4));CHECK(!drums::applyAuthoredPreset(program,0,12));
+ } for(int preset=0;preset<int(std::size(drums::americanaPresets));++preset){const auto& source=drums::americanaPresets[preset];drums::Settings program;program.enabled=true;program.channel=13;program.length=source.length;program.lanes[4].note=91;program.lanes[4].velocity=127;program.lanes[0].setStep(3,2);program.lanes[0].mute=true;const auto other=program.lanes[0].steps;CHECK(drums::applyAmericanaPreset(program,preset,4));CHECK(program.lanes[4].note==91&&program.channel==13&&program.lanes[0].steps==other&&program.lanes[0].mute);
+  for(int velocity:{127,63}){program.lanes[4].velocity=velocity;const auto rows=render(program,64);CHECK(rows==render(program,512));for(const auto& row:rows)if(std::get<3>(row)){const int step=int(std::get<0>(row)/6000)%source.length;CHECK(std::get<1>(row)==13&&std::get<2>(row)==91);CHECK(std::get<3>(row)==std::clamp((int(source.velocity[step])*velocity+63)/127,1,127));}}
+  program.lanes[4].setStep(0,1);CHECK(program.lanes[4].stepVelocity[0]==0);CHECK(!drums::applyAmericanaPreset(program,-1,4));CHECK(!drums::applyAmericanaPreset(program,0,12));
  }
  std::cout<<"Drums: exact timing, block independence, presets, duplicates, edits, ownership and transport passed\n";
 }

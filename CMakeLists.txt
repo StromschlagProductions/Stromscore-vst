@@ -77,7 +77,12 @@ execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/script
 if(NOT XMAS_DATA_RESULT EQUAL 0)
     message(FATAL_ERROR "X-MAS data/header drift")
 endif()
+execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/americana/build.py --check RESULT_VARIABLE AMERICANA_DATA_RESULT)
+if(NOT AMERICANA_DATA_RESULT EQUAL 0)
+    message(FATAL_ERROR "Americana data/header drift")
+endif()
 add_custom_target(ValidateHarmonyData ALL
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/americana/build.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/xmas/build.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/shore/build.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/build_goldsmith.py --check

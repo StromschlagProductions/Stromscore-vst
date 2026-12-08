@@ -1,0 +1,68 @@
+Test project /workspace/work/stromscore-4-build
+      Start  13: Drums
+ 1/21 Test  #13: Drums ............................   Passed    0.08 sec
+      Start  29: MusicalTransitionData
+ 2/21 Test  #29: MusicalTransitionData ............***Failed    3.89 sec
+...............................................F....
+======================================================================
+FAIL: test_valid (__main__.TransitionData.test_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/work/stromscore-final/Tests/MusicalTransitionDataTests.py", line 10, in test_valid
+    def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),86);self.assertEqual(sum(a['profile']=='howardShore' for a in self.data['applications']),2);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 112 != 86
+
+----------------------------------------------------------------------
+Ran 52 tests in 3.759s
+
+FAILED (failures=1)
+
+      Start  42: AmericanaData
+ 3/21 Test  #42: AmericanaData ....................   Passed    0.55 sec
+      Start  43: AmericanaProduction
+ 4/21 Test  #43: AmericanaProduction ..............   Passed   10.92 sec
+      Start  44: XmasData
+ 5/21 Test  #44: XmasData .........................   Passed    0.54 sec
+      Start  46: XmasProduction
+ 6/21 Test  #46: XmasProduction ...................   Passed    7.04 sec
+      Start  47: ShoreProduction
+ 7/21 Test  #47: ShoreProduction ..................   Passed    4.16 sec
+      Start 121: ProcessorOwnership
+ 8/21 Test #121: ProcessorOwnership ...............   Passed    0.39 sec
+      Start 124: ProcessorState
+ 9/21 Test #124: ProcessorState ...................   Passed    2.28 sec
+      Start 126: Processor
+10/21 Test #126: Processor ........................***Exception: SegFault  5.15 sec
+
+      Start 128: ProcessorStylesV4
+11/21 Test #128: ProcessorStylesV4 ................   Passed    1.30 sec
+      Start 132: ProcessorCustomStyle
+12/21 Test #132: ProcessorCustomStyle .............   Passed    2.62 sec
+      Start 134: ProcessorHarmonyLock
+13/21 Test #134: ProcessorHarmonyLock .............   Passed    0.70 sec
+      Start 139: ProcessorTransport
+14/21 Test #139: ProcessorTransport ...............   Passed    0.26 sec
+      Start 140: ProcessorTooltipsGui
+15/21 Test #140: ProcessorTooltipsGui .............   Passed    2.05 sec
+      Start 146: ProcessorAmericana
+16/21 Test #146: ProcessorAmericana ...............   Passed    4.97 sec
+      Start 147: ProcessorXmas
+17/21 Test #147: ProcessorXmas ....................   Passed    4.15 sec
+      Start 148: ProcessorShore
+18/21 Test #148: ProcessorShore ...................   Passed    2.42 sec
+      Start 153: ProcessorCustomJam
+19/21 Test #153: ProcessorCustomJam ...............   Passed    0.94 sec
+      Start 158: ProcessorCcOutput
+20/21 Test #158: ProcessorCcOutput ................   Passed    2.62 sec
+      Start 165: ProcessorDrumGui
+21/21 Test #165: ProcessorDrumGui .................   Passed    9.46 sec
+
+90% tests passed, 2 tests failed out of 21
+
+Total Test time (real) =  66.51 sec
+
+The following tests FAILED:
+	 29 - MusicalTransitionData (Failed)
+	126 - Processor (SEGFAULT)
+Errors while running CTest

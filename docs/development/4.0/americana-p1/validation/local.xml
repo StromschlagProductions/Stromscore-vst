@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="21"
+	failures="2"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="66"
+	timestamp="2026-12-08T13:09:00"
+	>
+	<testcase name="Drums" classname="Drums" time="0.0782957" status="run">
+		<properties/>
+		<system-out>Drums: exact timing, block independence, presets, duplicates, edits, ownership and transport passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalTransitionData" classname="MusicalTransitionData" time="3.89116" status="fail">
+		<failure message="Failed"/>
+		<properties/>
+		<system-out>...............................................F....
+======================================================================
+FAIL: test_valid (__main__.TransitionData.test_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/work/stromscore-final/Tests/MusicalTransitionDataTests.py", line 10, in test_valid
+    def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),86);self.assertEqual(sum(a['profile']=='howardShore' for a in self.data['applications']),2);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 112 != 86
+
+----------------------------------------------------------------------
+Ran 52 tests in 3.759s
+
+FAILED (failures=1)
+</system-out>
+	</testcase>
+	<testcase name="AmericanaData" classname="AmericanaData" time="0.547974" status="run">
+		<properties/>
+		<system-out>...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.428s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="AmericanaProduction" classname="AmericanaProduction" time="10.9188" status="run">
+		<properties/>
+		<system-out>Natural exact-anchor source cases=213 (71 harmonies, original/mild/strong Z), source cells=121010,121020,121022,121052,121084,121093,121094,121101,121102,121114,121133,121134,121141,121154,121161,121191,121193,121202,121214,121224,121231,121233,121261,121263,121281,121282,121291,121293,121303,121323,121332,121370,121372,121381,121392,121510,121520,121522,121552,121593,121594,121614,121633,121634,121761,121763,123014,123017, motif sources=122001,122005,122006,122018,122023,122025,122026,122030,
+Natural UNRUHE0 morph paths=26 preferred actual bass attacks=227 preferred actual AR attacks=598
+actual figure IDs=121010,121022,121052,121084,121093,121101,121102,121114,121133,121134,121141,121161,121191,121193,121202,121204,121214,121224,121231,121233,121261,121263,121281,121282,121291,121293,121303,121323,121332,121370,121372,121381,121510,121522,121552,121593,121594,121614,121633,121634,121761,121763,123014,123017, actual motif IDs=122001,122006,122018,122023,122026,
+Americana natural production grid: 180 positions...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="XmasData" classname="XmasData" time="0.535048" status="run">
+		<properties/>
+		<system-out>..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.422s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="XmasProduction" classname="XmasProduction" time="7.04007" status="run">
+		<properties/>
+		<system-out>Natural exact-anchor source cases=150 (50 harmonies, original/mild/strong Z), source cells=111010,111020,111022,111032,111042,111075,111094,111115,111134,111144,111154,111191,111213,111221,111223,111231,111233,111242,111244,111251,111301,111311,111312,111333,111343,111363,113001,113004, motif sources=112007,112018,112025,
+Natural UNRUHE0 morph paths=23 preferred actual bass attacks=538 preferred actual AR attacks=1207
+actual figure IDs=111010,111022,111032,111042,111075,111084,111094,111104,111115,111134,111144,111154,111164,111191,111213,111221,111231,111233,111242,111244,111251,111281,111301,111311,111312,111333,111343,111363,113001,113004, actual motif IDs=112007,112018,112025,112027,
+X-MAS natural production grid: 180 positions, all audible; quiet=15 actual rhythm figures=30 actual motif sources=4 roles=3764,14709,1034,4494,6339,5683,587,315,707,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+</system-out>
+	</testcase>
+	<testcase name="ShoreProduction" classname="ShoreProduction" time="4.16324" status="run">
+		<properties/>
+		<system-out>actual figure IDs=101010,101020,101022,101032,101065,101081,101083,101154,101223,101244,101273,101293,101313,101344,101362,101374, actual motif IDs=102009,102031,
+Shore natural production grid: 126 positions, all audible; quiet=18 actual rhythm figures=16 actual motif sources=2 roles=1621,6300,363,1999,3251,432,369,226,641,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.38983" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorState" classname="ProcessorState" time="2.28162" status="run">
+		<properties/>
+		<system-out>Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+</system-out>
+	</testcase>
+	<testcase name="Processor" classname="Processor" time="5.14836" status="fail">
+		<failure message="SEGFAULT"/>
+		<properties/>
+		<system-out></system-out>
+	</testcase>
+	<testcase name="ProcessorStylesV4" classname="ProcessorStylesV4" time="1.30232" status="run">
+		<properties/>
+		<system-out>4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomStyle" classname="ProcessorCustomStyle" time="2.62343" status="run">
+		<properties/>
+		<system-out>CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHarmonyLock" classname="ProcessorHarmonyLock" time="0.700245" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTransport" classname="ProcessorTransport" time="0.260517" status="run">
+		<properties/>
+		<system-out>Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTooltipsGui" classname="ProcessorTooltipsGui" time="2.05104" status="run">
+		<properties/>
+		<system-out>Tooltip preference: both themes, immediate hide, XY/dialog filtering, shared instances, process/disk persistence and project independence passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorAmericana" classname="ProcessorAmericana" time="4.96589" status="run">
+		<properties/>
+		<system-out>Cinematic Americana real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorXmas" classname="ProcessorXmas" time="4.14726" status="run">
+		<properties/>
+		<system-out>X-MAS real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorShore" classname="ProcessorShore" time="2.42215" status="run">
+		<properties/>
+		<system-out>Shore real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJam" classname="ProcessorCustomJam" time="0.941778" status="run">
+		<properties/>
+		<system-out>Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 8/8, block/ownership, state, additive LIVE and actual export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="2.61751" status="run">
+		<properties/>
+		<system-out>CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrumGui" classname="ProcessorDrumGui" time="9.46333" status="run">
+		<properties/>
+		<system-out>Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+</system-out>
+	</testcase>
+</testsuite>

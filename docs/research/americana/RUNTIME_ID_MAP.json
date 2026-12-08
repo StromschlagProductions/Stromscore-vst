@@ -1,0 +1,2825 @@
+{
+  "source_commit": "b96494581d299f06d1d0f0b3ec14d8403e88f553",
+  "originals_unmodified": true,
+  "original_audit": "TECHNICAL_INVENTORY.json",
+  "runtime_data": "data/americana/vocabulary.json",
+  "records": [
+    {
+      "id": "H01",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120001,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.05,
+        0.03
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H02",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120002,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.11,
+        0.08
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H03",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120003,
+      "slots": 7,
+      "period_bars": 6,
+      "xy": [
+        0.15,
+        0.07
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H04",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120004,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.03,
+        0.12
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H05",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120005,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.2,
+        0.1
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H06",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120006,
+      "slots": 6,
+      "period_bars": 8,
+      "xy": [
+        0.26,
+        0.16
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H07",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120007,
+      "slots": 5,
+      "period_bars": 8,
+      "xy": [
+        0.3,
+        0.08
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H07-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120007,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H07-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120007,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H08",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120008,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.18,
+        0.18
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H09",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120009,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.37,
+        0.03
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H09-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120009,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H09-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120009,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H10",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120010,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.44,
+        0.07
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H11",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120011,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.34,
+        0.14
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H12",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120012,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.32,
+        0.03
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H13",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120013,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.42,
+        0.11
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H14",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120014,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.5,
+        0.12
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H14-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120014,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H14-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120014,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H15",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120015,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.56,
+        0.18
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H15-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120015,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H15-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120015,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H16",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120016,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.47,
+        0.19
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H17",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120017,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.46,
+        0.1
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H18",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120018,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.64,
+        0.04
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H18-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120018,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H18-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120018,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H19",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120019,
+      "slots": 6,
+      "period_bars": 8,
+      "xy": [
+        0.58,
+        0.06
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H20",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120020,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.7,
+        0.09
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H21",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120021,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.6,
+        0.08
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H21-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120021,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H21-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120021,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H22",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120022,
+      "slots": 5,
+      "period_bars": 8,
+      "xy": [
+        0.8,
+        0.1
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H22-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120022,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H22-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120022,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H23",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120023,
+      "slots": 9,
+      "period_bars": 8,
+      "xy": [
+        0.86,
+        0.08
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H24",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120024,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.76,
+        0.17
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H24-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120024,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H24-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120024,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H25",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120025,
+      "slots": 5,
+      "period_bars": 8,
+      "xy": [
+        0.93,
+        0.04
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H25-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120025,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H25-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120025,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H26",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120026,
+      "slots": 6,
+      "period_bars": 8,
+      "xy": [
+        0.88,
+        0.02
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H26-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120026,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H26-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120026,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H27",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120027,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.97,
+        0.1
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H27-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120027,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H27-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120027,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H28",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120028,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.06,
+        0.36
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H29",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120029,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.12,
+        0.46
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H30",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120030,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.04,
+        0.3
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H31",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120031,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.14,
+        0.48
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H32",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120032,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.24,
+        0.28
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H33",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120033,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.3,
+        0.36
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H34",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120034,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.18,
+        0.24
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H35",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120035,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.4,
+        0.36
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H36",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120036,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.46,
+        0.44
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H37",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120037,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.36,
+        0.46
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H38",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120038,
+      "slots": 7,
+      "period_bars": 8,
+      "xy": [
+        0.56,
+        0.26
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H38-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120038,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H38-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120038,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H39",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120039,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.52,
+        0.32
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H40",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120040,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.62,
+        0.36
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H41",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120041,
+      "slots": 4,
+      "period_bars": 8,
+      "xy": [
+        0.62,
+        0.22
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H42",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120042,
+      "slots": 9,
+      "period_bars": 8,
+      "xy": [
+        0.6,
+        0.48
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H43",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120043,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.66,
+        0.56
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H44",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120044,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.56,
+        0.56
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H45",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120045,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.78,
+        0.32
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H45-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120045,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H45-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120045,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H46",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120046,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.74,
+        0.4
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H46-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120046,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H46-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120046,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H47",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120047,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.84,
+        0.28
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H48",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120048,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.86,
+        0.38
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H48-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120048,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H48-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120048,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H49",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120049,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.92,
+        0.44
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H49-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120049,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H49-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120049,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H50",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120050,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.88,
+        0.52
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H50-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120050,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H50-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120050,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H51",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120051,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.97,
+        0.36
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H52",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120052,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.08,
+        0.8
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H53",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120053,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.12,
+        0.9
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H54",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120054,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.04,
+        0.7
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H55",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120055,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.24,
+        0.64
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H56",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120056,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.3,
+        0.72
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H57",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120057,
+      "slots": 4,
+      "period_bars": 4,
+      "xy": [
+        0.18,
+        0.58
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H58",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120058,
+      "slots": 12,
+      "period_bars": 8,
+      "xy": [
+        0.42,
+        0.76
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H59",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120059,
+      "slots": 11,
+      "period_bars": 8,
+      "xy": [
+        0.36,
+        0.82
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H60",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120060,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.48,
+        0.7
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H61",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120061,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.56,
+        0.9
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H62",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120062,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.62,
+        0.96
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H63",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120063,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.48,
+        0.86
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H64",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120064,
+      "slots": 9,
+      "period_bars": 8,
+      "xy": [
+        0.72,
+        0.7
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H64-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120064,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H64-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120064,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H65",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120065,
+      "slots": 7,
+      "period_bars": 8,
+      "xy": [
+        0.66,
+        0.64
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H66",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120066,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.78,
+        0.62
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H67",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120067,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.82,
+        0.58
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H68",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120068,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.86,
+        0.7
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H68-leicht",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120068,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H68-stark",
+      "kind": "unrest_frame",
+      "status": "active_prepared_complete",
+      "runtime_owner": 120068,
+      "reason": "Same source ID, roots, bass, durations, voice count; exact registered tone sets."
+    },
+    {
+      "id": "H69",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120069,
+      "slots": 8,
+      "period_bars": 8,
+      "xy": [
+        0.9,
+        0.88
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H70",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120070,
+      "slots": 9,
+      "period_bars": 8,
+      "xy": [
+        0.84,
+        0.94
+      ],
+      "half_bar": true,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "H71",
+      "kind": "harmony",
+      "status": "active_complete",
+      "runtime_id": 120071,
+      "slots": 7,
+      "period_bars": 8,
+      "xy": [
+        0.96,
+        0.8
+      ],
+      "half_bar": false,
+      "performer": "shared_layer_and_motif_performers; extended slots read exact immutable source bass"
+    },
+    {
+      "id": "R01",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121010,
+          "role": "harmonyLong",
+          "period_ticks": 7680,
+          "events": 1
+        },
+        {
+          "runtime_id": 121510,
+          "role": "harmonyLong",
+          "period_ticks": 7680,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R02",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121022,
+          "role": "bassLong",
+          "period_ticks": 15360,
+          "events": 1
+        },
+        {
+          "runtime_id": 121020,
+          "role": "harmonyLong",
+          "period_ticks": 15360,
+          "events": 1
+        },
+        {
+          "runtime_id": 121522,
+          "role": "bassLong",
+          "period_ticks": 15360,
+          "events": 1
+        },
+        {
+          "runtime_id": 121520,
+          "role": "harmonyLong",
+          "period_ticks": 15360,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R03",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R03",
+          "lane": "Gegenstimme",
+          "reason": "No source-faithful native role consumer in the shared layer contract; no role reassignment."
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121040,
+          "role": "harmonyLong",
+          "period_ticks": 15360,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R04",
+          "lane": "Tupfer",
+          "reason": "Diatonic neighbor has no close explicit top-voice resolution in the complete source lane."
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121052,
+          "role": "bassLong",
+          "period_ticks": 7680,
+          "events": 3
+        },
+        {
+          "runtime_id": 121552,
+          "role": "bassLong",
+          "period_ticks": 7680,
+          "events": 3
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R06",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R06",
+          "lane": "Kurzer Bass",
+          "reason": "Explicit future-bass/chromatic resolution contract not yet available; whole lane deferred."
+        },
+        {
+          "id": "AM-R06",
+          "lane": "Gegenstimme",
+          "reason": "No source-faithful native role consumer in the shared layer contract; no role reassignment."
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R07",
+          "lane": "Kurzer Bass",
+          "reason": "Explicit future-bass/chromatic resolution contract not yet available; whole lane deferred."
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121084,
+          "role": "movement",
+          "period_ticks": 7680,
+          "events": 5
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R09",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121094,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 8
+        },
+        {
+          "runtime_id": 121093,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 2
+        },
+        {
+          "runtime_id": 121594,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 8
+        },
+        {
+          "runtime_id": 121593,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 2
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R10",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121101,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 3
+        },
+        {
+          "runtime_id": 121102,
+          "role": "bassLong",
+          "period_ticks": 3840,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R11",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121114,
+          "role": "movement",
+          "period_ticks": 7680,
+          "events": 16
+        },
+        {
+          "runtime_id": 121614,
+          "role": "movement",
+          "period_ticks": 7680,
+          "events": 16
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R12",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121124,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 8
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R13",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121133,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 4
+        },
+        {
+          "runtime_id": 121134,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 6
+        },
+        {
+          "runtime_id": 121633,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 4
+        },
+        {
+          "runtime_id": 121634,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 6
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R14",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121141,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 5
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R15",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121154,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 16
+        },
+        {
+          "runtime_id": 121654,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 16
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R16",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121161,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 8
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R17",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R17",
+          "lane": "Gegenstimme",
+          "reason": "No source-faithful native role consumer in the shared layer contract; no role reassignment."
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R18",
+          "lane": "Drums DR:pauke",
+          "reason": "Complete drum cycle needs non-16/32 or ternary step contract; not truncated."
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121193,
+          "role": "bassShort",
+          "period_ticks": 2880,
+          "events": 1
+        },
+        {
+          "runtime_id": 121191,
+          "role": "harmonyShort",
+          "period_ticks": 2880,
+          "events": 2
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R20",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121204,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 8
+        },
+        {
+          "runtime_id": 121202,
+          "role": "bassLong",
+          "period_ticks": 3840,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R21",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121214,
+          "role": "movement",
+          "period_ticks": 3840,
+          "events": 12
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R22",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121224,
+          "role": "movement",
+          "period_ticks": 2400,
+          "events": 5
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R23",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121233,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 2
+        },
+        {
+          "runtime_id": 121231,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R24",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R24",
+          "lane": "Kurzer Bass",
+          "reason": "Explicit future-bass/chromatic resolution contract not yet available; whole lane deferred."
+        }
+      ]
+    },
+    {
+      "id": "R25",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R25",
+          "lane": "Gegenstimme",
+          "reason": "No source-faithful native role consumer in the shared layer contract; no role reassignment."
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121263,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 2
+        },
+        {
+          "runtime_id": 121261,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 2
+        },
+        {
+          "runtime_id": 121763,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 2
+        },
+        {
+          "runtime_id": 121761,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 2
+        }
+      ],
+      "manual_drums": [
+        {
+          "name": "Kleinstadt-Schritt / besen",
+          "period_steps": 16,
+          "events": 2
+        },
+        {
+          "name": "Kleinstadt-Schritt / rim",
+          "period_steps": 16,
+          "events": 2
+        }
+      ],
+      "deferred": []
+    },
+    {
+      "id": "R27",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [
+        {
+          "name": "Besen-Puls / besen",
+          "period_steps": 16,
+          "events": 8
+        }
+      ],
+      "deferred": []
+    },
+    {
+      "id": "R28",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121281,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 8
+        },
+        {
+          "runtime_id": 121282,
+          "role": "bassLong",
+          "period_ticks": 3840,
+          "events": 2
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R29",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121291,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 8
+        },
+        {
+          "runtime_id": 121293,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 3
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R30",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121303,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 12
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R31",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [
+        {
+          "name": "Abenteuer-Trommel / snare",
+          "period_steps": 16,
+          "events": 10
+        },
+        {
+          "name": "Abenteuer-Trommel / tief",
+          "period_steps": 16,
+          "events": 2
+        }
+      ],
+      "deferred": []
+    },
+    {
+      "id": "R32",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121323,
+          "role": "bassShort",
+          "period_ticks": 3840,
+          "events": 8
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R33",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121332,
+          "role": "bassLong",
+          "period_ticks": 7680,
+          "events": 1
+        }
+      ],
+      "manual_drums": [
+        {
+          "name": "Pauken-Drama / pauke",
+          "period_steps": 32,
+          "events": 9
+        }
+      ],
+      "deferred": []
+    },
+    {
+      "id": "R34",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R34",
+          "lane": "Stich",
+          "reason": "No source-faithful native role consumer in the shared layer contract; no role reassignment."
+        }
+      ]
+    },
+    {
+      "id": "R35",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [
+        {
+          "name": "Tiefer Herzschlag / tief",
+          "period_steps": 16,
+          "events": 2
+        }
+      ],
+      "deferred": []
+    },
+    {
+      "id": "R36",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [
+        {
+          "name": "Uhr im Flur / holz",
+          "period_steps": 16,
+          "events": 4
+        }
+      ],
+      "deferred": [
+        {
+          "id": "AM-R36",
+          "lane": "Tupfer",
+          "reason": "Diatonic neighbor has no close explicit top-voice resolution in the complete source lane."
+        }
+      ]
+    },
+    {
+      "id": "R37",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121370,
+          "role": "harmonyLong",
+          "period_ticks": 3840,
+          "events": 2
+        },
+        {
+          "runtime_id": 121372,
+          "role": "bassLong",
+          "period_ticks": 3840,
+          "events": 2
+        }
+      ],
+      "manual_drums": [],
+      "deferred": []
+    },
+    {
+      "id": "R38",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121381,
+          "role": "harmonyShort",
+          "period_ticks": 3840,
+          "events": 4
+        }
+      ],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R38",
+          "lane": "Kurzer Bass",
+          "reason": "Explicit future-bass/chromatic resolution contract not yet available; whole lane deferred."
+        }
+      ]
+    },
+    {
+      "id": "R39",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [
+        {
+          "runtime_id": 121390,
+          "role": "harmonyLong",
+          "period_ticks": 15360,
+          "events": 1
+        },
+        {
+          "runtime_id": 121392,
+          "role": "bassLong",
+          "period_ticks": 15360,
+          "events": 1
+        }
+      ],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R39",
+          "lane": "Drums DR:becken",
+          "reason": "Complete drum cycle needs non-16/32 or ternary step contract; not truncated."
+        },
+        {
+          "id": "AM-R39",
+          "lane": "Drums DR:pauke",
+          "reason": "Complete drum cycle needs non-16/32 or ternary step contract; not truncated."
+        }
+      ]
+    },
+    {
+      "id": "R40",
+      "kind": "rhythm",
+      "status": "complete_lanes_only",
+      "automatic": [],
+      "manual_drums": [],
+      "deferred": [
+        {
+          "id": "AM-R40",
+          "lane": "Arpeggio",
+          "reason": "Complete lane exceeds existing 64-attack figure contract; never truncated."
+        },
+        {
+          "id": "AM-R40",
+          "lane": "Kurzer Bass",
+          "reason": "Explicit future-bass/chromatic resolution contract not yet available; whole lane deferred."
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122001,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M02",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122002,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M03",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122003,
+      "role": "Hauptmelodie",
+      "notes": 7,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M04",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122004,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M05",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122005,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M06",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122006,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M07",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122007,
+      "role": "Gegenstimme",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M08",
+      "kind": "motif",
+      "status": "deferred_complete",
+      "runtime_id": null,
+      "role": "Hauptmelodie",
+      "notes": 9,
+      "reason": "Complete source exceeds eight-note immutable memory; never truncated."
+    },
+    {
+      "id": "M09",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122009,
+      "role": "Gegenstimme",
+      "notes": 3,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M10",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122010,
+      "role": "Gegenstimme",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M11",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122011,
+      "role": "Gegenstimme",
+      "notes": 3,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M12",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122012,
+      "role": "Gegenstimme",
+      "notes": 4,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M13",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122013,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M14",
+      "kind": "motif",
+      "status": "native_layer_cell",
+      "runtime_id": 123014,
+      "role": "Tupfer",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M15",
+      "kind": "motif",
+      "status": "deferred_complete",
+      "runtime_id": null,
+      "role": "Hauptmelodie",
+      "notes": 9,
+      "reason": "Complete source exceeds eight-note immutable memory; never truncated."
+    },
+    {
+      "id": "M16",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122016,
+      "role": "Gegenstimme",
+      "notes": 7,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M17",
+      "kind": "motif",
+      "status": "native_layer_cell",
+      "runtime_id": 123017,
+      "role": "Tupfer",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M18",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122018,
+      "role": "Hauptmelodie",
+      "notes": 7,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M19",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122019,
+      "role": "Hauptmelodie",
+      "notes": 7,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M20",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122020,
+      "role": "Hauptmelodie",
+      "notes": 8,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M21",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122021,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M22",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122022,
+      "role": "Hauptmelodie",
+      "notes": 7,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M23",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122023,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M24",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122024,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M25",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122025,
+      "role": "Hauptmelodie",
+      "notes": 5,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M26",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122026,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M27",
+      "kind": "motif",
+      "status": "deferred_complete",
+      "runtime_id": null,
+      "role": "Tupfer",
+      "notes": 5,
+      "reason": "Native Tupfer source remains deferred until exact per-event context is supported for that layer role; not reassigned."
+    },
+    {
+      "id": "M28",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122028,
+      "role": "Gegenstimme",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M29",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122029,
+      "role": "Gegenstimme",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M30",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122030,
+      "role": "Hauptmelodie",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "M31",
+      "kind": "motif",
+      "status": "common_motif_memory",
+      "runtime_id": 122031,
+      "role": "Gegenstimme",
+      "notes": 6,
+      "reason": "Complete source; actual context/range/role checks remain required. Limited sampled use is documented separately."
+    },
+    {
+      "id": "AF01",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H05",
+      "target": "H22",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF02",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H01",
+      "target": "H14",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF03",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H09",
+      "target": "H35",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF04",
+      "kind": "morph_family",
+      "status": "regular_entry",
+      "source": "H41",
+      "target": "H24",
+      "runtime_family": "regular",
+      "reason": "Different first root/bass; preserve regular contextual entry.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF05",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H06",
+      "target": "H21",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF06",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H25",
+      "target": "H50",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF07",
+      "kind": "morph_family",
+      "status": "regular_entry",
+      "source": "H64",
+      "target": "H71",
+      "runtime_family": "regular",
+      "reason": "Different first root/bass; preserve regular contextual entry.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF08",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H21",
+      "target": "H70",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF09",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H18",
+      "target": "H15",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF10",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H12",
+      "target": "H22",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF11",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H38",
+      "target": "H70",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF12",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H33",
+      "target": "H60",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF13",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H52",
+      "target": "H61",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF14",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H09",
+      "target": "H10",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF15",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H05",
+      "target": "H36",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF16",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H45",
+      "target": "H28",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF17",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H33",
+      "target": "H32",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF18",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H55",
+      "target": "H58",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF19",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H58",
+      "target": "H69",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF20",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H56",
+      "target": "H63",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF21",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H29",
+      "target": "H57",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF22",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H20",
+      "target": "H18",
+      "runtime_family": "americana_celesta_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF23",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H13",
+      "target": "H42",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF24",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H28",
+      "target": "H52",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF25",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H22",
+      "target": "H45",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF26",
+      "kind": "morph_family",
+      "status": "regular_entry",
+      "source": "H03",
+      "target": "H65",
+      "runtime_family": "regular",
+      "reason": "Different first root/bass; preserve regular contextual entry.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF27",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H42",
+      "target": "H64",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF28",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H23",
+      "target": "H39",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF29",
+      "kind": "morph_family",
+      "status": "regular_entry",
+      "source": "H31",
+      "target": "H25",
+      "runtime_family": "regular",
+      "reason": "Different first root/bass; preserve regular contextual entry.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "AF30",
+      "kind": "morph_family",
+      "status": "shared_spatial_texture",
+      "source": "H49",
+      "target": "H61",
+      "runtime_family": "americana_lyrical_motion",
+      "reason": "Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.",
+      "exact_research_pivot_chain_imported": false
+    },
+    {
+      "id": "RT1",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R09",
+      "lane": "Arpeggio",
+      "base": 121094,
+      "variant": 121594,
+      "threshold": 0.425
+    },
+    {
+      "id": "RT2",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R09",
+      "lane": "Kurzer Bass",
+      "base": 121093,
+      "variant": 121593,
+      "threshold": 0.425
+    },
+    {
+      "id": "RT3",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R13",
+      "lane": "Kurzer Bass",
+      "base": 121133,
+      "variant": 121633,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT4",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R13",
+      "lane": "Arpeggio",
+      "base": 121134,
+      "variant": 121634,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT5",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R15",
+      "lane": "Arpeggio",
+      "base": 121154,
+      "variant": 121654,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT6",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R02",
+      "lane": "Langer Bass",
+      "base": 121022,
+      "variant": 121522,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT7",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R02",
+      "lane": "Lange Fläche",
+      "base": 121020,
+      "variant": 121520,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT8",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R01",
+      "lane": "Lange Fläche",
+      "base": 121010,
+      "variant": 121510,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT9",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R05",
+      "lane": "Langer Bass",
+      "base": 121052,
+      "variant": 121552,
+      "threshold": 0.125
+    },
+    {
+      "id": "RT10",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R11",
+      "lane": "Arpeggio",
+      "base": 121114,
+      "variant": 121614,
+      "threshold": 0.425
+    },
+    {
+      "id": "RT11",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R26",
+      "lane": "Kurzer Bass",
+      "base": 121263,
+      "variant": 121763,
+      "threshold": 0.425
+    },
+    {
+      "id": "RT12",
+      "kind": "rhythmic_twin_lane",
+      "status": "exact_prepared_lane",
+      "source": "R26",
+      "lane": "Kurze Fläche",
+      "base": 121261,
+      "variant": 121761,
+      "threshold": 0.425
+    },
+    {
+      "id": "T_weite",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_synth",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_veranda",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_erinnerung",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_folk",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_kleinstadt",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_unheimlich",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_aufbruch",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_drama",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    },
+    {
+      "id": "T_hymnus",
+      "kind": "texture",
+      "status": "qualitative_research_and_bounded_policy_preferences",
+      "reason": "No literal research density quotas/instrument assignments or hard region gates."
+    }
+  ],
+  "limitations": [
+    "Two complete longer motifs exceed eight-note memory; native M27 needs exact temporal nonchord authorization and remains deferred.",
+    "Specific NX resolution, GS/ST and long/ternary drum lanes plus 72-attack R40 AR remain deferred as individually listed.",
+    "AF pivot examples are not identical full harmonic timelines;26 shared spatial texture applications plus four regular transitions, not30 new complete colour-chain performers.",
+    "No corpus-based theme similarity validation or acoustic hearing approval."
+  ]
+}

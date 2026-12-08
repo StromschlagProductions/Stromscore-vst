@@ -1,0 +1,23 @@
+CINEMATIC AMERICANA P1 – gemeinsamer Studio-One-Hörtest
+
+DEV-Version separat sichern/installieren; offizielles Release4.0 bleibt unverändert. Dieses Paket enthält alle bisherigen zehn Stile einschließlich Howard Shore und X-MAS sowie Americana als elftes Profil. Die zurückgestellte musikalische Shore-/X-MAS-Abnahme kann im selben Build erfolgen; deren musikalische Ausgabe bleibt in den exakten Vergleichsläufen unverändert.
+
+STIL: Cinematic Americana unter MUSIKALISCHE STILE. Zunächst4/4 bei etwa76–100BPM, AUTO für Fläche/Bass/AR, Folgt Akkorden EIN, DICHTE100 %, WECHSEL nächster Schlag. Ohne Fahrt/Aufbau/Harmonie halten, unbegrenzte Wiedergabe. Erst ohne HM/GS, dann mit optionaler Hauptmelodie und Motivfunktionen vergleichen. Instrumentierung, Kanalzuweisung, Oktaven und Tonumfänge bleiben beim Anwender. Piano, Streicher und einzelne Holz-/Blechbläser sind Empfehlungen, keine Pflicht; Synthesizer funktionieren ebenso.
+
+Zuerst UNRUHE0. Färbung/Intensität in %:
+1. Vergessene Orte/weite Landschaft:5/3 ->12/9 ->25/10 ->33/8; klein und langsam bewegen, auch umkehren und verweilen.
+2. Veranda/kleine Erinnerungen:45/13 ->60/9 ->68/12 ->82/16. Einzelne Klaviertöne, Wiege, Picking und hinzukommende Bassbewegung beurteilen.
+3. Bittersüß/Heimat:30/13 ->50/32 ->66/42 ->86/46. Die vollständigen harmonischen Verläufe hören, nicht nur den ersten Akkord.
+4. Aufbruch/Abenteuer:42/54 ->55/74 ->70/82. Direkte Sprünge sowie langsame horizontale, vertikale und diagonale Bewegungen vergleichen.
+5. Hymnus/Heimkehr:76/60 ->90/80 ->96/94. Die langen Verläufe behalten halbtaktige Felder; H58 hat zwölf vollständige Slots.
+6. Dunkle Kleinstadt:10/44 ->22/64 ->12/86. UNRUHE anschließend getrennt erhöhen; keine notwendige Bass-/ARP-Pflichtschicht.
+
+Die angegebenen Wege sind normale Feldkoordinaten, keine erzwungenen internen Katalogindizes. Auswahl und konkrete Figuren hängen vom musikalischen Wurf und vom Verlauf ab.26 ausgewiesene Beziehungen nutzen den gemeinsamen räumlichen Textur-Morpher bei UNRUHE0; andere Beziehungen dürfen regulär wechseln. Langsame Bewegung, Umkehr, schnellen Sprung und lange unveränderte Position gleichermaßen testen.
+
+UNRUHE: in einer warmen Americana-Stimmung langsam0 ->20 ->60 ->100 und zurück.19 Modelle haben zwei vorbereitete harmonische Trübungen; geeignete rhythmische Zwillinge verschieben Schwerpunktlagen bei erhaltener eigener Periode. Die12,5/42,5%-Schwellen sind diskrete Interpretationspositionen, keine akustischen Lautstärkeüberblendungen. RISS ab80 % bleibt die bekannte Funktion mit Basis67–105. Nicht jeder Feldpunkt muss einen vorbereiteten Zwilling auswählen; übriges Material behält seine reguläre UNRUHE-Interpretation. Keine Tempo- oder Taktartänderung.
+
+DRUMS optional: eigenes Instrument und passende feste MIDI-Noten auf dem bestehenden Drumkanal konfigurieren. Im vorhandenen Raster die gewünschte Spur per Pfeiltasten wählen; Klick verändert einen Step. Unter BASISPATTERN LADEN ein AM-R-Quellpattern ausdrücklich für diese Spur wählen. Andere Spuren, MIDI-Note, Routing, Name und Mute bleiben erhalten; Änderungen der gemeinsamen16/32-Step-Länge werden bestätigt. Anschließend DRUMS selbst einschalten. Keine GM-Belegung wird automatisch übernommen. Bei Spurvelocity127 sind die Quell-Velocities exakt, darunter skaliert der vorhandene Regler. Der kurze120-Tick-Trigger bleibt unverändert. Alle bisherigen X-MAS-Presets bleiben verfügbar.
+
+MIDI-Hördateien: tatsächlicher Plugin-Export,32Takte,960PPQ,D,100BPM, gerade und Swing60 %. Kanäle1..9=LF,KF,LB,KB,AR,TU,ST,GS,HM. Die Dateien A-Neutral sind echte Vergleichsexporte bei denselben Einstellungen. Einzelne Dateien getrennt abspielen; eigene Instrumente und Klangbalance verwenden. Die275 Forschungs-MIDIs sind separat archiviert und keine Engine-Ausgabe.
+
+Grenzen: M08/M15 sind als vollständige längere Motive zurückgestellt; native TupferformM27 und nicht korrekt abbildbare NX-/GS-/ST-/Drumverträge ebenfalls. R06-Dezimenbass wird nicht als implementiert ausgegeben. Der acht-taktige72-Anschlags-AR-VerlaufR40 bleibt ungekürzt zurückgestellt. Keine30 neuen vollständigen harmonischen Pivot-Performer:26 Texturbeziehungen plus vier reguläre Übergänge. Musikalische Qualität und regionale Balance sind bis zu deinem freien Hörtest vorläufig. Seltene Linux-Lastspitzen und der spätere Laptop-Test bleiben offen.
