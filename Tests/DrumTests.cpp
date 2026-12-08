@@ -1,6 +1,7 @@
 #include "TestSupport.h"
 #include "DrumSequencer.h"
 #include "DrumMidiMerge.h"
+#include "XmasDrums.generated.h"
 #include <map>
 #include <tuple>
 #include <vector>
@@ -57,5 +58,10 @@ int main(){
  {NoAllocations guard;merge.note(false,1,36,90,0,emit);merge.note(true,1,36,110,1,emit);merge.note(false,1,36,0,2,emit);CHECK(out.size==3);merge.note(true,1,36,0,3,emit);}
  CHECK(out.size==4&&out.events[1].velocity==0&&out.events[3].velocity==0);
  merge.prime([](int){return std::bitset<128>{};});out.clear();merge.note(true,1,36,90,0,emit);merge.note(false,1,37,100,1,emit);CHECK(!merge.panic(1,2,emit));CHECK(out.events[out.size-1].note==37&&!out.events[out.size-1].velocity);merge.note(true,1,36,0,3,emit);
+ // Full source cycles, user routing and exact optional step dynamics.
+ for(int preset=0;preset<int(std::size(drums::xmasPresets));++preset){const auto& source=drums::xmasPresets[preset];drums::Settings program;program.enabled=true;program.channel=13;program.length=source.length;program.lanes[4].note=91;program.lanes[4].velocity=127;program.lanes[0].setStep(3,2);program.lanes[0].mute=true;const auto other=program.lanes[0].steps;CHECK(drums::applyAuthoredPreset(program,preset,4));CHECK(program.lanes[4].note==91&&program.channel==13&&program.lanes[0].steps==other&&program.lanes[0].mute);
+  for(int velocity:{127,63}){program.lanes[4].velocity=velocity;const auto rows=render(program,64);CHECK(rows==render(program,512));for(const auto& row:rows)if(std::get<3>(row)){const int step=int(std::get<0>(row)/6000)%source.length;CHECK(std::get<1>(row)==13&&std::get<2>(row)==91);CHECK(std::get<3>(row)==std::clamp((int(source.velocity[step])*velocity+63)/127,1,127));}}
+  program.lanes[4].setStep(0,1);CHECK(program.lanes[4].stepVelocity[0]==0);CHECK(!drums::applyAuthoredPreset(program,-1,4));CHECK(!drums::applyAuthoredPreset(program,0,12));
+ }
  std::cout<<"Drums: exact timing, block independence, presets, duplicates, edits, ownership and transport passed\n";
 }
