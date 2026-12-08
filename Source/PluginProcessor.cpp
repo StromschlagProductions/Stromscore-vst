@@ -335,7 +335,7 @@ stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64
     const int requestedProfile=juce::roundToInt(pProfile->load());
     const int profile=juce::jlimit(0,static_cast<int>(stromscore::composition::compositionProfiles.size())-1,requestedProfile);
     stromscore::selectStyle(s,stromscore::composition::compositionProfiles[static_cast<size_t>(profile)].id);
-    s.customField=requestedProfile==8;
+    s.customField=requestedProfile==stromscore::composition::customStyleIndex;
     if(s.customField&&!customStateUnavailable.load(std::memory_order_acquire)){auto document=customStore.read();if(document.value){const auto& field=document.value->fields[document.value->active];if(fieldIndex)*fieldIndex=document.value->active;if(fieldRevision)*fieldRevision=document.revision;
         const bool driven=pDrive->load()>=.5f&&customInUse.load()&&sceneBar.load()>=0&&(hostPlaying.load()||pPreview->load()>=.5f);
         const float fieldX=driven?pointX.load():axisLive[0].load(),fieldY=driven?pointY.load():axisLive[1].load();
@@ -972,7 +972,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
 void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
-    state.setProperty("styleSchema",4,nullptr);
+    state.setProperty("styleSchema",5,nullptr);
     state.setProperty("customJam",customJam.load(),nullptr);
     auto oldCustom=state.getChildWithName("CUSTOM_LIBRARY");if(oldCustom.isValid())state.removeChild(oldCustom,nullptr);
     state.addChild(stromscore::customstyle::libraryState(customLibrary()),-1,nullptr);
@@ -982,7 +982,7 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
     const auto locked=currentSettings().lockedHarmony;
     if(locked.valid)state.addChild(harmonyLockState(locked),-1,nullptr);
     auto oldHeld=state.getChildWithName("CUSTOM_HELD");if(oldHeld.isValid())state.removeChild(oldHeld,nullptr);
-    if(juce::roundToInt(pProfile->load())==8&&pHarmonyLock->load()>=.5f){const auto held=customMaterialInUse();if(held.valid()){juce::ValueTree value("CUSTOM_HELD");value.addChild(stromscore::customstyle::materialState(held),-1,nullptr);state.addChild(value,-1,nullptr);}}
+    if(juce::roundToInt(pProfile->load())==stromscore::composition::customStyleIndex&&pHarmonyLock->load()>=.5f){const auto held=customMaterialInUse();if(held.valid()){juce::ValueTree value("CUSTOM_HELD");value.addChild(stromscore::customstyle::materialState(held),-1,nullptr);state.addChild(value,-1,nullptr);}}
     auto oldIdea=state.getChildWithName("INTERPRETATION");if(oldIdea.isValid())state.removeChild(oldIdea,nullptr);
     stromscore::composition::Interpretation idea;
     if(currentInterpretation(idea)&&idea.valid)state.addChild(interpretationState(idea),-1,nullptr);
@@ -1042,6 +1042,13 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
                     profile.setProperty("value",7.f,nullptr);
                 }
                 state.setProperty("styleSchema",4,nullptr);
+            }
+            // The former CUSTOM selector was 8, not the new Shore profile ID.
+            if(static_cast<int>(state.getProperty("styleSchema",0))<5){
+                auto style=state.getChildWithProperty("id","komponist");
+                if(style.isValid()&&static_cast<int>(style.getProperty("value",0))==8)
+                    style.setProperty("value",stromscore::composition::customStyleIndex,nullptr);
+                state.setProperty("styleSchema",5,nullptr);
             }
             // A V1 project without the newly introduced listening switches starts unmuted.
             for(const char* id:{"drumMute","drumSolo"})if(!state.getChildWithProperty("id",id).isValid()){

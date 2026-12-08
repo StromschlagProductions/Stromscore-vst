@@ -1,0 +1,8560 @@
+{
+  "schema_version": 1,
+  "harmonies": [
+    {
+      "source": "HS-H01",
+      "runtime_id": 100001,
+      "template": {
+        "id": 100001,
+        "symbol": "shoreH01",
+        "name": "HS-H01 – Versunkene Halle",
+        "xyz": [
+          0.08,
+          0.04,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "JGSet0_7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -12,
+              -5,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              3,
+              7
+            ],
+            "held": [
+              -12,
+              -5,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -4,
+              3,
+              8
+            ],
+            "held": [
+              -12,
+              3
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              3,
+              7
+            ],
+            "held": [
+              -12,
+              3
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R03",
+        "R18"
+      ],
+      "pedals": [
+        0,
+        7
+      ]
+    },
+    {
+      "source": "HS-H02",
+      "runtime_id": 100002,
+      "template": {
+        "id": 100002,
+        "symbol": "shoreH02",
+        "name": "HS-H02 – Aschenatem",
+        "xyz": [
+          0.04,
+          0.08,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 1,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -9,
+              -5,
+              0
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -7,
+              -4,
+              1
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -9,
+              -5,
+              0
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -14,
+              -11,
+              -7,
+              -2
+            ],
+            "held": [],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R03"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H03",
+      "runtime_id": 100003,
+      "template": {
+        "id": 100003,
+        "symbol": "shoreH03",
+        "name": "HS-H03 – Leere Ebene",
+        "xyz": [
+          0.16,
+          0.02,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "JGSet0_7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "JGSet0_7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "MinorAdd9",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              2,
+              7
+            ],
+            "held": [
+              -12,
+              -5,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -12,
+              -5,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -5,
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R03",
+        "R13"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H04",
+      "runtime_id": 100004,
+      "template": {
+        "id": 100004,
+        "symbol": "shoreH04",
+        "name": "HS-H04 – Tarnhelm-Dämmer",
+        "xyz": [
+          0.14,
+          0.13,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Min",
+            "bars": 2,
+            "bass": 8
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Min",
+            "bars": 2,
+            "bass": 4
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -4,
+              -1,
+              3
+            ],
+            "held": [
+              3
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              3
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -5,
+              -1,
+              4
+            ],
+            "held": [
+              -5
+            ],
+            "bass": -20
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R01",
+        "R18"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H05",
+      "runtime_id": 100005,
+      "template": {
+        "id": 100005,
+        "symbol": "shoreH05",
+        "name": "HS-H05 – Grabgesang",
+        "xyz": [
+          0.22,
+          0.09,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 7,
+            "type": "Min",
+            "bars": 2,
+            "bass": 7
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 8
+          },
+          {
+            "root": 3,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 7
+          },
+          {
+            "root": 7,
+            "type": "Min",
+            "bars": 1,
+            "bass": 7
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              -2,
+              2
+            ],
+            "held": [
+              -5
+            ],
+            "bass": -29
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              3
+            ],
+            "held": [],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              -2,
+              3
+            ],
+            "held": [
+              -9,
+              3
+            ],
+            "bass": -29
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              -2,
+              2
+            ],
+            "held": [
+              -5,
+              -2
+            ],
+            "bass": -29
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R01",
+        "R05",
+        "R19"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H06",
+      "runtime_id": 100006,
+      "template": {
+        "id": 100006,
+        "symbol": "shoreH06",
+        "name": "HS-H06 – Verlassene Kapelle",
+        "xyz": [
+          0.27,
+          0.05,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Min",
+            "bars": 2,
+            "bass": 5
+          },
+          {
+            "root": 10,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 10
+          },
+          {
+            "root": 3,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 3
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              3
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -4,
+              0,
+              5
+            ],
+            "held": [
+              -12,
+              0
+            ],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -14,
+              -2,
+              2,
+              5
+            ],
+            "held": [
+              5
+            ],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -14,
+              -2,
+              3,
+              7
+            ],
+            "held": [
+              -14,
+              -2
+            ],
+            "bass": -21
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R01",
+        "R11"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H07",
+      "runtime_id": 100007,
+      "template": {
+        "id": 100007,
+        "symbol": "shoreH07",
+        "name": "HS-H07 – Sumpflicht",
+        "xyz": [
+          0.2,
+          0.17,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 6,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 6
+          },
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 9,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 9
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -6,
+              1,
+              8
+            ],
+            "held": [],
+            "bass": -30
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              2,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -3,
+              4,
+              9
+            ],
+            "held": [],
+            "bass": -27
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R01",
+        "R16"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H08",
+      "runtime_id": 100008,
+      "template": {
+        "id": 100008,
+        "symbol": "shoreH08",
+        "name": "HS-H08 – Kleinterz-Rotation",
+        "xyz": [
+          0.32,
+          0.12,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 2,
+            "bass": 9
+          },
+          {
+            "root": 6,
+            "type": "Min",
+            "bars": 2,
+            "bass": 6
+          },
+          {
+            "root": 3,
+            "type": "Min",
+            "bars": 2,
+            "bass": 3
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -3,
+              0,
+              9
+            ],
+            "held": [
+              0
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -6,
+              -3,
+              1,
+              9
+            ],
+            "held": [
+              -3,
+              9
+            ],
+            "bass": -30
+          },
+          {
+            "notes": [
+              -6,
+              -2,
+              3,
+              10
+            ],
+            "held": [
+              -6
+            ],
+            "bass": -21
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R01",
+        "R32"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H09",
+      "runtime_id": 100009,
+      "template": {
+        "id": 100009,
+        "symbol": "shoreH09",
+        "name": "HS-H09 – Hijaz-Bordun",
+        "xyz": [
+          0.36,
+          0.05,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 1,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              1,
+              8
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -2,
+              1,
+              5
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R01",
+        "R03",
+        "R16"
+      ],
+      "pedals": [
+        0,
+        7
+      ]
+    },
+    {
+      "source": "HS-H10",
+      "runtime_id": 100010,
+      "template": {
+        "id": 100010,
+        "symbol": "shoreH10",
+        "name": "HS-H10 – Hexatonischer Zyklus",
+        "xyz": [
+          0.42,
+          0.18,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 8,
+            "type": "Min",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 4,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 4
+          },
+          {
+            "root": 4,
+            "type": "Min",
+            "bars": 1,
+            "bass": 4
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 6,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              8
+            ],
+            "held": [
+              -9,
+              0
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              -1,
+              8
+            ],
+            "held": [
+              -9,
+              -4,
+              8
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -8,
+              -4,
+              -1,
+              8
+            ],
+            "held": [
+              -4,
+              -1,
+              8
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              -1,
+              7
+            ],
+            "held": [
+              -8,
+              -1
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              -5,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R14",
+        "R01"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H11",
+      "runtime_id": 100011,
+      "template": {
+        "id": 100011,
+        "symbol": "shoreH11",
+        "name": "HS-H11 – Quartenturm",
+        "xyz": [
+          0.4,
+          0.07,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Dominant7Sus4",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 7,
+            "type": "Dominant7Sus4",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "Dominant7Sus4",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 7,
+            "type": "Dominant7Sus4",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              5,
+              10
+            ],
+            "held": [
+              -5,
+              0,
+              5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              5
+            ],
+            "held": [
+              -5,
+              0,
+              5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -15,
+              -10,
+              -5,
+              0
+            ],
+            "held": [
+              -10,
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              5
+            ],
+            "held": [
+              -10,
+              -5,
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R13"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H12",
+      "runtime_id": 100012,
+      "template": {
+        "id": 100012,
+        "symbol": "shoreH12",
+        "name": "HS-H12 – Moos und Stein",
+        "xyz": [
+          0.3,
+          0.21,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "MinorAdd9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 10
+          },
+          {
+            "root": 8,
+            "type": "Maj7",
+            "bars": 2,
+            "bass": 8
+          },
+          {
+            "root": 10,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 10
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              2
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -2,
+              0,
+              5
+            ],
+            "held": [
+              0
+            ],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -7,
+              -2,
+              0,
+              5
+            ],
+            "held": [
+              0
+            ],
+            "bass": -26
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R14",
+        "R16"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H13",
+      "runtime_id": 100013,
+      "template": {
+        "id": 100013,
+        "symbol": "shoreH13",
+        "name": "HS-H13 – Terzlose Schwebe",
+        "xyz": [
+          0.48,
+          0.04,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Sus4",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "JGSet0_7",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              0,
+              2,
+              7
+            ],
+            "held": [
+              -12,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              0,
+              5,
+              7
+            ],
+            "held": [
+              -12,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              0,
+              5,
+              10
+            ],
+            "held": [
+              -12,
+              0,
+              5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              0,
+              5,
+              7
+            ],
+            "held": [
+              -12,
+              0,
+              5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              0,
+              7,
+              12
+            ],
+            "held": [
+              -12,
+              0,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R03"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H14",
+      "runtime_id": 100014,
+      "template": {
+        "id": 100014,
+        "symbol": "shoreH14",
+        "name": "HS-H14 – Necker-Würfel",
+        "xyz": [
+          0.52,
+          0.12,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 4
+          },
+          {
+            "root": 4,
+            "type": "Min",
+            "bars": 2,
+            "bass": 4
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 4
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 2,
+            "bass": 4
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              0
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              -1,
+              7
+            ],
+            "held": [
+              -8,
+              -5,
+              7
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              -5,
+              7
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -8,
+              -3,
+              0,
+              9
+            ],
+            "held": [
+              -8,
+              0
+            ],
+            "bass": -20
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R01",
+        "R14"
+      ],
+      "pedals": [
+        4
+      ]
+    },
+    {
+      "source": "HS-H15",
+      "runtime_id": 100015,
+      "template": {
+        "id": 100015,
+        "symbol": "shoreH15",
+        "name": "HS-H15 – Nebelmediante",
+        "xyz": [
+          0.46,
+          0.15,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 8
+          },
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 4
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              0,
+              2,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -14,
+              -2,
+              3,
+              8
+            ],
+            "held": [],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -12,
+              0,
+              2,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -1,
+              4,
+              6
+            ],
+            "held": [],
+            "bass": -20
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R01",
+        "R16"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H16",
+      "runtime_id": 100016,
+      "template": {
+        "id": 100016,
+        "symbol": "shoreH16",
+        "name": "HS-H16 – Ferne Mediante",
+        "xyz": [
+          0.66,
+          0.14,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 4
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 8
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -4,
+              -1,
+              4,
+              8
+            ],
+            "held": [
+              4
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              4
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -4,
+              0,
+              3,
+              8
+            ],
+            "held": [
+              0
+            ],
+            "bass": -28
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R14",
+        "R01"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H17",
+      "runtime_id": 100017,
+      "template": {
+        "id": 100017,
+        "symbol": "shoreH17",
+        "name": "HS-H17 – Sternenlicht über Ruinen",
+        "xyz": [
+          0.6,
+          0.08,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 4
+          },
+          {
+            "root": 0,
+            "type": "Maj7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Maj7",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -1,
+              4,
+              7
+            ],
+            "held": [
+              -12,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -1,
+              4,
+              8
+            ],
+            "held": [
+              -1,
+              4
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -12,
+              -1,
+              4,
+              7
+            ],
+            "held": [
+              -1,
+              4
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -4,
+              3,
+              7
+            ],
+            "held": [
+              -12,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R15",
+        "R01"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H18",
+      "runtime_id": 100018,
+      "template": {
+        "id": 100018,
+        "symbol": "shoreH18",
+        "name": "HS-H18 – Abschiedsglanz",
+        "xyz": [
+          0.72,
+          0.16,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 10
+          },
+          {
+            "root": 2,
+            "type": "HalfDim",
+            "bars": 1,
+            "bass": 2
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 4,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -2,
+              2,
+              5
+            ],
+            "held": [],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -7,
+              0,
+              2,
+              8
+            ],
+            "held": [
+              -7,
+              2
+            ],
+            "bass": -22
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R01",
+        "R14"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H19",
+      "runtime_id": 100019,
+      "template": {
+        "id": 100019,
+        "symbol": "shoreH19",
+        "name": "HS-H19 – Wehmütiger Abstieg",
+        "xyz": [
+          0.64,
+          0.22,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Min",
+            "bars": 2,
+            "bass": 11
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 2,
+            "bass": 9
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 5,
+            "type": "Min",
+            "bars": 1,
+            "bass": 5
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              2,
+              4
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -1,
+              4,
+              7
+            ],
+            "held": [
+              4
+            ],
+            "bass": -25
+          },
+          {
+            "notes": [
+              -8,
+              0,
+              4,
+              9
+            ],
+            "held": [
+              -8,
+              4
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -7,
+              0,
+              5,
+              9
+            ],
+            "held": [
+              0,
+              9
+            ],
+            "bass": -31
+          },
+          {
+            "notes": [
+              -7,
+              0,
+              5,
+              8
+            ],
+            "held": [
+              -7,
+              0,
+              5
+            ],
+            "bass": -31
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R14",
+        "R05"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H20",
+      "runtime_id": 100020,
+      "template": {
+        "id": 100020,
+        "symbol": "shoreH20",
+        "name": "HS-H20 – Lydische Lichtung",
+        "xyz": [
+          0.7,
+          0.05,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -3,
+              2,
+              6,
+              9
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              11
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -3,
+              2,
+              6,
+              9
+            ],
+            "held": [],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R16"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H21",
+      "runtime_id": 100021,
+      "template": {
+        "id": 100021,
+        "symbol": "shoreH21",
+        "name": "HS-H21 – Mondlicht-Pedal",
+        "xyz": [
+          0.58,
+          0.03,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              0,
+              2,
+              7
+            ],
+            "held": [
+              -12
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -1,
+              4,
+              7
+            ],
+            "held": [
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -3,
+              4,
+              9
+            ],
+            "held": [
+              4
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -3,
+              5,
+              9
+            ],
+            "held": [
+              -12,
+              -3,
+              9
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R03"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H22",
+      "runtime_id": 100022,
+      "template": {
+        "id": 100022,
+        "symbol": "shoreH22",
+        "name": "HS-H22 – Herdfeuer-Bordun",
+        "xyz": [
+          0.9,
+          0.05,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 7,
+            "type": "Sus4",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 7,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              0,
+              5,
+              9
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              0,
+              2,
+              7
+            ],
+            "held": [
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              0,
+              2,
+              7
+            ],
+            "held": [
+              0,
+              2,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -1,
+              2,
+              7
+            ],
+            "held": [
+              -10,
+              2,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_pastoral",
+      "suggested_rhythms": [
+        "R06",
+        "R01",
+        "R07"
+      ],
+      "pedals": [
+        0,
+        7
+      ]
+    },
+    {
+      "source": "HS-H23",
+      "runtime_id": 100023,
+      "template": {
+        "id": 100023,
+        "symbol": "shoreH23",
+        "name": "HS-H23 – Pentatonische Weide",
+        "xyz": [
+          0.84,
+          0.12,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 9,
+            "type": "Min7",
+            "bars": 2,
+            "bass": 9
+          },
+          {
+            "root": 2,
+            "type": "Dominant7Sus4",
+            "bars": 2,
+            "bass": 2
+          },
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              2,
+              4
+            ],
+            "held": [
+              -5,
+              0,
+              2
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -5,
+              -3,
+              0,
+              4
+            ],
+            "held": [
+              -5,
+              0,
+              4
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -5,
+              -3,
+              0,
+              2
+            ],
+            "held": [
+              -5,
+              -3,
+              0
+            ],
+            "bass": -22
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              2
+            ],
+            "held": [
+              -5,
+              0,
+              2
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_pastoral",
+      "suggested_rhythms": [
+        "R14",
+        "R09"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H24",
+      "runtime_id": 100024,
+      "template": {
+        "id": 100024,
+        "symbol": "shoreH24",
+        "name": "HS-H24 – Erinnerungsdämmerung",
+        "xyz": [
+          0.76,
+          0.07,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -3,
+              0,
+              5
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              0,
+              5
+            ],
+            "held": [
+              -7,
+              0,
+              5
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -8,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              0,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R01",
+        "R10"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H26",
+      "runtime_id": 100026,
+      "template": {
+        "id": 100026,
+        "symbol": "shoreH26",
+        "name": "HS-H26 – Kaminglut",
+        "xyz": [
+          0.96,
+          0.02,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Major6",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Add9",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              -3,
+              0,
+              4
+            ],
+            "held": [
+              -5,
+              -3,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -5,
+              -3,
+              0,
+              5
+            ],
+            "held": [
+              -5,
+              -3,
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R03"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H27",
+      "runtime_id": 100027,
+      "template": {
+        "id": 100027,
+        "symbol": "shoreH27",
+        "name": "HS-H27 – Halbton-Sog",
+        "xyz": [
+          0.14,
+          0.24,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 11,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 1,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -13,
+              -6,
+              -1,
+              2
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -4,
+              1,
+              4
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_mystisch",
+      "suggested_rhythms": [
+        "R01",
+        "R22"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H28",
+      "runtime_id": 100028,
+      "template": {
+        "id": 100028,
+        "symbol": "shoreH28",
+        "name": "HS-H28 – Schattenplagal",
+        "xyz": [
+          0.2,
+          0.34,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 5,
+            "type": "MinorAdd9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -7,
+              -4,
+              0,
+              7
+            ],
+            "held": [
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              0,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_schwer",
+      "suggested_rhythms": [
+        "R22",
+        "R18"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H29",
+      "runtime_id": 100029,
+      "template": {
+        "id": 100029,
+        "symbol": "shoreH29",
+        "name": "HS-H29 – Chromatische Innenstimme",
+        "xyz": [
+          0.26,
+          0.3,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "MinMaj7",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min7",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min6",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -9,
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              11
+            ],
+            "held": [
+              -9,
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              10
+            ],
+            "held": [
+              -9,
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              9
+            ],
+            "held": [
+              -9,
+              -5,
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R10",
+        "R22"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H30",
+      "runtime_id": 100030,
+      "template": {
+        "id": 100030,
+        "symbol": "shoreH30",
+        "name": "HS-H30 – Ringgeister-Sekunden",
+        "xyz": [
+          0.08,
+          0.4,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "MinorAdd9",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "MinorAdd9",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "MinorAdd9",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 1,
+            "type": "Sus2",
+            "bars": 1,
+            "bass": 1
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              2
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -4,
+              1,
+              3
+            ],
+            "held": [
+              3
+            ],
+            "bass": -23
+          }
+        ]
+      },
+      "texture": "T_schwer",
+      "suggested_rhythms": [
+        "R22",
+        "R18"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H33",
+      "runtime_id": 100033,
+      "template": {
+        "id": 100033,
+        "symbol": "shoreH33",
+        "name": "HS-H33 – Ruinenkönig",
+        "xyz": [
+          0.33,
+          0.26,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 3,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 3
+          },
+          {
+            "root": 5,
+            "type": "Min",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 7,
+            "type": "Min",
+            "bars": 1,
+            "bass": 7
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              8
+            ],
+            "held": [
+              -9,
+              0
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              -2,
+              10
+            ],
+            "held": [
+              -9
+            ],
+            "bass": -21
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              0,
+              12
+            ],
+            "held": [],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -5,
+              -2,
+              2,
+              14
+            ],
+            "held": [],
+            "bass": -29
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              3,
+              12
+            ],
+            "held": [
+              -5
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R19",
+        "R05"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H34",
+      "runtime_id": 100034,
+      "template": {
+        "id": 100034,
+        "symbol": "shoreH34",
+        "name": "HS-H34 – Neapolitanische Klage",
+        "xyz": [
+          0.29,
+          0.38,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Min",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 1,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 7
+          },
+          {
+            "root": 7,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 7
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              0,
+              5
+            ],
+            "held": [
+              0
+            ],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              1,
+              5
+            ],
+            "held": [
+              -7,
+              -4,
+              5
+            ],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -29
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              -1,
+              7
+            ],
+            "held": [
+              -5,
+              7
+            ],
+            "bass": -29
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R21",
+        "R10"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H35",
+      "runtime_id": 100035,
+      "template": {
+        "id": 100035,
+        "symbol": "shoreH35",
+        "name": "HS-H35 – Grenzwacht-Quintsäulen",
+        "xyz": [
+          0.34,
+          0.47,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "JGSet0_7",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "JGSet0_7",
+            "bars": 1,
+            "bass": 10
+          },
+          {
+            "root": 8,
+            "type": "JGSet0_7",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 10,
+            "type": "JGSet0_7",
+            "bars": 1,
+            "bass": 10
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -14,
+              -7,
+              -2,
+              5
+            ],
+            "held": [],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -16,
+              -9,
+              -4,
+              3
+            ],
+            "held": [],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -14,
+              -7,
+              -2,
+              5
+            ],
+            "held": [],
+            "bass": -26
+          }
+        ]
+      },
+      "texture": "T_schwer",
+      "suggested_rhythms": [
+        "R20",
+        "R19"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H36",
+      "runtime_id": 100036,
+      "template": {
+        "id": 100036,
+        "symbol": "shoreH36",
+        "name": "HS-H36 – Dorischer Horizont",
+        "xyz": [
+          0.48,
+          0.26,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 5
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -3,
+              0,
+              5
+            ],
+            "held": [
+              0
+            ],
+            "bass": -19
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R25",
+        "R01",
+        "R15"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H38",
+      "runtime_id": 100038,
+      "template": {
+        "id": 100038,
+        "symbol": "shoreH38",
+        "name": "HS-H38 – Lydische Weite",
+        "xyz": [
+          0.7,
+          0.31,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 2
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 1,
+            "bass": 9
+          },
+          {
+            "root": 2,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 6
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -3,
+              2,
+              6,
+              9
+            ],
+            "held": [],
+            "bass": -22
+          },
+          {
+            "notes": [
+              -3,
+              0,
+              4,
+              9
+            ],
+            "held": [
+              -3,
+              9
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -3,
+              2,
+              6,
+              9
+            ],
+            "held": [
+              -3,
+              9
+            ],
+            "bass": -30
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R14",
+        "R25"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H39",
+      "runtime_id": 100039,
+      "template": {
+        "id": 100039,
+        "symbol": "shoreH39",
+        "name": "HS-H39 – Würdiges Ankommen",
+        "xyz": [
+          0.72,
+          0.43,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 1,
+            "bass": 9
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 10,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 10
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -3,
+              0,
+              9
+            ],
+            "held": [
+              -8,
+              0
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              8
+            ],
+            "held": [
+              0
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -7,
+              -2,
+              2,
+              10
+            ],
+            "held": [],
+            "bass": -26
+          }
+        ]
+      },
+      "texture": "T_heroisch",
+      "suggested_rhythms": [
+        "R11",
+        "R19"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H40",
+      "runtime_id": 100040,
+      "template": {
+        "id": 100040,
+        "symbol": "shoreH40",
+        "name": "HS-H40 – Tritonus-Pendel",
+        "xyz": [
+          0.44,
+          0.38,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 6,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 6
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -6,
+              -2,
+              6
+            ],
+            "held": [],
+            "bass": -30
+          }
+        ]
+      },
+      "texture": "T_schwer",
+      "suggested_rhythms": [
+        "R19",
+        "R32"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H42",
+      "runtime_id": 100042,
+      "template": {
+        "id": 100042,
+        "symbol": "shoreH42",
+        "name": "HS-H42 – Ländliches Kreisen",
+        "xyz": [
+          0.8,
+          0.41,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 10
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              -5,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -7,
+              -2,
+              5
+            ],
+            "held": [],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -12,
+              -7,
+              -3,
+              5
+            ],
+            "held": [
+              -7,
+              5
+            ],
+            "bass": -31
+          },
+          {
+            "notes": [
+              -12,
+              -8,
+              -5,
+              7
+            ],
+            "held": [
+              -12
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_pastoral",
+      "suggested_rhythms": [
+        "R08",
+        "R23"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H43",
+      "runtime_id": 100043,
+      "template": {
+        "id": 100043,
+        "symbol": "shoreH43",
+        "name": "HS-H43 – Morgengrauen",
+        "xyz": [
+          0.67,
+          0.45,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "Sus2",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -7,
+              -3,
+              0,
+              5
+            ],
+            "held": [
+              0
+            ],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R17",
+        "R14"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H48",
+      "runtime_id": 100048,
+      "template": {
+        "id": 100048,
+        "symbol": "shoreH48",
+        "name": "HS-H48 – Bedrohte Wacht",
+        "xyz": [
+          0.24,
+          0.63,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 6,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "HalfDim",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -12
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -6,
+              -2,
+              1
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              3
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -4,
+              2,
+              5
+            ],
+            "held": [
+              -12
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_schwer",
+      "suggested_rhythms": [
+        "R22",
+        "R29"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H49",
+      "runtime_id": 100049,
+      "template": {
+        "id": 100049,
+        "symbol": "shoreH49",
+        "name": "HS-H49 – Dorischer Aufstieg",
+        "xyz": [
+          0.54,
+          0.52,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 10
+          },
+          {
+            "root": 3,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 3
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 5
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -7,
+              -2,
+              5
+            ],
+            "held": [],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              -2,
+              3
+            ],
+            "held": [
+              -2
+            ],
+            "bass": -21
+          },
+          {
+            "notes": [
+              -7,
+              -3,
+              0,
+              5
+            ],
+            "held": [],
+            "bass": -19
+          }
+        ]
+      },
+      "texture": "T_heroisch",
+      "suggested_rhythms": [
+        "R25",
+        "R27"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H50",
+      "runtime_id": 100050,
+      "template": {
+        "id": 100050,
+        "symbol": "shoreH50",
+        "name": "HS-H50 – Äolischer Schub",
+        "xyz": [
+          0.46,
+          0.62,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 10,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 10
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              3
+            ],
+            "held": [
+              0,
+              3
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -7,
+              -2,
+              2,
+              5
+            ],
+            "held": [],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              3,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_marsch",
+      "suggested_rhythms": [
+        "R27",
+        "R24"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H54",
+      "runtime_id": 100054,
+      "template": {
+        "id": 100054,
+        "symbol": "shoreH54",
+        "name": "HS-H54 – Dur-Erlösung",
+        "xyz": [
+          0.66,
+          0.62,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_heroisch",
+      "suggested_rhythms": [
+        "R27",
+        "R17"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H55",
+      "runtime_id": 100055,
+      "template": {
+        "id": 100055,
+        "symbol": "shoreH55",
+        "name": "HS-H55 – Pantriadische Brücke",
+        "xyz": [
+          0.72,
+          0.58,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 4
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 8
+          },
+          {
+            "root": 2,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 2
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -4,
+              -1,
+              4,
+              8
+            ],
+            "held": [
+              4
+            ],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -4,
+              0,
+              3,
+              8
+            ],
+            "held": [
+              -4,
+              8
+            ],
+            "bass": -28
+          },
+          {
+            "notes": [
+              -6,
+              -3,
+              2,
+              9
+            ],
+            "held": [],
+            "bass": -22
+          }
+        ]
+      },
+      "texture": "T_heroisch",
+      "suggested_rhythms": [
+        "R15",
+        "R24"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H69",
+      "runtime_id": 100069,
+      "template": {
+        "id": 100069,
+        "symbol": "shoreH69",
+        "name": "HS-H69 – Wende (Konvergenz)",
+        "xyz": [
+          0.56,
+          0.88,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 4,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 4
+          },
+          {
+            "root": 9,
+            "type": "Min",
+            "bars": 1,
+            "bass": 9
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              -4,
+              -1,
+              8
+            ],
+            "held": [],
+            "bass": -20
+          },
+          {
+            "notes": [
+              -8,
+              -3,
+              0,
+              9
+            ],
+            "held": [
+              -8
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_tutti",
+      "suggested_rhythms": [
+        "R26",
+        "R28"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H70",
+      "runtime_id": 100070,
+      "template": {
+        "id": 100070,
+        "symbol": "shoreH70",
+        "name": "HS-H70 – Sieg mit Narben",
+        "xyz": [
+          0.7,
+          0.86,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 3,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 3
+          },
+          {
+            "root": 5,
+            "type": "Min",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              -2,
+              7
+            ],
+            "held": [
+              -5,
+              7
+            ],
+            "bass": -21
+          },
+          {
+            "notes": [
+              -7,
+              -4,
+              0,
+              5
+            ],
+            "held": [],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -8,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_heroisch",
+      "suggested_rhythms": [
+        "R26",
+        "R11"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H73",
+      "runtime_id": 100073,
+      "template": {
+        "id": 100073,
+        "symbol": "shoreH73",
+        "name": "HS-H73 – Triumph-Mediante",
+        "xyz": [
+          0.96,
+          0.96,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 9,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 9
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -3,
+              1,
+              4,
+              9
+            ],
+            "held": [
+              4
+            ],
+            "bass": -27
+          },
+          {
+            "notes": [
+              -3,
+              0,
+              5,
+              9
+            ],
+            "held": [
+              -3,
+              9
+            ],
+            "bass": -31
+          },
+          {
+            "notes": [
+              -5,
+              0,
+              4,
+              7
+            ],
+            "held": [
+              0
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_tutti",
+      "suggested_rhythms": [
+        "R26",
+        "R28"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H74",
+      "runtime_id": 100074,
+      "template": {
+        "id": 100074,
+        "symbol": "shoreH74",
+        "name": "HS-H74 – Krönungsglocken",
+        "xyz": [
+          0.94,
+          0.74,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Add9",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 7,
+            "type": "Maj",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -5,
+              0,
+              2,
+              4
+            ],
+            "held": [
+              2
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -6,
+              -3,
+              2,
+              6
+            ],
+            "held": [
+              2
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -8,
+              0,
+              2,
+              7
+            ],
+            "held": [
+              2
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -1,
+              2,
+              7
+            ],
+            "held": [
+              2,
+              7
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_heroisch",
+      "suggested_rhythms": [
+        "R13",
+        "R11"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
+      "source": "HS-H75",
+      "runtime_id": 100075,
+      "template": {
+        "id": 100075,
+        "symbol": "shoreH75",
+        "name": "HS-H75 – Einsamer Wanderer",
+        "xyz": [
+          0.24,
+          0.12,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 2,
+            "type": "Min",
+            "bars": 2,
+            "bass": 5
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 3
+          },
+          {
+            "root": 5,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -7,
+              2,
+              9
+            ],
+            "held": [],
+            "bass": -19
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              3,
+              7
+            ],
+            "held": [],
+            "bass": -21
+          },
+          {
+            "notes": [
+              -12,
+              -7,
+              5,
+              9
+            ],
+            "held": [
+              -12
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_lyrisch",
+      "suggested_rhythms": [
+        "R01",
+        "R05"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H76",
+      "runtime_id": 100076,
+      "template": {
+        "id": 100076,
+        "symbol": "shoreH76",
+        "name": "HS-H76 – Nebelhorn",
+        "xyz": [
+          0.26,
+          0.11,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "JGSet0_7",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 3,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 10
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 10,
+            "type": "JGSet0_7",
+            "bars": 2,
+            "bass": 10
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -12,
+              -5,
+              0,
+              7
+            ],
+            "held": [],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -14,
+              -5,
+              3,
+              7
+            ],
+            "held": [
+              -5,
+              7
+            ],
+            "bass": -26
+          },
+          {
+            "notes": [
+              -12,
+              -4,
+              3,
+              8
+            ],
+            "held": [
+              3
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -14,
+              -7,
+              5,
+              10
+            ],
+            "held": [],
+            "bass": -26
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R13"
+      ],
+      "pedals": []
+    },
+    {
+      "source": "HS-H77",
+      "runtime_id": 100077,
+      "template": {
+        "id": 100077,
+        "symbol": "shoreH77",
+        "name": "HS-H77 – Lauernde Stille",
+        "xyz": [
+          0.1,
+          0.2,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "MinorAdd9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 8,
+            "type": "Maj",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "Min",
+            "bars": 2,
+            "bass": 0
+          }
+        ],
+        "period_bars": 8,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              7
+            ],
+            "held": [
+              -9,
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -10,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -5,
+              0
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -4,
+              0,
+              3
+            ],
+            "held": [
+              0,
+              3
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              3
+            ],
+            "held": [
+              -9,
+              0,
+              3
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_still",
+      "suggested_rhythms": [
+        "R01",
+        "R18"
+      ],
+      "pedals": [
+        0,
+        1
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "id": 101010,
+      "source": "HS-R01",
+      "part": "harmonyLong",
+      "period": 7680,
+      "events": [
+        {
+          "at": 0,
+          "duration": 7680,
+          "velocity": 60,
+          "reference": "chord",
+          "pitch": 0
+        }
+      ],
+      "y": 0.10518518518518517,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101020,
+      "source": "HS-R02",
+      "part": "harmonyLong",
+      "period": 7680,
+      "events": [
+        {
+          "at": 1920,
+          "duration": 5760,
+          "velocity": 54,
+          "reference": "chord",
+          "pitch": 0
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101022,
+      "source": "HS-R02",
+      "part": "bassLong",
+      "period": 7680,
+      "events": [
+        {
+          "at": 0,
+          "duration": 7680,
+          "velocity": 58,
+          "reference": "bass",
+          "pitch": 0
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101032,
+      "source": "HS-R03",
+      "part": "bassLong",
+      "period": 7680,
+      "events": [
+        {
+          "at": 0,
+          "duration": 7680,
+          "velocity": 62,
+          "reference": "bass",
+          "pitch": 0
+        }
+      ],
+      "y": 0.04,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101065,
+      "source": "HS-R06",
+      "part": "impulse",
+      "period": 7680,
+      "events": [
+        {
+          "at": 1440,
+          "duration": 480,
+          "velocity": 46,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 5280,
+          "duration": 480,
+          "velocity": 42,
+          "reference": "voicingTone",
+          "pitch": 2
+        }
+      ],
+      "y": 0.05,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101083,
+      "source": "HS-R08",
+      "part": "bassShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 720,
+          "velocity": 82,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "velocity": 72,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.41,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101081,
+      "source": "HS-R08",
+      "part": "harmonyShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 960,
+          "duration": 480,
+          "velocity": 58,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "velocity": 54,
+          "reference": "chord",
+          "pitch": 0
+        }
+      ],
+      "y": 0.41,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101093,
+      "source": "HS-R09",
+      "part": "bassShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 1600,
+          "velocity": 70,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 1600,
+          "velocity": 60,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.12,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101111,
+      "source": "HS-R11",
+      "part": "harmonyShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 960,
+          "velocity": 62,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "velocity": 50,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "velocity": 56,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "velocity": 50,
+          "reference": "chord",
+          "pitch": 0
+        }
+      ],
+      "y": 0.52,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101135,
+      "source": "HS-R13",
+      "part": "impulse",
+      "period": 15360,
+      "events": [
+        {
+          "at": 9600,
+          "duration": 1920,
+          "velocity": 56,
+          "reference": "voicingTone",
+          "pitch": -1
+        }
+      ],
+      "y": 0.235,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101144,
+      "source": "HS-R14",
+      "part": "movement",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 480,
+          "velocity": 60,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "velocity": 56,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": 3
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "velocity": 58,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": 3
+        },
+        {
+          "at": 2880,
+          "duration": 480,
+          "velocity": 54,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": 1
+        }
+      ],
+      "y": 0.2122222222222222,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101154,
+      "source": "HS-R15",
+      "part": "movement",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 320,
+          "velocity": 58,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 320,
+          "duration": 320,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 640,
+          "duration": 320,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 960,
+          "duration": 320,
+          "velocity": 56,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 1280,
+          "duration": 320,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 1600,
+          "duration": 320,
+          "velocity": 48,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 1920,
+          "duration": 320,
+          "velocity": 56,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 2240,
+          "duration": 320,
+          "velocity": 48,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 2560,
+          "duration": 320,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 2880,
+          "duration": 320,
+          "velocity": 54,
+          "reference": "voicingTone",
+          "pitch": 3
+        },
+        {
+          "at": 3200,
+          "duration": 320,
+          "velocity": 48,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 3520,
+          "duration": 320,
+          "velocity": 46,
+          "reference": "voicingTone",
+          "pitch": 1
+        }
+      ],
+      "y": 0.30666666666666664,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101165,
+      "source": "HS-R16",
+      "part": "impulse",
+      "period": 7680,
+      "events": [
+        {
+          "at": 1440,
+          "duration": 960,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 2400,
+          "duration": 480,
+          "velocity": 44,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 6240,
+          "duration": 1440,
+          "velocity": 48,
+          "reference": "voicingTone",
+          "pitch": 3
+        }
+      ],
+      "y": 0.126,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101174,
+      "source": "HS-R17",
+      "part": "movement",
+      "period": 15360,
+      "events": [
+        {
+          "at": 0,
+          "duration": 960,
+          "velocity": 48,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 4800,
+          "duration": 960,
+          "velocity": 52,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "velocity": 54,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 6720,
+          "duration": 960,
+          "velocity": 54,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 7680,
+          "duration": 480,
+          "velocity": 56,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 8160,
+          "duration": 480,
+          "velocity": 56,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 8640,
+          "duration": 480,
+          "velocity": 58,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 9120,
+          "duration": 480,
+          "velocity": 58,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 9600,
+          "duration": 480,
+          "velocity": 60,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 10080,
+          "duration": 480,
+          "velocity": 58,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 10560,
+          "duration": 480,
+          "velocity": 60,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 11040,
+          "duration": 480,
+          "velocity": 60,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 11520,
+          "duration": 240,
+          "velocity": 62,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 11760,
+          "duration": 240,
+          "velocity": 60,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 12000,
+          "duration": 240,
+          "velocity": 62,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 12240,
+          "duration": 240,
+          "velocity": 64,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 12480,
+          "duration": 240,
+          "velocity": 62,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 12720,
+          "duration": 240,
+          "velocity": 64,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 12960,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 13200,
+          "duration": 240,
+          "velocity": 64,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 13440,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 13680,
+          "duration": 240,
+          "velocity": 68,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 13920,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 14160,
+          "duration": 240,
+          "velocity": 68,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 14400,
+          "duration": 240,
+          "velocity": 70,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 14640,
+          "duration": 240,
+          "velocity": 70,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 14880,
+          "duration": 240,
+          "velocity": 72,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 15120,
+          "duration": 240,
+          "velocity": 74,
+          "reference": "voicingTone",
+          "pitch": -1
+        }
+      ],
+      "y": 0.535,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101193,
+      "source": "HS-R19",
+      "part": "bassShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "velocity": 72,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "velocity": 60,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.32599999999999996,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101203,
+      "source": "HS-R20",
+      "part": "bassShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 720,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 720,
+          "duration": 720,
+          "velocity": 62,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "velocity": 66,
+          "reference": "bassFifth",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "velocity": 76,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 2640,
+          "duration": 720,
+          "velocity": 60,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 3360,
+          "duration": 480,
+          "velocity": 64,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.47,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101211,
+      "source": "HS-R21",
+      "part": "harmonyShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 1440,
+          "velocity": 64,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "velocity": 58,
+          "reference": "chord",
+          "pitch": 0
+        }
+      ],
+      "y": 0.38,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101223,
+      "source": "HS-R22",
+      "part": "bassShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 480,
+          "duration": 240,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1440,
+          "duration": 240,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 2400,
+          "duration": 240,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 2880,
+          "duration": 240,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 3360,
+          "duration": 240,
+          "velocity": 80,
+          "reference": "bass",
+          "pitch": 0
+        }
+      ],
+      "y": 0.382,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101244,
+      "source": "HS-R24",
+      "part": "movement",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 240,
+          "velocity": 100,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 240,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 480,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "velocity": 100,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 960,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 1200,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 1440,
+          "duration": 240,
+          "velocity": 100,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 1680,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 1920,
+          "duration": 240,
+          "velocity": 100,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 2160,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 2400,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 2640,
+          "duration": 240,
+          "velocity": 100,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 2880,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 3120,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 3360,
+          "duration": 240,
+          "velocity": 100,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 3600,
+          "duration": 240,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        }
+      ],
+      "y": 0.6,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101261,
+      "source": "HS-R26",
+      "part": "harmonyShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 720,
+          "velocity": 100,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 720,
+          "duration": 240,
+          "velocity": 76,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 960,
+          "duration": 960,
+          "velocity": 92,
+          "reference": "chord",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 1920,
+          "velocity": 86,
+          "reference": "chord",
+          "pitch": 0
+        }
+      ],
+      "y": 0.9,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101273,
+      "source": "HS-R27",
+      "part": "bassShort",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 960,
+          "velocity": 88,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 960,
+          "velocity": 80,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.5866666666666667,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101283,
+      "source": "HS-R28",
+      "part": "bassShort",
+      "period": 15360,
+      "events": [
+        {
+          "at": 0,
+          "duration": 1920,
+          "velocity": 90,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 3840,
+          "duration": 960,
+          "velocity": 92,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 5760,
+          "duration": 960,
+          "velocity": 86,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 7680,
+          "duration": 480,
+          "velocity": 96,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 8640,
+          "duration": 480,
+          "velocity": 84,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 9600,
+          "duration": 480,
+          "velocity": 94,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 10560,
+          "duration": 480,
+          "velocity": 84,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 11520,
+          "duration": 480,
+          "velocity": 104,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 12000,
+          "duration": 480,
+          "velocity": 82,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 12480,
+          "duration": 480,
+          "velocity": 104,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 12960,
+          "duration": 480,
+          "velocity": 82,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 13440,
+          "duration": 480,
+          "velocity": 104,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 13920,
+          "duration": 480,
+          "velocity": 82,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 14400,
+          "duration": 480,
+          "velocity": 104,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 14880,
+          "duration": 480,
+          "velocity": 82,
+          "reference": "bass",
+          "pitch": 0
+        }
+      ],
+      "y": 0.9199999999999999,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101293,
+      "source": "HS-R29",
+      "part": "bassShort",
+      "period": 4800,
+      "events": [
+        {
+          "at": 0,
+          "duration": 960,
+          "velocity": 92,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "velocity": 88,
+          "reference": "bass",
+          "pitch": 0
+        }
+      ],
+      "y": 0.63,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101313,
+      "source": "HS-R31",
+      "part": "bassShort",
+      "period": 3360,
+      "events": [
+        {
+          "at": 0,
+          "duration": 480,
+          "velocity": 92,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "velocity": 76,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 1920,
+          "duration": 720,
+          "velocity": 84,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101344,
+      "source": "HS-R34",
+      "part": "movement",
+      "period": 2400,
+      "events": [
+        {
+          "at": 0,
+          "duration": 480,
+          "velocity": 80,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 480,
+          "duration": 480,
+          "velocity": 62,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 960,
+          "duration": 480,
+          "velocity": 66,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 1440,
+          "duration": 480,
+          "velocity": 62,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 1920,
+          "duration": 480,
+          "velocity": 64,
+          "reference": "voicingTone",
+          "pitch": 2
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101355,
+      "source": "HS-R35",
+      "part": "impulse",
+      "period": 11520,
+      "events": [
+        {
+          "at": 0,
+          "duration": 960,
+          "velocity": 44,
+          "reference": "voicingTone",
+          "pitch": -1
+        },
+        {
+          "at": 5280,
+          "duration": 960,
+          "velocity": 40,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 9120,
+          "duration": 1440,
+          "velocity": 42,
+          "reference": "voicingTone",
+          "pitch": 2
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101362,
+      "source": "HS-R36",
+      "part": "bassLong",
+      "period": 7680,
+      "events": [
+        {
+          "at": 0,
+          "duration": 3840,
+          "velocity": 60,
+          "reference": "bass",
+          "pitch": 0
+        },
+        {
+          "at": 3840,
+          "duration": 3840,
+          "velocity": 52,
+          "reference": "bassFifth",
+          "pitch": 0
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    },
+    {
+      "id": 101374,
+      "source": "HS-R37",
+      "part": "movement",
+      "period": 3840,
+      "events": [
+        {
+          "at": 0,
+          "duration": 640,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 640,
+          "duration": 320,
+          "velocity": 42,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 960,
+          "duration": 640,
+          "velocity": 48,
+          "reference": "voicingTone",
+          "pitch": 2
+        },
+        {
+          "at": 1600,
+          "duration": 320,
+          "velocity": 40,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 1920,
+          "duration": 640,
+          "velocity": 50,
+          "reference": "voicingTone",
+          "pitch": 0
+        },
+        {
+          "at": 2560,
+          "duration": 320,
+          "velocity": 42,
+          "reference": "voicingTone",
+          "pitch": 1
+        },
+        {
+          "at": 2880,
+          "duration": 960,
+          "velocity": 46,
+          "reference": "voicingTone",
+          "pitch": -1
+        }
+      ],
+      "y": 0.35,
+      "z": 0.1,
+      "xLow": 0.0,
+      "xHigh": 1.0,
+      "group": 0
+    }
+  ],
+  "motifs": [
+    {
+      "id": 102001,
+      "source": "HS-M01",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 9,
+          "einsatz": 4,
+          "dauer": 2
+        },
+        {
+          "offset": 7,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 4,
+          "einsatz": 8,
+          "dauer": 6
+        },
+        {
+          "offset": 2,
+          "einsatz": 14,
+          "dauer": 2
+        },
+        {
+          "offset": 4,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 20,
+          "dauer": 4
+        },
+        {
+          "offset": 2,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.88,
+        0.15
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 660,
+          "bass": 0
+        },
+        {
+          "harmony": 2180,
+          "melodic": 4,
+          "bass": 7
+        }
+      ]
+    },
+    {
+      "id": 102002,
+      "source": "HS-M02",
+      "notes": [
+        {
+          "offset": 9,
+          "einsatz": 0,
+          "dauer": 2
+        },
+        {
+          "offset": 7,
+          "einsatz": 2,
+          "dauer": 2
+        },
+        {
+          "offset": 4,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 2
+        },
+        {
+          "offset": 4,
+          "einsatz": 10,
+          "dauer": 2
+        },
+        {
+          "offset": 2,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 16,
+          "dauer": 16
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.88,
+        0.15
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 529,
+          "melodic": 656,
+          "bass": 9
+        },
+        {
+          "harmony": 545,
+          "melodic": 52,
+          "bass": 5
+        },
+        {
+          "harmony": 145,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102004,
+      "source": "HS-M04",
+      "notes": [
+        {
+          "offset": 4,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 4,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 2,
+          "einsatz": 16,
+          "dauer": 8
+        },
+        {
+          "offset": 0,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.94,
+        0.05
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 16,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 48,
+          "bass": 0
+        },
+        {
+          "harmony": 133,
+          "melodic": 4,
+          "bass": 7
+        },
+        {
+          "harmony": 145,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102005,
+      "source": "HS-M05",
+      "notes": [
+        {
+          "offset": -5,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 4,
+          "einsatz": 4,
+          "dauer": 8
+        },
+        {
+          "offset": 2,
+          "einsatz": 12,
+          "dauer": 2
+        },
+        {
+          "offset": 0,
+          "einsatz": 14,
+          "dauer": 2
+        },
+        {
+          "offset": 2,
+          "einsatz": 16,
+          "dauer": 6
+        },
+        {
+          "offset": -1,
+          "einsatz": 22,
+          "dauer": 2
+        },
+        {
+          "offset": 0,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.76,
+        0.1
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 149,
+          "bass": 0
+        },
+        {
+          "harmony": 2180,
+          "melodic": 2052,
+          "bass": 7
+        },
+        {
+          "harmony": 145,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102006,
+      "source": "HS-M06",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 5,
+          "einsatz": 4,
+          "dauer": 2
+        },
+        {
+          "offset": 3,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 2,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 3,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 16,
+          "dauer": 16
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.3,
+        0.22
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 168,
+          "bass": 0
+        },
+        {
+          "harmony": 133,
+          "melodic": 12,
+          "bass": 7
+        },
+        {
+          "harmony": 137,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102007,
+      "source": "HS-M07",
+      "notes": [
+        {
+          "offset": 8,
+          "einsatz": 0,
+          "dauer": 6
+        },
+        {
+          "offset": 7,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 6
+        },
+        {
+          "offset": 3,
+          "einsatz": 14,
+          "dauer": 2
+        },
+        {
+          "offset": 2,
+          "einsatz": 16,
+          "dauer": 6
+        },
+        {
+          "offset": 0,
+          "einsatz": 22,
+          "dauer": 2
+        },
+        {
+          "offset": -2,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.35,
+        0.25
+      ],
+      "dialog": true,
+      "contexts": [
+        {
+          "harmony": 265,
+          "melodic": 384,
+          "bass": 8
+        },
+        {
+          "harmony": 289,
+          "melodic": 40,
+          "bass": 5
+        },
+        {
+          "harmony": 1060,
+          "melodic": 1029,
+          "bass": 10
+        }
+      ]
+    },
+    {
+      "id": 102008,
+      "source": "HS-M08",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 3,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 2
+        },
+        {
+          "offset": 7,
+          "einsatz": 10,
+          "dauer": 2
+        },
+        {
+          "offset": 9,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 16,
+          "dauer": 12
+        },
+        {
+          "offset": 5,
+          "einsatz": 28,
+          "dauer": 4
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.48,
+        0.22
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 9,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 672,
+          "bass": 5
+        },
+        {
+          "harmony": 137,
+          "melodic": 160,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102009,
+      "source": "HS-M09",
+      "notes": [
+        {
+          "offset": 3,
+          "einsatz": 0,
+          "dauer": 6
+        },
+        {
+          "offset": 2,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 0,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 8,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 16,
+          "dauer": 16
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.25,
+        0.15
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 269,
+          "bass": 0
+        },
+        {
+          "harmony": 1160,
+          "melodic": 128,
+          "bass": 7
+        }
+      ]
+    },
+    {
+      "id": 102010,
+      "source": "HS-M10",
+      "notes": [
+        {
+          "offset": 4,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 9,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 8,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 16,
+          "dauer": 16
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.72,
+        0.14
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 144,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 512,
+          "bass": 5
+        },
+        {
+          "harmony": 289,
+          "melodic": 256,
+          "bass": 5
+        },
+        {
+          "harmony": 145,
+          "melodic": 128,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102011,
+      "source": "HS-M11",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 6
+        },
+        {
+          "offset": 7,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 8
+        },
+        {
+          "offset": 0,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": -5,
+          "einsatz": 20,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.4,
+        0.4
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 129,
+          "melodic": 129,
+          "bass": 0
+        },
+        {
+          "harmony": 1060,
+          "melodic": 32,
+          "bass": 10
+        },
+        {
+          "harmony": 129,
+          "melodic": 129,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102012,
+      "source": "HS-M12",
+      "notes": [
+        {
+          "offset": 5,
+          "einsatz": 0,
+          "dauer": 2
+        },
+        {
+          "offset": 7,
+          "einsatz": 2,
+          "dauer": 2
+        },
+        {
+          "offset": 0,
+          "einsatz": 4,
+          "dauer": 12
+        }
+      ],
+      "steps": 16,
+      "xy": [
+        0.4,
+        0.4
+      ],
+      "dialog": true,
+      "contexts": [
+        {
+          "harmony": 1060,
+          "melodic": 160,
+          "bass": 10
+        },
+        {
+          "harmony": 129,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102013,
+      "source": "HS-M13",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 5,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 3,
+          "einsatz": 8,
+          "dauer": 2
+        },
+        {
+          "offset": 5,
+          "einsatz": 10,
+          "dauer": 2
+        },
+        {
+          "offset": 7,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 10,
+          "einsatz": 16,
+          "dauer": 6
+        },
+        {
+          "offset": 9,
+          "einsatz": 22,
+          "dauer": 2
+        },
+        {
+          "offset": 7,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.45,
+        0.35
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 169,
+          "bass": 0
+        },
+        {
+          "harmony": 1060,
+          "melodic": 1536,
+          "bass": 10
+        },
+        {
+          "harmony": 137,
+          "melodic": 128,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102014,
+      "source": "HS-M14",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": -2,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": -4,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": -5,
+          "einsatz": 16,
+          "dauer": 8
+        },
+        {
+          "offset": -2,
+          "einsatz": 24,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 28,
+          "dauer": 4
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.32,
+        0.46
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 129,
+          "melodic": 1,
+          "bass": 0
+        },
+        {
+          "harmony": 1056,
+          "melodic": 1024,
+          "bass": 10
+        },
+        {
+          "harmony": 264,
+          "melodic": 256,
+          "bass": 8
+        },
+        {
+          "harmony": 129,
+          "melodic": 128,
+          "bass": 0
+        },
+        {
+          "harmony": 1056,
+          "melodic": 1025,
+          "bass": 10
+        }
+      ]
+    },
+    {
+      "id": 102015,
+      "source": "HS-M15",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 2
+        },
+        {
+          "offset": 10,
+          "einsatz": 2,
+          "dauer": 2
+        },
+        {
+          "offset": 12,
+          "einsatz": 4,
+          "dauer": 8
+        },
+        {
+          "offset": 10,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 9,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 20,
+          "dauer": 4
+        },
+        {
+          "offset": 5,
+          "einsatz": 24,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 28,
+          "dauer": 4
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.8,
+        0.45
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 1153,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 640,
+          "bass": 5
+        },
+        {
+          "harmony": 1060,
+          "melodic": 160,
+          "bass": 10
+        }
+      ]
+    },
+    {
+      "id": 102016,
+      "source": "HS-M16",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 6
+        },
+        {
+          "offset": 8,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 4,
+          "einsatz": 12,
+          "dauer": 8
+        },
+        {
+          "offset": 1,
+          "einsatz": 20,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.36,
+        0.1
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 384,
+          "bass": 0
+        },
+        {
+          "harmony": 290,
+          "melodic": 48,
+          "bass": 1
+        },
+        {
+          "harmony": 145,
+          "melodic": 19,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102017,
+      "source": "HS-M17",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": 3,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 4,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 9,
+          "einsatz": 16,
+          "dauer": 8
+        },
+        {
+          "offset": 6,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.32,
+        0.12
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 136,
+          "bass": 0
+        },
+        {
+          "harmony": 529,
+          "melodic": 528,
+          "bass": 9
+        },
+        {
+          "harmony": 578,
+          "melodic": 64,
+          "bass": 6
+        }
+      ]
+    },
+    {
+      "id": 102019,
+      "source": "HS-M19",
+      "notes": [
+        {
+          "offset": 5,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": 7,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 2,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 2,
+          "einsatz": 20,
+          "dauer": 12
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.5,
+        0.06
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 161,
+          "melodic": 32,
+          "bass": 5
+        },
+        {
+          "harmony": 129,
+          "melodic": 132,
+          "bass": 0
+        },
+        {
+          "harmony": 133,
+          "melodic": 5,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102020,
+      "source": "HS-M20",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": 8,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 6,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 20,
+          "dauer": 12
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.16,
+        0.24
+      ],
+      "dialog": true,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 128,
+          "bass": 0
+        },
+        {
+          "harmony": 2312,
+          "melodic": 384,
+          "bass": 8
+        },
+        {
+          "harmony": 2116,
+          "melodic": 192,
+          "bass": 11
+        },
+        {
+          "harmony": 137,
+          "melodic": 128,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102021,
+      "source": "HS-M21",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 1,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 8,
+          "dauer": 2
+        },
+        {
+          "offset": 1,
+          "einsatz": 10,
+          "dauer": 2
+        },
+        {
+          "offset": 0,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": -1,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 20,
+          "dauer": 12
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.08,
+        0.5
+      ],
+      "dialog": true,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 3,
+          "bass": 0
+        },
+        {
+          "harmony": 2180,
+          "melodic": 2049,
+          "bass": 7
+        },
+        {
+          "harmony": 137,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102024,
+      "source": "HS-M24",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 6
+        },
+        {
+          "offset": 7,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 9,
+          "einsatz": 8,
+          "dauer": 2
+        },
+        {
+          "offset": 10,
+          "einsatz": 10,
+          "dauer": 2
+        },
+        {
+          "offset": 12,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 14,
+          "einsatz": 16,
+          "dauer": 6
+        },
+        {
+          "offset": 12,
+          "einsatz": 22,
+          "dauer": 2
+        },
+        {
+          "offset": 10,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.8,
+        0.58
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 129,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 1537,
+          "bass": 5
+        },
+        {
+          "harmony": 1060,
+          "melodic": 1029,
+          "bass": 10
+        }
+      ]
+    },
+    {
+      "id": 102025,
+      "source": "HS-M25",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 3
+        },
+        {
+          "offset": 0,
+          "einsatz": 3,
+          "dauer": 1
+        },
+        {
+          "offset": 7,
+          "einsatz": 4,
+          "dauer": 8
+        },
+        {
+          "offset": 5,
+          "einsatz": 12,
+          "dauer": 2
+        },
+        {
+          "offset": 4,
+          "einsatz": 14,
+          "dauer": 2
+        },
+        {
+          "offset": 5,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 9,
+          "einsatz": 20,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.82,
+        0.7
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 177,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 544,
+          "bass": 5
+        },
+        {
+          "harmony": 145,
+          "melodic": 128,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102026,
+      "source": "HS-M26",
+      "notes": [
+        {
+          "offset": 12,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 12,
+          "einsatz": 4,
+          "dauer": 2
+        },
+        {
+          "offset": 14,
+          "einsatz": 6,
+          "dauer": 2
+        },
+        {
+          "offset": 16,
+          "einsatz": 8,
+          "dauer": 8
+        },
+        {
+          "offset": 14,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 12,
+          "einsatz": 20,
+          "dauer": 12
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.9,
+        0.9
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 21,
+          "bass": 0
+        },
+        {
+          "harmony": 1060,
+          "melodic": 5,
+          "bass": 10
+        },
+        {
+          "harmony": 145,
+          "melodic": 1,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102027,
+      "source": "HS-M27",
+      "notes": [
+        {
+          "offset": 0,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 3,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 8,
+          "dauer": 8
+        },
+        {
+          "offset": 0,
+          "einsatz": 16,
+          "dauer": 4
+        },
+        {
+          "offset": 4,
+          "einsatz": 20,
+          "dauer": 4
+        },
+        {
+          "offset": 7,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.64,
+        0.62
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 137,
+          "bass": 0
+        },
+        {
+          "harmony": 145,
+          "melodic": 145,
+          "bass": 0
+        }
+      ]
+    },
+    {
+      "id": 102028,
+      "source": "HS-M28",
+      "notes": [
+        {
+          "offset": 4,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": 5,
+          "einsatz": 8,
+          "dauer": 8
+        },
+        {
+          "offset": 7,
+          "einsatz": 16,
+          "dauer": 8
+        },
+        {
+          "offset": 5,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.82,
+        0.3
+      ],
+      "dialog": true,
+      "contexts": [
+        {
+          "harmony": 145,
+          "melodic": 16,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 32,
+          "bass": 5
+        },
+        {
+          "harmony": 145,
+          "melodic": 128,
+          "bass": 4
+        },
+        {
+          "harmony": 549,
+          "melodic": 32,
+          "bass": 2
+        }
+      ]
+    },
+    {
+      "id": 102029,
+      "source": "HS-M29",
+      "notes": [
+        {
+          "offset": 3,
+          "einsatz": 0,
+          "dauer": 4
+        },
+        {
+          "offset": 2,
+          "einsatz": 4,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 8,
+          "dauer": 8
+        },
+        {
+          "offset": -2,
+          "einsatz": 16,
+          "dauer": 8
+        },
+        {
+          "offset": -4,
+          "einsatz": 24,
+          "dauer": 4
+        },
+        {
+          "offset": -5,
+          "einsatz": 28,
+          "dauer": 4
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.36,
+        0.3
+      ],
+      "dialog": true,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 12,
+          "bass": 0
+        },
+        {
+          "harmony": 265,
+          "melodic": 1,
+          "bass": 8
+        },
+        {
+          "harmony": 1060,
+          "melodic": 1024,
+          "bass": 10
+        },
+        {
+          "harmony": 265,
+          "melodic": 384,
+          "bass": 8
+        }
+      ]
+    },
+    {
+      "id": 102031,
+      "source": "HS-M31",
+      "notes": [
+        {
+          "offset": 7,
+          "einsatz": 0,
+          "dauer": 8
+        },
+        {
+          "offset": 3,
+          "einsatz": 8,
+          "dauer": 4
+        },
+        {
+          "offset": 2,
+          "einsatz": 12,
+          "dauer": 4
+        },
+        {
+          "offset": 0,
+          "einsatz": 16,
+          "dauer": 8
+        },
+        {
+          "offset": -5,
+          "einsatz": 24,
+          "dauer": 8
+        }
+      ],
+      "steps": 32,
+      "xy": [
+        0.3,
+        0.3
+      ],
+      "dialog": false,
+      "contexts": [
+        {
+          "harmony": 137,
+          "melodic": 128,
+          "bass": 0
+        },
+        {
+          "harmony": 137,
+          "melodic": 12,
+          "bass": 0
+        },
+        {
+          "harmony": 545,
+          "melodic": 1,
+          "bass": 0
+        },
+        {
+          "harmony": 137,
+          "melodic": 128,
+          "bass": 0
+        }
+      ]
+    }
+  ],
+  "deferred_rhythm_lanes": [
+    {
+      "id": "HS-R04",
+      "lane": "Langer Bass",
+      "reason": "Unresolved exact source semantics: NX"
+    },
+    {
+      "id": "HS-R05",
+      "lane": "Kurzer Bass",
+      "reason": "Unresolved exact source semantics: NX"
+    },
+    {
+      "id": "HS-R06",
+      "lane": "Langer Bass",
+      "reason": "Unresolved exact source semantics: P"
+    },
+    {
+      "id": "HS-R07",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R09",
+      "lane": "Kurze Fläche",
+      "reason": "Unresolved exact source semantics: V-"
+    },
+    {
+      "id": "HS-R10",
+      "lane": "Kurze Fläche",
+      "reason": "Unresolved exact source semantics: V-"
+    },
+    {
+      "id": "HS-R12",
+      "lane": "Kurzer Bass",
+      "reason": "Unresolved exact source semantics: NX"
+    },
+    {
+      "id": "HS-R13",
+      "lane": "Stich",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R18",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R18",
+      "lane": "Stich",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R19",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R20",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R21",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R23",
+      "lane": "Kurzer Bass",
+      "reason": "Unresolved exact source semantics: NX"
+    },
+    {
+      "id": "HS-R25",
+      "lane": "Kurzer Bass",
+      "reason": "Unresolved exact source semantics: NX"
+    },
+    {
+      "id": "HS-R25",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R26",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R27",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R27",
+      "lane": "Kurze Fläche",
+      "reason": "Unresolved exact source semantics: V-"
+    },
+    {
+      "id": "HS-R28",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R29",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R30",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R30",
+      "lane": "Kurzer Bass",
+      "reason": "Unresolved exact source semantics: NX"
+    },
+    {
+      "id": "HS-R31",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R32",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R33",
+      "lane": "Drums",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    },
+    {
+      "id": "HS-R33",
+      "lane": "Gegenstimme",
+      "reason": "No source-faithful consumer for this role in the layer contract; existing ST/drums/melodic roles remain independent."
+    }
+  ],
+  "deferred_motifs": [
+    {
+      "id": "HS-M03",
+      "reason": "Exceeds eight-note immutable motif memory; complete form deferred. Triplet authored-motif entry is not implemented."
+    },
+    {
+      "id": "HS-M18",
+      "reason": "Explicit Tupfer role is not converted into HM/GS."
+    },
+    {
+      "id": "HS-M22",
+      "reason": "Explicit Stich role is not converted into HM/GS."
+    },
+    {
+      "id": "HS-M23",
+      "reason": "Tritone dyad context not imported into harmonic pool."
+    },
+    {
+      "id": "HS-M30",
+      "reason": "Exceeds eight-note immutable motif memory; complete form deferred."
+    }
+  ],
+  "morphing": [
+    [
+      "HS-H26",
+      "HS-H42",
+      "shore_pastoral_motion"
+    ],
+    [
+      "HS-H13",
+      "HS-H40",
+      "shore_pastoral_motion"
+    ]
+  ]
+}

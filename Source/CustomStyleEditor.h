@@ -111,7 +111,7 @@ public:
     ~CustomStyleEditor()override{canvas.finishPlay();}
     void setJam(bool enabled){
         canvas.finishPlay();processor.customJam.store(enabled);
-        if(enabled){auto* style=processor.apvts.getParameter("komponist");style->beginChangeGesture();style->setValueNotifyingHost(style->convertTo0to1(8.f));style->endChangeGesture();}
+        if(enabled){auto* style=processor.apvts.getParameter("komponist");style->beginChangeGesture();style->setValueNotifyingHost(style->convertTo0to1(static_cast<float>(stromscore::composition::customStyleIndex)));style->endChangeGesture();}
         processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));refresh();
     }
     std::function<void()> onClose;

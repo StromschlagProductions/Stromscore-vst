@@ -7,7 +7,7 @@ juce::String liveSetError(const juce::var& values){
  for(const auto& value:object->getProperties()){
   const auto key=value.name.toString();const auto& v=value.value;
   if(key=="harmonyLock"){if(!v.isBool())return "invalid_harmony_lock";}
-  else if(key=="style"){if(!(v.isInt()||v.isInt64())||juce::int64(v)<0||juce::int64(v)>8)return "invalid_style";}
+  else if(key=="style"){if(!(v.isInt()||v.isInt64())||juce::int64(v)<0||juce::int64(v)>stromscore::composition::customStyleIndex)return "invalid_style";}
   else if(key=="x"||key=="y"||key=="z"||key=="density"||key=="customUnrest"){if(!liveNumber(v)||double(v)<0||double(v)>1)return "invalid_unit_value";}
   else return "unknown_parameter";
  }
@@ -106,7 +106,7 @@ juce::var StromscoreProcessor::liveState(){
  if(liveGeometryRevision!=revision||liveGeometryField!=library.active){liveGeometry=juce::JSON::parse(customFieldDescription(library));liveGeometryRevision=revision;liveGeometryField=library.active;}
  auto* geometry=liveGeometry.getDynamicObject();auto field=geometry?juce::var(geometry->clone().release()):juce::var{};
  uint64_t requestedIdentity=0;
- if(style==8){
+ if(style==stromscore::composition::customStyleIndex){
   if(settings.harmonyLock&&observed.customIdentity)requestedIdentity=observed.customIdentity;
   else{const bool drive=settings.drive&&observed.playing;const auto& active=library.fields[library.active];
    const int point=stromscore::customstyle::nearest(active,drive?observed.x:settings.x,drive?observed.y:settings.y);
@@ -149,7 +149,7 @@ juce::var StromscoreProcessor::liveState(){
  return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version","4.0 DEV"},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},{"capabilities",liveObject({{"customUnrest",true}})},
   {"library",liveObject({{"revision",juce::int64(revision)},{"activeIndex",library.active},{"fields",fields}})},
   {"customField",field},{"performedCustomField",actualField},
-  {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(requestedIdentity)},{"resolved",observed.requested.valid||(style==8&&requestedIdentity!=0)},{"interpretation",liveInterpretation(observed.requested)}})},
+  {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(requestedIdentity)},{"resolved",observed.requested.valid||(style==stromscore::composition::customStyleIndex&&requestedIdentity!=0)},{"interpretation",liveInterpretation(observed.requested)}})},
   {"performed",liveObject({{"observed",observed.observed},{"sequence",juce::int64(observed.sequence)},{"atTick",juce::int64(observed.at.value)},{"sourceStyle",observed.style},{"label",performedLabel},{"customIdentity",stromscore::customstyle::hex(observed.customIdentity)},{"x",observed.x},{"y",observed.y},{"z",observed.z},{"density",observed.density},{"key",observed.key},{"harmonyLocked",observed.locked},{"interpretation",liveInterpretation(observed.adopted)}})},
   {"transition",liveObject({{"customPending",observed.customPending},{"customAtTick",juce::int64(observed.customAt.value)},{"alternativePending",observed.alternativePending},{"alternativeAtTick",juce::int64(observed.alternativeAt.value)}})},
   {"harmony",liveObject({{"valid",observed.harmonicValid&&observed.chord>=0},{"templateId",observed.harmony},{"templateName",harmonyName},{"chordIndex",observed.chord},{"rootRelative",observed.root},{"type",observed.type},{"name",chordName},{"key",observed.key}})},

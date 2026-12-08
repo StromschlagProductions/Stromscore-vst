@@ -9,8 +9,8 @@ class HarmonyDataTests(unittest.TestCase):
   data=copy.deepcopy(self.original);mutate(data)
   with self.assertRaises(gen.ValidationError):gen.validate(data)
  def test_existing_and_reproducible(self):
-  m=gen.validate(self.original);self.assertEqual(len(m['templates']),403);self.assertEqual(len(m['profiles']),8)
-  self.assertEqual(set(m['templates']),set(range(1001,1049))|set(range(2001,2040))|{30000+n for n in range(1,48) if n not in (33,40)}|set(self.original['profiles.json']['profiles'][3]['score_pool'])|set(self.original['profiles.json']['profiles'][4]['score_pool'])|set(self.original['profiles.json']['profiles'][5]['score_pool'])|set(self.original['profiles.json']['profiles'][2]['score_pool'])|set(self.original['profiles.json']['profiles'][6]['score_pool']))
+  m=gen.validate(self.original);self.assertEqual(len(m['templates']),453);self.assertEqual(len(m['profiles']),9)
+  self.assertEqual(set(m['templates']),set(range(1001,1049))|set(range(2001,2040))|{30000+n for n in range(1,48) if n not in (33,40)}|set(self.original['profiles.json']['profiles'][3]['score_pool'])|set(self.original['profiles.json']['profiles'][4]['score_pool'])|set(self.original['profiles.json']['profiles'][5]['score_pool'])|set(self.original['profiles.json']['profiles'][2]['score_pool'])|set(self.original['profiles.json']['profiles'][6]['score_pool'])|set(self.original['profiles.json']['profiles'][8]['score_pool']))
   self.assertIn([1047,2015,2019],m['duplicate_groups'])
   for path,content in gen.emit(self.original).items():self.assertEqual((root/path).read_text(encoding='utf-8'),content)
  def test_authored_voicings_and_hard_transition_contract(self):
@@ -179,7 +179,7 @@ class HarmonyDataTests(unittest.TestCase):
 #include <memory>
 using namespace stromscore;
 int main(){static_assert(kMaxWendungen==1248);static_assert(kCustomWendung>=kMaxWendungen);
-CHECK(harmonyTemplates.size()==1603);CHECK(composition::compositionProfiles.size()==40);
+CHECK(harmonyTemplates.size()==1653);CHECK(composition::compositionProfiles.size()==40);
 CHECK(findHarmonyTemplate(static_cast<WendungId>(3000))->tonality.mode==composition::Mode::mixolydian);
 CHECK(wendungIndex(GenrePopRock,WendungId::scoreHalbtonNachbarn)>=0);
 CHECK(composition::harmonicPreference(static_cast<composition::ProfileId>(39),static_cast<WendungId>(3000))==2.f);

@@ -797,6 +797,56 @@
       "entry": "harmonic_context",
       "reference": "M5 HE-H13/H16 authored augmented triad and augmented major seventh; exact source endpoints, no invented intermediate, independent layer/pedal authorizations retained.",
       "guide_motion": "add_remove"
+    },
+    {
+      "id": "shore_pastoral_motion",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "HS-R08/R22; complete authored bass figures, common performer. No obligatory timeline.",
+      "layer_states": [
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 0,
+          "sources": [
+            0,
+            0,
+            0,
+            101083,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
     }
   ],
   "applications": [
@@ -1287,6 +1337,22 @@
       "from": 70013,
       "to": 70016,
       "family": "augmented_added_seventh"
+    },
+    {
+      "id": "shore_texture_H26_H42",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100026,
+      "to": 100042,
+      "family": "shore_pastoral_motion"
+    },
+    {
+      "id": "shore_texture_H13_H40",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100013,
+      "to": 100040,
+      "family": "shore_pastoral_motion"
     }
   ]
 }

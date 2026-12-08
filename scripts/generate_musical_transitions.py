@@ -37,7 +37,7 @@ def sequence_sources():
  return {int(i):b=='true' for i,b in re.findall(r'^\{(\d+),"[^"]+",(true|false),',text,re.M)}
 @lru_cache(None)
 def layer_sources(profile):
- name={'bernardHerrmann':'herrmann','jerryGoldsmith':'goldsmith'}.get(profile)
+ name={'bernardHerrmann':'herrmann','jerryGoldsmith':'goldsmith','howardShore':'shore'}.get(profile)
  require(name is not None,'no declared layer consumer in this profile')
  return {f['id']:f for f in json.loads((ROOT/'data'/name/'vocabulary.json').read_text())['figures']}
 LAYER_ROLES=('harmonyLong','harmonyShort','bassLong','bassShort','movement','impulse','effect','dialog','melody')

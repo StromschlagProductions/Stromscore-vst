@@ -57,6 +57,27 @@ int layerPitch(const composition::LayerAttack& hit,const Chord& c,const Settings
 {
  using R=composition::PitchReference;const auto& shape=kShapes[c.type];
  if(hit.reference==R::fixed)return hit.pitch+s.key;
+ // Authored upper-voice ordinals address the real source voicing, not an
+ // arbitrary inversion of a similarly named chord. Shared by any profile.
+ if(hit.reference==R::voicingTone){
+  const auto* source=findHarmonyTemplate(W().id);const auto pos=locate(at);
+  if(source&&source->voicings[pos.chordIdx].count){const auto& v=source->voicings[pos.chordIdx];
+   const int index=hit.pitch<0?v.count-1:std::min(hit.pitch,v.count-1);
+   return 60+s.key+v.notes[index];}
+  const int index=hit.pitch<0?shape.n-1:std::min(hit.pitch,shape.n-1);return 60+s.key+c.root+shape.iv[index];
+ }
+ if(hit.reference==R::bassFifth){
+  const auto* binding=layerBinding(s);const auto pos=locate(at);
+  const int bass=binding?binding->bassNotes[pos.chordIdx]:36+bassRoot(c);
+  int best=-1,cost=1000;for(int n=0;n<shape.n;++n)for(int octave=-1;octave<=2;++octave){
+   const int pitch=36+c.root+shape.iv[n]+12*octave,delta=std::abs(pitch-(bass+7));
+   if(pitch>bass&&delta<cost){best=pitch;cost=delta;}}
+  return s.key+(best>=0?best:bass);
+ }
+ if(hit.reference==R::chordThird){
+  int tone=shape.iv[std::min(1,shape.n-1)];for(int i=0;i<shape.n;++i)if(shape.iv[i]%12==3||shape.iv[i]%12==4){tone=shape.iv[i];break;}
+  return 60+s.key+c.root+tone;
+ }
  int root=(output==OutBassLong||output==OutBassShort?36:output==OutTupfer?72:60)+s.key+c.root;
  if(output==OutBassLong||output==OutBassShort)if(const auto* b=layerBinding(s)){const auto pos=locate(at);const int wanted=b->bassNotes[pos.chordIdx]+s.key;while(root-wanted>6)root-=12;while(root-wanted< -6)root+=12;}
  if(hit.reference==R::bass){if(const auto* b=layerBinding(s);b&&(output==OutBassLong||output==OutBassShort))return b->bassNotes[locate(at).chordIdx]+s.key+hit.pitch;return 60+s.key+bassRoot(c)+hit.pitch;}

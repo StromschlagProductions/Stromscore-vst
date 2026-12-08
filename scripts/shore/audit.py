@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Independent, read-only audit of all original Shore phase-2 data (no supplied code execution)."""
 from pathlib import Path
-import json, struct, hashlib, collections
+import json, struct, hashlib, collections, csv
 ROOT=Path(__file__).resolve().parents[2]
 DIR=ROOT/'docs/research/howard-shore'
 DATA=DIR/'canonical-phase2/daten'
@@ -12,9 +12,9 @@ def chord(code):
 
 def smf(path):
  raw=path.read_bytes();assert raw[:4]==b'MThd';headlen=int.from_bytes(raw[4:8],'big');fmt,tracks,ppq=struct.unpack('>HHH',raw[8:14]);assert ppq>0 and ppq<32768
- p=8+headlen;ons=offs=0;last=0
+ p=8+headlen;ons=offs=0;last=0;notes=[]
  for track in range(tracks):
-  assert raw[p:p+4]==b'MTrk';size=int.from_bytes(raw[p+4:p+8],'big');b=raw[p+8:p+8+size];p+=8+size;i=0;t=0;run=0;open_=collections.Counter()
+  assert raw[p:p+4]==b'MTrk';size=int.from_bytes(raw[p+4:p+8],'big');b=raw[p+8:p+8+size];p+=8+size;i=0;t=0;run=0;open_=collections.defaultdict(list)
   def var():
    nonlocal i
    v=0
@@ -30,11 +30,11 @@ def smf(path):
    if status in (240,247):
     n=var();i+=n;continue
    run=status;kind=status>>4;ch=status&15;n=1 if kind in (12,13)else 2;d=b[i:i+n];i+=n
-   if kind==9 and d[1]:ons+=1;open_[ch,d[0]]+=1
-   elif kind==8 or(kind==9 and not d[1]):offs+=1;assert open_[ch,d[0]]>0,(path,t,ch,d[0]);open_[ch,d[0]]-=1
+   if kind==9 and d[1]:ons+=1;open_[ch,d[0]].append((t,d[1]))
+   elif kind==8 or(kind==9 and not d[1]):offs+=1;assert open_[ch,d[0]],(path,t,ch,d[0]);a,v=open_[ch,d[0]].pop(0);notes.append([a,t,ch,d[0],v])
   assert not any(open_.values()),path;last=max(last,t)
  assert p==len(raw)and ons==offs
- return dict(file=path.relative_to(DIR).as_posix(),ppq=ppq,note_ons=ons,last_tick=last,sha256=hashlib.sha256(raw).hexdigest())
+ return dict(file=path.relative_to(DIR).as_posix(),ppq=ppq,note_ons=ons,last_tick=last,sha256=hashlib.sha256(raw).hexdigest(),notes=notes)
 
 def audit():
  H=read('harmonische_modelle')['modelle'];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive'];MF=read('morphing');records=[];errors=[]
@@ -96,6 +96,33 @@ def audit():
  for x in read('unruhe')['operatoren']:row(x['id'],'unrest_operator','review_required','Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.',description=x)
  for id,x in read('texturprofile').items():row(id,'texture','data_reference','Interpretation preference, not per-event quota or blanket role ban.',description=x)
  midi=[smf(p)for p in sorted((DIR/'canonical-phase2/midi').rglob('*.mid'))];assert len(midi)==178
+ # Independent CSV/JSON comparison: all fields, preserving numbers and exact arrays.
+ for name,expected in [('harmonische_akkorde',[dict(modell=h['id'],**c) for h in H for c in h['akkorde']])]:
+  csvrows=list(csv.DictReader((DATA/(name+'.csv')).open(encoding='utf-8-sig'),delimiter=';'));assert len(csvrows)==len(expected)
+  for actual,source in zip(csvrows,expected):
+   for key,value in actual.items():
+    wanted=source[key];assert value==(','.join(map(str,wanted)) if isinstance(wanted,list) else str(wanted)),(name,key,value,wanted)
+ # Decode and compare the actual source notes, not just file counts.
+ midi_index={Path(m['file']).name.split('_')[0]:m for m in midi}
+ for h in H:
+  m=midi_index[h['id']];q=m['ppq'];expected=[];period=int(h['periode_takte']*4*q)
+  for rep in range(2):
+   for c in h['akkorde']:
+    at=rep*period+c['start_viertel']*q;end=at+c['dauer_viertel']*q-10
+    if not h['additive_toene']:expected += [[at,end,1,48+n,62]for n in c['voicing_ober']]
+    if not h['pedal_tonklassen']:expected.append([at,end,0,48+c['voicing_bass'],70])
+   for n in h['pedal_offsets']:expected.append([rep*period,(rep+1)*period-10,0,48+n,66])
+   for n in h['additive_toene']:
+    # Additive source entries are preserved separately from the PC-state table.
+    offset=n.get('offset',n.get('ton'));at=n.get('einsatz_viertel',n.get('start_viertel'));duration=n.get('dauer_viertel')
+    expected.append([rep*period+at*q,rep*period+(at+duration)*q-10,1,48+offset,62])
+  assert sorted(m['notes'])==sorted(expected),(h['id'],'source harmonic MIDI differs from JSON')
+ for m in M:
+  file=midi_index[m['id']];unit=file['ppq']*4//m['raster_pro_takt']
+  expected=[[n['einsatz']*unit,(n['einsatz']+n['dauer'])*unit-5,0,72+n['offset'],84]for n in m['noten']]
+  assert sorted(n for n in file['notes']if n[2]==0)==sorted(expected),(m['id'],'source motif MIDI differs from JSON')
+ for m in midi:m.pop('notes')
+
  assert len({r['id']for r in records})==len(records)
  out=dict(reference='558b1426a07081bac629f61941f4909fbc90e5cc',method='Independent explicit interval theory, complete duration/pitch/role inspection and SMF decoding; no original package scripts imported or executed.',counts=dict(collections.Counter(r['category']for r in records)),records=records,midi=midi,limitations=['No original-score similarity check possible without comparison corpus.','Musical character remains provisional until hearing.','Package Gaussian coverage is not engine selection coverage.'])
  (DIR/'TECHNICAL_INVENTORY.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')

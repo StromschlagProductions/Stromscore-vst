@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "templates": 403,
+  "templates": 453,
   "chord_types": 66,
-  "profiles": 8,
+  "profiles": 9,
   "pools": {
     "score": 48,
     "pop_rock": 39
@@ -91,6 +91,10 @@
       70058
     ],
     [
+      60027,
+      100006
+    ],
+    [
       60037,
       60039,
       70045
@@ -100,6 +104,10 @@
       70085
     ],
     [
+      61037,
+      100016
+    ],
+    [
       90001,
       90003
     ]
@@ -107,9 +115,9 @@
   "duplicate_policy": "warning only; preserve IDs, entry phase and independent strategies",
   "source_sha256": {
     "chord_types.json": "8bfe79e1b394adb66cb92cb328dad0a1be3f78096791511885d3aa8e4d2cc6cc",
-    "catalog.json": "58f2958220103e78947a631de91713c79a375b7ceb0adc53093c6383dbacf71e",
-    "arrangements.json": "32aeb378e054a1a2155d01f9f44046e2c5730007dec9cbd94db9cfd0e17b7b40",
-    "profiles.json": "1aa0d19911c92e7557e6837c929914c0886855b87c8bd8bbee55d4046ce48276",
-    "notes.json": "25bbe5108e09db50c075deecb3d1dc5cf83eee99ebfa36cef570886641d52f2b"
+    "catalog.json": "06120020e735ec17af6227a6241da4a1e8fe171a4b5048ffe4a6f42d252e8028",
+    "arrangements.json": "1bd30a56e84e694e63639186f3203c65a8963fa9fd6702d51c56a5639b6ab7af",
+    "profiles.json": "8b052679f6eb8d17dbf41f193744e539dc7ab6d005b2f6e3c630f710c5f8af26",
+    "notes.json": "2e6ea60be39988dd9efcf63fc7f48baf57c5592820b71c2c9e67fb7168a3c2cb"
   }
 }

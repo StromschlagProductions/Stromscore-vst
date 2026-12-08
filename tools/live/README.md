@@ -19,7 +19,7 @@ Nach Verbindungsaufbau einzelne JSON-Zeilen eingeben:
 {"op":"set","values":{"harmonyLock":true}}
 {"op":"alternative"}
 {"op":"back"}
-{"op":"set","values":{"style":8}}
+{"op":"set","values":{"style":9}}
 {"op":"selectField","index":1,"libraryRevision":7}
 ```
 

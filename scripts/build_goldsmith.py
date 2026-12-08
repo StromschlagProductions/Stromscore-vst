@@ -23,6 +23,9 @@ def domains(raw):
  assert len(out)==3 and all(0<=a<=b<=1 for a,b in out);return out
 def xyz(t):return [(a+b)/2 for a,b in domains(t['xyz'])]
 cat=read(ROOT/'data/harmony/catalog.json');shapes=read(ROOT/'data/harmony/chord_types.json');arr=read(ROOT/'data/harmony/arrangements.json');prof=read(ROOT/'data/harmony/profiles.json');notes=read(ROOT/'data/harmony/notes.json')
+# Preserve stable source ordering when later profile imports follow this projection.
+original_orders=[(d,key,{r[field]:i for i,r in enumerate(d[key])},field) for d,key,field in
+ [(cat,'templates','id'),(arr,'bindings','template_id'),(arr,'recipes','id'),(notes,'entries','template_id'),(prof,'profiles','id')]]
 # Remove only this projection when rebuilding; stable foreign IDs never move.
 owned={t['id']for t in cat['templates']if t['source_ref']=='goldsmith_p1'}
 cat['templates']=[t for t in cat['templates']if t['id']not in owned]
@@ -253,6 +256,7 @@ for m in motifs:
  ns=m['notes'];hs=(m['harmony']*2)[:2];ms=(m['melodic']*2)[:2];bs=(m['bass']*2)[:2]
  header+='{'+str(m['id'])+',4,4,'+str(m['period']//240)+','+str(len(ns))+','+','.join(str(v)+'f'for v in m['xyz'])+','+a([n['note']for n in ns])+','+a([n['start']//240 for n in ns])+','+a([n['dur']//240 for n in ns])+','+a(hs)+','+a(ms)+','+a(bs)+',true,false,false,{'+','.join("'"+n['intent']+"'"for n in ns)+'},'+a([ns[i+1]['note']if n['intent']=='V'and i+1<len(ns)else 0 for i,n in enumerate(ns)])+'},\n'
 header+='};\n}\n'
+for d,key,order,field in original_orders:d[key].sort(key=lambda r:order.get(r[field],len(order)))
 outputs={ROOT/'Source/GoldsmithVocabulary.generated.h':header,F/'TECHNICAL_INVENTORY.json':encoded(dict(reference='e6e9ca3',records=records,counts=dict(collections.Counter(r['status']for r in records)))),F/'ERRATA.json':encoded(errata),ROOT/'data/goldsmith/vocabulary.json':encoded(dict(harmonies=[dict(source=h['id'],template=t)for h,t in harmonies],harmonic_bindings=bindings,figures=figures,sequences=seq,events=events,leads=leads,motifs=motifs))}
 if '--import'in sys.argv or '--check'in sys.argv:
  for name,d in [('catalog',cat),('chord_types',shapes),('arrangements',arr),('profiles',prof),('notes',notes)]:outputs[ROOT/'data/harmony'/f'{name}.json']=encoded(d)

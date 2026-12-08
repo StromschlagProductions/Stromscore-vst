@@ -5,6 +5,7 @@
 #include "CarpenterVocabulary.generated.h"
 #include "DarkSynthVocabulary.generated.h"
 #include "GoldsmithVocabulary.generated.h"
+#include "ShoreVocabulary.generated.h"
 #include "ArpeggioPhrase.h"
 #include "RhythmPlan.h"
 #include "ChordDisposition.h"
@@ -138,6 +139,11 @@ inline constexpr auto goldsmithPolicy=[] {auto p=neutralFreePolicy;
     p.sequences.harmonies=goldsmith::sequenceHarmonies;p.sequences.harmonyCount=static_cast<int>(std::size(goldsmith::sequenceHarmonies));
     p.sequences.eventSpacing=64*musicaltime::quarter;
     return p;}();
+inline constexpr auto shorePolicy=[] {auto p=neutralFreePolicy;
+    p.layers={true,shore::figures,static_cast<int>(std::size(shore::figures)),shore::harmonies,static_cast<int>(std::size(shore::harmonies)),63u,.15f,true};
+    p.authoredSources=shore::motifs;p.authoredCount=static_cast<int>(std::size(shore::motifs));
+    p.motif.adaptChordTones=true;p.arpeggioPhrase.enabled=true;
+    return p;}();
 // Each profile supplies data to the same planning and rendering mechanisms.
 struct CompositionProfile
 {
@@ -149,9 +155,10 @@ struct CompositionProfile
 };
 inline constexpr auto compositionProfiles=[] {
     std::array<CompositionProfile,profileIdentities.size()> result {};
-    for(size_t i=0;i<result.size();++i){const auto& p=profileIdentities[i];result[i]={p.id,p.name,p.id==ProfileId::jerryGoldsmith?&goldsmithPolicy:p.id==ProfileId::bernardHerrmann?&herrmannPolicy:p.id==ProfileId::johnCarpenter?&carpenterPolicy:p.id==ProfileId::johnBarry?&barryPolicy:p.id==ProfileId::johnWilliams?&williamsPolicy:&neutralFreePolicy,p.harmonySelectionOnly,p.strategy};}
+    for(size_t i=0;i<result.size();++i){const auto& p=profileIdentities[i];result[i]={p.id,p.name,p.id==ProfileId::howardShore?&shorePolicy:p.id==ProfileId::jerryGoldsmith?&goldsmithPolicy:p.id==ProfileId::bernardHerrmann?&herrmannPolicy:p.id==ProfileId::johnCarpenter?&carpenterPolicy:p.id==ProfileId::johnBarry?&barryPolicy:p.id==ProfileId::johnWilliams?&williamsPolicy:&neutralFreePolicy,p.harmonySelectionOnly,p.strategy};}
     return result;
 }();
+inline constexpr int customStyleIndex=static_cast<int>(compositionProfiles.size());
 inline constexpr const CompositionProfile* findProfile(ProfileId id)
 {
     for(const auto& p:compositionProfiles)if(p.id==id)return &p;

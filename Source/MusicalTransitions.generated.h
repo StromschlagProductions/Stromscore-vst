@@ -36,6 +36,7 @@ inline constexpr Family families[]={
 {"herrmann_lyrical_objects",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},3,{{{54,{{0,0,0,0,0,0,0,0,0}}},{16,{{0,0,0,0,0,0,0,0,0}}},{2,{{0,0,0,0,0,0,0,0,0}}}}}},
 {"herrmann_obsessive_objects",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},3,{{{2,{{0,0,0,0,0,0,0,0,0}}},{15,{{0,0,0,0,0,0,0,0,0}}},{29,{{0,0,0,0,0,0,0,0,0}}}}}},
 {"augmented_added_seventh",Operation::colourVoice,2,{{Aug,Major7Sharp5}},true,0.5f,true,true,true,false,273u,{{-1,11}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},0,{{}}},
+{"shore_pastoral_motion",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},2,{{{0,{{0,0,0,0,0,0,0,0,0}}},{0,{{0,0,0,101083,0,0,0,0,0}}}}}},
 };
 inline constexpr Application applications[]={
 {ProfileId::johnBarry,GenreScore,static_cast<WendungId>(30001),static_cast<WendungId>(30002),0,1u},
@@ -99,6 +100,8 @@ inline constexpr Application applications[]={
 {ProfileId::bernardHerrmann,GenreScore,static_cast<WendungId>(70076),static_cast<WendungId>(70057),18,0u},
 {ProfileId::bernardHerrmann,GenreScore,static_cast<WendungId>(70046),static_cast<WendungId>(70035),18,0u},
 {ProfileId::bernardHerrmann,GenreScore,static_cast<WendungId>(70013),static_cast<WendungId>(70016),19,1u},
+{ProfileId::howardShore,GenreScore,static_cast<WendungId>(100026),static_cast<WendungId>(100042),20,0u},
+{ProfileId::howardShore,GenreScore,static_cast<WendungId>(100013),static_cast<WendungId>(100040),20,0u},
 };
 inline constexpr bool xyOnly=true;
 inline constexpr double yWeight=0.49,zWeight=0.64,radiusRatio=0.25;

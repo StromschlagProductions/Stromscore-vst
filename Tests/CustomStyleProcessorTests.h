@@ -29,13 +29,13 @@ static int testCustomStyleProcessor(const char* snapshotDirectory){
  if(snapshotDirectory){juce::File folder(juce::String::fromUTF8(snapshotDirectory));folder.createDirectory();CHECK(p->saveCustomField(folder.getChildFile("BEST_OF_TEST.stromscore-field"),error));}
  auto q=std::make_unique<StromscoreProcessor>();CHECK(q->loadCustomField(saved,error));CHECK(q->customLibrary().fields.back().points.size()==8);saved.deleteFile();
  CHECK(q->customLibrary().favorites.size()==8);CHECK(p->customLibrary().fields.size()==1);
- setParam(*p,"komponist",8);CHECK(p->currentSettings().customField);
+ setParam(*p,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));CHECK(p->currentSettings().customField);
  for(int i=0;i<8;++i){const auto point=l.fields[0].points[i];setParam(*p,"faerbung",point.x);setParam(*p,"intensitaet",point.y);const auto a=run(*p,4,512);CHECK(!a.empty());CHECK(p->customMaterialInUse().id==point.material.id);
   auto moved=l;moved.fields[0].points[i].x=.49f;moved.fields[0].points[i].y=.49f;CHECK(p->replaceCustomLibrary(moved,error));setParam(*p,"faerbung",.49f);setParam(*p,"intensitaet",.49f);const auto b=run(*p,4,128);CHECK(a==b);
   CHECK(p->replaceCustomLibrary(l,error));
  }
  // Merely importing/selecting a silent field is not evidence of heard music.
- {auto silent=std::make_unique<StromscoreProcessor>();CHECK(silent->replaceCustomLibrary(l,error));setParam(*silent,"komponist",8);for(int role=1;role<=6;++role)setParam(*silent,("mute"+juce::String(role)).toRawUTF8(),1);run(*silent,2,512);CHECK(silent->recentIdeas().count==0&&!silent->rememberCurrent());}
+ {auto silent=std::make_unique<StromscoreProcessor>();CHECK(silent->replaceCustomLibrary(l,error));setParam(*silent,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));for(int role=1;role<=6;++role)setParam(*silent,("mute"+juce::String(role)).toRawUTF8(),1);run(*silent,2,512);CHECK(silent->recentIdeas().count==0&&!silent->rememberCurrent());}
  // Voronoi ties, exact point addresses and preserving manually placed points.
  auto field=l.fields[0];for(int i=0;i<8;++i){CHECK(nearest(field,field.points[i].x,field.points[i].y)==i);CHECK(region(field,i).size()>=3);}
  field.points[0].manual=true;const float x=field.points[0].x,y=field.points[0].y;distribute(field,true);CHECK(field.points[0].x==x&&field.points[0].y==y);for(int i=0;i<8;++i)CHECK(field.points[i].material.id==materials[i].id);
@@ -61,13 +61,13 @@ static int testCustomStyleProcessor(const char* snapshotDirectory){
  setParam(*q,"fahrt",0);
  auto description=juce::JSON::parse(q->customFieldDescription());CHECK(description.isObject()&&description["points"].size()==8&&description["roles"].size()==9);
  // Production control changes, field switches, swing, seek/loop and note ownership.
- for(int block:{128,1024}){auto moving=std::make_unique<StromscoreProcessor>();CHECK(moving->replaceCustomLibrary(l,error));setParam(*moving,"komponist",8);setParam(*moving,"aufbau",0);setParam(*moving,"melodie",1);setParam(*moving,"swing",.4f);
+ for(int block:{128,1024}){auto moving=std::make_unique<StromscoreProcessor>();CHECK(moving->replaceCustomLibrary(l,error));setParam(*moving,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));setParam(*moving,"aufbau",0);setParam(*moving,"melodie",1);setParam(*moving,"swing",.4f);
   FakeHost host;moving->setPlayHead(&host);moving->prepareToPlay(48000,block);juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(65536);Counts ledger;std::set<uint64_t> heard;
   const auto immutable=libraryState(moving->customLibrary()).toXmlString();
   const int control=12000,total=32*96000;int stage=-1;
   for(int at=0;at<total;){const int n=std::min({block,total-at,control-at%control});audio.setSize(2,n,false,false,true);const int step=at/96000;
    if(step!=stage){stage=step;const int point=(step/4)%8;setParam(*moving,"faerbung",l.fields[0].points[point].x);setParam(*moving,"intensitaet",l.fields[0].points[point].y);setParam(*moving,"unruhe",step%3*.45f);setParam(*moving,"dichte",step%2?.25f:1.f);setParam(*moving,"harmonyLock",step>=8&&step<12?1:0);
-    if(step==28)setParam(*moving,"komponist",0);if(step==30)setParam(*moving,"komponist",8);
+    if(step==28)setParam(*moving,"komponist",0);if(step==30)setParam(*moving,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));
     if(step==10)moving->requestInterpretation();if(step==14)moving->requestInterpretation(true);
     setParam(*moving,"mute5",step==16?1:0);setParam(*moving,"solo6",step==18?1:0);
     setParam(*moving,"padPattern",step>=24&&step<26?2:0);setParam(*moving,"bassPattern",step>=24&&step<26?3:0);
@@ -79,7 +79,7 @@ static int testCustomStyleProcessor(const char* snapshotDirectory){
  // Real controls and both themes; no loss of the square XY field.
  struct GuiSteps:juce::Timer{std::vector<std::function<void()>> steps;size_t index=0;void timerCallback()override{steps[index++]();if(index==steps.size()){stopTimer();juce::MessageManager::getInstance()->stopDispatchLoop();}}} sequence;
  std::array<std::unique_ptr<StromscoreProcessor>,2> uiProcessors;std::array<std::unique_ptr<juce::AudioProcessorEditor>,2> editors;
- for(int theme=0;theme<2;++theme){uiProcessors[theme]=std::make_unique<StromscoreProcessor>();auto* ui=uiProcessors[theme].get();CHECK(ui->replaceCustomLibrary(l,error));setParam(*ui,"komponist",8);ui->uiTheme.store(theme);editors[theme].reset(ui->createEditor());auto* editor=editors[theme].get();editor->setVisible(true);
+ for(int theme=0;theme<2;++theme){uiProcessors[theme]=std::make_unique<StromscoreProcessor>();auto* ui=uiProcessors[theme].get();CHECK(ui->replaceCustomLibrary(l,error));setParam(*ui,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));ui->uiTheme.store(theme);editors[theme].reset(ui->createEditor());auto* editor=editors[theme].get();editor->setVisible(true);
   auto* style=dynamic_cast<juce::ComboBox*>(drumFind(*editor,"komponist"));auto* remember=dynamic_cast<juce::TextButton*>(drumFind(*editor,"remember-idea"));auto* builder=dynamic_cast<juce::TextButton*>(drumFind(*editor,"custom-view-button"));CHECK(style&&style->getNumItems()==9&&style->getText()=="CUSTOM"&&remember&&builder);
   sequence.steps.push_back([=]{
    MoodPad* pad=nullptr;std::function<void(juce::Component&)> find=[&](juce::Component& c){if(auto* m=dynamic_cast<MoodPad*>(&c))pad=m;for(auto* child:c.getChildren())find(*child);};find(*editor);CHECK(pad&&pad->getWidth()==208&&pad->getHeight()==208&&pad->customField&&pad->customPoints.points.size()==8);

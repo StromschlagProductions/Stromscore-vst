@@ -13,7 +13,7 @@ static int testCustomJamProcessor(){
  }
  auto p=std::make_unique<StromscoreProcessor>();juce::String error;CHECK(p->loadCustomField(juce::File(STROMSCORE_TEST_SOURCE_DIR).getChildFile("docs/development/4.0/auftrag08/validation/BEST_OF_TEST.stromscore-field"),error));
  const auto l=p->customLibrary();const auto immutable=stromscore::customstyle::libraryState(l).toXmlString();CHECK(l.fields[l.active].points.size()==8);
- setParam(*p,"komponist",8);setParam(*p,"aufbau",0);setParam(*p,"unruhe",0);setParam(*p,"dichte",1);
+ setParam(*p,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));setParam(*p,"aufbau",0);setParam(*p,"unruhe",0);setParam(*p,"dichte",1);
  CHECK(p->apvts.getParameter("customUnruhe")->getText(.525f,32)=="90.5");
  CHECK(std::abs(p->apvts.getParameter("customUnruhe")->getValueForText("90.5")-.525f)<.0001f);
  CHECK(std::abs(p->apvts.getParameter("customUnruhe")->getValueForText("90,5")-.525f)<.0001f);
@@ -25,7 +25,7 @@ static int testCustomJamProcessor(){
  CHECK(changed>0); // Actual automatic plugin output, no forced catalog index.
  setParam(*p,"customUnruhe",.73f);setParam(*p,"unruhe",.24f);p->customJam=true;
  juce::MemoryBlock state;p->getStateInformation(state);StromscoreProcessor q;q.setStateInformation(state.getData(),int(state.getSize()));CHECK(q.customJam.load()&&q.currentSettings().customUnrest==.73f&&q.currentSettings().z==.24f);
- setParam(q,"komponist",0);CHECK(q.currentSettings().z==.24f&&q.currentSettings().customUnrest==.73f);setParam(q,"komponist",8);
+ setParam(q,"komponist",0);CHECK(q.currentSettings().z==.24f&&q.currentSettings().customUnrest==.73f);setParam(q,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));
  // New additive LIVE command never aliases z; rejection remains atomic.
  const auto live=q.liveState();CHECK(live["capabilities"]["customUnrest"]==juce::var(true));
  // Positive performance changes and seek/loop while the real transport keeps running.
@@ -74,7 +74,7 @@ static int testCustomJamGui(const char* directory){
     steps.push_back([this]{CHECK(!canvas()->jam&&find("custom-add")->isEnabled()&&find("custom-new-field")->isEnabled());CHECK(stromscore::customstyle::libraryState(p->customLibrary()).toXmlString()==before);mouse.click(*find("custom-close"));});steps.push_back([]{});
     steps.push_back([this]{MoodPad* pad=nullptr;std::function<void(juce::Component&)> scan=[&](juce::Component& c){if(auto* m=dynamic_cast<MoodPad*>(&c))pad=m;for(auto* child:c.getChildren())scan(*child);};scan(*editor);CHECK(pad&&std::abs(pad->z-.8f)<.001f);setParam(*p,"komponist",0);});steps.push_back([]{});
     steps.push_back([this]{CHECK(p->currentSettings().z==.23f);ChordDisplay* bars=nullptr;std::function<void(juce::Component&)> scan=[&](juce::Component& c){if(auto* b=dynamic_cast<ChordDisplay*>(&c))bars=b;for(auto* child:c.getChildren())scan(*child);};scan(*editor);CHECK(bars);
-     bars->onBarStart(2);setParam(*p,"komponist",8);bars->onBar(2,.31f);bars->onBarEnd(2);CHECK(p->currentSettings().z==.31f&&p->currentSettings().customUnrest==.8f);
+     bars->onBarStart(2);setParam(*p,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));bars->onBar(2,.31f);bars->onBarEnd(2);CHECK(p->currentSettings().z==.31f&&p->currentSettings().customUnrest==.8f);
      hostRunning=false;host.playing=false;midi.clear();p->processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);p->setPlayHead(nullptr);editor.reset();p.reset();});
    }startTimer(250);
   }

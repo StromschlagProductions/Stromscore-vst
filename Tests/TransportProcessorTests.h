@@ -15,7 +15,7 @@ static int testTransportProcessor(){
  }
  // Public Custom document and actual UI performance mode share transport rules.
  for(bool jam:{false,true}){auto p=std::make_unique<StromscoreProcessor>();juce::String error;CHECK(p->loadCustomField(juce::File(STROMSCORE_TEST_SOURCE_DIR).getChildFile("docs/development/4.0/auftrag08/validation/BEST_OF_TEST.stromscore-field"),error));p->customJam=jam;
-  setParam(*p,"komponist",8);setParam(*p,"aufbau",0);FakeHost h;h.bpm=100;h.numerator=4;h.denominator=4;p->setPlayHead(&h);p->prepareToPlay(48000,480);juce::AudioBuffer<float>a(2,480);juce::MidiBuffer m;Counts c;
+  setParam(*p,"komponist",static_cast<float>(stromscore::composition::customStyleIndex));setParam(*p,"aufbau",0);FakeHost h;h.bpm=100;h.numerator=4;h.denominator=4;p->setPlayHead(&h);p->prepareToPlay(48000,480);juce::AudioBuffer<float>a(2,480);juce::MidiBuffer m;Counts c;
   auto run=[&](bool playing,double at,int n=480){h.playing=playing;h.ppq=at;a.setSize(2,n);m.clear();p->processBlock(a,m);collect(m,c);CHECK(!c.broken);};
   for(int at=0;at<12*28800;at+=480)run(true,at/28800.);auto id=p->customInUse.load();CHECK(id);run(false,12);run(true,12,1);CHECK(p->customInUse.load()==id&&p->sceneBar.load()==3);run(false,12+1./28800.);run(false,0);run(true,0,1);CHECK(p->customInUse.load()==id&&p->chordIndex.load()==0);
   run(false,1./28800.);CHECK(c.ons==c.offs);p->setPlayHead(nullptr);
