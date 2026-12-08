@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Independent, read-only audit of all original Shore phase-2 data (no supplied code execution)."""
+from pathlib import Path
+import json, struct, hashlib, collections
+ROOT=Path(__file__).resolve().parents[2]
+DIR=ROOT/'docs/research/howard-shore'
+DATA=DIR/'canonical-phase2/daten'
+def read(name):return json.loads((DATA/(name+'.json')).read_text(encoding='utf-8'))
+IV={'M':[0,4,7],'m':[0,3,7],'5':[0,7],'sus2':[0,2,7],'sus4':[0,5,7],'add9':[0,2,4,7],'madd9':[0,2,3,7],'maj7':[0,4,7,11],'m7':[0,3,7,10],'7':[0,4,7,10],'7sus4':[0,5,7,10],'m6':[0,3,7,9],'M6':[0,4,7,9],'mMaj7':[0,3,7,11],'o':[0,3,6],'o7':[0,3,6,9],'ø7':[0,3,6,10],'aug':[0,4,8],'tt':[0,6]}
+def chord(code):
+ main,*bass=code.split('/');r,q=main.split(':');r=int(r);return {(r+n)%12 for n in IV[q]},int(bass[0])if bass else r
+
+def smf(path):
+ raw=path.read_bytes();assert raw[:4]==b'MThd';headlen=int.from_bytes(raw[4:8],'big');fmt,tracks,ppq=struct.unpack('>HHH',raw[8:14]);assert ppq>0 and ppq<32768
+ p=8+headlen;ons=offs=0;last=0
+ for track in range(tracks):
+  assert raw[p:p+4]==b'MTrk';size=int.from_bytes(raw[p+4:p+8],'big');b=raw[p+8:p+8+size];p+=8+size;i=0;t=0;run=0;open_=collections.Counter()
+  def var():
+   nonlocal i
+   v=0
+   while True:
+    c=b[i];i+=1;v=(v<<7)|(c&127)
+    if c<128:return v
+  while i<len(b):
+   t+=var();status=b[i]
+   if status>=128:i+=1
+   else:status=run
+   if status==255:
+    i+=1;n=var();i+=n;continue
+   if status in (240,247):
+    n=var();i+=n;continue
+   run=status;kind=status>>4;ch=status&15;n=1 if kind in (12,13)else 2;d=b[i:i+n];i+=n
+   if kind==9 and d[1]:ons+=1;open_[ch,d[0]]+=1
+   elif kind==8 or(kind==9 and not d[1]):offs+=1;assert open_[ch,d[0]]>0,(path,t,ch,d[0]);open_[ch,d[0]]-=1
+  assert not any(open_.values()),path;last=max(last,t)
+ assert p==len(raw)and ons==offs
+ return dict(file=path.relative_to(DIR).as_posix(),ppq=ppq,note_ons=ons,last_tick=last,sha256=hashlib.sha256(raw).hexdigest())
+
+def audit():
+ H=read('harmonische_modelle')['modelle'];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive'];MF=read('morphing');records=[];errors=[]
+ types=json.loads((ROOT/'data/harmony/chord_types.json').read_text())['types'];sets={tuple(sorted({i%12 for i in t['intervals']})):t['id']for t in types}
+ def row(id,category,status,reason,**kw):records.append(dict(id='HS-'+id,category=category,status=status,reason=reason,**kw))
+ for h in H:
+  why=[];t=0;ct=[]
+  for c in h['akkorde']:
+   assert c['start_viertel']==t,(h['id'],t);t+=c['dauer_viertel'];assert c['dauer_viertel']>0
+   pcs=set(c['tonklassen']);assert pcs=={n%12 for n in c['voicing_ober']};assert c['voicing_bass']%12==c['bass_tonklasse'];assert c['voicing_bass']<min(c['voicing_ober'])
+   if c['qualitaet']not in ('CL','POLY'):assert pcs=={(c['grundton']+n)%12 for n in IV[c['qualitaet']]},c
+   rel=tuple(sorted({(n-c['grundton'])%12 for n in pcs}));ct.append(sets.get(rel))
+   if rel not in sets:why.append('No exact engine chord definition '+str(rel))
+   if c['dauer_viertel']%4:why.append('Sub-bar harmony duration requires a separate harmonic-time extension; not rounded')
+   if len(c['voicing_ober'])>6:why.append('Voicing exceeds six voices')
+  assert t==h['periode_takte']*4
+  if h['additive_toene']:why.append('Exact additive-entry object requires source-time polyphonic construction')
+  if any(c['qualitaet']=='POLY'for c in h['akkorde']):why.append('Two independently voiced harmonic components must remain separate')
+  status='bounded_projection'if not why else 'extension_required'
+  row(h['id'],'harmony',status,'; '.join(dict.fromkeys(why))or'Exact whole-bar period, PC sets, explicit bass and authored voicing fit existing catalog/layer performer. Multiple pedal tones remain an explicit additional requirement.',xy=[h['x'],h['y']],period_quarters=t,chord_types=ct,slots=len(ct),pedals=h['pedal_tonklassen'])
+ for r in R:
+  funcs=set();periods={};lanes={};why=[]
+  for role,notes in r['spuren'].items():
+   per=r['spur_perioden'].get(role,r['periode_schritte']);periods[role]=per*3840//r['raster_pro_takt'];last=0
+   for n in notes:
+    assert 0<=n['einsatz']<per and 0<n['dauer']<=per-n['einsatz']and 1<=n['velocity']<=127
+    if role!='Drums':assert n['einsatz']>=last;last=n['einsatz']+n['dauer']
+    funcs.add(n['tonfunktion'])
+   lanes[role]=len(notes)
+  if 'NX'in funcs:why.append('NX diatonic/chromatic target semantics need explicit source decision; no arbitrary replacement')
+  if 'V-'in funcs:why.append('Voicing subset consumer needed; not replaced by full chord')
+  if any(k.startswith('DR:')for k in funcs):why.append('Drum event orchestration must use existing drum contract; no automatic role-to-note assignment')
+  if 'P'in funcs:why.append('Independent multi-pedal source must be verified before binding')
+  row(r['id'],'rhythm','bounded_projection'if not why else 'partially_usable','; '.join(why)or'Complete finite event period fits layer/sequence contract; authored upper-voice and bass-relative pitch semantics need bounded shared mapping.',period_ticks=periods,lanes=lanes,functions=sorted(funcs))
+ for m in M:
+  why=[];nonchord=[];last=0
+  for i,n in enumerate(m['noten']):
+   a=n['einsatz'];end=a+n['dauer'];assert last<=a<end<=m['laenge_schritte'];last=end
+   for c in m['stuetzakkorde']:
+    if a<c['einsatz']+c['dauer']and end>c['einsatz']:
+     pcs,_=chord(c['akkord'])
+     if n['offset']%12 not in pcs:nonchord.append(dict(note=i+1,chord=c['akkord'],pitch=n['offset'],from_step=max(a,c['einsatz']),to_step=min(end,c['einsatz']+c['dauer'])))
+  if len(m['noten'])>8:why.append('Complete motif exceeds immutable eight-note memory; no truncation')
+  if m['raster_pro_takt']!=16:why.append('Current authored motif entry uses sixteenths; triplet identity needs shared entry extension')
+  if m['rolle']not in ('Hauptmelodie','Gegenstimme'):why.append('Source asks for '+m['rolle']+'; do not silently reassign to main melody')
+  contexts={c['akkord']for c in m['stuetzakkorde']}
+  if len(contexts)>2:why.append('More than two distinct authored harmony contexts need bounded source-context extension')
+  row(m['id'],'motif','bounded_projection'if not why else 'partially_usable','; '.join(why)or'Complete short motif fits common authored memory; source-scoped non-chord pitches must be checked against the actual performed harmonic timeline.',notes=len(m['noten']),span_ticks=m['laenge_schritte']*3840//m['raster_pro_takt'],time_resolved_nonchord_segments=nonchord,xy=m['xy'])
+ ids={h['id']for h in H}
+ for f in MF['familien']:
+  assert f['von']in ids and f['nach']in ids
+  for state in f['zustaende']:
+   pcs,b=chord(state['code'])if not any(x in state['code']for x in ('CL','POLY'))else(set(n%12 for n in state['ober']),state['bass']%12)
+   assert pcs==set(n%12 for n in state['ober'])and b==state['bass']%12,f['id']
+  row(f['id'],'morph','review_required','Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.',source=f['von'],target=f['nach'],states=len(f['zustaende']))
+ for category,key in [('intensity_chain','intensitaetsleitern'),('rhythm_chain','rhythmus_morphs')]:
+  for x in MF[key]:row(x['id'],category,'data_reference','Musical relationship only; never compulsory timed progression. Existing XY selection and performer remain authoritative.')
+ for x in read('motive')['operatoren']:row(x['id'],'motif_operator','review_required','Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.',description=x)
+ for x in read('unruhe')['operatoren']:row(x['id'],'unrest_operator','review_required','Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.',description=x)
+ for id,x in read('texturprofile').items():row(id,'texture','data_reference','Interpretation preference, not per-event quota or blanket role ban.',description=x)
+ midi=[smf(p)for p in sorted((DIR/'canonical-phase2/midi').rglob('*.mid'))];assert len(midi)==178
+ assert len({r['id']for r in records})==len(records)
+ out=dict(reference='558b1426a07081bac629f61941f4909fbc90e5cc',method='Independent explicit interval theory, complete duration/pitch/role inspection and SMF decoding; no original package scripts imported or executed.',counts=dict(collections.Counter(r['category']for r in records)),records=records,midi=midi,limitations=['No original-score similarity check possible without comparison corpus.','Musical character remains provisional until hearing.','Package Gaussian coverage is not engine selection coverage.'])
+ (DIR/'TECHNICAL_INVENTORY.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+ print(out['counts']);print(collections.Counter((r['category'],r['status'])for r in records));print('SMF',len(midi),'notes',sum(m['note_ons']for m in midi))
+if __name__=='__main__':audit()
