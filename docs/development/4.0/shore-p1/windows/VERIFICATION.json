@@ -1,0 +1,30 @@
+{
+  "build_commit": "ec88b9ce9877ec92c142482d4102574e23e46ff4",
+  "run_id": 48016608852,
+  "conclusion": "success",
+  "source_tree": "c49d8503fe31b0189ba07e2970561adeab1c2ffc",
+  "data_tree": "8114107a48dfaf3e385a93445e82386ccfa22fde",
+  "runtime_source_identical_to": "1a5a358",
+  "ctests": 72,
+  "ctests_failed": 0,
+  "ctests_skipped": 0,
+  "live_groups_passed": 9,
+  "package_checker_tests_passed": 7,
+  "pluginval_strictness": 8,
+  "pluginval": "SUCCESS",
+  "package": "Stromscore-v4.0-DEV-ec88b9c-Windows-VST3.zip",
+  "sha256": "c70b5b63da32e7ec05fef0456fd946edbe6c4650f2f6aeebf6b1029f23971ff8",
+  "downloaded_package_crc_layout_amd64_version_checksum_verified": true,
+  "artifact_id": 16149223688,
+  "download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48016608852/artifacts/16149223688",
+  "release": "skipped",
+  "old_profile_midi_cc_control_pairs": 32,
+  "custom_byte_exact_control_pairs": 4,
+  "new_shore_repeated_128_bar_scenarios": 6,
+  "limitations": [
+    "Musical hearing acceptance pending",
+    "Rare Linux timing outliers and startup load remain open",
+    "Authored source figures/motifs use existing 4/4 contract; other meters use common fallback",
+    "Not all 26 imported motifs naturally observed"
+  ]
+}

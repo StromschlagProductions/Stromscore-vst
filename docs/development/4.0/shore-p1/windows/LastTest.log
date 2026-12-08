@@ -1,0 +1,1535 @@
+Start testing: Dec 08 08:20 Coordinated Universal Time
+----------------------------------------------------------
+5/138 Testing: MorriconeTransitions
+5/138 Test: MorriconeTransitions
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MorriconeTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MorriconeTransitions" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Morricone: 14 sources x 12 keys, physical holds, colour, claims, transport, manual/capability fallbacks passed
+<end of output>
+Test time =   0.95 sec
+----------------------------------------------------------
+Test Passed.
+"MorriconeTransitions" end time: Dec 08 08:20 Coordinated Universal Time
+"MorriconeTransitions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/138 Testing: Goldsmith
+6/138 Test: Goldsmith
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/GoldsmithTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Goldsmith" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Goldsmith: automatic production, 12 keys, exact scoped foreign component, ranges, blocks, jumps, odd meters, manual settings, note balance and no allocations passed
+<end of output>
+Test time =   2.72 sec
+----------------------------------------------------------
+Test Passed.
+"Goldsmith" end time: Dec 08 08:20 Coordinated Universal Time
+"Goldsmith" time elapsed: 00:00:02
+----------------------------------------------------------
+
+8/138 Testing: DarkSynth
+8/138 Test: DarkSynth
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DarkSynthTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"DarkSynth" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Dark Synth production TU/AR/KB/LB/GS 84/1248/420/24/336; independent periods, ranges, ownership and memory passed
+<end of output>
+Test time =   0.95 sec
+----------------------------------------------------------
+Test Passed.
+"DarkSynth" end time: Dec 08 08:20 Coordinated Universal Time
+"DarkSynth" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/138 Testing: IndependentSequences
+13/138 Test: IndependentSequences
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/SequenceTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"IndependentSequences" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Production LB/KB/AR/GS 1/32/36/36
+Shared independent figures: full cycles, 12 keys, transport, ownership, manual/Follow, meters and block sizes passed
+<end of output>
+Test time =   0.87 sec
+----------------------------------------------------------
+Test Passed.
+"IndependentSequences" end time: Dec 08 08:20 Coordinated Universal Time
+"IndependentSequences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/138 Testing: BassTransitions
+14/138 Test: BassTransitions
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/BassTransitionTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"BassTransitions" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Bass handovers: phase, whole-cell completion, urgency, reversal, conflict, routing, range, transport, ownership and block partitions passed
+<end of output>
+Test time =   3.78 sec
+----------------------------------------------------------
+Test Passed.
+"BassTransitions" end time: Dec 08 08:20 Coordinated Universal Time
+"BassTransitions" time elapsed: 00:00:03
+----------------------------------------------------------
+
+15/138 Testing: MaterialHandovers
+15/138 Test: MaterialHandovers
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MaterialHandoverTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MaterialHandovers" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Material handover: metric deadlines, physical ties, finite polyphony, twelve keys, odd meters, swing, blocks, controls, stop/seek and eight styles passed
+<end of output>
+Test time =   2.18 sec
+----------------------------------------------------------
+Test Passed.
+"MaterialHandovers" end time: Dec 08 08:20 Coordinated Universal Time
+"MaterialHandovers" time elapsed: 00:00:02
+----------------------------------------------------------
+
+16/138 Testing: RoleReentry
+16/138 Test: RoleReentry
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/RoleReentryTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"RoleReentry" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Held reentry: all eight styles, Mute/Solo, routing, manual patterns, mid-chord CUSTOM, chase/loop/restart, no allocations and continued pending accompaniment passed
+<end of output>
+Test time =   0.23 sec
+----------------------------------------------------------
+Test Passed.
+"RoleReentry" end time: Dec 08 08:20 Coordinated Universal Time
+"RoleReentry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/138 Testing: HarmonicResponsiveness
+17/138 Test: HarmonicResponsiveness
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/HarmonicResponsivenessTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"HarmonicResponsiveness" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Harmonic responsiveness: musical entries, autonomous/restart, eight styles, twelve keys, odd meters, swing, seek/loop, balanced ownership, allocation-free blocks and partition invariance passed
+<end of output>
+Test time =  30.21 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonicResponsiveness" end time: Dec 08 08:20 Coordinated Universal Time
+"HarmonicResponsiveness" time elapsed: 00:00:30
+----------------------------------------------------------
+
+18/138 Testing: MusicalOpening
+18/138 Test: MusicalOpening
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalOpeningTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalOpening" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Musical opening: eight styles, Y0-20, extreme unrest, exact gates, Hold, keys, jumps, allocations and block partitions passed
+<end of output>
+Test time =   6.37 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalOpening" end time: Dec 08 08:20 Coordinated Universal Time
+"MusicalOpening" time elapsed: 00:00:06
+----------------------------------------------------------
+
+19/138 Testing: TransportHarmonyAnchor
+19/138 Test: TransportHarmonyAnchor
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/TransportRestartTests.exe" "anchor"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"TransportHarmonyAnchor" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Transport anchors: 1536 future entries repaired; 8 valid entries retained; keys, eighth meters, warm jumps, Stop/Play, Hold, prefix and pre-roll passed
+<end of output>
+Test time =   4.81 sec
+----------------------------------------------------------
+Test Passed.
+"TransportHarmonyAnchor" end time: Dec 08 08:20 Coordinated Universal Time
+"TransportHarmonyAnchor" time elapsed: 00:00:04
+----------------------------------------------------------
+
+20/138 Testing: TransportChaseContext
+20/138 Test: TransportChaseContext
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/TransportRestartTests.exe" "context"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"TransportChaseContext" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Transport chase context: 768 contexts, actual next chord and byte-identical cold/dirty/reset note+CC windows passed
+<end of output>
+Test time =   1.54 sec
+----------------------------------------------------------
+Test Passed.
+"TransportChaseContext" end time: Dec 08 08:20 Coordinated Universal Time
+"TransportChaseContext" time elapsed: 00:00:01
+----------------------------------------------------------
+
+21/138 Testing: TransportSemantics
+21/138 Test: TransportSemantics
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/TransportSemanticsTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"TransportSemantics" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Transport pause: eight styles preserve scene, material, motifs and learned experience; build continues
+Transport starts: arbitrary host position, full first chord, Home identity without new seed, style and key changes, eighth meters and swing passed
+Transport intent: valid XYZ material retained; unsuitable old context re-enters at opening; known seek uses scene-relative harmony
+Transport determinism, block partitions and complete note ownership passed
+<end of output>
+Test time =   0.63 sec
+----------------------------------------------------------
+Test Passed.
+"TransportSemantics" end time: Dec 08 08:20 Coordinated Universal Time
+"TransportSemantics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/138 Testing: BarryLowerField
+22/138 Test: BarryLowerField
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/BarryLowerFieldTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"BarryLowerField" start time: Dec 08 08:20 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Barry V9: six profile anchors, four preference changes; 46 original IDs/chords/bass/durations/colours retained
+Barry release scope: stationary versus all multi-chord catalogue entries, all eight styles, no XY gesture, Hold, Custom, automatic mode and local fade checked
+Barry actual MIDI: twelve keys, field gestures, stopped release, warm loop/seek, bass Mute, Hold, deterministic partitions and no allocations/hanging claims passed
+<end of output>
+Test time =   7.47 sec
+----------------------------------------------------------
+Test Passed.
+"BarryLowerField" end time: Dec 08 08:21 Coordinated Universal Time
+"BarryLowerField" time elapsed: 00:00:07
+----------------------------------------------------------
+
+23/138 Testing: BarryRhythmCache
+23/138 Test: BarryRhythmCache
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/BarryRhythmCacheTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"BarryRhythmCache" start time: Dec 08 08:21 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Barry cache: fresh XYZ choice including null, independent axes, twelve keys, unchanged phase/entry/identity and allocation-free selection passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BarryRhythmCache" end time: Dec 08 08:21 Coordinated Universal Time
+"BarryRhythmCache" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/138 Testing: BarryMorph
+24/138 Test: BarryMorph
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/BarryMorphTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"BarryMorph" start time: Dec 08 08:21 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Barry morph: natural field access, all keys, 32 seeds, reverse/fast/exits, foreground/ranges, no allocations, partition invariance, stop/seek/loop, unchanged other styles/H10-H26/meters passed
+<end of output>
+Test time =   4.98 sec
+----------------------------------------------------------
+Test Passed.
+"BarryMorph" end time: Dec 08 08:21 Coordinated Universal Time
+"BarryMorph" time elapsed: 00:00:04
+----------------------------------------------------------
+
+25/138 Testing: MusicalMorphUnrest
+25/138 Test: MusicalMorphUnrest
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalMorphUnrestTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalMorphUnrest" start time: Dec 08 08:21 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Musical morph unrest: complete XY-map independent of Z; both AUTO families in all twelve keys at Z 0/30/60/80/100; reverse/jump/corner/transport/blocks; exact existing deadline, native colour/extreme execution, manual/Follow, physical ownership and allocation guards passed
+<end of output>
+Test time =   5.18 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalMorphUnrest" end time: Dec 08 08:21 Coordinated Universal Time
+"MusicalMorphUnrest" time elapsed: 00:00:05
+----------------------------------------------------------
+
+26/138 Testing: MusicalMorphM3
+26/138 Test: MusicalMorphM3
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalMorphM3Tests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalMorphM3" start time: Dec 08 08:21 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M3 colour and AUTO texture fields: twelve keys, suffix-only third, bright ninth/seventh and added #11, reverse/jump, Z0/50/100, blocks, physical ownership and manual Bass passed
+<end of output>
+Test time =  40.37 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalMorphM3" end time: Dec 08 08:21 Coordinated Universal Time
+"MusicalMorphM3" time elapsed: 00:00:40
+----------------------------------------------------------
+
+27/138 Testing: MusicalMorphM4
+27/138 Test: MusicalMorphM4
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalMorphM4Tests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalMorphM4" start time: Dec 08 08:21 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M4 actual held tonic over source changes and reversed ninth path: twelve keys passed
+application 15 reached=1 played=1
+application 16 reached=1 played=1
+application 17 reached=1 played=1
+application 18 reached=1 played=1
+application 19 reached=1 played=1
+application 20 reached=1 played=1
+application 21 reached=1 played=1
+application 22 reached=1 played=1
+application 23 reached=1 played=1
+application 24 reached=1 played=1
+application 25 reached=1 played=1
+application 26 reached=1 played=1
+application 27 reached=1 played=1
+application 28 reached=1 played=1
+application 29 reached=1 played=1
+application 30 reached=1 played=1
+M4 actual natural field routes, twelve keys, reverse/jump, Z0/50/100, blocks, stop/seek/loop-shaped jumps, deterministic physical ledger and no allocation passed
+<end of output>
+Test time =  28.16 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalMorphM4" end time: Dec 08 08:22 Coordinated Universal Time
+"MusicalMorphM4" time elapsed: 00:00:28
+----------------------------------------------------------
+
+28/138 Testing: MusicalTransitionData
+28/138 Test: MusicalTransitionData
+Command: "C:/hostedtoolcache/windows/Python/3.15.2/x64/python3.exe" "D:/a/Stromscore-vst/Stromscore-vst/Tests/MusicalTransitionDataTests.py"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalTransitionData" start time: Dec 08 08:22 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+....................................................
+----------------------------------------------------------------------
+Ran 52 tests in 1.954s
+
+OK
+<end of output>
+Test time =   2.24 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalTransitionData" end time: Dec 08 08:22 Coordinated Universal Time
+"MusicalTransitionData" time elapsed: 00:00:02
+----------------------------------------------------------
+
+29/138 Testing: Alternatives_baseline
+29/138 Test: Alternatives_baseline
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe" "baseline"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Alternatives_baseline" start time: Dec 08 08:22 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative baseline passed; no audio allocations, balanced ownership
+<end of output>
+Test time =   0.94 sec
+----------------------------------------------------------
+Test Passed.
+"Alternatives_baseline" end time: Dec 08 08:22 Coordinated Universal Time
+"Alternatives_baseline" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/138 Testing: Alternatives_decisions
+30/138 Test: Alternatives_decisions
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe" "decisions"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Alternatives_decisions" start time: Dec 08 08:22 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+style=0 xyz=0.08,0.02,0 decisions=0 history=0
+style=0 xyz=0.95,0.02,0.95 decisions=0 history=0
+style=0 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=0 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=0 xyz=0.8,0.9,0.9 decisions=0 history=0
+style=1 xyz=0.08,0.02,0 decisions=0 history=0
+style=1 xyz=0.95,0.02,0.95 decisions=3 history=1
+style=1 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=1 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=1 xyz=0.8,0.9,0.9 decisions=3 history=1
+style=2 xyz=0.08,0.02,0 decisions=3 history=1
+style=2 xyz=0.95,0.02,0.95 decisions=0 history=0
+style=2 xyz=0.2,0.4,0.3 decisions=1 history=1
+style=2 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=2 xyz=0.8,0.9,0.9 decisions=0 history=0
+style=3 xyz=0.08,0.02,0 decisions=0 history=0
+style=3 xyz=0.95,0.02,0.95 decisions=3 history=1
+style=3 xyz=0.2,0.4,0.3 decisions=0 history=0
+style=3 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=3 xyz=0.8,0.9,0.9 decisions=0 history=0
+style=4 xyz=0.08,0.02,0 decisions=0 history=0
+style=4 xyz=0.95,0.02,0.95 decisions=2 history=0
+style=4 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=4 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=4 xyz=0.8,0.9,0.9 decisions=3 history=1
+style=5 xyz=0.08,0.02,0 decisions=3 history=1
+style=5 xyz=0.95,0.02,0.95 decisions=0 history=0
+style=5 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=5 xyz=0.45,0.75,0.65 decisions=3 history=1
+style=5 xyz=0.8,0.9,0.9 decisions=0 history=0
+style=6 xyz=0.08,0.02,0 decisions=0 history=0
+style=6 xyz=0.95,0.02,0.95 decisions=0 history=0
+style=6 xyz=0.2,0.4,0.3 decisions=0 history=0
+style=6 xyz=0.45,0.75,0.65 decisions=2 history=2
+style=6 xyz=0.8,0.9,0.9 decisions=2 history=0
+style=7 xyz=0.08,0.02,0 decisions=3 history=1
+style=7 xyz=0.95,0.02,0.95 decisions=0 history=0
+style=7 xyz=0.2,0.4,0.3 decisions=3 history=1
+style=7 xyz=0.45,0.75,0.65 decisions=2 history=0
+style=7 xyz=0.8,0.9,0.9 decisions=0 history=0
+Alternative decisions passed; no audio allocations, balanced ownership
+<end of output>
+Test time =   9.64 sec
+----------------------------------------------------------
+Test Passed.
+"Alternatives_decisions" end time: Dec 08 08:22 Coordinated Universal Time
+"Alternatives_decisions" time elapsed: 00:00:09
+----------------------------------------------------------
+
+31/138 Testing: Alternatives_constraints
+31/138 Test: Alternatives_constraints
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe" "constraints"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Alternatives_constraints" start time: Dec 08 08:22 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative constraints passed; no audio allocations, balanced ownership
+<end of output>
+Test time =  34.83 sec
+----------------------------------------------------------
+Test Passed.
+"Alternatives_constraints" end time: Dec 08 08:23 Coordinated Universal Time
+"Alternatives_constraints" time elapsed: 00:00:34
+----------------------------------------------------------
+
+32/138 Testing: Alternatives_lifecycle
+32/138 Test: Alternatives_lifecycle
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AlternativeTests.exe" "lifecycle"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Alternatives_lifecycle" start time: Dec 08 08:23 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative lifecycle passed; no audio allocations, balanced ownership
+<end of output>
+Test time =  10.98 sec
+----------------------------------------------------------
+Test Passed.
+"Alternatives_lifecycle" end time: Dec 08 08:23 Coordinated Universal Time
+"Alternatives_lifecycle" time elapsed: 00:00:10
+----------------------------------------------------------
+
+33/138 Testing: AutonomousSelection
+33/138 Test: AutonomousSelection
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/AutonomyTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"AutonomousSelection" start time: Dec 08 08:23 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+0: all 48 anchors accessible; all three obsolete controls irrelevant; block invariant
+1: all 46 anchors accessible; all three obsolete controls irrelevant; block invariant
+2: all 54 anchors accessible; all three obsolete controls irrelevant; block invariant
+3: all 49 anchors accessible; all three obsolete controls irrelevant; block invariant
+4: all 14 anchors accessible; all three obsolete controls irrelevant; block invariant
+5: all 94 anchors accessible; all three obsolete controls irrelevant; block invariant
+6: all 63 anchors accessible; all three obsolete controls irrelevant; block invariant
+7: all 39 anchors accessible; all three obsolete controls irrelevant; block invariant
+<end of output>
+Test time =   0.73 sec
+----------------------------------------------------------
+Test Passed.
+"AutonomousSelection" end time: Dec 08 08:23 Coordinated Universal Time
+"AutonomousSelection" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/138 Testing: HarmonyLock
+34/138 Test: HarmonyLock
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/HarmonyLockTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"HarmonyLock" start time: Dec 08 08:23 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+8 styles x12 keys: frozen actual harmony under full XYZ movement, full component identity, balanced MIDI, no callback allocations, fresh restore/unlock passed
+<end of output>
+Test time =  10.27 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonyLock" end time: Dec 08 08:23 Coordinated Universal Time
+"HarmonyLock" time elapsed: 00:00:10
+----------------------------------------------------------
+
+35/138 Testing: MusicalMorphM5
+35/138 Test: MusicalMorphM5
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalMorphM5Tests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalMorphM5" start time: Dec 08 08:23 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M5 profile=0 application=31 reached=1 played=1
+M5 profile=0 application=32 reached=1 played=1
+M5 profile=0 application=33 reached=1 played=1
+M5 profile=0 application=34 reached=1 played=1
+M5 profile=0 application=35 reached=1 played=1
+M5 profile=0 application=36 reached=1 played=1
+M5 profile=3 application=37 reached=1 played=1
+M5 profile=3 application=38 reached=1 played=1
+M5 profile=3 application=39 reached=1 played=1
+M5 profile=3 application=40 reached=1 played=1
+M5 profile=3 application=41 reached=1 played=1
+M5 profile=3 application=42 reached=1 played=1
+M5 profile=7 application=43 reached=1 played=1
+M5 profile=7 application=44 reached=1 played=1
+M5 profile=7 application=45 reached=1 played=1
+M5 profile=7 application=46 reached=1 played=1
+M5 profile=7 application=47 reached=1 played=1
+M5 profile=7 application=48 reached=1 played=1
+M5 profile=6 application=49 reached=1 played=1
+M5 profile=6 application=50 reached=1 played=1
+M5 profile=6 application=51 reached=1 played=1
+M5 profile=6 application=52 reached=1 played=1
+M5 profile=6 application=53 reached=1 played=1
+M5 profile=6 application=54 reached=1 played=1
+M5 profile=2 application=55 reached=1 played=1
+M5 profile=2 application=56 reached=1 played=1
+M5 profile=2 application=57 reached=1 played=1
+M5 profile=2 application=58 reached=1 played=1
+M5 profile=2 application=59 reached=1 played=1
+M5 profile=2 application=60 reached=1 played=1
+M5 profile=2 application=61 reached=1 played=1
+M5 profile=8 application=62 reached=1 played=1
+M5 profile=8 application=63 reached=1 played=1
+M5: actual natural routes, twelve keys, full-cycle sources, reverse/jump, Z0/50/100, blocks, manual/Follow, transport, balanced physical ledger, no audio allocation passed
+<end of output>
+Test time =  70.67 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalMorphM5" end time: Dec 08 08:24 Coordinated Universal Time
+"MusicalMorphM5" time elapsed: 00:01:10
+----------------------------------------------------------
+
+36/138 Testing: MusicalMorphM5WarmSeek
+36/138 Test: MusicalMorphM5WarmSeek
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalMorphM5Tests.exe" "warm"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalMorphM5WarmSeek" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+before 91321 origin=8640
+before 91023 origin=8640
+after 91321 origin=3840
+after 91023 origin=3840
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalMorphM5WarmSeek" end time: Dec 08 08:24 Coordinated Universal Time
+"MusicalMorphM5WarmSeek" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/138 Testing: CustomCaptureRecency
+37/138 Test: CustomCaptureRecency
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/CustomCaptureRecencyTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"CustomCaptureRecency" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+actual latest LF=16.375 KF=16 LB=17 KB=16 remembered pad=1 bass=1
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"CustomCaptureRecency" end time: Dec 08 08:24 Coordinated Universal Time
+"CustomCaptureRecency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/138 Testing: PlanningQueryNeutrality
+38/138 Test: PlanningQueryNeutrality
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/PlanningQueryTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"PlanningQueryNeutrality" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+96 style/key contexts and 24 warm 32-bar contexts: immutable binding indices, dynamic policy fallback, identical repeated onset/result/full-state checks, read-only scratch, settings isolation, copied-generator ownership, per-query retirement and guarded generator process passed
+<end of output>
+Test time =   1.09 sec
+----------------------------------------------------------
+Test Passed.
+"PlanningQueryNeutrality" end time: Dec 08 08:24 Coordinated Universal Time
+"PlanningQueryNeutrality" time elapsed: 00:00:01
+----------------------------------------------------------
+
+39/138 Testing: RissVelocity
+39/138 Test: RissVelocity
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/RissVelocityTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"RissVelocity" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+0.75 base=67 hits=0
+0.8 base=67 hits=2
+0.82 base=70 hits=2
+0.9 base=85 hits=8
+0.95 base=95 hits=28
+1 base=105 hits=32
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"RissVelocity" end time: Dec 08 08:24 Coordinated Universal Time
+"RissVelocity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/138 Testing: CustomHarmonicMorph
+40/138 Test: CustomHarmonicMorph
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/CustomHarmonicMorphTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"CustomHarmonicMorph" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+heard 30001:5 -> 30002:14
+actual remembered colour families, full saved phases/bass, mixed profiles, reverse, keys, grids, Swing, Hold, manual/Follow, blocks, physical ledger, zero RT allocations passed
+<end of output>
+Test time =   2.83 sec
+----------------------------------------------------------
+Test Passed.
+"CustomHarmonicMorph" end time: Dec 08 08:24 Coordinated Universal Time
+"CustomHarmonicMorph" time elapsed: 00:00:02
+----------------------------------------------------------
+
+41/138 Testing: ShoreProduction
+41/138 Test: ShoreProduction
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/ShoreTests.exe" "D:/a/Stromscore-vst/Stromscore-vst/build/shore-production.csv"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ShoreProduction" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+actual figure IDs=101010,101020,101022,101032,101065,101081,101083,101154,101223,101244,101273,101293,101313,101344,101362,101374, actual motif IDs=102009,102031,
+Shore natural production grid: 126 positions, all audible; quiet=18 actual rhythm figures=16 actual motif sources=2 roles=1621,6300,363,1999,3251,432,369,226,641,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+<end of output>
+Test time =   4.33 sec
+----------------------------------------------------------
+Test Passed.
+"ShoreProduction" end time: Dec 08 08:24 Coordinated Universal Time
+"ShoreProduction" time elapsed: 00:00:04
+----------------------------------------------------------
+
+42/138 Testing: MusicalMorphM6
+42/138 Test: MusicalMorphM6
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalMorphM6Tests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalMorphM6" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+prepare points=3 edges=3 microseconds=6
+prepare points=5 edges=5 microseconds=7
+prepare points=10 edges=9 microseconds=13
+prepare points=20 edges=10 microseconds=29
+prepare points=30 edges=29 microseconds=71
+prepare points=50 edges=45 microseconds=198
+prepare points=100 edges=46 microseconds=574
+M6 real remembered mixed field, immutable source/actual stored harmony fingerprints, actual remembered intermediate, keys, grids, Swing, manual/Follow, blocks, physical ledger and no RT allocation passed
+<end of output>
+Test time =   1.71 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalMorphM6" end time: Dec 08 08:24 Coordinated Universal Time
+"MusicalMorphM6" time elapsed: 00:00:01
+----------------------------------------------------------
+
+43/138 Testing: CarrierHandovers
+43/138 Test: CarrierHandovers
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/CarrierHandoverTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"CarrierHandovers" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Carrier handover: actual automatic Morricone return q10, twelve keys; eight profiles, both directions, pad/bass, manual/Auto, follow, swing, blocks, physical ledger and no allocation passed
+<end of output>
+Test time =   1.60 sec
+----------------------------------------------------------
+Test Passed.
+"CarrierHandovers" end time: Dec 08 08:24 Coordinated Universal Time
+"CarrierHandovers" time elapsed: 00:00:01
+----------------------------------------------------------
+
+44/138 Testing: MusicalExpression
+44/138 Test: MusicalExpression
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/ExpressionTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalExpression" start time: Dec 08 08:24 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Expression: measured gestures, no energy input, non-decaying continuations, articulations, eight styles, shared channels, ranges, density, drive, eighth meters, note identity and allocation/block determinism passed
+<end of output>
+Test time =   6.91 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalExpression" end time: Dec 08 08:25 Coordinated Universal Time
+"MusicalExpression" time elapsed: 00:00:06
+----------------------------------------------------------
+
+45/138 Testing: ExpressionReferenceData
+45/138 Test: ExpressionReferenceData
+Command: "C:/hostedtoolcache/windows/Python/3.15.2/x64/python3.exe" "D:/a/Stromscore-vst/Stromscore-vst/Tests/ExpressionGestureDataTests.py"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ExpressionReferenceData" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.038s
+
+OK
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"ExpressionReferenceData" end time: Dec 08 08:25 Coordinated Universal Time
+"ExpressionReferenceData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/138 Testing: CustomIdentity
+46/138 Test: CustomIdentity
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/CustomIdentityTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"CustomIdentity" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Custom transition 4/4 bpm 97: 1736 events, 2 sample roundings, max 1
+Custom transition 3/8 bpm 97: 606 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 97: 1114 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 97: 1458 events, 4 sample roundings, max 1
+Custom transition 4/4 bpm 120: 1736 events, 0 sample roundings, max 0
+Custom transition 3/8 bpm 120: 606 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 120: 1114 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 120: 1458 events, 0 sample roundings, max 0
+Custom transition 4/4 bpm 143.5: 1736 events, 0 sample roundings, max 0
+Custom transition 3/8 bpm 143.5: 606 events, 0 sample roundings, max 0
+Custom transition 5/8 bpm 143.5: 1114 events, 0 sample roundings, max 0
+Custom transition 7/8 bpm 143.5: 1458 events, 0 sample roundings, max 0
+Custom pending backward seek: no old motif deadline, requested identity adopted, balanced note ownership
+CustomIdentity: eight heard styles, relocation, block sizes, density, twelve keys, note ownership passed
+<end of output>
+Test time =   3.70 sec
+----------------------------------------------------------
+Test Passed.
+"CustomIdentity" end time: Dec 08 08:25 Coordinated Universal Time
+"CustomIdentity" time elapsed: 00:00:03
+----------------------------------------------------------
+
+47/138 Testing: CompositionDensity
+47/138 Test: CompositionDensity
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DensityTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"CompositionDensity" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Seek uses current density; no stale full-density continuation window
+Actual automatically selected polychord: complete LF/AR harmonic components unchanged at zero density
+2 actual complete zero-density motif returns; immutable original 12141351452132690542
+Style 0: full=822, zero=281; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 1: full=683, zero=381; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 2: full=320, zero=175; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 3: full=853, zero=353; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 4: full=437, zero=188; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 5: full=439, zero=107; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 6: full=391, zero=115; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Style 7: full=862, zero=160; block/loop/stop, explicit choices, custom lock, unchanged-performer expression passed
+Unit latching, explicit priority, eight styles and odd meters passed
+<end of output>
+Test time =   7.48 sec
+----------------------------------------------------------
+Test Passed.
+"CompositionDensity" end time: Dec 08 08:25 Coordinated Universal Time
+"CompositionDensity" time elapsed: 00:00:07
+----------------------------------------------------------
+
+48/138 Testing: CompositionDensityMaximum
+48/138 Test: CompositionDensityMaximum
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DensityTests.exe" "--maximum"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"CompositionDensityMaximum" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Style 0: Y=100%, Z=100%, D=0%, 221 note-ons, balanced release/no allocation passed
+Style 1: Y=100%, Z=100%, D=0%, 512 note-ons, balanced release/no allocation passed
+Style 2: Y=100%, Z=100%, D=0%, 229 note-ons, balanced release/no allocation passed
+Style 3: Y=100%, Z=100%, D=0%, 215 note-ons, balanced release/no allocation passed
+Style 4: Y=100%, Z=100%, D=0%, 258 note-ons, balanced release/no allocation passed
+Style 5: Y=100%, Z=100%, D=0%, 113 note-ons, balanced release/no allocation passed
+Style 6: Y=100%, Z=100%, D=0%, 196 note-ons, balanced release/no allocation passed
+Style 7: Y=100%, Z=100%, D=0%, 229 note-ons, balanced release/no allocation passed
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"CompositionDensityMaximum" end time: Dec 08 08:25 Coordinated Universal Time
+"CompositionDensityMaximum" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/138 Testing: Development_memory
+49/138 Test: Development_memory
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe" "memory"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Development_memory" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Material development memory passed; no callback allocation, balanced MIDI
+<end of output>
+Test time =   0.34 sec
+----------------------------------------------------------
+Test Passed.
+"Development_memory" end time: Dec 08 08:25 Coordinated Universal Time
+"Development_memory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/138 Testing: Development_determinism
+50/138 Test: Development_determinism
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe" "determinism"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Development_determinism" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Material development determinism passed; no callback allocation, balanced MIDI
+<end of output>
+Test time =   4.24 sec
+----------------------------------------------------------
+Test Passed.
+"Development_determinism" end time: Dec 08 08:25 Coordinated Universal Time
+"Development_determinism" time elapsed: 00:00:04
+----------------------------------------------------------
+
+51/138 Testing: Development_constraints
+51/138 Test: Development_constraints
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe" "constraints"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Development_constraints" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Material development constraints passed; no callback allocation, balanced MIDI
+<end of output>
+Test time =   8.96 sec
+----------------------------------------------------------
+Test Passed.
+"Development_constraints" end time: Dec 08 08:25 Coordinated Universal Time
+"Development_constraints" time elapsed: 00:00:08
+----------------------------------------------------------
+
+52/138 Testing: Development_lifecycle
+52/138 Test: Development_lifecycle
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/DevelopmentTests.exe" "lifecycle"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"Development_lifecycle" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Material development lifecycle passed; no callback allocation, balanced MIDI
+<end of output>
+Test time =   4.20 sec
+----------------------------------------------------------
+Test Passed.
+"Development_lifecycle" end time: Dec 08 08:25 Coordinated Universal Time
+"Development_lifecycle" time elapsed: 00:00:04
+----------------------------------------------------------
+
+53/138 Testing: MusicalState
+53/138 Test: MusicalState
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/MusicalStateTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"MusicalState" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Musical identity: content, independent voices, proposals vs actual MIDI, held claims, restart/seek/loop epochs, all eight styles and observation neutrality passed; snapshot bytes=22184
+<end of output>
+Test time =   2.52 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalState" end time: Dec 08 08:25 Coordinated Universal Time
+"MusicalState" time elapsed: 00:00:02
+----------------------------------------------------------
+
+54/138 Testing: HarmonicLayers
+54/138 Test: HarmonicLayers
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/LayerTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"HarmonicLayers" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+CHECK SOURCE 1 KEY 0
+CHECK SOURCE 1 KEY 11
+CHECK SOURCE 2 KEY 0
+CHECK SOURCE 2 KEY 11
+CHECK SOURCE 3 KEY 0
+CHECK SOURCE 3 KEY 11
+CHECK SOURCE 5 KEY 0
+CHECK SOURCE 5 KEY 11
+CHECK SOURCE 6 KEY 0
+CHECK SOURCE 6 KEY 11
+CHECK SOURCE 7 KEY 0
+CHECK SOURCE 7 KEY 11
+CHECK SOURCE 8 KEY 0
+CHECK SOURCE 8 KEY 11
+CHECK SOURCE 9 KEY 0
+CHECK SOURCE 9 KEY 11
+CHECK SOURCE 10 KEY 0
+CHECK SOURCE 10 KEY 11
+CHECK SOURCE 11 KEY 0
+CHECK SOURCE 11 KEY 11
+CHECK SOURCE 13 KEY 0
+CHECK SOURCE 13 KEY 11
+CHECK SOURCE 14 KEY 0
+CHECK SOURCE 14 KEY 11
+CHECK SOURCE 15 KEY 0
+CHECK SOURCE 15 KEY 11
+CHECK SOURCE 16 KEY 0
+CHECK SOURCE 16 KEY 11
+CHECK SOURCE 17 KEY 0
+CHECK SOURCE 17 KEY 11
+CHECK SOURCE 18 KEY 0
+CHECK SOURCE 18 KEY 11
+CHECK SOURCE 19 KEY 0
+CHECK SOURCE 19 KEY 11
+CHECK SOURCE 20 KEY 0
+CHECK SOURCE 20 KEY 11
+CHECK SOURCE 21 KEY 0
+CHECK SOURCE 21 KEY 11
+CHECK SOURCE 22 KEY 0
+CHECK SOURCE 22 KEY 11
+CHECK SOURCE 23 KEY 0
+CHECK SOURCE 23 KEY 11
+CHECK SOURCE 24 KEY 0
+CHECK SOURCE 24 KEY 11
+CHECK SOURCE 25 KEY 0
+CHECK SOURCE 25 KEY 11
+CHECK SOURCE 28 KEY 0
+CHECK SOURCE 28 KEY 11
+CHECK SOURCE 30 KEY 0
+CHECK SOURCE 30 KEY 11
+CHECK SOURCE 32 KEY 0
+CHECK SOURCE 32 KEY 11
+CHECK SOURCE 33 KEY 0
+CHECK SOURCE 33 KEY 11
+CHECK SOURCE 35 KEY 0
+CHECK SOURCE 35 KEY 11
+CHECK SOURCE 36 KEY 0
+CHECK SOURCE 36 KEY 11
+CHECK SOURCE 37 KEY 0
+CHECK SOURCE 37 KEY 11
+CHECK SOURCE 38 KEY 0
+CHECK SOURCE 38 KEY 11
+CHECK SOURCE 39 KEY 0
+CHECK SOURCE 39 KEY 11
+CHECK SOURCE 40 KEY 0
+CHECK SOURCE 40 KEY 11
+CHECK SOURCE 41 KEY 0
+CHECK SOURCE 41 KEY 11
+CHECK SOURCE 42 KEY 0
+CHECK SOURCE 42 KEY 11
+CHECK SOURCE 43 KEY 0
+CHECK SOURCE 43 KEY 11
+CHECK SOURCE 45 KEY 0
+CHECK SOURCE 45 KEY 11
+CHECK SOURCE 46 KEY 0
+CHECK SOURCE 46 KEY 11
+CHECK SOURCE 48 KEY 0
+CHECK SOURCE 48 KEY 11
+CHECK SOURCE 66 KEY 0
+CHECK SOURCE 66 KEY 11
+CHECK SOURCE 67 KEY 0
+CHECK SOURCE 67 KEY 11
+CHECK SOURCE 76 KEY 0
+CHECK SOURCE 76 KEY 11
+CHECK SOURCE 78 KEY 0
+CHECK SOURCE 78 KEY 11
+CHECK SOURCE 82 KEY 0
+CHECK SOURCE 82 KEY 11
+CHECK SOURCE 85 KEY 0
+CHECK SOURCE 85 KEY 11
+CHECK SOURCE 93 KEY 0
+CHECK SOURCE 93 KEY 11
+CHECK SOURCE 96 KEY 0
+CHECK SOURCE 96 KEY 11
+CHECK SOURCE 51 KEY 0
+CHECK SOURCE 51 KEY 11
+CHECK SOURCE 53 KEY 0
+CHECK SOURCE 53 KEY 11
+CHECK SOURCE 57 KEY 0
+CHECK SOURCE 57 KEY 11
+CHECK SOURCE 58 KEY 0
+CHECK SOURCE 58 KEY 11
+CHECK SOURCE 60 KEY 0
+CHECK SOURCE 60 KEY 11
+CHECK SOURCE 64 KEY 0
+CHECK SOURCE 64 KEY 11
+CHECK SOURCE 68 KEY 0
+CHECK SOURCE 68 KEY 11
+Herrmann shared layers: sources, 12 keys, independent cycles, explicit functions, transport, ownership, manual/Follow and block sizes passed
+<end of output>
+Test time =   9.79 sec
+----------------------------------------------------------
+Test Passed.
+"HarmonicLayers" end time: Dec 08 08:25 Coordinated Universal Time
+"HarmonicLayers" time elapsed: 00:00:09
+----------------------------------------------------------
+
+58/138 Testing: ExecutionReleaseBoundary
+58/138 Test: ExecutionReleaseBoundary
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/ExecutionTests.exe" "--release-boundary"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ExecutionReleaseBoundary" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Exact rounded release at block boundary, five buffers, physical claim and no allocations passed
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ExecutionReleaseBoundary" end time: Dec 08 08:25 Coordinated Universal Time
+"ExecutionReleaseBoundary" time elapsed: 00:00:00
+----------------------------------------------------------
+
+94/138 Testing: ProcessorOwnership
+94/138 Test: ProcessorOwnership
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--production-ownership"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorOwnership" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Production ownership: music/thru/audition on all 16 channels passed
+<end of output>
+Test time =   0.42 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorOwnership" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+97/138 Testing: ProcessorState
+97/138 Test: ProcessorState
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--production-state"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorState" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+<end of output>
+Test time =   2.81 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorState" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorState" time elapsed: 00:00:02
+----------------------------------------------------------
+
+101/138 Testing: ProcessorStylesV4
+101/138 Test: ProcessorStylesV4
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--styles-v4"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorStylesV4" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+<end of output>
+Test time =   1.31 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStylesV4" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorStylesV4" time elapsed: 00:00:01
+----------------------------------------------------------
+
+105/138 Testing: ProcessorCustomStyle
+105/138 Test: ProcessorCustomStyle
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--custom"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCustomStyle" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+<end of output>
+Test time =   2.48 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomStyle" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorCustomStyle" time elapsed: 00:00:02
+----------------------------------------------------------
+
+106/138 Testing: ProcessorDensity
+106/138 Test: ProcessorDensity
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--density"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorDensity" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+<end of output>
+Test time =   0.85 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDensity" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorDensity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+107/138 Testing: ProcessorHarmonyLock
+107/138 Test: ProcessorHarmonyLock
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--harmony-lock"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorHarmonyLock" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+<end of output>
+Test time =   0.85 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHarmonyLock" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorHarmonyLock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+108/138 Testing: ProcessorAlternatives
+108/138 Test: ProcessorAlternatives
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--alternatives"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorAlternatives" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative actual processor style 0: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 1: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 2: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 3: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 4: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 5: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 6: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 7: 3 decisions, unchanged parameters, state/live/export passed
+<end of output>
+Test time =   1.48 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorAlternatives" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorAlternatives" time elapsed: 00:00:01
+----------------------------------------------------------
+
+109/138 Testing: ProcessorAlternativesGui
+109/138 Test: ProcessorAlternativesGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--alternatives-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorAlternativesGui" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative GUI: both themes, timer-driven status/history, compact controls, 208x208 XYZ, queued command passed
+<end of output>
+Test time =   2.99 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorAlternativesGui" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorAlternativesGui" time elapsed: 00:00:02
+----------------------------------------------------------
+
+110/138 Testing: ProcessorBassTransitions
+110/138 Test: ProcessorBassTransitions
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--bass-transitions"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorBassTransitions" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Auto bass transitions: 12 real processor drive/live/export cases passed
+<end of output>
+Test time =   1.36 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorBassTransitions" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorBassTransitions" time elapsed: 00:00:01
+----------------------------------------------------------
+
+111/138 Testing: ProcessorRoleReentry
+111/138 Test: ProcessorRoleReentry
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--role-reentry"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorRoleReentry" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Eight real processor Mute/Solo/channel/pattern reentries with CC passed
+<end of output>
+Test time =   0.22 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorRoleReentry" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorRoleReentry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+112/138 Testing: ProcessorTransport
+112/138 Test: ProcessorTransport
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--transport"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorTransport" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+<end of output>
+Test time =   0.28 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorTransport" end time: Dec 08 08:25 Coordinated Universal Time
+"ProcessorTransport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+113/138 Testing: ProcessorTooltipsGui
+113/138 Test: ProcessorTooltipsGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--tooltips-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorTooltipsGui" start time: Dec 08 08:25 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Tooltip preference: both themes, immediate hide, XY/dialog filtering, shared instances, process/disk persistence and project independence passed
+<end of output>
+Test time =   2.30 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorTooltipsGui" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorTooltipsGui" time elapsed: 00:00:02
+----------------------------------------------------------
+
+114/138 Testing: ProcessorHarmonicResponsiveness
+114/138 Test: ProcessorHarmonicResponsiveness
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--harmonic-responsiveness"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorHarmonicResponsiveness" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Harmonic responsiveness: four actual APVTS drive/live/export cases passed
+<end of output>
+Test time =   0.85 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHarmonicResponsiveness" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorHarmonicResponsiveness" time elapsed: 00:00:00
+----------------------------------------------------------
+
+115/138 Testing: ProcessorBarryMorph
+115/138 Test: ProcessorBarryMorph
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--barry-morph"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorBarryMorph" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Barry morph processor: 24 real zero/moderate/extreme-unrest field-drive/live/export cases, Swing, optional foreground, allocation/ownership, GUI harmonic state and held-bridge project restore passed
+<end of output>
+Test time =   1.59 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorBarryMorph" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorBarryMorph" time elapsed: 00:00:01
+----------------------------------------------------------
+
+116/138 Testing: ProcessorMusicalMorphM3
+116/138 Test: ProcessorMusicalMorphM3
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--morph-m3"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorMusicalMorphM3" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M3 processor: 48 actual APVTS AUTO field-drive cases, Z0/50/100, all keys, CC, Swing/foreground, real file/live equality, ownership/allocation passed
+<end of output>
+Test time =   5.60 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMusicalMorphM3" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorMusicalMorphM3" time elapsed: 00:00:05
+----------------------------------------------------------
+
+117/138 Testing: ProcessorMusicalMorphM4
+117/138 Test: ProcessorMusicalMorphM4
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--morph-m4"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorMusicalMorphM4" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M4 processor: 60 actual APVTS AUTO field-drive cases, Z0/50/100, all keys, restricted registers/bass -2 octaves, CC, Swing/foreground, real file/live equality, ownership/allocation passed
+<end of output>
+Test time =   4.94 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMusicalMorphM4" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorMusicalMorphM4" time elapsed: 00:00:04
+----------------------------------------------------------
+
+118/138 Testing: ProcessorMusicalMorphM5
+118/138 Test: ProcessorMusicalMorphM5
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--morph-m5"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorMusicalMorphM5" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M5 processor: 60 actual APVTS AUTO field-drive cases, Z0/50/100, all keys, restricted registers/bass -2 octaves, CC, Swing/foreground, real file/live equality, ownership/allocation passed
+<end of output>
+Test time =   6.19 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMusicalMorphM5" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorMusicalMorphM5" time elapsed: 00:00:06
+----------------------------------------------------------
+
+119/138 Testing: ProcessorShore
+119/138 Test: ProcessorShore
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--shore"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorShore" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Shore real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+<end of output>
+Test time =   2.83 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorShore" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorShore" time elapsed: 00:00:02
+----------------------------------------------------------
+
+120/138 Testing: ProcessorMusicalMorphM6
+120/138 Test: ProcessorMusicalMorphM6
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--morph-m6"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorMusicalMorphM6" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+M6.2 processor: actual heard harmonic plans, stale/forged cache, same-ID colours, portable intermediate snapshots, 8 actual MIDI/CC live-export pairs passed
+M6 processor: real remembered mixed fields, validated persisted cache/stale edits, project/file round trips, 12 actual MIDI/CC export-live cases, both Builder themes and allocation/ownership passed
+<end of output>
+Test time =   3.70 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMusicalMorphM6" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorMusicalMorphM6" time elapsed: 00:00:03
+----------------------------------------------------------
+
+121/138 Testing: ProcessorMusicalOpening
+121/138 Test: ProcessorMusicalOpening
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--musical-opening"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorMusicalOpening" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Musical opening: 48 actual APVTS drive/live/export cases at low/high intensity and extreme unrest passed
+<end of output>
+Test time =   3.96 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorMusicalOpening" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorMusicalOpening" time elapsed: 00:00:03
+----------------------------------------------------------
+
+124/138 Testing: ProcessorCustomJam
+124/138 Test: ProcessorCustomJam
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--custom-jam"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCustomJam" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 8/8, block/ownership, state, additive LIVE and actual export passed
+<end of output>
+Test time =   0.93 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomJam" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorCustomJam" time elapsed: 00:00:00
+----------------------------------------------------------
+
+125/138 Testing: ProcessorCustomJamGui
+125/138 Test: ProcessorCustomJamGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--custom-jam-gui" "D:/a/Stromscore-vst/Stromscore-vst/build/custom13-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCustomJamGui" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Native click custom-view-button 150,80
+Native click custom-jam 544,74
+Native click custom-close 896,104
+Native click custom-view-button 150,80
+Native click custom-edit 478,74
+Native click custom-close 896,104
+Native click custom-view-button 156,83
+Native click custom-jam 566,77
+Native click custom-close 933,108
+Native click custom-view-button 156,83
+Native click custom-edit 498,77
+Native click custom-close 933,108
+Custom Jam GUI: native EDIT/JAM/XY drag, wheel/knob, immutability, main-view position and normal z, two themes/scales passed
+<end of output>
+Test time =  15.20 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomJamGui" end time: Dec 08 08:26 Coordinated Universal Time
+"ProcessorCustomJamGui" time elapsed: 00:00:15
+----------------------------------------------------------
+
+126/138 Testing: ProcessorRevision11Gui
+126/138 Test: ProcessorRevision11Gui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--revision11-gui" "D:/a/Stromscore-vst/Stromscore-vst/build/revision11-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorRevision11Gui" start time: Dec 08 08:26 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Native click  781,33
+Native click  825,186
+Native click cc-range-channel 932,77
+Native click  750,99
+Native click cc-range-channel 932,77
+Native click  750,118
+Native click cc-range-channel 932,77
+Native click  750,137
+Native click cc-range-channel 932,77
+Native click  750,156
+Native click cc-range-channel 932,77
+Native click  750,176
+Native click cc-range-channel 932,77
+Native click  750,195
+Native click cc-range-channel 932,77
+Native click  750,214
+Native click cc-range-channel 932,77
+Native click  750,233
+Native click cc-range-channel 932,77
+Native click  750,252
+Native click cc-range-channel 932,77
+Native click  750,272
+Native click cc-range-channel 932,77
+Native click  750,291
+Native click cc-range-channel 932,77
+Native click  750,310
+Native click cc-range-channel 932,77
+Native click  750,329
+Native click cc-range-channel 932,77
+Native click  750,348
+Native click cc-range-channel 932,77
+Native click  750,368
+Native click cc-range-channel 932,77
+Native click  750,387
+Native click custom-view-button 150,80
+Native click custom-favorites 144,222
+Native click custom-favorites 144,249
+Native click custom-add 94,336
+Native click custom-forget 221,336
+Native click  813,34
+Native click  860,193
+Native click cc-range-channel 971,80
+Native click  782,104
+Native click cc-range-channel 971,80
+Native click  782,124
+Native click cc-range-channel 971,80
+Native click  782,144
+Native click cc-range-channel 971,80
+Native click  782,164
+Native click cc-range-channel 971,80
+Native click  782,184
+Native click cc-range-channel 971,80
+Native click  782,204
+Native click cc-range-channel 971,80
+Native click  782,224
+Native click cc-range-channel 971,80
+Native click  782,244
+Native click cc-range-channel 971,80
+Native click  782,264
+Native click cc-range-channel 971,80
+Native click  782,284
+Native click cc-range-channel 971,80
+Native click  782,304
+Native click cc-range-channel 971,80
+Native click  782,324
+Native click cc-range-channel 971,80
+Native click  782,344
+Native click cc-range-channel 971,80
+Native click  782,364
+Native click cc-range-channel 971,80
+Native click  782,384
+Native click cc-range-channel 971,80
+Native click  782,404
+Native click custom-view-button 156,83
+Native click custom-favorites 150,231
+Native click custom-favorites 150,259
+Native click custom-add 98,350
+Native click custom-forget 230,350
+Revision11 GUI: OS pointer menu/dropdown, all16 channel ranges/state, two themes/scales, stable favorite identity/list, multi-timer drag/drop, source labels and immutable musical material passed
+<end of output>
+Test time =  94.83 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorRevision11Gui" end time: Dec 08 08:28 Coordinated Universal Time
+"ProcessorRevision11Gui" time elapsed: 00:01:34
+----------------------------------------------------------
+
+127/138 Testing: ProcessorLive
+127/138 Test: ProcessorLive
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--live"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorLive" start time: Dec 08 08:28 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+LIVE: eight full MIDI/CC neutrality renders, loop, stop, enabled observer, callback heap guards passed
+<end of output>
+Test time =   1.29 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorLive" end time: Dec 08 08:28 Coordinated Universal Time
+"ProcessorLive" time elapsed: 00:00:01
+----------------------------------------------------------
+
+128/138 Testing: ProcessorExpression
+128/138 Test: ProcessorExpression
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--expression"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorExpression" start time: Dec 08 08:28 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed
+<end of output>
+Test time =   0.70 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorExpression" end time: Dec 08 08:28 Coordinated Universal Time
+"ProcessorExpression" time elapsed: 00:00:00
+----------------------------------------------------------
+
+129/138 Testing: ProcessorCcOutput
+129/138 Test: ProcessorCcOutput
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--cc-output"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCcOutput" start time: Dec 08 08:28 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+CC output: 36 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+<end of output>
+Test time =   2.41 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCcOutput" end time: Dec 08 08:28 Coordinated Universal Time
+"ProcessorCcOutput" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 08 08:28 Coordinated Universal Time

@@ -18,7 +18,7 @@ Arbeitsbranch: `develop/howard-shore-p1`, Grundlage f8bb321 / 558b142. Offiziell
 
 16 echte Prozessor-Live-/Export-Vergleiche mit Noten und CC bestanden, ebenso GUI-Erzeugung in beiden Themes, Profil-/CUSTOM-Zustandswiederherstellung und gemeinsame kurze Motiv-Kontexttests aller zwölf Transpositionen. Die bestehenden Datentests bestehen (12/12). Zusätzliche Registertests LF/KF C3–D5 mit zwölf Transpositionen und zwei Benutzeroktaven bestehen. Bei geswingten Ereignissen bleibt die bekannte Quantisierung von höchstens einem Sample bei gleichem 960-PPQ-Zeitpunkt bestehen.
 
-Abgeschlossen: 32 MIDI-/CC-identische Altprofil-Kontrollpaare, vier bytegleiche CUSTOM-Ereignisvergleiche, sechs wiederholte 128-Takt-Shore-Läufe, gezielte ASan/UBSan-Prüfung und sechs zusätzliche Integrationsgruppen. Messdaten und Bericht gesichert. Noch ausstehend: Windows-DEV-Validierung/Paketprüfung/pluginval 8. Keine musikalische Hörabnahme behauptet.
+Abgeschlossen: 32 MIDI-/CC-identische Altprofil-Kontrollpaare, vier bytegleiche CUSTOM-Ereignisvergleiche, sechs wiederholte 128-Takt-Shore-Läufe, gezielte ASan/UBSan-Prüfung und sechs zusätzliche Integrationsgruppen. Messdaten und Bericht gesichert. Windows abgeschlossen: ec88b9c / Run 48016608852 vollständig erfolgreich, 72/72 ohne Skip, LIVE 9, Paket 7 und pluginval 8. Heruntergeladenes Paket zusätzlich geprüft und dauerhaft gesichert: [Download und Nachweise](windows/README.md). Entwicklungsstopp zur Studio-One-Hörabnahme. Keine musikalische Hörabnahme behauptet.
 
 ## Bewusste Grenzen
 

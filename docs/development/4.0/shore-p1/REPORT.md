@@ -1,6 +1,6 @@
 # Howard Shore P1 – Implementierung und Hörabnahme
 
-Howard Shore ist als neuntes Profil im vorhandenen Selektor spielbar. Produktstand `1a5a358`, Grundlage f8bb321/558b142; das offizielle Release 4.0 und die abgenommenen Referenzen wurden nicht geändert. Die musikalische und stilistische Bewertung bleibt bis zum Studio-One-Hörtest vorläufig.
+Howard Shore ist als neuntes Profil im vorhandenen Selektor spielbar. Runtime-Quelle `1a5a358`, geprüfter Windows-Build `ec88b9c` (identischer Source-/Data-Tree), Grundlage f8bb321/558b142; das offizielle Release 4.0 und die abgenommenen Referenzen wurden nicht geändert. Die musikalische und stilistische Bewertung bleibt bis zum Studio-One-Hörtest vorläufig.
 
 ## Tatsächlich umgesetzt
 
@@ -34,4 +34,4 @@ Die bisherigen acht Profile behalten in 32 Kontrollpaaren identische MIDI-/CC-Di
 
 ## Abschlussstatus
 
-Lokale Produkt-/Daten-/Register-/Transport-/Live-Export- sowie gezielte ASan/UBSan-Prüfungen abgeschlossen. Windows-Bau und Paket-/pluginval-Prüfung werden unter `windows/README.md` nach erfolgreichem Abschluss ergänzt. Danach Entwicklungsstopp zur musikalischen Hörabnahme; keine Folgeerweiterung vorweggenommen.
+Lokale Produkt-/Daten-/Register-/Transport-/Live-Export- sowie gezielte ASan/UBSan-Prüfungen abgeschlossen. Windows-Bau ec88b9c vollständig erfolgreich: 72/72 ohne Skip, LIVE 9, Paket 7 und pluginval Strictness 8. [Download, Prüfsumme und Nachweise](windows/README.md). Heruntergeladenes ZIP zusätzlich unabhängig geprüft und dauerhaft im Repository archiviert. Entwicklungsstopp zur musikalischen Hörabnahme; keine Folgeerweiterung vorweggenommen.
