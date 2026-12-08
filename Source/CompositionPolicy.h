@@ -148,6 +148,9 @@ inline constexpr auto shorePolicy=[] {auto p=neutralFreePolicy;
 inline constexpr auto xmasPolicy=[] {auto p=shorePolicy;
     p.layers={true,xmas::figures,static_cast<int>(std::size(xmas::figures)),xmas::harmonies,static_cast<int>(std::size(xmas::harmonies)),63u,.15f,true,true};p.layers.unrestAffinity=0.f;
     p.layers.impulseMaxDuration=2*musicaltime::quarter;
+    // Quiet toy-box/celesta sources are part of this vocabulary, not a high-Y-only layer.
+    p.texture.activityStart[static_cast<size_t>(TexturePart::movement)]=.04f;
+    p.texture.activityStart[static_cast<size_t>(TexturePart::accents)]=.035f;
     p.authoredSources=xmas::motifs;p.authoredCount=static_cast<int>(std::size(xmas::motifs));p.ownHarmonyPeriod=true;
     return p;}();
 // Each profile supplies data to the same planning and rendering mechanisms.
