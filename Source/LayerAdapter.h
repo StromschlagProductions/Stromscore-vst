@@ -345,6 +345,13 @@ void layerEmit(int output,int pitch,int velocity,musicaltime::Tick end,int offse
   if(output==OutBassShort&&morphShortLayerBass(s))for(int i=0;i<numActive;)if(active[i].out==OutBassLong&&active[i].layerOwner&&!active[i].pedalOwner)removeActive(i,offset,out);else ++i;
  }
 }
+void rememberLayerHarmony(const Pos& p,const Settings& s)
+{
+ if(!coherentLayerSources(s)||!on[kFlaeche])return;
+ voiceleading::ChordVoicing played;
+ for(int i=0;i<numActive&&played.n<6;++i)if(active[i].out==OutPadLong)played.notes[played.n++]=active[i].note;
+ if(played.n){voiceleading::sort(played);heardHarmony.pad=played;const auto chord=chordFor(p,kFlaeche,s);heardHarmony.root=(s.key+chord.root)%12;heardHarmony.type=chord.type;}
+}
 void renderLayerHarmony(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out)
 {
  const auto* b=layerBinding(s);if(!b||sceneEnded)return;
@@ -375,6 +382,7 @@ if(layerFused(*b,s))for(int i=0;i<3;++i)if(v.n<6)v.notes[v.n++]=layerUpper(*b,i,
    for(int i=0;i<v.n;++i)layerEmit(OutPadLong,v.notes[i],static_cast<int>(40+45*layerY(s,kFlaeche)),p.chordEndTime,offset,s,out,true);}
   else for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutPadLong)removeActive(i,offset,out);else ++i;
  }
+ rememberLayerHarmony(p,s);
  if(layerOwns(OutPadLong,s)&&on[kFlaeche]&&b->highPedal>=0)
   layerEmit(OutPadLong,layerAdditionalPedal(*b,s),56,time+32*musicaltime::quarter,offset,s,out,true);
  if(layerOwns(OutBassLong,s)&&on[kBass]&&b->bassMode==0&&!layerUses[OutBassLong].source
@@ -422,6 +430,7 @@ void renderLayerFigures(musicaltime::Tick time,const Pos& p,const Settings& s,in
    else layerEmit(output,layerPitch(hit,c,s,output,time)+use.placement,hit.velocity,end,offset,s,out,source.heldCycle);
   }
  }
+ rememberLayerHarmony(p,s);
 }
 void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out,bool structural)
 {

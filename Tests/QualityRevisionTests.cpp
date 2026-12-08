@@ -38,7 +38,7 @@ namespace stromscore {struct ExecutionTestAccess {
   const auto pos=g->locate({});const auto v=g->layerBoundVoicing(pos,s,OutPadLong);CHECK(v&&v->n);
   const int common=v->notes[0];int foreign=common+1;while(g->layerChordMask(g->W().ch[0],s)&composition::pitchBit(foreign))++foreign;
   g->cur=nullptr;g->noteOn(OutPadLong,common,60,musicaltime::fromQuarters(8),0,*out);g->noteOn(OutPadLong,foreign,60,musicaltime::fromQuarters(8),0,*out);CHECK(g->numActive==2);g->cur=&s;out->clear();g->renderLayerHarmony({},pos,s,0,*out);
-  bool held=false,obsolete=false;for(int i=0;i<g->numActive;++i){held|=g->active[i].note==common;obsolete|=g->active[i].note==foreign;}CHECK(held&&!obsolete);
+  bool held=false,obsolete=false;for(int i=0;i<g->numActive;++i){held|=g->active[i].note==common;obsolete|=g->active[i].note==foreign;}CHECK(held&&!obsolete);CHECK(g->heardHarmony.pad.n>0&&voiceleading::contains(g->heardHarmony.pad,common));
   for(int i=0;i<out->size;++i)CHECK(!(out->events[i].note==common&&out->events[i].velocity));
   g->numActive=0;g->harmonicEntries[0]={{},g->current,{},0};g->harmonicEntries[0].heard.pad=*v;for(int n=0;n<v->n;++n)g->harmonicEntries[0].heard.pad.notes[n]-=12;
   const auto shifted=g->layerBoundVoicing(pos,s,OutPadLong);CHECK(shifted&&shifted->n==v->n);for(int n=0;n<v->n;++n)CHECK(shifted->notes[n]==v->notes[n]-12);g->cur=nullptr;
