@@ -1,0 +1,25 @@
+# Technische Prüfungen – Howard Shore P1
+
+Produktquelle `1a5a358` (Branch `develop/howard-shore-p1`), 2026-12-08. Keine musikalische Anwenderabnahme vorweggenommen.
+
+| Prüfung | Ergebnis / Umfang |
+|---|---|
+| Originalarchiv | Alle 228 Originaldateien unverändert gegen SHA-256-Manifest |
+| Unabhängige Forschungsprüfung | 80 H/356 Felder, 37 R/259 Ereignisse, 31 M, 30 MF, alle Operatoren und Metadaten; 178 direkt dekodierte MIDI-Dateien, 6009 Note-ons, 480 PPQ, ausgeglichene Bilanz |
+| Datenvalidierung | 12/12 HarmonyDataTests; Shore-Projektion deterministisch mit `--check` |
+| Natürliche Produktion | 126 acht-taktige XYZ-Fälle, alle hörbar; 16 tatsächliche Figurenquellen, zwei gespeicherte kanonische Motivquellen |
+| Tonarten und Instrumente | Zwölf Transpositionen; eingeschränkte LF/KF C3–D5 und zwei Benutzeroktaven; tatsächliche Pitch-Grenzen eingehalten |
+| Motivkontext | Noten-/Zeitstützverträge, Quellgrenzen innerhalb gehaltenen Akkords, Originalreprise, Ausschluss unzulässiger Zusatztonfreigaben |
+| Rhythmusperioden | Ganze 5/4-, 7/8-, 5/8-Zyklen in Tick, keine taktweise Kürzung |
+| Transport | Stop/Restart, Seek/Loop und Profilwechsel; eindeutige physische Notenbilanz |
+| Swing und Blockgrößen | Determinismus; 64/1024-Sample-Vergleiche; 3/8, 5/8, 7/8 ohne Umdeutung des 4/4-Quellvertrags |
+| Tatsächlicher Plugin-Prozessor | 16 MIDI+CC-Live-/Export-Paare mit Swing 0/60 %, 32 Takte je Fall; keine C++-/C-Heap-Allokation im geprüften processBlock-Pfad |
+| Oberfläche/Zustand | Auswahl Shore/CUSTOM; Projekt-Roundtrip; alte CUSTOM=8-Zustände nach CUSTOM=9; GUI in beiden Themes |
+| ASan/UBSan | Gesamter gezielter ShoreTests-Pfad mit Adresse/Undefined-Sanitizer und Leakprüfung bestanden; kein Ersatz für sämtliche GUI-Sanitizer-Tests |
+| Bisherige Musik | 32 MIDI-/CC-Digestpaare aller acht alten Stile unverändert; vier CUSTOM-Kontrollen mit direktem bytegleichem Ereignisvergleich |
+| Langläufe | Sechs wiederholte 128-Takt-Shore-Szenarien bei 64 Samples und 44,1/48 kHz deterministisch |
+| Feldabdeckung | 3969 reale Auswahlabfragen, 51/51 H-IDs erreichbar; Kandidatenlücken/-konzentration ausdrücklich in `validation/COVERAGE.md` |
+
+Lokale Rohprotokolle: `validation/local/`. Performance-Rohdaten, Budgetüberschreitungen und Grenzen: `performance/PERFORMANCE.md`. Geswingte Ereignisse dürfen beim Vergleich unterschiedlicher Blockpartitionen höchstens um ein Sample abweichen, sofern ihr 960-PPQ-Zeitpunkt und alle MIDI-Daten identisch sind; keine willkürliche Zeittoleranz.
+
+Windows-Validierung läuft unter https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48011730257. Ihr Abschluss wird getrennt dokumentiert. Bis dahin werden weder pluginval-Erfolg noch ein installierbares Paket behauptet.

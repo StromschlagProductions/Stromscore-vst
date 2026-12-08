@@ -1,0 +1,10 @@
+{
+  "source_commit": "1a5a35825767f4a426fadeb21d54f8afa416473e",
+  "source_tree": "c49d8503fe31b0189ba07e2970561adeab1c2ffc",
+  "data_tree": "8114107a48dfaf3e385a93445e82386ccfa22fde",
+  "before_runtime": "f8bb321f39341d61f004c982de5e96ee67a34857",
+  "probe_sha256": {
+    "/tmp/shore-reference-f8bb321": "aaf6c5d1f73634901fb9dea6e6d13106fad08c315f9b8c3c583b5d3967bff67d",
+    "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe": "07f43623a839f9e801b0d9bfaef73dfd5b82e8e7f5cd2d6661badcc6506d38c0"
+  }
+}

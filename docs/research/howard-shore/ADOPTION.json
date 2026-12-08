@@ -871,5 +871,34 @@
       "HS-H40",
       "shore_pastoral_motion"
     ]
-  ]
+  ],
+  "natural_production_evidence": {
+    "source_commit": "1a5a358",
+    "grid_cases": 126,
+    "audible_cases": 126,
+    "quiet_cases": 18,
+    "actual_figure_ids": [
+      101010,
+      101020,
+      101022,
+      101032,
+      101065,
+      101081,
+      101083,
+      101154,
+      101223,
+      101244,
+      101273,
+      101293,
+      101313,
+      101344,
+      101362,
+      101374
+    ],
+    "stored_motif_ids": [
+      102009,
+      102031
+    ],
+    "limitation": "Import availability is not a claim that all motifs or rhythm lanes were naturally executed. Remaining sources are not proven audible in this sample."
+  }
 }

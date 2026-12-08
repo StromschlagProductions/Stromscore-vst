@@ -1,0 +1,551 @@
+{
+  "points": 3969,
+  "grid": "21 x 21 XY, Z=0/.5/1, internal variety=0/.5/1",
+  "harmonies": 51,
+  "selected_ids": [
+    100001,
+    100002,
+    100003,
+    100004,
+    100005,
+    100006,
+    100007,
+    100008,
+    100009,
+    100010,
+    100011,
+    100012,
+    100013,
+    100014,
+    100015,
+    100016,
+    100017,
+    100018,
+    100019,
+    100020,
+    100021,
+    100022,
+    100023,
+    100024,
+    100026,
+    100027,
+    100028,
+    100029,
+    100030,
+    100033,
+    100034,
+    100035,
+    100036,
+    100038,
+    100039,
+    100040,
+    100042,
+    100043,
+    100048,
+    100049,
+    100050,
+    100054,
+    100055,
+    100062,
+    100069,
+    100070,
+    100073,
+    100074,
+    100075,
+    100076,
+    100077
+  ],
+  "max_nearest_xy_distance": 0.2720294101747089,
+  "variety": {
+    "0": {
+      "points": 1323,
+      "minimum": 1,
+      "maximum": 2,
+      "mean": 1.00302343159486,
+      "single_candidate_points": 1319,
+      "selected_ids": 51
+    },
+    "0.5": {
+      "points": 1323,
+      "minimum": 1,
+      "maximum": 17,
+      "mean": 5.621315192743764,
+      "single_candidate_points": 165,
+      "selected_ids": 44
+    },
+    "1": {
+      "points": 1323,
+      "minimum": 1,
+      "maximum": 33,
+      "mean": 15.116402116402117,
+      "single_candidate_points": 9,
+      "selected_ids": 45
+    }
+  },
+  "regions": [
+    {
+      "x_interval": [
+        0.0,
+        0.2
+      ],
+      "y_interval": [
+        0.0,
+        0.2
+      ],
+      "points": 16,
+      "minimum_candidates": 5,
+      "selected_ids": [
+        100002,
+        100003,
+        100004,
+        100005
+      ]
+    },
+    {
+      "x_interval": [
+        0.2,
+        0.4
+      ],
+      "y_interval": [
+        0.0,
+        0.2
+      ],
+      "points": 16,
+      "minimum_candidates": 10,
+      "selected_ids": [
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100010
+      ]
+    },
+    {
+      "x_interval": [
+        0.4,
+        0.6
+      ],
+      "y_interval": [
+        0.0,
+        0.2
+      ],
+      "points": 16,
+      "minimum_candidates": 8,
+      "selected_ids": [
+        100010,
+        100011,
+        100012,
+        100013,
+        100014,
+        100015
+      ]
+    },
+    {
+      "x_interval": [
+        0.6,
+        0.8
+      ],
+      "y_interval": [
+        0.0,
+        0.2
+      ],
+      "points": 16,
+      "minimum_candidates": 8,
+      "selected_ids": [
+        100016,
+        100017,
+        100018,
+        100019,
+        100020
+      ]
+    },
+    {
+      "x_interval": [
+        0.8,
+        1.0
+      ],
+      "y_interval": [
+        0.0,
+        0.2
+      ],
+      "points": 20,
+      "minimum_candidates": 2,
+      "selected_ids": [
+        100020,
+        100022,
+        100023
+      ]
+    },
+    {
+      "x_interval": [
+        0.0,
+        0.2
+      ],
+      "y_interval": [
+        0.2,
+        0.4
+      ],
+      "points": 16,
+      "minimum_candidates": 3,
+      "selected_ids": [
+        100004,
+        100005,
+        100006,
+        100007,
+        100027,
+        100028,
+        100030
+      ]
+    },
+    {
+      "x_interval": [
+        0.2,
+        0.4
+      ],
+      "y_interval": [
+        0.2,
+        0.4
+      ],
+      "points": 16,
+      "minimum_candidates": 9,
+      "selected_ids": [
+        100008,
+        100009,
+        100010,
+        100011,
+        100012,
+        100027,
+        100028
+      ]
+    },
+    {
+      "x_interval": [
+        0.4,
+        0.6
+      ],
+      "y_interval": [
+        0.2,
+        0.4
+      ],
+      "points": 16,
+      "minimum_candidates": 7,
+      "selected_ids": [
+        100012,
+        100013,
+        100014,
+        100015,
+        100016,
+        100017,
+        100019,
+        100029,
+        100034
+      ]
+    },
+    {
+      "x_interval": [
+        0.6,
+        0.8
+      ],
+      "y_interval": [
+        0.2,
+        0.4
+      ],
+      "points": 16,
+      "minimum_candidates": 7,
+      "selected_ids": [
+        100017,
+        100018,
+        100019,
+        100020,
+        100023,
+        100038
+      ]
+    },
+    {
+      "x_interval": [
+        0.8,
+        1.0
+      ],
+      "y_interval": [
+        0.2,
+        0.4
+      ],
+      "points": 20,
+      "minimum_candidates": 3,
+      "selected_ids": [
+        100020,
+        100022,
+        100023,
+        100038,
+        100039
+      ]
+    },
+    {
+      "x_interval": [
+        0.0,
+        0.2
+      ],
+      "y_interval": [
+        0.4,
+        0.6
+      ],
+      "points": 16,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100028,
+        100029,
+        100030
+      ]
+    },
+    {
+      "x_interval": [
+        0.2,
+        0.4
+      ],
+      "y_interval": [
+        0.4,
+        0.6
+      ],
+      "points": 16,
+      "minimum_candidates": 5,
+      "selected_ids": [
+        100028,
+        100029,
+        100030,
+        100033,
+        100034,
+        100035
+      ]
+    },
+    {
+      "x_interval": [
+        0.4,
+        0.6
+      ],
+      "y_interval": [
+        0.4,
+        0.6
+      ],
+      "points": 16,
+      "minimum_candidates": 4,
+      "selected_ids": [
+        100034,
+        100035,
+        100036,
+        100039,
+        100040,
+        100049
+      ]
+    },
+    {
+      "x_interval": [
+        0.6,
+        0.8
+      ],
+      "y_interval": [
+        0.4,
+        0.6
+      ],
+      "points": 16,
+      "minimum_candidates": 5,
+      "selected_ids": [
+        100039,
+        100042,
+        100043,
+        100049
+      ]
+    },
+    {
+      "x_interval": [
+        0.8,
+        1.0
+      ],
+      "y_interval": [
+        0.4,
+        0.6
+      ],
+      "points": 20,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100039,
+        100042,
+        100074
+      ]
+    },
+    {
+      "x_interval": [
+        0.0,
+        0.2
+      ],
+      "y_interval": [
+        0.6,
+        0.8
+      ],
+      "points": 16,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100030,
+        100048,
+        100062
+      ]
+    },
+    {
+      "x_interval": [
+        0.2,
+        0.4
+      ],
+      "y_interval": [
+        0.6,
+        0.8
+      ],
+      "points": 16,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100035,
+        100048
+      ]
+    },
+    {
+      "x_interval": [
+        0.4,
+        0.6
+      ],
+      "y_interval": [
+        0.6,
+        0.8
+      ],
+      "points": 16,
+      "minimum_candidates": 3,
+      "selected_ids": [
+        100040,
+        100048,
+        100049,
+        100050
+      ]
+    },
+    {
+      "x_interval": [
+        0.6,
+        0.8
+      ],
+      "y_interval": [
+        0.6,
+        0.8
+      ],
+      "points": 16,
+      "minimum_candidates": 3,
+      "selected_ids": [
+        100043,
+        100049,
+        100050,
+        100054,
+        100055
+      ]
+    },
+    {
+      "x_interval": [
+        0.8,
+        1.0
+      ],
+      "y_interval": [
+        0.6,
+        0.8
+      ],
+      "points": 20,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100043,
+        100054,
+        100055,
+        100070,
+        100073,
+        100074
+      ]
+    },
+    {
+      "x_interval": [
+        0.0,
+        0.2
+      ],
+      "y_interval": [
+        0.8,
+        1.0
+      ],
+      "points": 20,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100048,
+        100062
+      ]
+    },
+    {
+      "x_interval": [
+        0.2,
+        0.4
+      ],
+      "y_interval": [
+        0.8,
+        1.0
+      ],
+      "points": 20,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100048,
+        100050,
+        100062,
+        100069
+      ]
+    },
+    {
+      "x_interval": [
+        0.4,
+        0.6
+      ],
+      "y_interval": [
+        0.8,
+        1.0
+      ],
+      "points": 20,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100050,
+        100054,
+        100069
+      ]
+    },
+    {
+      "x_interval": [
+        0.6,
+        0.8
+      ],
+      "y_interval": [
+        0.8,
+        1.0
+      ],
+      "points": 20,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100055,
+        100069,
+        100070
+      ]
+    },
+    {
+      "x_interval": [
+        0.8,
+        1.0
+      ],
+      "y_interval": [
+        0.8,
+        1.0
+      ],
+      "points": 25,
+      "minimum_candidates": 1,
+      "selected_ids": [
+        100070,
+        100073
+      ]
+    }
+  ]
+}
