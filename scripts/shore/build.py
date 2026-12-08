@@ -5,14 +5,14 @@ import sys,json,collections
 sys.path.insert(0,str(Path(__file__).parent));from audit import IV,ROOT,DIR,DATA,read,chord
 
 def encoded(v):return json.dumps(v,ensure_ascii=False,indent=2)+'\n'
-def load(name):return json.loads((ROOT/'data/harmony'/f'{name}.json').read_text())
+def load(name):return json.loads((ROOT/'data/harmony'/f'{name}.json').read_text(encoding='utf-8'))
 def write(path,text):
  p=ROOT/path
- if '--check'in sys.argv:assert p.read_text()==text,'stale '+path
- else:p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text)
+ if '--check'in sys.argv:assert p.read_text(encoding='utf-8')==text,'stale '+path
+ else:p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text,encoding='utf-8')
 
 def outputs():
- inventory=json.loads((DIR/'TECHNICAL_INVENTORY.json').read_text());available={r['id'][3:]for r in inventory['records']if r['category']=='harmony'and r['status']=='bounded_projection'}
+ inventory=json.loads((DIR/'TECHNICAL_INVENTORY.json').read_text(encoding='utf-8'));available={r['id'][3:]for r in inventory['records']if r['category']=='harmony'and r['status']=='bounded_projection'}
  D=read('harmonische_modelle');H=[h for h in D['modelle']if h['id']in available];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive']
  cat=load('catalog');prof=load('profiles');arr=load('arrangements');notes=load('notes');tr=load('transitions');types=load('chord_types')['types']
  # Remove only this generator's own projection before rebuilding.

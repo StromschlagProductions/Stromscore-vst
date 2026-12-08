@@ -14,7 +14,7 @@ Arbeitsbranch: `develop/howard-shore-p1`, Grundlage f8bb321 / 558b142. Offiziell
 
 ## Erste lokale Ergebnisse
 
-126 natürliche XYZ-Fälle (6 X × 7 Y × 3 Z), jeweils acht Takte: alle hörbar, auch alle 18 Fälle bei Y=0. Tatsächlich 16 verschiedene Layerfiguren und drei gespeicherte Motivquellen beobachtet. Noten über LF/KF/LB/KB/AR/TU/ST/GS/HM: 1602/4704/319/772/1728/192/379/264/650. Verfügbarkeit eines Datenobjekts ist nicht gleich tatsächlicher Ausführung aller Vorlagen.
+126 natürliche XYZ-Fälle (6 X × 7 Y × 3 Z), jeweils acht Takte: alle hörbar, auch alle 18 Fälle bei Y=0. Tatsächlich 16 verschiedene Layerfiguren und vier gespeicherte Motivquellen beobachtet. Noten über LF/KF/LB/KB/AR/TU/ST/GS/HM: 1602/4704/319/772/1728/192/379/253/650. Verfügbarkeit eines Datenobjekts ist nicht gleich tatsächlicher Ausführung aller Vorlagen.
 
 Zwölf echte Prozessor-Live-/Export-Vergleiche mit Noten und CC bestanden, ebenso GUI-Erzeugung in beiden Themes, Profil-/CUSTOM-Zustandswiederherstellung und gemeinsame kurze Motiv-Kontexttests aller zwölf Transpositionen. Die bestehenden Datentests bestehen (12/12). Bei geswingten Ereignissen bleibt die bekannte Quantisierung von höchstens einem Sample bei gleichem 960-PPQ-Zeitpunkt bestehen.
 
@@ -25,3 +25,5 @@ Noch ausstehend bei diesem Zwischenstand: abschließender gezielter Regressionst
 30 Harmonien sind noch nicht importiert: insbesondere halbtaktige/sechsviertelige Akkorddauern, additive zeitliche Klangobjekte und getrennte Polychordkomponenten; keine zeitliche Streckung oder Entfernung von Komponenten. Motive M03/M18/M22/M23/M30 sind zurückgestellt (siehe ADOPTION.json). Nicht aufgelöste NX-, Teilvoicing-, Drum- und GS-Zyklusspuren sind als solche ausgewiesen. Die neun Quell-Texturkurven und 14 UNRUHE-Operatoren sind keine pauschal aktivierten neuen Funktionen; die bestehende gemeinsame UNRUHE einschließlich RISS bleibt wirksam. Authored Layers/Motive sind derzeit im vorhandenen 4/4-Vertrag angebunden; andere Hostmeter nutzen den regulären gemeinsamen Pfad.
 
 Keine Gegenprüfung mit Originalpartituren möglich. Konstruktionen sind keine belegten Shore-Transkriptionen. Verbleibende Stil- und Klangbewertung durch Anwender-Hörtest.
+
+Die Motivauswahl berücksichtigt für Shore zusätzlich die kanonische X-Präferenz; der gemeinsame Policy-Schalter ist für die bisherigen Profile unverändert deaktiviert. Q wird als Quinte bzw. nächster Akkordton ab der Quinte über dem notierten Bass realisiert.

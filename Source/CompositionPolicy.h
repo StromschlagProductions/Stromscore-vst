@@ -106,7 +106,7 @@ inline bool valid(const SequencePolicy& p)
     for(int i=0;i<p.leadCount;++i)if(!valid(p.leads[i])||p.leads[i].period+4*musicaltime::quarter>p.eventSpacing)return false;
     return true;
 }
-struct FreeCompositionPolicy { MaterialDevelopmentPolicy material; LayerPolicy layers; const AuthoredMotifSource* authoredSources=nullptr;int authoredCount=0; SequencePolicy sequences; PedalPolicy pedal; ArpeggioPhrasePolicy arpeggioPhrase; AutoAccompanimentPolicy accompaniment; TexturePolicy texture; PopRolePolicy popRoles; MotifRecurrencePolicy motif; HookPolicy popHooks; PassingPolicy passing; BassPhrasePolicy bass; RhythmCoordinationPolicy rhythm; ChordDispositionPolicy chords; };
+struct FreeCompositionPolicy { MaterialDevelopmentPolicy material; LayerPolicy layers; const AuthoredMotifSource* authoredSources=nullptr;int authoredCount=0; bool authoredXAffinity=false; SequencePolicy sequences; PedalPolicy pedal; ArpeggioPhrasePolicy arpeggioPhrase; AutoAccompanimentPolicy accompaniment; TexturePolicy texture; PopRolePolicy popRoles; MotifRecurrencePolicy motif; HookPolicy popHooks; PassingPolicy passing; BassPhrasePolicy bass; RhythmCoordinationPolicy rhythm; ChordDispositionPolicy chords; };
 inline constexpr FreeCompositionPolicy neutralFreePolicy {};
 inline constexpr auto barryPolicy=[] {
     auto p=neutralFreePolicy;p.accompaniment.fieldAndOstinato=true;p.accompaniment.authoredCells=true;
@@ -141,7 +141,7 @@ inline constexpr auto goldsmithPolicy=[] {auto p=neutralFreePolicy;
     return p;}();
 inline constexpr auto shorePolicy=[] {auto p=neutralFreePolicy;
     p.layers={true,shore::figures,static_cast<int>(std::size(shore::figures)),shore::harmonies,static_cast<int>(std::size(shore::harmonies)),63u,.15f,true};
-    p.authoredSources=shore::motifs;p.authoredCount=static_cast<int>(std::size(shore::motifs));
+    p.authoredSources=shore::motifs;p.authoredCount=static_cast<int>(std::size(shore::motifs));p.authoredXAffinity=true;
     p.motif.adaptChordTones=true;p.arpeggioPhrase.enabled=true;
     return p;}();
 // Each profile supplies data to the same planning and rendering mechanisms.

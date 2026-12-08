@@ -70,8 +70,8 @@ int layerPitch(const composition::LayerAttack& hit,const Chord& c,const Settings
   const auto* binding=layerBinding(s);const auto pos=locate(at);
   const int bass=binding?binding->bassNotes[pos.chordIdx]:36+bassRoot(c);
   int best=-1,cost=1000;for(int n=0;n<shape.n;++n)for(int octave=-1;octave<=2;++octave){
-   const int pitch=36+c.root+shape.iv[n]+12*octave,delta=std::abs(pitch-(bass+7));
-   if(pitch>bass&&delta<cost){best=pitch;cost=delta;}}
+   const int pitch=36+c.root+shape.iv[n]+12*octave,delta=pitch-(bass+7);
+   if(delta>=0&&delta<cost){best=pitch;cost=delta;}}
   return s.key+(best>=0?best:bass);
  }
  if(hit.reference==R::chordThird){

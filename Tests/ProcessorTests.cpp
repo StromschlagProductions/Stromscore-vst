@@ -1235,7 +1235,7 @@ int main(int argc,char** argv)
 
     }
     // All saved identities and host parameter values survive presentation reordering in both themes.
-    for(int theme=0;theme<2;++theme)for(int id=0;id<7;++id){
+    for(int theme=0;theme<2;++theme)for(int id=0;id<9;++id){
         StromscoreProcessor original;setParam(original,"komponist",static_cast<float>(id));juce::MemoryBlock saved;original.getStateInformation(saved);
         StromscoreProcessor restored;restored.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));restored.uiTheme=theme;
         std::unique_ptr<juce::AudioProcessorEditor> editor(restored.createEditor());juce::ComboBox* choice=nullptr;
@@ -1262,9 +1262,9 @@ int main(int argc,char** argv)
         };find(*editor);
         CHECK(profile&&mood&&label&&!score&&!pop);
         CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())+1&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
-        const int visibleIds[]={0,3,1,6,2,4,5,7};
-        for(int i=0;i<8;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
-        for(int i=0;i<8;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
+        const int visibleIds[]={0,3,1,6,2,4,8,5,7};
+        for(int i=0;i<9;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
+        for(int i=0;i<9;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
         setParam(q,"komponist",0);
         CHECK(label->getText()=="STIL"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));

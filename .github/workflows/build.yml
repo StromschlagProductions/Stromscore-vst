@@ -155,7 +155,7 @@ jobs:
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 70) { throw "Erwartet: genau 70 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 72) { throw "Erwartet: genau 72 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }

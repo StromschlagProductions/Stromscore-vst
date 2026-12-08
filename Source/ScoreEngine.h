@@ -888,7 +888,7 @@ private:
         if(a.customMorphHold!=b.customMorphHold||a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
         if(a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
-            ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount)return false;
+            ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount||a.policy.authoredXAffinity!=b.policy.authoredXAffinity)return false;
         if(a.policy.sequences.bassTransitions!=b.policy.sequences.bassTransitions||a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
             ||a.policy.sequences.count!=b.policy.sequences.count
             ||a.policy.sequences.independentHarmony!=b.policy.sequences.independentHarmony
@@ -1849,7 +1849,7 @@ private:
             const auto placement=composition::placeAuthoredMotif(source,masks,track.instrument.range.low,track.instrument.range.high,preferred,williams,fixed);
             const int chosen=placement.base,cost=placement.cost;
             if(chosen<0)continue;
-            const float score=composition::barry::distance(layerStrategy(s)?source.x:s.x,s.y,s.z,source.x,source.y,source.z)+.0001f*cost;
+            const float score=composition::barry::distance(layerStrategy(s)&&!s.policy.authoredXAffinity?source.x:s.x,s.y,s.z,source.x,source.y,source.z)+.0001f*cost;
             if(williams&&!layerStrategy(s)&&!recorded.vocabularyId&&score>.25f*.25f)continue;
             // A stable weighted choice among compatible nearby templates. Once a
             // real prefix exists its provenance locks the thought; automation

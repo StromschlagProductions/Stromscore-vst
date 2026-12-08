@@ -38,7 +38,7 @@ def smf(path):
 
 def audit():
  H=read('harmonische_modelle')['modelle'];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive'];MF=read('morphing');records=[];errors=[]
- types=json.loads((ROOT/'data/harmony/chord_types.json').read_text())['types'];sets={tuple(sorted({i%12 for i in t['intervals']})):t['id']for t in types}
+ types=json.loads((ROOT/'data/harmony/chord_types.json').read_text(encoding='utf-8'))['types'];sets={tuple(sorted({i%12 for i in t['intervals']})):t['id']for t in types}
  def row(id,category,status,reason,**kw):records.append(dict(id='HS-'+id,category=category,status=status,reason=reason,**kw))
  for h in H:
   why=[];t=0;ct=[]
@@ -89,11 +89,33 @@ def audit():
   for state in f['zustaende']:
    pcs,b=chord(state['code'])if not any(x in state['code']for x in ('CL','POLY'))else(set(n%12 for n in state['ober']),state['bass']%12)
    assert pcs==set(n%12 for n in state['ober'])and b==state['bass']%12,f['id']
-  row(f['id'],'morph','review_required','Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.',source=f['von'],target=f['nach'],states=len(f['zustaende']))
+  eligible={r['id'][3:]for r in records if r['category']=='harmony'and r['status']=='bounded_projection'}
+  held=[]
+  for i,step in enumerate(f['schritte']):
+   a,b=f['zustaende'][i:i+2];common=sorted(set(a['ober'])&set(b['ober']));assert set(step['gehaltene_toene'])<=set(common)
+   for u,v,delta in step['bewegte_stimmen']:assert u in a['ober']and v in b['ober']and delta==v-u
+   held.append(common)
+  missing=[x for x in (f['von'],f['nach'])if x not in eligible]
+  row(f['id'],'morph','regular_transition_available'if not missing else'deferred_endpoint',
+      ('Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.'if not missing else 'Complete endpoint(s) not currently representable: '+','.join(missing)+'. Do not force intermediate partial models.'),source=f['von'],target=f['nach'],states=len(f['zustaende']),physical_common_notes_by_step=held)
  for category,key in [('intensity_chain','intensitaetsleitern'),('rhythm_chain','rhythmus_morphs')]:
   for x in MF[key]:row(x['id'],category,'data_reference','Musical relationship only; never compulsory timed progression. Existing XY selection and performer remain authoritative.')
- for x in read('motive')['operatoren']:row(x['id'],'motif_operator','review_required','Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.',description=x)
- for x in read('unruhe')['operatoren']:row(x['id'],'unrest_operator','review_required','Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.',description=x)
+ operator_status={
+ 'O01':('partially_available','Common memory supports characteristic fragments, but not every authored two/three-note re-entry rule.'),
+ 'O02':('extension_required','No source-defined diatonic interval-expansion operator.'),
+ 'O03':('data_extension_required','Complete endings are archived; require separate validated endpoint material and selection, not arbitrary substitution.'),
+ 'O04':('partially_available','Common harmonic realisation adapts and checks motifs against actual current/planned harmony. No compulsory authored reharmonisation timeline.'),
+ 'O05':('extension_required','Shared modal context has four diatonic modes and octatonic; no five-mode chained remapping through Phrygian.'),
+ 'O06':('partially_available','Existing augmentation and rhythm variations; exact paired augmentation/diminution is not universally guaranteed.'),
+ 'O07':('partially_available','Shared response windows and derivation exist; exact delayed canon/contrary-motion whole-line contract is not supplied.'),
+ 'O08':('extension_required','General layer development does not equal specified doubling/third/sixth parallel development of one actual motif.'),
+ 'O09':('partially_available','Existing sequence transformation is harmony-checked, but is not the exact next-scale-degree/two-repeat source rule.'),
+ 'O10':('extension_required','Exact pinched ambitus and duration/velocity transform is not imported.'),
+ 'O11':('extension_required','No validated head/tail hybridisation of the two authored motifs.'),
+ 'O12':('extension_required','No source-scoped one-note-per-bar chromatic distortion rule; global chromatic permission is forbidden.')}
+ for x in read('motive')['operatoren']:
+  status,reason=operator_status[x['id']];row(x['id'],'motif_operator',status,reason,description=x)
+ for x in read('unruhe')['operatoren']:row(x['id'],'unrest_operator','existing_exact'if x['id']=='U14'else'data_or_operator_extension_required','Existing shared RISS is retained, including the accepted 67–105 base velocity.'if x['id']=='U14'else'Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.',description=x)
  for id,x in read('texturprofile').items():row(id,'texture','data_reference','Interpretation preference, not per-event quota or blanket role ban.',description=x)
  midi=[smf(p)for p in sorted((DIR/'canonical-phase2/midi').rglob('*.mid'))];assert len(midi)==178
  # Independent CSV/JSON comparison: all fields, preserving numbers and exact arrays.
@@ -125,6 +147,6 @@ def audit():
 
  assert len({r['id']for r in records})==len(records)
  out=dict(reference='558b1426a07081bac629f61941f4909fbc90e5cc',method='Independent explicit interval theory, complete duration/pitch/role inspection and SMF decoding; no original package scripts imported or executed.',counts=dict(collections.Counter(r['category']for r in records)),records=records,midi=midi,limitations=['No original-score similarity check possible without comparison corpus.','Musical character remains provisional until hearing.','Package Gaussian coverage is not engine selection coverage.'])
- (DIR/'TECHNICAL_INVENTORY.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
+ (DIR/'TECHNICAL_INVENTORY.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(out['counts']);print(collections.Counter((r['category'],r['status'])for r in records));print('SMF',len(midi),'notes',sum(m['note_ons']for m in midi))
 if __name__=='__main__':audit()

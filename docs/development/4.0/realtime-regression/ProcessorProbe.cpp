@@ -15,7 +15,7 @@ static void param(StromscoreProcessor& p,const char* id,float v){auto* a=p.apvts
 int main(int argc,char** argv){juce::ScopedJuceInitialiser_GUI gui; if(argc<8)return 2;
  int style=std::atoi(argv[1]),path=std::atoi(argv[2]),block=std::atoi(argv[3]),bars=std::atoi(argv[5]),seed=std::atoi(argv[6]);double sr=std::atof(argv[4]);float z=std::atof(argv[7]);
  auto p=std::make_unique<StromscoreProcessor>();Host host;p->setPlayHead(&host);p->prepareToPlay(sr,block);param(*p,"komponist",style);param(*p,"wurf",seed);param(*p,"aufbau",0);param(*p,"fahrt",0);param(*p,"szenenLaenge",0);param(*p,"key",2);param(*p,"melodie",1);param(*p,"motiv",1);param(*p,"melodieMotiv",1);param(*p,"dynamikCc",1);
- if(style==8){const char* path=std::getenv("STROMSCORE_RT_CUSTOM_FILE");juce::String error;if(!path||!p->loadCustomField(juce::File(juce::String(path)),error)){std::cerr<<"CUSTOM fixture rejected "<<error;return 3;}}
+ if(style==stromscore::composition::customStyleIndex){const char* path=std::getenv("STROMSCORE_RT_CUSTOM_FILE");juce::String error;if(!path||!p->loadCustomField(juce::File(juce::String(path)),error)){std::cerr<<"CUSTOM fixture rejected "<<error;return 3;}}
  juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(65536);rtprobe::Series cpu,wall,cycleCounts;const auto total=int64_t(bars*4*sr*.6);cpu.values.reserve(total/block+1);wall.values.reserve(total/block+1);cycleCounts.values.reserve(total/block+1);rtprobe::Hash hash;
  struct Peak{double cpu,wall;uint64_t cycles;double q,x,y;int w,chord;};auto score=[](const Peak& a){
 #ifdef _WIN32

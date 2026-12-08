@@ -3041,272 +3041,615 @@
     {
       "id": "HS-MF01",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H22",
       "target": "H24",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          12
+        ],
+        [
+          5,
+          12,
+          17
+        ],
+        [
+          12
+        ]
+      ]
     },
     {
       "id": "HS-MF02",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H24",
       "target": "H16",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          4,
+          7,
+          19
+        ],
+        [
+          4,
+          11
+        ]
+      ]
     },
     {
       "id": "HS-MF03",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H16",
       "target": "H08",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          12,
+          19
+        ],
+        [
+          7,
+          15,
+          19
+        ],
+        [
+          10,
+          15
+        ]
+      ]
     },
     {
       "id": "HS-MF04",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H08",
       "target": "H04",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          8,
+          20
+        ]
+      ]
     },
     {
       "id": "HS-MF05",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H60. Do not force intermediate partial models.",
       "source": "H27",
       "target": "H60",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          15
+        ],
+        [
+          -2,
+          10,
+          15
+        ]
+      ]
     },
     {
       "id": "HS-MF06",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H71. Do not force intermediate partial models.",
       "source": "H36",
       "target": "H71",
-      "states": 5
+      "states": 5,
+      "physical_common_notes_by_step": [
+        [
+          12
+        ],
+        [
+          12
+        ],
+        [],
+        []
+      ]
     },
     {
       "id": "HS-MF07",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H32. Do not force intermediate partial models.",
       "source": "H32",
       "target": "H54",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          12,
+          19
+        ],
+        [
+          2,
+          7,
+          19
+        ],
+        [
+          7,
+          19
+        ]
+      ]
     },
     {
       "id": "HS-MF08",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H60. Do not force intermediate partial models.",
       "source": "H50",
       "target": "H60",
-      "states": 2
+      "states": 2,
+      "physical_common_notes_by_step": [
+        [
+          15
+        ]
+      ]
     },
     {
       "id": "HS-MF09",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H45. Do not force intermediate partial models.",
       "source": "H35",
       "target": "H45",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [],
+        [],
+        []
+      ]
     },
     {
       "id": "HS-MF10",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H64,H65. Do not force intermediate partial models.",
       "source": "H64",
       "target": "H65",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          3,
+          7
+        ],
+        []
+      ]
     },
     {
       "id": "HS-MF11",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H41. Do not force intermediate partial models.",
       "source": "H41",
       "target": "H42",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          2,
+          7,
+          19
+        ],
+        [
+          2,
+          10
+        ]
+      ]
     },
     {
       "id": "HS-MF12",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H62. Do not force intermediate partial models.",
       "source": "H09",
       "target": "H62",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [],
+        [
+          13
+        ],
+        [
+          12,
+          13,
+          19
+        ]
+      ]
     },
     {
       "id": "HS-MF13",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H16",
       "target": "H10",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          16,
+          19
+        ],
+        [
+          11,
+          16
+        ]
+      ]
     },
     {
       "id": "HS-MF14",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H13",
       "target": "H22",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          12,
+          19
+        ],
+        [
+          12,
+          16,
+          19
+        ]
+      ]
     },
     {
       "id": "HS-MF15",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H03",
       "target": "H01",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          0,
+          12,
+          19
+        ],
+        [
+          0,
+          12,
+          19
+        ]
+      ]
     },
     {
       "id": "HS-MF16",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H11",
       "target": "H20",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          12,
+          17
+        ],
+        [
+          7,
+          12,
+          24
+        ]
+      ]
     },
     {
       "id": "HS-MF17",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H37. Do not force intermediate partial models.",
       "source": "H37",
       "target": "H23",
-      "states": 2
+      "states": 2,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          12,
+          14
+        ]
+      ]
     },
     {
       "id": "HS-MF18",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H36",
       "target": "H02",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          12
+        ],
+        [
+          5,
+          12,
+          17
+        ],
+        [
+          5,
+          8,
+          17
+        ]
+      ]
     },
     {
       "id": "HS-MF19",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H42",
       "target": "H20",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [],
+        [],
+        []
+      ]
     },
     {
       "id": "HS-MF20",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H22",
       "target": "H21",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          16,
+          19
+        ],
+        [
+          16
+        ],
+        [
+          9,
+          12,
+          21
+        ]
+      ]
     },
     {
       "id": "HS-MF21",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H29",
       "target": "H36",
-      "states": 5
+      "states": 5,
+      "physical_common_notes_by_step": [
+        [
+          3,
+          7,
+          12
+        ],
+        [
+          3,
+          7,
+          12
+        ],
+        [
+          3,
+          7,
+          12
+        ],
+        [
+          12,
+          21
+        ]
+      ]
     },
     {
       "id": "HS-MF22",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H41,H44. Do not force intermediate partial models.",
       "source": "H41",
       "target": "H44",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          2,
+          7,
+          19
+        ],
+        [
+          7,
+          19
+        ],
+        []
+      ]
     },
     {
       "id": "HS-MF23",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H24",
       "target": "H06",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          12,
+          19
+        ],
+        [
+          0,
+          7,
+          19
+        ]
+      ]
     },
     {
       "id": "HS-MF24",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H08",
       "target": "H16",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          3,
+          12
+        ],
+        [
+          3,
+          8,
+          20
+        ],
+        [
+          8,
+          11,
+          20
+        ]
+      ]
     },
     {
       "id": "HS-MF25",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H01",
       "target": "H30",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [
+          0,
+          19
+        ],
+        [
+          19
+        ]
+      ]
     },
     {
       "id": "HS-MF26",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H71. Do not force intermediate partial models.",
       "source": "H50",
       "target": "H71",
-      "states": 3
+      "states": 3,
+      "physical_common_notes_by_step": [
+        [],
+        []
+      ]
     },
     {
       "id": "HS-MF27",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H80,H58. Do not force intermediate partial models.",
       "source": "H80",
       "target": "H58",
-      "states": 5
+      "states": 5,
+      "physical_common_notes_by_step": [
+        [
+          12
+        ],
+        [],
+        [
+          5,
+          17
+        ],
+        [
+          0
+        ]
+      ]
     },
     {
       "id": "HS-MF28",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H72. Do not force intermediate partial models.",
       "source": "H23",
       "target": "H72",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          7,
+          12,
+          16
+        ],
+        [
+          7,
+          16,
+          19
+        ],
+        [
+          11,
+          16
+        ]
+      ]
     },
     {
       "id": "HS-MF29",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H31. Do not force intermediate partial models.",
       "source": "H31",
       "target": "H34",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [],
+        [
+          12
+        ],
+        [
+          5,
+          8,
+          17
+        ]
+      ]
     },
     {
       "id": "HS-MF30",
       "category": "morph",
-      "status": "review_required",
-      "reason": "Not a mandatory transition chain. Inspect endpoints, common physical pitches and current phase before reuse of colour/articulation/layer families.",
+      "status": "deferred_endpoint",
+      "reason": "Complete endpoint(s) not currently representable: H47,H32. Do not force intermediate partial models.",
       "source": "H47",
       "target": "H32",
-      "states": 4
+      "states": 4,
+      "physical_common_notes_by_step": [
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          12
+        ]
+      ]
     },
     {
       "id": "HS-LE1",
@@ -3383,8 +3726,8 @@
     {
       "id": "HS-O01",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "partially_available",
+      "reason": "Common memory supports characteristic fragments, but not every authored two/three-note re-entry rule.",
       "description": {
         "id": "O01",
         "name": "Fragmentierung",
@@ -3395,8 +3738,8 @@
     {
       "id": "HS-O02",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "extension_required",
+      "reason": "No source-defined diatonic interval-expansion operator.",
       "description": {
         "id": "O02",
         "name": "Intervalldehnung",
@@ -3407,8 +3750,8 @@
     {
       "id": "HS-O03",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "data_extension_required",
+      "reason": "Complete endings are archived; require separate validated endpoint material and selection, not arbitrary substitution.",
       "description": {
         "id": "O03",
         "name": "Endungstausch",
@@ -3419,8 +3762,8 @@
     {
       "id": "HS-O04",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "partially_available",
+      "reason": "Common harmonic realisation adapts and checks motifs against actual current/planned harmony. No compulsory authored reharmonisation timeline.",
       "description": {
         "id": "O04",
         "name": "Reharmonisierung",
@@ -3431,8 +3774,8 @@
     {
       "id": "HS-O05",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "extension_required",
+      "reason": "Shared modal context has four diatonic modes and octatonic; no five-mode chained remapping through Phrygian.",
       "description": {
         "id": "O05",
         "name": "Modus-Umfärbung",
@@ -3443,8 +3786,8 @@
     {
       "id": "HS-O06",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "partially_available",
+      "reason": "Existing augmentation and rhythm variations; exact paired augmentation/diminution is not universally guaranteed.",
       "description": {
         "id": "O06",
         "name": "Augmentation / Diminution",
@@ -3455,8 +3798,8 @@
     {
       "id": "HS-O07",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "partially_available",
+      "reason": "Shared response windows and derivation exist; exact delayed canon/contrary-motion whole-line contract is not supplied.",
       "description": {
         "id": "O07",
         "name": "Kanon / Gegenbewegung",
@@ -3467,8 +3810,8 @@
     {
       "id": "HS-O08",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "extension_required",
+      "reason": "General layer development does not equal specified doubling/third/sixth parallel development of one actual motif.",
       "description": {
         "id": "O08",
         "name": "Instrumentaler Aufbau",
@@ -3479,8 +3822,8 @@
     {
       "id": "HS-O09",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "partially_available",
+      "reason": "Existing sequence transformation is harmony-checked, but is not the exact next-scale-degree/two-repeat source rule.",
       "description": {
         "id": "O09",
         "name": "Sequenzierung",
@@ -3491,8 +3834,8 @@
     {
       "id": "HS-O10",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "extension_required",
+      "reason": "Exact pinched ambitus and duration/velocity transform is not imported.",
       "description": {
         "id": "O10",
         "name": "Pinched / eingeengt",
@@ -3503,8 +3846,8 @@
     {
       "id": "HS-O11",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "extension_required",
+      "reason": "No validated head/tail hybridisation of the two authored motifs.",
       "description": {
         "id": "O11",
         "name": "Hybridisierung",
@@ -3515,8 +3858,8 @@
     {
       "id": "HS-O12",
       "category": "motif_operator",
-      "status": "review_required",
-      "reason": "Compare exact operator semantics with shared recurrence/variation, do not claim a generic transform implements a source-specific rule.",
+      "status": "extension_required",
+      "reason": "No source-scoped one-note-per-bar chromatic distortion rule; global chromatic permission is forbidden.",
       "description": {
         "id": "O12",
         "name": "Chromatische Verzerrung",
@@ -3527,8 +3870,8 @@
     {
       "id": "HS-U01",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U01",
         "name": "Terzverschleierung",
@@ -3546,8 +3889,8 @@
     {
       "id": "HS-U02",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U02",
         "name": "Bass auf der Quinte",
@@ -3565,8 +3908,8 @@
     {
       "id": "HS-U03",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U03",
         "name": "Tongeschlecht-Tausch (P)",
@@ -3584,8 +3927,8 @@
     {
       "id": "HS-U04",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U04",
         "name": "Halbton-Nebennote",
@@ -3603,8 +3946,8 @@
     {
       "id": "HS-U05",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U05",
         "name": "♭9-Zusatz",
@@ -3622,8 +3965,8 @@
     {
       "id": "HS-U06",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U06",
         "name": "Tritonus-Zusatz",
@@ -3641,8 +3984,8 @@
     {
       "id": "HS-U07",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U07",
         "name": "Rhythmische Verschiebung",
@@ -3660,8 +4003,8 @@
     {
       "id": "HS-U08",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U08",
         "name": "Tarnhelm-Einschub",
@@ -3679,8 +4022,8 @@
     {
       "id": "HS-U09",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U09",
         "name": "Gegenpedal",
@@ -3698,8 +4041,8 @@
     {
       "id": "HS-U10",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U10",
         "name": "Zyklus-Überlagerung",
@@ -3717,8 +4060,8 @@
     {
       "id": "HS-U11",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U11",
         "name": "Chromatischer Bassgang",
@@ -3736,8 +4079,8 @@
     {
       "id": "HS-U12",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U12",
         "name": "Cluster aus dem Unisono",
@@ -3755,8 +4098,8 @@
     {
       "id": "HS-U13",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "data_or_operator_extension_required",
+      "reason": "Exact source band, role, direction and timing rules are not equated with generic engine effects. Existing flexible chord colour, dissonant accents, passing harmony and RISS remain independently active; this additional authored operator is deferred.",
       "description": {
         "id": "U13",
         "name": "Bitonale Schicht",
@@ -3774,8 +4117,8 @@
     {
       "id": "HS-U14",
       "category": "unrest_operator",
-      "status": "review_required",
-      "reason": "Existing shared UNRUHE remains active. Authored source rule is not automatically implemented by a similarly named engine effect.",
+      "status": "existing_exact",
+      "reason": "Existing shared RISS is retained, including the accepted 67–105 base velocity.",
       "description": {
         "id": "U14",
         "name": "Vorhandene Streicher-Einwürfe der Engine",
