@@ -1,0 +1,326 @@
+[
+  {
+    "file": "Shore-statisch-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "8",
+      "0",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Shore-statisch-A-vorher.csv"
+    ],
+    "digest": "7971054900941138960",
+    "event_sha256": "7c4e6202d58b15144bd3588f4df1f61006389b1df033e3fc7d1f6478ecba290f",
+    "midi_sha256": "0a2af904b09d7bf50bd8d5fa29b8ecae163a524a4884b06368cd9c0e8b75bb59"
+  },
+  {
+    "file": "Shore-statisch-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "8",
+      "0",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Shore-statisch-B-nachher.csv"
+    ],
+    "digest": "5546577057088320783",
+    "event_sha256": "71edc00c0502084808e6b7673280c89fc6e066e6e65554ce85bc5afe0015258b",
+    "midi_sha256": "d85a6d83e4d9ac188acb706f6b1be6bd3d2b713b3a6be4d6a10c52987bf3cf48"
+  },
+  {
+    "file": "Shore-kleine-Bewegungen-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "8",
+      "1",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Shore-kleine-Bewegungen-A-vorher.csv"
+    ],
+    "digest": "3223158892644465582",
+    "event_sha256": "7159412a8dfc6878751ce0f3de4d7be0bc7484364277b0face30dad350e57174",
+    "midi_sha256": "5a7110882a47534fa591f7c1ac5ff7b8101c13cd89594bd8f7b35553ece76981"
+  },
+  {
+    "file": "Shore-kleine-Bewegungen-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "8",
+      "1",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Shore-kleine-Bewegungen-B-nachher.csv"
+    ],
+    "digest": "13090119637057862267",
+    "event_sha256": "bf7cf79ed60f1146b08d40a2e0990745d37c7f09c73e85c67580ea00d14fe055",
+    "midi_sha256": "84273f66a07bcb367e580f31bb34f4aed078f944970df333ea8408acad443d27"
+  },
+  {
+    "file": "Shore-untere-Feldfahrt-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "8",
+      "2",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Shore-untere-Feldfahrt-A-vorher.csv"
+    ],
+    "digest": "13362885896703523539",
+    "event_sha256": "9b12431c40419c56ddc52c4618b2c3ac5465a0d9296e92df5cf3aeead2e16b70",
+    "midi_sha256": "829790dc00d83698f1bc8e05900cf2a7c7d0cb1f81cf307b1b8cdee829574020"
+  },
+  {
+    "file": "Shore-untere-Feldfahrt-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "8",
+      "2",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Shore-untere-Feldfahrt-B-nachher.csv"
+    ],
+    "digest": "2976301842427785045",
+    "event_sha256": "37693200ead16f616f64ff4cb35e1c0b7c9dec2ffecf89123719a648b629fbaa",
+    "midi_sha256": "351c700cb1739f78737044568c1661c5b414e64f0d310139e071c8cd650fc737"
+  },
+  {
+    "file": "XMAS-statisch-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "9",
+      "0",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/XMAS-statisch-A-vorher.csv"
+    ],
+    "digest": "9633518883189930313",
+    "event_sha256": "dfd5a21dac7766cdb61e373a62e738d5019b9cf7710a7572efd4dc617db9b599",
+    "midi_sha256": "9097f1b001bdcd8466257b05fe012b6d307493b8fde316c16a79f7e4ab5abbfd"
+  },
+  {
+    "file": "XMAS-statisch-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "9",
+      "0",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/XMAS-statisch-B-nachher.csv"
+    ],
+    "digest": "13260504723760509530",
+    "event_sha256": "c6ecb1c15fc4400b3ba2d45c0ce3983aae00faab03a03061b0c4721765b08897",
+    "midi_sha256": "6ea136bfccd869f6374b12875c2357b35cefacf7d6a0b3a6af5a9f633f82fb24"
+  },
+  {
+    "file": "XMAS-kleine-Bewegungen-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "9",
+      "1",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/XMAS-kleine-Bewegungen-A-vorher.csv"
+    ],
+    "digest": "3461948603091570151",
+    "event_sha256": "58789c3b04512c3d27a3db1eba01671bb474753cc856f091a2f3ca53e710821f",
+    "midi_sha256": "e7ffa3015fd9a534e88810c28b84b4865018174baf056696a270fca652973447"
+  },
+  {
+    "file": "XMAS-kleine-Bewegungen-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "9",
+      "1",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/XMAS-kleine-Bewegungen-B-nachher.csv"
+    ],
+    "digest": "7582168718123302138",
+    "event_sha256": "aba694a956ca6cefaa482daba5959642e24e36c6ec34aec22d3de33161c34500",
+    "midi_sha256": "ff97cb3ef03f950ce95f6992c20e2306e9394dab156c19107489701f2ec109e6"
+  },
+  {
+    "file": "XMAS-untere-Feldfahrt-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "9",
+      "2",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/XMAS-untere-Feldfahrt-A-vorher.csv"
+    ],
+    "digest": "7952787562698018424",
+    "event_sha256": "180207b8b16d0d22b055069a2a3498a9668a7edbddfc8aa409069469beeb3c80",
+    "midi_sha256": "159470020e336e35bc931e447e9faec5c1120f33417abffbb301a4dc492b16f4"
+  },
+  {
+    "file": "XMAS-untere-Feldfahrt-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "9",
+      "2",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/XMAS-untere-Feldfahrt-B-nachher.csv"
+    ],
+    "digest": "11469861643514105519",
+    "event_sha256": "27ec3c43354d633dc70668cb0fac45a7e06d428dd117e4c2b90e0b8b1b5fe325",
+    "midi_sha256": "0ff2ada5b2b3ed0b1aaeb59c3cb274cb7eff87124d652f9e3152f0767a67a97a"
+  },
+  {
+    "file": "Americana-statisch-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "11",
+      "0",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Americana-statisch-A-vorher.csv"
+    ],
+    "digest": "3225499787125597573",
+    "event_sha256": "c739e557c47c0a44c25009730ef99d6a945ed567b5aefb32384e238943fe4936",
+    "midi_sha256": "118056a2e2c674cb74461d385e7f8e9fe7926a055f33b535ec2bfc24bcc5d5db"
+  },
+  {
+    "file": "Americana-statisch-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "11",
+      "0",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Americana-statisch-B-nachher.csv"
+    ],
+    "digest": "5571312826977583983",
+    "event_sha256": "1a9ba0254c3766f7bbf4ff2ea791b815053cbabe6c0f3f6596acd621b6c857a4",
+    "midi_sha256": "0b01f53760aeb134d2262d6e6abda5b76875b1fef6418e8740d58605140ae40c"
+  },
+  {
+    "file": "Americana-kleine-Bewegungen-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "11",
+      "1",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Americana-kleine-Bewegungen-A-vorher.csv"
+    ],
+    "digest": "17574347215637335453",
+    "event_sha256": "55b728555f48e588df3446b2ae3bf2c74485ddeca1078c09aa44131189cabe25",
+    "midi_sha256": "47bfd04c11fed5134f57b092b3d5721a4e3602a8f6b949285d24f4741a380187"
+  },
+  {
+    "file": "Americana-kleine-Bewegungen-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "11",
+      "1",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Americana-kleine-Bewegungen-B-nachher.csv"
+    ],
+    "digest": "5910746476680577011",
+    "event_sha256": "45c893d33a9807cc8ce45ea46436c65322f6895b52e415320c8f6e70b22c9a99",
+    "midi_sha256": "696ac80db436b802ad550bbb91682b68b742fe1d16125a46f47341ed5c25d943"
+  },
+  {
+    "file": "Americana-untere-Feldfahrt-A-vorher.mid",
+    "actual_processor": true,
+    "command": [
+      "/tmp/quality-reference-397b6d1",
+      "11",
+      "2",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Americana-untere-Feldfahrt-A-vorher.csv"
+    ],
+    "digest": "14980358135956293785",
+    "event_sha256": "30809046ef50521687776547532865bfe366117cc81c64ebe6c95bc7d13a5078",
+    "midi_sha256": "d8a5aa2db696ffd8e06133ee295221a26f8106b3be3bf263c7f66d49e811c736"
+  },
+  {
+    "file": "Americana-untere-Feldfahrt-B-nachher.mid",
+    "actual_processor": true,
+    "command": [
+      "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "11",
+      "2",
+      "512",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/4.0/quality-revision/listening/Americana-untere-Feldfahrt-B-nachher.csv"
+    ],
+    "digest": "14602951529296289639",
+    "event_sha256": "b53119749bdd04c5afb469d1aad2ccd9505dda6f10097bfe4d65d69d4491e9c5",
+    "midi_sha256": "e57059b75cecb55eb336884278fa72ac677a828edfccd87b8f3ed3c41d91115f"
+  }
+]

@@ -1,0 +1,785 @@
+{
+  "reference": "397b6d1",
+  "runtime_commit": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+  "harmony_count": 78,
+  "complete_harmonic_fields": 348,
+  "added_harmonies": [
+    "HS-H25",
+    "HS-H31",
+    "HS-H32",
+    "HS-H37",
+    "HS-H41",
+    "HS-H44",
+    "HS-H45",
+    "HS-H46",
+    "HS-H47",
+    "HS-H51",
+    "HS-H52",
+    "HS-H53",
+    "HS-H56",
+    "HS-H57",
+    "HS-H58",
+    "HS-H59",
+    "HS-H60",
+    "HS-H61",
+    "HS-H63",
+    "HS-H65",
+    "HS-H67",
+    "HS-H68",
+    "HS-H71",
+    "HS-H72",
+    "HS-H78",
+    "HS-H79",
+    "HS-H80"
+  ],
+  "harmonies": [
+    {
+      "source": "HS-H01",
+      "runtime_id": 100001,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H02",
+      "runtime_id": 100002,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H03",
+      "runtime_id": 100003,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H04",
+      "runtime_id": 100004,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H05",
+      "runtime_id": 100005,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H06",
+      "runtime_id": 100006,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H07",
+      "runtime_id": 100007,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H08",
+      "runtime_id": 100008,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H09",
+      "runtime_id": 100009,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H10",
+      "runtime_id": 100010,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H11",
+      "runtime_id": 100011,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H12",
+      "runtime_id": 100012,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H13",
+      "runtime_id": 100013,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H14",
+      "runtime_id": 100014,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H15",
+      "runtime_id": 100015,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H16",
+      "runtime_id": 100016,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H17",
+      "runtime_id": 100017,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H18",
+      "runtime_id": 100018,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H19",
+      "runtime_id": 100019,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H20",
+      "runtime_id": 100020,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H21",
+      "runtime_id": 100021,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H22",
+      "runtime_id": 100022,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H23",
+      "runtime_id": 100023,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H24",
+      "runtime_id": 100024,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H25",
+      "runtime_id": 100025,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H26",
+      "runtime_id": 100026,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H27",
+      "runtime_id": 100027,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H28",
+      "runtime_id": 100028,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H29",
+      "runtime_id": 100029,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H30",
+      "runtime_id": 100030,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H31",
+      "runtime_id": 100031,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H32",
+      "runtime_id": 100032,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H33",
+      "runtime_id": 100033,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H34",
+      "runtime_id": 100034,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H35",
+      "runtime_id": 100035,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H36",
+      "runtime_id": 100036,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H37",
+      "runtime_id": 100037,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H38",
+      "runtime_id": 100038,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H39",
+      "runtime_id": 100039,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H40",
+      "runtime_id": 100040,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H41",
+      "runtime_id": 100041,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H42",
+      "runtime_id": 100042,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H43",
+      "runtime_id": 100043,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H44",
+      "runtime_id": 100044,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H45",
+      "runtime_id": 100045,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H46",
+      "runtime_id": 100046,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H47",
+      "runtime_id": 100047,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H48",
+      "runtime_id": 100048,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H49",
+      "runtime_id": 100049,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H50",
+      "runtime_id": 100050,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H51",
+      "runtime_id": 100051,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H52",
+      "runtime_id": 100052,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H53",
+      "runtime_id": 100053,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H54",
+      "runtime_id": 100054,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H55",
+      "runtime_id": 100055,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H56",
+      "runtime_id": 100056,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H57",
+      "runtime_id": 100057,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H58",
+      "runtime_id": 100058,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H59",
+      "runtime_id": 100059,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H60",
+      "runtime_id": 100060,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H61",
+      "runtime_id": 100061,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H62",
+      "runtime_id": 100062,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H63",
+      "runtime_id": 100063,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H64",
+      "runtime_id": 100064,
+      "status": "deferred",
+      "reason": "Six distinct upper pitch classes exceed the current five-interval chord contract; additive or independent-component interpretation is not flattened."
+    },
+    {
+      "source": "HS-H65",
+      "runtime_id": 100065,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H66",
+      "runtime_id": 100066,
+      "status": "deferred",
+      "reason": "Six distinct upper pitch classes exceed the current five-interval chord contract; additive or independent-component interpretation is not flattened."
+    },
+    {
+      "source": "HS-H67",
+      "runtime_id": 100067,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H68",
+      "runtime_id": 100068,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H69",
+      "runtime_id": 100069,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H70",
+      "runtime_id": 100070,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H71",
+      "runtime_id": 100071,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H72",
+      "runtime_id": 100072,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H73",
+      "runtime_id": 100073,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H74",
+      "runtime_id": 100074,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H75",
+      "runtime_id": 100075,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H76",
+      "runtime_id": 100076,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H77",
+      "runtime_id": 100077,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H78",
+      "runtime_id": 100078,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H79",
+      "runtime_id": 100079,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    },
+    {
+      "source": "HS-H80",
+      "runtime_id": 100080,
+      "status": "integrated_complete",
+      "reason": "Complete source voicing, exact pitch classes and actual half/whole-bar timeline."
+    }
+  ],
+  "motif_count": 27,
+  "added_motifs": [
+    "HS-M23"
+  ],
+  "deferred_motifs": [
+    {
+      "id": "HS-M03",
+      "reason": "Exceeds eight-note immutable motif memory; complete form deferred."
+    },
+    {
+      "id": "HS-M18",
+      "reason": "Explicit Tupfer role is not converted into HM/GS."
+    },
+    {
+      "id": "HS-M22",
+      "reason": "Explicit Stich role is not converted into HM/GS."
+    },
+    {
+      "id": "HS-M30",
+      "reason": "Exceeds eight-note immutable motif memory; complete form deferred."
+    }
+  ],
+  "morphing": [
+    {
+      "source": "MF01",
+      "from_id": "H22",
+      "to_id": "H24",
+      "mode": "shore_coherent_MF01",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF02",
+      "from_id": "H24",
+      "to_id": "H16",
+      "mode": "shore_coherent_MF02",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF03",
+      "from_id": "H16",
+      "to_id": "H08",
+      "mode": "shore_coherent_MF03",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF04",
+      "from_id": "H08",
+      "to_id": "H04",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF05",
+      "from_id": "H27",
+      "to_id": "H60",
+      "mode": "shore_coherent_MF05",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF06",
+      "from_id": "H36",
+      "to_id": "H71",
+      "mode": "regular",
+      "reason": "Regular harmonic entry; no compatible complete endpoint texture."
+    },
+    {
+      "source": "MF07",
+      "from_id": "H32",
+      "to_id": "H54",
+      "mode": "shore_coherent_MF07",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF08",
+      "from_id": "H50",
+      "to_id": "H60",
+      "mode": "regular",
+      "reason": "Regular harmonic entry; no compatible complete endpoint texture."
+    },
+    {
+      "source": "MF09",
+      "from_id": "H35",
+      "to_id": "H45",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF10",
+      "from_id": "H64",
+      "to_id": "H65",
+      "mode": "regular",
+      "reason": "Endpoint is not correctly supported."
+    },
+    {
+      "source": "MF11",
+      "from_id": "H41",
+      "to_id": "H42",
+      "mode": "shore_coherent_MF11",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF12",
+      "from_id": "H09",
+      "to_id": "H62",
+      "mode": "shore_coherent_MF12",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF13",
+      "from_id": "H16",
+      "to_id": "H10",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF14",
+      "from_id": "H13",
+      "to_id": "H22",
+      "mode": "shore_coherent_MF14",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF15",
+      "from_id": "H03",
+      "to_id": "H01",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF16",
+      "from_id": "H11",
+      "to_id": "H20",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF17",
+      "from_id": "H37",
+      "to_id": "H23",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF18",
+      "from_id": "H36",
+      "to_id": "H02",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF19",
+      "from_id": "H42",
+      "to_id": "H20",
+      "mode": "shore_coherent_MF19",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF20",
+      "from_id": "H22",
+      "to_id": "H21",
+      "mode": "shore_coherent_MF20",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF21",
+      "from_id": "H29",
+      "to_id": "H36",
+      "mode": "shore_coherent_MF21",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF22",
+      "from_id": "H41",
+      "to_id": "H44",
+      "mode": "shore_coherent_MF22",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF23",
+      "from_id": "H24",
+      "to_id": "H06",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF24",
+      "from_id": "H08",
+      "to_id": "H16",
+      "mode": "regular",
+      "reason": "Reverse relationship uses the same bidirectional performer."
+    },
+    {
+      "source": "MF25",
+      "from_id": "H01",
+      "to_id": "H30",
+      "mode": "shore_coherent_MF25",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF26",
+      "from_id": "H50",
+      "to_id": "H71",
+      "mode": "shore_coherent_MF26",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF27",
+      "from_id": "H80",
+      "to_id": "H58",
+      "mode": "regular",
+      "reason": "No additional rhythmic development beyond the regular harmonic/voice-leading transition."
+    },
+    {
+      "source": "MF28",
+      "from_id": "H23",
+      "to_id": "H72",
+      "mode": "shore_coherent_MF28",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF29",
+      "from_id": "H31",
+      "to_id": "H34",
+      "mode": "shore_coherent_MF29",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "MF30",
+      "from_id": "H47",
+      "to_id": "H32",
+      "mode": "shore_coherent_MF30",
+      "reason": "Complete researched endpoint bundles, not independent generic figure substitution."
+    },
+    {
+      "source": "whole_timeline_H04_H15",
+      "from_id": "H04",
+      "to_id": "H15",
+      "mode": "shore_minor_sus_colour",
+      "reason": "Whole compatible harmony, no invented intermediate chord."
+    }
+  ],
+  "active_morph_count": 18,
+  "colours": [
+    {
+      "source": "HS-H08",
+      "frames": 2,
+      "unique_frames": 2,
+      "operator": "U03 third-colour exchange; no U05/U12/U13 substitution"
+    },
+    {
+      "source": "HS-H18",
+      "frames": 2,
+      "unique_frames": 1,
+      "operator": "U03 third-colour exchange; no U05/U12/U13 substitution"
+    },
+    {
+      "source": "HS-H22",
+      "frames": 2,
+      "unique_frames": 2,
+      "operator": "U03 third-colour exchange; no U05/U12/U13 substitution"
+    },
+    {
+      "source": "HS-H36",
+      "frames": 2,
+      "unique_frames": 1,
+      "operator": "U03 third-colour exchange; no U05/U12/U13 substitution"
+    }
+  ]
+}

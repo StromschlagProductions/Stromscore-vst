@@ -1,0 +1,43 @@
+Test project /workspace/work/stromscore-4-build
+      Start  29: MusicalTransitionData
+ 1/19 Test  #29: MusicalTransitionData ............   Passed    6.38 sec
+      Start  42: AmericanaData
+ 2/19 Test  #42: AmericanaData ....................   Passed    0.56 sec
+      Start  43: MusicalQualityRevision
+ 3/19 Test  #43: MusicalQualityRevision ...........   Passed    0.00 sec
+      Start  44: MusicalQualityRevisionData
+ 4/19 Test  #44: MusicalQualityRevisionData .......   Passed    0.20 sec
+      Start  45: AmericanaProduction
+ 5/19 Test  #45: AmericanaProduction ..............   Passed   12.48 sec
+      Start  46: XmasData
+ 6/19 Test  #46: XmasData .........................   Passed    0.57 sec
+      Start  48: XmasProduction
+ 7/19 Test  #48: XmasProduction ...................   Passed    8.77 sec
+      Start  49: ShoreProduction
+ 8/19 Test  #49: ShoreProduction ..................   Passed    7.43 sec
+      Start 123: ProcessorOwnership
+ 9/19 Test #123: ProcessorOwnership ...............   Passed    0.42 sec
+      Start 126: ProcessorState
+10/19 Test #126: ProcessorState ...................   Passed    2.39 sec
+      Start 130: ProcessorStylesV4
+11/19 Test #130: ProcessorStylesV4 ................   Passed    1.24 sec
+      Start 134: ProcessorCustomStyle
+12/19 Test #134: ProcessorCustomStyle .............   Passed    2.53 sec
+      Start 136: ProcessorHarmonyLock
+13/19 Test #136: ProcessorHarmonyLock .............   Passed    0.68 sec
+      Start 141: ProcessorTransport
+14/19 Test #141: ProcessorTransport ...............   Passed    0.29 sec
+      Start 148: ProcessorAmericana
+15/19 Test #148: ProcessorAmericana ...............   Passed    4.77 sec
+      Start 149: ProcessorXmas
+16/19 Test #149: ProcessorXmas ....................   Passed    4.02 sec
+      Start 150: ProcessorShore
+17/19 Test #150: ProcessorShore ...................   Passed    3.27 sec
+      Start 155: ProcessorCustomJam
+18/19 Test #155: ProcessorCustomJam ...............   Passed    1.02 sec
+      Start 160: ProcessorCcOutput
+19/19 Test #160: ProcessorCcOutput ................   Passed    2.69 sec
+
+100% tests passed out of 19
+
+Total Test time (real) =  59.75 sec

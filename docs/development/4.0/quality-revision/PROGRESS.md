@@ -20,3 +20,7 @@ Keine musikalische Abnahme behauptet. Referenz397b6d1 bleibt auf develop/america
 ## Prüfstatus
 
 Gezielte Zielkontext-, Quellen-/CUSTOM-Vertrags-, vollständige Zyklus-/Phrasen-, Flächenownership-, Register- und motivische Ablösetests bestehen lokal. Weitere tatsächliche Prozessor-, Zwölf-Tonarten-, Transport-, Live-/Export-, Bestands- und64-Sample-Nachweise laufen vor der Auslieferung. Zwischenmessungen sind keine Endabnahme. Keine akustische Orchester-Hörprüfung in der Cloud; strukturelle Qualitätsbewertung bleibt vorläufig.
+
+## Finaler Runtime-Stand 600748d
+
+Runtime und Daten sind eingefroren; der Windows-DEV-Prüflauf 48097701315 baut genau diesen Commit. Lokal sind 19/19 gezielte CTest-Gruppen und die gezielte ASan-/UBSan-Regression bestanden. 18 reale Prozessor-A/B-MIDIs wurden unabhängig zurückgelesen. Die korrigierte 66+66-Diagnosematrix ist vollständig; autorisierte obere Shore-Pedale werden getrennt von fremden alten Harmonieclaims ausgewertet. PERFORMANCE/Windows-Ergebnisse sind zum Zeitpunkt dieses Sicherungscommits noch ausstehend und werden nicht als bestanden behauptet.
