@@ -22,7 +22,8 @@ static int ons(const Notes& notes,int output)
 int main()
 {
     using namespace composition;
-    CHECK(compositionProfiles.size()==8);
+    CHECK(compositionProfiles.size()==9);
+    CHECK(findProfile(ProfileId::howardShore)&&policyForProfile(ProfileId::howardShore)==&shorePolicy);
     CHECK(findProfile(ProfileId::jerryGoldsmith)&&policyForProfile(ProfileId::jerryGoldsmith)==&goldsmithPolicy);
     CHECK(findProfile(ProfileId::ennioMorricone)&&std::string(findProfile(ProfileId::ennioMorricone)->name)=="Ennio Morricone");
     CHECK(policyForProfile(ProfileId::ennioMorricone)==&neutralFreePolicy);
