@@ -126,3 +126,6 @@ bleibt die musikalische Abnahme; die technische Prüfung ersetzt ihn nicht.
 ## ORCHESTRAL COLOURS – Architektur- und Materialuntersuchung
 
 Der [deutschsprachige Bericht](orchestral-colours/README.md) auf Basis von Runtime 600748d/Abschluss 4478f35 untersucht Piano, differenziertes Blech, Tremolo/Glissando und bibliotheksunabhängige Artikulationssteuerung. Alle elf tatsächlichen Stilprofile und die maßgeblichen Materialquellen sind abgeglichen; ARO einschließlich neun Selections und BBC Pro werden anhand aktueller Herstellerhandbücher von unbestätigten Patch-/Hostannahmen getrennt. Die vom Anwender berichtete deutliche Verbesserung der gemeinsamen Qualitätsrevision ist dokumentiert. **Nur Analyse und Planung; keine Runtime-/GUI-/Katalogänderung, kein neuer Build und keine Implementierungsfreigabe.**
+
+
+Die [Versionsentscheidung vom 8. Dezember 2026](../PRODUKTLINIEN.md) ordnet den orchestralen Ausbau **STROMSCORE 5.0 – Orchestral Colours** zu. Die bestehende 4.x-Architektur bleibt eine unabhängige Grundlage für **4.1 – The Musical Painter**, **GARWINDEL/CALVARIA** und eine gegebenenfalls performanceoptimierte **LIVE-Ausgabe**. Noch keine Implementierung.

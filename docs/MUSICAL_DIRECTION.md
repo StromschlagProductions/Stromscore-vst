@@ -138,3 +138,10 @@ Optionale rollenbezogene MIDI-CC-Klangmodulation ist eine zukünftige gemeinsame
 Fähigkeit. Sie ist nicht Bestandteil von Herrmann P1; kein zusätzlicher Ausgang,
 keine CC-Implementierung und keine neuen kreativen Parameter werden daraus
 vorsorglich abgeleitet. Kompositionsprofil und Instrumentierung bleiben getrennt.
+
+
+## Fortschreibung 8. Dezember 2026 – Produktlinien
+
+Verbindliche Anwenderentscheidung: Die orchestrale Erweiterung wird als neue Hauptversion **STROMSCORE 5.0 – Orchestral Colours** geplant. Die bewährte 4.x-Architektur bleibt unabhängig als Grundlage für **STROMSCORE 4.1 – The Musical Painter**, die spätere Integration von **GARWINDEL und CALVARIA** sowie eine **gegebenenfalls performanceoptimierte LIVE-Ausgabe** erhalten. Die gemeinsame musikalische Grundausrichtung und die Trennung von Komposition und Instrumentierung gelten weiter.
+
+[Produktlinien und gesicherte Ausgangsstände](PRODUKTLINIEN.md) · [Architektur- und Materialbericht](research/orchestral-colours/README.md). Dieser Nachtrag erteilt keine Implementierungsfreigabe; Runtime, musikalisches Verhalten, VERSION und Release 4.0 bleiben unverändert.

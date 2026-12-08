@@ -20,3 +20,10 @@ Hinweise stehen in `docs/releases/<VERSION>.md`. Alte Releases werden nicht entf
 ## Expliziter Release-Auftrag per Commit
 
 Neben dem manuellen Workflow kann ein ausdrücklich freigegebener Push auf `main` mit der ersten Commitzeile `release: Stromscore <VERSION> <Beschreibung>` die Veröffentlichung beauftragen. Die Nummer muss exakt zur Datei `VERSION` passen. Normale Pushes veröffentlichen weiterhin nichts. Der Release-Auftrag durchläuft dieselben Versions-, Screenshot-, Build-, Regressionstest- und pluginval-Prüfungen wie der manuelle publish-Lauf. Diese Alternative ermöglicht eine vom Auftraggeber autorisierte Veröffentlichung über den GitHub-Connector ohne zusätzliche Browseranmeldung.
+
+
+## Explizite Produktlinienentscheidung vom 8. Dezember 2026
+
+Der Anwender hat **STROMSCORE 5.0 – Orchestral Colours** als neue Hauptversion für den geplanten orchestralen Ausbau festgelegt. Unabhängig davon bleibt die vorhandene 4.x-Architektur Grundlage für **STROMSCORE 4.1 – The Musical Painter**, GARWINDEL/CALVARIA und eine gegebenenfalls performanceoptimierte LIVE-Ausgabe. Diese ausdrücklich benannten Entwicklungslinien konkretisieren die bisherige fortlaufende Versionsplanung; sie sind keine automatische Release-Reihenfolge und kein Auftrag, jetzt die Datei VERSION zu ändern.
+
+Siehe [Produktlinien](PRODUKTLINIEN.md). Keine Implementierung, kein Build, kein Release und kein Tag werden durch diese Dokumentation ausgelöst. Die bestehenden ausdrücklichen Veröffentlichungsanforderungen bleiben bestehen.

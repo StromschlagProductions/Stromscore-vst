@@ -2,6 +2,12 @@
 
 **Analyse vom 8. Dezember 2026. Grundlage: Runtime 600748d, Abschluss 4478f35, STROMSCORE 4.0 DEV.** Die vom Anwender berichtete deutliche musikalische Verbesserung der gemeinsamen Qualitätsrevision ist die neue praktische Arbeitsgrundlage. Sie ist keine exhaustive Abnahme aller Parameterkombinationen. Alle elf Stilprofile, die Referenzpakete und Release 4.0 bleiben unverändert.
 
+## Verbindliche Versionsplanung
+
+Ergänzende Anwenderentscheidung vom 8. Dezember 2026: Die geplante orchestrale Erweiterung gehört zur neuen Hauptversion **STROMSCORE 5.0 – Orchestral Colours**. Die bisherige **4.x-Architektur bleibt unabhängig als Grundlage für STROMSCORE 4.1 – The Musical Painter**, die spätere Integration von **GARWINDEL und CALVARIA** sowie eine **gegebenenfalls performanceoptimierte LIVE-Ausgabe** erhalten.
+
+Diese Festlegung startet keine Implementierung und ändert die untersuchte Runtime 600748d nicht. Der Bericht beschreibt weiterhin den tatsächlichen 4.0-DEV-Ausgangsstand; seine Umsetzungsempfehlungen gelten für die geplante 5.0-Linie. Die vollständige Abgrenzung steht in [Produktlinien 4.1 und 5.0](../../PRODUKTLINIEN.md).
+
 ## Ergebnis und Empfehlung
 
 Die Erweiterung ist musikalisch sinnvoll und benötigt keine zweite Kompositionsengine. Die wichtigste fehlende Fähigkeit ist die **koordinierte Verteilung vorhandener musikalischer Aufgaben auf zusätzliche Instrumententräger**. Sechs weitere Kanalnummern allein ergeben weder einen Klavierpart noch einen Hornsatz.

@@ -2,6 +2,10 @@
 
 Dieser Plan ist eine Entscheidungsvorlage. **Kein Schritt ist durch diesen Analyseauftrag zur Implementierung freigegeben.** Piano und differenziertes Blech besitzen Vorrang. Kein zusätzlicher Bibliothekskauf ist Voraussetzung.
 
+## Versionszuordnung
+
+Dieser empfohlene Ausbau ist der neuen Hauptversion **STROMSCORE 5.0 – Orchestral Colours** zugeordnet. Die vorhandene 4.x-Architektur bleibt unabhängig für **STROMSCORE 4.1 – The Musical Painter**, **GARWINDEL/CALVARIA** und eine gegebenenfalls performanceoptimierte LIVE-Ausgabe erhalten. Keine Umsetzung dieser Vorhaben wird durch den Dokumentationsnachtrag begonnen. Siehe [verbindliche Produktlinien](../../PRODUKTLINIEN.md).
+
 ## P0 – Bestehende Referenz und reale Patchverträge
 
 Die Runtime 600748d und das geprüfte ZIP aus 4478f35 unverändert sichern. Der Anwender hat die gemeinsame Qualitätsrevision als deutlich verbessert beschrieben; diese Aussage hier als praktische Grundlage erhalten, nicht in eine Vollabnahme umdeuten. Die musikalisch akzeptierten acht älteren Profile, CUSTOM/M6.2, RISS und 64-Sample-Nachweise sind die Kontrollgruppen.
