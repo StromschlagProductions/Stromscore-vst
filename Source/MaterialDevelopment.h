@@ -19,12 +19,13 @@ inline uint64_t musicalContent(const LayerFigure& source)
     MaterialHash h;h.add(source.period.value);h.add(source.count);
     for(int i=0;i<source.count;++i){const auto& n=source.attacks[i];
         h.add(n.at.value);h.add(n.duration.value);h.add(n.pitch-source.attacks[0].pitch);
-        h.add(static_cast<int>(n.reference));h.add(n.intent.function);h.add(n.intent.resolution);}
+        h.add(static_cast<int>(n.reference));h.add(n.intent.function);h.add(n.intent.resolution);if(n.intent.targetEvent>=0){h.add(-1903);h.add(n.intent.targetEvent);}}
     return h.value;
 }
 inline uint64_t musicalContent(const AuthoredMotifSource& source)
 {
     MaterialHash h;h.add(source.count);h.add(source.steps);h.add(source.num);h.add(source.den);
+    if(source.unit!=musicaltime::sixteenth){h.add(-1904);h.add(source.unit.value);}
     for(int i=0;i<source.count;++i){h.add(source.pitches[i]-source.pitches[0]);h.add(source.at[i]);
         h.add(source.lengths[i]);h.add(source.functions[i]);
         h.add(source.functions[i]=='V'?source.targets[i]-source.pitches[0]:0);}

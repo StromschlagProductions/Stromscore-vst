@@ -43,6 +43,10 @@ static Result render(Settings s,int block,int quarters=64,bool moving=false){
 static Settings setting(float x,float y,float z){Settings s;selectStyle(s,ProfileId::xmas);s.x=x;s.y=y;s.z=z;s.seed=23;s.key=0;s.melody=true;s.melodyMotif=true;s.motif=true;s.automaticDevelopment=true;s.change=ChangeBeat;return s;}
 int main(int argc,char** argv){NoDenormals denormals;
  ExecutionTestAccess::rootBassContract();
+ {auto m=xmas::motifs[0];const auto old=musicalContent(m);m.unit=m.unit==musicaltime::sixteenth?musicaltime::Tick{320}:musicaltime::sixteenth;CHECK(musicalContent(m)!=old);}
+ for(const auto& f:xmas::figures)for(int i=0;i<f.count;++i)if(f.attacks[i].intent.targetEvent>=0){auto changed=f;changed.attacks[i].intent.targetEvent=(f.attacks[i].intent.targetEvent+1)%f.count;CHECK(musicalContent(f)!=musicalContent(changed));}
+ // The new semantics do not invalidate old source identity hashes.
+ for(const auto& profile:compositionProfiles)if(profile.id!=ProfileId::xmas)for(int i=0;i<profile.policy->layers.count;++i){const auto& f=profile.policy->layers.figures[i];MaterialHash h;h.add(f.period.value);h.add(f.count);for(int n=0;n<f.count;++n){const auto& a=f.attacks[n];h.add(a.at.value);h.add(a.duration.value);h.add(a.pitch-f.attacks[0].pitch);h.add(int(a.reference));h.add(a.intent.function);h.add(a.intent.resolution);}CHECK(h.value==musicalContent(f));}
  for(const auto& source:xmas::motifs){MotifFigure figure;figure.count=source.count;for(int i=0;i<figure.count;++i)figure.notes[i]={source.unit*source.at[i],source.unit*source.lengths[i],source.pitches[i]-source.pitches[0],64};
   CHECK(ExecutionTestAccess::original(source,figure));figure.notes[0].at+=musicaltime::sixteenth;CHECK(!ExecutionTestAccess::original(source,figure));}
  CHECK(compositionProfiles.size()==10&&customStyleIndex==10);CHECK(wendungCount(GenreScore,ProfileId::xmas)==50);{auto s=setting(.6f,.08f,0);CHECK(outputDescription(s,OutTupfer).track.instrument.maxDuration==2*musicaltime::quarter);selectStyle(s,ProfileId::howardShore);CHECK(outputDescription(s,OutTupfer).track.instrument.maxDuration==3*musicaltime::sixteenth);}
