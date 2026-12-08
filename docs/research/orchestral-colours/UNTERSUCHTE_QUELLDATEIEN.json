@@ -1,0 +1,1472 @@
+[
+  {
+    "datei": "docs/research/OPERATING_MODES_AND_STYLE_ARCHITECTURE.md",
+    "bytes": 42760,
+    "sha256": "c9fab8eea99b855be14c6d2f1e58d4051d9af15615f1f9dea7018c88601a7919"
+  },
+  {
+    "datei": "docs/research/README.md",
+    "bytes": 9777,
+    "sha256": "3a29505ed196f83df4f66c30122951acd018dd9b91d285c6025788d4645498cc"
+  },
+  {
+    "datei": "docs/research/SHARED_MUSICAL_CAPABILITIES.md",
+    "bytes": 57100,
+    "sha256": "7360a560f75e4e9455f0b033806641f61c916ae54711df671430f48c7011f25f"
+  },
+  {
+    "datei": "docs/research/americana/ARCHIVE_MANIFEST.json",
+    "bytes": 54419,
+    "sha256": "65f9a6fecf51d222d7973ee0dc50aa9328604e2ffd4ed31c272e9d83d23930b6"
+  },
+  {
+    "datei": "docs/research/americana/ERRATA.md",
+    "bytes": 1728,
+    "sha256": "d164d8729c63b73b7915401407b6d0dfeba96e7af05f4d07a4b23540cf0c21ef"
+  },
+  {
+    "datei": "docs/research/americana/README.md",
+    "bytes": 1645,
+    "sha256": "424d988c1cab5b0e2d81d8ad535ddc5843ed15beb95648490af47e9358830cdb"
+  },
+  {
+    "datei": "docs/research/americana/REQUEST.md",
+    "bytes": 9971,
+    "sha256": "a93044c264537792bea7bdd486ae6dc2909fef4a32c8c6fba5f4a64bf94a1fc5"
+  },
+  {
+    "datei": "docs/research/americana/RUNTIME_ID_MAP.json",
+    "bytes": 77720,
+    "sha256": "b55248b2d48e31f0407046773809017be0f2aeedb5ab59fbb16acf2a8fb74362"
+  },
+  {
+    "datei": "docs/research/americana/TECHNICAL_INVENTORY.json",
+    "bytes": 279359,
+    "sha256": "546208ea05b279a34618a3328d444fb770a8ec20e69c562e4044767d4e51465e"
+  },
+  {
+    "datei": "docs/research/americana/canonical/00_LIESMICH.md",
+    "bytes": 3614,
+    "sha256": "f7208ff4e59f1b62feff1ae7732e3ee8d42846e7ec47eaa7190fbf741fb815ad"
+  },
+  {
+    "datei": "docs/research/americana/canonical/01_Musikwissenschaftlicher_Hauptbericht.md",
+    "bytes": 20817,
+    "sha256": "f21219cc26c3cc85750ad9e0d9024b6826106225038f43e66a842753e3dca080"
+  },
+  {
+    "datei": "docs/research/americana/canonical/02_Quellenverzeichnis.md",
+    "bytes": 8113,
+    "sha256": "c335bc5e97b64b587aa7cda83b500f3d548b5b95f4295db28c30b570d5877d20"
+  },
+  {
+    "datei": "docs/research/americana/canonical/03_Harmonischer_Materialkatalog.md",
+    "bytes": 171624,
+    "sha256": "7a8160315326a576652f64a596c5ff0f61d9deb34e516f947f040d529a348212"
+  },
+  {
+    "datei": "docs/research/americana/canonical/04_Rhythmischer_Materialkatalog.md",
+    "bytes": 47422,
+    "sha256": "662fb77d0db281ae519f524b76e706d6c1a6f65318d74d49540c6a80c9f239be"
+  },
+  {
+    "datei": "docs/research/americana/canonical/05_Motivischer_Materialkatalog.md",
+    "bytes": 31636,
+    "sha256": "4c7c2cf068650f44590ce90da71ee382c53120687d4850385026c0fd3b8a15eb"
+  },
+  {
+    "datei": "docs/research/americana/canonical/05b_Motivische_Entwicklungsoperatoren.md",
+    "bytes": 5886,
+    "sha256": "e1a360095ff881c7cb3083563f187b4d41c6288487662a369a6050f17a8cb1e6"
+  },
+  {
+    "datei": "docs/research/americana/canonical/06_Texturen_und_Instrumentierung.md",
+    "bytes": 12633,
+    "sha256": "73061573c517101a95470da30b2e0e514c9d29b8bd8a1b98cd7b596cf166c374"
+  },
+  {
+    "datei": "docs/research/americana/canonical/07_XY_Feld_AMERICANA.md",
+    "bytes": 4668,
+    "sha256": "843e7a1fa99a43cee9aa359b7665f7fc3f094bbcdbc918cb573fb550edd7b9fe"
+  },
+  {
+    "datei": "docs/research/americana/canonical/08_Morphing_Katalog.md",
+    "bytes": 58574,
+    "sha256": "71c5af7719b8fcc9f73f050c604ba8d17ccef030e2713580abc5df3744dc9190"
+  },
+  {
+    "datei": "docs/research/americana/canonical/09_UNRUHE_Konzept.md",
+    "bytes": 15534,
+    "sha256": "3298c0a943ca68524d5f19e5f3d15c947b7c6b1609584e6c973f8b01c49aaad1"
+  },
+  {
+    "datei": "docs/research/americana/canonical/10_Stufen_und_Kernauswahl.md",
+    "bytes": 7333,
+    "sha256": "6dc2731fe1ec27dd2116757427ad767c5926a1af9e440088dcdfde8331439c6c"
+  },
+  {
+    "datei": "docs/research/americana/canonical/11_Konsistenzpruefbericht.md",
+    "bytes": 5283,
+    "sha256": "5129c520b1052b9c59a4964daabdf72a28555e75c3e87a15468fd0279b29b5d8"
+  },
+  {
+    "datei": "docs/research/americana/canonical/11b_Exportpruefung.md",
+    "bytes": 1391,
+    "sha256": "dfc8d310389dfc352fb5ba051628d3cfeb314c3c1b9120a3e343544826a63933"
+  },
+  {
+    "datei": "docs/research/americana/canonical/11c_Mutationstest.md",
+    "bytes": 2596,
+    "sha256": "a3cd5cc9bcf6f17f1dd5cfbf3e01dc1e5f46801517033509dcdaee6780179957"
+  },
+  {
+    "datei": "docs/research/americana/canonical/12_Codex_Uebergabe.md",
+    "bytes": 6112,
+    "sha256": "e6fb622e33a7f8945529f4fb583fd41bc78790581e765ae2fd8c0742e6dc3407"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/harmonische_akkorde.csv",
+    "bytes": 24661,
+    "sha256": "44eee5e8112c3052b79abb91f2369b69af98b2cc89a14011957bc84e30c0e556"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/harmonische_modelle.csv",
+    "bytes": 15824,
+    "sha256": "ab94a7f5cce8b2536f7a56850b37fe94f1af07a09ecdb7d6131b12f50c875752"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+    "bytes": 535184,
+    "sha256": "a20651b2d4e5652659cfb460fe7b975561ae06aa248c3c6121220f8d26736bdd"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/morphing.json",
+    "bytes": 163408,
+    "sha256": "5fddc1d84242c9469a1f033596178d43d48ac26c0740eee27e5cbf6e8a76562e"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/morphing_familien.csv",
+    "bytes": 3173,
+    "sha256": "847eacf6fe9f041e07317b94d914f875d3c2a269ce7ae7003488b5ddf7e03339"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/morphing_schritte.csv",
+    "bytes": 3687,
+    "sha256": "681939e68726dddb57ea4974c7b3540668a2b69a645af75f57c7b5c466e3077a"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/motiv_noten.csv",
+    "bytes": 5544,
+    "sha256": "75fca3c6b91bf80f5c623bcbb5b4e46d938aa1c0ab5b4e4eff4b99494f8181e5"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/motiv_stuetzen.csv",
+    "bytes": 1490,
+    "sha256": "f0deaef4ecba78c42477de46a89d40b4da6e018c64744e49fd551c1ba2d9f81e"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/motive.csv",
+    "bytes": 5608,
+    "sha256": "b54ec14478a2ad413b82e64f445d0e225387cbf55bbf664020b4387081184674"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/motive.json",
+    "bytes": 136060,
+    "sha256": "78ac1e502f1cab1b529378444d444cf9b872e3a54077aa475ec9655233a39837"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/rhythmische_modelle.csv",
+    "bytes": 3529,
+    "sha256": "27d3c33f3376afddeb4d40cd722d6b0708f604c4fefdd8bab44981ebdbb517bc"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json",
+    "bytes": 64368,
+    "sha256": "267711890b135c6c858ef176fbadc2754ca60e4530b2529d3ae94103ea0de882"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/rhythmus_ereignisse.csv",
+    "bytes": 9996,
+    "sha256": "312f4d6da283c1dae1d6b15293d028f18c17bdbdfd787417bf4d61078a34f6ab"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/szenen.json",
+    "bytes": 5581,
+    "sha256": "a0101df47c9940de9da744e4a52c7e12994b5e00f2b3f88e4d08b685104ee5ed"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/texturprofile.csv",
+    "bytes": 5488,
+    "sha256": "fb89e76d38c77b0cb0b0f9ed27d87469109df98f5ffa700f51980f4f45aff7d0"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/texturprofile.json",
+    "bytes": 13166,
+    "sha256": "83d794e7be1665a356b3432cc56fe45cf6c943f11ed30e892b130e91315a171f"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/unruhe.json",
+    "bytes": 120064,
+    "sha256": "0efb273e01b72765240dd8c3e25fc046a1ca4fc506439ecc4a236921fc0ff65b"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/unruhe_operatoren.csv",
+    "bytes": 2772,
+    "sha256": "87c7ac0f1c1c5f0e4747ad662cf9787e08f0a9721d396238d301c432b2692d05"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/xy_feld_americana.json",
+    "bytes": 13773,
+    "sha256": "1a4f48932b70a9dc5dc034bca696d61c758ab63cc7ef5f9e00c8311f603d827b"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/xy_regionen_americana.csv",
+    "bytes": 1275,
+    "sha256": "c2ab4964623139a96e42f482ac3494d8c5202733a695067c9c3d659d226f6fdb"
+  },
+  {
+    "datei": "docs/research/americana/canonical/daten/zwillinge.csv",
+    "bytes": 13234,
+    "sha256": "4c5d04556af5b2962e9f76c9dc46d36a9f4b446d4e398f9b475c4183cf73b9d8"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/BH_HE_CROSSWALK.json",
+    "bytes": 108708,
+    "sha256": "4ba11748e919f85d02f2719ea120f349dd9f22d86d63935aff1cf7c50aee0acf"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/BH_HE_CROSSWALK.md",
+    "bytes": 11217,
+    "sha256": "47f477222905b2ddc66c8a3df3210c92d5deb8b5fdaaa2ebed59272a235b5fa0"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/CAPABILITY_REVIEW_58ea29d.json",
+    "bytes": 416178,
+    "sha256": "0820a8477988e0b483ebccd41615bcc0be0e5088751145c2024fc0201acad9b0"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/HE_Qualitaetspruefung.md",
+    "bytes": 13349,
+    "sha256": "4e258bd8b6c6d801c07299968e75173502cf3cb59853c96c34bf87d440753083"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/HE_Studien_Ereignisse.csv",
+    "bytes": 143121,
+    "sha256": "97f776d0b13844521dd7b0fedd84b3c6cf7541ee397eaf654f50b020da6b7370"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/IMPLEMENTATION_PLAN.md",
+    "bytes": 26201,
+    "sha256": "74e94ca9514fa4baed15ef6bea746f60907f4d29ac154718e8878c337d2f4b6a"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1.md",
+    "bytes": 15222,
+    "sha256": "0dcc07d9630cfb5192da5a0eb67970162718a22223efedbd9d8810e3f22602e6"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_ACTIVITY_CORRECTION.md",
+    "bytes": 16753,
+    "sha256": "8f06503eb5a5f5f81a521c76b9562f79e1912404eed1614c6f4c8e073b1ffe62"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_ACTIVITY_RESULTS.json",
+    "bytes": 7143523,
+    "sha256": "f3379428c2d60b2a415f2a0e1e971de1cd9c3ff9109706172300b742ae9073cf"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_ACTIVITY_SOURCE_USE.csv",
+    "bytes": 31658,
+    "sha256": "0594328750353cceecee43219e6f2f6d95a983ba14ab6c724e3a4b804ec8f651"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_ACTIVITY_VALIDATION.json",
+    "bytes": 246825,
+    "sha256": "e9aab852fd2dec9e8806b1ca23d4864442401d2c144aaf0e57d53742f0510761"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_AR_QUIET_CORRECTION.md",
+    "bytes": 14669,
+    "sha256": "c23b98136f2acca58473082d3d8516594243f0012ab3bdc3bd3b75698c8aeae2"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_AR_QUIET_RESULTS.json",
+    "bytes": 13200930,
+    "sha256": "3b43c3d6434a974e6bcb652f4070d3b0dcb0edd071ff46f36ef19cc6bc8ab9ba"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_AR_QUIET_VALIDATION.json",
+    "bytes": 312733,
+    "sha256": "e815f670335f3f481c0fd7276670d0269c7ad8991561cdbe17e6505c3775fdb8"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_IMPLEMENTED_IDS.json",
+    "bytes": 303508,
+    "sha256": "cac0b8d12692fe4dbf0c6614a363a5977523d6f6e5b19d25f751c10f1208ddb8"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_RENDER_RESULTS.json",
+    "bytes": 427768,
+    "sha256": "e5bc70966b7df0d39db24a1a1618da7879041c9383818d6a0e7505a6ecada75b"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_STUDIO_ONE.md",
+    "bytes": 2546,
+    "sha256": "b1a3aeed0a14302f6fa543d8746c390f63ad2842eb6dd2587741f763e790bca1"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_XYZ_COVERAGE.csv",
+    "bytes": 229518,
+    "sha256": "2e2eea55439037600d5e2e64b992186cf6d6f95ce98861b72d189056930e6b6f"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/P1_XYZ_COVERAGE.md",
+    "bytes": 1035,
+    "sha256": "8a0257a213289374b3ec1a69953378684f3e54a9c768825d17a3f9e51885b178"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/PLANNING_UPDATE_58ea29d.md",
+    "bytes": 3856,
+    "sha256": "1223aa5f74d011b834df5fd0af5632ae7d9c9a24e5e47fd73dbe7a48969b6d1c"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/README.md",
+    "bytes": 4225,
+    "sha256": "ab70db3a7fa9be7098459e1d5040b2b29a94bc749e0cd23abaf73f1284a4263a"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/STROMSCORE_Bernard_Herrmann_Vokabular_Kanonisch.md",
+    "bytes": 425328,
+    "sha256": "e44362747523c5f81a540dbf541e1e60bd37e98634e20857fbeb61f657cfeb4a"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/Spannungsgrammatik_Tiefenrecherche.md",
+    "bytes": 52801,
+    "sha256": "1cd1506276cc3f8da7b4bcd7ca8a0f68fccbfc0a4a458e5afc48e5085fd43005"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/Stilprofil_Bernard_Herrmann.txt",
+    "bytes": 40878,
+    "sha256": "a0b17f98fa49982c87812fdc8a3205d19e1cbdee9f837d11ad3904fdfed6038c"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/TECHNICAL_INVENTORY.json",
+    "bytes": 928510,
+    "sha256": "291cadcde7d3cc65b70df264bfa495b9eedd00ec19d6ba19d332b754a0a43f98"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/TECHNICAL_INVENTORY.md",
+    "bytes": 113969,
+    "sha256": "d2de88e2da04b74fae7fb5132ec3b67864b27592b4769de1d0e1f2cad2b5bb73"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/VALIDATION_RESULTS.json",
+    "bytes": 54675,
+    "sha256": "88d561db49fd10b775e7711792c78dfff5615b1e28ceb9ac7c09b0e4c666dc48"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/VERIFICATION.md",
+    "bytes": 2492,
+    "sha256": "d7c85d936985e9c5e7cf5d7bff2ae8b2c52bd78c4dd4ce66feb5ecfaf2221eec"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/XYZ_COVERAGE.json",
+    "bytes": 95488,
+    "sha256": "36ee2c7e8553c139685523f7f04acfa08dcb569880571eca907339b04f016ce1"
+  },
+  {
+    "datei": "docs/research/bernard-herrmann/assessment.json",
+    "bytes": 172160,
+    "sha256": "67805431f39983bd10decb17f430d4f873b336d177b216524c32273374df416a"
+  },
+  {
+    "datei": "docs/research/dark-synth/DS_Qualitaetspruefung.md",
+    "bytes": 10075,
+    "sha256": "8cbc9bc350de19405f47d5d32a535423eb6988b102477dccc4b8bcc40914446c"
+  },
+  {
+    "datei": "docs/research/dark-synth/DS_Studien_Ereignisse.csv",
+    "bytes": 2294392,
+    "sha256": "0c515fb995077bd2fb947c4eb22a6b8cdacf91bcdf2d18c9a30cba9ce6f579d0"
+  },
+  {
+    "datei": "docs/research/dark-synth/ORIGINAL_SHA256.json",
+    "bytes": 527,
+    "sha256": "b6027dcf4eedcba93d0db6fb8defd6b9c7eb9aa85d90ec915d5834f231b334da"
+  },
+  {
+    "datei": "docs/research/dark-synth/P1_CPU_PROFILE.csv",
+    "bytes": 406,
+    "sha256": "15460ebbb9234fd033f370c948f3b6212276e0e78c864a3dcd9e823294ad4372"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2.md",
+    "bytes": 10882,
+    "sha256": "c615194fa3fa3a254582b07c26af365b0a4d2c5a06b7ca7436fdd188567f0459"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_CPU_PROFILE.csv",
+    "bytes": 406,
+    "sha256": "2bdc81539b524da9e51e462910f369de73887caeb913ebff27f40125657ef80c"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_IMPLEMENTED_IDS.md",
+    "bytes": 29320,
+    "sha256": "37ce49ef4441c5ab66ef6cf5f141731288f0223bc9347c1f9fd9c68347c10836"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_MUSICAL_EXAMPLES.md",
+    "bytes": 14352,
+    "sha256": "fe849042b8c03b0908ce864bbe3d3b8d82ca7766287a451ead55ebfc6d4c95d7"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_PRODUCTION_IDS.json",
+    "bytes": 125015,
+    "sha256": "b1c7d640b1e726cb9606f70366c97af53dcf8b9ae1c182126309a87d37ba93b9"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_RENDER_RESULTS.json",
+    "bytes": 4140683,
+    "sha256": "153ea8c203db7f48f5f826b1cf63e773edeadfb4d1544f4eb4b4f8107b02141d"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_VALIDATION.md",
+    "bytes": 8486,
+    "sha256": "a77fd73a25b5ee3f7d074042e085addce03af4187a519b92e0ae0a8b4bf235bd"
+  },
+  {
+    "datei": "docs/research/dark-synth/P2_XYZ_COVERAGE.csv",
+    "bytes": 230330,
+    "sha256": "3c3ccc8bcece0f9e87ede49a30dba81f7b2fc7381409b086254d078b15a37555"
+  },
+  {
+    "datei": "docs/research/dark-synth/README.md",
+    "bytes": 2043,
+    "sha256": "b0bfd5960f47f895d86ef8e9236ff31e857a758c003b4bd73d1ef8473f4edf09"
+  },
+  {
+    "datei": "docs/research/dark-synth/STROMSCORE_Dark_Synth_Tiefenrecherche.md",
+    "bytes": 58052,
+    "sha256": "419a4347c103a0baeeb5dfbfa9fd1dc03f716c8cf68075d6f430c82b67660e2f"
+  },
+  {
+    "datei": "docs/research/dark-synth/STROMSCORE_Dark_Synth_Vokabular_Erweiterung.md",
+    "bytes": 143082,
+    "sha256": "558294cc548992138baf90042d8ae9371e2c734b9149923489a9b7279e3f60d8"
+  },
+  {
+    "datei": "docs/research/dark-synth/TECHNICAL_INVENTORY.json",
+    "bytes": 403381,
+    "sha256": "664022d12f9695c46bef893a75af8b8f6ed30477abfdcf5c63637234b54849b4"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/ARCHIVE_MANIFEST.json",
+    "bytes": 1843,
+    "sha256": "21d547a4d1382f986c06c9a9675bb9058304990b6b76ba2d814c3f2ce8164daf"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/AUDIT_SUMMARY.json",
+    "bytes": 1203,
+    "sha256": "bae0836c793cceafa41171e945129f84c7c2b22150b9cda2b347a3b7006983d8"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/CELL_IDENTITY_AUDIT.json",
+    "bytes": 177057,
+    "sha256": "e311ac024831fb6ecf62b2f914ed089fc89353a3632f00282da1480f4e8c6248"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/EM_Qualitaetspruefung.md",
+    "bytes": 22620,
+    "sha256": "d1daa94d4b0d1260ed6d0a2f5ad5f9fa51d2ff17e08273e2abe56ce8c19a91e2"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/EM_Studien_Ereignisse.csv",
+    "bytes": 1473484,
+    "sha256": "7a5afeb7e7e1dd7fdf32eac1b7a12f37a82c30f0dfc4aa0760fb3d0305a5240c"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/ENGINE_PROBE_RESULTS.json",
+    "bytes": 284147,
+    "sha256": "53782359e9fc472b779dfc3a00d3b633fab971fcd9b407c0816157657413c8d9"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/ERRATA.md",
+    "bytes": 11147,
+    "sha256": "5bb794a3200ce99d30189ca3e204bbe1036f0dcfbd7db3793890278bdfef8c90"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/IMPLEMENTATION_PLAN.md",
+    "bytes": 22571,
+    "sha256": "e07706fc6cd5ed40d7aa2a1e7353cfc8e1d1ff616e641e0427315c4378fdac71"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/INSTRUMENT_CONSTRAINTS.json",
+    "bytes": 29302,
+    "sha256": "7385d9f12ff37bbae8c7f1c48d7f1a0628ead4c25cbe45a7733e5b5e1360d3ed"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/MODULE_COMPATIBILITY.json",
+    "bytes": 12303,
+    "sha256": "f029df0edde507deb62c91580d6d9eecdccf9931047eeb0b21c93bd74a9827b8"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/P1.md",
+    "bytes": 15857,
+    "sha256": "2507ab7bc8c200a5f2e1f0adb70526cbf8d224033ff0632e42ff81e4653b6bfa"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/P1_RENDER_RESULTS.json",
+    "bytes": 313152,
+    "sha256": "1d1d7c6333faa87c436176a5bb922487a32dc6987ee1d353936424f4e568d708"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/P1_XYZ_COVERAGE.csv",
+    "bytes": 133545,
+    "sha256": "9fad10eeac44f6026c5a9d46960224ba5d9521fca19a633ec022507259bdf34d"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/README.md",
+    "bytes": 4806,
+    "sha256": "c29b8bcac64e336a7e1a93bad84927a8ffe1dfe8e5fce35c7d8c0abedac9d6a5"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/SOURCE_RECORDS.json",
+    "bytes": 1664280,
+    "sha256": "9aa3c2722a644c5f8683a7d41a29e292ac10f99671b481fd464e826376c719c3"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/STROMSCORE_Ennio_Morricone_Nachtrag_Lolita_Lyrik.md",
+    "bytes": 31660,
+    "sha256": "513c15066c8a9bf59f879910d17163329fd7ed5718e0df9309e9126bb9ac2dab"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/STROMSCORE_Ennio_Morricone_Tiefenrecherche.md",
+    "bytes": 44147,
+    "sha256": "64d1cce5a981b8a9d7abace694bf052c18d6665ad147bba8626af818ecc9daf1"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/STROMSCORE_Ennio_Morricone_Tiefenrecherche_Vertiefung.md",
+    "bytes": 46152,
+    "sha256": "20c22fbff0feeeb5cd28030aa1d25f7715eed04fb10c94becae657e69127fde3"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/STROMSCORE_Ennio_Morricone_Vokabular_Kanonisch.md",
+    "bytes": 737768,
+    "sha256": "3f883e11412e41ad4c10bb4f947def2557a802b62f6ec645b41853f65e80fcc9"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/TECHNICAL_INVENTORY.json",
+    "bytes": 2509901,
+    "sha256": "b11c5c41393d9325851174090e9d54c3d53bcb51db9d6f9bc54fb717186af8cd"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/TECHNICAL_INVENTORY.md",
+    "bytes": 174403,
+    "sha256": "2954dc41084bd108625b8318abde9c1bec6cb38a2a6bd8d20d441bff3b15d7e6"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/TRANSITION_AUDIT.json",
+    "bytes": 151213,
+    "sha256": "8c9ba90ccfbf5b9f84998701454b51b12d7eb2cae7d5b8cfb522f178906de718"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/VALIDATION_RESULTS.json",
+    "bytes": 56140,
+    "sha256": "94a2fab808a82bd1311bf0fefcebb85a9bc32b627f64852ce4b24655a6199446"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/VERIFICATION.md",
+    "bytes": 2715,
+    "sha256": "289df9df849616d32c6641f08f8ca9886818fc02265ead11ca675dcef9556aa1"
+  },
+  {
+    "datei": "docs/research/ennio-morricone/XYZ_COMPATIBILITY.json",
+    "bytes": 830969,
+    "sha256": "b54929e459281eba061c82d6210c5b26525c603dbe6372828b5653f309f53326"
+  },
+  {
+    "datei": "docs/research/howard-shore/ADOPTION.json",
+    "bytes": 20327,
+    "sha256": "c9bdb2c23c8917b44e202d1e74ca764af9076eb53cfaf3363fe304d35e7980c5"
+  },
+  {
+    "datei": "docs/research/howard-shore/ARCHIVE_MANIFEST.json",
+    "bytes": 25553,
+    "sha256": "0fad53a777ae83008d21f6fd4b7ec831ae252639150c266c4db44be942e6f7a6"
+  },
+  {
+    "datei": "docs/research/howard-shore/COMPATIBILITY.md",
+    "bytes": 3992,
+    "sha256": "66c695b0b47997894e37cbf85580da6b0f01cec0e7f0f10a5e88a117a2a0a55d"
+  },
+  {
+    "datei": "docs/research/howard-shore/P2_ADOPTION.json",
+    "bytes": 24965,
+    "sha256": "160086b5e2519db95bef81adb31db7beb139038a043b2a59a8bd5dbba24b440f"
+  },
+  {
+    "datei": "docs/research/howard-shore/README.md",
+    "bytes": 2116,
+    "sha256": "a2d97f389436da6dc0d480e5bc4a91caafd54aef6bbb0fdb6e31f1b4f09b502b"
+  },
+  {
+    "datei": "docs/research/howard-shore/REQUEST.md",
+    "bytes": 8444,
+    "sha256": "06d769d4f05cb1323dd9d1eafcbed8b2eb0b390b04cc832f7fd3748fab61b8c0"
+  },
+  {
+    "datei": "docs/research/howard-shore/TECHNICAL_INVENTORY.json",
+    "bytes": 169623,
+    "sha256": "e29fd6b4eadfadb5009762f994ad61102ef3513d001ee56022854cbe32fbee33"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/00_LIESMICH.md",
+    "bytes": 3325,
+    "sha256": "083ec4e6e661e873774778bee30323d894baa8ecfd58f67e4c055d6edc6f7d51"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/01_Hauptbericht.md",
+    "bytes": 14490,
+    "sha256": "a5162f85a2c727690922f31f7c70298becf3b29cd65c7c4b6aef65df1a35fbee"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/02_Quellenverzeichnis.md",
+    "bytes": 6082,
+    "sha256": "10d33ec2eab568ab9f2f65f4fa96c6df7ce2eb90b471019bbedc6a3149bbf919"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/03_Harmonischer_Materialkatalog.md",
+    "bytes": 150440,
+    "sha256": "0a64b0a7082ef422222c61cf9d09112391fc337badecad1021a9a609b0efedbf"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/04_Rhythmischer_Materialkatalog.md",
+    "bytes": 36823,
+    "sha256": "1f668f9a5367e195a84c27e6887501a93d1f4db72264cf9f930ac865cb126e17"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/05_Motivischer_Materialkatalog.md",
+    "bytes": 33391,
+    "sha256": "e9041b2a7e5a8b497aa3ee8f05a54c54bb42a4a9ee7346eb93d72174385d51e8"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/06_Texturen_und_Rollen.md",
+    "bytes": 10722,
+    "sha256": "af9449792742bb9ac006fe56dab35c34b0c073d4f2c0fcee3a19e4dfb76e2a4d"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/07_XY_Feld.md",
+    "bytes": 7035,
+    "sha256": "e354b3357e67c661c3deebbbcb3e95d74c9205db036ae054a8ae31c45fc0a1b1"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/08_Morphing_Katalog.md",
+    "bytes": 56284,
+    "sha256": "ce39a94833bd624fd58b82dbaf2b1c036393ca06eb5acb0ccc8f91760a75c18b"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/09_UNRUHE_Konzept.md",
+    "bytes": 10478,
+    "sha256": "cc38a7abadbf56515cd8c57eaf81cf744d3f060f24eb32e96820f4c297a1350e"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/10_Konsistenzpruefbericht.md",
+    "bytes": 10153,
+    "sha256": "c65b5a1715ab073e7934e421866428982dd6c5985a5d8a69709bb9631606f223"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/11_Codex_Uebergabe.md",
+    "bytes": 6905,
+    "sha256": "a85ceb72f4ac4ba96bcff3e7fb8ae14d5007df3f828bfbe2d3b4d57cf6ba296f"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/harmonische_akkorde.csv",
+    "bytes": 22885,
+    "sha256": "b112035e68035589288de47cc8254beedccc941cce294c781e7b78cdb9d2d301"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/harmonische_modelle.csv",
+    "bytes": 18903,
+    "sha256": "41e5bb27be72b8435b3f85eceefee1d80f10df7f7b23f2497ba02790e68afb8f"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/harmonische_modelle.json",
+    "bytes": 315102,
+    "sha256": "ba8d0df1d4c0d6f0b86a1e9ae1f5faf5b8998fcc2e7d342f692a9503a3198c70"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/modell_nachbarn.csv",
+    "bytes": 9278,
+    "sha256": "d67f8e70cc3c11eb8d200b40efabd2fc91f79429f1761a6728e9e88434ba8b50"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/morphing.json",
+    "bytes": 140984,
+    "sha256": "ac326ebf8e0c6b9f7e2f7eee96c7867964573ca8ec989b65d3a8e6f475953e3c"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/morphing_familien.csv",
+    "bytes": 4799,
+    "sha256": "dd46cb383075e595de63dbe46340cb96492335db7734d128e14ca4a68c2a3970"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/morphing_schritte.csv",
+    "bytes": 4124,
+    "sha256": "5a050318ffb357abc02d29faa7a3e6cda882da5f35224ed26108970247de8a28"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/motiv_noten.csv",
+    "bytes": 6014,
+    "sha256": "a30ad108a9f7e61bde736d9971918fcecc4f19d2de9f8eadfe50f96025c31f55"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/motiv_stuetzen.csv",
+    "bytes": 2755,
+    "sha256": "231a51bb777368efcf70cfdb943088282846efb3e112395885fba3efb4a3ea85"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/motive.csv",
+    "bytes": 4834,
+    "sha256": "f0fbf91254155f6eb5eea30610101938b055b62178338addd1a2e11f936e900c"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/motive.json",
+    "bytes": 89676,
+    "sha256": "9336a097b1dbc0f543abc7fdcb1b3b629667d241ac826b81056955f36b6f1b69"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.csv",
+    "bytes": 6790,
+    "sha256": "45d6a4a6f534318ecbc0986c053da9deb9510a553a7b4c426d493fec1d18ae95"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "bytes": 53250,
+    "sha256": "6d84aa1f25fd9139478e692c4a90dcf06dcebcb130306186bff724726863f5fe"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/rhythmus_ereignisse.csv",
+    "bytes": 7608,
+    "sha256": "95e041af295dafcb281846595ec730d6e41d619954d2ba72dd6aefc8ee44e300"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/texturprofile.csv",
+    "bytes": 5030,
+    "sha256": "b18ba8ccec0e1d4885d726f764c05c3feefff7586764db81dc8b06fbf675ece5"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/texturprofile.json",
+    "bytes": 8950,
+    "sha256": "fb568a22b897c506d142191c966e0b7cd5a0aa0722a7b1cd25b0d6190a45b6c4"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/unruhe.json",
+    "bytes": 9157,
+    "sha256": "92cef04621708fa494ed348ad07bc7e5a76570566e151c32dd41ab7b86afbeca"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/unruhe_operatoren.csv",
+    "bytes": 4162,
+    "sha256": "3b7f13e57d06161a89e933871393f6d214b48c1facb2326d663833ac99f8f6f6"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/xy_feld.json",
+    "bytes": 12943,
+    "sha256": "e89de32e8c6b2a634374f9e8b3c2e99636882340a9d60c726a47b3c6641ecc55"
+  },
+  {
+    "datei": "docs/research/howard-shore/canonical-phase2/daten/xy_regionen.csv",
+    "bytes": 1081,
+    "sha256": "21e385e8238d4b1346a6c89d6d79b01411214efbf7f7fdf544f9d6085ae86dfe"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/ARCHIVE_MANIFEST.json",
+    "bytes": 1041,
+    "sha256": "7cec2e5a7a99ec401badb6db72f1ef84fddd987c7417315d5a48d113a35aade3"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/ERRATA.json",
+    "bytes": 629,
+    "sha256": "962907c6cc8e96818c0d34653f5214d1ddbfb6c5fe88a931783c64cfe5fca31a"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/ERRATA.md",
+    "bytes": 2553,
+    "sha256": "e6645d0cb4cd8b9190ef92a87445394ddcc4b1ff2027f1da60e13c9db51383f9"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/HOERTEST.md",
+    "bytes": 2210,
+    "sha256": "970eec78c93def4ccb31713ad6a90d4da1c50e6a21c53473d0ec92bf0d9b3951"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/JG_Qualitaetspruefung.md",
+    "bytes": 31912,
+    "sha256": "ba072ee45abc7594b4511ad3f63e8b1f2386c5f6f08c324fb603d28309b2edf5"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/JG_Studien_Ereignisse.csv",
+    "bytes": 670686,
+    "sha256": "59ab71dba136c84090ba132b73a2dbf1a776b163b49d35a6180fbe0b98f3eac3"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "bytes": 358195,
+    "sha256": "d89d1161a6aa7b1a8b6b11d76cd2ac5af84e8eaa629042e5fa77fd615186d89f"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1.md",
+    "bytes": 16610,
+    "sha256": "413ef4443da372111de7111320f80eb81792f905ed2dda3c3634b73de420306a"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/EXAMPLES.json",
+    "bytes": 29205,
+    "sha256": "d733c828987d9562bc601aa6105d8dbbb2e29e708dfc14be4aee6c763013ac7e"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/HOERTEST.md",
+    "bytes": 3816,
+    "sha256": "b75a0e6b349ab92e00ff6210771fa035be4dd68f2baa1d6a94e39859289e2c72"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/01_Ruhe_A_6e49982.csv",
+    "bytes": 48424,
+    "sha256": "1f2d75403398889d3a89f0e790e020d35c3aa0f66971017b7101be19f268e223"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/01_Ruhe_B_Korrektur.csv",
+    "bytes": 48457,
+    "sha256": "b5cc8d277c6113dc8ae7682e8fba803b665035416e260d352576407aa4384122"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/02_Tupfer_A_6e49982.csv",
+    "bytes": 220973,
+    "sha256": "a7f6ff9674252900991c2dc926a2938ad6460f9488f265293c41bdb0e647824d"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/02_Tupfer_B_Korrektur.csv",
+    "bytes": 221242,
+    "sha256": "75cbd2e50272d8e56dc07991145e31f91b4f01329b0a7889f2f6ae09a87cbc94"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/03_Mitte_A_6e49982.csv",
+    "bytes": 226272,
+    "sha256": "b6686917eaeeb22f32e23bcb34d6684f4e0b630a534df5be92c60ad7465c2403"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/03_Mitte_B_Korrektur.csv",
+    "bytes": 226814,
+    "sha256": "08153be87b2d9166f58ece178900e7422c69d17729fe3cdeba9308e0fab89662"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/04_Fahrt_A_6e49982.csv",
+    "bytes": 232779,
+    "sha256": "b2e96bff053c7d5422b8e65bec8063ac91b6ef1756cfb385a70020485fedd1da"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/04_Fahrt_B_Korrektur.csv",
+    "bytes": 233052,
+    "sha256": "24eeb803278552a7cf42f57199caabb69774da98861305b68a8a7278e943a2e6"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI/README.md",
+    "bytes": 1303,
+    "sha256": "d3f3f6c2cd6275cfa887f6beb7f90c17d6b8efe40af2fa143299a4a9e99fe734"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/MIDI_COMPARISON.csv",
+    "bytes": 591604,
+    "sha256": "d3c6dbcf584eb9147dd9210e642271e8e688c3f952560a557a748510f5268b0f"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/OTHER_PROFILES.json",
+    "bytes": 364636,
+    "sha256": "8dbc728c191c68e6fe46915fb84f5a151f19d8943e9ec9c9ba172d190b1e68e7"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/PROCESSOR.csv",
+    "bytes": 5536,
+    "sha256": "72d6036e80cb0327450824c65c324b7b2843775df665b7a84650b7245a6f266b"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/PRODUCTION.json",
+    "bytes": 4847126,
+    "sha256": "9f5d471ce0eec832255be8b646d5a573290abc16731f842885b1931b0956b2de"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/SUMMARY.json",
+    "bytes": 19198,
+    "sha256": "eb773e6cbd91496c03fb01eb30d170582e42474492a19a960f01e84579250bdf"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION/TEST_RESULTS.json",
+    "bytes": 1822,
+    "sha256": "c573dcb4aed197377907a164ce74e946f7b0616831f9d436533788031946893f"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_CORRECTION.md",
+    "bytes": 15252,
+    "sha256": "c039398eb999f4ecb9da12389e74c59ed09a8006d238c38110b9513e887698b0"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_EXISTING_PROFILE_REGRESSION.json",
+    "bytes": 364636,
+    "sha256": "6cbf2aa8ea48d891e589a246c8d7a076944487b6a1bf3fa63ff1f9ff40ad5e45"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Additive_Felder_Goldsmith.csv",
+    "bytes": 2903,
+    "sha256": "b6600c2f7678e585bbfa5e541093266e6d87d34bf80b5e13da21aff4537e0f12"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Asymmetrische_Bewegung_Goldsmith.csv",
+    "bytes": 103200,
+    "sha256": "4e247d7655c18d649f10afe87c1c917224d6ebe9d9c651c95a11376787b69512"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Dunkle_Ruhe_Goldsmith.csv",
+    "bytes": 147,
+    "sha256": "5490a5b00099be59e07d2ea7c1315c80831d202ad836a98f2e3ee36ee6b9bf8f"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Halbton_Superposition_Goldsmith.csv",
+    "bytes": 129653,
+    "sha256": "0f47252c27470f1e06838fea95ff773ecdef50a763f0f534911158e105a0ac1b"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Konstante_Entwicklung_Goldsmith.csv",
+    "bytes": 160286,
+    "sha256": "da2637cba277d21613dfa295a9f1887f38bdb7c20087f7894743c4b17f189e06"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Lyrische_Melancholie_Goldsmith.csv",
+    "bytes": 39483,
+    "sha256": "89917764b0426c289bbfb5f3e0847e5cad9f2c7b328d8da9ec3da01377ada1a3"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/Science_Fiction_Bedrohung_Goldsmith.csv",
+    "bytes": 122770,
+    "sha256": "f816b5ae32ad4a355f1103fb44d609c5534f4cea019f90bf081410fdca122ed0"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI/XYZ_Fahrt_Goldsmith.csv",
+    "bytes": 112756,
+    "sha256": "c150b75dfc9dc7a7406232353b345970e774b2df04e50a20b58b8a0eab8cdf16"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_MIDI_VALIDATION.json",
+    "bytes": 4071,
+    "sha256": "d5a78e8507f16329e25fbc61ff9400c8d7983ea4aec72a82f61d2641aa1e33da"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_PERFORMANCE.md",
+    "bytes": 4230,
+    "sha256": "d1ce159bef714c4299d17ae7cd2b14b7998ab91b6774161a063332f50f21d952"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_PROCESSOR.csv",
+    "bytes": 2299,
+    "sha256": "82bb9e866b0bedaad030b01035c9d1747e5b7040fd51ff1d7861d1f6b3263a2b"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_PRODUCTION.json",
+    "bytes": 1149002,
+    "sha256": "61d803800df90410de3943c705d9655873f3e2643855e843e17d685a40f0d05b"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_PRODUCTION_IDS.json",
+    "bytes": 120933,
+    "sha256": "3cf257541ef32e8a9fd8de383c55a1c049922935466cb2407b1f47d315d47aeb"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_VALIDATION.md",
+    "bytes": 4564,
+    "sha256": "7b57a810297ae02e6c624112214b3652e9f38ea9a776a65d86986bc3ca67ce7c"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/P1_XYZ_COVERAGE.csv",
+    "bytes": 22294,
+    "sha256": "d02277f3c77d6b16c5ec46f4db8a902e81d10c7b337bfb79e7d5414215af78ab"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/README.md",
+    "bytes": 1475,
+    "sha256": "20d3ccdd278d903af3e510db59d5e3dba970f5784f7829a120bcecc22cf27742"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/STROMSCORE_Jerry_Goldsmith_Forschung_Konsolidiert.md",
+    "bytes": 40374,
+    "sha256": "48c8532ce6ba6caee8162303f0d15c1c2fdc27bf83f7853b37cf22663ac10738"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/STROMSCORE_Jerry_Goldsmith_Vokabular.md",
+    "bytes": 307241,
+    "sha256": "0bae5716252a09b5b7f8307e80f3bd0b5de525b94944ff7eae57501f435bdb46"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/TECHNICAL_INVENTORY.json",
+    "bytes": 178346,
+    "sha256": "76baa47c8116c9fd096cac21ba7b99c86c68d23641c70374a610db6fab340f40"
+  },
+  {
+    "datei": "docs/research/jerry-goldsmith/TECHNICAL_INVENTORY.md",
+    "bytes": 68098,
+    "sha256": "03f14da7a6140abfa516561348deef39dc89f59417172753bfa507f1003eedd2"
+  },
+  {
+    "datei": "docs/research/john-barry/ACCOMPANIMENT_BANDWIDTH.md",
+    "bytes": 17486,
+    "sha256": "e0bfe92ec0add80bad02104c3ccab8f80770fc3965348e423f642a97f7b62d91"
+  },
+  {
+    "datei": "docs/research/john-barry/ACCOMPANIMENT_BANDWIDTH_MEASUREMENTS.json",
+    "bytes": 312879,
+    "sha256": "355094c9d607ed94b56fc69eba91184c2c94df595a5d5bca3a0d17f51bc33fb9"
+  },
+  {
+    "datei": "docs/research/john-barry/IMPLEMENTATION_PLAN.md",
+    "bytes": 51738,
+    "sha256": "303e4da576ffa9c0719622c2f1e6cd31c883f9ddf092d853652e648b71ef8d34"
+  },
+  {
+    "datei": "docs/research/john-barry/PHASE_2.md",
+    "bytes": 19922,
+    "sha256": "694f65d60785383c7fc6b9f24bec2413b6cd0fd2c6e3c876567dd6f2a4eb5a06"
+  },
+  {
+    "datei": "docs/research/john-barry/PHASE_2_MEASUREMENTS.json",
+    "bytes": 39035,
+    "sha256": "8c0c7764f67153543e02de6abfe4b466db8cc3efd97cf51df43d0017ec595f86"
+  },
+  {
+    "datei": "docs/research/john-barry/PHASE_3.md",
+    "bytes": 30575,
+    "sha256": "3a9d97a45a9b48ddd8c715e6b2d05849c3f537d24e898281589820494ac92534"
+  },
+  {
+    "datei": "docs/research/john-barry/PHASE_3_MEASUREMENTS.json",
+    "bytes": 40807,
+    "sha256": "174191212f70872c4e53fb81ac5d88e1a6f5691aad84ece870738609681f608b"
+  },
+  {
+    "datei": "docs/research/john-barry/Stilprofil_John_Barry.txt",
+    "bytes": 31950,
+    "sha256": "b928c1442f6ea914496c52e656b9c74eefa5db85db3e2bd032937b07c885a9ce"
+  },
+  {
+    "datei": "docs/research/john-carpenter/ARCHIVE_MANIFEST.json",
+    "bytes": 877,
+    "sha256": "cb7895ea2258806bf7bdbffcc852b04ff3029e326e80c0349a28c54ab3ef460a"
+  },
+  {
+    "datei": "docs/research/john-carpenter/CANONICAL_MANIFEST.json",
+    "bytes": 845,
+    "sha256": "c1b71e88ae6089871a8c06cfa060a9db66b5a83c591575bffa2e0986c3241568"
+  },
+  {
+    "datei": "docs/research/john-carpenter/CYCLE_ANALYSIS.json",
+    "bytes": 54318,
+    "sha256": "8b01a12a1d4f71d66714745d2882fefaaaa5615ed7834b1dec973516a57679f0"
+  },
+  {
+    "datei": "docs/research/john-carpenter/ERRATA.md",
+    "bytes": 9118,
+    "sha256": "fd4e402fffd15fa646f02372449141ee46fcae1271d1a2c5eef2dd3823ca464d"
+  },
+  {
+    "datei": "docs/research/john-carpenter/IMPLEMENTATION_PLAN.md",
+    "bytes": 17842,
+    "sha256": "7c7ae7d60dbdb9b9667001df1328787f7a56949269b604558d00605401c27caf"
+  },
+  {
+    "datei": "docs/research/john-carpenter/JC_Qualitaetspruefung.md",
+    "bytes": 8534,
+    "sha256": "5f6c6e00b93e2a89176e65458243ce02ec7bc5f9fce00e90ebc435310af5d93a"
+  },
+  {
+    "datei": "docs/research/john-carpenter/JC_Studien_Ereignisse.csv",
+    "bytes": 2327370,
+    "sha256": "4dc96fa77af77c37c149c1d55ef1720ca7adc0073b41426d23047f461e6db86b"
+  },
+  {
+    "datei": "docs/research/john-carpenter/P1.md",
+    "bytes": 17162,
+    "sha256": "9007c012a660eab1fb5c1476757ebbb923e2cbc730cba22510d354503b22eba4"
+  },
+  {
+    "datei": "docs/research/john-carpenter/P1_IMPLEMENTED_IDS.json",
+    "bytes": 145153,
+    "sha256": "bd516184eae882adf180d2071f0de058bc9b0082d8bf5c0f2eee4e1041e039f0"
+  },
+  {
+    "datei": "docs/research/john-carpenter/P1_RENDER_RESULTS.json",
+    "bytes": 287952,
+    "sha256": "444dc6304e80f88e7aadfbc99af9db7dca0468e7e4d1dff347fc8032adc19ca7"
+  },
+  {
+    "datei": "docs/research/john-carpenter/P1_STUDIO_ONE.md",
+    "bytes": 2819,
+    "sha256": "16a46608aecdc9e6dd5305e840ac7ef59a12865e5641e56a36a520c802328c49"
+  },
+  {
+    "datei": "docs/research/john-carpenter/P1_XYZ_COVERAGE.csv",
+    "bytes": 228527,
+    "sha256": "e5d2074871b047662f63b7a469364628691de4365ae9396404030a7d364ba469"
+  },
+  {
+    "datei": "docs/research/john-carpenter/README.md",
+    "bytes": 9106,
+    "sha256": "43dc9e49bfdf659cbba9635157b2b6f4a73a26cc7a96ab13a01709062ef094f4"
+  },
+  {
+    "datei": "docs/research/john-carpenter/STROMSCORE_John_Carpenter_Tiefenrecherche.md",
+    "bytes": 42000,
+    "sha256": "0f800154ee27ab710072f16657fbfeacb4e25bbd209489bfa797815ac041589d"
+  },
+  {
+    "datei": "docs/research/john-carpenter/STROMSCORE_John_Carpenter_Tiefenrecherche_Vertiefung.md",
+    "bytes": 45366,
+    "sha256": "2d93b20285798d829f3e033e75221e2d49fa6304171875a9ad3fba71792bfe8a"
+  },
+  {
+    "datei": "docs/research/john-carpenter/STROMSCORE_John_Carpenter_Vokabular_Kanonisch.md",
+    "bytes": 380520,
+    "sha256": "c00ceed00d0f1a9f5570aa51efcd692f7eeaad060b03c50685c843959732a883"
+  },
+  {
+    "datei": "docs/research/john-carpenter/TECHNICAL_INVENTORY.json",
+    "bytes": 1397905,
+    "sha256": "8c6946e307ef9bbdcbfcf4a907237cdfed158adc6736d4960ca65a839093d8fa"
+  },
+  {
+    "datei": "docs/research/john-carpenter/TECHNICAL_INVENTORY.md",
+    "bytes": 132608,
+    "sha256": "e566b513fa9681ef68786e31e018baa023542ce9a8846c2be72cf1e6becb4534"
+  },
+  {
+    "datei": "docs/research/john-carpenter/VALIDATION_RESULTS.json",
+    "bytes": 274908,
+    "sha256": "9fa6fda2276659a830f089a307b892654dd95e95381e6fbc6ad99ff4daf9277f"
+  },
+  {
+    "datei": "docs/research/john-carpenter/XYZ_COMPATIBILITY.json",
+    "bytes": 404667,
+    "sha256": "fba790245912d6da3fde5ec68252d62fdd2371bbf61732c53c7101fe350087cd"
+  },
+  {
+    "datei": "docs/research/john-carpenter/assessment.json",
+    "bytes": 199603,
+    "sha256": "e60ea70e99067ef1a4199781eff55b99e35e40e2b1b3af527a3581cdd9e5279d"
+  },
+  {
+    "datei": "docs/research/john-williams/ARPEGGIO_PHRASING.md",
+    "bytes": 10724,
+    "sha256": "2eb1483ae62c93987c554015b28058d1e151cc6ab444ada942fb0373f52fed23"
+  },
+  {
+    "datei": "docs/research/john-williams/ARPEGGIO_PHRASING_REGRESSION.json",
+    "bytes": 38197,
+    "sha256": "1c7539c7e090302c0e50b59312e0bd91b48cdf495485547f3398b1e5d2434c07"
+  },
+  {
+    "datei": "docs/research/john-williams/ARPEGGIO_PHRASING_RESULTS.json",
+    "bytes": 176916,
+    "sha256": "ad6111115cca2f788cd7823ae1bcf279959555aae9aa5341e4dc8b47f21c94b0"
+  },
+  {
+    "datei": "docs/research/john-williams/IMPLEMENTATION_PLAN.md",
+    "bytes": 95624,
+    "sha256": "1b20bcc1fa947e53ff29deaa1aaee565eac6fc0e6ec5660a575d032ccdfbdfaf"
+  },
+  {
+    "datei": "docs/research/john-williams/INDEPENDENT_PEDALS.md",
+    "bytes": 12473,
+    "sha256": "e6346bebf6b759ae91fdc18f601087d1473fa3d306a1f6469dad6990f617e579"
+  },
+  {
+    "datei": "docs/research/john-williams/INDEPENDENT_PEDALS_RESULTS.json",
+    "bytes": 238711,
+    "sha256": "9b2aeb5156bf01333978e56bcd3c90f55ec828b4310e91b1f765c6254404c1f2"
+  },
+  {
+    "datei": "docs/research/john-williams/JW_Qualitaetspruefung_und_Aenderungen.md",
+    "bytes": 10077,
+    "sha256": "5878a97a3582259ecca6351d746c4ff8e5d171e7279effe17bc9fcf5f08a96a3"
+  },
+  {
+    "datei": "docs/research/john-williams/JW_Studien_Ereignisse_Kanonisch.csv",
+    "bytes": 206789,
+    "sha256": "d1620414d969b960a19ba096c67b34f2ef1949533b630c99dc45aa1a2f201c29"
+  },
+  {
+    "datei": "docs/research/john-williams/P1.md",
+    "bytes": 21869,
+    "sha256": "720897e9e202e0a4ada653915b7c1331b9f019f8b4e43bcd5a074942bdf914b1"
+  },
+  {
+    "datei": "docs/research/john-williams/P1_ARPEGGIO_AUDIT.md",
+    "bytes": 15028,
+    "sha256": "36d5d6ef78e23b4abc23c5dc355aa68159c128e0f037117cc35003a3cbc50e68"
+  },
+  {
+    "datei": "docs/research/john-williams/P1_ARPEGGIO_MEASUREMENTS.json",
+    "bytes": 289582,
+    "sha256": "0b1cfb9b896d87d781e08eddc76aefd5baa2ad12e892205331059cd1bb97bc02"
+  },
+  {
+    "datei": "docs/research/john-williams/P1_RENDER_RESULTS.json",
+    "bytes": 38108,
+    "sha256": "6d724f1a4a2d6499e786dab55f3c4549c0fb4cf210cbf2ee459a13cb0e456819"
+  },
+  {
+    "datei": "docs/research/john-williams/P1_XYZ_COVERAGE.json",
+    "bytes": 7766,
+    "sha256": "5c47943d585ab4acfc5992a01eb4a54ab70c9acf54e28eb0b70f77a57068c7ee"
+  },
+  {
+    "datei": "docs/research/john-williams/P2_OCTATONIC.md",
+    "bytes": 13107,
+    "sha256": "f327b4cd8dd11632c66ee05251034e6c61720cb52fc30a1347e57f7140a54193"
+  },
+  {
+    "datei": "docs/research/john-williams/P2_OCTATONIC_RESULTS.json",
+    "bytes": 188677,
+    "sha256": "18c01fd78e255f24967804320f3df6946b0f2f925886cbe43b958e13d12e555b"
+  },
+  {
+    "datei": "docs/research/john-williams/P3_MOTIFS.md",
+    "bytes": 24596,
+    "sha256": "9245df30f0cd116f25d755dd4a65da95b1dac19f7cd3eb663a1aa089864c1f31"
+  },
+  {
+    "datei": "docs/research/john-williams/P3_MOTIFS_RESULTS.json",
+    "bytes": 5142002,
+    "sha256": "61089f64305328d3cc69cff1b17743643efe0946ba8c9dd91e107f09a0fd5e9f"
+  },
+  {
+    "datei": "docs/research/john-williams/STROMSCORE_John_Williams_Profil_Kanonisch.md",
+    "bytes": 339680,
+    "sha256": "582cb86ac4ac83dd600e7e5512c3c7d5d1d61d1e6f074296d3654e0c007e06d3"
+  },
+  {
+    "datei": "docs/research/john-williams/TECHNICAL_INVENTORY.json",
+    "bytes": 290831,
+    "sha256": "171a5cc890adda5cd02386d2851b96a61191b769e831c5942bd90ea7a551e391"
+  },
+  {
+    "datei": "docs/research/john-williams/XYZ_COVERAGE.json",
+    "bytes": 27507,
+    "sha256": "cd428ee4f68754767e466fe26e091b0726c5e28fd4fd8c1e3b4f67d19e723967"
+  },
+  {
+    "datei": "docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt",
+    "bytes": 289455,
+    "sha256": "e92203d3ca9429cfdeb46a18583c332c694271b2b9b9e34eed473ffb4a6da4a7"
+  },
+  {
+    "datei": "docs/research/xmas/ARCHIVE_MANIFEST.json",
+    "bytes": 29096,
+    "sha256": "0031c7abac7704e46ada1eabf1e7e5cfa0d87ecfd9fbc5564158d073e0293355"
+  },
+  {
+    "datei": "docs/research/xmas/README.md",
+    "bytes": 1100,
+    "sha256": "f61b1e4a5364377684be43dacffa05ddbd4e5bf262caa956eb07a779e05e551a"
+  },
+  {
+    "datei": "docs/research/xmas/REQUEST.md",
+    "bytes": 8629,
+    "sha256": "1d8b5e52c6da4d42927d08228ae1921c8cb5ffc30a26ecaa07c20f53a031cf26"
+  },
+  {
+    "datei": "docs/research/xmas/RUNTIME_ID_MAP.json",
+    "bytes": 59147,
+    "sha256": "440a069e288f9736d6a7a01a604f2ab98ba4dc7d8a836fc1009aeed061b2a8f8"
+  },
+  {
+    "datei": "docs/research/xmas/TECHNICAL_INVENTORY.json",
+    "bytes": 208152,
+    "sha256": "cb541ee450ee37f5662e52543b9d59c3e20033a981be6c8b386eecf70445f509"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/00_LIESMICH.md",
+    "bytes": 3101,
+    "sha256": "8d7534af01fec3cd330830e0decfb39e0f92b97d77bf64e353d08e7cc41cdf25"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/01_Musikwissenschaftliche_Grundlage.md",
+    "bytes": 8521,
+    "sha256": "417b9e8c383b27ba78181dd493dfbb4d031f4a7fc3cececd4e466ba80f472a74"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/02_Quellenverzeichnis.md",
+    "bytes": 5948,
+    "sha256": "f22146da7a43796e53d4fb2e575270049c9febf0d5ed85e89d48b86fbb33879b"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/03_Harmonischer_Materialkatalog.md",
+    "bytes": 100492,
+    "sha256": "824ea4a45139a9894bf49fe5bc72a3b431f96e16a5ddf5eec983b37ee0655cc2"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/04_Rhythmischer_Materialkatalog.md",
+    "bytes": 40806,
+    "sha256": "a016537147416427ab96f64c2530bfe86368f7d1f99f8d843ae40f520462c900"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/05_Motivischer_Materialkatalog.md",
+    "bytes": 33935,
+    "sha256": "42d4383909cd048ee975d3fedede53858bde47de45981e1e1abfeea8511bc555"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/06_Texturen_und_Instrumentierung.md",
+    "bytes": 11322,
+    "sha256": "5c214f3ccd7c265a92f69f9d6393eaca4ce89f5f4af618631c2ace54c4e9ca44"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/07_XY_Feld_XMAS.md",
+    "bytes": 5705,
+    "sha256": "683b6f55076dade58a24c6c95ac80980ce0a62e3af03a56ee4cff637f8cf65c5"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/08_Morphing_Katalog.md",
+    "bytes": 44144,
+    "sha256": "03e7e2b292c86573924f25cdd6a65194645e59fc6164cb1d60ffbdd620b75cde"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/09_UNRUHE_Zwillinge.md",
+    "bytes": 9175,
+    "sha256": "b10fd0e290b18e9df2aea8c80de7be11a2c0f4500d9ca1cf8fd1748a78f69870"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/10_Erststand_XMAS.md",
+    "bytes": 3921,
+    "sha256": "de91ee3791c7e09111e78705bf20cb8c5b3636d8b31bdaeb6f7f2bea31892a34"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/11_Konsistenzpruefbericht.md",
+    "bytes": 4568,
+    "sha256": "d1afffbcf21655d49e341bfe5ba3c29db3e0f28095f796b66a793a734e940e0f"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/11b_Exportpruefung.md",
+    "bytes": 970,
+    "sha256": "f8b201ba4205f6ad6246be87422b2862fc404cdab6903f93a5f0cfda82c7f3ae"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/12_Codex_Uebergabe.md",
+    "bytes": 4753,
+    "sha256": "06e642accdf1679ae42bae6b442975acf22099f0f01e1e0055ba35551b86b3df"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/13_Ausblick_AMERICANA.md",
+    "bytes": 1971,
+    "sha256": "31f8711ebdc6c69981a531bb85aa0241daf95231f91dd6d22742623f85c2d519"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/harmonische_akkorde.csv",
+    "bytes": 12088,
+    "sha256": "2642ecff3d34cfd8f16b60500375a5fced2956a144651d4eb7d1fb6e0f6efcf2"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/harmonische_modelle.csv",
+    "bytes": 9387,
+    "sha256": "ba6908bfd89b0a36860104da7c5f1670da9bb28ca687504f7fb19cfc0c9f4268"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/harmonische_modelle.json",
+    "bytes": 300383,
+    "sha256": "7608e06e6bee61785c178ca0e1d8d581f8b8019a307b79a594ce96461b55f96d"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/morphing.json",
+    "bytes": 120339,
+    "sha256": "45adbee4301b537839597c174093f2256703dd1da99d26cdd1180f8f35dcb1ec"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/morphing_familien.csv",
+    "bytes": 2660,
+    "sha256": "595e03724acfdbcbe9b750eebbef834ca23bef17f1efff3fb615c8c87f1b4666"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/morphing_schritte.csv",
+    "bytes": 2955,
+    "sha256": "77a0901b5cdf05bd30579c6a7b8ffe6122085fcc6b833d9fb1feab3e922ac686"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/motiv_noten.csv",
+    "bytes": 8078,
+    "sha256": "f776b8a232f2b4e7deb1de6e1161a73dbf4fe3ddc1d98241fa40d0f23b738bf1"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/motiv_stuetzen.csv",
+    "bytes": 1552,
+    "sha256": "9392e2dcbc18a0a4ad9ca5b9c2946da9627b4a9f0a599652174eed0db2bfa081"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/motive.csv",
+    "bytes": 3834,
+    "sha256": "6c1a0036d4f9d526901a4ca508fe0eef76cd06603e23158bd4f61097b9ad2b5f"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/motive.json",
+    "bytes": 94984,
+    "sha256": "8f981fe8e51ec98c27073f4b9fbc2ef16e7197a3e0ed8b16f853a8f84c6461e9"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/rhythmische_modelle.csv",
+    "bytes": 3415,
+    "sha256": "52d619087fc3fd8ce9d4d53f32cf8d87824dddfb0dcaad141290d3e6f7ef6bf9"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/rhythmische_modelle.json",
+    "bytes": 63718,
+    "sha256": "b0643fc5175a054564f6d4801132a3385d67e9daf8becfb45b8ec21ada274642"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/rhythmus_ereignisse.csv",
+    "bytes": 11194,
+    "sha256": "8d61bd4c99ec1be95ed15a04c3d7d5267e376053d0ce29b4267130e837b839d6"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/szenen.json",
+    "bytes": 1643,
+    "sha256": "f77ab2845e9b33f72f35e0d2aeca69bfa8a0dc5e99c4aa4843dfc5e014c21754"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/texturprofile.csv",
+    "bytes": 5012,
+    "sha256": "fff42b8222375458393fede0da971009c83984960166df9247c7e0b6ef29231a"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/texturprofile.json",
+    "bytes": 11289,
+    "sha256": "10de20c87a9f47facc17da1d69e5445c6de2b50f792d44e57bba3ea64feec1c0"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/unruhe.json",
+    "bytes": 67943,
+    "sha256": "b93a07c614c1a2bdf5aa4480a32eeade26745ec4bfe72f726cadf94da01b6b12"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/unruhe_operatoren.csv",
+    "bytes": 2152,
+    "sha256": "dca12e2ff769a47c4dfc4d202439c4c13244244b4a6306282303ed9295495928"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/xy_feld_xmas.json",
+    "bytes": 10414,
+    "sha256": "ab22914c29f0e7a160bd44e60f5f94ddbc91d3ad0fb17bb780829a7f6bcfbea3"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/xy_regionen_xmas.csv",
+    "bytes": 1113,
+    "sha256": "17cae483164f26aae1ce12788eae70e306c32fdcda0628e07c20237209083fe1"
+  },
+  {
+    "datei": "docs/research/xmas/canonical/daten/zwillinge.csv",
+    "bytes": 8212,
+    "sha256": "6b87bed32e4d8f91d6608cd64fdbd35dd053c91aab9d71ef85bdff8ece2615c2"
+  }
+]

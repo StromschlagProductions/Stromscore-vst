@@ -1,0 +1,1304 @@
+datei,bereich,kennung,name,status,projektion,periode_ticks,ereignisse,tonfunktionen,bezug
+data/americana/vocabulary.json,figures,121010,AM-R01,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,1,chord,AM-R01
+data/americana/vocabulary.json,figures,121022,AM-R02,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,bass,AM-R02
+data/americana/vocabulary.json,figures,121020,AM-R02,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,1,chordWithoutTop,AM-R02
+data/americana/vocabulary.json,figures,121040,AM-R04,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,1,chordWithoutTop,AM-R04
+data/americana/vocabulary.json,figures,121052,AM-R05,B: Daten auf bestehende Rollen projiziert,bassLong,7680,3,"bass,nearestBassFifth",AM-R05
+data/americana/vocabulary.json,figures,121084,AM-R08,B: Daten auf bestehende Rollen projiziert,movement,7680,5,voicingTone,AM-R08
+data/americana/vocabulary.json,figures,121094,AM-R09,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,AM-R09
+data/americana/vocabulary.json,figures,121093,AM-R09,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,nearestBassFifth",AM-R09
+data/americana/vocabulary.json,figures,121101,AM-R10,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,3,"chord,chordWithoutTop",AM-R10
+data/americana/vocabulary.json,figures,121102,AM-R10,B: Daten auf bestehende Rollen projiziert,bassLong,3840,1,bass,AM-R10
+data/americana/vocabulary.json,figures,121114,AM-R11,B: Daten auf bestehende Rollen projiziert,movement,7680,16,voicingTone,AM-R11
+data/americana/vocabulary.json,figures,121124,AM-R12,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,AM-R12
+data/americana/vocabulary.json,figures,121133,AM-R13,B: Daten auf bestehende Rollen projiziert,bassShort,3840,4,"bass,nearestBassFifth",AM-R13
+data/americana/vocabulary.json,figures,121134,AM-R13,B: Daten auf bestehende Rollen projiziert,movement,3840,6,voicingTone,AM-R13
+data/americana/vocabulary.json,figures,121141,AM-R14,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,5,"chord,chordWithoutTop",AM-R14
+data/americana/vocabulary.json,figures,121154,AM-R15,B: Daten auf bestehende Rollen projiziert,movement,3840,16,"voicingNeighbor,voicingTone",AM-R15
+data/americana/vocabulary.json,figures,121161,AM-R16,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,8,chordWithoutTop,AM-R16
+data/americana/vocabulary.json,figures,121193,AM-R19,B: Daten auf bestehende Rollen projiziert,bassShort,2880,1,bass,AM-R19
+data/americana/vocabulary.json,figures,121191,AM-R19,B: Daten auf bestehende Rollen projiziert,harmonyShort,2880,2,chordWithoutTop,AM-R19
+data/americana/vocabulary.json,figures,121204,AM-R20,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,AM-R20
+data/americana/vocabulary.json,figures,121202,AM-R20,B: Daten auf bestehende Rollen projiziert,bassLong,3840,1,bass,AM-R20
+data/americana/vocabulary.json,figures,121214,AM-R21,B: Daten auf bestehende Rollen projiziert,movement,3840,12,voicingTone,AM-R21
+data/americana/vocabulary.json,figures,121224,AM-R22,B: Daten auf bestehende Rollen projiziert,movement,2400,5,voicingTone,AM-R22
+data/americana/vocabulary.json,figures,121233,AM-R23,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,nearestBassFifth",AM-R23
+data/americana/vocabulary.json,figures,121231,AM-R23,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,1,chordWithoutTop,AM-R23
+data/americana/vocabulary.json,figures,121263,AM-R26,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,nearestBassFifth",AM-R26
+data/americana/vocabulary.json,figures,121261,AM-R26,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chordWithoutTop,AM-R26
+data/americana/vocabulary.json,figures,121281,AM-R28,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,8,"chord,chordWithoutTop",AM-R28
+data/americana/vocabulary.json,figures,121282,AM-R28,B: Daten auf bestehende Rollen projiziert,bassLong,3840,2,"bass,nearestBassFifth",AM-R28
+data/americana/vocabulary.json,figures,121291,AM-R29,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,8,"chord,chordWithoutTop",AM-R29
+data/americana/vocabulary.json,figures,121293,AM-R29,B: Daten auf bestehende Rollen projiziert,bassShort,3840,3,"bass,nearestBassFifth",AM-R29
+data/americana/vocabulary.json,figures,121303,AM-R30,B: Daten auf bestehende Rollen projiziert,bassShort,3840,12,"bass,nearestBassFifth",AM-R30
+data/americana/vocabulary.json,figures,121323,AM-R32,B: Daten auf bestehende Rollen projiziert,bassShort,3840,8,bass,AM-R32
+data/americana/vocabulary.json,figures,121332,AM-R33,B: Daten auf bestehende Rollen projiziert,bassLong,7680,1,bass,AM-R33
+data/americana/vocabulary.json,figures,121370,AM-R37,B: Daten auf bestehende Rollen projiziert,harmonyLong,3840,2,chord,AM-R37
+data/americana/vocabulary.json,figures,121372,AM-R37,B: Daten auf bestehende Rollen projiziert,bassLong,3840,2,bass,AM-R37
+data/americana/vocabulary.json,figures,121381,AM-R38,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,4,chord,AM-R38
+data/americana/vocabulary.json,figures,121390,AM-R39,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,1,chord,AM-R39
+data/americana/vocabulary.json,figures,121392,AM-R39,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,bass,AM-R39
+data/americana/vocabulary.json,figures,121594,AM-R09,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,AM-R09
+data/americana/vocabulary.json,figures,121593,AM-R09,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,nearestBassFifth",AM-R09
+data/americana/vocabulary.json,figures,121633,AM-R13,B: Daten auf bestehende Rollen projiziert,bassShort,3840,4,"bass,nearestBassFifth",AM-R13
+data/americana/vocabulary.json,figures,121634,AM-R13,B: Daten auf bestehende Rollen projiziert,movement,3840,6,voicingTone,AM-R13
+data/americana/vocabulary.json,figures,121654,AM-R15,B: Daten auf bestehende Rollen projiziert,movement,3840,16,"voicingNeighbor,voicingTone",AM-R15
+data/americana/vocabulary.json,figures,121522,AM-R02,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,bass,AM-R02
+data/americana/vocabulary.json,figures,121520,AM-R02,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,1,chordWithoutTop,AM-R02
+data/americana/vocabulary.json,figures,121510,AM-R01,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,1,chord,AM-R01
+data/americana/vocabulary.json,figures,121552,AM-R05,B: Daten auf bestehende Rollen projiziert,bassLong,7680,3,"bass,nearestBassFifth",AM-R05
+data/americana/vocabulary.json,figures,121614,AM-R11,B: Daten auf bestehende Rollen projiziert,movement,7680,16,voicingTone,AM-R11
+data/americana/vocabulary.json,figures,121763,AM-R26,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,nearestBassFifth",AM-R26
+data/americana/vocabulary.json,figures,121761,AM-R26,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chordWithoutTop,AM-R26
+data/americana/vocabulary.json,figures,123014,AM-M14,B: Daten auf bestehende Rollen projiziert,impulse,3840,6,fixed,AM-M14
+data/americana/vocabulary.json,figures,123017,AM-M17,B: Daten auf bestehende Rollen projiziert,impulse,3840,6,fixed,AM-M17
+data/americana/vocabulary.json,motifs,122001,AM-M01,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M01
+data/americana/vocabulary.json,motifs,122002,AM-M02,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M02
+data/americana/vocabulary.json,motifs,122003,AM-M03,B: Daten auf bestehende Rollen projiziert,,,7,,AM-M03
+data/americana/vocabulary.json,motifs,122004,AM-M04,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M04
+data/americana/vocabulary.json,motifs,122005,AM-M05,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M05
+data/americana/vocabulary.json,motifs,122006,AM-M06,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M06
+data/americana/vocabulary.json,motifs,122007,AM-M07,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M07
+data/americana/vocabulary.json,motifs,122009,AM-M09,B: Daten auf bestehende Rollen projiziert,,,3,,AM-M09
+data/americana/vocabulary.json,motifs,122010,AM-M10,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M10
+data/americana/vocabulary.json,motifs,122011,AM-M11,B: Daten auf bestehende Rollen projiziert,,,3,,AM-M11
+data/americana/vocabulary.json,motifs,122012,AM-M12,B: Daten auf bestehende Rollen projiziert,,,4,,AM-M12
+data/americana/vocabulary.json,motifs,122013,AM-M13,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M13
+data/americana/vocabulary.json,motifs,122016,AM-M16,B: Daten auf bestehende Rollen projiziert,,,7,,AM-M16
+data/americana/vocabulary.json,motifs,122018,AM-M18,B: Daten auf bestehende Rollen projiziert,,,7,,AM-M18
+data/americana/vocabulary.json,motifs,122019,AM-M19,B: Daten auf bestehende Rollen projiziert,,,7,,AM-M19
+data/americana/vocabulary.json,motifs,122020,AM-M20,B: Daten auf bestehende Rollen projiziert,,,8,,AM-M20
+data/americana/vocabulary.json,motifs,122021,AM-M21,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M21
+data/americana/vocabulary.json,motifs,122022,AM-M22,B: Daten auf bestehende Rollen projiziert,,,7,,AM-M22
+data/americana/vocabulary.json,motifs,122023,AM-M23,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M23
+data/americana/vocabulary.json,motifs,122024,AM-M24,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M24
+data/americana/vocabulary.json,motifs,122025,AM-M25,B: Daten auf bestehende Rollen projiziert,,,5,,AM-M25
+data/americana/vocabulary.json,motifs,122026,AM-M26,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M26
+data/americana/vocabulary.json,motifs,122028,AM-M28,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M28
+data/americana/vocabulary.json,motifs,122029,AM-M29,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M29
+data/americana/vocabulary.json,motifs,122030,AM-M30,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M30
+data/americana/vocabulary.json,motifs,122031,AM-M31,B: Daten auf bestehende Rollen projiziert,,,6,,AM-M31
+data/barry/vocabulary.json,rhythms,JB-R01,Halbe-Note-Bass,B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R02,Viertel-Puls mit Akzent,B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R03,"Achtel-Ostinato (Barry: Pendel-Ostinato, Herrmann: Staccato-Repetition)",B: Daten auf bestehende Rollen projiziert,movement,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R04,3/4-Schwung (Black Hole),B: Daten auf bestehende Rollen projiziert,movement,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R05,Diminution der Oberfigur,B: Daten auf bestehende Rollen projiziert,"bass,movement",,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R06,A-A-B-Phrase,zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R07,Stille vor Aktion,zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R08,Zeitlupen-Aktion,B: Daten auf bestehende Rollen projiziert,"bass,movement",,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R09,Pauken-Marsch,zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R10,Bossa-Synkope,B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R11,Wiege 6/8,B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R12,Gehaltene Ganze (ruhend oder anschwellend),zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R13,Achtel-Drive,B: Daten auf bestehende Rollen projiziert,movement,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R14,Bond-Synkope,B: Daten auf bestehende Rollen projiziert,movement,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R15,"Sechzehntel-Teppich (Barry: Motor, Herrmann: Tremolo)",zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R17,3/4-Bass ruhig (1–2),B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R18,Off-Beat-Ostinato,B: Daten auf bestehende Rollen projiziert,movement,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R19,Ausdünnung,zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R20,Zweitakt-Stau mit Auftakt,B: Daten auf bestehende Rollen projiziert,movement,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R21,Flirren / Schimmer (gleichmäßiger Achtel-Teppich),zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R22,Wucht-Viertel,B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R24,Triumph-Marsch,B: Daten auf bestehende Rollen projiziert,bass,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R25,Helle Hetzjagd,zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R26,3/4-Wirbel mit Diminution,B: Daten auf bestehende Rollen projiziert,"bass,movement",,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,rhythms,JB-R27,Unruhe-Tupfer,zurückgestellt; nicht aktiv,,,,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M01,Spinnender Moll-Dur-Aufstieg,B: Daten auf bestehende Rollen projiziert,,,6,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M02,Septimen-Wiegen,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M03,Fallendes Moll-Dreiklangsmotiv,B: Daten auf bestehende Rollen projiziert,,,6,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M04,Quartaufschlag mit Leitton,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M05,Chromatik aufwärts über Pedal,zurückgestellt; nicht aktiv,,,8,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M06,Chromatik abwärts über Pedal,zurückgestellt; nicht aktiv,,,8,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M07,Diminuierte Oberzelle,B: Daten auf bestehende Rollen projiziert,,,8,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M08,Terzaufstieg hell,B: Daten auf bestehende Rollen projiziert,,,5,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M09,Lange Liebeslinie,zurückgestellt; nicht aktiv,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M10,Seufzer,B: Daten auf bestehende Rollen projiziert,,,3,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M11,Drei-Ton-Warnung,B: Daten auf bestehende Rollen projiziert,,,3,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M12,Fanfarenruf,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M13,Spy-Riff synkopiert,B: Daten auf bestehende Rollen projiziert,,,5,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M14,Staccato-Repetition mit Mollsext,B: Daten auf bestehende Rollen projiziert,,,6,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M15,Quint-Sprung-Echo,B: Daten auf bestehende Rollen projiziert,,,5,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M16,Wehmuts-Linie,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M17,3/4-Schwungmelodie,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M18,Verfolgungs-Sechzehntel,zurückgestellt; nicht aktiv,,,10,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M19,Hornruf Dur,B: Daten auf bestehende Rollen projiziert,,,6,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M20,Abgesang,B: Daten auf bestehende Rollen projiziert,,,3,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M21,Flackernde Halbtöne,B: Daten auf bestehende Rollen projiziert,,,5,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M22,Massiver Unisono-Schlag,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M23,Flirrende Terzen,B: Daten auf bestehende Rollen projiziert,,,7,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M24,Triumphruf,B: Daten auf bestehende Rollen projiziert,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M25,Helle Hetzjagd,zurückgestellt; nicht aktiv,,,10,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/barry/vocabulary.json,motifs,JB-M26,Dreitonzelle des Gegenspielers,zurückgestellt; nicht aktiv,,,4,,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt
+data/carpenter/vocabulary.json,sequences,JC-Q001,Einzelton-Achtelstrom,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q002,Betonte Quint-Repetition,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q004,Oktav-Wiege,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q005,Quint-Wiege,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q006,Quartfall-Staccato,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q007,Halbton-Wiege,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q008,Ganzton-Wiege,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q009,Kleinterz im Tresillo,B: Daten auf bestehende Rollen projiziert,,3840,3,,
+data/carpenter/vocabulary.json,sequences,JC-Q011,Quint–Oktav–Quint,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q012,Moll-Triolenaufstieg,B: Daten auf bestehende Rollen projiziert,,3840,12,,
+data/carpenter/vocabulary.json,sequences,JC-Q013,Quinte mit Halbtonschatten,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q015,Uhrwerk-Quinte,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q016,Fallendes Uhrwerk,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q017,Melancholische Achtelkette,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q018,Dur-Wiege,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q019,Paarweise Tonwechsel,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q020,Wandernde Betonung,B: Daten auf bestehende Rollen projiziert,,15360,32,,
+data/carpenter/vocabulary.json,sequences,JC-Q021,Blockzelle Oktave–Quarte,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q022,Zelle mit Einzeltonvariation,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q023,Achsenpendel,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q024,Komplementär-Sequenz A,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-Q025,Komplementär-Sequenz B,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-Q026,Endlosband,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q029,Chromatische Umspielung,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q031,Tritonus-Wippe,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q032,Quart-Quint-Leiter,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-Q033,Hohe Glockenfigur,B: Daten auf bestehende Rollen projiziert,,3840,12,,
+data/carpenter/vocabulary.json,sequences,JC-Q036,Dorische Helle,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q038,Kleinterz-Riff,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-Q039,Herzschlag-Quinte,B: Daten auf bestehende Rollen projiziert,,3840,2,,
+data/carpenter/vocabulary.json,sequences,JC-Q040,Triolen gegen Viertel,B: Daten auf bestehende Rollen projiziert,,3840,6,,
+data/carpenter/vocabulary.json,sequences,JC-Q041,Sequenz mit Atemloch,B: Daten auf bestehende Rollen projiziert,,15360,24,,
+data/carpenter/vocabulary.json,sequences,JC-Q042,Zelle mit wandernder Lücke,B: Daten auf bestehende Rollen projiziert,,15360,28,,
+data/carpenter/vocabulary.json,sequences,JC-Q054,Langsame Halbe-Zelle,B: Daten auf bestehende Rollen projiziert,,3840,2,,
+data/carpenter/vocabulary.json,sequences,JC-Q055,Langsame Abstiegsglocke,B: Daten auf bestehende Rollen projiziert,,3840,1,,
+data/carpenter/vocabulary.json,sequences,JC-Q063,Zweitakt-Wanderung,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-B009,Pulsierender Achtelbass,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B010,Stoischer Achtelbass,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B011,Tiefer Viertelpuls,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B012,Sechzehntelbass,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-B013,Herzschlag-Bass,B: Daten auf bestehende Rollen projiziert,,3840,2,,
+data/carpenter/vocabulary.json,sequences,JC-B014,Langsamer Herzschlag-Bass,B: Daten auf bestehende Rollen projiziert,,7680,2,,
+data/carpenter/vocabulary.json,sequences,JC-B015,Offbeat-Bass,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B016,Tresillo-Grundton,B: Daten auf bestehende Rollen projiziert,,3840,3,,
+data/carpenter/vocabulary.json,sequences,JC-B017,Galopp-Bass,B: Daten auf bestehende Rollen projiziert,,3840,12,,
+data/carpenter/vocabulary.json,sequences,JC-B018,Stolper-Bass,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B019,Fünfer-Akzentbass,B: Daten auf bestehende Rollen projiziert,,4800,10,,
+data/carpenter/vocabulary.json,sequences,JC-B021,Moll-Riff,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B022,Quart-Riff,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B023,Paarweise fallende Basssequenz,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B024,Kreisender Triolenbass,B: Daten auf bestehende Rollen projiziert,,3840,12,,
+data/carpenter/vocabulary.json,sequences,JC-B026,Oktav-Achtelbass,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,sequences,JC-B027,Oktavsprung-Viertel,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B028,Oktav-Tresillo,B: Daten auf bestehende Rollen projiziert,,3840,3,,
+data/carpenter/vocabulary.json,sequences,JC-B033,Schreitender Bass abwärts,B: Daten auf bestehende Rollen projiziert,,3840,2,,
+data/carpenter/vocabulary.json,sequences,JC-B036,Bewegter Bass unter Fläche,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B037,Quint-Quart-Wechsel,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B038,Bass auf Schlag,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B039,Tresillo-Komplementbass,B: Daten auf bestehende Rollen projiziert,,3840,5,,
+data/carpenter/vocabulary.json,sequences,JC-B040,Kreuz-Bass,B: Daten auf bestehende Rollen projiziert,,3840,4,,
+data/carpenter/vocabulary.json,sequences,JC-B042,Herzschlag mit Oktave,B: Daten auf bestehende Rollen projiziert,,3840,2,,
+data/carpenter/vocabulary.json,sequences,JC-B043,Gedämpfter Einzelschlag-Bass,B: Daten auf bestehende Rollen projiziert,,7680,2,,
+data/carpenter/vocabulary.json,sequences,JC-B044,Ein Bassschlag pro Takt,B: Daten auf bestehende Rollen projiziert,,3840,1,,
+data/carpenter/vocabulary.json,sequences,JC-B046,Uhrwerk-Bass,B: Daten auf bestehende Rollen projiziert,,3840,16,,
+data/carpenter/vocabulary.json,sequences,JC-B048,Achtelbass mit Atemloch,B: Daten auf bestehende Rollen projiziert,,30720,56,,
+data/carpenter/vocabulary.json,sequences,JC-B052,Zweitakt-Bassriff,B: Daten auf bestehende Rollen projiziert,,3840,8,,
+data/carpenter/vocabulary.json,events,JC-M004,Fernes Echo,B: Daten auf bestehende Rollen projiziert,,,3,,
+data/goldsmith/vocabulary.json,figures,91011,JG-R-001,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,3,chord,JG-R-001
+data/goldsmith/vocabulary.json,figures,91013,JG-R-001,B: Daten auf bestehende Rollen projiziert,bassShort,3840,3,bass,JG-R-001
+data/goldsmith/vocabulary.json,figures,91023,JG-R-002,B: Daten auf bestehende Rollen projiziert,bassShort,3840,8,bass,JG-R-002
+data/goldsmith/vocabulary.json,figures,91031,JG-R-003,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,3,chord,JG-R-003
+data/goldsmith/vocabulary.json,figures,91033,JG-R-003,B: Daten auf bestehende Rollen projiziert,bassShort,3840,3,bass,JG-R-003
+data/goldsmith/vocabulary.json,figures,91041,JG-R-004,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,3,chord,JG-R-004
+data/goldsmith/vocabulary.json,figures,91043,JG-R-004,B: Daten auf bestehende Rollen projiziert,bassShort,3840,3,bass,JG-R-004
+data/goldsmith/vocabulary.json,figures,91063,JG-R-006,B: Daten auf bestehende Rollen projiziert,bassShort,3360,3,bass,JG-R-006
+data/goldsmith/vocabulary.json,figures,91081,JG-R-008,B: Daten auf bestehende Rollen projiziert,harmonyShort,2400,2,chord,JG-R-008
+data/goldsmith/vocabulary.json,figures,91083,JG-R-008,B: Daten auf bestehende Rollen projiziert,bassShort,2400,2,bass,JG-R-008
+data/goldsmith/vocabulary.json,figures,91093,JG-R-009,B: Daten auf bestehende Rollen projiziert,bassShort,5280,4,bass,JG-R-009
+data/goldsmith/vocabulary.json,figures,91120,JG-R-012,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,3,chord,JG-R-012
+data/goldsmith/vocabulary.json,figures,91121,JG-R-012,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,3,chord,JG-R-012
+data/goldsmith/vocabulary.json,figures,91122,JG-R-012,B: Daten auf bestehende Rollen projiziert,bassLong,7680,3,bass,JG-R-012
+data/goldsmith/vocabulary.json,figures,91130,JG-R-013,B: Daten auf bestehende Rollen projiziert,harmonyLong,2880,1,chord,JG-R-013
+data/goldsmith/vocabulary.json,figures,91131,JG-R-013,B: Daten auf bestehende Rollen projiziert,harmonyShort,2880,1,chord,JG-R-013
+data/goldsmith/vocabulary.json,figures,91132,JG-R-013,B: Daten auf bestehende Rollen projiziert,bassLong,2880,1,bass,JG-R-013
+data/goldsmith/vocabulary.json,figures,91143,JG-R-014,B: Daten auf bestehende Rollen projiziert,bassShort,3840,8,bass,JG-R-014
+data/goldsmith/vocabulary.json,figures,91180,JG-R-018,B: Daten auf bestehende Rollen projiziert,harmonyLong,3840,3,chord,JG-R-018
+data/goldsmith/vocabulary.json,figures,91181,JG-R-018,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,3,chord,JG-R-018
+data/goldsmith/vocabulary.json,figures,91190,JG-R-019,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,3,chord,JG-R-019
+data/goldsmith/vocabulary.json,figures,91191,JG-R-019,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,3,chord,JG-R-019
+data/goldsmith/vocabulary.json,figures,91192,JG-R-019,B: Daten auf bestehende Rollen projiziert,bassLong,7680,3,bass,JG-R-019
+data/goldsmith/vocabulary.json,figures,91201,JG-R-020,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,5,chord,JG-R-020
+data/goldsmith/vocabulary.json,figures,91213,JG-R-021,B: Daten auf bestehende Rollen projiziert,bassShort,3840,5,bass,JG-R-021
+data/goldsmith/vocabulary.json,figures,91220,JG-R-022,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,3,chord,JG-R-022
+data/goldsmith/vocabulary.json,figures,91230,JG-R-023,B: Daten auf bestehende Rollen projiziert,harmonyLong,30720,4,chord,JG-R-023
+data/goldsmith/vocabulary.json,figures,91240,JG-R-024,B: Daten auf bestehende Rollen projiziert,harmonyLong,30720,1,chord,JG-R-024
+data/goldsmith/vocabulary.json,figures,91242,JG-R-024,B: Daten auf bestehende Rollen projiziert,bassLong,30720,1,bass,JG-R-024
+data/goldsmith/vocabulary.json,figures,91261,JG-R-026,B: Daten auf bestehende Rollen projiziert,harmonyShort,5760,3,chord,JG-R-026
+data/goldsmith/vocabulary.json,figures,91263,JG-R-026,B: Daten auf bestehende Rollen projiziert,bassShort,5760,3,bass,JG-R-026
+data/goldsmith/vocabulary.json,figures,91271,JG-R-027,B: Daten auf bestehende Rollen projiziert,harmonyShort,5760,3,chord,JG-R-027
+data/goldsmith/vocabulary.json,figures,91273,JG-R-027,B: Daten auf bestehende Rollen projiziert,bassShort,5760,3,bass,JG-R-027
+data/goldsmith/vocabulary.json,figures,91291,JG-R-029,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,1,chord,JG-R-029
+data/goldsmith/vocabulary.json,figures,91293,JG-R-029,B: Daten auf bestehende Rollen projiziert,bassShort,7680,1,bass,JG-R-029
+data/goldsmith/vocabulary.json,figures,91303,JG-R-030,B: Daten auf bestehende Rollen projiziert,bassShort,15360,16,bass,JG-R-030
+data/goldsmith/vocabulary.json,figures,91313,JG-R-031,B: Daten auf bestehende Rollen projiziert,bassShort,3840,4,bass,JG-R-031
+data/goldsmith/vocabulary.json,figures,91321,JG-R-032,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,3,chord,JG-R-032
+data/goldsmith/vocabulary.json,figures,91333,JG-R-033,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,bass,JG-R-033
+data/goldsmith/vocabulary.json,figures,91343,JG-R-034,B: Daten auf bestehende Rollen projiziert,bassShort,15360,8,bass,JG-R-034
+data/goldsmith/vocabulary.json,figures,91360,JG-R-036,B: Daten auf bestehende Rollen projiziert,harmonyLong,3840,1,chord,JG-R-036
+data/goldsmith/vocabulary.json,figures,91361,JG-R-036,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,1,chord,JG-R-036
+data/goldsmith/vocabulary.json,figures,91362,JG-R-036,B: Daten auf bestehende Rollen projiziert,bassLong,3840,1,bass,JG-R-036
+data/goldsmith/vocabulary.json,figures,92003,JG-B-003,B: Daten auf bestehende Rollen projiziert,bassLong,7680,3,bass,JG-B-003
+data/goldsmith/vocabulary.json,figures,92007,JG-B-007,B: Daten auf bestehende Rollen projiziert,bassLong,3840,1,bass,JG-B-007
+data/goldsmith/vocabulary.json,figures,92008,JG-B-008,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,bass,JG-B-008
+data/goldsmith/vocabulary.json,figures,92009,JG-B-009,B: Daten auf bestehende Rollen projiziert,bassShort,3840,3,bass,JG-B-009
+data/goldsmith/vocabulary.json,figures,92010,JG-B-010,B: Daten auf bestehende Rollen projiziert,bassShort,3840,3,bass,JG-B-010
+data/goldsmith/vocabulary.json,figures,92011,JG-B-011,B: Daten auf bestehende Rollen projiziert,bassShort,3360,4,bass,JG-B-011
+data/goldsmith/vocabulary.json,figures,92012,JG-B-012,B: Daten auf bestehende Rollen projiziert,bassShort,2400,2,bass,JG-B-012
+data/goldsmith/vocabulary.json,figures,92013,JG-B-013,B: Daten auf bestehende Rollen projiziert,bassShort,5280,4,bass,JG-B-013
+data/goldsmith/vocabulary.json,figures,92015,JG-B-015,B: Daten auf bestehende Rollen projiziert,bassShort,3840,8,bass,JG-B-015
+data/goldsmith/vocabulary.json,figures,92016,JG-B-016,B: Daten auf bestehende Rollen projiziert,bassShort,7680,2,bass,JG-B-016
+data/goldsmith/vocabulary.json,figures,92020,JG-B-020,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,bass,JG-B-020
+data/goldsmith/vocabulary.json,figures,92021,JG-B-021,B: Daten auf bestehende Rollen projiziert,bassLong,15360,4,bass,JG-B-021
+data/goldsmith/vocabulary.json,figures,92022,JG-B-022,B: Daten auf bestehende Rollen projiziert,bassShort,3840,8,bass,JG-B-022
+data/goldsmith/vocabulary.json,figures,92023,JG-B-023,B: Daten auf bestehende Rollen projiziert,bassLong,2880,1,bass,JG-B-023
+data/goldsmith/vocabulary.json,figures,92024,JG-B-024,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,bass,JG-B-024
+data/goldsmith/vocabulary.json,motifs,95004,JG-M-004,B: Daten auf bestehende Rollen projiziert,,7680,4,"A,V",JG-M-004
+data/goldsmith/vocabulary.json,motifs,95018,JG-M-018,B: Daten auf bestehende Rollen projiziert,,4800,3,"A,T",JG-M-018
+data/goldsmith/vocabulary.json,motifs,95027,JG-M-027,B: Daten auf bestehende Rollen projiziert,,7680,6,"A,T,V",JG-M-027
+data/goldsmith/vocabulary.json,sequences,93001,JG-Q-001,B: Daten auf bestehende Rollen projiziert,,3840,4,A,JG-Q-001
+data/goldsmith/vocabulary.json,sequences,93002,JG-Q-002,B: Daten auf bestehende Rollen projiziert,,3840,4,A,JG-Q-002
+data/goldsmith/vocabulary.json,sequences,93007,JG-Q-007,B: Daten auf bestehende Rollen projiziert,,1200,5,"A,T,V",JG-Q-007
+data/goldsmith/vocabulary.json,sequences,93008,JG-Q-008,B: Daten auf bestehende Rollen projiziert,,3360,5,"A,T,V",JG-Q-008
+data/goldsmith/vocabulary.json,sequences,93009,JG-Q-009,B: Daten auf bestehende Rollen projiziert,,3840,3,A,JG-Q-009
+data/goldsmith/vocabulary.json,sequences,93010,JG-Q-010,B: Daten auf bestehende Rollen projiziert,,3840,8,"A,T,V",JG-Q-010
+data/goldsmith/vocabulary.json,sequences,93011,JG-Q-011,B: Daten auf bestehende Rollen projiziert,,3840,16,A,JG-Q-011
+data/goldsmith/vocabulary.json,sequences,93013,JG-Q-013,B: Daten auf bestehende Rollen projiziert,,2880,5,"A,V",JG-Q-013
+data/goldsmith/vocabulary.json,sequences,93014,JG-Q-014,B: Daten auf bestehende Rollen projiziert,,3840,12,A,JG-Q-014
+data/goldsmith/vocabulary.json,sequences,93016,JG-Q-016,B: Daten auf bestehende Rollen projiziert,,3840,16,A,JG-Q-016
+data/goldsmith/vocabulary.json,sequences,93020,JG-Q-020,B: Daten auf bestehende Rollen projiziert,,7680,12,A,JG-Q-020
+data/goldsmith/vocabulary.json,sequences,93022,JG-Q-022,B: Daten auf bestehende Rollen projiziert,,3840,4,A,JG-Q-022
+data/goldsmith/vocabulary.json,leads,95001,JG-M-001,B: Daten auf bestehende Rollen projiziert,,30720,19,"A,T,V",JG-M-001
+data/goldsmith/vocabulary.json,leads,95003,JG-M-003,B: Daten auf bestehende Rollen projiziert,,15360,8,A,JG-M-003
+data/goldsmith/vocabulary.json,leads,95006,JG-M-006,B: Daten auf bestehende Rollen projiziert,,23040,14,"A,T,V",JG-M-006
+data/goldsmith/vocabulary.json,leads,95008,JG-M-008,B: Daten auf bestehende Rollen projiziert,,23040,10,"A,T",JG-M-008
+data/goldsmith/vocabulary.json,leads,95009,JG-M-009,B: Daten auf bestehende Rollen projiziert,,23040,17,"A,T,V",JG-M-009
+data/goldsmith/vocabulary.json,leads,95011,JG-M-011,B: Daten auf bestehende Rollen projiziert,,23040,12,"A,V",JG-M-011
+data/goldsmith/vocabulary.json,leads,95012,JG-M-012,B: Daten auf bestehende Rollen projiziert,,30720,17,"A,T",JG-M-012
+data/goldsmith/vocabulary.json,leads,95014,JG-M-014,B: Daten auf bestehende Rollen projiziert,,30720,14,"A,F,V",JG-M-014
+data/goldsmith/vocabulary.json,leads,95015,JG-M-015,B: Daten auf bestehende Rollen projiziert,,30720,14,"A,T,V",JG-M-015
+data/goldsmith/vocabulary.json,leads,95017,JG-M-017,B: Daten auf bestehende Rollen projiziert,,23040,10,A,JG-M-017
+data/goldsmith/vocabulary.json,leads,95021,JG-M-021,B: Daten auf bestehende Rollen projiziert,,23040,10,"A,V",JG-M-021
+data/goldsmith/vocabulary.json,leads,95024,JG-M-024,B: Daten auf bestehende Rollen projiziert,,30720,4,"A,T,V",JG-M-024
+data/goldsmith/vocabulary.json,leads,95026,JG-M-026,B: Daten auf bestehende Rollen projiziert,,30720,11,A,JG-M-026
+data/goldsmith/vocabulary.json,leads,95028,JG-M-028,B: Daten auf bestehende Rollen projiziert,,15360,5,A,JG-M-028
+data/goldsmith/vocabulary.json,leads,95030,JG-M-030,B: Daten auf bestehende Rollen projiziert,,23040,12,"A,V",JG-M-030
+data/goldsmith/vocabulary.json,leads,95032,JG-M-032,B: Daten auf bestehende Rollen projiziert,,11520,15,"A,T,V",JG-M-032
+data/goldsmith/vocabulary.json,events,94001,JG-TU-001,B: Daten auf bestehende Rollen projiziert,,15360,1,A,JG-TU-001
+data/goldsmith/vocabulary.json,events,94003,JG-TU-003,B: Daten auf bestehende Rollen projiziert,,7680,2,"A,T",JG-TU-003
+data/goldsmith/vocabulary.json,events,94004,JG-TU-004,B: Daten auf bestehende Rollen projiziert,,7680,2,"A,V",JG-TU-004
+data/goldsmith/vocabulary.json,events,94005,JG-TU-005,B: Daten auf bestehende Rollen projiziert,,7680,2,"A,T",JG-TU-005
+data/goldsmith/vocabulary.json,events,94006,JG-TU-006,B: Daten auf bestehende Rollen projiziert,,7680,5,A,JG-TU-006
+data/goldsmith/vocabulary.json,events,94007,JG-TU-007,B: Daten auf bestehende Rollen projiziert,,3840,3,A,JG-TU-007
+data/goldsmith/vocabulary.json,events,94008,JG-TU-008,B: Daten auf bestehende Rollen projiziert,,7680,3,"A,T",JG-TU-008
+data/goldsmith/vocabulary.json,events,94009,JG-TU-009,B: Daten auf bestehende Rollen projiziert,,7680,3,"A,V",JG-TU-009
+data/goldsmith/vocabulary.json,events,94013,JG-TU-013,B: Daten auf bestehende Rollen projiziert,,7680,3,A,JG-TU-013
+data/goldsmith/vocabulary.json,events,94015,JG-TU-015,B: Daten auf bestehende Rollen projiziert,,15360,2,A,JG-TU-015
+data/goldsmith/vocabulary.json,events,94017,JG-TU-017,B: Daten auf bestehende Rollen projiziert,,15360,2,"A,T",JG-TU-017
+data/goldsmith/vocabulary.json,events,94018,JG-TU-018,B: Daten auf bestehende Rollen projiziert,,7680,2,"A,V",JG-TU-018
+data/goldsmith/vocabulary.json,events,94019,JG-TU-019,B: Daten auf bestehende Rollen projiziert,,3840,5,A,JG-TU-019
+data/goldsmith/vocabulary.json,events,94020,JG-TU-020,B: Daten auf bestehende Rollen projiziert,,7680,2,"A,U",JG-TU-020
+data/goldsmith/vocabulary.json,events,94021,JG-TU-021,B: Daten auf bestehende Rollen projiziert,,15360,1,U,JG-TU-021
+data/harmony/catalog.json,Harmonie,1001,Halbton-Nachbarn,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1002,Grundton-Teppich,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1003,Lauern,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1004,Trauer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1005,Agentenfarbe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1006,Septakkord-Paare,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1007,Schiefer Walzer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1008,Unruhiger Schlaf,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1009,Moll-Inseln,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1010,Grusel-Orchester,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1011,Geisterball,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1012,Terz-Treppe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1013,Tritonus-Schock,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1014,Verfolgung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1015,Achse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1016,Sog,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1017,Moll-Marsch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1018,Epische Spannung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1019,Ermittlung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1020,Sequenzer-Nacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1021,Nacht-Flächen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1022,Synth-Groove,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1023,Funk-Spannung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1024,Fremde Orte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1025,Wurmloch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1026,Quarten-Ruf,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1027,Geheimnis,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1028,Quarten-Weite,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1029,Schneelinien,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1030,Dorischer Schimmer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1031,Gleiten,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1032,Offene Quinten,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1033,Bewegter Abschied,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1034,Sehnsucht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1035,Weite,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1036,Erhaben,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1037,Romantik,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1038,Wärme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1039,Lydisches Staunen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1040,Terrassen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1041,Abenteuer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1042,Terzverwandtschaft,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1043,Heiter,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1044,Western,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1045,Erhebung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1046,Fanfare,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1047,Heldisch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,1048,Triumph,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_1
+data/harmony/catalog.json,Harmonie,2001,Kalte Welle,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2002,Neonregen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2003,Nachtfahrt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2004,Sequenzer-Fieber,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2005,Miami-Nacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2006,Kalter Krieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2007,Jagd durch L.A.,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2008,Bombast,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2009,Rebellenschrei,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2010,Kommando,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2011,Galopp,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2012,Dunkler Glanz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2013,Synth-Funk,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2014,Mosaik,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2015,Tanzsaal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2016,Powerballade,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2017,Machtakkorde,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2018,Sunset Strip,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2019,Sonnenseite,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2020,Stadionhymne,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2021,Feindkontakt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2022,Teufelsgeiger,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2023,Vorahnung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2024,Einsamer Planet,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2025,Weltraum-Disco,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2026,Serenade,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2027,Startfreigabe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_2
+data/harmony/catalog.json,Harmonie,2028,Tanzflächenlicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,catalog_reference_3
+data/harmony/catalog.json,Harmonie,2029,Gegenlicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_3
+data/harmony/catalog.json,Harmonie,2030,Rückspiegel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_3
+data/harmony/catalog.json,Harmonie,2031,Stahlpuls,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_4
+data/harmony/catalog.json,Harmonie,2032,Drahtseil,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_4
+data/harmony/catalog.json,Harmonie,2033,Sequenzmotor,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_5
+data/harmony/catalog.json,Harmonie,2034,Spiegelpalast,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,catalog_reference_6
+data/harmony/catalog.json,Harmonie,2035,Sonntagmorgen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_7
+data/harmony/catalog.json,Harmonie,2036,Licht im Fenster,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,catalog_reference_7
+data/harmony/catalog.json,Harmonie,2037,WC-H01 – Mixolydischer Kreis mit Sus-Auflösung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,WC-H01
+data/harmony/catalog.json,Harmonie,2038,WC-H11 – Dorische Wendung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,WC-H11
+data/harmony/catalog.json,Harmonie,2039,WC-H19 – Dunkle Quint-Maschine,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,WC-H19
+data/harmony/catalog.json,Harmonie,30001,JB-H01 – Ein-Akkord-Ostinato: Moll-Dur7,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H01
+data/harmony/catalog.json,Harmonie,30002,JB-H02 – Ein-Akkord: Moll mit Sexte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H02
+data/harmony/catalog.json,Harmonie,30003,JB-H03 – Ein-Akkord: Dur mit None (add9),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H03
+data/harmony/catalog.json,Harmonie,30004,JB-H04 – Ein-Akkord: Dur-Septime weit,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H04
+data/harmony/catalog.json,Harmonie,30005,JB-H05 – Terzverschiebung mM7,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H05
+data/harmony/catalog.json,Harmonie,30006,JB-H06 – Dur-Pendel Grund–Quinte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H06
+data/harmony/catalog.json,Harmonie,30007,JB-H07 – Moll mit tiefer Terzfarbe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H07
+data/harmony/catalog.json,Harmonie,30008,JB-H08 – Pedal c mit bVII,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H08
+data/harmony/catalog.json,Harmonie,30009,JB-H09 – Absteigende Moll-Kadenz Cm–Ab–Bb,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H09
+data/harmony/catalog.json,Harmonie,30010,JB-H10 – Moll-Plagal Cm–Fm–Cm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,JB-H10
+data/harmony/catalog.json,Harmonie,30011,JB-H11 – Dur-Ostinato mit Pedal c,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H11
+data/harmony/catalog.json,Harmonie,30012,JB-H12 – Schwebende Sus-Folge,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H12
+data/harmony/catalog.json,Harmonie,30013,JB-H13 – Halbton-Pendel mM7,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H13
+data/harmony/catalog.json,Harmonie,30014,JB-H14 – Tritonus-Pendel Moll,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H14
+data/harmony/catalog.json,Harmonie,30015,JB-H15 – Mediantenpaar hell,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H15
+data/harmony/catalog.json,Harmonie,30016,JB-H16 – Lydische Färbung über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H16
+data/harmony/catalog.json,Harmonie,30017,JB-H17 – Bright Pedal mit bVII–IV,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,JB-H17
+data/harmony/catalog.json,Harmonie,30018,JB-H18 – Quint-Pedal c–g (mit Linie oder als leerer Klang),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H18
+data/harmony/catalog.json,Harmonie,30019,JB-H19 – Phrygisches Pendel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H19
+data/harmony/catalog.json,Harmonie,30020,JB-H20 – Schnelles Phrygisch-Pendel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H20
+data/harmony/catalog.json,Harmonie,30021,JB-H21 – Bittersüßes Dur-Moll-Pendel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H21
+data/harmony/catalog.json,Harmonie,30022,JB-H22 – Mollsubdominante hell,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H22
+data/harmony/catalog.json,Harmonie,30023,JB-H23 – Moll-Diminished-Wechsel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H23
+data/harmony/catalog.json,Harmonie,30024,JB-H24 – Chromatische Mollreihe aufwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H24
+data/harmony/catalog.json,Harmonie,30025,JB-H25 – Ein-Akkord: Moll-None,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H25
+data/harmony/catalog.json,Harmonie,30026,JB-H26 – Moll-Septakkord-Kette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H26
+data/harmony/catalog.json,Harmonie,30027,JB-H27 – Quintaufstieg hell,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H27
+data/harmony/catalog.json,Harmonie,30028,JB-H28 – Hymnisches Plagal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H28
+data/harmony/catalog.json,Harmonie,30029,JB-H29 – Absteigende Moll-Kadenz i–♭VII–♭VI–V (Zentrum c oder a),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H29
+data/harmony/catalog.json,Harmonie,30030,JB-H30 – Lamento-Kadenz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H30
+data/harmony/catalog.json,Harmonie,30031,JB-H31 – Dominantpedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H31
+data/harmony/catalog.json,Harmonie,30032,JB-H32 – Moll-Dur-Wechsel mit Septime,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H32
+data/harmony/catalog.json,Harmonie,30034,JB-H34 – Terzkette abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H34
+data/harmony/catalog.json,Harmonie,30035,JB-H35 – Tritonus-Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H35
+data/harmony/catalog.json,Harmonie,30036,JB-H36 – Moll-Schluss mit Aufhellung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,JB-H36
+data/harmony/catalog.json,Harmonie,30037,JB-H37 – Pedal c mit absteigenden Dreiklängen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H37
+data/harmony/catalog.json,Harmonie,30038,JB-H38 – Leises Flirren (Moll-Verminderung),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H38
+data/harmony/catalog.json,Harmonie,30039,JB-H39 – Wackelnder Bass unter Moll,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H39
+data/harmony/catalog.json,Harmonie,30041,JB-H41 – Schwerer Plagalschritt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H41
+data/harmony/catalog.json,Harmonie,30042,JB-H42 – Heller Schimmer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H42
+data/harmony/catalog.json,Harmonie,30043,JB-H43 – Helles Flirren-Pendel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H43
+data/harmony/catalog.json,Harmonie,30044,JB-H44 – Fanfare statisch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,JB-H44
+data/harmony/catalog.json,Harmonie,30045,JB-H45 – Triumph über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,JB-H45
+data/harmony/catalog.json,Harmonie,30046,JB-H46 – Heller Quintaufstieg beschleunigt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JB-H46
+data/harmony/catalog.json,Harmonie,30047,JB-H47 – Heller Tritonus-Wechsel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JB-H47
+data/harmony/catalog.json,Harmonie,40001,JW-H01 – Mixolydische Fanfarenachse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H01
+data/harmony/catalog.json,Harmonie,40002,JW-H02 – Subtonischer Halbschluss (♭VII–V),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H02
+data/harmony/catalog.json,Harmonie,40003,JW-H03 – Lydische Schwebe (II♯ über Tonikapedal),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H03
+data/harmony/catalog.json,Harmonie,40004,JW-H04 – Lydischer Aufschwung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H04
+data/harmony/catalog.json,Harmonie,40006,JW-H06 – Tonikapedal mit Mischklängen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H06
+data/harmony/catalog.json,Harmonie,40007,JW-H07 – Dominantpedal mit wechselnden Oberklängen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H07
+data/harmony/catalog.json,Harmonie,40008,JW-H08 – Chromatische Großterz-Rückung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H08
+data/harmony/catalog.json,Harmonie,40009,JW-H09 – Chromatisch modulierende Kadenzauflösung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H09
+data/harmony/catalog.json,Harmonie,40010,JW-H10 – Gemischte Plagalkadenz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H10
+data/harmony/catalog.json,Harmonie,40011,JW-H11 – Moll-Tonika zur Dur-Subdominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H11
+data/harmony/catalog.json,Harmonie,40012,JW-H12 – Moll-Dreiklänge im Kleinterzzyklus,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H12
+data/harmony/catalog.json,Harmonie,40013,JW-H13 – Moll-Pendel i–♭vi (hexatonisch),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H13
+data/harmony/catalog.json,Harmonie,40014,JW-H14 – Tritonus-Mollwechsel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H14
+data/harmony/catalog.json,Harmonie,40015,JW-H15 – Dur-Tritonus-Schweben,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H15
+data/harmony/catalog.json,Harmonie,40016,JW-H16 – Kleinterz-Durzyklus,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H16
+data/harmony/catalog.json,Harmonie,40017,JW-H17 – Durklang über Halbton-Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JW-H17
+data/harmony/catalog.json,Harmonie,40019,JW-H19 – Oktatonischer Basslauf,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H19
+data/harmony/catalog.json,Harmonie,40024,JW-H24 – Hexatonischer Pol,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H24
+data/harmony/catalog.json,Harmonie,40025,JW-H25 – Hexatonischer Zyklus,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H25
+data/harmony/catalog.json,Harmonie,40028,JW-H28 – Sus-Pendel C2 – G7sus4,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H28
+data/harmony/catalog.json,Harmonie,40029,JW-H29 – Großterzzyklus in Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H29
+data/harmony/catalog.json,Harmonie,40030,JW-H30 – Chromatischer Basslink,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H30
+data/harmony/catalog.json,Harmonie,40031,JW-H31 – Verminderter Septakkord statt Dominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H31
+data/harmony/catalog.json,Harmonie,40033,JW-H33 – Heroische Mischung ♭VI–♭VII–I,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H33
+data/harmony/catalog.json,Harmonie,40034,JW-H34 – Moll-Trauer mit Sextakkord,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H34
+data/harmony/catalog.json,Harmonie,40035,JW-H35 – Undulation Tonika–Mediante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H35
+data/harmony/catalog.json,Harmonie,40036,JW-H36 – Pandiatonische Add-Fläche,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,JW-H36
+data/harmony/catalog.json,Harmonie,40037,JW-H37 – Quintfallsequenz mit Septimen und Zwischendominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H37
+data/harmony/catalog.json,Harmonie,40038,JW-H38 – Romantische Mischklänge über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H38
+data/harmony/catalog.json,Harmonie,40039,JW-H39 – Chromatisch fallender Lamentobass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H39
+data/harmony/catalog.json,Harmonie,40040,JW-H40 – Gemeinsamer-Ton-Wanderung über C,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H40
+data/harmony/catalog.json,Harmonie,40041,JW-H41 – Phrygische Lauer-Achse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H41
+data/harmony/catalog.json,Harmonie,40042,JW-H42 – Dorisch-mystische Fläche,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H42
+data/harmony/catalog.json,Harmonie,40043,JW-H43 – Ungarisch-Moll-Aktionsklang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H43
+data/harmony/catalog.json,Harmonie,40046,JW-H46 – Dissonanzbass unter statischem Moll,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JW-H46
+data/harmony/catalog.json,Harmonie,40049,JW-H49 – Heroische Medianten-Rückung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H49
+data/harmony/catalog.json,Harmonie,40050,JW-H50 – Pantriadisches Staunen über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,JW-H50
+data/harmony/catalog.json,Harmonie,40051,JW-H51 – Scherzando-Chromatik,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H51
+data/harmony/catalog.json,Harmonie,40052,JW-H52 – Marsch mit einem chromatischen Moment,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H52
+data/harmony/catalog.json,Harmonie,40054,JW-H54 – Oktatonische Moll-Parallelterzen über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JW-H54
+data/harmony/catalog.json,Harmonie,40055,JW-H55 – Epische Breite mit langem harmonischem Rhythmus,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,JW-H55
+data/harmony/catalog.json,Harmonie,40056,JW-H56 – Archaische Mollkadenz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H56
+data/harmony/catalog.json,Harmonie,40057,JW-H57 – Schweres Moll über Orgelpunkt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,JW-H57
+data/harmony/catalog.json,Harmonie,40059,JW-H59 – Lydisch-♯2-Farbe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H59
+data/harmony/catalog.json,Harmonie,40061,JW-H61 – Sus-Farbwechsel über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H61
+data/harmony/catalog.json,Harmonie,40063,JW-H63 – Mixolydische Maj7-Farbe ohne Dominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H63
+data/harmony/catalog.json,Harmonie,40067,JW-H67 – Tritonusoszillation mit stufenweisem Abstieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H67
+data/harmony/catalog.json,Harmonie,40069,"JW-H69 – Dies-irae-Bass, choralartig (Typ 2)",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,JW-H69
+data/harmony/catalog.json,Harmonie,40076,JW-H76 – Pantriadische Kleinterzkette zur überhöhten Kadenz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,JW-H76
+data/harmony/catalog.json,Harmonie,50004,EM-H004 – Moll-add9 – ♭VI-maj7 – iv-add9 – Rückkehr,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H004
+data/harmony/catalog.json,Harmonie,50005,EM-H005 – Fallende Moll-add9-Kette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H005
+data/harmony/catalog.json,Harmonie,50009,EM-H009 – Moll-add9 über ♭III-maj7 zur Subdominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H009
+data/harmony/catalog.json,Harmonie,50010,EM-H010 – Moll-add9 – ♭VI-add9 – ♭III-add9 – ♭VII-sus2,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H010
+data/harmony/catalog.json,Harmonie,50011,EM-H011 – Halbverminderter Weg zum offenen Halbschluss,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H011
+data/harmony/catalog.json,Harmonie,50014,EM-H014 – Äolische Kadenz ♭VI–♭VII–i,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,EM-H014
+data/harmony/catalog.json,Harmonie,50016,EM-H016 – Plagale Terzkette I–vi–IV–I in add9-Farben,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H016
+data/harmony/catalog.json,Harmonie,50017,EM-H017 – Plagale Terzkette mit iii-Einschub,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H017
+data/harmony/catalog.json,Harmonie,50019,EM-H019 – Fallende Terzkette zum Halbschluss,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,EM-H019
+data/harmony/catalog.json,Harmonie,50022,EM-H022 – Dur-add9 mit Moll-♭VI-Einfärbung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,EM-H022
+data/harmony/catalog.json,Harmonie,50023,EM-H023 – Dur-Tonika mit Moll-Subdominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H023
+data/harmony/catalog.json,Harmonie,50051,EM-H051 – Selbsttragende Gemeinsamton-Kette (None-Bindung),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H051
+data/harmony/catalog.json,Harmonie,50056,EM-H056 – Plagale Mollterzkette i–♭VI–iv–i,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H056
+data/harmony/catalog.json,Harmonie,50057,EM-H057 – Terzverwandte Dur-Mediante ♭III–I,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,EM-H057
+data/harmony/catalog.json,Harmonie,60001,JC-H001 – Kalte Quintleere,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60003,JC-H003 – Quint-Oktav-Turm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60004,JC-H004 – Quintenstapel mit None,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60006,JC-H006 – Quintpendel Grundton–♭VI,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60007,JC-H007 – Quintpendel Grundton–♭VII,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60015,JC-H015 – Halbton-Blockpendel der Quinte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60017,JC-H017 – Moll-Grundklang für Pulse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60018,JC-H018 – Offener Moll für Pulse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60023,JC-H023 – Äolischer Kreis,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60024,JC-H024 – Kreis mit vermindertem ii,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60026,JC-H026 – Abwärts-Kreis ♭VII–♭VI,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60027,JC-H027 – Kreis i–iv–♭VII–♭III,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60029,JC-H029 – Kreis i–♭III–♭VII–iv,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60030,JC-H030 – Kreis mit unaufgelöster Dominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60031,JC-H031 – Phrygischer Abstieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60032,JC-H032 – Aufwärts schreitend,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60033,JC-H033 – Schreitende leere Quinten abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60035,JC-H035 – Chromatische Moll-Parallelen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60037,JC-H037 – Moll wird Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60039,JC-H039 – Dur wird Moll,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60040,JC-H040 – Moll und Dur-IV,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60041,JC-H041 – Kalte Mediante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60054,"JC-H054 – Achse Quinte, Dur/Moll/sus4",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60063,JC-H063 – Kleinterz-Pendel der Quinten,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60064,JC-H064 – Quinten i–iv,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60065,JC-H065 – Kleinterzkette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60066,JC-H066 – Riffgerüst i–♭VII–♭VI,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60068,JC-H068 – Dur über fremdem Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60074,JC-H074 – Phrygische Mystery,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,60084,JC-H084 – Helles Halbton-Blockpendel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,carpenter_canonical_p1
+data/harmony/catalog.json,Harmonie,70002,HE-H02 – Moll-Dur-Septakkord über der Quinte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70003,HE-H03 – Halbtonpendel zweier Moll-Dur-Septakkorde,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70005,HE-H05 – Moll-Dur-Septakkord über Tritonusbass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70006,HE-H06 – Moll-Dur-Septakkord ↔ übermäßiger Dreiklang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70007,HE-H07 – Liegender Hitchcock-Klang über fallendem Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70008,HE-H08 – Moll-Dur-Septakkorde in kleinen Terzen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70009,HE-H09 – Mollphrase endet auf dem Hitchcock-Klang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70010,HE-H10 – Moll-Dur-Septnonakkord in hoher Lage,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70011,HE-H11 – Tritonuspendel des Moll-Dur-Septakkords,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70013,HE-H13 – Übermäßiger Dreiklang als Achse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70014,HE-H14 – Kippende Achse,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70015,HE-H15 – Übermäßige Dreiklänge chromatisch abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70016,HE-H16 – Übermäßiger Dreiklang mit großer Septime,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70017,HE-H17 – Übermäßig ↔ Moll mit zwei gemeinsamen Tönen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70018,HE-H18 – Übermäßiger Dreiklang über Halbtonpedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70019,HE-H19 – Halbverminderter Liegeklang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70020,HE-H20 – Vermindert färbt sich halbvermindert,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70021,HE-H21 – Zwei verminderte Septakkorde im Halbtonabstand,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70022,HE-H22 – Halbverminderte Akkorde parallel abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70023,HE-H23 – Verminderte Septakkorde über festem Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70024,HE-H24 – Halbvermindert ↔ Moll-Dur-Septakkord,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70025,"HE-H25 – Dominantsept mit kleiner None, nicht aufgelöst",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70028,HE-H28 – Dominantsept mit kleiner None in Halbtonrückung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70030,HE-H30 – Übermäßige Sexte ohne Dominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70032,HE-H32 – Große Septakkorde gleiten abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70033,HE-H33 – Moll-Septakkorde parallel abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70035,HE-H35 – Parallele Molldreiklänge chromatisch steigend,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70036,HE-H36 – Halbtonpendel ganzer Molltonarten,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70037,HE-H37 – Moll in Ganztönen abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70038,HE-H38 – Dur-Tritonuspolarität,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70039,HE-H39 – Mollklänge in kleinen Terzen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70040,HE-H40 – Hexatonischer Pol,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70043,HE-H43 – Neapolitanischer Schatten ohne Kadenz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70045,HE-H45 – Dur-Moll-Umfärbung gleichen Grundtons,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70046,HE-H46 – Mollfolge mit offenem Ausgang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70048,HE-H48 – Übermäßige Dreiklänge im Ganztonabstand,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70066,HE-H66 – Dur über Tritonusbass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70067,HE-H67 – Moll über Halbtonpedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70076,HE-H76 – Kalte Dur-Septnonakkorde in Blöcken abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70078,HE-H78 – Lyrischer Vorhalt-Aufstieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70082,HE-H82 – Kadenzattrappe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70085,HE-H85 – Moll öffnet sich in die chromatische Mediante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70093,"HE-H93 – Übermäßige Dreiklänge parallel steigend, hell",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70096,HE-H96 – Dur über eigener Septime,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70051,"HE-H51 – Moll über Moll im Tritonus, getrennt",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70053,"HE-H53 – Moll über Moll in großer Septime, weit",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70057,"HE-H57 – Dur über Dur im Tritonus, hell verschmolzen",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70058,HE-H58 – Chromatische Mediante über Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70060,HE-H60 – Polychord rückt zusammen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70064,HE-H64 – Liegeton oben als Blick,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,70068,HE-H68 – Hochpedal über tiefem Moll,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,herrmann_canonical_p1
+data/harmony/catalog.json,Harmonie,61001,DS-H01 – Schattenpaar ♭VImaj7,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61002,DS-H02 – Schattenpaar mit Fluchtweg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,9,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61003,DS-H03 – Schattenpaar über Grundtonpedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61004,DS-H04 – Schattenpaar in Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61005,DS-H05 – Schattenpaar mit None,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61006,DS-H06 – Dreifacher Schatten,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61007,DS-H07 – Bassrotation unter Am7-Oberbau,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61008,DS-H08 – Pendel im Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61009,"DS-H09 – Bassrotation unter Mollklang, dorisch",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61010,DS-H10 – Bassrotation unter Cmaj7-Oberbau,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61011,DS-H11 – Halbton-Bassrotation,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61012,DS-H12 – Rufbass-Rotation unter Quinte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61013,DS-H13 – Dur-Oberbau mit wanderndem Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61014,DS-H14 – Choral-Oberbau über schreitendem Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61015,DS-H15 – Nebelgang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61016,DS-H16 – Terzkaskade,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61017,DS-H17 – Aufsteigende Lichtkette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61018,DS-H18 – Mollkreis mit Moll-v,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61019,DS-H19 – Dorische Wanderung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61020,DS-H20 – Phrygische Kette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61021,DS-H21 – Asymmetrische Kette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61022,DS-H22 – Moll-Septkette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61023,DS-H23 – Lange Nachtkette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,12,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61024,DS-H24 – Liegeton E über chromatischen Klängen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61025,DS-H25 – Liegeton Grundton,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61026,"DS-H26 – Liegeton C, chromatisch",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61027,DS-H27 – Liegeton ♭7,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61028,DS-H28 – Drone-Wechsel phrygisch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61029,DS-H29 – Dur-Schichten über Drone,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61030,DS-H30 – Choralwechsel über Drone,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61031,DS-H31 – Fremdklang über Drone,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61032,DS-H32 – Lichtwechsel über Drone,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61033,DS-H33 – Schwebeklänge über Drone,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61034,DS-H34 – Gruftklang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61035,DS-H35 – Tiefe Quartklang-Ruhe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61036,DS-H36 – Drängende Lichtkette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61037,DS-H37 – Große Terz im Puls,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61038,DS-H38 – Choral i–iv–♭VI–♭VII,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61039,DS-H39 – Plagaler Dur-Choral mit Moll-iv,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61040,DS-H40 – Choral mit Dominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61041,DS-H41 – Requiem-Kette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61042,DS-H42 – Phrygischer Choral,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61043,DS-H43 – Dorischer Choral,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61044,DS-H44 – Tarnhelm-Schritt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61045,DS-H45 – Doppel-Tarnhelm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61046,DS-H46 – Spieluhr-Dur über Moll-Drone,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61047,DS-H47 – Großterzfall in Dur-Septakkorden,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61048,DS-H48 – Tritonus-Spiegel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61050,DS-H50 – Helle Ortlosigkeit,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61051,DS-H51 – Nostalgie hell,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61052,DS-H52 – Imaj7–vi9-Wiege,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61053,DS-H53 – Weicher Kreis mit Moll-iv,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61054,DS-H54 – Sus2-Lichtung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61055,DS-H55 – Add9-Wiege mit Moll-iv,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61056,DS-H56 – Warmes ♭VII,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61057,DS-H57 – Erinnerungs-Dur mit ♭VI,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61058,DS-H58 – Halbtonkette über Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61059,DS-H59 – Diatonischer Sekundchor,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61060,DS-H60 – Verminderte Schwelle,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61061,DS-H61 – Moll über Tritonusbass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61062,DS-H62 – Kraftvoller Halbtonblock,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61063,DS-H63 – Pendel 2+1,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61064,DS-H64 – Pendel 4+2 mit Farbwechsel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,61065,DS-H65 – Pendel mit drittem Glied,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,dark_synth_p2
+data/harmony/catalog.json,Harmonie,90001,"JG-H-001 – Moll-Terzpaar-Pendel, Gemeinsamton oben",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90002,JG-H-002 – Moll-Terzpaar über liegendem Grundton (Pedal-Lesart),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90003,"JG-H-003 – Moll-Terzpaar, steigende Oberstimme",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90004,JG-H-004 – Hexatonischer Pol (kein Gemeinsamton),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90006,JG-H-006 – Großterzzyklus Moll (Dm–F♯m–B♭m),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90007,JG-H-007 – Moll-Terzpaar mit Sexte im Rahmen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90008,"JG-H-008 – Dominantsept-Tritonuspaar, zwei Haltetöne",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90009,JG-H-009 – Halbvermindertes Tritonuspaar,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90010,JG-H-010 – Gemischtes Tritonuspaar Dominant/halbvermindert,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90011,JG-H-011 – Moll-Septakkorde im Tritonus (kein Gemeinsamton),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90012,JG-H-012 – Verminderter Septakkord mit Tritonus-Bassdeutung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90013,JG-H-013 – Kleinterzkette Dur/Moll abwärts (sammlungsintern),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90016,JG-H-016 – Sammlungswechsel durch Halbtonrückung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90018,JG-H-018 – Tritonus-Dreiklangspaar Dur↔Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90019,JG-H-019 – Großterz-Mediante abwärts mit gehaltener Oberstimme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90020,JG-H-020 – Großterz-Mediante aufwärts (Aufschluss),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90021,JG-H-021 – Kleinterz-Mediante abwärts (gleichgeschlechtlich),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90022,JG-H-022 – Kleinterz-Mediante aufwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90023,JG-H-023 – Doppelt chromatische Mediante (Fremdklang),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90024,JG-H-024 – Großterzkreis Dur abwärts (übermäßiger Zyklus),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90025,JG-H-025 – Lydische Weite über Tonikabass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90026,JG-H-026 – Typ 1: Bass-Orgelpunkt mit wechselnder Oberharmonik (Moll),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90027,JG-H-027 – Typ 1: Halbton-Nachbarklänge über Orgelpunkt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90028,JG-H-028 – Typ 2: hoher Liegeton über wechselnder Harmonie (konsonant gedeutet),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90031,JG-H-031 – Typ 3 über tiefem Orgelpunkt (wandernde Mittelstimme),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90032,JG-H-032 – Typ 4: Liegeton plus lyrische Linie mit übermäßiger Quinte,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90033,JG-H-033 – Tonika-Pedal-Prolongation (zwei Ideen über einem Bass),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90034,JG-H-034 – Halbton-Superposition: Moll-Septakkord über Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90039,JG-H-039 – Wiegenlied-Harmonik mit Halbton-Fremdton oben,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90040,JG-H-040 – Ganzton-Mollpendel in Grundstellung (Mixtur),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90041,JG-H-041 – Ganzton-Mollpendel mit Gegenbewegung im Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90042,JG-H-042 – Ganzton-Mollpendel mit add9 und gemeinsamem F,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90043,JG-H-043 – Mixolydisches Ganztonpendel über Pedal (hell),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90044,JG-H-044 – Halbtonrückung Moll → Dur (Aufschluss),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90045,JG-H-045 – Halbtonrückung Dur → Moll abwärts (Verdunklung),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90047,"JG-H-047 – Additiver Diatonik-Cluster (weich, fragil)",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90048,JG-H-048 – Additiver Halbtoncluster tief (Bedrohung),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90049,JG-H-049 – Mystery-Topos i → ♭VI6,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90050,JG-H-050 – Mystery-Pedal i → ♭VI6 → iv6/4 → i,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90051,JG-H-051 – Heartstring: I – iv6 – I mit ♭6-Färbung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90052,JG-H-052 – Heartstring: IV – iv – I (absteigende Mittelstimme),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90053,JG-H-053 – Downstep-Modulation (eigene Definition),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90054,JG-H-054 – Moll-Linienklischee mit chromatischer Innenstimme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90055,JG-H-055 – Nostalgisches Jazzpendel m9 ↔ maj7♯11,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90057,JG-H-057 – Einsamkeit: leere Quinte mit Sekundfärbung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90058,JG-H-058 – Lyrische Dur-maj9-Parallelführung (Hoffnung),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90060,JG-H-060 – Wiegenlied mit fremder Mediante (unheimlich-schön),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90061,JG-H-061 – Tragische Monumentalität i – ♭VI – ♭II6 – V,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90062,JG-H-062 – Gleichnamige Umfärbung Dur → Moll → Dur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90063,JG-H-063 – Ritual: leere Quinte über Tritonus-Bass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90064,JG-H-064 – Phrygisches Ritual i – ♭II/i,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90065,JG-H-065 – Modaler Moll-Choral ohne Leitton,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90066,"JG-H-066 – Quartenschichtung, parallel verschoben (archaisch)",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90067,JG-H-067 – Bordun-Feld für monodische Linie,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,1,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90068,JG-H-068 – Quintschichtung parallel (kosmische Weite),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90069,JG-H-069 – Übermäßiger Großsept-Schimmer über Tonika,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90070,"JG-H-070 – Reihe A, vertikal in Trichorde segmentiert",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90071,"JG-H-071 – Reihe A, vertikal in Tetrachorde segmentiert",A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90072,JG-H-072 – Reihe B als Dyadenfeld,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90073,JG-H-073 – Pantriadisches Dreiklangsgleiten,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90074,JG-H-074 – Halbverminderte Parallelkette abwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90075,JG-H-075 – Moll-Mediante i – ♭vi – i (dunkle Monumentalität),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,90077,JG-H-077 – Ganzton-Schimmer: übermäßige Dreiklänge über liegendem C,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,goldsmith_p1
+data/harmony/catalog.json,Harmonie,100001,HS-H01 – Versunkene Halle,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100002,HS-H02 – Aschenatem,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100003,HS-H03 – Leere Ebene,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100004,HS-H04 – Tarnhelm-Dämmer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100005,HS-H05 – Grabgesang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100006,HS-H06 – Verlassene Kapelle,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100007,HS-H07 – Sumpflicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100008,HS-H08 – Kleinterz-Rotation,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100009,HS-H09 – Hijaz-Bordun,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100010,HS-H10 – Hexatonischer Zyklus,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100011,HS-H11 – Quartenturm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100012,HS-H12 – Moos und Stein,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100013,HS-H13 – Terzlose Schwebe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100014,HS-H14 – Necker-Würfel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100015,HS-H15 – Nebelmediante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100016,HS-H16 – Ferne Mediante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100017,HS-H17 – Sternenlicht über Ruinen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100018,HS-H18 – Abschiedsglanz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100019,HS-H19 – Wehmütiger Abstieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100020,HS-H20 – Lydische Lichtung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100021,HS-H21 – Mondlicht-Pedal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100022,HS-H22 – Herdfeuer-Bordun,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100023,HS-H23 – Pentatonische Weide,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100024,HS-H24 – Erinnerungsdämmerung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100026,HS-H26 – Kaminglut,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,shore_phase2
+data/harmony/catalog.json,Harmonie,100027,HS-H27 – Halbton-Sog,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100028,HS-H28 – Schattenplagal,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,shore_phase2
+data/harmony/catalog.json,Harmonie,100029,HS-H29 – Chromatische Innenstimme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100030,HS-H30 – Ringgeister-Sekunden,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100033,HS-H33 – Ruinenkönig,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100034,HS-H34 – Neapolitanische Klage,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100035,HS-H35 – Grenzwacht-Quintsäulen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100036,HS-H36 – Dorischer Horizont,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,shore_phase2
+data/harmony/catalog.json,Harmonie,100038,HS-H38 – Lydische Weite,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100039,HS-H39 – Würdiges Ankommen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100040,HS-H40 – Tritonus-Pendel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,shore_phase2
+data/harmony/catalog.json,Harmonie,100042,HS-H42 – Ländliches Kreisen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100043,HS-H43 – Morgengrauen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100048,HS-H48 – Bedrohte Wacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100049,HS-H49 – Dorischer Aufstieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100050,HS-H50 – Äolischer Schub,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,shore_phase2
+data/harmony/catalog.json,Harmonie,100054,HS-H54 – Dur-Erlösung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,shore_phase2
+data/harmony/catalog.json,Harmonie,100055,HS-H55 – Pantriadische Brücke,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100062,HS-H62 – Sekundmacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,3,,shore_phase2
+data/harmony/catalog.json,Harmonie,100069,HS-H69 – Wende (Konvergenz),A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100070,HS-H70 – Sieg mit Narben,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100073,HS-H73 – Triumph-Mediante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100074,HS-H74 – Krönungsglocken,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100075,HS-H75 – Einsamer Wanderer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100076,HS-H76 – Nebelhorn,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100077,HS-H77 – Lauernde Stille,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,110001,XM-H01 – Schneestille,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110002,XM-H02 – Gefrorener See,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110003,XM-H03 – Leere Straße,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110004,XM-H04 – Frostlinie,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110005,XM-H05 – Offener Winterschluss,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110006,XM-H06 – Einsame Laterne,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110007,XM-H07 – Magische Nacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110008,XM-H08 – Mondglanz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110009,XM-H09 – Sternenkette,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110010,XM-H10 – Funkelnder Stern,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110011,XM-H11 – Schneefeld,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110012,XM-H12 – Aufziehende Spieluhr,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110013,XM-H13 – Schneekugel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110014,XM-H14 – Kerzenlicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110015,XM-H15 – Stilles Zuhause,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110016,XM-H16 – Amen-Heimat,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110017,XM-H17 – Moll-Plagal-Seufzer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110018,XM-H18 – Kirchenlicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110019,XM-H19 – Kaminzimmer-Kreis,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110020,XM-H20 – Tritonus-Wärme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110021,XM-H21 – Wintermärchen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110022,XM-H22 – Eulenruf,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110023,XM-H23 – Nordlicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110024,XM-H24 – Schleichende Celesta,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110025,XM-H25 – Einbrecher-Schleichen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110026,XM-H26 – Knarrende Treppe,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110027,XM-H27 – Zauberwalzer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110028,XM-H28 – Glanzschleife,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110029,XM-H29 – Wunderwende,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110030,XM-H30 – Lichtwechsel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110031,XM-H31 – Bittersüßer Stich,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110032,XM-H32 – Goldene Leinwand,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110033,XM-H33 – Standardbogen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110034,XM-H34 – Schritt ins Licht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110035,XM-H35 – Tin-Pan-Wärme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110036,XM-H36 – Familien-Scherzo,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110037,XM-H37 – Schelmenkadenz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110038,XM-H38 – Wintersturm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110039,XM-H39 – Eisige Jagd,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110040,XM-H40 – Frostklirren,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110041,XM-H41 – Nachtzug,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110042,XM-H42 – Kindliches Abenteuer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110043,XM-H43 – Wunder über der Dominante,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110044,XM-H44 – Rettung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110045,XM-H45 – Sternenwunder,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110046,XM-H46 – Heimkehr,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,9,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110047,XM-H47 – Hymnenbass,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110048,XM-H48 – Festliche Ankunft,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110049,XM-H49 – Carol-Tutti,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,xmas_canonical
+data/harmony/catalog.json,Harmonie,110050,XM-H50 – Glockenjubel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,xmas_canonical
+data/harmony/catalog.json,Harmonie,120001,AM-H01 – Verlassene Farm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120002,AM-H02 – Rostige Windmühle,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120003,AM-H03 – Leeres Klassenzimmer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,americana_canonical
+data/harmony/catalog.json,Harmonie,120004,AM-H04 – Staub und Wind,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120005,AM-H05 – Einsame Landstraße,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120006,AM-H06 – Regen am Fenster,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,americana_canonical
+data/harmony/catalog.json,Harmonie,120007,AM-H07 – Verblasstes Foto,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,americana_canonical
+data/harmony/catalog.json,Harmonie,120008,AM-H08 – Hügel der Ahnen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120009,AM-H09 – Weite Prärie,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120010,AM-H10 – Morgen auf der Prärie,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120011,AM-H11 – Stimmen im Feld,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120012,AM-H12 – Fernes Gewitter,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120013,AM-H13 – Wind im Kornfeld,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120014,AM-H14 – Stille Sehnsucht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120015,AM-H15 – Brief von zuhause,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120016,AM-H16 – Nachdenkliche Erinnerung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120017,AM-H17 – Lagerfeuer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120018,AM-H18 – Abendlicht am Fluss,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120019,AM-H19 – Morgen am See,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,americana_canonical
+data/harmony/catalog.json,Harmonie,120020,AM-H20 – Flussnebel am Morgen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120021,AM-H21 – Stiller Teich,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120022,AM-H22 – Veranda am Abend,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,americana_canonical
+data/harmony/catalog.json,Harmonie,120023,AM-H23 – Schaukelstuhl,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,9,,americana_canonical
+data/harmony/catalog.json,Harmonie,120024,AM-H24 – Großmutters Küche,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120025,AM-H25 – Sommernachmittag,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,americana_canonical
+data/harmony/catalog.json,Harmonie,120026,AM-H26 – Barfuß im Gras,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,americana_canonical
+data/harmony/catalog.json,Harmonie,120027,AM-H27 – Kinderspiel im Hof,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120028,AM-H28 – Leere Hauptstraße bei Nacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120029,AM-H29 – Uhr im Flur,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120030,AM-H30 – Geheimnis hinter der Scheune,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120031,AM-H31 – Unheimliches Kinderlied,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120032,AM-H32 – Innerer Konflikt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120033,AM-H33 – Zweifel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120034,AM-H34 – Schlaflose Nacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120035,AM-H35 – Auf der Landstraße,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120036,AM-H36 – Am Zugfenster,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120037,AM-H37 – Flussabwärts,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120038,AM-H38 – Bittersüße Nostalgie,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,americana_canonical
+data/harmony/catalog.json,Harmonie,120039,AM-H39 – Album der Großeltern,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120040,AM-H40 – Goldene Erinnerung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120041,AM-H41 – Erinnerung an den Sommer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120042,AM-H42 – Würde,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,9,,americana_canonical
+data/harmony/catalog.json,Harmonie,120043,AM-H43 – Der Veteran,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120044,AM-H44 – Stolz,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120045,AM-H45 – Kleinstadt am Morgen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120046,AM-H46 – Zwei Freunde,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120047,AM-H47 – Kleinstadtkirche,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120048,AM-H48 – Schulweg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120049,AM-H49 – Entdeckungsfreude,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120050,AM-H50 – Baumhaus,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120051,AM-H51 – Drachensteigen,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120052,AM-H52 – Schicksalsschlag,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120053,AM-H53 – Verlust,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120054,AM-H54 – Tragödie,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120055,AM-H55 – Gefahr,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120056,AM-H56 – Sturm über den Feldern,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120057,AM-H57 – Verfolgung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,americana_canonical
+data/harmony/catalog.json,Harmonie,120058,AM-H58 – Abenteuer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,12,,americana_canonical
+data/harmony/catalog.json,Harmonie,120059,AM-H59 – Ritt über die Ebene,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,11,,americana_canonical
+data/harmony/catalog.json,Harmonie,120060,AM-H60 – Entschlossenheit,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120061,AM-H61 – Überwindung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120062,AM-H62 – Durchbruch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120063,AM-H63 – Kampf um die Farm,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120064,AM-H64 – Heimkehr,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,9,,americana_canonical
+data/harmony/catalog.json,Harmonie,120065,AM-H65 – Versöhnung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,americana_canonical
+data/harmony/catalog.json,Harmonie,120066,AM-H66 – Licht im Fenster,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120067,AM-H67 – Staunende Ankunft,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120068,AM-H68 – Familienfest,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120069,AM-H69 – Triumph,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,americana_canonical
+data/harmony/catalog.json,Harmonie,120070,AM-H70 – Hymne der Ebene,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,9,,americana_canonical
+data/harmony/catalog.json,Harmonie,120071,AM-H71 – Erfüllung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,americana_canonical
+data/harmony/catalog.json,Harmonie,100025,HS-H25 – Hobbit-Pastorale,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,shore_phase2
+data/harmony/catalog.json,Harmonie,100031,HS-H31 – Verminderte Schlinge,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100032,HS-H32 – Edle Trauer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100037,HS-H37 – Sehnsuchtsweite,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100041,HS-H41 – Hymnische Wärme,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,shore_phase2
+data/harmony/catalog.json,Harmonie,100044,HS-H44 – Aufbruchsfanfare,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100045,HS-H45 – Abgrund-Abstieg,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100046,HS-H46 – Phrygische Drohung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100047,HS-H47 – Wüstenzug,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100051,HS-H51 – Hoffnung im Moll,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100052,HS-H52 – Fall und Erlösung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100053,HS-H53 – Edles Opfer,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100056,HS-H56 – Ganztonbund,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100057,HS-H57 – Gefährten-Sammlung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100058,HS-H58 – Reiter im Morgenlicht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100059,HS-H59 – Aufsteigender Bass zum Licht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,7,,shore_phase2
+data/harmony/catalog.json,Harmonie,100060,HS-H60 – Hammer-Wechsel,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,2,,shore_phase2
+data/harmony/catalog.json,Harmonie,100061,HS-H61 – Eisenschritt,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,6,,shore_phase2
+data/harmony/catalog.json,Harmonie,100063,HS-H63 – Dunkler Marsch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100065,HS-H65 – Untergang,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100067,HS-H67 – Belagerung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100068,HS-H68 – Verzweifelter Widerstand,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,4,,shore_phase2
+data/harmony/catalog.json,Harmonie,100071,HS-H71 – Äolische Krönung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100072,HS-H72 – Lichtdurchbruch,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100078,HS-H78 – Ahnung,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/harmony/catalog.json,Harmonie,100079,HS-H79 – Trotzige Wacht,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,8,,shore_phase2
+data/harmony/catalog.json,Harmonie,100080,HS-H80 – Weite der Reiter,A: Akkorddaten vorhanden; kein instrumentaler Satz,Harmonie,,5,,shore_phase2
+data/herrmann/vocabulary.json,figures,80010,HE-R01,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,16,chord,HE-R01
+data/herrmann/vocabulary.json,figures,80020,HE-R02,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,8,chord,HE-R02
+data/herrmann/vocabulary.json,figures,80080,HE-R08,B: Daten auf bestehende Rollen projiziert,bassShort,7680,8,bass,HE-R08
+data/herrmann/vocabulary.json,figures,80090,HE-R09,B: Daten auf bestehende Rollen projiziert,bassShort,7680,9,bass,HE-R09
+data/herrmann/vocabulary.json,figures,80110,HE-R11,B: Daten auf bestehende Rollen projiziert,movement,11520,16,brokenChord,HE-R11
+data/herrmann/vocabulary.json,figures,80111,HE-R11,B: Daten auf bestehende Rollen projiziert,harmonyShort,11520,12,chord,HE-R11
+data/herrmann/vocabulary.json,figures,80140,HE-R14,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,5,chord,HE-R14
+data/herrmann/vocabulary.json,figures,80150,HE-R15,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,8,chord,HE-R15
+data/herrmann/vocabulary.json,figures,80151,HE-R15,B: Daten auf bestehende Rollen projiziert,bassShort,7680,4,bass,HE-R15
+data/herrmann/vocabulary.json,figures,80160,HE-R16,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,1,chord,HE-R16
+data/herrmann/vocabulary.json,figures,80170,HE-R17,B: Daten auf bestehende Rollen projiziert,harmonyShort,15360,5,chord,HE-R17
+data/herrmann/vocabulary.json,figures,80180,HE-R18,B: Daten auf bestehende Rollen projiziert,impulse,15360,4,root,HE-R18
+data/herrmann/vocabulary.json,figures,80200,HE-R20,B: Daten auf bestehende Rollen projiziert,harmonyShort,15360,22,chord,HE-R20
+data/herrmann/vocabulary.json,figures,80270,HE-R27,B: Daten auf bestehende Rollen projiziert,harmonyShort,15360,32,chord,HE-R27
+data/herrmann/vocabulary.json,figures,80280,HE-R28,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,16,chord,HE-R28
+data/herrmann/vocabulary.json,figures,80290,HE-R29,B: Daten auf bestehende Rollen projiziert,harmonyShort,11520,12,chord,HE-R29
+data/herrmann/vocabulary.json,figures,80291,HE-R29,B: Daten auf bestehende Rollen projiziert,bassShort,11520,8,bass,HE-R29
+data/herrmann/vocabulary.json,figures,80300,HE-R30,B: Daten auf bestehende Rollen projiziert,movement,19200,32,brokenChord,HE-R30
+data/herrmann/vocabulary.json,figures,80330,HE-R33,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,16,chord,HE-R33
+data/herrmann/vocabulary.json,figures,80331,HE-R33,B: Daten auf bestehende Rollen projiziert,bassShort,7680,7,bass,HE-R33
+data/herrmann/vocabulary.json,figures,80350,HE-R35,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,1,chord,HE-R35
+data/herrmann/vocabulary.json,figures,80351,HE-R35,B: Daten auf bestehende Rollen projiziert,impulse,15360,1,root,HE-R35
+data/herrmann/vocabulary.json,figures,80360,HE-R36,B: Daten auf bestehende Rollen projiziert,impulse,7680,8,root,HE-R36
+data/herrmann/vocabulary.json,figures,80370,HE-R37,B: Daten auf bestehende Rollen projiziert,movement,7680,16,root,HE-R37
+data/herrmann/vocabulary.json,figures,80371,HE-R37,B: Daten auf bestehende Rollen projiziert,bassLong,7680,1,bass,HE-R37
+data/herrmann/vocabulary.json,figures,80450,HE-R45,B: Daten auf bestehende Rollen projiziert,harmonyShort,7680,32,chord,HE-R45
+data/herrmann/vocabulary.json,figures,80470,HE-R47,B: Daten auf bestehende Rollen projiziert,impulse,7680,8,root,HE-R47
+data/herrmann/vocabulary.json,figures,80471,HE-R47,B: Daten auf bestehende Rollen projiziert,bassShort,7680,16,bass,HE-R47
+data/herrmann/vocabulary.json,figures,80540,HE-R54,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,2,chord,HE-R54
+data/herrmann/vocabulary.json,figures,80550,HE-R55,B: Daten auf bestehende Rollen projiziert,impulse,7680,8,root,HE-R55
+data/herrmann/vocabulary.json,figures,80580,HE-R58,B: Daten auf bestehende Rollen projiziert,harmonyLong,15360,6,chord,HE-R58
+data/herrmann/vocabulary.json,figures,80590,HE-R59,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,2,chord,HE-R59
+data/herrmann/vocabulary.json,figures,80600,HE-R60,B: Daten auf bestehende Rollen projiziert,harmonyShort,15360,4,chord,HE-R60
+data/herrmann/vocabulary.json,figures,80601,HE-R60,B: Daten auf bestehende Rollen projiziert,bassShort,15360,3,bass,HE-R60
+data/herrmann/vocabulary.json,figures,80630,HE-R63,B: Daten auf bestehende Rollen projiziert,movement,19200,40,brokenChord,HE-R63
+data/herrmann/vocabulary.json,figures,80640,HE-R64,B: Daten auf bestehende Rollen projiziert,impulse,7680,6,root,HE-R64
+data/herrmann/vocabulary.json,figures,81001,HE-B01,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,fixed,HE-B01
+data/herrmann/vocabulary.json,figures,81002,HE-B02,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,fixed,HE-B02
+data/herrmann/vocabulary.json,figures,81003,HE-B03,B: Daten auf bestehende Rollen projiziert,bassLong,15360,1,fixed,HE-B03
+data/herrmann/vocabulary.json,figures,81005,HE-B05,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,fixed,HE-B05
+data/herrmann/vocabulary.json,figures,81010,HE-B10,B: Daten auf bestehende Rollen projiziert,bassLong,30720,16,fixed,HE-B10
+data/herrmann/vocabulary.json,figures,81011,HE-B11,B: Daten auf bestehende Rollen projiziert,bassShort,7680,4,root,HE-B11
+data/herrmann/vocabulary.json,figures,81014,HE-B14,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,fixed,HE-B14
+data/herrmann/vocabulary.json,figures,81015,HE-B15,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,fixed,HE-B15
+data/herrmann/vocabulary.json,figures,81016,HE-B16,B: Daten auf bestehende Rollen projiziert,bassShort,7680,8,fixed,HE-B16
+data/herrmann/vocabulary.json,figures,81018,HE-B18,B: Daten auf bestehende Rollen projiziert,bassShort,7680,8,"fifth,root",HE-B18
+data/herrmann/vocabulary.json,figures,81020,HE-B20,B: Daten auf bestehende Rollen projiziert,bassShort,15360,1,fixed,HE-B20
+data/herrmann/vocabulary.json,figures,81024,HE-B24,B: Daten auf bestehende Rollen projiziert,bassShort,34560,48,"octave,root",HE-B24
+data/herrmann/vocabulary.json,figures,81025,HE-B25,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,root,HE-B25
+data/herrmann/vocabulary.json,figures,81027,HE-B27,B: Daten auf bestehende Rollen projiziert,bassShort,15360,6,"fifth,root",HE-B27
+data/herrmann/vocabulary.json,figures,81030,HE-B30,B: Daten auf bestehende Rollen projiziert,bassLong,7680,6,fixed,HE-B30
+data/herrmann/vocabulary.json,figures,81034,HE-B34,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,fifth,HE-B34
+data/herrmann/vocabulary.json,figures,81035,HE-B35,B: Daten auf bestehende Rollen projiziert,bassShort,15360,8,root,HE-B35
+data/herrmann/vocabulary.json,figures,81042,HE-B42,B: Daten auf bestehende Rollen projiziert,bassLong,15360,2,fixed,HE-B42
+data/herrmann/vocabulary.json,motifs,82001,HE-M01,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M01
+data/herrmann/vocabulary.json,motifs,82002,HE-M02,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M02
+data/herrmann/vocabulary.json,motifs,82003,HE-M03,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M03
+data/herrmann/vocabulary.json,motifs,82004,HE-M04,B: Daten auf bestehende Rollen projiziert,,,6,,HE-M04
+data/herrmann/vocabulary.json,motifs,82005,HE-M05,B: Daten auf bestehende Rollen projiziert,,,3,,HE-M05
+data/herrmann/vocabulary.json,motifs,82007,HE-M07,B: Daten auf bestehende Rollen projiziert,,,3,,HE-M07
+data/herrmann/vocabulary.json,motifs,82009,HE-M09,B: Daten auf bestehende Rollen projiziert,,,5,,HE-M09
+data/herrmann/vocabulary.json,motifs,82011,HE-M11,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M11
+data/herrmann/vocabulary.json,motifs,82013,HE-M13,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M13
+data/herrmann/vocabulary.json,motifs,82014,HE-M14,B: Daten auf bestehende Rollen projiziert,,,3,,HE-M14
+data/herrmann/vocabulary.json,motifs,82015,HE-M15,B: Daten auf bestehende Rollen projiziert,,,7,,HE-M15
+data/herrmann/vocabulary.json,motifs,82016,HE-M16,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M16
+data/herrmann/vocabulary.json,motifs,82019,HE-M19,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M19
+data/herrmann/vocabulary.json,motifs,82027,HE-M27,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M27
+data/herrmann/vocabulary.json,motifs,82031,HE-M31,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M31
+data/herrmann/vocabulary.json,motifs,82034,HE-M34,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M34
+data/herrmann/vocabulary.json,motifs,82036,HE-M36,B: Daten auf bestehende Rollen projiziert,,,2,,HE-M36
+data/herrmann/vocabulary.json,motifs,82038,HE-M38,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M38
+data/herrmann/vocabulary.json,motifs,82043,HE-M43,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M43
+data/herrmann/vocabulary.json,motifs,82048,HE-M48,B: Daten auf bestehende Rollen projiziert,,,4,,HE-M48
+data/herrmann/vocabulary.json,motifs,82056,HE-M56,B: Daten auf bestehende Rollen projiziert,,,3,,HE-M56
+data/herrmann/vocabulary.json,motifs,82057,HE-M57,B: Daten auf bestehende Rollen projiziert,,,5,,HE-M57
+data/shore/vocabulary.json,figures,101010,HS-R01,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,1,chord,HS-R01
+data/shore/vocabulary.json,figures,101020,HS-R02,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,1,chord,HS-R02
+data/shore/vocabulary.json,figures,101022,HS-R02,B: Daten auf bestehende Rollen projiziert,bassLong,7680,1,bass,HS-R02
+data/shore/vocabulary.json,figures,101032,HS-R03,B: Daten auf bestehende Rollen projiziert,bassLong,7680,1,bass,HS-R03
+data/shore/vocabulary.json,figures,101065,HS-R06,B: Daten auf bestehende Rollen projiziert,impulse,7680,2,voicingTone,HS-R06
+data/shore/vocabulary.json,figures,101083,HS-R08,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,bassFifth",HS-R08
+data/shore/vocabulary.json,figures,101081,HS-R08,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chord,HS-R08
+data/shore/vocabulary.json,figures,101093,HS-R09,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,bassFifth",HS-R09
+data/shore/vocabulary.json,figures,101111,HS-R11,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,4,chord,HS-R11
+data/shore/vocabulary.json,figures,101135,HS-R13,B: Daten auf bestehende Rollen projiziert,impulse,15360,1,voicingTone,HS-R13
+data/shore/vocabulary.json,figures,101144,HS-R14,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,HS-R14
+data/shore/vocabulary.json,figures,101154,HS-R15,B: Daten auf bestehende Rollen projiziert,movement,3840,12,voicingTone,HS-R15
+data/shore/vocabulary.json,figures,101165,HS-R16,B: Daten auf bestehende Rollen projiziert,impulse,7680,3,voicingTone,HS-R16
+data/shore/vocabulary.json,figures,101174,HS-R17,B: Daten auf bestehende Rollen projiziert,movement,15360,30,voicingTone,HS-R17
+data/shore/vocabulary.json,figures,101193,HS-R19,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,bassFifth",HS-R19
+data/shore/vocabulary.json,figures,101203,HS-R20,B: Daten auf bestehende Rollen projiziert,bassShort,3840,6,"bass,bassFifth",HS-R20
+data/shore/vocabulary.json,figures,101211,HS-R21,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chord,HS-R21
+data/shore/vocabulary.json,figures,101223,HS-R22,B: Daten auf bestehende Rollen projiziert,bassShort,3840,6,bass,HS-R22
+data/shore/vocabulary.json,figures,101244,HS-R24,B: Daten auf bestehende Rollen projiziert,movement,3840,16,voicingTone,HS-R24
+data/shore/vocabulary.json,figures,101261,HS-R26,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,4,chord,HS-R26
+data/shore/vocabulary.json,figures,101273,HS-R27,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,"bass,bassFifth",HS-R27
+data/shore/vocabulary.json,figures,101283,HS-R28,B: Daten auf bestehende Rollen projiziert,bassShort,15360,15,bass,HS-R28
+data/shore/vocabulary.json,figures,101293,HS-R29,B: Daten auf bestehende Rollen projiziert,bassShort,4800,2,bass,HS-R29
+data/shore/vocabulary.json,figures,101313,HS-R31,B: Daten auf bestehende Rollen projiziert,bassShort,3360,3,"bass,bassFifth",HS-R31
+data/shore/vocabulary.json,figures,101344,HS-R34,B: Daten auf bestehende Rollen projiziert,movement,2400,5,voicingTone,HS-R34
+data/shore/vocabulary.json,figures,101355,HS-R35,B: Daten auf bestehende Rollen projiziert,impulse,11520,3,voicingTone,HS-R35
+data/shore/vocabulary.json,figures,101362,HS-R36,B: Daten auf bestehende Rollen projiziert,bassLong,7680,2,"bass,bassFifth",HS-R36
+data/shore/vocabulary.json,figures,101374,HS-R37,B: Daten auf bestehende Rollen projiziert,movement,3840,7,voicingTone,HS-R37
+data/shore/vocabulary.json,motifs,102001,HS-M01,B: Daten auf bestehende Rollen projiziert,,,8,,HS-M01
+data/shore/vocabulary.json,motifs,102002,HS-M02,B: Daten auf bestehende Rollen projiziert,,,7,,HS-M02
+data/shore/vocabulary.json,motifs,102004,HS-M04,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M04
+data/shore/vocabulary.json,motifs,102005,HS-M05,B: Daten auf bestehende Rollen projiziert,,,7,,HS-M05
+data/shore/vocabulary.json,motifs,102006,HS-M06,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M06
+data/shore/vocabulary.json,motifs,102007,HS-M07,B: Daten auf bestehende Rollen projiziert,,,7,,HS-M07
+data/shore/vocabulary.json,motifs,102008,HS-M08,B: Daten auf bestehende Rollen projiziert,,,7,,HS-M08
+data/shore/vocabulary.json,motifs,102009,HS-M09,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M09
+data/shore/vocabulary.json,motifs,102010,HS-M10,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M10
+data/shore/vocabulary.json,motifs,102011,HS-M11,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M11
+data/shore/vocabulary.json,motifs,102012,HS-M12,B: Daten auf bestehende Rollen projiziert,,,3,,HS-M12
+data/shore/vocabulary.json,motifs,102013,HS-M13,B: Daten auf bestehende Rollen projiziert,,,8,,HS-M13
+data/shore/vocabulary.json,motifs,102014,HS-M14,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M14
+data/shore/vocabulary.json,motifs,102015,HS-M15,B: Daten auf bestehende Rollen projiziert,,,8,,HS-M15
+data/shore/vocabulary.json,motifs,102016,HS-M16,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M16
+data/shore/vocabulary.json,motifs,102017,HS-M17,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M17
+data/shore/vocabulary.json,motifs,102019,HS-M19,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M19
+data/shore/vocabulary.json,motifs,102020,HS-M20,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M20
+data/shore/vocabulary.json,motifs,102021,HS-M21,B: Daten auf bestehende Rollen projiziert,,,7,,HS-M21
+data/shore/vocabulary.json,motifs,102023,HS-M23,B: Daten auf bestehende Rollen projiziert,,,3,,HS-M23
+data/shore/vocabulary.json,motifs,102024,HS-M24,B: Daten auf bestehende Rollen projiziert,,,8,,HS-M24
+data/shore/vocabulary.json,motifs,102025,HS-M25,B: Daten auf bestehende Rollen projiziert,,,8,,HS-M25
+data/shore/vocabulary.json,motifs,102026,HS-M26,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M26
+data/shore/vocabulary.json,motifs,102027,HS-M27,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M27
+data/shore/vocabulary.json,motifs,102028,HS-M28,B: Daten auf bestehende Rollen projiziert,,,4,,HS-M28
+data/shore/vocabulary.json,motifs,102029,HS-M29,B: Daten auf bestehende Rollen projiziert,,,6,,HS-M29
+data/shore/vocabulary.json,motifs,102031,HS-M31,B: Daten auf bestehende Rollen projiziert,,,5,,HS-M31
+data/williams/motifs.json,motifs,JW-M01,Quintaufschwung mit Doppelschlag,B: Daten auf bestehende Rollen projiziert,,,7,,
+data/williams/motifs.json,motifs,JW-M02,Kampfkontur,B: Daten auf bestehende Rollen projiziert,,,7,,
+data/williams/motifs.json,motifs,JW-M03,Zielton mit Obersekund-Vorhalt,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M04,Quartsignal,zurückgestellt; nicht aktiv,,,6,,
+data/williams/motifs.json,motifs,JW-M05,Repetition und kleine Terz,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M06,Sechsfache Repetition mit Halbtonfall,B: Daten auf bestehende Rollen projiziert,,,7,,
+data/williams/motifs.json,motifs,JW-M07,Verminderte Terz (Gegenspieler),B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M08,Lydischer Doppelnachbar,B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M09,♭6–5–♯4-Zelle,B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M10,Pentatonischer Hüpfer,zurückgestellt; nicht aktiv,,,9,,
+data/williams/motifs.json,motifs,JW-M11,Oktatonische Synkope in Unterterzen,zurückgestellt; nicht aktiv,,,10,,
+data/williams/motifs.json,motifs,JW-M12,Nervöses vermindertes Arpeggio,zurückgestellt; nicht aktiv,,,13,,
+data/williams/motifs.json,motifs,JW-M13,Chromatische Glockenfigur,B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M14,Zitternder chromatischer Doppelnachbar,B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M15,Seufzerkette,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M16,"Triolensequenz (fallend, steigend gekettet)",zurückgestellt; nicht aktiv,,,11,,
+data/williams/motifs.json,motifs,JW-M17,Heroische Tetrachorde,B: Daten auf bestehende Rollen projiziert,,,8,,
+data/williams/motifs.json,motifs,JW-M18,Steigende Quartenkette,zurückgestellt; nicht aktiv,,,5,,
+data/williams/motifs.json,motifs,JW-M19,Synkopierte Militärzelle,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M20,Romantischer Sextaufschwung,B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M21,Wiegenterzen,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M22,Staunen: Nonensprung,B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M23,Quarte–Tritonus-Rätsel,B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M24,Tiefe Lauerzelle,zurückgestellt; nicht aktiv,,,3,,
+data/williams/motifs.json,motifs,JW-M25,Chromatischer Stolperer,B: Daten auf bestehende Rollen projiziert,,,7,,
+data/williams/motifs.json,motifs,JW-M26,Mechanischer Marschgruß,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M27,Abenteueraufruf,B: Daten auf bestehende Rollen projiziert,,,7,,
+data/williams/motifs.json,motifs,JW-M28,Moll-Klagezelle i–♭6–5,B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M29,Phrygischer Abstieg,B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M30,Hexatonische Linie,zurückgestellt; nicht aktiv,,,6,,
+data/williams/motifs.json,motifs,JW-M31,Ganztonschwebe,zurückgestellt; nicht aktiv,,,6,,
+data/williams/motifs.json,motifs,JW-M32,Oktatonischer Verbindungslauf,zurückgestellt; nicht aktiv,,,9,,
+data/williams/motifs.json,motifs,JW-M33,Kurze Antwortfigur,zurückgestellt; nicht aktiv,,,3,,
+data/williams/motifs.json,motifs,JW-M34,Schwere Quint-Oktav-Zelle,B: Daten auf bestehende Rollen projiziert,,,6,,
+data/williams/motifs.json,motifs,JW-M35,Synkopiertes Quintpendel (6/8),B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M36,Isolierter Quinteinwurf,B: Daten auf bestehende Rollen projiziert,,,2,,
+data/williams/motifs.json,motifs,JW-M37,Lydisch-♯2-Hüpfer,B: Daten auf bestehende Rollen projiziert,,,7,,
+data/williams/motifs.json,motifs,JW-M38,Wrong-note-Punktierung,B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M39,"Hexatonische Abwärtszelle, synkopiert",zurückgestellt; nicht aktiv,,,5,,
+data/williams/motifs.json,motifs,JW-M40,Galoppzelle,B: Daten auf bestehende Rollen projiziert,,,8,,
+data/williams/motifs.json,motifs,JW-M41,Sechzehntel-Fanfarenkopf mit Staccato-Achtel,zurückgestellt; nicht aktiv,,,10,,
+data/williams/motifs.json,motifs,JW-M42,Leiser Kleinterz-Kreisel (oktatonisch),zurückgestellt; nicht aktiv,,,5,,
+data/williams/motifs.json,motifs,JW-M43,Choralabstieg 5→3 mit ♭6-Reibung,B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M44,Dies-irae-Kopf (Typ 1),B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M45,Dies-irae-Umkehrung (Typ 5),B: Daten auf bestehende Rollen projiziert,,,4,,
+data/williams/motifs.json,motifs,JW-M46,"Spannungszelle 1–3–2–x–1, synkopiert",B: Daten auf bestehende Rollen projiziert,,,5,,
+data/williams/motifs.json,motifs,JW-M47,Arpeggio mit Fremdton (♭6),zurückgestellt; nicht aktiv,,,7,,
+data/williams/motifs.json,motifs,JW-M48,Halbton-Mollpaar in hoher Lage,zurückgestellt; nicht aktiv,,,5,,
+data/xmas/vocabulary.json,figures,111010,XM-R01,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,1,chord,XM-R01
+data/xmas/vocabulary.json,figures,111020,XM-R02,B: Daten auf bestehende Rollen projiziert,harmonyLong,7680,1,chord,XM-R02
+data/xmas/vocabulary.json,figures,111022,XM-R02,B: Daten auf bestehende Rollen projiziert,bassLong,7680,1,bass,XM-R02
+data/xmas/vocabulary.json,figures,111032,XM-R03,B: Daten auf bestehende Rollen projiziert,bassLong,7680,1,bass,XM-R03
+data/xmas/vocabulary.json,figures,111042,XM-R04,B: Daten auf bestehende Rollen projiziert,bassLong,3840,2,"bass,nearestBassFifth",XM-R04
+data/xmas/vocabulary.json,figures,111075,XM-R07,B: Daten auf bestehende Rollen projiziert,impulse,2400,2,voicingTone,XM-R07
+data/xmas/vocabulary.json,figures,111084,XM-R08,B: Daten auf bestehende Rollen projiziert,movement,3840,8,"voicingNeighbor,voicingTone",XM-R08
+data/xmas/vocabulary.json,figures,111094,XM-R09,B: Daten auf bestehende Rollen projiziert,movement,1440,3,voicingTone,XM-R09
+data/xmas/vocabulary.json,figures,111104,XM-R10,B: Daten auf bestehende Rollen projiziert,movement,2400,5,voicingTone,XM-R10
+data/xmas/vocabulary.json,figures,111115,XM-R11,B: Daten auf bestehende Rollen projiziert,impulse,3840,8,"voicingNeighbor,voicingTone",XM-R11
+data/xmas/vocabulary.json,figures,111125,XM-R12,B: Daten auf bestehende Rollen projiziert,impulse,3840,8,"voicingNeighbor,voicingTone",XM-R12
+data/xmas/vocabulary.json,figures,111134,XM-R13,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,XM-R13
+data/xmas/vocabulary.json,figures,111144,XM-R14,B: Daten auf bestehende Rollen projiziert,movement,3840,8,"bass,nearestBassFifth,voicingTone",XM-R14
+data/xmas/vocabulary.json,figures,111154,XM-R15,B: Daten auf bestehende Rollen projiziert,movement,3840,12,voicingTone,XM-R15
+data/xmas/vocabulary.json,figures,111164,XM-R16,B: Daten auf bestehende Rollen projiziert,movement,7680,5,voicingTone,XM-R16
+data/xmas/vocabulary.json,figures,111191,XM-R19,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chordWithoutTop,XM-R19
+data/xmas/vocabulary.json,figures,111213,XM-R21,B: Daten auf bestehende Rollen projiziert,bassShort,3840,2,bass,XM-R21
+data/xmas/vocabulary.json,figures,111223,XM-R22,B: Daten auf bestehende Rollen projiziert,bassShort,2880,1,bass,XM-R22
+data/xmas/vocabulary.json,figures,111221,XM-R22,B: Daten auf bestehende Rollen projiziert,harmonyShort,2880,2,chordWithoutTop,XM-R22
+data/xmas/vocabulary.json,figures,111233,XM-R23,B: Daten auf bestehende Rollen projiziert,bassShort,3840,4,"bass,nearestBassFifth",XM-R23
+data/xmas/vocabulary.json,figures,111231,XM-R23,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,8,chordWithoutTop,XM-R23
+data/xmas/vocabulary.json,figures,111242,XM-R24,B: Daten auf bestehende Rollen projiziert,bassLong,3840,2,"bass,nearestBassFifth",XM-R24
+data/xmas/vocabulary.json,figures,111244,XM-R24,B: Daten auf bestehende Rollen projiziert,movement,3840,8,voicingTone,XM-R24
+data/xmas/vocabulary.json,figures,111251,XM-R25,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,12,"chordWithoutTop,voicingTone",XM-R25
+data/xmas/vocabulary.json,figures,111281,XM-R28,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chord,XM-R28
+data/xmas/vocabulary.json,figures,111301,XM-R30,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,5,"chord,voicingTone",XM-R30
+data/xmas/vocabulary.json,figures,111311,XM-R31,B: Daten auf bestehende Rollen projiziert,harmonyShort,3840,2,chord,XM-R31
+data/xmas/vocabulary.json,figures,111312,XM-R31,B: Daten auf bestehende Rollen projiziert,bassLong,3840,1,bass,XM-R31
+data/xmas/vocabulary.json,figures,111333,XM-R33,B: Daten auf bestehende Rollen projiziert,bassShort,7680,7,"bass,bassThird,nearestBassFifth",XM-R33
+data/xmas/vocabulary.json,figures,111343,XM-R34,B: Daten auf bestehende Rollen projiziert,bassShort,7680,24,"bass,nearestBassFifth",XM-R34
+data/xmas/vocabulary.json,figures,111363,XM-R36,B: Daten auf bestehende Rollen projiziert,bassShort,7680,16,bass,XM-R36
+data/xmas/vocabulary.json,figures,113001,XM-M01,B: Daten auf bestehende Rollen projiziert,impulse,3840,6,fixed,XM-M01
+data/xmas/vocabulary.json,figures,113004,XM-M04,B: Daten auf bestehende Rollen projiziert,impulse,3840,5,fixed,XM-M04
+data/xmas/vocabulary.json,figures,113005,XM-M05,B: Daten auf bestehende Rollen projiziert,movement,3840,8,fixed,XM-M05
+data/xmas/vocabulary.json,motifs,112007,XM-M07,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M07
+data/xmas/vocabulary.json,motifs,112008,XM-M08,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M08
+data/xmas/vocabulary.json,motifs,112009,XM-M09,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M09
+data/xmas/vocabulary.json,motifs,112010,XM-M10,B: Daten auf bestehende Rollen projiziert,,,3,,XM-M10
+data/xmas/vocabulary.json,motifs,112011,XM-M11,B: Daten auf bestehende Rollen projiziert,,,6,,XM-M11
+data/xmas/vocabulary.json,motifs,112012,XM-M12,B: Daten auf bestehende Rollen projiziert,,,8,,XM-M12
+data/xmas/vocabulary.json,motifs,112013,XM-M13,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M13
+data/xmas/vocabulary.json,motifs,112016,XM-M16,B: Daten auf bestehende Rollen projiziert,,,8,,XM-M16
+data/xmas/vocabulary.json,motifs,112017,XM-M17,B: Daten auf bestehende Rollen projiziert,,,8,,XM-M17
+data/xmas/vocabulary.json,motifs,112018,XM-M18,B: Daten auf bestehende Rollen projiziert,,,5,,XM-M18
+data/xmas/vocabulary.json,motifs,112019,XM-M19,B: Daten auf bestehende Rollen projiziert,,,4,,XM-M19
+data/xmas/vocabulary.json,motifs,112022,XM-M22,B: Daten auf bestehende Rollen projiziert,,,5,,XM-M22
+data/xmas/vocabulary.json,motifs,112025,XM-M25,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M25
+data/xmas/vocabulary.json,motifs,112026,XM-M26,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M26
+data/xmas/vocabulary.json,motifs,112027,XM-M27,B: Daten auf bestehende Rollen projiziert,,,6,,XM-M27
+data/xmas/vocabulary.json,motifs,112028,XM-M28,B: Daten auf bestehende Rollen projiziert,,,6,,XM-M28
+data/xmas/vocabulary.json,motifs,112029,XM-M29,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M29
+data/xmas/vocabulary.json,motifs,112030,XM-M30,B: Daten auf bestehende Rollen projiziert,,,8,,XM-M30
+data/xmas/vocabulary.json,motifs,112031,XM-M31,B: Daten auf bestehende Rollen projiziert,,,7,,XM-M31
+data/xmas/vocabulary.json,motifs,112032,XM-M32,B: Daten auf bestehende Rollen projiziert,,,8,,XM-M32
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R01,Prärie-Atem,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,7680,1,V,Akkordwechsel nicht öfter als alle 2 Takte
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R02,Quint-Bordun,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,15360,1,B,Pedalmodelle oder Wechsel alle 4 Takte
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R02,Quint-Bordun,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,15360,1,V-,Pedalmodelle oder Wechsel alle 4 Takte
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R03,Fernruf,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Gegenstimme,15360,2,"A*,A2",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R04,Weiter Himmel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,15360,1,V-,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R04,Weiter Himmel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,15360,2,"A*,A*+1",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R05,Pastoraler Bass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,3,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R06,Dezimenbass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,NX",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R06,Dezimenbass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Gegenstimme,3840,2,"A2,T+12",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R07,Stufenbass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,4,"B,B+12,NX,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R08,Einzelne Klaviertöne,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,7680,5,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R09,Klavier-Wiege,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R09,Klavier-Wiege,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R10,Klavier-Ballade (synkopiert),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,3,"V,V-",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R10,Klavier-Ballade (synkopiert),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,1,B,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R11,Klavierteppich,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,7680,16,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R12,Weiche 3+3+2-Gruppen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R13,Gitarren-Picking,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,4,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R13,Gitarren-Picking,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,6,"A*,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R14,Sanfter Gitarrenanschlag,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,5,"V,V-",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R15,Harfenwelle,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,16,"A*,A*+1,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R16,Synthesizer-Puls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,8,V-,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R17,Atmende Gegenstimme,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Gegenstimme,7680,3,"A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R18,Fernes Grollen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,15360,3,DR:pauke,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R19,Veranda-Walzer (3/4-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,2880,1,B,Akkordwechsel ≥ 1 Takt
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R19,Veranda-Walzer (3/4-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,2880,2,V-,Akkordwechsel ≥ 1 Takt
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R20,Wiege (6/8-Gefühl),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R20,Wiege (6/8-Gefühl),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,1,B,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R21,Harfentriolen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,12,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R22,Klavier gegen den Takt (5/8-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,2400,5,"A*,A1,A2,A3",Akkordwechsel ≥ 1 Takt
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R23,Folk-Schaukel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R23,Folk-Schaukel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,1,V-,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R24,Kinder-Pizzicato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,6,"B,B+12,NX,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R25,Holzbläser-Staccato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Gegenstimme,3840,6,"A*,A*-1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R26,Kleinstadt-Schritt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R26,Kleinstadt-Schritt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V-,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R26,Kleinstadt-Schritt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,4,"DR:besen,DR:rim",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R27,Besen-Puls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,8,DR:besen,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R28,Aufbruch-Achtel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,8,"V,V-",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R28,Aufbruch-Achtel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R29,Copland-Akzentgruppen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,8,"V,V-",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R29,Copland-Akzentgruppen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,3,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R30,Prärie-Galopp,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,12,"B,Q",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R31,Abenteuer-Trommel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,12,"DR:snare,DR:tief",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R32,Drama-Ostinato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,8,"B,B+12",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R33,Pauken-Drama,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,7680,9,DR:pauke,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R33,Pauken-Drama,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,1,B,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R34,Blechruf,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Stich,7680,5,"A*,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R35,Tiefer Herzschlag,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,2,DR:tief,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R36,Uhr im Flur,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,4,DR:holz,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R36,Uhr im Flur,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,3840,1,A*+1,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R37,Choral in Halben,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,3840,2,V,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R37,Choral in Halben,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,2,B,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R38,Choral in Vierteln,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,4,V,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R38,Choral in Vierteln,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,4,"B,NX",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R39,Große Auflösung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,15360,1,V,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R39,Große Auflösung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,15360,1,B,beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R39,Große Auflösung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,15360,3,"DR:becken,DR:pauke",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R40,Langsame Verdichtung (8 Takte),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,30720,72,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/americana/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,AM-R40,Langsame Verdichtung (8 Takte),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,30720,6,"B,NX,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R01,Atemfläche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,7680,1,V,Akkordwechsel nicht öfter als alle 2 Takte
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R02,Versetzte Winterfläche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,7680,1,V,Akkordwechsel alle 2 Takte
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R02,Versetzte Winterfläche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,1,B,Akkordwechsel alle 2 Takte
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R03,Liegender Bass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,1,B,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R04,Atmender Bass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R05,Schneetupfer,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,7680,3,"A*,A*+1,A3",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R06,Stille Glocke,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,15360,1,DR:glocke,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R06,Stille Glocke,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Stich,15360,1,B+24,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R07,Schneefall (5er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,2400,2,"A*,A3",beliebig (nur Akkordtöne)
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R08,Spieluhr-Ostinato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A*+1,A2,A3,A4",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R09,Spieluhr gegen den Takt (3er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,1440,3,"A*,A2,A3",Akkordwechsel ≥ 1 Takt
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R10,Spieluhr gegen den Takt (5er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,2400,5,"A*,A1,A2,A3",Akkordwechsel ≥ 1 Takt
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R11,Celesta-Figur,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,3840,8,"A*,A*+1,A*-1,A3",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R12,Celesta-Triolen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,3840,8,"A*,A*+1,A*-1,A3,A4",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R13,Lyrische Welle,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A1,A2,A3,A4",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R14,Klavier-Arpeggio,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A2,A3,B,B+12,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R15,Harfen-Triolen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,12,"A*,A1,A2,A3,A4",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R16,Schwebendes Arpeggio,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,7680,5,"A*,A1,A2,A3,A4",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R17,Pizzicato-Schleichen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,6,"B,B+1,B-1,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R17,Pizzicato-Schleichen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,3840,2,"A*,A*+1",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R18,Tuba-Tapsen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,6,"B,B-1,NX,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R19,Scherzo-Holz,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Gegenstimme,3840,11,"A*,A*+1,A*-1,A3",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R19,Scherzo-Holz,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V-,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R20,Mickey-Mousing-Stiche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Stich,7680,3,"A*,B+12,V",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R21,Countdown-Tick,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,4,DR:holz,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R21,Countdown-Tick,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,B,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R22,Walzer (3/4-Zyklus über 4/4),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,2880,1,B,"Akkordwechsel ≥ 1 Takt; Akkordwechsel fallen auf 4/4-Taktgrenzen, der Walzer läuft unabhängig"
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R22,Walzer (3/4-Zyklus über 4/4),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,2880,2,V-,"Akkordwechsel ≥ 1 Takt; Akkordwechsel fallen auf 4/4-Taktgrenzen, der Walzer läuft unabhängig"
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R23,Schneller Walzer im Triolenraster,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,4,"B,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R23,Schneller Walzer im Triolenraster,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,8,V-,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R24,Wiege im 6/8-Gefühl,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R24,Wiege im 6/8-Gefühl,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R25,Triolen-Begleitung (binär),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,12,"A*,A3,V-",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R26,Schlittenschellen-Achtel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,8,DR:schelle,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R27,Schlittengalopp,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,12,DR:schelle,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R27,Schlittengalopp,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,8,"B,B+12,NX,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R28,Festliche Glocken,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,18,"DR:glocke,DR:schelle",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R28,Festliche Glocken,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R29,Festliche Steigerung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,15360,29,"DR:glocke,DR:schelle",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R29,Festliche Steigerung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,15360,15,"B,NX,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R30,Heroischer Auftakt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,5,"A*,V",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R30,Heroischer Auftakt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,5,"DR:pauke,DR:snare",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R31,Choral-Puls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R31,Choral-Puls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,1,B,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R32,Feierliches Bassostinato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,8,"B,B+12,NX,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R33,Pastoraler Bass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,7680,7,"B,B+12,Q,T+12",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R34,Lokomotiv-Ostinato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,7680,24,"B,Q",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R34,Lokomotiv-Ostinato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,7680,12,DR:schelle,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R35,Abenteuer-Trommeln,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,9,"DR:snare,DR:tief",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R36,Sturmwirbel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,7680,33,"DR:becken,DR:pauke",beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R36,Sturmwirbel,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,7680,16,B,beliebiger Akkordwechsel
+docs/research/xmas/canonical/daten/rhythmische_modelle.json,kanonischer Rhythmus,XM-R37,Metallischer Herzschlag,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,4,DR:triangel,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R01,Atemfläche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,7680,1,V,Akkordwechsel nicht öfter als alle 2 Takte
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R02,Spät einsetzende Fläche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Lange Fläche,7680,1,V,Akkordwechsel alle 2 Takte
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R02,Spät einsetzende Fläche,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,1,B,Akkordwechsel alle 2 Takte
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R03,Liegender Bass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,1,B,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R04,Bass mit Auftakt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,3840,2,"B,NX",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R05,Wandernder Bass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,3,"B,NX,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R06,Musette-Bordun,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,1,P,Pedalmodell empfohlen
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R06,Musette-Bordun,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,7680,2,"A*,A3",Pedalmodell empfohlen
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R07,Herzschlag,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,4,DR:fell,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R08,Dorfschritt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R08,Dorfschritt,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R09,Pastorale im 12/8-Gefühl,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R09,Pastorale im 12/8-Gefühl,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V-,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R10,Lyrische Begleitung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,4,"A*,V-",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R11,Hymnenpuls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,4,V,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R12,Schreitbass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,4,"B,NX,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R13,Glockenschläge,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Stich,15360,1,B+12,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R13,Glockenschläge,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,15360,1,A*,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R14,Langsame Wellenarpeggien,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,8,"A*,A1,A2,A3,A4",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R15,Triolische Welle,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,12,"A*,A1,A2,A3,A4",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R16,Harfen-Tupfer,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,7680,3,"A*,A3,A4",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R17,Sanftes Anschwellen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,15360,30,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R18,Ferne Störung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,7680,1,DR:tief,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R18,Ferne Störung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Stich,7680,1,B-12,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R19,Prozession,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,2,DR:tief,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R19,Prozession,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R20,Archaischer Puls 3+3+2,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,6,DR:fell,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R20,Archaischer Puls 3+3+2,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,6,"B,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R21,Trauermarsch,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,5,DR:fell,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R21,Trauermarsch,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R22,Lauernde Lücke,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,6,B,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R23,Achtel-Ostinato,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,8,"B,B+12,NX,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R24,Machina,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,16,"A1,A2,A3",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R25,Reiterpuls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,8,"B,B+12,NX,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R25,Reiterpuls,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,4,"DR:fell,DR:tief",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R26,Heldengeste,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,4,V,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R26,Heldengeste,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,3,"DR:metall,DR:tief",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R27,Marsch,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3840,6,DR:fell,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R27,Marsch,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3840,2,"B,Q",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R27,Marsch,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurze Fläche,3840,2,V-,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R28,Kriegsverdichtung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,15360,23,"DR:fell,DR:tief",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R28,Kriegsverdichtung,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,15360,15,B,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R29,Schmiede 3+2 (5er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,4800,5,"DR:fell,DR:metall",statische oder pedalgebundene Harmonik (Akkordwechsel nicht an den Zyklus koppeln)
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R29,Schmiede 3+2 (5er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,4800,2,B,statische oder pedalgebundene Harmonik (Akkordwechsel nicht an den Zyklus koppeln)
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R30,Schmiede 2+3 (5er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,4800,5,"DR:fell,DR:metall",statische Harmonik
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R30,Schmiede 2+3 (5er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,4800,3,"B,NX",statische Harmonik
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R31,Hinkender Zug (7er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Kurzer Bass,3360,3,"B,Q",statische Harmonik oder Akkordwechsel ≥ 2 Takte
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R31,Hinkender Zug (7er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,3360,3,"DR:fell,DR:tief",statische Harmonik oder Akkordwechsel ≥ 2 Takte
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R32,Hemiolen-Trommel (3er-Zyklus),A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,5760,3,DR:tief,beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R33,Polymeter 3:5,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Drums,2880,3,DR:fell,statische Harmonik
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R33,Polymeter 3:5,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Gegenstimme,4800,2,"A*,A3",statische Harmonik
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R34,Fünfer-Arpeggio,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,2400,5,"A*,A1,A2,A3",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R35,Tropfen,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Tupfer,11520,3,"A*,A2,A3",beliebiger Akkordwechsel
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R36,Sanfter Pendelbass,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Langer Bass,7680,2,"B,Q",Akkordwechsel alle 2 Takte
+docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json,kanonischer Rhythmus,HS-R37,Wiegenfigur,A: relativer Bauplan vollständig; Rollenprojektion gesondert prüfen,Arpeggio,3840,7,"A*,A1,A2,A3",beliebiger Akkordwechsel

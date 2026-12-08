@@ -121,3 +121,8 @@ bleibt die musikalische Abnahme; die technische Prüfung ersetzt ihn nicht.
 ## Cinematic Americana
 
 [americana/README.md](americana/README.md) dokumentiert die unveränderte vollständige kanonische Bibliothek, die unabhängige Bestandsaufnahme und die endgültige Quellenzuordnung. Der eigene Entwicklungsbranch ergänzt Americana als elftes Profil; X-MAS und die bisherigen Referenzen bleiben musikalisch erhalten. Tatsächliche Engine-MIDIs, natürliche Quellverwendung und zurückgestellte Formen sind vom Forschungsarchiv getrennt.
+
+
+## ORCHESTRAL COLOURS – Architektur- und Materialuntersuchung
+
+Der [deutschsprachige Bericht](orchestral-colours/README.md) auf Basis von Runtime 600748d/Abschluss 4478f35 untersucht Piano, differenziertes Blech, Tremolo/Glissando und bibliotheksunabhängige Artikulationssteuerung. Alle elf tatsächlichen Stilprofile und die maßgeblichen Materialquellen sind abgeglichen; ARO einschließlich neun Selections und BBC Pro werden anhand aktueller Herstellerhandbücher von unbestätigten Patch-/Hostannahmen getrennt. Die vom Anwender berichtete deutliche Verbesserung der gemeinsamen Qualitätsrevision ist dokumentiert. **Nur Analyse und Planung; keine Runtime-/GUI-/Katalogänderung, kein neuer Build und keine Implementierungsfreigabe.**

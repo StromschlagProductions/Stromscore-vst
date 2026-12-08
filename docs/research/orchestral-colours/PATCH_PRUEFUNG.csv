@@ -1,0 +1,24 @@
+bibliothek,patch,technik_kandidaten,status,minimum_midi,maximum_midi,middle_c_midi60_name,benutzeroktave,library_transpose,polyphonie_bestaetigt,keyswitch_note_midi,keyswitch_velocity,trigger_modus,cc_nummer,cc_wertbereich,vorlauf_ms_gemessen,keyswitch_haltedauer_ms,auswirkung_auf_gehaltene_noten,gleichzeitige_techniken,eingebaute_verdopplung,ausdruckssteuerung,stop_seek_loop_geprueft,hinweis
+ARO Foundations,High Strings,Long / Con Sord / Tremolo / Spiccato / Pizzicato,praktisch offen,,,,,,,,,,,,,,,,,,,Anwender C2–C6 = MIDI48–96; kein allgemeiner Herstellerumfang
+ARO Foundations,Low Strings,Long / Con Sord / Tremolo / Spiccato / Pizzicato,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Foundations,Horns,Long / Staccatissimo / Marcato / Tenuto / Swells,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Foundations,Trumpets,Long / Staccatissimo / Marcato / Tenuto / Swells,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Foundations,Low Brass,Long / Staccatissimo / Marcato / Tenuto / Swells,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Foundations,High Woods / Low Woods,laut Instrumententabelle,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Selection,Thematic Horns,Performance/Lyrical Legato / Long / Long SFZ / Shorts,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Selection,Thematic Trumpets,Legato / Long / Long SFZ / Shorts,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Selection,Grand Brass Horns/Tuba,8ve Long / Legato / Staccato / Tenuto / Swells,praktisch offen,,,,,,,,,,,,,,,,,,,eingebaute tiefe Tuba
+ARO Selection,Grand Brass Soaring,Soaring Long / Legato,praktisch offen,,,,,,,,,,,,,,,,,,,eingebaute Celli/Oktaven
+ARO Selection,Soaring High Strings,Legato / Long / Short,praktisch offen,,,,,,,,,,,,,,,,,,,
+ARO Selection,Legendary Low Strings,Epic Legato / Long / Staccato / Spiccato,praktisch offen,,,,,,,,,,,,,,,,,,,eingebaute Kontrabass-Unteroktave
+ARO Selection,Wondrous Flutes,Legato / Long / Staccato / Marcato / Mordents,praktisch offen,,,,,,,,,,,,,,,,,,,eingebaute Oktaven / Mehrtonornamente
+ARO Selection,Sparkling Woodwinds,Legato / Long / Staccato,praktisch offen,,,,,,,,,,,,,,,,,,,eingebaute Oktaven
+ARO Selection,Vibrant Reeds,Legato / Long / Staccato / Mordents,praktisch offen,,,,,,,,,,,,,,,,,,,Patchfamilien/Oktaven unterscheiden
+ARO Selection,Mysterious Reeds,Legato / Long / Staccato,praktisch offen,,,,,,,,,,,,,,,,,,,normale/Myst.-Octave unterscheiden
+BBC Pro,Horn Solo/a4,konkret geladenen Patch eintragen,praktisch offen,,,,,,,,,,,,,,,,,,,Handbuch E2–F5
+BBC Pro,Trumpet Solo/a3,konkret geladenen Patch eintragen,praktisch offen,,,,,,,,,,,,,,,,,,,Handbuch E3–C6
+BBC Pro,Trombone Solo/a3 / Bass / Tuba,konkret geladenen Patch eintragen,praktisch offen,,,,,,,,,,,,,,,,,,,siehe Literaturbereiche; keine MIDI-Umrechnung vorausgesetzt
+BBC Pro,Harp,Sustained / Damped / Bisbigliando Trem / Gliss FX,praktisch offen,,,,,,,,,,,,,,,,,,,Gliss-Sampletonvorrat ungeklärt
+BBC Pro,Celeste,Sustained / Damped,praktisch offen,,,,,,,,,,,,,,,,,,,
+BBC Pro,Solo-/Leader-Streicher und Holz,konkret geladenen Patch eintragen,praktisch offen,,,,,,,,,,,,,,,,,,,Mono-Legato pro Patch prüfen
+Frei,Piano des Anwenders,kein Artikulationsmapping vorausgesetzt,praktisch offen,,,,,,,,,,,,,,,,,,,CC1/CC11/Sustain nicht pauschal annehmen
