@@ -1,0 +1,13 @@
+{
+  "source_commit": "988be987a827cd706ad44cf4f4ff13788a88ff6f",
+  "source_tree": "f097f77d8de9a26b1ac2e01e4e1a3037113a86ce",
+  "data_tree": "74aba0548ff0e62c094cd4efb24cc5af7c35503e",
+  "before_commit": "ec88b9ce9877ec92c142482d4102574e23e46ff4",
+  "probe_sha256": {
+    "/tmp/xmas-reference-shore-ec88b9c": "07f43623a839f9e801b0d9bfaef73dfd5b82e8e7f5cd2d6661badcc6506d38c0",
+    "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe": "af583c1350d02998c025a35a62dc6953da22abd4fc2394226ad099ca8fc4def9"
+  },
+  "sanitizer": "g++ -std=c++17 -O1 -g0 -fsanitize=address,undefined -fno-omit-frame-pointer -DSTROMSCORE_DIAGNOSTIC_EVENTS=1 -I <execution-fixture> Tests/XmasTests.cpp; ASAN_OPTIONS=detect_leaks=1:halt_on_error=1 UBSAN_OPTIONS=halt_on_error=1",
+  "sanitized_executable_sha256": "6beb96b1c520c239e844cdd5a73508ec8e53bef890831fc9e545a02e171b7380",
+  "runtime_reference_unchanged": true
+}

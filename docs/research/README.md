@@ -113,3 +113,7 @@ Darstellungen desselben Materials und werden nicht doppelt gezählt.
 Forschungsgrundlage, tatsächlich registrierte Quellen, normale Produktionsnachweise
 und begründet zurückgestellte Verfahren. Der [Hörtest](jerry-goldsmith/HOERTEST.md)
 bleibt die musikalische Abnahme; die technische Prüfung ersetzt ihn nicht.
+
+## X-MAS
+
+`xmas/README.md` verweist auf das vollständig unverändert archivierte Forschungspaket, seine unabhängige Einzelzuordnung und den eigenständigen X-MAS-P1-Entwicklungsstand. Die ursprünglichen MIDI-Beispiele sind keine Laufzeitvorgabe; tatsächliche Engine-Hörvergleiche und zurückgestellte Vorlagen werden getrennt ausgewiesen. AMERICANA bleibt Forschungsausblick.

@@ -1,0 +1,79 @@
+Test project /workspace/work/stromscore-4-build
+      Start  13: Drums
+ 1/34 Test  #13: Drums .............................   Passed    0.08 sec
+      Start  29: MusicalTransitionData
+ 2/34 Test  #29: MusicalTransitionData .............   Passed    2.88 sec
+      Start  42: XmasData
+ 3/34 Test  #42: XmasData ..........................   Passed    0.44 sec
+      Start  43: HarmonicSpans
+ 4/34 Test  #43: HarmonicSpans .....................   Passed    0.01 sec
+      Start  44: XmasProduction
+ 5/34 Test  #44: XmasProduction ....................   Passed    6.23 sec
+      Start 119: ProcessorOwnership
+ 6/34 Test #119: ProcessorOwnership ................   Passed    0.38 sec
+      Start 122: ProcessorState
+ 7/34 Test #122: ProcessorState ....................   Passed    2.25 sec
+      Start 126: ProcessorStylesV4
+ 8/34 Test #126: ProcessorStylesV4 .................   Passed    1.24 sec
+      Start 130: ProcessorCustomStyle
+ 9/34 Test #130: ProcessorCustomStyle ..............   Passed    2.40 sec
+      Start 131: ProcessorDensity
+10/34 Test #131: ProcessorDensity ..................   Passed    0.73 sec
+      Start 132: ProcessorHarmonyLock
+11/34 Test #132: ProcessorHarmonyLock ..............   Passed    0.67 sec
+      Start 133: ProcessorAlternatives
+12/34 Test #133: ProcessorAlternatives .............   Passed    1.13 sec
+      Start 134: ProcessorAlternativesGui
+13/34 Test #134: ProcessorAlternativesGui ..........   Passed    2.93 sec
+      Start 135: ProcessorBassTransitions
+14/34 Test #135: ProcessorBassTransitions ..........   Passed    1.03 sec
+      Start 136: ProcessorRoleReentry
+15/34 Test #136: ProcessorRoleReentry ..............   Passed    0.19 sec
+      Start 137: ProcessorTransport
+16/34 Test #137: ProcessorTransport ................   Passed    0.26 sec
+      Start 138: ProcessorTooltipsGui
+17/34 Test #138: ProcessorTooltipsGui ..............***Failed    0.56 sec
+/workspace/work/stromscore-final/Tests/TooltipPreferenceTests.h:18: !saved.getBoolValue("showTooltips",true)
+
+      Start 139: ProcessorHarmonicResponsiveness
+18/34 Test #139: ProcessorHarmonicResponsiveness ...   Passed    0.64 sec
+      Start 140: ProcessorBarryMorph
+19/34 Test #140: ProcessorBarryMorph ...............   Passed    1.31 sec
+      Start 141: ProcessorMusicalMorphM3
+20/34 Test #141: ProcessorMusicalMorphM3 ...........   Passed    4.38 sec
+      Start 142: ProcessorMusicalMorphM4
+21/34 Test #142: ProcessorMusicalMorphM4 ...........   Passed    4.11 sec
+      Start 143: ProcessorMusicalMorphM5
+22/34 Test #143: ProcessorMusicalMorphM5 ...........   Passed    5.38 sec
+      Start 144: ProcessorXmas
+23/34 Test #144: ProcessorXmas .....................   Passed    4.20 sec
+      Start 145: ProcessorShore
+24/34 Test #145: ProcessorShore ....................   Passed    2.40 sec
+      Start 146: ProcessorMusicalMorphM6
+25/34 Test #146: ProcessorMusicalMorphM6 ...........   Passed    3.11 sec
+      Start 147: ProcessorMusicalOpening
+26/34 Test #147: ProcessorMusicalOpening ...........   Passed    3.43 sec
+      Start 150: ProcessorCustomJam
+27/34 Test #150: ProcessorCustomJam ................   Passed    0.94 sec
+      Start 151: ProcessorCustomJamGui
+28/34 Test #151: ProcessorCustomJamGui .............   Passed   15.07 sec
+      Start 152: ProcessorRevision11Gui
+29/34 Test #152: ProcessorRevision11Gui ............   Passed   94.89 sec
+      Start 153: ProcessorLive
+30/34 Test #153: ProcessorLive .....................   Passed    0.98 sec
+      Start 154: ProcessorExpression
+31/34 Test #154: ProcessorExpression ...............   Passed    0.58 sec
+      Start 155: ProcessorCcOutput
+32/34 Test #155: ProcessorCcOutput .................   Passed    2.49 sec
+      Start 161: ProcessorDrums
+33/34 Test #161: ProcessorDrums ....................   Passed    5.51 sec
+      Start 162: ProcessorDrumGui
+34/34 Test #162: ProcessorDrumGui ..................   Passed    9.39 sec
+
+97% tests passed, 1 tests failed out of 34
+
+Total Test time (real) = 182.25 sec
+
+The following tests FAILED:
+	138 - ProcessorTooltipsGui (Failed)
+Errors while running CTest

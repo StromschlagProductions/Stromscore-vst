@@ -1,11 +1,11 @@
-# Gesicherter Zwischenstand X-MAS P1
+# X-MAS P1 – gesicherter Abschlussstand vor Windows-Abnahme
 
-Eigenständiger Branch `develop/xmas-p1`, Ausgang `4cd8ff4`. Kein offizielles Release verändert.
+Eigenständiger Branch `develop/xmas-p1`, Source `f3d60f1`. Vollständiges Originalarchiv und unabhängiges Inventar bleiben unverändert. Kein offizielles Release verändert.
 
-Die vollständige unabhängige Bestandsaufnahme ist in `docs/research/xmas/TECHNICAL_INVENTORY.json` gesichert; alle Originaldateien bleiben unverändert. Gemeinsame exakte halbtaktige Dauern und ternäre Motiv-Notation sind separat geprüft und in `20225ad` gesichert.
+Angebunden:50 vollständige Harmonien/243 Felder,32 vorberechnete Farbframes,31 vollständige Rhythmusspuren,20 HM/GS-Motive und drei native TU-/AR-Kandidaten,23 räumliche Morphbeziehungen,11 ausdrücklich manuell ladbare Drumspuren. Neun längere Motive und nicht qualifizierte NX-/Nachbar-/GS-/ST-/Drumverträge bleiben vollständig archiviert und zurückgestellt.
 
-Aktuell angebunden: 50 vollständige Harmonien/243 Felder, 16 × zwei vorberechnete Farbframes, 31 vollständige Rhythmusspuren, 20 vollständige HM/GS-Motive. Drei weitere vollständige native TU-/AR-Motivzellen werden gerade angebunden. Neun längere Motive bleiben vollständig zurückgestellt, keine Kürzung auf acht Noten. Exakte zusätzliche Tonmengen: 18 Zwillingsmengen plus der bislang fehlende vollständige 6/9-Klang. 23 räumliche Texturbeziehungen nutzen den vorhandenen Morphing-Performer. Die Forschungs-Pivotketten werden nicht fälschlich als identische vollständige Harmonieverläufe behandelt.
+Die abschließenden Produktionsprüfungen bestätigen150 natürliche Harmonie-Ankerfälle,180 Feldsituationen (alle hörbar),29 tatsächlich ausgeführte Figuren-/Zellquellen, vier HM/GS-Motivquellen und tatsächliche bevorzugte Bass-/AR-Ereignisse auf23 Morphwegen bei UNRUHE0. Die Neun-Akkord-Anzeige wurde korrigiert und in beiden Themes tatsächlich gezeichnet.16 vollständige MIDI-/CC-Live-/Export-Vergleiche bestehen.
 
-Erste Prüfungen: 180 natürliche Produktionssituationen inklusive Y=0/2/5/8/10/12/15/20 %, alle hörbar; 20 tatsächlich ausgeführte Figurenquellen und vier Motivquellen beobachtet. Zwölf Transpositionen, verschiedene Blockgrößen, Swing, 3/8/5/8/7/8-Fallback, manuelle Eingriffe/Follow, Stop/Profilwechsel und allocation-freier Generator geprüft. Erster echter Plugin-Prozessor-Test: 16 vollständige MIDI-/CC-Live-/Export-Vergleiche, Projektzustand/CUSTOM-Migration, beide GUI-Themes bestanden.
+Lokale Kontrolltests:33 von34 Gruppen im ersten Gesamtlauf bestanden; der Tooltip-Dateitest benötigte einen beschreibbaren XDG-Konfigurationspfad der Cloud und bestand im gezielten Wiederholungslauf. Keine Produktänderung dafür. Instrumentierte Kernprüfung und finale Performance-Messungen werden zusammen mit dem finalen Windows-Lauf abschließend in den Rohprotokollen/Abschlussberichten ausgewiesen. Frühere abgebrochene Windows-Läufe sind keine Abnahmen.
 
-Noch offen: Abschlussanbindung nativer Motivzellen, explizite RISS-Abgrenzung zu den vorberechneten Farbframes, vollständige Kontrollgruppen-Neutralität/Performance, gezielte Sanitizer-Prüfung, finaler Windows-Testbuild mit Paketprüfung/pluginval8 und deutscher Höranleitung. Die ersten Messungen sind keine musikalische Hörabnahme. Endgültige Messwerte/Commitidentität werden im Abschlussbericht festgehalten.
+Das finale Installationspaket wird erst nach erfolgreicher Windows-, Paket- und pluginval8-Prüfung geliefert. Danach Entwicklungsstopp zur musikalischen Hörabnahme.
