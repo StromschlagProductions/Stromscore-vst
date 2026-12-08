@@ -11,6 +11,8 @@ def enc(d):return json.dumps(d,ensure_ascii=False,indent=2)+'\n'
 def chord(s):
  c,*bass=s.split('/');r,q=c.split(':');r=int(r);return {(r+i)%12 for i in IV[q]},int(bass[0])if bass else r
 
+sys.path.insert(0,str(ROOT/'scripts/quality'));from coherence import decorate,cpp as coherent_cpp,relations as coherent_relations
+
 def outputs():
  H=read('harmonische_modelle')['modelle'];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive'];MF=read('morphing')['familien']
  cat,prof,arr,notes,tr,ct=[load(n)for n in ('catalog','profiles','arrangements','notes','transitions','chord_types')]
@@ -40,8 +42,8 @@ def outputs():
   if h['zwillinge']:
    t['unrest_colours']=dict(mild_at=.125,strong_at=.425,frames=[dict(types=[exact(c,v['tonklassen'])for c,v in zip(cs,h['zwillinge'][name])],voicings=voices(h['zwillinge'][name]))for name in ('leicht','stark')])
   cat['templates'].append(t);recipe=f'xmas_{n:02}';arr['recipes'].append(dict(id=recipe,arp=['ArpUp','ArpCircle']if h['x']>.5 else['ArpCell','ArpCircle'],bass=['BassHeld','BassHalf']if h['y']<.35 else['BassHalf','BassPulse'],pad='PadHeld',hook=None));arr['bindings'].append(dict(template_id=rid,recipe=recipe));notes['entries'].append(dict(template_id=rid,idea=h['ausdruck']+' '+h['begruendung']+' Source '+h['quellenbezug']+'; constructed; hearing pending.',instruments='External instrumentation; optional celesta/strings, no mandated patch.'))
-  if len(cs)<=8:
-   pedals=h['pedal_tonklassen'];bindings.append(dict(harmony=rid,source=n,pedal=pedals[0]if pedals else -1,high=48+h['pedal_offsets'][1]if len(pedals)>1 else -1,bass_register=48+h['pedal_offsets'][0]-pedals[0]if pedals else 36,bass=[48+c['voicing_bass']for c in cs]))
+  if True:
+   pedals=h['pedal_tonklassen'];bindings.append(dict(harmony=rid,source=n,pedal=pedals[0]if pedals else -1,high=48+h['pedal_offsets'][1]if len(pedals)>1 else -1,bass_register=48+h['pedal_offsets'][0]-pedals[0]if pedals else 36,bass=[48+c['voicing_bass']for c in cs[:8]]))
   harmonies.append(dict(source='XM-'+h['id'],runtime_id=rid,template=t,texture=h['texturprofil'],suggested_rhythms=h['rhythmen'],pedals=h['pedal_tonklassen']))
  prof['profiles'].append(dict(id=9,symbol='xmas',name='X-MAS',harmony_selection_only=False,weights=[],score_pool=[h['runtime_id']for h in harmonies]))
  roles={'Lange Fläche':'harmonyLong','Kurze Fläche':'harmonyShort','Langer Bass':'bassLong','Kurzer Bass':'bassShort','Arpeggio':'movement','Tupfer':'impulse'}
@@ -107,13 +109,14 @@ def outputs():
    pcs,b=chord(c['akkord']);indices=[i for i,n in enumerate(m['noten'])if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz']]
    contexts.append(dict(harmony=sum(1<<p for p in pcs),melodic=sum(1<<p for p in {m['noten'][i]['offset']%12 for i in indices}),bass=b,begin=c['einsatz']*unit,end=(c['einsatz']+c['dauer'])*unit,notes=sum(1<<i for i in indices)))
   motifs.append(dict(id=112000+int(m['id'][1:]),source='XM-'+m['id'],notes=m['noten'],steps=m['laenge_schritte'],unit=unit,xy=m['xy'],dialog=m['rolle']=='Gegenstimme',contexts=contexts,collection=sum(1<<p for p in m['skala_tonklassen'])))
+ decorate(figures,H,M)
  header='// Generated offline by scripts/xmas/build.py; original research remains immutable.\n#pragma once\n#include "LayerPlan.h"\n#include "AuthoredMotifSource.h"\nnamespace stromscore::composition::xmas {\ninline constexpr HarmonicLayerBinding harmonies[]={\n'
  for b in bindings:header+='{'+str(b['harmony'])+','+str(b['source'])+','+str(b['pedal'])+','+str(b['high'])+',-1,0,{},false,0,{},'+str(b['bass_register'])+',{'+','.join(map(str,b['bass']))+'}},\n'
  header+='};\ninline constexpr LayerFigure figures[]={\n'
  for f in figures:
   header+='[]{LayerFigure s;s.id='+str(f['id'])+';s.reference='+json.dumps(f['source'])+';s.part=FigurePart::'+f['part']+';s.period=Tick{'+str(f['period'])+'};s.count='+str(len(f['events']))+';s.y='+str(float(f['y']))+'f;s.z=.1f;'
   for i,e in enumerate(f['events']):header+='s.attacks['+str(i)+']={Tick{'+str(e['at'])+'},Tick{'+str(e['duration'])+'},'+str(e['pitch'])+','+str(e['velocity'])+',PitchReference::'+e['reference']+",{'"+e['function']+"',-1,"+str(e['target'])+'}};'
-  header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
+  header+=coherent_cpp(f);header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
  header+='};\n'
  for m in motifs:header+='inline constexpr AuthoredHarmonyContext context'+str(m['id'])+'[]={'+','.join('{'+str(c['harmony'])+','+str(c['melodic'])+','+str(c['bass'])+',Tick{'+str(c['begin'])+'},Tick{'+str(c['end'])+'},'+str(c['notes'])+'u}'for c in m['contexts'])+'};\n'
  header+='inline constexpr AuthoredMotifSource motifs[]={\n'
@@ -131,6 +134,7 @@ def outputs():
   if(c['root'],c['bass'])!=(d['root'],d['bass']):pairs.append(dict(source=f['id'],from_id=f['von'],to_id=f['nach'],mode='regular',reason='Different first root/bass; preserve regular contextual entry.'));continue
   family=base['id']if b['template']['xyz'][1]>=.25 else second['id']
   tr['applications'].append(dict(id='xmas_'+f['id'],profile='xmas',genre='score',**{'from':a['runtime_id'],'to':b['runtime_id']},family=family));pairs.append(dict(source=f['id'],from_id=f['von'],to_id=f['nach'],mode=family,reason='Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.'))
+ pairs=coherent_relations('xmas',harmonies,figures,MF,tr)
  for obj,key,order,idkey in orders:obj[key].sort(key=lambda row:order.get(row[idkey],len(order)))
  result={'Source/XmasVocabulary.generated.h':header,'data/xmas/vocabulary.json':enc(dict(schema_version=1,harmonies=harmonies,figures=figures,motifs=motifs,drums=drums,deferred_rhythm_lanes=deferred,deferred_motifs=motif_deferred,native_motif_cells=cells,morphing=pairs))}
  drumHeader='// Generated offline source presets: apply only to an explicitly selected user lane.\n#pragma once\n#include "DrumSequencer.h"\nnamespace stromscore::drums {\nstruct AuthoredDrumPreset {const char* name;int length;std::array<uint8_t,32> velocity;};\ninline constexpr AuthoredDrumPreset xmasPresets[]={\n'

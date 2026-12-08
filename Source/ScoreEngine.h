@@ -892,7 +892,7 @@ private:
         if(a.customMorphHold!=b.customMorphHold||a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
         if(a.policy.ownHarmonyPeriod!=b.policy.ownHarmonyPeriod||a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
-            ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount||a.policy.temporalMotifSources!=b.policy.temporalMotifSources||a.policy.authoredXAffinity!=b.policy.authoredXAffinity||a.policy.layers.flexibleRegisters!=b.policy.layers.flexibleRegisters||a.policy.layers.unrestAffinity!=b.policy.layers.unrestAffinity)return false;
+            ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount||a.policy.temporalMotifSources!=b.policy.temporalMotifSources||a.policy.authoredXAffinity!=b.policy.authoredXAffinity||a.policy.layers.flexibleRegisters!=b.policy.layers.flexibleRegisters||a.policy.layers.unrestAffinity!=b.policy.layers.unrestAffinity||a.policy.layers.coherentSources!=b.policy.layers.coherentSources)return false;
         if(a.policy.sequences.bassTransitions!=b.policy.sequences.bassTransitions||a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
             ||a.policy.sequences.count!=b.policy.sequences.count
             ||a.policy.sequences.independentHarmony!=b.policy.sequences.independentHarmony
@@ -1814,13 +1814,13 @@ private:
         if(memo->count<int(memo->authored.size()))memo->authored[memo->count++]={cursor,p.phraseStartTime,p.phraseEndTime,p.phrase,output,result};
         return result;
     }
-    AuthoredMotif authoredMotifUncached(const Pos& p,const Settings& s,int output)const
+    AuthoredMotif authoredMotifUncached(const Pos& p,const Settings& s,int output,bool freshThought=false)const
     {
         if(!authoredMotifs(s))return {};
         const auto& recorded=voice(output).motif.material(motifCatalog);
         // A free prefix is already real material. A newly compatible template
         // cannot retrospectively claim it or splice a different cell into it.
-        if((s.profile==composition::ProfileId::johnWilliams||layerStrategy(s))&&recorded.count&&!recorded.vocabularyId)return {};
+        if((s.profile==composition::ProfileId::johnWilliams||layerStrategy(s))&&recorded.count&&!recorded.vocabularyId&&!freshThought)return {};
         const auto track=outputDescription(s,output).track;composition::RoleNeed need;need.range=track.instrument.range;
         if(!composition::suitable(track,need))return {};
         AuthoredMotif result;float best=1e9f;
@@ -1894,6 +1894,22 @@ private:
         }
         return result;
     }
+    void beginAuthoredThought(const Pos& p,const Settings& s)
+    {
+        if(!s.policy.layers.coherentSources||s.customField||p.time!=p.phraseStartTime)return;
+        for(int output:{OutMelody,OutCounter}){
+            auto& state=voice(output);const auto& memory=state.motif.material(motifCatalog);
+            if(!on[kOutputLayer[output]]||!(output==OutMelody?s.melodyMotif:s.motif)||outputSounding(output)
+                ||!memory.complete||memory.vocabularyId||!state.reprise.establishedAt
+                ||p.time<state.reprise.end+musicaltime::sixteenth*meter.len*s.policy.motif.minimumSilentBars)continue;
+            // A heard and reprised free thought may yield to a genuinely valid
+            // complete authored thought. Never splice into an existing gesture.
+            if(!authoredMotifUncached(p,s,output,true).source)continue;
+            state.motif.clear();state.reprise={};state.recurrence={};state.reservationRecurrence={};state.answer.clear();
+            authoredRhythmCache={};
+        }
+    }
+
     int initialMotifSlots(const Settings& s)const {return authoredMotifs(s)?8:5;}
     musicaltime::Tick initialMotifAt(int i,const Pos& p,const Settings& s,int output)const
     {
@@ -2287,7 +2303,7 @@ private:
         if(!initialise&&independentHarmonyPeriod(s)){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=chordDuration(W().ch[i],musicaltime::sixteenth*meter.len);
             const auto boundary=phraseBegin(phrase);
-            if(boundary<wendungTime+duration){phraseIndex=phrase;return;}
+            if(boundary<wendungTime+duration||(s.policy.layers.coherentSources&&(boundary-wendungTime)%duration!=musicaltime::Tick{})){phraseIndex=phrase;return;}
         }
         // A field interpretation is not a permanent material-retention rule.
         // The existing autonomous phrase choice remains free at its boundary.
@@ -2337,7 +2353,7 @@ private:
         // A composed held line, independent pedal or multi-component object
         // must establish its own authored context, not inherit a partial prefix.
         if(const auto* source=findHarmonyTemplate(w.id))
-            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,w.ch[i].type).heldCount)return false;
+            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,w.ch[i].type).heldCount&&!s.policy.layers.coherentSources)return false;
         const auto layer=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(w.id));
         if(layer.indexed){if(const auto* b=layer.value;b&&(b->pedal>=0||b->highPedal>=0||b->upperRoot>=0||b->stages))return false;}
         else for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];
@@ -2380,7 +2396,11 @@ private:
         if(locked.valid)return false;
         if(independentHarmonyPeriod(s)){
             auto duration=musicaltime::Tick{};for(int i=0;i<W().n;++i)duration+=chordDuration(W().ch[i],musicaltime::sixteenth*meter.len);
-            if(time>=wendungTime+duration){sourceHarmonicMove=false;const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
+            // A short source cycle is not a request for a new autonomous idea.
+            // Reuse the existing phrase-level development deadline, completing
+            // the authored cycle. Live movements below retain their own grid.
+            const bool phraseDue=!s.policy.layers.coherentSources||time>=phraseBegin(phraseOf(wendungTime)+1);
+            if(time>=wendungTime+duration&&phraseDue&&(!s.policy.layers.coherentSources||(!sourceHarmonicMove&&(time-wendungTime)%duration==musicaltime::Tick{}))){sourceHarmonicMove=false;const int previous=current;current=interpretationPick(s,k*7+3);chordBase=0;rememberHarmonicEntry(time,previous,s);wendungTime=time;return true;}
         }
         if ((time == p.phraseStartTime && !(independentHarmonyPeriod(s)&&sourceHarmonicMove)) || ! isChangePoint (p, s)) return false;
         const bool liveMovement=sourceHarmonicMove;
@@ -3942,6 +3962,7 @@ private:
             }
             return;
         }
+        beginAuthoredThought(p,s);
         preparePedal(time,p,s,offset,out);
         prepareSequences(time,s,offset,out);prepareFigureEvent(time,s,offset,out);prepareLeadEvent(time,s,offset,out);
         prepareStockHandover(time,p,s,offset,out);

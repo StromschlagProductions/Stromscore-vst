@@ -27397,7 +27397,126 @@
           ],
           "bass": -21
         }
-      ]
+      ],
+      "unrest_colours": {
+        "mild_at": 0.3,
+        "strong_at": 0.45,
+        "frames": [
+          {
+            "types": [
+              "Min",
+              "Maj",
+              "Min",
+              "Min"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -9,
+                  -5,
+                  0,
+                  7
+                ],
+                "held": [],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -8,
+                  -3,
+                  1,
+                  9
+                ],
+                "held": [],
+                "bass": -27
+              },
+              {
+                "notes": [
+                  -6,
+                  -3,
+                  1,
+                  9
+                ],
+                "held": [
+                  -3,
+                  1,
+                  9
+                ],
+                "bass": -30
+              },
+              {
+                "notes": [
+                  -6,
+                  -2,
+                  3,
+                  10
+                ],
+                "held": [
+                  -6
+                ],
+                "bass": -21
+              }
+            ]
+          },
+          {
+            "types": [
+              "Min",
+              "Maj",
+              "Maj",
+              "Maj"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -9,
+                  -5,
+                  0,
+                  7
+                ],
+                "held": [
+                  -5
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -8,
+                  -3,
+                  1,
+                  9
+                ],
+                "held": [],
+                "bass": -27
+              },
+              {
+                "notes": [
+                  -6,
+                  -2,
+                  1,
+                  10
+                ],
+                "held": [
+                  1
+                ],
+                "bass": -30
+              },
+              {
+                "notes": [
+                  -5,
+                  -2,
+                  3,
+                  10
+                ],
+                "held": [
+                  -2,
+                  10
+                ],
+                "bass": -21
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": 100009,
@@ -28456,7 +28575,131 @@
           ],
           "bass": -24
         }
-      ]
+      ],
+      "unrest_colours": {
+        "mild_at": 0.3,
+        "strong_at": 0.45,
+        "frames": [
+          {
+            "types": [
+              "Maj",
+              "Min",
+              "HalfDim",
+              "Maj"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -7,
+                  -2,
+                  1,
+                  5
+                ],
+                "held": [],
+                "bass": -26
+              },
+              {
+                "notes": [
+                  -7,
+                  0,
+                  2,
+                  8
+                ],
+                "held": [
+                  -7
+                ],
+                "bass": -22
+              },
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              }
+            ]
+          },
+          {
+            "types": [
+              "Maj",
+              "Min",
+              "HalfDim",
+              "Maj"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -7,
+                  -2,
+                  1,
+                  5
+                ],
+                "held": [],
+                "bass": -26
+              },
+              {
+                "notes": [
+                  -7,
+                  0,
+                  2,
+                  8
+                ],
+                "held": [
+                  -7
+                ],
+                "bass": -22
+              },
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": 100019,
@@ -28897,7 +29140,191 @@
           ],
           "bass": -24
         }
-      ]
+      ],
+      "unrest_colours": {
+        "mild_at": 0.3,
+        "strong_at": 0.45,
+        "frames": [
+          {
+            "types": [
+              "Maj",
+              "Min",
+              "Maj",
+              "Add9",
+              "Sus4",
+              "Maj"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -7,
+                  0,
+                  5,
+                  8
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -8,
+                  0,
+                  2,
+                  7
+                ],
+                "held": [
+                  0,
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -10,
+                  0,
+                  2,
+                  7
+                ],
+                "held": [
+                  0,
+                  2,
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -10,
+                  -1,
+                  2,
+                  7
+                ],
+                "held": [
+                  -10,
+                  2,
+                  7
+                ],
+                "bass": -24
+              }
+            ]
+          },
+          {
+            "types": [
+              "Maj",
+              "Min",
+              "Maj",
+              "Add9",
+              "Sus4",
+              "Min"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -7,
+                  0,
+                  5,
+                  8
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -5,
+                  0,
+                  4,
+                  7
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -8,
+                  0,
+                  2,
+                  7
+                ],
+                "held": [
+                  0,
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -10,
+                  0,
+                  2,
+                  7
+                ],
+                "held": [
+                  0,
+                  2,
+                  7
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -10,
+                  -2,
+                  2,
+                  7
+                ],
+                "held": [
+                  -10,
+                  2,
+                  7
+                ],
+                "bass": -24
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": 100023,
@@ -29969,7 +30396,77 @@
           ],
           "bass": -19
         }
-      ]
+      ],
+      "unrest_colours": {
+        "mild_at": 0.3,
+        "strong_at": 0.45,
+        "frames": [
+          {
+            "types": [
+              "Min",
+              "Min"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -9,
+                  -5,
+                  0,
+                  7
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -7,
+                  -4,
+                  0,
+                  5
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -19
+              }
+            ]
+          },
+          {
+            "types": [
+              "Min",
+              "Min"
+            ],
+            "voicings": [
+              {
+                "notes": [
+                  -9,
+                  -5,
+                  0,
+                  7
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -24
+              },
+              {
+                "notes": [
+                  -7,
+                  -4,
+                  0,
+                  5
+                ],
+                "held": [
+                  0
+                ],
+                "bass": -19
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": 100038,
@@ -55331,6 +55828,3310 @@
         8,
         9,
         11
+      ]
+    },
+    {
+      "id": 100025,
+      "symbol": "shoreH25",
+      "name": "HS-H25 – Hobbit-Pastorale",
+      "xyz": [
+        0.92,
+        0.2,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 11
+        },
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 1,
+          "bass": 9
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7
+        },
+        {
+          "root": 2,
+          "type": "Min7",
+          "bars": 1,
+          "bass": 2,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 6,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -25
+        },
+        {
+          "notes": [
+            -3,
+            0,
+            4,
+            9
+          ],
+          "held": [],
+          "bass": -27
+        },
+        {
+          "notes": [
+            -3,
+            0,
+            5,
+            9
+          ],
+          "held": [
+            -3,
+            0,
+            9
+          ],
+          "bass": -31
+        },
+        {
+          "notes": [
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [
+            0
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -7,
+            0,
+            2,
+            9
+          ],
+          "held": [
+            0
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          "held": [
+            2
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100031,
+      "symbol": "shoreH31",
+      "name": "HS-H31 – Verminderte Schlinge",
+      "xyz": [
+        0.22,
+        0.44,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 11,
+          "type": "Dim7",
+          "bars": 1,
+          "bass": 11
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 2,
+          "type": "HalfDim",
+          "bars": 1,
+          "bass": 2,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -10,
+            -7,
+            -1,
+            8
+          ],
+          "held": [],
+          "bass": -25
+        },
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -10,
+            -7,
+            0,
+            8
+          ],
+          "held": [
+            0
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -1,
+            7
+          ],
+          "held": [
+            -10
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100032,
+      "symbol": "shoreH32",
+      "name": "HS-H32 – Edle Trauer",
+      "xyz": [
+        0.37,
+        0.3,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 3,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 3
+        },
+        {
+          "root": 7,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Min",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -9,
+            -5,
+            -2,
+            3
+          ],
+          "held": [],
+          "bass": -21
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            0,
+            2
+          ],
+          "held": [
+            -5
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -2,
+            2
+          ],
+          "held": [
+            -10,
+            -5,
+            2
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100037,
+      "symbol": "shoreH37",
+      "name": "HS-H37 – Sehnsuchtsweite",
+      "xyz": [
+        0.55,
+        0.24,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "MinorAdd9",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj7",
+          "bars": 2,
+          "bass": 8
+        },
+        {
+          "root": 3,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 3
+        },
+        {
+          "root": 10,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 6,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            2
+          ],
+          "held": [
+            2
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            0,
+            7
+          ],
+          "held": [
+            -9,
+            0
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -9,
+            -2,
+            3,
+            7
+          ],
+          "held": [
+            -9,
+            7
+          ],
+          "bass": -21
+        },
+        {
+          "notes": [
+            -9,
+            -2,
+            3,
+            5
+          ],
+          "held": [
+            -9,
+            -2,
+            3
+          ],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -7,
+            -2,
+            2,
+            5
+          ],
+          "held": [
+            -2,
+            5
+          ],
+          "bass": -26
+        }
+      ]
+    },
+    {
+      "id": 100041,
+      "symbol": "shoreH41",
+      "name": "HS-H41 – Hymnische Wärme",
+      "xyz": [
+        0.82,
+        0.3,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 4,
+          "type": "Min",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 2,
+          "type": "Min7",
+          "bars": 1,
+          "bass": 2
+        },
+        {
+          "root": 7,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 2,
+          "bass": 0
+        }
+      ],
+      "period_bars": 8,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -8,
+            -5,
+            -1,
+            7
+          ],
+          "held": [
+            -8,
+            -5,
+            7
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            0
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -10,
+            -7,
+            0,
+            9
+          ],
+          "held": [
+            0
+          ],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -10,
+            0
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -1,
+            7
+          ],
+          "held": [
+            -10,
+            -5,
+            7
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100044,
+      "symbol": "shoreH44",
+      "name": "HS-H44 – Aufbruchsfanfare",
+      "xyz": [
+        0.84,
+        0.54,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 7,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -2,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            -7,
+            5
+          ],
+          "bass": -31
+        },
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            0
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            0,
+            7
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -1,
+            7
+          ],
+          "held": [
+            -10,
+            -5,
+            7
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100045,
+      "symbol": "shoreH45",
+      "name": "HS-H45 – Abgrund-Abstieg",
+      "xyz": [
+        0.18,
+        0.56,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 10,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 10
+        },
+        {
+          "root": 8,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 8
+        },
+        {
+          "root": 7,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 6,
+          "type": "ShoreSet0_6",
+          "bars": 1,
+          "bass": 6,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -17,
+            -12,
+            0,
+            7
+          ],
+          "held": [
+            -12,
+            0
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -19,
+            -14,
+            -2,
+            5
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -21,
+            -16,
+            -4,
+            3
+          ],
+          "held": [],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -22,
+            -17,
+            -5,
+            2
+          ],
+          "held": [],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -18,
+            -12,
+            -6,
+            0
+          ],
+          "held": [],
+          "bass": -30
+        }
+      ]
+    },
+    {
+      "id": 100046,
+      "symbol": "shoreH46",
+      "name": "HS-H46 – Phrygische Drohung",
+      "xyz": [
+        0.12,
+        0.5,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 1
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8
+        },
+        {
+          "root": 7,
+          "type": "DiminishedTriad",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 1,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            5
+          ],
+          "held": [],
+          "bass": -23
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            0,
+            3
+          ],
+          "held": [
+            -4
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -11,
+            -5,
+            -2,
+            1
+          ],
+          "held": [],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -11,
+            -7,
+            -4,
+            1
+          ],
+          "held": [
+            -11,
+            1
+          ],
+          "bass": -23
+        }
+      ]
+    },
+    {
+      "id": 100047,
+      "symbol": "shoreH47",
+      "name": "HS-H47 – Wüstenzug",
+      "xyz": [
+        0.3,
+        0.54,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 1,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Min",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -12,
+            -4,
+            0,
+            5
+          ],
+          "held": [
+            -12,
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            5
+          ],
+          "held": [
+            -4,
+            5
+          ],
+          "bass": -23
+        },
+        {
+          "notes": [
+            -11,
+            -2,
+            1,
+            5
+          ],
+          "held": [
+            -11,
+            1,
+            5
+          ],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            4
+          ],
+          "held": [],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100051,
+      "symbol": "shoreH51",
+      "name": "HS-H51 – Hoffnung im Moll",
+      "xyz": [
+        0.56,
+        0.45,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -4,
+            0,
+            5
+          ],
+          "held": [
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            0,
+            3
+          ],
+          "held": [
+            -4,
+            0
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -7,
+            -2,
+            2,
+            5
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          "held": [
+            2
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100052,
+      "symbol": "shoreH52",
+      "name": "HS-H52 – Fall und Erlösung",
+      "xyz": [
+        0.58,
+        0.57,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Aug",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -8,
+            -4,
+            0,
+            8
+          ],
+          "held": [
+            -8,
+            0
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            9
+          ],
+          "held": [
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            0
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100053,
+      "symbol": "shoreH53",
+      "name": "HS-H53 – Edles Opfer",
+      "xyz": [
+        0.48,
+        0.72,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Min",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            0,
+            8
+          ],
+          "held": [
+            -9,
+            0
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -7,
+            -4,
+            0,
+            8
+          ],
+          "held": [
+            -4,
+            0,
+            8
+          ],
+          "bass": -31
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            0
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -1,
+            7
+          ],
+          "held": [
+            -10,
+            -5,
+            7
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100056,
+      "symbol": "shoreH56",
+      "name": "HS-H56 – Ganztonbund",
+      "xyz": [
+        0.62,
+        0.7,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 2,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 2,
+          "bar_divisor": 2
+        },
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 4,
+          "bar_divisor": 2
+        },
+        {
+          "root": 6,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 6,
+          "bar_divisor": 2
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 3,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -10,
+            -6,
+            2,
+            9
+          ],
+          "held": [],
+          "bass": -22
+        },
+        {
+          "notes": [
+            -8,
+            -4,
+            4,
+            11
+          ],
+          "held": [],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -6,
+            -2,
+            6,
+            13
+          ],
+          "held": [],
+          "bass": -18
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            8,
+            12
+          ],
+          "held": [],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -7,
+            -2,
+            10,
+            14
+          ],
+          "held": [],
+          "bass": -26
+        }
+      ]
+    },
+    {
+      "id": 100057,
+      "symbol": "shoreH57",
+      "name": "HS-H57 – Gefährten-Sammlung",
+      "xyz": [
+        0.76,
+        0.64,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 3,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 3
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -9,
+            -5,
+            -2,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -21
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          "held": [],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100058,
+      "symbol": "shoreH58",
+      "name": "HS-H58 – Reiter im Morgenlicht",
+      "xyz": [
+        0.66,
+        0.76,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 2,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -10,
+            -7,
+            -2,
+            5
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -12,
+            -7,
+            -3,
+            5
+          ],
+          "held": [
+            -7,
+            5
+          ],
+          "bass": -31
+        },
+        {
+          "notes": [
+            -12,
+            -8,
+            -5,
+            7
+          ],
+          "held": [
+            -12
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100059,
+      "symbol": "shoreH59",
+      "name": "HS-H59 – Aufsteigender Bass zum Licht",
+      "xyz": [
+        0.8,
+        0.7,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 4,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 9,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 11,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -8,
+            -5,
+            0,
+            7
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "bass": -27
+        },
+        {
+          "notes": [
+            -7,
+            -2,
+            2,
+            5
+          ],
+          "held": [
+            -7,
+            5
+          ],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -5,
+            -1,
+            2,
+            7
+          ],
+          "held": [
+            2
+          ],
+          "bass": -25
+        },
+        {
+          "notes": [
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100060,
+      "symbol": "shoreH60",
+      "name": "HS-H60 – Hammer-Wechsel",
+      "xyz": [
+        0.06,
+        0.78,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 3,
+          "type": "Min",
+          "bars": 1,
+          "bass": 3,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 1,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [
+            3
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -14,
+            -6,
+            -2,
+            3
+          ],
+          "held": [
+            3
+          ],
+          "bass": -21
+        }
+      ]
+    },
+    {
+      "id": 100061,
+      "symbol": "shoreH61",
+      "name": "HS-H61 – Eisenschritt",
+      "xyz": [
+        0.1,
+        0.7,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 1,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 11,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 11,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -17,
+            -12,
+            0,
+            7
+          ],
+          "held": [
+            -17,
+            -12,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -16,
+            -11,
+            1,
+            8
+          ],
+          "held": [],
+          "bass": -23
+        },
+        {
+          "notes": [
+            -17,
+            -12,
+            0,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -19,
+            -14,
+            -2,
+            5
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -18,
+            -13,
+            -1,
+            6
+          ],
+          "held": [],
+          "bass": -25
+        },
+        {
+          "notes": [
+            -17,
+            -12,
+            0,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100063,
+      "symbol": "shoreH63",
+      "name": "HS-H63 – Dunkler Marsch",
+      "xyz": [
+        0.2,
+        0.76,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 1,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [
+            -12,
+            -5,
+            3
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -12,
+            -4,
+            0,
+            3
+          ],
+          "held": [
+            -12,
+            0,
+            3
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            5
+          ],
+          "held": [
+            -4
+          ],
+          "bass": -23
+        },
+        {
+          "notes": [
+            -13,
+            -5,
+            2,
+            7
+          ],
+          "held": [],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            3,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100065,
+      "symbol": "shoreH65",
+      "name": "HS-H65 – Untergang",
+      "xyz": [
+        0.12,
+        0.96,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 11,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 2,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [
+            0
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -13,
+            -6,
+            -1,
+            2
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -14,
+            -7,
+            -2,
+            1
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -15,
+            -8,
+            -3,
+            0
+          ],
+          "held": [],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100067,
+      "symbol": "shoreH67",
+      "name": "HS-H67 – Belagerung",
+      "xyz": [
+        0.32,
+        0.9,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 6,
+          "type": "DiminishedTriad",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 1,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 2,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -12,
+            -3,
+            0,
+            6
+          ],
+          "held": [
+            -12,
+            0
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            5
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            3
+          ],
+          "held": [],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100068,
+      "symbol": "shoreH68",
+      "name": "HS-H68 – Verzweifelter Widerstand",
+      "xyz": [
+        0.44,
+        0.84,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 2,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            0,
+            3
+          ],
+          "held": [
+            0
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -1,
+            2
+          ],
+          "held": [],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100071,
+      "symbol": "shoreH71",
+      "name": "HS-H71 – Äolische Krönung",
+      "xyz": [
+        0.9,
+        0.9,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            0,
+            3,
+            8
+          ],
+          "held": [
+            0
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -10,
+            -2,
+            5,
+            10
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -8,
+            0,
+            7,
+            12
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            0,
+            9,
+            12
+          ],
+          "held": [
+            0,
+            12
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -8,
+            0,
+            7,
+            12
+          ],
+          "held": [
+            0,
+            12
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
+      "id": 100072,
+      "symbol": "shoreH72",
+      "name": "HS-H72 – Lichtdurchbruch",
+      "xyz": [
+        0.86,
+        0.8,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 4,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 4
+        },
+        {
+          "root": 9,
+          "type": "Min",
+          "bars": 1,
+          "bass": 9
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -5,
+            0,
+            4,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -4,
+            -1,
+            4,
+            8
+          ],
+          "held": [
+            4
+          ],
+          "bass": -20
+        },
+        {
+          "notes": [
+            -3,
+            0,
+            4,
+            9
+          ],
+          "held": [
+            4
+          ],
+          "bass": -27
+        },
+        {
+          "notes": [
+            -3,
+            0,
+            5,
+            9
+          ],
+          "held": [
+            -3,
+            0,
+            9
+          ],
+          "bass": -31
+        },
+        {
+          "notes": [
+            -5,
+            2,
+            7,
+            11
+          ],
+          "held": [],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100078,
+      "symbol": "shoreH78",
+      "name": "HS-H78 – Ahnung",
+      "xyz": [
+        0.22,
+        0.26,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8
+        },
+        {
+          "root": 7,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Min",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            0,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -9,
+            -4,
+            0,
+            8
+          ],
+          "held": [
+            0
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            0
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -10,
+            -5,
+            -2,
+            7
+          ],
+          "held": [
+            -10,
+            -5,
+            7
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100079,
+      "symbol": "shoreH79",
+      "name": "HS-H79 – Trotzige Wacht",
+      "xyz": [
+        0.4,
+        0.58,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 10,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 10,
+          "bar_divisor": 2
+        },
+        {
+          "root": 8,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 8,
+          "bar_divisor": 2
+        },
+        {
+          "root": 8,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 8,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "JGSet0_7",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Min",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -12,
+            -5,
+            0,
+            7
+          ],
+          "held": [],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            3,
+            7
+          ],
+          "held": [
+            -12,
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -14,
+            -7,
+            5,
+            10
+          ],
+          "held": [],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -14,
+            -7,
+            2,
+            10
+          ],
+          "held": [
+            -14,
+            -7,
+            10
+          ],
+          "bass": -26
+        },
+        {
+          "notes": [
+            -16,
+            -9,
+            3,
+            8
+          ],
+          "held": [],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -16,
+            -9,
+            0,
+            8
+          ],
+          "held": [
+            -16,
+            -9,
+            8
+          ],
+          "bass": -28
+        },
+        {
+          "notes": [
+            -17,
+            -10,
+            2,
+            7
+          ],
+          "held": [],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -17,
+            -10,
+            2,
+            10
+          ],
+          "held": [
+            -17,
+            -10,
+            2
+          ],
+          "bass": -29
+        }
+      ]
+    },
+    {
+      "id": 100080,
+      "symbol": "shoreH80",
+      "name": "HS-H80 – Weite der Reiter",
+      "xyz": [
+        0.6,
+        0.66,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 5,
+          "type": "Maj",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 2,
+          "type": "Min",
+          "bars": 1,
+          "bass": 5
+        },
+        {
+          "root": 7,
+          "type": "Sus4",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        },
+        {
+          "root": 7,
+          "type": "Min",
+          "bars": 1,
+          "bass": 7,
+          "bar_divisor": 2
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            7
+          ],
+          "held": [
+            -5,
+            7
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            0,
+            5
+          ],
+          "held": [
+            0
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -7,
+            -3,
+            2,
+            5
+          ],
+          "held": [
+            -7,
+            -3,
+            5
+          ],
+          "bass": -19
+        },
+        {
+          "notes": [
+            -5,
+            0,
+            2,
+            7
+          ],
+          "held": [
+            2
+          ],
+          "bass": -29
+        },
+        {
+          "notes": [
+            -5,
+            -2,
+            2,
+            7
+          ],
+          "held": [
+            -5,
+            2,
+            7
+          ],
+          "bass": -29
+        }
       ]
     }
   ],

@@ -799,7 +799,7 @@
       "guide_motion": "add_remove"
     },
     {
-      "id": "shore_pastoral_motion",
+      "id": "shore_coherent_MF01",
       "operation": "layer_texture",
       "meters": [
         [
@@ -816,12 +816,62 @@
       "bass_cells": [],
       "phase": "scene_phrase",
       "entry": "harmonic_context",
-      "reference": "HS-R08/R22; complete authored bass figures, common performer. No obligatory timeline.",
+      "reference": "Whole researched endpoint rhythm bundles HS-H22 / HS-H24; one harmony and existing source periods. No forced intermediate chain.",
       "layer_states": [
         {
-          "group": 0,
+          "group": 6,
           "sources": [
             0,
+            0,
+            0,
+            0,
+            0,
+            101065,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF02",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H24 / HS-H16; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            101010,
             0,
             0,
             0,
@@ -833,10 +883,210 @@
           ]
         },
         {
-          "group": 0,
+          "group": 14,
           "sources": [
             0,
             0,
+            0,
+            0,
+            101144,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF03",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H16 / HS-H08; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 14,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            101144,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF05",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H27 / HS-H60; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 29,
+          "sources": [
+            0,
+            0,
+            0,
+            101293,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF07",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H32 / HS-H54; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 19,
+          "sources": [
+            0,
+            0,
+            0,
+            101193,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 27,
+          "sources": [
+            0,
+            0,
+            0,
+            101273,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF11",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H41 / HS-H42; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 11,
+          "sources": [
+            0,
+            101111,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 8,
+          "sources": [
+            0,
+            101081,
             0,
             101083,
             0,
@@ -849,7 +1099,7 @@
       ]
     },
     {
-      "id": "xmas_lyrical_motion",
+      "id": "shore_coherent_MF12",
       "operation": "layer_texture",
       "meters": [
         [
@@ -866,12 +1116,12 @@
       "bass_cells": [],
       "phase": "scene_phrase",
       "entry": "harmonic_context",
-      "reference": "XM R03/R33: held -> complete pastoral bass, shared spatial performer, no mandatory chain.",
+      "reference": "Whole researched endpoint rhythm bundles HS-H09 / HS-H62; one harmony and existing source periods. No forced intermediate chain.",
       "layer_states": [
         {
-          "group": 0,
+          "group": 1,
           "sources": [
-            0,
+            101010,
             0,
             0,
             0,
@@ -883,12 +1133,12 @@
           ]
         },
         {
-          "group": 0,
+          "group": 28,
           "sources": [
             0,
             0,
             0,
-            111333,
+            101283,
             0,
             0,
             0,
@@ -899,7 +1149,7 @@
       ]
     },
     {
-      "id": "xmas_celesta_motion",
+      "id": "shore_coherent_MF14",
       "operation": "layer_texture",
       "meters": [
         [
@@ -916,16 +1166,16 @@
       "bass_cells": [],
       "phase": "scene_phrase",
       "entry": "harmonic_context",
-      "reference": "XM R09/R15: complete independent three-eighth cell -> ternary harp figure.",
+      "reference": "Whole researched endpoint rhythm bundles HS-H13 / HS-H22; one harmony and existing source periods. No forced intermediate chain.",
       "layer_states": [
         {
-          "group": 0,
+          "group": 1,
           "sources": [
+            101010,
             0,
             0,
             0,
             0,
-            111094,
             0,
             0,
             0,
@@ -933,7 +1183,837 @@
           ]
         },
         {
-          "group": 0,
+          "group": 6,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            101065,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF19",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H42 / HS-H20; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 8,
+          "sources": [
+            0,
+            101081,
+            0,
+            101083,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF20",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H22 / HS-H21; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 6,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            101065,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF21",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H29 / HS-H36; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 22,
+          "sources": [
+            0,
+            0,
+            0,
+            101223,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF22",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H41 / HS-H44; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 11,
+          "sources": [
+            0,
+            101111,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 26,
+          "sources": [
+            0,
+            101261,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF25",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H01 / HS-H30; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            101010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 22,
+          "sources": [
+            0,
+            0,
+            0,
+            101223,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF26",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H50 / HS-H71; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 27,
+          "sources": [
+            0,
+            0,
+            0,
+            101273,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 28,
+          "sources": [
+            0,
+            0,
+            0,
+            101283,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF28",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H23 / HS-H72; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 14,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            101144,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 11,
+          "sources": [
+            0,
+            101111,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF29",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H31 / HS-H34; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 22,
+          "sources": [
+            0,
+            0,
+            0,
+            101223,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 21,
+          "sources": [
+            0,
+            101211,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_coherent_MF30",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles HS-H47 / HS-H32; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 20,
+          "sources": [
+            0,
+            0,
+            0,
+            101203,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 19,
+          "sources": [
+            0,
+            0,
+            0,
+            101193,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shore_minor_sus_colour",
+      "operation": "colour_voice",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [
+        "Min",
+        "Sus2"
+      ],
+      "guide": [
+        3,
+        2
+      ],
+      "common": [
+        0,
+        7
+      ],
+      "base_selection": "terminal_state",
+      "target_at": 0.5,
+      "coloration": "explicit_with_unrest",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "HS-H04/H15: exact complete equal root/bass/duration timelines; minor third opens to second, common root/fifth.",
+      "guide_motion": "stepwise"
+    },
+    {
+      "id": "xmas_coherent_XF02",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H22 / XM-H28; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 23,
+          "sources": [
+            0,
+            111231,
+            0,
+            111233,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF03",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H06 / XM-H46; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 31,
+          "sources": [
+            0,
+            111311,
+            111312,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF04",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H10 / XM-H36; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 8,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111084,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 19,
+          "sources": [
+            0,
+            111191,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF05",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H11 / XM-H33; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 14,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111144,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF06",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H16 / XM-H48; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 31,
+          "sources": [
+            0,
+            111311,
+            111312,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 28,
+          "sources": [
+            0,
+            111281,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF09",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H21 / XM-H24; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 22,
+          "sources": [
+            0,
+            111221,
+            0,
+            111223,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 11,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            111115,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF10",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H07 / XM-H09; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 15,
           "sources": [
             0,
             0,
@@ -949,7 +2029,7 @@
       ]
     },
     {
-      "id": "americana_lyrical_motion",
+      "id": "xmas_coherent_XF11",
       "operation": "layer_texture",
       "meters": [
         [
@@ -966,12 +2046,12 @@
       "bass_cells": [],
       "phase": "scene_phrase",
       "entry": "harmonic_context",
-      "reference": "AM R02/R05: held -> complete pastoral bass, shared spatial performer, no mandatory chain.",
+      "reference": "Whole researched endpoint rhythm bundles XM-H14 / XM-H17; one harmony and existing source periods. No forced intermediate chain.",
       "layer_states": [
         {
-          "group": 0,
+          "group": 1,
           "sources": [
-            0,
+            111010,
             0,
             0,
             0,
@@ -983,11 +2063,61 @@
           ]
         },
         {
-          "group": 0,
+          "group": 14,
           "sources": [
             0,
             0,
-            121052,
+            0,
+            0,
+            111144,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF13",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H04 / XM-H18; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 31,
+          "sources": [
+            0,
+            111311,
+            111312,
             0,
             0,
             0,
@@ -999,7 +2129,7 @@
       ]
     },
     {
-      "id": "americana_celesta_motion",
+      "id": "xmas_coherent_XF14",
       "operation": "layer_texture",
       "meters": [
         [
@@ -1016,10 +2146,974 @@
       "bass_cells": [],
       "phase": "scene_phrase",
       "entry": "harmonic_context",
-      "reference": "AM R08/R11: sparse individual piano tones -> complete piano texture.",
+      "reference": "Whole researched endpoint rhythm bundles XM-H29 / XM-H45; one harmony and existing source periods. No forced intermediate chain.",
       "layer_states": [
         {
-          "group": 0,
+          "group": 23,
+          "sources": [
+            0,
+            111231,
+            0,
+            111233,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 28,
+          "sources": [
+            0,
+            111281,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF18",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H38 / XM-H44; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 36,
+          "sources": [
+            0,
+            0,
+            0,
+            111363,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 30,
+          "sources": [
+            0,
+            111301,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF19",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H41 / XM-H48; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 34,
+          "sources": [
+            0,
+            0,
+            0,
+            111343,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 28,
+          "sources": [
+            0,
+            111281,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF20",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H31 / XM-H46; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 14,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111144,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 31,
+          "sources": [
+            0,
+            111311,
+            111312,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF21",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H08 / XM-H14; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 15,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111154,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF23",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H02 / XM-H23; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            111010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 15,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111154,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF24",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H19 / XM-H34; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 14,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111144,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 8,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            111084,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "xmas_coherent_XF26",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles XM-H15 / XM-H24; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 4,
+          "sources": [
+            0,
+            0,
+            111042,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 11,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            111115,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF01",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H05 / AM-H22; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            121010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 13,
+          "sources": [
+            0,
+            0,
+            0,
+            121133,
+            121134,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF02",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H01 / AM-H14; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 2,
+          "sources": [
+            121020,
+            0,
+            121022,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 11,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121114,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF03",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H09 / AM-H35; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 2,
+          "sources": [
+            121020,
+            0,
+            121022,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 12,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121124,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF05",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H06 / AM-H21; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 10,
+          "sources": [
+            0,
+            121101,
+            121102,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 9,
+          "sources": [
+            0,
+            0,
+            0,
+            121093,
+            121094,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF08",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H21 / AM-H70; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 9,
+          "sources": [
+            0,
+            0,
+            0,
+            121093,
+            121094,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 38,
+          "sources": [
+            0,
+            121381,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF09",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H18 / AM-H15; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 11,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121114,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 9,
+          "sources": [
+            0,
+            0,
+            0,
+            121093,
+            121094,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF10",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H12 / AM-H22; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 2,
+          "sources": [
+            121020,
+            0,
+            121022,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 13,
+          "sources": [
+            0,
+            0,
+            0,
+            121133,
+            121134,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF11",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H38 / AM-H70; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 11,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121114,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 38,
+          "sources": [
+            0,
+            121381,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF12",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H33 / AM-H60; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 12,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121124,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 28,
+          "sources": [
+            0,
+            121281,
+            121282,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF13",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H52 / AM-H61; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 32,
+          "sources": [
+            0,
+            0,
+            0,
+            121323,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 39,
+          "sources": [
+            121390,
+            0,
+            121392,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF15",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H05 / AM-H36; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 1,
+          "sources": [
+            121010,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 11,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121114,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF17",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H33 / AM-H32; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 12,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121124,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 8,
           "sources": [
             0,
             0,
@@ -1031,15 +3125,301 @@
             0,
             0
           ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF18",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H55 / AM-H58; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 32,
+          "sources": [
+            0,
+            0,
+            0,
+            121323,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
         },
         {
-          "group": 0,
+          "group": 29,
+          "sources": [
+            0,
+            121291,
+            0,
+            121293,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF19",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H58 / AM-H69; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 29,
+          "sources": [
+            0,
+            121291,
+            0,
+            121293,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 39,
+          "sources": [
+            121390,
+            0,
+            121392,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF22",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H20 / AM-H18; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 15,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121154,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 11,
           "sources": [
             0,
             0,
             0,
             0,
             121114,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF23",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H13 / AM-H42; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 16,
+          "sources": [
+            0,
+            121161,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 37,
+          "sources": [
+            121370,
+            0,
+            121372,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF25",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H22 / AM-H45; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 13,
+          "sources": [
+            0,
+            0,
+            0,
+            121133,
+            121134,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 26,
+          "sources": [
+            0,
+            121261,
+            0,
+            121263,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "americana_coherent_AF30",
+      "operation": "layer_texture",
+      "meters": [
+        [
+          4,
+          4
+        ]
+      ],
+      "colours": [],
+      "guide": [],
+      "common": [],
+      "base_selection": "fraction",
+      "target_at": 0.5,
+      "coloration": "source",
+      "bass_cells": [],
+      "phase": "scene_phrase",
+      "entry": "harmonic_context",
+      "reference": "Whole researched endpoint rhythm bundles AM-H49 / AM-H61; one harmony and existing source periods. No forced intermediate chain.",
+      "layer_states": [
+        {
+          "group": 15,
+          "sources": [
+            0,
+            0,
+            0,
+            0,
+            121154,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": 39,
+          "sources": [
+            121390,
+            0,
+            121392,
+            0,
+            0,
             0,
             0,
             0,
@@ -1539,412 +3919,428 @@
       "family": "augmented_added_seventh"
     },
     {
-      "id": "shore_texture_H26_H42",
+      "id": "shore_coherent_MF01",
       "profile": "howardShore",
       "genre": "score",
-      "from": 100026,
-      "to": 100042,
-      "family": "shore_pastoral_motion"
+      "from": 100022,
+      "to": 100024,
+      "family": "shore_coherent_MF01"
     },
     {
-      "id": "shore_texture_H13_H40",
+      "id": "shore_coherent_MF02",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100024,
+      "to": 100016,
+      "family": "shore_coherent_MF02"
+    },
+    {
+      "id": "shore_coherent_MF03",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100016,
+      "to": 100008,
+      "family": "shore_coherent_MF03"
+    },
+    {
+      "id": "shore_coherent_MF05",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100027,
+      "to": 100060,
+      "family": "shore_coherent_MF05"
+    },
+    {
+      "id": "shore_coherent_MF07",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100032,
+      "to": 100054,
+      "family": "shore_coherent_MF07"
+    },
+    {
+      "id": "shore_coherent_MF11",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100041,
+      "to": 100042,
+      "family": "shore_coherent_MF11"
+    },
+    {
+      "id": "shore_coherent_MF12",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100009,
+      "to": 100062,
+      "family": "shore_coherent_MF12"
+    },
+    {
+      "id": "shore_coherent_MF14",
       "profile": "howardShore",
       "genre": "score",
       "from": 100013,
-      "to": 100040,
-      "family": "shore_pastoral_motion"
+      "to": 100022,
+      "family": "shore_coherent_MF14"
     },
     {
-      "id": "xmas_XF01",
-      "profile": "xmas",
+      "id": "shore_coherent_MF19",
+      "profile": "howardShore",
       "genre": "score",
-      "from": 110003,
-      "to": 110014,
-      "family": "xmas_celesta_motion"
+      "from": 100042,
+      "to": 100020,
+      "family": "shore_coherent_MF19"
     },
     {
-      "id": "xmas_XF02",
+      "id": "shore_coherent_MF20",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100022,
+      "to": 100021,
+      "family": "shore_coherent_MF20"
+    },
+    {
+      "id": "shore_coherent_MF21",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100029,
+      "to": 100036,
+      "family": "shore_coherent_MF21"
+    },
+    {
+      "id": "shore_coherent_MF22",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100041,
+      "to": 100044,
+      "family": "shore_coherent_MF22"
+    },
+    {
+      "id": "shore_coherent_MF25",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100001,
+      "to": 100030,
+      "family": "shore_coherent_MF25"
+    },
+    {
+      "id": "shore_coherent_MF26",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100050,
+      "to": 100071,
+      "family": "shore_coherent_MF26"
+    },
+    {
+      "id": "shore_coherent_MF28",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100023,
+      "to": 100072,
+      "family": "shore_coherent_MF28"
+    },
+    {
+      "id": "shore_coherent_MF29",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100031,
+      "to": 100034,
+      "family": "shore_coherent_MF29"
+    },
+    {
+      "id": "shore_coherent_MF30",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100047,
+      "to": 100032,
+      "family": "shore_coherent_MF30"
+    },
+    {
+      "id": "shore_minor_sus_colour",
+      "profile": "howardShore",
+      "genre": "score",
+      "from": 100004,
+      "to": 100015,
+      "family": "shore_minor_sus_colour"
+    },
+    {
+      "id": "xmas_coherent_XF02",
       "profile": "xmas",
       "genre": "score",
       "from": 110022,
       "to": 110028,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF02"
     },
     {
-      "id": "xmas_XF03",
+      "id": "xmas_coherent_XF03",
       "profile": "xmas",
       "genre": "score",
       "from": 110006,
       "to": 110046,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF03"
     },
     {
-      "id": "xmas_XF04",
+      "id": "xmas_coherent_XF04",
       "profile": "xmas",
       "genre": "score",
       "from": 110010,
       "to": 110036,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF04"
     },
     {
-      "id": "xmas_XF05",
+      "id": "xmas_coherent_XF05",
       "profile": "xmas",
       "genre": "score",
       "from": 110011,
       "to": 110033,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF05"
     },
     {
-      "id": "xmas_XF06",
+      "id": "xmas_coherent_XF06",
       "profile": "xmas",
       "genre": "score",
       "from": 110016,
       "to": 110048,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF06"
     },
     {
-      "id": "xmas_XF07",
-      "profile": "xmas",
-      "genre": "score",
-      "from": 110025,
-      "to": 110044,
-      "family": "xmas_lyrical_motion"
-    },
-    {
-      "id": "xmas_XF09",
+      "id": "xmas_coherent_XF09",
       "profile": "xmas",
       "genre": "score",
       "from": 110021,
       "to": 110024,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF09"
     },
     {
-      "id": "xmas_XF10",
+      "id": "xmas_coherent_XF10",
       "profile": "xmas",
       "genre": "score",
       "from": 110007,
       "to": 110009,
-      "family": "xmas_celesta_motion"
+      "family": "xmas_coherent_XF10"
     },
     {
-      "id": "xmas_XF11",
+      "id": "xmas_coherent_XF11",
       "profile": "xmas",
       "genre": "score",
       "from": 110014,
       "to": 110017,
-      "family": "xmas_celesta_motion"
+      "family": "xmas_coherent_XF11"
     },
     {
-      "id": "xmas_XF12",
-      "profile": "xmas",
-      "genre": "score",
-      "from": 110001,
-      "to": 110007,
-      "family": "xmas_celesta_motion"
-    },
-    {
-      "id": "xmas_XF13",
+      "id": "xmas_coherent_XF13",
       "profile": "xmas",
       "genre": "score",
       "from": 110004,
       "to": 110018,
-      "family": "xmas_celesta_motion"
+      "family": "xmas_coherent_XF13"
     },
     {
-      "id": "xmas_XF14",
+      "id": "xmas_coherent_XF14",
       "profile": "xmas",
       "genre": "score",
       "from": 110029,
       "to": 110045,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF14"
     },
     {
-      "id": "xmas_XF16",
-      "profile": "xmas",
-      "genre": "score",
-      "from": 110036,
-      "to": 110042,
-      "family": "xmas_lyrical_motion"
-    },
-    {
-      "id": "xmas_XF17",
-      "profile": "xmas",
-      "genre": "score",
-      "from": 110042,
-      "to": 110038,
-      "family": "xmas_lyrical_motion"
-    },
-    {
-      "id": "xmas_XF18",
+      "id": "xmas_coherent_XF18",
       "profile": "xmas",
       "genre": "score",
       "from": 110038,
       "to": 110044,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF18"
     },
     {
-      "id": "xmas_XF19",
+      "id": "xmas_coherent_XF19",
       "profile": "xmas",
       "genre": "score",
       "from": 110041,
       "to": 110048,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF19"
     },
     {
-      "id": "xmas_XF20",
+      "id": "xmas_coherent_XF20",
       "profile": "xmas",
       "genre": "score",
       "from": 110031,
       "to": 110046,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF20"
     },
     {
-      "id": "xmas_XF21",
+      "id": "xmas_coherent_XF21",
       "profile": "xmas",
       "genre": "score",
       "from": 110008,
       "to": 110014,
-      "family": "xmas_celesta_motion"
+      "family": "xmas_coherent_XF21"
     },
     {
-      "id": "xmas_XF23",
+      "id": "xmas_coherent_XF23",
       "profile": "xmas",
       "genre": "score",
       "from": 110002,
       "to": 110023,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF23"
     },
     {
-      "id": "xmas_XF24",
+      "id": "xmas_coherent_XF24",
       "profile": "xmas",
       "genre": "score",
       "from": 110019,
       "to": 110034,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF24"
     },
     {
-      "id": "xmas_XF25",
-      "profile": "xmas",
-      "genre": "score",
-      "from": 110046,
-      "to": 110047,
-      "family": "xmas_lyrical_motion"
-    },
-    {
-      "id": "xmas_XF26",
+      "id": "xmas_coherent_XF26",
       "profile": "xmas",
       "genre": "score",
       "from": 110015,
       "to": 110024,
-      "family": "xmas_lyrical_motion"
+      "family": "xmas_coherent_XF26"
     },
     {
-      "id": "americana_AF01",
+      "id": "americana_coherent_AF01",
       "profile": "americana",
       "genre": "score",
       "from": 120005,
       "to": 120022,
-      "family": "americana_celesta_motion"
+      "family": "americana_coherent_AF01"
     },
     {
-      "id": "americana_AF02",
+      "id": "americana_coherent_AF02",
       "profile": "americana",
       "genre": "score",
       "from": 120001,
       "to": 120014,
-      "family": "americana_celesta_motion"
+      "family": "americana_coherent_AF02"
     },
     {
-      "id": "americana_AF03",
+      "id": "americana_coherent_AF03",
       "profile": "americana",
       "genre": "score",
       "from": 120009,
       "to": 120035,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF03"
     },
     {
-      "id": "americana_AF05",
+      "id": "americana_coherent_AF05",
       "profile": "americana",
       "genre": "score",
       "from": 120006,
       "to": 120021,
-      "family": "americana_celesta_motion"
+      "family": "americana_coherent_AF05"
     },
     {
-      "id": "americana_AF06",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120025,
-      "to": 120050,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF08",
+      "id": "americana_coherent_AF08",
       "profile": "americana",
       "genre": "score",
       "from": 120021,
       "to": 120070,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF08"
     },
     {
-      "id": "americana_AF09",
+      "id": "americana_coherent_AF09",
       "profile": "americana",
       "genre": "score",
       "from": 120018,
       "to": 120015,
-      "family": "americana_celesta_motion"
+      "family": "americana_coherent_AF09"
     },
     {
-      "id": "americana_AF10",
+      "id": "americana_coherent_AF10",
       "profile": "americana",
       "genre": "score",
       "from": 120012,
       "to": 120022,
-      "family": "americana_celesta_motion"
+      "family": "americana_coherent_AF10"
     },
     {
-      "id": "americana_AF11",
+      "id": "americana_coherent_AF11",
       "profile": "americana",
       "genre": "score",
       "from": 120038,
       "to": 120070,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF11"
     },
     {
-      "id": "americana_AF12",
+      "id": "americana_coherent_AF12",
       "profile": "americana",
       "genre": "score",
       "from": 120033,
       "to": 120060,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF12"
     },
     {
-      "id": "americana_AF13",
+      "id": "americana_coherent_AF13",
       "profile": "americana",
       "genre": "score",
       "from": 120052,
       "to": 120061,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF13"
     },
     {
-      "id": "americana_AF14",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120009,
-      "to": 120010,
-      "family": "americana_celesta_motion"
-    },
-    {
-      "id": "americana_AF15",
+      "id": "americana_coherent_AF15",
       "profile": "americana",
       "genre": "score",
       "from": 120005,
       "to": 120036,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF15"
     },
     {
-      "id": "americana_AF16",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120045,
-      "to": 120028,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF17",
+      "id": "americana_coherent_AF17",
       "profile": "americana",
       "genre": "score",
       "from": 120033,
       "to": 120032,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF17"
     },
     {
-      "id": "americana_AF18",
+      "id": "americana_coherent_AF18",
       "profile": "americana",
       "genre": "score",
       "from": 120055,
       "to": 120058,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF18"
     },
     {
-      "id": "americana_AF19",
+      "id": "americana_coherent_AF19",
       "profile": "americana",
       "genre": "score",
       "from": 120058,
       "to": 120069,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF19"
     },
     {
-      "id": "americana_AF20",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120056,
-      "to": 120063,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF21",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120029,
-      "to": 120057,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF22",
+      "id": "americana_coherent_AF22",
       "profile": "americana",
       "genre": "score",
       "from": 120020,
       "to": 120018,
-      "family": "americana_celesta_motion"
+      "family": "americana_coherent_AF22"
     },
     {
-      "id": "americana_AF23",
+      "id": "americana_coherent_AF23",
       "profile": "americana",
       "genre": "score",
       "from": 120013,
       "to": 120042,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF23"
     },
     {
-      "id": "americana_AF24",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120028,
-      "to": 120052,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF25",
+      "id": "americana_coherent_AF25",
       "profile": "americana",
       "genre": "score",
       "from": 120022,
       "to": 120045,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF25"
     },
     {
-      "id": "americana_AF27",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120042,
-      "to": 120064,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF28",
-      "profile": "americana",
-      "genre": "score",
-      "from": 120023,
-      "to": 120039,
-      "family": "americana_lyrical_motion"
-    },
-    {
-      "id": "americana_AF30",
+      "id": "americana_coherent_AF30",
       "profile": "americana",
       "genre": "score",
       "from": 120049,
       "to": 120061,
-      "family": "americana_lyrical_motion"
+      "family": "americana_coherent_AF30"
     }
   ]
 }

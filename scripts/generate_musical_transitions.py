@@ -141,10 +141,10 @@ def _validate(d,hd=None):
   if f['operation']=='layer_texture':
    sources=layer_sources(a['profile'])
    for st in f['layer_states']:
-    require(st['group']==0 or any(v.get('group')==st['group'] for v in sources.values()),'unknown coordinated layer group')
+    require(st['group']==0 or any(v.get('bundle',v.get('group'))==st['group'] for v in sources.values()),'unknown coordinated layer group')
     for role,ref in zip(LAYER_ROLES,st['sources']):
      require(ref==0 or ref in sources and sources[ref]['part']==role,'unknown or role-incompatible layer source')
-     if ref and st['group']:require(sources[ref].get('group',0) in (0,st['group']),'conflicting layer groups')
+     if ref and st['group']:require(sources[ref].get('bundle',sources[ref].get('group',0)) in (0,st['group']),'conflicting layer groups')
 
   if f['operation'] in ('articulation','texture','sequence_texture','layer_texture'):
    x,y=[t['chords'][0] for t in ends];bass=lambda c:c['root'] if c['bass'] is None else c['bass']

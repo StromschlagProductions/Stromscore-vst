@@ -183,6 +183,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     if(!musicalMorphPoint||*musicalMorphPoint!=point){musicalMorphPoint=point;musicalMorphPending=true;}
     if(locked.valid||!musicalMorphPending)return false;
     if(!chase&&!isChangePoint(locate(time),s))return false;
+    if(s.policy.layers.coherentSources)musicalMorph.layerDirty=0x1ffu; // Re-evaluate the texture at the existing user deadline, not at a later cell boundary.
     musicalMorphPending=false;
     float t=0;const int corridor=morphCorridor(s,t);const auto old=musicalMorph;
     if(firstInput&&corridor&&interpretation.valid&&interpretationFocus()){

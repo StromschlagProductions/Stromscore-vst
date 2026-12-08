@@ -8,6 +8,8 @@ def read(n):return json.loads((DATA/(n+'.json')).read_text(encoding='utf-8'))
 def load(n):return json.loads((ROOT/'data/harmony'/(n+'.json')).read_text(encoding='utf-8'))
 def enc(d):return json.dumps(d,ensure_ascii=False,indent=2)+'\n'
 
+sys.path.insert(0,str(ROOT/'scripts/quality'));from coherence import decorate,cpp as coherent_cpp,relations as coherent_relations
+
 def outputs():
  H=read('harmonische_modelle')['modelle'];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive'];MF=read('morphing')['familien']
  cat,prof,arr,notes,tr,ct=[load(n)for n in ('catalog','profiles','arrangements','notes','transitions','chord_types')]
@@ -118,13 +120,14 @@ def outputs():
    pcs,b=chord(c['akkord']);indices=[i for i,n in enumerate(m['noten'])if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz']]
    contexts.append(dict(harmony=sum(1<<p for p in pcs),melodic=sum(1<<p for p in {m['noten'][i]['offset']%12 for i in indices}),bass=b,begin=c['einsatz']*unit,end=(c['einsatz']+c['dauer'])*unit,notes=sum(1<<i for i in indices)))
   motifs.append(dict(id=122000+int(m['id'][1:]),source='AM-'+m['id'],notes=m['noten'],steps=m['laenge_schritte'],unit=unit,xy=m['xy'],dialog=m['rolle']=='Gegenstimme',contexts=contexts,collection=sum(1<<p for p in m['skala_tonklassen'])))
+ decorate(figures,H,M)
  header='// Generated offline by scripts/americana/build.py; original research remains immutable.\n#pragma once\n#include "LayerPlan.h"\n#include "AuthoredMotifSource.h"\nnamespace stromscore::composition::americana {\ninline constexpr HarmonicLayerBinding harmonies[]={\n'
  for b in bindings:header+='{'+str(b['harmony'])+','+str(b['source'])+','+str(b['pedal'])+','+str(b['high'])+',-1,0,{},false,0,{},'+str(b['bass_register'])+',{'+','.join(map(str,b['bass']))+'}},\n'
  header+='};\ninline constexpr LayerFigure figures[]={\n'
  for f in figures:
   header+='[]{LayerFigure s;s.id='+str(f['id'])+';s.reference='+json.dumps(f['source'])+';s.part=FigurePart::'+f['part']+';s.period=Tick{'+str(f['period'])+'};s.count='+str(len(f['events']))+';s.y='+str(float(f['y']))+'f;s.z=.1f;'
   for i,e in enumerate(f['events']):header+='s.attacks['+str(i)+']={Tick{'+str(e['at'])+'},Tick{'+str(e['duration'])+'},'+str(e['pitch'])+','+str(e['velocity'])+',PitchReference::'+e['reference']+",{'"+e['function']+"',-1,"+str(e['target'])+'}};'
-  header+='s.unrestLow='+str(float(f.get('unrest_low',0)))+'f;s.unrestHigh='+str(float(f.get('unrest_high',1)))+'f;s.unrestBase='+str(f.get('unrest_base',0))+';';header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
+  header+='s.unrestLow='+str(float(f.get('unrest_low',0)))+'f;s.unrestHigh='+str(float(f.get('unrest_high',1)))+'f;s.unrestBase='+str(f.get('unrest_base',0))+';';header+=coherent_cpp(f);header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
  header+='};\n'
  for m in motifs:header+='inline constexpr AuthoredHarmonyContext context'+str(m['id'])+'[]={'+','.join('{'+str(c['harmony'])+','+str(c['melodic'])+','+str(c['bass'])+',Tick{'+str(c['begin'])+'},Tick{'+str(c['end'])+'},'+str(c['notes'])+'u}'for c in m['contexts'])+'};\n'
  header+='inline constexpr AuthoredMotifSource motifs[]={\n'
@@ -142,6 +145,7 @@ def outputs():
   if(c['root'],c['bass'])!=(d['root'],d['bass']):pairs.append(dict(source=f['id'],from_id=f['von'],to_id=f['nach'],mode='regular',reason='Different first root/bass; preserve regular contextual entry.'));continue
   family=base['id']if b['template']['xyz'][1]>=.25 else second['id']
   tr['applications'].append(dict(id='americana_'+f['id'],profile='americana',genre='score',**{'from':a['runtime_id'],'to':b['runtime_id']},family=family));pairs.append(dict(source=f['id'],from_id=f['von'],to_id=f['nach'],mode=family,reason='Whole source timelines retain actual harmonic entry; spatial texture adds complete figure without two compositions.'))
+ pairs=coherent_relations('americana',harmonies,figures,MF,tr)
  for obj,key,order,idkey in orders:obj[key].sort(key=lambda row:order.get(row[idkey],len(order)))
  result={'Source/AmericanaVocabulary.generated.h':header,'data/americana/vocabulary.json':enc(dict(schema_version=1,harmonies=harmonies,figures=figures,motifs=motifs,drums=drums,deferred_rhythm_lanes=deferred,deferred_motifs=motif_deferred,native_motif_cells=cells,rhythmic_twins=twin_records,morphing=pairs))}
  drumHeader='// Generated offline source presets: apply only to an explicitly selected user lane.\n#pragma once\n #include "XmasDrums.generated.h"\nnamespace stromscore::drums {\ninline constexpr AuthoredDrumPreset americanaPresets[]={\n'

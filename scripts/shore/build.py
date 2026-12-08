@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic offline Shore projection. Original archive remains byte-identical."""
 from pathlib import Path
-import sys,json,collections
+import sys,json,collections,copy
 sys.path.insert(0,str(Path(__file__).parent));from audit import IV,ROOT,DIR,DATA,read,chord
 
 def encoded(v):return json.dumps(v,ensure_ascii=False,indent=2)+'\n'
@@ -11,16 +11,27 @@ def write(path,text):
  if '--check'in sys.argv:assert p.read_text(encoding='utf-8')==text,'stale '+path
  else:p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text,encoding='utf-8')
 
+sys.path.insert(0,str(ROOT/'scripts/quality'));from coherence import decorate,cpp as coherent_cpp,relations as coherent_relations
+from shore_colours import frames as colour_frames
+
 def outputs():
  inventory=json.loads((DIR/'TECHNICAL_INVENTORY.json').read_text(encoding='utf-8'));available={r['id'][3:]for r in inventory['records']if r['category']=='harmony'and r['status']=='bounded_projection'}
- D=read('harmonische_modelle');H=[h for h in D['modelle']if h['id']in available];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive']
- cat=load('catalog');prof=load('profiles');arr=load('arrangements');notes=load('notes');tr=load('transitions');types=load('chord_types')['types']
+ D=read('harmonische_modelle');H=[h for h in D['modelle']if h['id']not in ('H64','H66')];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive']
+ cat=load('catalog');prof=load('profiles');arr=load('arrangements');notes=load('notes');tr=load('transitions');ct=load('chord_types');types=ct['types']
  orders=[(obj,key,{row[idkey]:i for i,row in enumerate(obj[key])},idkey)for obj,key,idkey in [(cat,'sources','id'),(cat,'templates','id'),(prof,'profiles','id'),(arr,'recipes','id'),(arr,'bindings','template_id'),(notes,'entries','template_id'),(tr,'families','id'),(tr,'applications','id')]]
  # Remove only this generator's own projection before rebuilding.
  cat['templates']=[h for h in cat['templates']if not h['symbol'].startswith('shoreH')];cat['sources']=[s for s in cat['sources']if s['id']!='shore_phase2']
  arr['recipes']=[s for s in arr['recipes']if not s['id'].startswith('shore_')];arr['bindings']=[s for s in arr['bindings']if not 100000<s['template_id']<100081];notes['entries']=[s for s in notes['entries']if not 100000<s['template_id']<100081];prof['profiles']=[p for p in prof['profiles']if p['symbol']!='howardShore'];tr['applications']=[a for a in tr['applications']if a['profile']!='howardShore'];tr['families']=[f for f in tr['families']if not f['id'].startswith('shore_')]
  shapes=collections.defaultdict(list)
  for t in types:shapes[tuple(sorted(n%12 for n in t['intervals']))].append(t['id'])
+ # Existing finite chord renderer; append only exact missing <=5-tone definitions.
+ for h in H:
+  for cs in [h['akkorde']]+colour_frames(h):
+   for c in cs:
+    pcs=tuple(sorted((p-c['grundton'])%12 for p in c['tonklassen']))
+    if pcs in shapes:continue
+    assert 1<=len(pcs)<=5
+    sym='ShoreSet'+'_'.join(map(str,pcs));ct['types'].append(dict(id=sym,value=len(ct['types']),suffix='['+','.join(map(str,pcs))+']',minor=3 in pcs and 4 not in pcs,intervals=list(pcs)));shapes[pcs].append(sym)
  preferred={'M':'Maj','m':'Min','5':'Power5','sus2':'Sus2','sus4':'Sus4','add9':'Add9','madd9':'MinorAdd9','maj7':'Maj7','m7':'Min7','7sus4':'Sus4Dom7','o':'Dim','o7':'Dim7','ø7':'HalfDim7','m6':'Min6','M6':'Six','mMaj7':'MinMaj7','aug':'Aug'}
  def exact(c):
   candidates=shapes[tuple(sorted((p-c['grundton'])%12 for p in c['tonklassen']))];wanted=preferred.get(c['qualitaet']);return wanted if wanted in candidates else candidates[0]
@@ -33,7 +44,10 @@ def outputs():
    pitches=[p-12 for p in c['voicing_ober']];previous={p-12 for p in cs[i-1]['voicing_ober']}
    # Hold only physical common notes; this is a preference/ownership contract, not harmonic vocabulary protection.
    voicings.append(dict(notes=pitches,held=sorted(set(pitches)&previous),bass=c['voicing_bass']-12))
-  t=dict(id=rid,symbol=f'shoreH{n:02}',name=f'HS-{h["id"]} – {h["name"]}',xyz=[h['x'],h['y'],.1],genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref='shore_phase2',chords=[dict(root=c['grundton'],type=exact(c),bars=c['dauer_viertel']//4,bass=c['bass_tonklasse'])for c in cs],period_bars=int(h['periode_takte']),coloration='flexible',voicings=voicings)
+  t=dict(id=rid,symbol=f'shoreH{n:02}',name=f'HS-{h["id"]} – {h["name"]}',xyz=[h['x'],h['y'],.1],genres=['score'],tonality=dict(center_pc=0,mode='automatic'),source_ref='shore_phase2',chords=[dict(root=c['grundton'],type=exact(c),bars=c['dauer_viertel']//4 if c['dauer_viertel']%4==0 else c['dauer_viertel']//2,bass=c['bass_tonklasse'],**({'bar_divisor':2}if c['dauer_viertel']%4 else{}))for c in cs],period_bars=int(h['periode_takte']),coloration='flexible',voicings=voicings)
+  fs=colour_frames(h)
+  if fs:
+   t['unrest_colours']=dict(mild_at=.3,strong_at=.45,frames=[dict(types=[exact(c)for c in cs2],voicings=[dict(notes=[p-12 for p in c['voicing_ober']],held=sorted({p-12 for p in c['voicing_ober']}&{p-12 for p in cs2[i-1]['voicing_ober']}),bass=c['voicing_bass']-12)for i,c in enumerate(cs2)])for cs2 in fs])
   cat['templates'].append(t);recipe=f'shore_{n:02}';bright=h['x']>.65;active=h['y']>.4
   arr['recipes'].append(dict(id=recipe,arp=['ArpUp','ArpCircle']if bright else['ArpCell','ArpCircle'],bass=['BassHeld','BassHalf']if not active else['BassHalf','BassPulse'],pad='PadHeld',hook=None));arr['bindings'].append(dict(template_id=rid,recipe=recipe));notes['entries'].append(dict(template_id=rid,idea=h['ausdruck']+' '+h['begruendung']+' Source '+h['quellenbezug']+'; constructed, hearing pending.',instruments='External instrumentation; source voicing fits by whole octave displacement.'))
   pedals=h['pedal_tonklassen'];bindings.append(dict(harmony=rid,source=n,pedal=pedals[0]if pedals else -1,high=48+h['pedal_offsets'][1]if len(pedals)>1 else -1,bass_register=48+h['pedal_offsets'][0]-pedals[0]if pedals else 36,bass=[48+c['voicing_bass']for c in cs]))
@@ -72,31 +86,32 @@ def outputs():
  for m in M:
   why=[]
   if len(m['noten'])>8:why.append('Exceeds eight-note immutable motif memory; complete form deferred.')
-  if m['raster_pro_takt']!=16:why.append('Triplet authored-motif entry is not implemented.')
+
   if m['rolle']not in ('Hauptmelodie','Gegenstimme'):why.append('Explicit '+m['rolle']+' role is not converted into HM/GS.')
-  contexts=[]
+  contexts=[];unit=3840//m['raster_pro_takt']
   try:
    for c in m['stuetzakkorde']:
     pcs,b=chord(c['akkord']);melodic={n['offset']%12 for n in m['noten']if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz']}
-    contexts.append(dict(harmony=sum(1<<p for p in pcs),melodic=sum(1<<p for p in melodic),bass=b,begin=c['einsatz']*240,end=(c['einsatz']+c['dauer'])*240,notes=sum(1<<i for i,n in enumerate(m['noten'])if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz'])))
+    contexts.append(dict(harmony=sum(1<<p for p in pcs),melodic=sum(1<<p for p in melodic),bass=b,begin=c['einsatz']*unit,end=(c['einsatz']+c['dauer'])*unit,notes=sum(1<<i for i,n in enumerate(m['noten'])if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz'])))
   except KeyError:why.append('Unsupported exact source chord')
-  if any('tt'in c['akkord']for c in m['stuetzakkorde']):why.append('Tritone dyad context not imported into harmonic pool.')
+
   if why:motif_deferred.append(dict(id='HS-'+m['id'],reason=' '.join(why)));continue
-  motifs.append(dict(id=102000+int(m['id'][1:]),source='HS-'+m['id'],notes=m['noten'],steps=m['laenge_schritte'],xy=m['xy'],dialog=m['rolle']=='Gegenstimme',contexts=contexts,collection=sum(1<<p for p in m['skala_tonklassen'])))
+  motifs.append(dict(id=102000+int(m['id'][1:]),source='HS-'+m['id'],notes=m['noten'],steps=m['laenge_schritte'],unit=unit,xy=m['xy'],dialog=m['rolle']=='Gegenstimme',contexts=contexts,collection=sum(1<<p for p in m['skala_tonklassen'])))
  # Existing finite layer performer, no separate Shore clock or composition engine.
+ decorate(figures,H,M)
  header='// Generated offline by scripts/shore/build.py; original research remains immutable.\n#pragma once\n#include "LayerPlan.h"\n#include "AuthoredMotifSource.h"\nnamespace stromscore::composition::shore {\ninline constexpr HarmonicLayerBinding harmonies[]={\n'
  for b in bindings:header+='{'+str(b['harmony'])+','+str(b['source'])+','+str(b['pedal'])+','+str(b['high'])+',-1,0,{},false,0,{},'+str(b['bass_register'])+',{'+','.join(map(str,b['bass']))+'}},\n'
  header+='};\ninline constexpr LayerFigure figures[]={\n'
  for f in figures:
   header+='[]{LayerFigure s;s.id='+str(f['id'])+';s.reference='+json.dumps(f['source'])+';s.part=FigurePart::'+f['part']+';s.period=Tick{'+str(f['period'])+'};s.count='+str(len(f['events']))+';s.y='+str(float(f['y']))+'f;s.z=.1f;'
   for i,e in enumerate(f['events']):header+='s.attacks['+str(i)+']={Tick{'+str(e['at'])+'},Tick{'+str(e['duration'])+'},'+str(e['pitch'])+','+str(e['velocity'])+',PitchReference::'+e['reference']+",{'A',-1}};"
-  header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
+  header+=coherent_cpp(f);header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
  header+='};\n'
  for m in motifs:
   header+='inline constexpr AuthoredHarmonyContext context'+str(m['id'])+'[]={'+','.join('{'+str(c['harmony'])+','+str(c['melodic'])+','+str(c['bass'])+',Tick{'+str(c['begin'])+'},Tick{'+str(c['end'])+'},'+str(c['notes'])+'u}'for c in m['contexts'])+'};\n'
  header+='inline constexpr AuthoredMotifSource motifs[]={\n'
  for m in motifs:
-  header+='[]{AuthoredMotifSource s{};s.id='+str(m['id'])+';s.num=s.den=4;s.steps='+str(m['steps'])+';s.count='+str(len(m['notes']))+';s.x='+str(m['xy'][0])+'f;s.y='+str(m['xy'][1])+'f;s.z=.1f;s.dialogOnly='+str(m['dialog']).lower()+';s.contexts=context'+str(m['id'])+';s.contextCount='+str(len(m['contexts']))+';s.collectionMask='+str(m['collection'])+'u;'
+  header+='[]{AuthoredMotifSource s{};s.id='+str(m['id'])+';s.num=s.den=4;s.steps='+str(m['steps'])+';s.count='+str(len(m['notes']))+';s.unit=Tick{'+str(m['unit'])+'};s.x='+str(m['xy'][0])+'f;s.y='+str(m['xy'][1])+'f;s.z=.1f;s.dialogOnly='+str(m['dialog']).lower()+';s.contexts=context'+str(m['id'])+';s.contextCount='+str(len(m['contexts']))+';s.collectionMask='+str(m['collection'])+'u;'
   for i,n in enumerate(m['notes']):header+='s.pitches['+str(i)+']='+str(48+n['offset'])+';s.at['+str(i)+']='+str(n['einsatz'])+';s.lengths['+str(i)+']='+str(n['dauer'])+';'
   header+='return s;}(),\n'
  header+='};\n}\n'
@@ -105,7 +120,7 @@ def outputs():
  for i,a in enumerate(runtime):
   for b in runtime[i+1:]:
    ca,cb=a['template']['chords'],b['template']['chords'];family=None
-   if len(ca)==len(cb)and all((c['root'],c['bass'],c['bars'])==(d['root'],d['bass'],d['bars'])for c,d in zip(ca,cb)):
+   if len(ca)==len(cb)and all((c['root'],c['bass'],c['bars'],c.get('bar_divisor',1))==(d['root'],d['bass'],d['bars'],d.get('bar_divisor',1))for c,d in zip(ca,cb)):
     for f in tr['families']:
      if f['operation']!='colour_voice' or len(f['colours'])!=2:continue
      for x,y in [(a,b),(b,a)]:
@@ -123,9 +138,10 @@ def outputs():
    a=next(v for v in runtime if v['source']=='HS-'+x);b=next(v for v in runtime if v['source']=='HS-'+y)
    ca,cb=a['template']['chords'][0],b['template']['chords'][0]
    if (ca['root'],ca['bass'])==(cb['root'],cb['bass']):tr['applications'].append(dict(id='shore_texture_'+x+'_'+y,profile='howardShore',genre='score',**{'from':a['runtime_id'],'to':b['runtime_id']},family=base['id']));pairs.append(('HS-'+x,'HS-'+y,base['id']))
+ pairs=coherent_relations('howardShore',runtime,figures,read('morphing')['familien'],tr)
  for obj,key,order,idkey in orders:obj[key].sort(key=lambda row:order.get(row[idkey],len(order)))
  result={'Source/ShoreVocabulary.generated.h':header,'data/shore/vocabulary.json':encoded(dict(schema_version=1,harmonies=runtime,figures=figures,motifs=motifs,deferred_rhythm_lanes=deferred,deferred_motifs=motif_deferred,morphing=pairs))}
- for name,d in [('catalog',cat),('profiles',prof),('arrangements',arr),('notes',notes),('transitions',tr)]:result['data/harmony/'+name+'.json']=encoded(d)
+ for name,d in [('catalog',cat),('profiles',prof),('arrangements',arr),('notes',notes),('transitions',tr),('chord_types',ct)]:result['data/harmony/'+name+'.json']=encoded(d)
  print('Shore:',len(H),'harmonies,',len(figures),'complete rhythm lanes,',len(motifs),'complete motifs,',len(pairs),'morph relations')
  return result
 if __name__=='__main__':

@@ -13,9 +13,12 @@ struct LayerFigure {
  // F/U are valid only in one of these authored harmonic objects, not globally.
  unsigned context[2]{};int group=0;bool heldCycle=false;std::array<int,4> harmonicReferences{};
  float unrestLow=0.f,unrestHigh=1.f;int unrestBase=0; // Optional exact prepared event-list variant.
+ // Optional source-bundle/colour preferences; do not alter the performed cell identity.
+ int bundle=0;float x=.5f;
  bool bassDegrees=false; // explicit source degrees relative to the authored inversion bass
 };
 inline bool valid(const LayerFigure& s) {
+ if(s.bundle<0||!std::isfinite(s.x)||s.x<0||s.x>1)return false;
  if(!std::isfinite(s.unrestLow)||!std::isfinite(s.unrestHigh)||s.unrestLow<0||s.unrestHigh>1||s.unrestLow>=s.unrestHigh)return false;
  if(!s.reference||s.id<=0||s.count<1||s.count>64||s.period<Tick{1}||s.xLow<0||s.xHigh>1||s.xLow>s.xHigh)return false;
  for(int i=0;i<s.count;++i){const auto& a=s.attacks[i];if(a.at<Tick{}||a.duration<Tick{1}||(i&&a.at<s.attacks[i-1].at)||a.velocity<1||a.velocity>127)return false;
@@ -63,6 +66,7 @@ struct LayerPolicy {
  bool flexibleRegisters=false; // Authored geometry preferred; use the existing valid voicing plan when unavailable.
  musicaltime::Tick shortHarmonyMaxDuration=3*musicaltime::sixteenth,shortBassMaxDuration=musicaltime::quarter;
  musicaltime::Tick impulseMaxDuration=3*musicaltime::sixteenth; // Role interpretation; external pitch/polyphony limits still apply.
+ bool coherentSources=false; // Authored bundles, colour affinity and entry register continuity.
  float unrestAffinity=.64f; // Zero for rhythm vocabularies without authored Z anchors.
 };
 }

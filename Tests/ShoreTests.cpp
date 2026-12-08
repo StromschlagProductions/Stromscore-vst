@@ -39,9 +39,9 @@ static Result render(Settings s,int block,int quarters=64,bool moving=false){
 static Settings setting(float x,float y,float z){Settings s;selectStyle(s,ProfileId::howardShore);s.x=x;s.y=y;s.z=z;s.seed=23;s.key=0;s.melody=true;s.melodyMotif=true;s.motif=true;s.automaticDevelopment=true;s.change=ChangeBeat;return s;}
 int main(int argc,char** argv){NoDenormals denormals;
  ExecutionTestAccess::rootBassContract();
- for(const auto& source:shore::motifs){MotifFigure figure;figure.count=source.count;for(int i=0;i<figure.count;++i)figure.notes[i]={musicaltime::sixteenth*source.at[i],musicaltime::sixteenth*source.lengths[i],source.pitches[i]-source.pitches[0],64};
+ for(const auto& source:shore::motifs){MotifFigure figure;figure.count=source.count;for(int i=0;i<figure.count;++i)figure.notes[i]={source.unit*source.at[i],source.unit*source.lengths[i],source.pitches[i]-source.pitches[0],64};
   CHECK(ExecutionTestAccess::original(source,figure));figure.notes[0].at+=musicaltime::sixteenth;CHECK(!ExecutionTestAccess::original(source,figure));}
- CHECK(compositionProfiles.size()==11&&customStyleIndex==10);CHECK(wendungCount(GenreScore,ProfileId::howardShore)==51);
+ CHECK(compositionProfiles.size()==11&&customStyleIndex==10);CHECK(wendungCount(GenreScore,ProfileId::howardShore)==78);
  for(const auto& f:shore::figures)CHECK(valid(f));for(const auto& m:shore::motifs){CHECK(m.count>0&&m.count<=8&&m.contextCount>0);for(int i=0;i<m.contextCount;++i)CHECK(m.contexts[i].harmony);}
  // Source functions address the exact authored voicing; additional melody permissions are local.
  for(const auto& m:shore::motifs)for(int key=0;key<12;++key){

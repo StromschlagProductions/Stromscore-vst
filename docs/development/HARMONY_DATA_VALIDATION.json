@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "templates": 575,
-  "chord_types": 94,
+  "templates": 602,
+  "chord_types": 95,
   "profiles": 11,
   "pools": {
     "score": 48,
@@ -118,10 +118,10 @@
   ],
   "duplicate_policy": "warning only; preserve IDs, entry phase and independent strategies",
   "source_sha256": {
-    "chord_types.json": "bec45eb635348f3dd7cecc5b2b2dc5d51d69aa5f5455c8a201a05ce43527fa12",
-    "catalog.json": "8ec76bcde5a247099eb5dd560a1e2e5ab169f93b8cca068855f33bc09efb3e0d",
-    "arrangements.json": "d80987e2da018adc169a10708143d458dd95809eb1ae5aecc254d2c9486a788a",
-    "profiles.json": "679395ed7d65b444ff09957bba6d1f8171ed2034716e174de398b299efe5dca6",
-    "notes.json": "be699914c7d3d1be33979dbe873452d646c420bda1e2574e639231d6285ab21d"
+    "chord_types.json": "d40c9f78584e7c007ef6c662116a68bb6dcf1d4cca17a0d1c65204d69722cfc8",
+    "catalog.json": "3fe0b345ad75c86e342121118b5440c9c4e61f67675522757a6c1df0530c28df",
+    "arrangements.json": "69d71cb2f1dc27b376f4775a18e4ec99bc75a11abae29d509d5447bd73591f5e",
+    "profiles.json": "a1ea862c0fe4fe4eea4df17b3e36c21157a8cdb638aa59f1db9d4d8fa0ba7c53",
+    "notes.json": "5b9e6b21b0b4a3bd8ca1e6c651e3f82d9d10ff52d6874c876c996cd640b960eb"
   }
 }
