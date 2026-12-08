@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="9"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="765a1f6c736e"
+	time="31"
+	timestamp="2026-12-08T12:10:49"
+	>
+	<testcase name="Drums" classname="Drums" time="0.0696862" status="run">
+		<properties/>
+		<system-out>Drums: exact timing, block independence, presets, duplicates, edits, ownership and transport passed
+</system-out>
+	</testcase>
+	<testcase name="XmasData" classname="XmasData" time="0.497119" status="run">
+		<properties/>
+		<system-out>..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.392s
+
+OK
+</system-out>
+	</testcase>
+	<testcase name="HarmonicSpans" classname="HarmonicSpans" time="0.00752759" status="run">
+		<properties/>
+		<system-out>Exact half-bar timeline/slot boundaries in 4/4,3/8,5/8,7/8,3/4,6/8; invalid spans rejected; ternary authored units preserved
+</system-out>
+	</testcase>
+	<testcase name="XmasProduction" classname="XmasProduction" time="7.15528" status="run">
+		<properties/>
+		<system-out>Natural exact-anchor source cases=150 (50 harmonies, original/mild/strong Z), source cells=111010,111020,111022,111032,111042,111075,111094,111115,111134,111144,111154,111191,111213,111221,111223,111231,111233,111242,111244,111251,111301,111311,111312,111333,111343,111363,113001,113004, motif sources=112007,112018,112025,
+Natural UNRUHE0 morph paths=23 preferred actual bass attacks=538 preferred actual AR attacks=1207
+actual figure IDs=111010,111022,111032,111042,111075,111084,111094,111104,111115,111134,111144,111154,111164,111191,111213,111221,111231,111233,111242,111244,111251,111281,111301,111311,111312,111333,111343,111363,113001,113004, actual motif IDs=112007,112018,112025,112027,
+X-MAS natural production grid: 180 positions, all audible; quiet=15 actual rhythm figures=30 actual motif sources=4 roles=3764,14709,1034,4494,6339,5683,587,315,707,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTooltipsGui" classname="ProcessorTooltipsGui" time="2.15402" status="run">
+		<properties/>
+		<system-out>Tooltip preference: both themes, immediate hide, XY/dialog filtering, shared instances, process/disk persistence and project independence passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorXmas" classname="ProcessorXmas" time="4.27801" status="run">
+		<properties/>
+		<system-out>X-MAS real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorShore" classname="ProcessorShore" time="2.44594" status="run">
+		<properties/>
+		<system-out>Shore real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrums" classname="ProcessorDrums" time="5.68268" status="run">
+		<properties/>
+		<system-out>Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrumGui" classname="ProcessorDrumGui" time="9.33005" status="run">
+		<properties/>
+		<system-out>Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+</system-out>
+	</testcase>
+</testsuite>

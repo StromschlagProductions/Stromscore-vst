@@ -22,5 +22,5 @@ for p in sorted(root.glob('*.mid')):
 (out/'EVENT_SUMMARY.json').write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 with zipfile.ZipFile(out/'XMAS_P1_LISTENING.zip','w',zipfile.ZIP_DEFLATED)as z:
  for p in sorted(out.iterdir()):
-  if p.suffix=='.mid'or p.name in('HOERANLEITUNG.txt','EVENT_SUMMARY.json'):z.write(p,p.name)
+  if p.suffix=='.mid'or p.name in('HOERANLEITUNG.txt','EVENT_SUMMARY.json','MIDI_EXAMPLES.md'):z.write(p,p.name)
 print(len(records),'actual exported SMF files; all balanced; total notes',sum(r['note_ons']for r in records))

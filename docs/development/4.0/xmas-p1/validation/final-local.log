@@ -1,0 +1,23 @@
+Test project /workspace/work/stromscore-4-build
+    Start  13: Drums
+1/9 Test  #13: Drums ............................   Passed    0.07 sec
+    Start  42: XmasData
+2/9 Test  #42: XmasData .........................   Passed    0.50 sec
+    Start  43: HarmonicSpans
+3/9 Test  #43: HarmonicSpans ....................   Passed    0.01 sec
+    Start  44: XmasProduction
+4/9 Test  #44: XmasProduction ...................   Passed    7.16 sec
+    Start 138: ProcessorTooltipsGui
+5/9 Test #138: ProcessorTooltipsGui .............   Passed    2.15 sec
+    Start 144: ProcessorXmas
+6/9 Test #144: ProcessorXmas ....................   Passed    4.28 sec
+    Start 145: ProcessorShore
+7/9 Test #145: ProcessorShore ...................   Passed    2.45 sec
+    Start 161: ProcessorDrums
+8/9 Test #161: ProcessorDrums ...................   Passed    5.68 sec
+    Start 162: ProcessorDrumGui
+9/9 Test #162: ProcessorDrumGui .................   Passed    9.33 sec
+
+100% tests passed out of 9
+
+Total Test time (real) =  31.63 sec
