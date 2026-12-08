@@ -14,6 +14,7 @@ Produktquelle `1a5a358` (Branch `develop/howard-shore-p1`), 2026-12-08. Keine mu
 | Transport | Stop/Restart, Seek/Loop und Profilwechsel; eindeutige physische Notenbilanz |
 | Swing und Blockgrößen | Determinismus; 64/1024-Sample-Vergleiche; 3/8, 5/8, 7/8 ohne Umdeutung des 4/4-Quellvertrags |
 | Tatsächlicher Plugin-Prozessor | 16 MIDI+CC-Live-/Export-Paare mit Swing 0/60 %, 32 Takte je Fall; keine C++-/C-Heap-Allokation im geprüften processBlock-Pfad |
+| Bestehende Integration | Sechs zusätzliche Prozessorgruppen für State, StylesV4, CUSTOM, JAM, LIVE und M6 bestehen; separate Policy-Prüfung besteht |
 | Oberfläche/Zustand | Auswahl Shore/CUSTOM; Projekt-Roundtrip; alte CUSTOM=8-Zustände nach CUSTOM=9; GUI in beiden Themes |
 | ASan/UBSan | Gesamter gezielter ShoreTests-Pfad mit Adresse/Undefined-Sanitizer und Leakprüfung bestanden; kein Ersatz für sämtliche GUI-Sanitizer-Tests |
 | Bisherige Musik | 32 MIDI-/CC-Digestpaare aller acht alten Stile unverändert; vier CUSTOM-Kontrollen mit direktem bytegleichem Ereignisvergleich |
@@ -22,4 +23,6 @@ Produktquelle `1a5a358` (Branch `develop/howard-shore-p1`), 2026-12-08. Keine mu
 
 Lokale Rohprotokolle: `validation/local/`. Performance-Rohdaten, Budgetüberschreitungen und Grenzen: `performance/PERFORMANCE.md`. Geswingte Ereignisse dürfen beim Vergleich unterschiedlicher Blockpartitionen höchstens um ein Sample abweichen, sofern ihr 960-PPQ-Zeitpunkt und alle MIDI-Daten identisch sind; keine willkürliche Zeittoleranz.
 
-Windows-Validierung läuft unter https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48011730257. Ihr Abschluss wird getrennt dokumentiert. Bis dahin werden weder pluginval-Erfolg noch ein installierbares Paket behauptet.
+Windows-Validierung läuft unter https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48013093380. Ihr Abschluss wird getrennt dokumentiert. Bis dahin werden weder pluginval-Erfolg noch ein installierbares Paket behauptet.
+
+Zwei alte reine Zählannahmen wurden auf neun Profile bzw. zehn Selektoreinträge einschließlich CUSTOM aktualisiert. Ein vorzeitig gestarteter lokaler Testaufruf während des Linkens war nicht ausführbar und wurde erst nach vollständigem Bau gewertet. Endgültig 6/6 ausführbare Integrationsgruppen bestanden. Zwei frühere Windows-Vorläufer wurden vor einer fertigen Paketprüfung abgebrochen; sie gelten nicht als erfolgreiche Builds. Der endgültige Windows-Commit 5d9e716 besitzt denselben Source-/Data-Tree wie die lokal gemessene Quelle 1a5a358.

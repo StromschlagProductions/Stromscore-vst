@@ -1,0 +1,17 @@
+Test project /workspace/work/stromscore-4-build
+    Start 119: ProcessorState
+1/6 Test #119: ProcessorState ...................   Passed    2.15 sec
+    Start 123: ProcessorStylesV4
+2/6 Test #123: ProcessorStylesV4 ................   Passed    1.25 sec
+    Start 127: ProcessorCustomStyle
+3/6 Test #127: ProcessorCustomStyle .............   Passed    2.36 sec
+    Start 142: ProcessorMusicalMorphM6
+4/6 Test #142: ProcessorMusicalMorphM6 ..........   Passed    3.12 sec
+    Start 146: ProcessorCustomJam
+5/6 Test #146: ProcessorCustomJam ...............   Passed    0.90 sec
+    Start 149: ProcessorLive
+6/6 Test #149: ProcessorLive ....................   Passed    0.98 sec
+
+100% tests passed out of 6
+
+Total Test time (real) =  10.76 sec
