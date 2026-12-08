@@ -1,0 +1,17 @@
+{
+  "runtime_commit": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+  "source_tree": "eea87a92a4342fce7e09f9bcbe97f75579d29670",
+  "data_tree": "6b82fea28c21f913ef27b4f8913b064efc9e0c93",
+  "baseline": "397b6d1",
+  "windows_run": 48097701315,
+  "binaries": {
+    "before": {
+      "path": "/tmp/quality-reference-397b6d1",
+      "sha256": "f12f87993d0c308690009d269188af9dbe545e80bcfa5da3a0bdcc2fcac3e205"
+    },
+    "after": {
+      "path": "/workspace/work/stromscore-4-build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "sha256": "60139c95d7b571c2e9f35d5e9ff78a04ab165640c1fa5bcded2b486f16c5ca89"
+    }
+  }
+}

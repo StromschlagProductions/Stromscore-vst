@@ -24,3 +24,9 @@ Gezielte Zielkontext-, Quellen-/CUSTOM-Vertrags-, vollständige Zyklus-/Phrasen-
 ## Finaler Runtime-Stand 600748d
 
 Runtime und Daten sind eingefroren; der Windows-DEV-Prüflauf 48097701315 baut genau diesen Commit. Lokal sind 19/19 gezielte CTest-Gruppen und die gezielte ASan-/UBSan-Regression bestanden. 18 reale Prozessor-A/B-MIDIs wurden unabhängig zurückgelesen. Die korrigierte 66+66-Diagnosematrix ist vollständig; autorisierte obere Shore-Pedale werden getrennt von fremden alten Harmonieclaims ausgewertet. PERFORMANCE/Windows-Ergebnisse sind zum Zeitpunkt dieses Sicherungscommits noch ausstehend und werden nicht als bestanden behauptet.
+
+## Ergänzende Messungen abgeschlossen
+
+32 alte Profilpaare mit identischem MIDI-/CC-Digest, vier vollständige bytegleiche CUSTOM/M6.2-Ereignisströme und 18 deterministische revidierte 128-Takt-Szenarien bei 44,1/48 kHz sind gesichert. Eine begrenzte dreifache A/B-Nachmessung der auffälligen X-MAS-p99.9-Streuung reproduziert keine systematische Verschlechterung; seltene CPU-Budgetüberschreitungen bleiben ausdrücklich offen.
+
+30 zusätzliche 128-Takt-Folgen prüfen horizontale/vertikale Fahrten, UNRUHE60/100 sowie die Morphing-Ablation. Neuer, korrekt gemessener Alt-/Neukontext-Befund beim früheren XM-H46→H28-Übergang ist getrennt von den zurückgezogenen frühen Diagnosen dokumentiert. Die korrigierten Nachher-Folgen besitzen keine nicht autorisierten alten LF-Kontexte. Kein weiterer musikalischer Runtime-Patch nach600748d.

@@ -32,7 +32,7 @@ namespace stromscore {struct ExecutionTestAccess {
  }
  static void phrase(){auto s=setting(composition::ProfileId::xmas);auto g=std::make_unique<Generator>();g->meter=Meter::from(4,4);g->genre=GenreScore;g->lastProfile=s.profile;g->cur=&s;g->current=wendungIndex(GenreScore,static_cast<WendungId>(110014),s.profile);CHECK(g->current>=0);g->sceneTime={};g->wendungTime={};
   const auto* source=&s.policy.layers.figures[0];for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].id==111094)source=&s.policy.layers.figures[i];CHECK(source->part==composition::FigurePart::movement);composition::LayerUse u;u.source=source;
-  for(int cycle=0;cycle<64;++cycle){const auto at=source->period*cycle;bool first=g->layerPhraseAllows(u,at,s);for(int step=1;step<source->period.value;step+=240){s.y=(step%2)?1.f:0.f;s.z=(step%3)?1.f:0.f;CHECK(g->layerPhraseAllows(u,at+musicaltime::Tick{step},s)==first);}}
+  for(int cycle=0;cycle<64;++cycle){const auto at=source->period*cycle;bool first=g->layerPhraseAllows(u,at,s);for(int step=1;step<source->period.value;step+=240){const int gesture=step/240;s.y=(gesture%2)?1.f:0.f;s.z=(gesture%3)?1.f:0.f;CHECK(g->layerPhraseAllows(u,at+musicaltime::Tick{step},s)==first);}}
   g->cur=nullptr;
  }
  static void handover(){auto s=setting(composition::ProfileId::xmas);s.rangeOn[0]=true;s.rangeLo[0]=0;s.rangeHi[0]=127;

@@ -44,21 +44,21 @@ Zeit q in Viertelnoten ab Start; MIDI-Notennummern sind eindeutig und unabhängi
 | LB | 40 | 42 | 52 | 0 | 100004 |
 | LB | 48 | 38 | 53 | 0 | 100004 |
 | LB | 84 | 34 | 53 | 0 | 100004 |
-| HM | 73 | 70 | 56 | 0 | 100009 |
-| HM | 76 | 69 | 56 | 0 | 100004 |
-| HM | 176 | 69 | 55 | 0 | 100004 |
-| HM | 181 | 69 | 55 | 0 | 100009 |
-| HM | 193 | 74 | 62 | 0 | 100009 |
-| HM | 194 | 66 | 62 | 0 | 100009 |
-| HM | 209 | 74 | 62 | 0 | 100004 |
-| HM | 210 | 65 | 62 | 0 | 100004 |
-| GS | 48 | 69 | 55 | 0 | 100004 |
-| GS | 53 | 69 | 55 | 0 | 100009 |
-| GS | 61 | 70 | 56 | 0 | 100009 |
-| GS | 64 | 69,76 | 56,69 | 0 | 100015 |
-| GS | 65 | 74 | 62 | 0 | 100009 |
-| GS | 66 | 66 | 62 | 0 | 100009 |
-| GS | 80 | 77 | 69 | 0 | 100004 |
+| GS | 73 | 70 | 56 | 0 | 100009 |
+| GS | 76 | 69 | 56 | 0 | 100004 |
+| GS | 176 | 69 | 55 | 0 | 100004 |
+| GS | 181 | 69 | 55 | 0 | 100009 |
+| GS | 193 | 74 | 62 | 0 | 100009 |
+| GS | 194 | 66 | 62 | 0 | 100009 |
+| GS | 209 | 74 | 62 | 0 | 100004 |
+| GS | 210 | 65 | 62 | 0 | 100004 |
+| HM | 48 | 69 | 55 | 0 | 100004 |
+| HM | 53 | 69 | 55 | 0 | 100009 |
+| HM | 61 | 70 | 56 | 0 | 100009 |
+| HM | 64 | 69,76 | 56,69 | 0 | 100015 |
+| HM | 65 | 74 | 62 | 0 | 100009 |
+| HM | 66 | 66 | 62 | 0 | 100009 |
+| HM | 80 | 77 | 69 | 0 | 100004 |
 
 Quelle 0 bezeichnet hier generative Harmonie/Motiv- oder gehaltene Ankerausgabe; sie ist kein Beweis für fehlendes Quellmaterial. Die genaue LF-/LB-Dauer und die Note-offs stehen in der zugehörigen Ereignisdatei.
 
@@ -86,16 +86,16 @@ Quelle 0 bezeichnet hier generative Harmonie/Motiv- oder gehaltene Ankerausgabe;
 | AR | 10.5 | 57 | 60 | 111094 | 110002 |
 | AR | 11.2133333333 | 64 | 50 | 111094 | 110002 |
 | AR | 11.5 | 60 | 54 | 111094 | 110002 |
-| HM | 174 | 69 | 55 | 0 | 110004 |
-| HM | 182 | 69 | 56 | 0 | 110004 |
-| GS | 46 | 69 | 55 | 0 | 110004 |
-| GS | 54 | 69 | 56 | 0 | 110004 |
-| GS | 62 | 69 | 56 | 0 | 110006 |
-| GS | 64 | 76 | 69 | 0 | 110006 |
-| GS | 66 | 74 | 62 | 0 | 110006 |
-| GS | 67 | 81 | 62 | 0 | 110004 |
-| GS | 80 | 77 | 69 | 0 | 110004 |
-| GS | 82 | 74 | 62 | 0 | 110004 |
+| GS | 174 | 69 | 55 | 0 | 110004 |
+| GS | 182 | 69 | 56 | 0 | 110004 |
+| HM | 46 | 69 | 55 | 0 | 110004 |
+| HM | 54 | 69 | 56 | 0 | 110004 |
+| HM | 62 | 69 | 56 | 0 | 110006 |
+| HM | 64 | 76 | 69 | 0 | 110006 |
+| HM | 66 | 74 | 62 | 0 | 110006 |
+| HM | 67 | 81 | 62 | 0 | 110004 |
+| HM | 80 | 77 | 69 | 0 | 110004 |
+| HM | 82 | 74 | 62 | 0 | 110004 |
 
 Quelle 0 bezeichnet hier generative Harmonie/Motiv- oder gehaltene Ankerausgabe; sie ist kein Beweis für fehlendes Quellmaterial. Die genaue LF-/LB-Dauer und die Note-offs stehen in der zugehörigen Ereignisdatei.
 
@@ -121,18 +121,18 @@ Quelle 0 bezeichnet hier generative Harmonie/Motiv- oder gehaltene Ankerausgabe;
 | AR | 8 | 46 | 52 | 121084 | 120001 |
 | AR | 9.5 | 72 | 46 | 121084 | 120001 |
 | AR | 11 | 65 | 48 | 121084 | 120001 |
-| HM | 74 | 69 | 56 | 0 | 120006 |
-| HM | 180 | 69 | 55 | 0 | 120006 |
-| HM | 184 | 69 | 56 | 0 | 120006 |
-| HM | 210 | 69 | 55 | 0 | 120006 |
-| GS | 52 | 69 | 55 | 0 | 120006 |
-| GS | 56 | 69 | 56 | 0 | 120006 |
-| GS | 60 | 69 | 56 | 0 | 120006 |
-| GS | 63 | 69 | 56 | 0 | 120009 |
-| GS | 64 | 62 | 69 | 0 | 120009 |
-| GS | 65 | 69 | 62 | 0 | 120009 |
-| GS | 68 | 69 | 62 | 0 | 120006 |
-| GS | 70 | 64 | 62 | 0 | 120006 |
+| GS | 74 | 69 | 56 | 0 | 120006 |
+| GS | 180 | 69 | 55 | 0 | 120006 |
+| GS | 184 | 69 | 56 | 0 | 120006 |
+| GS | 210 | 69 | 55 | 0 | 120006 |
+| HM | 52 | 69 | 55 | 0 | 120006 |
+| HM | 56 | 69 | 56 | 0 | 120006 |
+| HM | 60 | 69 | 56 | 0 | 120006 |
+| HM | 63 | 69 | 56 | 0 | 120009 |
+| HM | 64 | 62 | 69 | 0 | 120009 |
+| HM | 65 | 69 | 62 | 0 | 120009 |
+| HM | 68 | 69 | 62 | 0 | 120006 |
+| HM | 70 | 64 | 62 | 0 | 120006 |
 
 Quelle 0 bezeichnet hier generative Harmonie/Motiv- oder gehaltene Ankerausgabe; sie ist kein Beweis für fehlendes Quellmaterial. Die genaue LF-/LB-Dauer und die Note-offs stehen in der zugehörigen Ereignisdatei.
 

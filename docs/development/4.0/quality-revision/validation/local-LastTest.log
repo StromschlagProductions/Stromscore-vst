@@ -1,0 +1,340 @@
+Start testing: Dec 08 16:52 CET
+----------------------------------------------------------
+29/169 Testing: MusicalTransitionData
+29/169 Test: MusicalTransitionData
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-final/Tests/MusicalTransitionDataTests.py"
+Directory: /workspace/work/stromscore-4-build
+"MusicalTransitionData" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+....................................................
+----------------------------------------------------------------------
+Ran 52 tests in 6.178s
+
+OK
+<end of output>
+Test time =   6.38 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalTransitionData" end time: Dec 08 16:52 CET
+"MusicalTransitionData" time elapsed: 00:00:06
+----------------------------------------------------------
+
+42/169 Testing: AmericanaData
+42/169 Test: AmericanaData
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-final/Tests/AmericanaDataTests.py"
+Directory: /workspace/work/stromscore-4-build
+"AmericanaData" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+...............
+----------------------------------------------------------------------
+Ran 15 tests in 0.456s
+
+OK
+<end of output>
+Test time =   0.56 sec
+----------------------------------------------------------
+Test Passed.
+"AmericanaData" end time: Dec 08 16:52 CET
+"AmericanaData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/169 Testing: MusicalQualityRevision
+43/169 Test: MusicalQualityRevision
+Command: "/workspace/work/stromscore-4-build/QualityRevisionTests"
+Directory: /workspace/work/stromscore-4-build
+"MusicalQualityRevision" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+Target-context colour frame uses target types, not the current W(): passed
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalQualityRevision" end time: Dec 08 16:52 CET
+"MusicalQualityRevision" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/169 Testing: MusicalQualityRevisionData
+44/169 Test: MusicalQualityRevisionData
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-final/Tests/QualityRevisionDataTests.py"
+Directory: /workspace/work/stromscore-4-build
+"MusicalQualityRevisionData" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.098s
+
+OK
+<end of output>
+Test time =   0.20 sec
+----------------------------------------------------------
+Test Passed.
+"MusicalQualityRevisionData" end time: Dec 08 16:52 CET
+"MusicalQualityRevisionData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/169 Testing: AmericanaProduction
+45/169 Test: AmericanaProduction
+Command: "/workspace/work/stromscore-4-build/AmericanaTests" "/workspace/work/stromscore-4-build/americana-production.csv"
+Directory: /workspace/work/stromscore-4-build
+"AmericanaProduction" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+Natural exact-anchor source cases=213 (71 harmonies, original/mild/strong Z), source cells=121010,121020,121084,121093,121094,121101,121102,121114,121124,121133,121134,121141,121154,121161,121191,121193,121202,121204,121214,121224,121231,121233,121261,121263,121281,121282,121291,121293,121303,121323,121332,121370,121372,121381,121510,121520,121593,121594,121614,121633,121634,121654,121761,121763,123014,123017, motif sources=122001,122005,122006,122018,122023,122025,122026,122030,
+Natural UNRUHE0 morph paths=18 preferred actual bass attacks=468 preferred actual AR attacks=999
+actual figure IDs=121010,121084,121101,121102,121114,121124,121133,121134,121141,121154,121161,121191,121193,121214,121224,121231,121233,121281,121282,121291,121293,121303,121323,121332,121370,121372,121381,121510,121552,121614,121633,121634,121654,123014,123017, actual motif IDs=122001,122006,122018,122023,122026,122030,
+Americana natural production grid: 180 positions, all audible; quiet=15 actual rhythm figures=35 actual motif sources=6 roles=3157,8326,809,2806,3716,78,393,207,706,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+<end of output>
+Test time =  12.48 sec
+----------------------------------------------------------
+Test Passed.
+"AmericanaProduction" end time: Dec 08 16:52 CET
+"AmericanaProduction" time elapsed: 00:00:12
+----------------------------------------------------------
+
+46/169 Testing: XmasData
+46/169 Test: XmasData
+Command: "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12" "/workspace/work/stromscore-final/Tests/XmasDataTests.py"
+Directory: /workspace/work/stromscore-4-build
+"XmasData" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.433s
+
+OK
+<end of output>
+Test time =   0.57 sec
+----------------------------------------------------------
+Test Passed.
+"XmasData" end time: Dec 08 16:52 CET
+"XmasData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/169 Testing: XmasProduction
+48/169 Test: XmasProduction
+Command: "/workspace/work/stromscore-4-build/XmasTests" "/workspace/work/stromscore-4-build/xmas-production.csv"
+Directory: /workspace/work/stromscore-4-build
+"XmasProduction" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+Natural exact-anchor source cases=150 (50 harmonies, original/mild/strong Z), source cells=111010,111042,111075,111084,111094,111104,111115,111134,111144,111154,111164,111191,111213,111221,111223,111231,111233,111281,111301,111311,111312,111343,111363,113001,113004, motif sources=112007,112018,112025,
+Natural UNRUHE0 morph paths=17 preferred actual bass attacks=236 preferred actual AR attacks=552
+actual figure IDs=111010,111020,111022,111032,111042,111075,111084,111094,111104,111115,111134,111144,111154,111164,111191,111213,111231,111233,111281,111301,111311,111312,111333,111343,111363,113005, actual motif IDs=112007,112018,112025,112027,
+X-MAS natural production grid: 180 positions, all audible; quiet=15 actual rhythm figures=26 actual motif sources=4 roles=3987,8124,1144,1642,4138,154,590,270,742,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+<end of output>
+Test time =   8.77 sec
+----------------------------------------------------------
+Test Passed.
+"XmasProduction" end time: Dec 08 16:52 CET
+"XmasProduction" time elapsed: 00:00:08
+----------------------------------------------------------
+
+49/169 Testing: ShoreProduction
+49/169 Test: ShoreProduction
+Command: "/workspace/work/stromscore-4-build/ShoreTests" "/workspace/work/stromscore-4-build/shore-production.csv"
+Directory: /workspace/work/stromscore-4-build
+"ShoreProduction" start time: Dec 08 16:52 CET
+Output:
+----------------------------------------------------------
+actual figure IDs=101010,101032,101065,101081,101083,101154,101174,101203,101223,101244,101273,101293,101313,101344,101362,101374, actual motif IDs=102001,102006,102009,102023,102031,
+Shore natural production grid: 126 positions, all audible; quiet=18 actual rhythm figures=16 actual motif sources=5 roles=2677,3858,679,1004,2371,88,481,280,708,
+keys, odd meters, swing, auto/manual, Follow, block equivalence, balanced physical ownership and allocation-free process passed
+<end of output>
+Test time =   7.43 sec
+----------------------------------------------------------
+Test Passed.
+"ShoreProduction" end time: Dec 08 16:53 CET
+"ShoreProduction" time elapsed: 00:00:07
+----------------------------------------------------------
+
+123/169 Testing: ProcessorOwnership
+123/169 Test: ProcessorOwnership
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-ownership"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorOwnership" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Production ownership: music/thru/audition on all 16 channels passed
+<end of output>
+Test time =   0.42 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorOwnership" end time: Dec 08 16:53 CET
+"ProcessorOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+126/169 Testing: ProcessorState
+126/169 Test: ProcessorState
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--production-state"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorState" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+<end of output>
+Test time =   2.39 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorState" end time: Dec 08 16:53 CET
+"ProcessorState" time elapsed: 00:00:02
+----------------------------------------------------------
+
+130/169 Testing: ProcessorStylesV4
+130/169 Test: ProcessorStylesV4
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--styles-v4"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorStylesV4" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+<end of output>
+Test time =   1.24 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStylesV4" end time: Dec 08 16:53 CET
+"ProcessorStylesV4" time elapsed: 00:00:01
+----------------------------------------------------------
+
+134/169 Testing: ProcessorCustomStyle
+134/169 Test: ProcessorCustomStyle
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--custom"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorCustomStyle" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+<end of output>
+Test time =   2.53 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomStyle" end time: Dec 08 16:53 CET
+"ProcessorCustomStyle" time elapsed: 00:00:02
+----------------------------------------------------------
+
+136/169 Testing: ProcessorHarmonyLock
+136/169 Test: ProcessorHarmonyLock
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--harmony-lock"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorHarmonyLock" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+<end of output>
+Test time =   0.68 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHarmonyLock" end time: Dec 08 16:53 CET
+"ProcessorHarmonyLock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+141/169 Testing: ProcessorTransport
+141/169 Test: ProcessorTransport
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--transport"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorTransport" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+<end of output>
+Test time =   0.29 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorTransport" end time: Dec 08 16:53 CET
+"ProcessorTransport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+148/169 Testing: ProcessorAmericana
+148/169 Test: ProcessorAmericana
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--americana"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorAmericana" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Cinematic Americana real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+<end of output>
+Test time =   4.77 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorAmericana" end time: Dec 08 16:53 CET
+"ProcessorAmericana" time elapsed: 00:00:04
+----------------------------------------------------------
+
+149/169 Testing: ProcessorXmas
+149/169 Test: ProcessorXmas
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--xmas"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorXmas" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+X-MAS real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+<end of output>
+Test time =   4.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorXmas" end time: Dec 08 16:53 CET
+"ProcessorXmas" time elapsed: 00:00:04
+----------------------------------------------------------
+
+150/169 Testing: ProcessorShore
+150/169 Test: ProcessorShore
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--shore"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorShore" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Shore real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed
+<end of output>
+Test time =   3.27 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorShore" end time: Dec 08 16:53 CET
+"ProcessorShore" time elapsed: 00:00:03
+----------------------------------------------------------
+
+155/169 Testing: ProcessorCustomJam
+155/169 Test: ProcessorCustomJam
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--custom-jam"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorCustomJam" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 8/8, block/ownership, state, additive LIVE and actual export passed
+<end of output>
+Test time =   1.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomJam" end time: Dec 08 16:53 CET
+"ProcessorCustomJam" time elapsed: 00:00:01
+----------------------------------------------------------
+
+160/169 Testing: ProcessorCcOutput
+160/169 Test: ProcessorCcOutput
+Command: "/workspace/work/stromscore-4-build/ProcessorTests_artefacts/Release/ProcessorTests" "--cc-output"
+Directory: /workspace/work/stromscore-4-build
+"ProcessorCcOutput" start time: Dec 08 16:53 CET
+Output:
+----------------------------------------------------------
+CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+<end of output>
+Test time =   2.69 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCcOutput" end time: Dec 08 16:53 CET
+"ProcessorCcOutput" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Dec 08 16:53 CET
