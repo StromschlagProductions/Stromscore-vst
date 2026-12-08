@@ -24,17 +24,18 @@ namespace stromscore {struct ExecutionTestAccess {
   for(const auto& h:harmonyTemplates)if(h.colours>=0){g->current=wendungIndex(GenreScore,h.id,ProfileId::xmas);break;}s.z=1;CHECK(g->W().colours>=0);CHECK(g->rissAvailable(s));CHECK(!g->rissRestricted());g->cur=nullptr;
  }
  static bool original(const AuthoredMotifSource& source,const MotifFigure& figure){return Generator::originalAuthoredFigure(source,figure);}
+ static bool preferred(const Generator& g,const Settings& s,int output,int id){const auto* p=g.morphLayerStyle(s);return g.musicalMorph.active&&p&&p->sources[output]==id;}
  static int ordinal(const Generator& g){return g.musicalMorph.corridor;}
 };}
 using Row=std::tuple<int64_t,int,int,int,int,int>;
-struct Result {std::vector<Row> events;std::set<int> figures;std::set<unsigned> motifs;std::set<int> harmonies;int ons[9]{};bool morph=false;};
-static Result render(Settings s,int block,int quarters=64,bool moving=false){
+struct Result {std::vector<Row> events;std::set<int> figures;std::set<unsigned> motifs;std::set<int> harmonies;int ons[9]{};bool morph=false;int morphBass=0,morphArp=0;};
+static Result render(Settings s,int block,int quarters=64,bool moving=false,const Wendung* from=nullptr,const Wendung* to=nullptr){
  auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();Result r;int ledger[16][128]{};
  auto add=[&](int64_t sample){for(int i=0;i<out->size;++i){const auto e=out->events[i];r.events.emplace_back(sample+e.offset,e.type,e.channel,e.note,e.velocity,e.out);if(e.type)continue;
-  int& n=ledger[e.channel-1][e.note];if(e.velocity){CHECK(!n);n=1;++r.ons[e.out];if(e.diagnosticSource>=111000&&e.diagnosticSource<114000)r.figures.insert(e.diagnosticSource);if(e.diagnosticHarmony)r.harmonies.insert(e.diagnosticHarmony);}else{CHECK(n);n=0;}}};
+  int& n=ledger[e.channel-1][e.note];if(e.velocity){CHECK(!n);n=1;++r.ons[e.out];if(e.diagnosticSource>=111000&&e.diagnosticSource<114000)r.figures.insert(e.diagnosticSource);if(e.diagnosticHarmony)r.harmonies.insert(e.diagnosticHarmony);if(ExecutionTestAccess::preferred(*g,s,e.out,e.diagnosticSource)){if(e.out==OutBassShort)++r.morphBass;if(e.out==OutArp)++r.morphArp;}}else{CHECK(n);n=0;}}};
  const int64_t total=int64_t(quarters)*28800;
  for(int64_t at=0;at<total;){int n=int(std::min<int64_t>({block,total-at,28800-at%28800}));const auto q=at/28800;
-  if(moving){const auto phase=q%48;const float t=phase<24?phase/23.f:(47-phase)/23.f;s.x=t;s.y=.02f+.92f*t;}
+  if(moving){const auto phase=q%48;const float t=phase<24?phase/23.f:(47-phase)/23.f;s.x=t;s.y=.02f+.92f*t;if(from&&to){const auto phase=q%32;const float u=phase<16?phase/15.f:(31-phase)/15.f;s.x=from->x+u*(to->x-from->x);s.y=from->y+u*(to->y-from->y);}}
   out->clear();{NoAllocations guard;g->process({true,double(at)/28800.,100,48000},s,n,*out);}CHECK(!out->overflow);add(at);
   ExecutionTestAccess::observe(*g,r.figures,r.motifs);r.morph|=ExecutionTestAccess::ordinal(*g)>0;at+=n;
  }
@@ -86,6 +87,9 @@ int main(int argc,char** argv){NoDenormals denormals;
   // 960-PPQ timestamp and every MIDI datum must still be identical.
   for(size_t i=0;i<a.events.size();++i){auto& x=a.events[i];auto& y=b.events[i];CHECK(std::abs(std::get<0>(x)-std::get<0>(y))<=1);std::get<0>(x)=std::llround(std::get<0>(x)/30.);std::get<0>(y)=std::llround(std::get<0>(y)/30.);}CHECK(a.events==b.events);
  }
+ int morphBass=0,morphArp=0,morphPaths=0;for(const auto& app:composition::morphing::applications)if(app.profile==ProfileId::xmas){
+  const auto& a=wendungAt(GenreScore,wendungIndex(GenreScore,app.from,ProfileId::xmas),ProfileId::xmas);const auto& b=wendungAt(GenreScore,wendungIndex(GenreScore,app.to,ProfileId::xmas),ProfileId::xmas);auto s=setting(a.x,a.y,0);s.melody=false;const auto r=render(s,512,64,true,&a,&b);morphBass+=r.morphBass;morphArp+=r.morphArp;morphPaths+=r.morph;}
+ std::cout<<"Natural UNRUHE0 morph paths="<<morphPaths<<" preferred actual bass attacks="<<morphBass<<" preferred actual AR attacks="<<morphArp<<'\n';CHECK(morphPaths>0&&morphBass>0&&morphArp>0);
  CHECK(quiet==15);CHECK(extremeArp>0&&extremeBass>0);CHECK(encountered.size()>5);CHECK(!motifs.empty());CHECK(hits[OutArp]>0&&hits[OutBassLong]>0&&hits[OutBassShort]>0&&hits[OutPadLong]>0&&hits[OutMelody]>0);
  std::cout<<"actual figure IDs=";for(int id:encountered)std::cout<<id<<',';std::cout<<" actual motif IDs=";for(unsigned id:motifs)std::cout<<id<<',';std::cout<<'\n';
  // Actual source ownership survives stop, warm jumps, profile changes and

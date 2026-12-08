@@ -27,6 +27,10 @@ class XmasData(unittest.TestCase):
   self.assertEqual(count,32)
  def test_nine_slot_and_half_spans(self):
   self.assertEqual(len(self.by[110046]['chords']),9);self.assertEqual(sum(any(c.get('bar_divisor',1)==2 for c in h['template']['chords'])for h in self.vocabulary['harmonies']),19)
+ def test_all_projected_roles_fit_duration_contract(self):
+  cap={'harmonyLong':10**10,'bassLong':10**10,'harmonyShort':1920,'bassShort':1920,'movement':7680,'impulse':1920}
+  for f in self.vocabulary['figures']:
+   for e in f['events']:self.assertLessEqual(e['duration'],cap[f['part']],f['source'])
  def test_complete_native_cells(self):self.assertEqual(self.vocabulary['native_motif_cells'],['M01','M04','M05'])
  def test_complete_motifs(self):
   self.assertEqual(len(self.vocabulary['motifs']),20)

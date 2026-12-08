@@ -56,6 +56,7 @@ struct LayerPolicy {
  float minimumAffinity=0.f; // source selection may prefer no optional figure
  bool protectVoicingHolds=false;
  bool flexibleRegisters=false; // Authored geometry preferred; use the existing valid voicing plan when unavailable.
+ musicaltime::Tick shortHarmonyMaxDuration=3*musicaltime::sixteenth,shortBassMaxDuration=musicaltime::quarter;
  musicaltime::Tick impulseMaxDuration=3*musicaltime::sixteenth; // Role interpretation; external pitch/polyphony limits still apply.
  float unrestAffinity=.64f; // Zero for rhythm vocabularies without authored Z anchors.
 };

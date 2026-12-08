@@ -208,7 +208,9 @@ inline composition::OutputDescription outputDescription(const Settings& s,int o,
         auto& c=track.instrument;c.pitch=PitchBehaviour::pitched;
         c.articulations=1u<<static_cast<unsigned>(standard.style);
         c.polyphony=standard.voices;c.maxDuration=standard.maxDuration;
-        if(s.policy.layers.enabled&&o==OutTupfer)c.maxDuration=s.policy.layers.impulseMaxDuration;
+        if(s.policy.layers.enabled){if(o==OutPadShort)c.maxDuration=s.policy.layers.shortHarmonyMaxDuration;
+            if(o==OutBassShort)c.maxDuration=s.policy.layers.shortBassMaxDuration;
+            if(o==OutTupfer)c.maxDuration=s.policy.layers.impulseMaxDuration;}
         if(sequenceStrategy(s)&&(o==OutArp||(o==OutCounter&&s.policy.sequences.dialogFigures)||o==OutBassShort))
         { track.style=PlayingStyle::detached;track.roles=accompaniment;c.articulations=2;c.polyphony=1;
           c.minDuration=musicaltime::Tick{48};c.maxDuration=4*musicaltime::quarter; }
