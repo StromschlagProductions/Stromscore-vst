@@ -57,3 +57,7 @@ Die Akkordanzeige ist aus der tatsächlichen Katalogkapazität abgeleitet; H46 w
 ## Verbleibende Grenzen
 
 Keine Originalpartitur-/Themenähnlichkeitsdatenbank und keine eigene akustische Hörabnahme; bekannte Weihnachtsmelodien werden nicht absichtlich nachgebildet. Quellenreferenzen sind archiviert, keine neue quellenkritische Einzelverifikation sämtlicher Literaturbehauptungen. Neun längere Motive, komplexe Endungsoperatoren, nicht qualifizierte Nachbar-/NX-Auflösungen, genaue Einzel-Pivot-Morphketten und lange/ternäre Drumperioden bleiben erhalten und zurückgestellt. Keine Americana-, Tremolo-, Glissando- oder zusätzlichen MIDI-Rollen. Bestehende Referenzen, M6.2/CUSTOM und Release4.0 bleiben unverändert. Nach dem finalen Hörbuild Entwicklungsstopp.
+
+## Abschließende Bereitstellung
+
+Der Windows-x64-Hörbuild `1ccd685` ist erfolgreich geprüft:79/79 native Funktionsgruppen ohne ausgelassene Tests,9/9 reale LIVE-Gruppen, sieben Paketprüfer-Tests und pluginval Strictness8 SUCCESS. Heruntergeladenes Installationspaket erneut auf CRC/AMD64/Version/SHA256 geprüft und dauerhaft im Repository gesichert. [WINDOWS.md](WINDOWS.md) enthält Download, Quellidentität, Rohprotokolle, Installationshinweise und konkrete Feldwege. Die finalen lokalen Nachweise und unveränderten Kontrollausgaben stehen in [VALIDATION.md](VALIDATION.md) und [performance/PERFORMANCE.md](performance/PERFORMANCE.md), einschließlich der offenen seltenen Lastspitzen. Keine Runtime-Änderung nach dem geprüften Quellstand. Entwicklungsstopp zur praktischen musikalischen Hörabnahme.
