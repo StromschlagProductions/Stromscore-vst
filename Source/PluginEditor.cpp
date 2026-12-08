@@ -278,10 +278,11 @@ void ChordDisplay::paint (juce::Graphics& g)
     if (playing && numChips > 0)
     {
         const float gap = 6.0f;
-        const float cw = ((float) w - 28.0f - gap * 3.0f) / 4.0f;
+        const int columns=std::max(4,(numChips+1)/2);
+        const float cw = ((float) w - 28.0f - gap * float(columns-1)) / float(columns);
         for (int i = 0; i < numChips; ++i)
         {
-            const juce::Rectangle<float> c (14.0f + (float) (i % 4) * (cw + gap), 76.0f + (float) (i / 4) * 28.0f, cw, 24.0f);
+            const juce::Rectangle<float> c (14.0f + (float) (i % columns) * (cw + gap), 76.0f + (float) (i / columns) * 28.0f, cw, 24.0f);
             const bool on = i == current;
             g.setColour (on ? accent : line);
             if (on) g.fillRoundedRectangle (c, 5.0f); else g.drawRoundedRectangle (c.reduced (0.5f), 5.0f, 1.0f);
@@ -1549,6 +1550,7 @@ void StromscoreEditor::timerCallback()
     {
         const auto custom = stromscore::customWendung (settings);
         auto wd = w == stromscore::kCustomWendung ? custom : stromscore::wendungAt (gen, w,settings.profile);
+        wd=stromscore::preparedColour(wd,settings.z);
         if(settings.harmonyLock&&settings.lockedHarmony.valid&&settings.lockedHarmony.profile==settings.profile&&settings.lockedHarmony.source==wd.id){wd.n=settings.lockedHarmony.count;for(int i=0;i<wd.n;++i){auto c=settings.lockedHarmony.chords[static_cast<size_t>(i)];if(settings.lockedHarmony.custom){c.root=(c.root-settings.key+12)%12;if(c.bass>=0)c.bass=(c.bass-settings.key+12)%12;}wd.ch[i]=c;}}
         auto withComponents=[&](juce::String primary){
             if(gen==stromscore::GenreScore&&w!=stromscore::kCustomWendung&&settings.policy.layers.enabled)

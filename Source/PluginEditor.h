@@ -131,7 +131,7 @@ class ChordDisplay : public juce::Component, public juce::SettableTooltipClient
 public:
     juce::Colour panel, line, accent, text, dim;
     juce::String chord, wendung, meter;
-    juce::String chips[stromscore::kMaxChords];
+    juce::String chips[stromscore::kCatalogChordSlots];
     int numChips = 0, current = -1;
     bool playing = false, custom = false;
     juce::String nextChord;    // naechster Akkord

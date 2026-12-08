@@ -29,5 +29,11 @@ static int testXmasProcessor(){
  }
  // Switches, stopped changes, warm seek/loop and user range/transpose use the same real processor.
  for(int theme=0;theme<2;++theme){auto p=std::make_unique<StromscoreProcessor>();p->uiTheme.store(theme);setParam(*p,"komponist",9);std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());CHECK(editor);editor->setVisible(true);}
+ // The source catalog can exceed the eight-row custom editor. Exercise real
+ // natural selection plus timer-driven GUI updates for all nine H46 chips.
+ for(int theme=0;theme<2;++theme){auto p=std::make_unique<StromscoreProcessor>();p->uiTheme.store(theme);FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;p->setPlayHead(&host);p->prepareToPlay(48000,512);setParam(*p,"komponist",9);setParam(*p,"aufbau",0);setParam(*p,"faerbung",.68f);setParam(*p,"intensitaet",.66f);setParam(*p,"unruhe",0);juce::AudioBuffer<float> audio(2,512);juce::MidiBuffer midi;
+  bool nine=false;for(int seed=1;seed<=64&&!nine;++seed){setParam(*p,"wurf",float(seed));host.playing=true;host.ppq=0;midi.clear();p->processBlock(audio,midi);const int index=p->wendung.load();nine=index>=0&&wendungAt(GenreScore,index,ProfileId::xmas).n==9;if(!nine){host.playing=false;midi.clear();p->processBlock(audio,midi);}}CHECK(nine);
+  std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());editor->setVisible(true);std::this_thread::sleep_for(std::chrono::milliseconds(80));juce::Timer::callPendingTimersSynchronously();ChordDisplay* display=nullptr;std::function<void(juce::Component&)> find=[&](auto& c){if(auto* d=dynamic_cast<ChordDisplay*>(&c))display=d;for(auto* child:c.getChildren())find(*child);};find(*editor);CHECK(display&&display->numChips==9&&display->chips[8].isNotEmpty());auto image=display->createComponentSnapshot(display->getLocalBounds());CHECK(image.isValid());host.playing=false;midi.clear();p->processBlock(audio,midi);p->setPlayHead(nullptr);
+ }
  std::cout<<"X-MAS real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed\n";return 0;
 }
