@@ -52,7 +52,7 @@ inline composition::MusicalState Generator::musicalState()const
             MaterialHash hash;hash.add(source->period.value);hash.add(source->count);
             for(int j=0;j<source->count;++j){const auto& n=source->attacks[j];
                 hash.add(n.at.value);hash.add(n.duration.value);hash.add(n.pitch-source->attacks[0].pitch);
-                hash.add(static_cast<int>(n.reference));hash.add(n.intent.function);hash.add(n.intent.resolution);}
+                hash.add(static_cast<int>(n.reference));hash.add(n.intent.function);hash.add(n.intent.resolution);if(n.intent.targetEvent>=0){hash.add(-1903);hash.add(n.intent.targetEvent);}}
             role.selected={{MaterialKind::layer,static_cast<uint32_t>(source->id),hash.value},layerUses[o].origin,static_cast<WendungId>(layerUses[o].harmony)};
             role.period=role.cycle=source->period;role.group=source->group;
             idea.roles[o].foundation=role.selected.material;

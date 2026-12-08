@@ -1,4 +1,5 @@
 #include "DrumEditor.h"
+#include "XmasDrums.generated.h"
 DrumEditor::DrumEditor(StromscoreProcessor& p):grid(*this),processor(p){
  setComponentID("drum-editor");
  for(auto* c:std::initializer_list<juce::Component*>{&enabled,&channel,&length,&presets,&clear,&confirm,&discard,&grid})addAndMakeVisible(c);
@@ -7,10 +8,11 @@ DrumEditor::DrumEditor(StromscoreProcessor& p):grid(*this),processor(p){
  channel.addItemList(StromscoreProcessor::channelNames(),1);channel.onChange=[this]{if(!updating)change([&](auto& d){d.settings.channel=channel.getSelectedId();});};
  length.addItem("16 Steps / 4 Viertel",16);length.addItem("32 Steps / 8 Viertel",32);length.onChange=[this]{if(!updating)change([&](auto& d){d.settings.length=length.getSelectedId();});};
  presets.setTextWhenNothingSelected("BASISPATTERN LADEN");presets.addItemList({"Basic Beat","Four on the Floor","Half Time","Sparse Pulse","Retro Synth"},1);
- presets.onChange=[this]{const int id=presets.getSelectedId();if(!id)return;presets.setSelectedId(0,juce::dontSendNotification);bool occupied=false;for(const auto& l:document.settings.lanes)occupied|=l.steps!=0;
+ for(int i=0;i<int(std::size(stromscore::drums::xmasPresets));++i)presets.addItem(juce::String(stromscore::drums::xmasPresets[i].name)+" – gewaehlte Spur",101+i);
+ presets.onChange=[this]{const int id=presets.getSelectedId();if(!id)return;presets.setSelectedId(0,juce::dontSendNotification);if(id>=101){const int row=grid.row;const auto& source=stromscore::drums::xmasPresets[id-101];if(document.settings.length!=source.length){request([id,row](auto& d){stromscore::drums::applyAuthoredPreset(d.settings,id-101,row);d.settings.length=stromscore::drums::xmasPresets[id-101].length;},"Quellpattern in gewaehlte Spur laden und gemeinsame Laenge auf "+juce::String(source.length)+" setzen?",true);}else request([id,row](auto& d){stromscore::drums::applyAuthoredPreset(d.settings,id-101,row);},"Gewaehlte Spur '"+document.names[row]+"' durch Quellpattern ersetzen?",document.settings.lanes[row].steps!=0);return;}bool occupied=false;for(const auto& l:document.settings.lanes)occupied|=l.steps!=0;
   request([id](auto& d){stromscore::drums::startingPattern(d.settings,id);},"Vorhandene Steps durch Basispattern ersetzen?",occupied);};
  clear.setButtonText("CLEAR");clear.onClick=[this]{bool occupied=false;for(const auto& l:document.settings.lanes)occupied|=l.steps!=0;
-  request([](auto& d){for(auto& l:d.settings.lanes)l.steps=0;},"Alle Steps einschliesslich 17-32 loeschen?",occupied);};
+  request([](auto& d){for(auto& l:d.settings.lanes){l.steps=0;l.stepVelocity={};}},"Alle Steps einschliesslich 17-32 loeschen?",occupied);};
  confirm.setButtonText("ERSETZEN");discard.setButtonText("ABBRECHEN");
  confirm.onClick=[this]{auto action=std::move(pending);cancel();if(action)change(std::move(action));};discard.onClick=[this]{cancel();};
  for(int i=0;i<12;++i){auto& r=rows[i];for(auto* c:std::initializer_list<juce::Component*>{&r.name,&r.note,&r.velocity,&r.mute,&r.clear})addAndMakeVisible(c);
@@ -24,7 +26,7 @@ DrumEditor::DrumEditor(StromscoreProcessor& p):grid(*this),processor(p){
   r.velocity.setSliderStyle(juce::Slider::LinearHorizontal);r.velocity.setTextBoxStyle(juce::Slider::TextBoxRight,false,30,24);r.velocity.setRange(1,127,1);
   r.velocity.onValueChange=[this,i]{if(!updating)change([&](auto& d){d.settings.lanes[i].velocity=juce::roundToInt(rows[i].velocity.getValue());});};r.velocity.setTooltip("Grund-Velocity 1-127. Akzent: +20, maximal 127.");
   r.mute.setButtonText("M");r.mute.setClickingTogglesState(true);r.mute.onClick=[this,i]{if(!updating)change([&](auto& d){d.settings.lanes[i].mute=rows[i].mute.getToggleState();});};r.mute.setTooltip("Diese Drum-Spur stummschalten.");
-  r.clear.setButtonText("X");r.clear.setTooltip("Alle 32 Steps dieser Spur loeschen.");r.clear.onClick=[this,i]{request([i](auto& d){d.settings.lanes[i].steps=0;},"Steps der Spur '"+document.names[i]+"' loeschen?",document.settings.lanes[i].steps!=0);};
+  r.clear.setButtonText("X");r.clear.setTooltip("Alle 32 Steps dieser Spur loeschen.");r.clear.onClick=[this,i]{request([i](auto& d){d.settings.lanes[i].steps=0;d.settings.lanes[i].stepVelocity={};},"Steps der Spur '"+document.names[i]+"' loeschen?",document.settings.lanes[i].steps!=0);};
  }
  cancel();refresh();startTimerHz(20);
 }

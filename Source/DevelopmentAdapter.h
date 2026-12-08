@@ -12,6 +12,7 @@ static uint64_t developmentHarmonyContent(const Wendung& w,const Settings& s)
     for(int i=0;i<w.n;++i){const auto& c=w.ch[i];h.add(c.root);h.add(c.type);h.add(c.bars);h.add(c.bass);if(c.barDivisor!=1){h.add(-1900);h.add(c.barDivisor);}}
     if(const auto* source=findHarmonyTemplate(w.id)){
         h.add(source->tonality.center);h.add(static_cast<int>(source->tonality.mode));
+        if(source->collection){h.add(-1902);h.add(source->collection);}if(source->colours>=0){h.add(-1901);h.add(static_cast<int64_t>(harmonicColours[source->colours].fingerprint));}
         for(int i=0;i<source->count;++i){const auto& v=source->voicings[i];h.add(v.count);h.add(v.heldCount);
             for(int j=0;j<v.count;++j)h.add(v.notes[j]);for(int j=0;j<v.heldCount;++j)h.add(v.held[j]);}
     }

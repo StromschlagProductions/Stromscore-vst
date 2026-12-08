@@ -13,7 +13,7 @@ inline constexpr int kMaxChords=8;
 // A denominator of two represents half bars without tempo or meter changes.
 struct Chord {int root;int type;int bars;int bass=-1;int barDivisor=1;};
 inline constexpr musicaltime::Tick chordDuration(const Chord& c,musicaltime::Tick bar)
-{return bar*c.bars/c.barDivisor;}
+{return c.barDivisor==1?bar*c.bars:bar*c.bars/c.barDivisor;}
 inline constexpr bool sameChordSpan(const Chord& a,const Chord& b)
 {return static_cast<int64_t>(a.bars)*b.barDivisor==static_cast<int64_t>(b.bars)*a.barDivisor;}
 enum class ChordColoration { flexible, protectedColor };
@@ -34,6 +34,12 @@ struct HarmonyVoicing
     int heldCount=0;std::array<int,6> held{};
     int bass=0; // tonic-relative starting register, still chord-bound
 };
+struct HarmonicColourFrame {
+    std::array<int,kCatalogChordSlots> types{};
+    std::array<HarmonyVoicing,kCatalogChordSlots> voicings{};
+};
+// Explicit, immutable interpretations of one complete harmonic object.
+struct HarmonicColours {float mildAt=0,strongAt=1;uint64_t fingerprint=0;std::array<HarmonicColourFrame,2> frames{};};
 struct HarmonyTemplate
 {
     WendungId id;const char* name;float x,y,z;int count;
@@ -41,5 +47,6 @@ struct HarmonyTemplate
     TemplateTonality tonality;unsigned genres;const char* sourceRef;
     ChordColoration coloration=ChordColoration::flexible;
     std::array<HarmonyVoicing,kCatalogChordSlots> voicings{};
+    unsigned collection=0;int colours=-1;
 };
 }

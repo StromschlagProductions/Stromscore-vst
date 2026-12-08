@@ -774,7 +774,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Damit eine Ebene nicht an- und ausgeht, wenn der Punkt an ihrer Schwelle wackelt, schalten die Ebenen nur auf Taktanfängen. Eine Ebene geht erst wieder aus, wenn die Intensität einige Prozent unter ihre Schwelle fällt, und frühestens nach zwei Takten. Mute und Solo wirken sofort.");
 
     head ("Stil: eine musikalische Auswahl");
-    body ("Wähle die gesamte musikalische Arbeitsweise im Menü STIL: Neutral, John Williams, John Barry, Jerry Goldsmith, Bernard Herrmann, Ennio Morricone, Howard Shore, Dark Synth oder 80s Pop-Rock. Die Künstlerstile behalten ihre eigenen Kataloge und Strategien; 80s Pop-Rock übernimmt sämtliche bisherigen Begleit-, Bass-, Arpeggio- und Hook-Verfahren. Das XYZ-Feld bleibt in allen Stilen wirksam. Die Instrumentierung bestimmst du unabhängig davon in der DAW.");
+    body ("Wähle die gesamte musikalische Arbeitsweise im Menü STIL: Neutral, John Williams, John Barry, Jerry Goldsmith, Bernard Herrmann, Ennio Morricone, Howard Shore, X-MAS, Dark Synth oder 80s Pop-Rock. Die Künstlerstile behalten ihre eigenen Kataloge und Strategien; 80s Pop-Rock übernimmt sämtliche bisherigen Begleit-, Bass-, Arpeggio- und Hook-Verfahren. Das XYZ-Feld bleibt in allen Stilen wirksam. Die Instrumentierung bestimmst du unabhängig davon in der DAW.");
     body ("80s Pop-Rock behält seine eigenständigen Bassfiguren, Begleitmuster und Hooks. Groovebildende Ostinati und phrasenbezogene Hooks besitzen unterschiedliche Wiederkehrstrategien; Melodie und Dialog bleiben koordiniert und die Hauptmelodie optional.");
 
     head ("WECHSEL");
@@ -959,10 +959,10 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
 
     // Menu order is presentation only. Item IDs retain the parameter's stable identities.
     const auto profileNames=StromscoreProcessor::profileNames();
-    for(int id:{0,3,1,6,2,4,8,5,7,9})profileBox.addItem(profileNames[id],id+1);
+    for(int id:{0,3,1,6,2,4,8,9,5,7,10})profileBox.addItem(profileNames[id],id+1);
     profileBox.setName("Stil");profileBox.setComponentID("komponist");
     profileLabel.setComponentID("komponistLabel");
-    profileBox.setTooltip(u8("Die Stilauswahl bestimmt die gesamte musikalische Arbeitsweise: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Howard Shore, Dark Synth oder 80s Pop-Rock. Alle Stile nutzen denselben Kompositionskern. Manuelle Spielweisen, eigene Akkorde und die optionale Hauptmelodie bleiben verfügbar. Ein Stilwechsel beginnt eine neue Planung. CUSTOM spielt eigene gemerkte Spielarten; deren XY-Adressen veraendern nicht ihr Material."));
+    profileBox.setTooltip(u8("Die Stilauswahl bestimmt die gesamte musikalische Arbeitsweise: Neutral, Williams, Barry, Goldsmith, Herrmann, Morricone, Howard Shore, X-MAS, Dark Synth oder 80s Pop-Rock. Alle Stile nutzen denselben Kompositionskern. Manuelle Spielweisen, eigene Akkorde und die optionale Hauptmelodie bleiben verfügbar. Ein Stilwechsel beginnt eine neue Planung. CUSTOM spielt eigene gemerkte Spielarten; deren XY-Adressen veraendern nicht ihr Material."));
     content.addAndMakeVisible(profileBox);
     profileAttachment=std::make_unique<juce::ParameterAttachment>(*processor.apvts.getParameter("komponist"),
         [this](float value){profileBox.setSelectedId(juce::roundToInt(value)+1,juce::dontSendNotification);});

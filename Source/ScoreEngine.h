@@ -208,6 +208,7 @@ inline composition::OutputDescription outputDescription(const Settings& s,int o,
         auto& c=track.instrument;c.pitch=PitchBehaviour::pitched;
         c.articulations=1u<<static_cast<unsigned>(standard.style);
         c.polyphony=standard.voices;c.maxDuration=standard.maxDuration;
+        if(s.policy.layers.enabled&&o==OutTupfer)c.maxDuration=s.policy.layers.impulseMaxDuration;
         if(sequenceStrategy(s)&&(o==OutArp||(o==OutCounter&&s.policy.sequences.dialogFigures)||o==OutBassShort))
         { track.style=PlayingStyle::detached;track.roles=accompaniment;c.articulations=2;c.polyphony=1;
           c.minDuration=musicaltime::Tick{48};c.maxDuration=4*musicaltime::quarter; }
@@ -1062,8 +1063,11 @@ private:
         // Rendering requires an initialized selection; never clamp an invalid index to template 0.
         assert(hasWendung());
         if(locked.valid)return musicalMorph.customHarmonicActive?musicalMorph.harmony:lockedProjection;
-        if(musicalMorph.active)return musicalMorph.harmony;
-        return current==kCustomWendung?custom:wendungTable(genre,lastProfile)[current];
+        const auto& base=musicalMorph.active?musicalMorph.harmony:current==kCustomWendung?custom:wendungTable(genre,lastProfile)[current];
+        // A composed colour-voice morph already owns its harmonic colour. Other
+        // source views can use their prepared instability frames without re-selection.
+        if(base.colours<0||(musicalMorph.active&&morphFamily().operation==composition::morphing::Operation::colourVoice))return base;
+        return preparedColour(base,cur?cur->z:previousSettings?previousSettings->z:0.f);
     }
 
     // ---------------------------------------------------------------- Dramaturgie
@@ -2331,7 +2335,7 @@ private:
         // A composed held line, independent pedal or multi-component object
         // must establish its own authored context, not inherit a partial prefix.
         if(const auto* source=findHarmonyTemplate(w.id))
-            for(int i=0;i<source->count;++i)if(source->voicings[static_cast<size_t>(i)].heldCount)return false;
+            for(int i=0;i<source->count;++i)if(sourceVoicing(*source,i,W().ch[i].type).heldCount)return false;
         const auto layer=composition::indexedLayerBinding(s.policy.layers,static_cast<int>(w.id));
         if(layer.indexed){if(const auto* b=layer.value;b&&(b->pedal>=0||b->highPedal>=0||b->upperRoot>=0||b->stages))return false;}
         else for(int i=0;i<s.policy.layers.harmonyCount;++i){const auto& b=s.policy.layers.harmonies[i];
@@ -3102,7 +3106,7 @@ private:
                 bool candidate=true;
                 for(int i=0;i<source->count;++i)
                 {
-                    const auto& v=source->voicings[static_cast<size_t>(i)];
+                    const auto& v=sourceVoicing(*source,i,W().ch[i].type);
                     candidate&=v.count<=capabilities.polyphony;
                     for(int n=0;n<v.count;++n){const int note=v.notes[static_cast<size_t>(n)]+60+s.key+shift;candidate&=note>=authoredLo&&note<=authoredHi;}
                 }
@@ -3122,7 +3126,7 @@ private:
         bool authoredBass=authored&&s.follow[kBass]&&(s.bassPattern==BassAuto||s.bassPattern==BassHeld);
         if(authoredBass)for(int i=0;i<source->count;++i)
         {
-            const int note=60+s.key+source->voicings[static_cast<size_t>(i)].bass;
+            const int note=60+s.key+sourceVoicing(*source,i,W().ch[i].type).bass;
             authoredBass&=note>=request.bassRange.low&&note<=request.bassRange.high;
         }
         mix(authored);mix(authoredBase);mix(authoredBass);mix(request.bassRange.low);mix(request.bassRange.high);
@@ -3154,7 +3158,7 @@ private:
                 slot.preservePad = s.genre == GenrePopRock && W().id == WendungId::popDrahtseil && ! s.custom;
                 if(authored&&!pass)
                 {
-                    const auto& v=source->voicings[static_cast<size_t>(i)];
+                    const auto& v=sourceVoicing(*source,i,W().ch[i].type);
                     slot.pad={};slot.binding={};slot.preservePad=true;
                     if(authoredBass)slot.bass=60+s.key+v.bass;
                     for(int n=0;n<v.count;++n)slot.pad.notes[slot.pad.n++]=authoredBase+v.notes[static_cast<size_t>(n)];
@@ -3399,7 +3403,10 @@ private:
     // Unruhe: bei 80 % selten und leiser, bei 100 % haeufig, laut und doppelt; ganz oben kommt ein dritter Reibungston dazu.
     static float extraCustomUnrest(const Settings& s){return s.customField&&s.favorite.valid()&&std::isfinite(s.customUnrest)?std::clamp(s.customUnrest,0.f,1.f):0.f;}
     static float rissLevel(const Settings& s){return std::max(s.z>=kRissStart?(s.z-kRissStart)/(1.f-kRissStart):0.f,extraCustomUnrest(s));}
-    bool rissAvailable(const Settings& s)const{return (s.z>=kRissStart||extraCustomUnrest(s)>0.f)&&(!protectedColoration()||extraCustomUnrest(s)>0.f);}
+    // A prepared unrest colour protects its explicit chord set from automatic
+    // recolouring; it does not prohibit the independent existing RISS gesture.
+    bool rissRestricted()const{return protectedColoration()&&W().colours<0;}
+    bool rissAvailable(const Settings& s)const{return (s.z>=kRissStart||extraCustomUnrest(s)>0.f)&&(!rissRestricted()||extraCustomUnrest(s)>0.f);}
     void riss (musicaltime::Tick time, const Pos& p, const Settings& s, int offset, EventList& out)
     {
         const auto k=p.k;
@@ -3414,7 +3421,7 @@ private:
         if (inW != slot && ! second) return;
         const Chord c = chordFor (p, kFlaeche, s);
         int t = place (s.key + c.root + (hashInt (719u, w) % 2 == 0 ? 0 : 7), 84);
-        if(protectedColoration()&&extraCustomUnrest(s)<=0.f){
+        if(rissRestricted()&&extraCustomUnrest(s)<=0.f){
             // Same existing short chromatic cell, only when BOTH tones already
             // belong to the protected chord. Never authorise a new foreign tone.
             int best=-1,distance=1000;
@@ -3424,7 +3431,7 @@ private:
         const int v = (int) (67 + 38 * r) - (second ? 10 : 0);
         noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
         noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
-        if (r >= 0.75f && (!protectedColoration()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
+        if (r >= 0.75f && (!rissRestricted()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
     }
 
     // Preserve the existing accent vocabulary's quantised middle symbol.

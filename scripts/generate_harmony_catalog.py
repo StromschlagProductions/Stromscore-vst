@@ -49,7 +49,7 @@ def _validate(data):
   p=f'sources[{i}]';obj(s,['id','text','verification'],p);text(s['id'],p);text(s['text'],p);text(s['verification'],p);require(s['id'] not in sources,p,'duplicate source');sources[s['id']]=s
  templates={};symbols=set();require(type(cat['templates'])is list and len(cat['templates'])>0,'templates','nonempty array required')
  for i,t in enumerate(cat['templates']):
-  p=f'templates[{i}]';obj(t,['id','symbol','name','xyz','genres','tonality','source_ref','chords','coloration']+([k for k in ('voicings','period_bars') if k in t]),p)
+  p=f'templates[{i}]';obj(t,['id','symbol','name','xyz','genres','tonality','source_ref','chords','coloration']+([k for k in ('voicings','period_bars','melodic_collection','unrest_colours') if k in t]),p)
   require(t['coloration'] in ('flexible','protected'),p+'.coloration','flexible or protected required')
   integer(t['id'],1,0xffffffff,p+'.id');require(t['id']!=65535,p,'reserved custom ID');require(t['id'] not in templates,p,'duplicate stable ID');identifier(t['symbol'],p+'.symbol');require(t['symbol'] not in symbols and t['symbol'] not in ('custom','invalid'),p,'duplicate/reserved symbol');symbols.add(t['symbol']);text(t['name'],p+'.name')
   sequence(t['xyz'],p+'.xyz');require(len(t['xyz'])==3,p,'three static coordinates required')
@@ -77,6 +77,7 @@ def _validate(data):
     require(v['bass']%12==bass,q,'voiced bass disagrees with explicit harmonic bass')
     require({n%12 for n in v['notes']}<=pcs and {n%12 for n in v['notes']}|{bass}==pcs|{bass},q,'voicing loses chord identity or adds unauthorised tones')
     require(set(v['held'])<=set(v['notes'])&set(vs[(j-1)%len(vs)]['notes']),q,'required hold must be identical pitch in both adjacent voicings')
+  validate_colours(t,definitions,p)
   mode=MODES[t['tonality']['mode']]
   if mode is not None:require(vocabulary<={(n+t['tonality']['center_pc'])%12 for n in mode},p,'declared mode incompatible with complete chord/bass vocabulary')
   templates[t['id']]=t
@@ -132,6 +133,32 @@ def _validate(data):
  duplicates=[sorted(ids) for ids in groups.values() if len(ids)>1]
  return {'templates':templates,'definitions':definitions,'recipes':recipes,'bindings':bindings,'profiles':sorted(profiles['profiles'],key=lambda p:p['id']),'prefs':prefs,'sources':sources,'notes':noteMap,'duplicate_groups':sorted(duplicates)}
 
+def validate_colours(t,definitions,path):
+ if 'melodic_collection' in t:
+  xs=t['melodic_collection'];require(type(xs)is list and xs==sorted(set(xs)) and 1<=len(xs)<=12,path,'explicit sorted collection required')
+  for n in xs:integer(n,0,11,path+'.collection')
+ if 'unrest_colours' not in t:return
+ v=t['unrest_colours'];obj(v,['mild_at','strong_at','frames'],path+'.unrest_colours')
+ for name in ('mild_at','strong_at'):number(v[name],path+'.'+name)
+ require(0<v['mild_at']<v['strong_at']<=1,path,'ordered positive colour positions required')
+ require('voicings' in t and len(v['frames'])==2,path,'two complete authored colour frames required')
+ seen=[{}for _ in t['chords']]
+ for stage,f in enumerate(v['frames']):
+  obj(f,['types','voicings'],path+'.frame');require(len(f['types'])==len(t['chords'])==len(f['voicings']),path,'complete frame required')
+  for i,(typ,voice,c,original) in enumerate(zip(f['types'],f['voicings'],t['chords'],t['voicings'])):
+   require(typ in definitions,path,'unknown exact colour type');obj(voice,['notes','held','bass'],path+'.frame.voice')
+   ns=voice['notes'];require(type(ns)is list and ns==sorted(set(ns)) and len(ns)==len(original['notes']),path,'colour frame must preserve complete voice count')
+   for n in ns:integer(n,-48,48,path+'.colour.note')
+   require(voice['bass']==original['bass'],path,'colour frames may not alter bass')
+   require({n%12 for n in ns}=={(c['root']+n)%12 for n in definitions[typ]['intervals']},path,'colour type and actual voices disagree')
+   require(all(abs(a-b)<=1 for a,b in zip(ns,original['notes'])),path,'bounded chromatic voice motion required')
+   require(type(voice['held'])is list and voice['held']==sorted(set(voice['held'])),path,'explicit unique physical holds required')
+   for n in voice['held']:integer(n,-48,48,path+'.colour.held')
+   require(set(voice['held'])<=set(ns)&set(f['voicings'][(i-1)%len(t['chords'])]['notes']),path,'invalid physical colour hold')
+   if typ==c['type']:require(ns==original['notes'],path,'same type cannot imply ambiguous source geometry')
+   if typ in seen[i]:require(seen[i][typ]==ns,path,'same colour type cannot imply two different geometries')
+   seen[i][typ]=ns
+
 def validate(data):
  try:return _validate(data)
  except ValidationError:raise
@@ -147,10 +174,19 @@ def emit(data):
  ids=banner+'#include <cstdint>\nnamespace stromscore {\nenum class WendungId : uint32_t { invalid=0,\n'+''.join(f"    {t['symbol']}={t['id']}u,\n" for t in ts)+'    custom=65535u\n};\n}\n';out['Source/WendungId.h']=ids
  prof=banner+'#include <array>\nnamespace stromscore::composition {\nenum class ProfileId { '+','.join(p['symbol']+'='+str(p['id']) for p in ps)+' };\nenum class StyleStrategy { score, popRock };\nstruct ProfileIdentity {ProfileId id;const char* name;bool harmonySelectionOnly;StyleStrategy strategy=StyleStrategy::score;};\ninline constexpr std::array<ProfileIdentity,'+str(len(ps))+'> profileIdentities {{\n'+''.join('{ProfileId::'+p['symbol']+','+string(p['name'])+','+str(p['harmony_selection_only']).lower()+',StyleStrategy::'+('popRock' if p.get('base_strategy')=='pop_rock' else 'score')+'},\n' for p in ps)+'}};\n}\n';out['Source/ProfileIdentity.generated.h']=prof
  shapes=banner+'namespace stromscore {\nenum ChordType {'+','.join(t['id']+'='+str(t['value']) for t in sh['types'])+',kNumChordTypes};\nstruct ChordShape {int n;int iv[5];const char* suffix;bool minor;};\ninline constexpr ChordShape kShapes[kNumChordTypes]={\n'+''.join('{'+str(len(t['intervals']))+',{'+','.join(map(str,t['intervals']))+'},'+string(t['suffix'])+','+str(t['minor']).lower()+'},\n' for t in sh['types'])+'};\ninline constexpr const char* kChordTypeNames[]={'+','.join(string(t['id']) for t in sh['types'])+'};\ninline constexpr int kCustomTypes[]={'+','.join(sh['custom_choice_order'])+'};\ninline constexpr int kNumCustomTypes=sizeof(kCustomTypes)/sizeof(kCustomTypes[0]);\n}\n';out['Source/ChordTypes.generated.h']=shapes
- pure=banner+'#include "HarmonyTypes.h"\nnamespace stromscore {\ninline constexpr std::array<HarmonyTemplate,'+str(len(ts))+'> harmonyTemplates {{\n'
+ colourTemplates=[(i,t)for i,t in enumerate(ts)if 'unrest_colours'in t];colourIndex={t['id']:i for i,(_,t)in enumerate(colourTemplates)}
+ pure=banner+'#include "HarmonyTypes.h"\nnamespace stromscore {\ninline constexpr std::array<HarmonicColours,'+str(len(colourTemplates))+'> harmonicColours {{\n'
+ for _,t in colourTemplates:
+  v=t['unrest_colours'];fingerprint=int.from_bytes(hashlib.sha256(json.dumps(v,sort_keys=True,separators=(',',':')).encode()).digest()[:8],'little')&0x7fffffffffffffff
+  pure+='[]{HarmonicColours c{};c.mildAt='+flt(v['mild_at'])+';c.strongAt='+flt(v['strong_at'])+';c.fingerprint='+str(fingerprint)+'ull;'
+  for stage,f in enumerate(v['frames']):
+   for slot,(typ,voice)in enumerate(zip(f['types'],f['voicings'])):
+    pure+='c.frames['+str(stage)+'].types['+str(slot)+']='+typ+';c.frames['+str(stage)+'].voicings['+str(slot)+']={'+str(len(voice['notes']))+',{'+','.join(map(str,voice['notes']))+'},'+str(len(voice['held']))+',{'+','.join(map(str,voice['held']))+'},'+str(voice['bass'])+'};'
+  pure+='return c;}(),\n'
+ pure+='}};\ninline constexpr std::array<int,'+str(len(colourTemplates))+'> harmonicColourTemplates {{'+','.join(str(i)for i,t in colourTemplates)+'}};\ninline constexpr std::array<HarmonyTemplate,'+str(len(ts))+'> harmonyTemplates {{\n'
  for t in ts:
   chords=','.join('{'+','.join([str(c['root']),c['type'],str(c['bars']),'-1' if c['bass']is None else str(c['bass'])]+([str(c['bar_divisor'])]if c.get('bar_divisor',1)!=1 else []))+'}' for c in t['chords'])
-  pure+='{WendungId::'+t['symbol']+','+string(t['name'])+','+','.join(flt(v) for v in t['xyz'])+','+str(len(t['chords']))+',{{'+chords+'}},{'+str(t['tonality']['center_pc'])+',composition::Mode::'+t['tonality']['mode']+'},'+str(sum(1 if g=='score' else 2 for g in t['genres']))+','+string(t['source_ref'])+',ChordColoration::'+('flexible' if t['coloration']=='flexible' else 'protectedColor')+(' ,{{'+','.join('{'+str(len(v['notes']))+',{'+','.join(map(str,v['notes']))+'},'+str(len(v['held']))+',{'+','.join(map(str,v['held']))+'},'+str(v['bass'])+'}' for v in t['voicings'])+'}}' if 'voicings' in t else '')+'},\n'
+  pure+='{WendungId::'+t['symbol']+','+string(t['name'])+','+','.join(flt(v) for v in t['xyz'])+','+str(len(t['chords']))+',{{'+chords+'}},{'+str(t['tonality']['center_pc'])+',composition::Mode::'+t['tonality']['mode']+'},'+str(sum(1 if g=='score' else 2 for g in t['genres']))+','+string(t['source_ref'])+',ChordColoration::'+('flexible' if t['coloration']=='flexible' else 'protectedColor')+(' ,{{'+','.join('{'+str(len(v['notes']))+',{'+','.join(map(str,v['notes']))+'},'+str(len(v['held']))+',{'+','.join(map(str,v['held']))+'},'+str(v['bass'])+'}' for v in t['voicings'])+'}}' if 'voicings' in t else '')+(','+str(sum(1<<n for n in t.get('melodic_collection',[])))+','+str(colourIndex.get(t['id'],-1)) if 'melodic_collection'in t or t['id']in colourIndex else '')+'},\n'
  pure+='}};\ninline constexpr int harmonyIndex(WendungId id){\n int lo=0,hi=static_cast<int>(harmonyTemplates.size());while(lo<hi){int mid=lo+(hi-lo)/2;if(static_cast<uint32_t>(harmonyTemplates[mid].id)<static_cast<uint32_t>(id))lo=mid+1;else hi=mid;}return lo<static_cast<int>(harmonyTemplates.size())&&harmonyTemplates[lo].id==id?lo:-1;\n}\ninline constexpr const HarmonyTemplate* findHarmonyTemplate(WendungId id){int i=harmonyIndex(id);return i<0?nullptr:&harmonyTemplates[i];}\n}\n';out['Source/HarmonyCatalog.generated.h']=pure
  arr=banner+'#include "ArrangementTypes.h"\n#include "HarmonyCatalog.generated.h"\nnamespace stromscore {\ninline constexpr std::array<ArrangementRecipe,'+str(len(ts))+'> defaultArrangements {{\n'
  for t in ts:

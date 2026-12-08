@@ -6,16 +6,16 @@ constexpr int tracks=12, maxSteps=32, accentBoost=20, outputTag=9;
 constexpr musicaltime::Tick stepLength=musicaltime::sixteenth, gateLength{120};
 inline constexpr int defaultNotes[tracks]={36,38,42,46,39,45,47,50,37,56,49,51};
 inline constexpr const char* defaultNames[tracks]={"Kick","Snare","Closed Hi-Hat","Open Hi-Hat","Clap","Low Tom","Mid Tom","High Tom","Rimshot","Cowbell","Crash","Ride"};
-struct Lane {int note=36,velocity=100;bool mute=false;uint64_t steps=0;
+struct Lane {int note=36,velocity=100;bool mute=false;uint64_t steps=0;std::array<uint8_t,maxSteps> stepVelocity{};
  int step(int i)const{return static_cast<int>((steps>>(2*i))&3u);}
- void setStep(int i,int value){steps=(steps&~(uint64_t{3}<<(2*i)))|(uint64_t(value&3)<<(2*i));}
+ void setStep(int i,int value){stepVelocity[i]=0;steps=(steps&~(uint64_t{3}<<(2*i)))|(uint64_t(value&3)<<(2*i));}
 };
 struct Settings {bool enabled=false;int channel=10,length=16;std::array<Lane,tracks> lanes{};
  Settings(){for(int i=0;i<tracks;++i)lanes[i].note=defaultNotes[i];}
 };
 // Data editing only: never called from audio processing.
 inline void startingPattern(Settings& s,int pattern){
- for(auto& lane:s.lanes)lane.steps=0;
+ for(auto& lane:s.lanes){lane.steps=0;lane.stepVelocity={};}
  auto hit=[&](int row,int step,bool accent=false){for(int bar=0;bar<2;++bar)s.lanes[row].setStep(bar*16+step,accent?2:1);};
  if(pattern==1){for(int i:{0,8})hit(0,i,true);for(int i:{4,12})hit(1,i,true);for(int i=0;i<16;i+=2)hit(2,i);}
  if(pattern==2){for(int i=0;i<16;i+=4)hit(0,i,true);for(int i:{4,12})hit(4,i);for(int i=2;i<16;i+=4)hit(3,i);}
@@ -60,7 +60,7 @@ public:
    if(at==next){
     const int step=static_cast<int>((next.value/stepLength.value%length+length)%length);int velocities[128]{};
     for(int i=0;i<tracks;++i){const auto& lane=s.lanes[i];const int strength=lane.step(step);if(!audible||lane.mute||strength==0)continue;
-     const int note=std::clamp(lane.note,0,127);velocities[note]=std::max(velocities[note],std::clamp(lane.velocity+(strength==2?accentBoost:0),1,127));
+     const int note=std::clamp(lane.note,0,127);velocities[note]=std::max(velocities[note],std::clamp(lane.stepVelocity[step]?(int(lane.stepVelocity[step])*lane.velocity+63)/127:lane.velocity+(strength==2?accentBoost:0),1,127));
      claims[i]={true,s.channel,note,next+gateLength};}
     bool sent[128]{};for(int i=0;i<tracks;++i){const auto& c=claims[i];if(c.active&&velocities[c.note]&&!sent[c.note]){out.add(offset,s.channel,c.note,velocities[c.note],outputTag);sent[c.note]=true;}}
     next+=stepLength;

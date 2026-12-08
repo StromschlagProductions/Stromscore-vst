@@ -1,0 +1,20 @@
+X-MAS P1 – praktische Hörabnahme in Studio One
+
+DEV-Version separat sichern/installieren; offizielles Release 4.0 bleibt unverändert.
+STIL: X-MAS. Zunächst 4/4, etwa100 BPM, AUTO für Fläche/Bass/Arpeggio, Folgt Akkorden EIN, DICHTE100 %, WECHSEL nächster Schlag. Ohne Fahrt/Aufbau, unbegrenzte Wiedergabe. Erst ohne HM/GS, dann mit optionaler Hauptmelodie und Motivfunktionen vergleichen. Eigene Instrumente in der DAW; keine Weihnachtsinstrumente vorgeschrieben.
+
+Feldwege (Färbung/Intensität in %), zuerst UNRUHE0:
+1. Winterstille:6/3 ->11/9 ->17/6; kleine Bewegungen, auch zurück.
+2. Magie:44/5 ->50/12 ->58/7 ->62/17; langsam und als direkte Sprünge.
+3. Geborgenheit:74/7 ->84/4 ->92/9; Moll-Dur-Farben im vollständigen Verlauf erleben, nicht nur den ersten Akkord.
+4. Märchen:18/30 ->26/46 ->48/34 ->56/44; ternäre und unabhängige Figuren beachten.
+5. Abenteuer/Festlichkeit:42/74 ->68/66 ->86/92 ->96/94. H46 besitzt neun vollständige Felder; keine gekürzte Kadenz.
+6. Dunkler Winter:4/70 ->10/80 ->24/90; UNRUHE getrennt von Y erproben.
+
+UNRUHE: bei58/7 oder84/4 langsam0 ->20 ->60 ->100 und zurück. 16 geeignete Modelle besitzen zwei vorberechnete harmonische Trübungen; Schwellen12,5/42,5 % sind diskrete Interpretationspositionen, keine akustische Lautstärkeüberblendung. RISS ab80 % bleibt die vorhandene Funktion mit Basis67–105. Andere Modelle behalten ihre reguläre Unruhe-Interpretation. Keine obligatorischen Instrumente oder Eskalationsketten.
+
+Morphing: die 23 ausgewiesenen Nachbarschaften nutzen den gemeinsamen räumlichen Textur-Performer bereits bei UNRUHE0. Volle Harmoniefolgen behalten ihren tatsächlichen Verlauf; Forschungs-Pivotketten sind keine fest abzuspielenden Szenen. Langsame Bewegung, Umkehr und schnelle Sprünge vergleichen. Nicht jede Verbindung hat einen zusätzlichen Morph; reguläre Übergänge bleiben gültig.
+
+DRUMS optional: auf Kanal10 eigenes Glocken-/Schellen-/Trommelinstrument konfigurieren. Im vorhandenen Drumraster die gewünschte Spur per Pfeiltasten wählen (Klick verändert einen Step). Unter BASISPATTERN LADEN ein XM-R-Quellpattern für die gewählte Spur wählen. Andere Spuren, MIDI-Note, Name, Mute und Routing bleiben erhalten; eine Änderung der gemeinsamen16/32-Step-Länge wird ausdrücklich bestätigt. Danach selbst DRUMS einschalten. Keine GM-Note wird automatisch übernommen. Bei Spur-Velocity127 bleiben die Quell-Velocities exakt; sonst skaliert der vorhandene Spurregler. Manuelle Step-Änderung nutzt wieder die bisherige Normal-/Akzent-Logik. Drum-Gate bleibt der vorhandene kurze120-Tick-Trigger, kein orchestraler Notendauerimport.
+
+MIDI-Dateien: tatsächlicher Plugin-Export,32Takte,960PPQ,D,100BPM; gerade und Swing60 %. Kanäle1..9=LF,KF,LB,KB,AR,TU,ST,GS,HM. A-Neutral ist die Vergleichsversion bei identischen Einstellungen. Dateien einzeln abspielen. Keine Audio-/Lautstärkeabnahme ohne eigene Instrumente. Originale Forschungs-MIDIs sind separat archiviert und keine Engine-Ausgabe.

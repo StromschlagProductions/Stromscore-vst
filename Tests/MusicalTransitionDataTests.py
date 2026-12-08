@@ -7,7 +7,7 @@ class TransitionData(unittest.TestCase):
  def reject(self,edit):
   edit(self.data)
   with self.assertRaises((m.ValidationError,m.harmony.ValidationError)):m.validate(self.data)
- def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),63);self.assertEqual(sum(a['profile']=='howardShore' for a in self.data['applications']),2);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
+ def test_valid(self):m.validate(self.data);self.assertEqual(len(self.data['applications']),86);self.assertEqual(sum(a['profile']=='howardShore' for a in self.data['applications']),2);self.assertEqual(m.generate(self.data),(m.ROOT/'Source/MusicalTransitions.generated.h').read_text())
  def test_unknown_layer_source(self):self.reject(lambda d:d['families'][16]['layer_states'][1]['sources'].__setitem__(1,999999))
  def test_wrong_layer_role(self):self.reject(lambda d:d['families'][16]['layer_states'][1]['sources'].__setitem__(1,91013))
  def test_missing_layer_slot(self):self.reject(lambda d:d['families'][16]['layer_states'][1]['sources'].pop())

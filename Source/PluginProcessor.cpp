@@ -972,7 +972,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
 void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
-    state.setProperty("styleSchema",5,nullptr);
+    state.setProperty("styleSchema",6,nullptr);
     state.setProperty("customJam",customJam.load(),nullptr);
     auto oldCustom=state.getChildWithName("CUSTOM_LIBRARY");if(oldCustom.isValid())state.removeChild(oldCustom,nullptr);
     state.addChild(stromscore::customstyle::libraryState(customLibrary()),-1,nullptr);
@@ -1003,7 +1003,7 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
     drumTree.setProperty("enabled",d.settings.enabled,nullptr);drumTree.setProperty("channel",d.settings.channel,nullptr);drumTree.setProperty("length",d.settings.length,nullptr);
     for(int i=0;i<stromscore::drums::tracks;++i){juce::ValueTree row("LANE");const auto& lane=d.settings.lanes[i];
         row.setProperty("name",d.names[i],nullptr);row.setProperty("note",lane.note,nullptr);row.setProperty("velocity",lane.velocity,nullptr);row.setProperty("mute",lane.mute,nullptr);
-        row.setProperty("steps",juce::String::toHexString(static_cast<juce::int64>(lane.steps)),nullptr);drumTree.addChild(row,-1,nullptr);}
+        row.setProperty("steps",juce::String::toHexString(static_cast<juce::int64>(lane.steps)),nullptr);bool customVelocity=false;juce::String values;for(auto v:lane.stepVelocity){customVelocity|=v!=0;values+=juce::String::toHexString(int(v)).paddedLeft('0',2);}if(customVelocity)row.setProperty("stepVelocity",values,nullptr);drumTree.addChild(row,-1,nullptr);}
     state.addChild(drumTree,-1,nullptr);
     if (auto xml = state.createXml())
         copyXmlToBinary (*xml, destData);
@@ -1050,6 +1050,13 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
                     style.setProperty("value",stromscore::composition::customStyleIndex,nullptr);
                 state.setProperty("styleSchema",5,nullptr);
             }
+            // Schema 5 had CUSTOM at 9. X-MAS takes that stable profile ID.
+            if(static_cast<int>(state.getProperty("styleSchema",0))<6){
+                auto style=state.getChildWithProperty("id","komponist");
+                if(style.isValid()&&static_cast<int>(style.getProperty("value",0))==9)
+                    style.setProperty("value",stromscore::composition::customStyleIndex,nullptr);
+                state.setProperty("styleSchema",6,nullptr);
+            }
             // A V1 project without the newly introduced listening switches starts unmuted.
             for(const char* id:{"drumMute","drumSolo"})if(!state.getChildWithProperty("id",id).isValid()){
                 juce::ValueTree parameter("PARAM");parameter.setProperty("id",id,nullptr);parameter.setProperty("value",0.f,nullptr);state.addChild(parameter,-1,nullptr);
@@ -1059,7 +1066,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
                 d.settings.enabled=static_cast<bool>(tree.getProperty("enabled",false));d.settings.channel=static_cast<int>(tree.getProperty("channel",10));d.settings.length=static_cast<int>(tree.getProperty("length",16));
                 for(int i=0;i<std::min(stromscore::drums::tracks,tree.getNumChildren());++i){const auto row=tree.getChild(i);auto& lane=d.settings.lanes[i];
                     d.names[i]=row.getProperty("name",d.names[i]).toString();lane.note=static_cast<int>(row.getProperty("note",lane.note));lane.velocity=static_cast<int>(row.getProperty("velocity",100));
-                    lane.mute=static_cast<bool>(row.getProperty("mute",false));lane.steps=static_cast<uint64_t>(row.getProperty("steps","0").toString().getHexValue64());}
+                    lane.mute=static_cast<bool>(row.getProperty("mute",false));lane.steps=static_cast<uint64_t>(row.getProperty("steps","0").toString().getHexValue64());const auto values=row.getProperty("stepVelocity","").toString();if(values.length()==64&&values.containsOnly("0123456789abcdefABCDEF"))for(int j=0;j<32;++j)lane.stepVelocity[j]=uint8_t(std::clamp(values.substring(j*2,j*2+2).getHexValue32(),0,127));}
             }
             drums.replace(d);
             uiTheme.store ((int) state.getProperty ("theme", 0) == 1 ? 1 : 0);

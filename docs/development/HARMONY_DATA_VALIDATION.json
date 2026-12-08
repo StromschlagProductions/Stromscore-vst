@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "templates": 454,
-  "chord_types": 67,
-  "profiles": 9,
+  "templates": 504,
+  "chord_types": 86,
+  "profiles": 10,
   "pools": {
     "score": 48,
     "pop_rock": 39
@@ -114,10 +114,10 @@
   ],
   "duplicate_policy": "warning only; preserve IDs, entry phase and independent strategies",
   "source_sha256": {
-    "chord_types.json": "4065b1e6bed0fb31dc1afb5007e1b0036745b15bca65677dd6108bae30d18746",
-    "catalog.json": "3406d05e0757bd731ef8f89278ff1df552c59860a655a9d2bc514dec8de6c491",
-    "arrangements.json": "80c7e27eadbd7cc034d6e22ecd20c9560b74c7aaa6aa2ebdf412a97e0f497522",
-    "profiles.json": "d2f4a61b950a8fdba4c181f7d1cc50f450e0348eaaadd9b870cd7c209084a852",
-    "notes.json": "86a7302a53ebe6df12001af1398c44cc6ed2981bf6582d94ef8356c8b2ca80cb"
+    "chord_types.json": "c568b91e051232d88cfd18a01f04a59bc9ca9560d5342d3d4eb559266128f48b",
+    "catalog.json": "72382e75410bb97debf48b8d6a01fc45e416af24160498cb9215cc3354d3a4f9",
+    "arrangements.json": "55b02e0dcebe5f1236d64e6644806f35f3ff206e1981ca717e5c8e20af8bd26d",
+    "profiles.json": "da0e48ed47650f9f87fdafba30bd17f0ac7435925f575bec408e80bc4554d0a3",
+    "notes.json": "74ecd17d4b2aaa0a020b66bcb115721469d9e1405b53278da6d0e235b16c9597"
   }
 }

@@ -31,6 +31,7 @@ inline stromscore::LockedHarmony harmonyLockFromState(const juce::ValueTree& sta
             if(a.root!=b.root||!sameChordSpan(a,b)||a.bass!=b.bass)return {};
             bool supported=false;for(float z:{0.f,.5f,1.f})supported|=coloredChordType(a.type,z,original.coloration)==b.type;
             supported|=composition::morphing::snapshotType(result.profile,context.genre,result.source,i,b.type);
+            if(const auto* source=findHarmonyTemplate(result.source))supported|=preparedColourType(*source,i,b.type);
             if(!supported&&result.colourFamilies[i]){
                 const auto& family=composition::morphing::families[result.colourFamilies[i]-1];
                 // A portable derived snapshot must connect to an already valid

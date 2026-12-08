@@ -37,6 +37,8 @@ inline constexpr Family families[]={
 {"herrmann_obsessive_objects",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},3,{{{2,{{0,0,0,0,0,0,0,0,0}}},{15,{{0,0,0,0,0,0,0,0,0}}},{29,{{0,0,0,0,0,0,0,0,0}}}}}},
 {"augmented_added_seventh",Operation::colourVoice,2,{{Aug,Major7Sharp5}},true,0.5f,true,true,true,false,273u,{{-1,11}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},0,{{}}},
 {"shore_pastoral_motion",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},2,{{{0,{{0,0,0,0,0,0,0,0,0}}},{0,{{0,0,0,101083,0,0,0,0,0}}}}}},
+{"xmas_lyrical_motion",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},2,{{{0,{{0,0,0,0,0,0,0,0,0}}},{0,{{0,0,0,111333,0,0,0,0,0}}}}}},
+{"xmas_celesta_motion",Operation::layerTexture,0,{{}},false,0.5f,false,false,true,false,0u,{{}},0,{{}},1,{{{4,4}}},0,{{}},0,{{}},2,{{{0,{{0,0,0,0,111094,0,0,0,0}}},{0,{{0,0,0,0,111154,0,0,0,0}}}}}},
 };
 inline constexpr Application applications[]={
 {ProfileId::johnBarry,GenreScore,static_cast<WendungId>(30001),static_cast<WendungId>(30002),0,1u},
@@ -102,6 +104,29 @@ inline constexpr Application applications[]={
 {ProfileId::bernardHerrmann,GenreScore,static_cast<WendungId>(70013),static_cast<WendungId>(70016),19,1u},
 {ProfileId::howardShore,GenreScore,static_cast<WendungId>(100026),static_cast<WendungId>(100042),20,0u},
 {ProfileId::howardShore,GenreScore,static_cast<WendungId>(100013),static_cast<WendungId>(100040),20,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110003),static_cast<WendungId>(110014),22,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110022),static_cast<WendungId>(110028),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110006),static_cast<WendungId>(110046),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110010),static_cast<WendungId>(110036),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110011),static_cast<WendungId>(110033),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110016),static_cast<WendungId>(110048),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110025),static_cast<WendungId>(110044),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110021),static_cast<WendungId>(110024),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110007),static_cast<WendungId>(110009),22,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110014),static_cast<WendungId>(110017),22,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110001),static_cast<WendungId>(110007),22,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110004),static_cast<WendungId>(110018),22,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110029),static_cast<WendungId>(110045),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110036),static_cast<WendungId>(110042),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110042),static_cast<WendungId>(110038),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110038),static_cast<WendungId>(110044),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110041),static_cast<WendungId>(110048),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110031),static_cast<WendungId>(110046),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110008),static_cast<WendungId>(110014),22,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110002),static_cast<WendungId>(110023),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110019),static_cast<WendungId>(110034),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110046),static_cast<WendungId>(110047),21,0u},
+{ProfileId::xmas,GenreScore,static_cast<WendungId>(110015),static_cast<WendungId>(110024),21,0u},
 };
 inline constexpr bool xyOnly=true;
 inline constexpr double yWeight=0.49,zWeight=0.64,radiusRatio=0.25;

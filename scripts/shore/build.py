@@ -15,6 +15,7 @@ def outputs():
  inventory=json.loads((DIR/'TECHNICAL_INVENTORY.json').read_text(encoding='utf-8'));available={r['id'][3:]for r in inventory['records']if r['category']=='harmony'and r['status']=='bounded_projection'}
  D=read('harmonische_modelle');H=[h for h in D['modelle']if h['id']in available];R=read('rhythmische_modelle')['modelle'];M=read('motive')['motive']
  cat=load('catalog');prof=load('profiles');arr=load('arrangements');notes=load('notes');tr=load('transitions');types=load('chord_types')['types']
+ orders=[(obj,key,{row[idkey]:i for i,row in enumerate(obj[key])},idkey)for obj,key,idkey in [(cat,'sources','id'),(cat,'templates','id'),(prof,'profiles','id'),(arr,'recipes','id'),(arr,'bindings','template_id'),(notes,'entries','template_id'),(tr,'families','id'),(tr,'applications','id')]]
  # Remove only this generator's own projection before rebuilding.
  cat['templates']=[h for h in cat['templates']if not h['symbol'].startswith('shoreH')];cat['sources']=[s for s in cat['sources']if s['id']!='shore_phase2']
  arr['recipes']=[s for s in arr['recipes']if not s['id'].startswith('shore_')];arr['bindings']=[s for s in arr['bindings']if not 100000<s['template_id']<100081];notes['entries']=[s for s in notes['entries']if not 100000<s['template_id']<100081];prof['profiles']=[p for p in prof['profiles']if p['symbol']!='howardShore'];tr['applications']=[a for a in tr['applications']if a['profile']!='howardShore'];tr['families']=[f for f in tr['families']if not f['id'].startswith('shore_')]
@@ -122,6 +123,7 @@ def outputs():
    a=next(v for v in runtime if v['source']=='HS-'+x);b=next(v for v in runtime if v['source']=='HS-'+y)
    ca,cb=a['template']['chords'][0],b['template']['chords'][0]
    if (ca['root'],ca['bass'])==(cb['root'],cb['bass']):tr['applications'].append(dict(id='shore_texture_'+x+'_'+y,profile='howardShore',genre='score',**{'from':a['runtime_id'],'to':b['runtime_id']},family=base['id']));pairs.append(('HS-'+x,'HS-'+y,base['id']))
+ for obj,key,order,idkey in orders:obj[key].sort(key=lambda row:order.get(row[idkey],len(order)))
  result={'Source/ShoreVocabulary.generated.h':header,'data/shore/vocabulary.json':encoded(dict(schema_version=1,harmonies=runtime,figures=figures,motifs=motifs,deferred_rhythm_lanes=deferred,deferred_motifs=motif_deferred,morphing=pairs))}
  for name,d in [('catalog',cat),('profiles',prof),('arrangements',arr),('notes',notes),('transitions',tr)]:result['data/harmony/'+name+'.json']=encoded(d)
  print('Shore:',len(H),'harmonies,',len(figures),'complete rhythm lanes,',len(motifs),'complete motifs,',len(pairs),'morph relations')

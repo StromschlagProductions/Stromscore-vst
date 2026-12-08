@@ -1,6 +1,6 @@
 static int testShoreProcessor(){
  using namespace stromscore;using namespace stromscore::composition;
- CHECK(StromscoreProcessor::profileNames().size()==10);CHECK(StromscoreProcessor::profileNames()[8]=="Howard Shore");CHECK(StromscoreProcessor::profileNames()[customStyleIndex]=="CUSTOM");
+ CHECK(StromscoreProcessor::profileNames().size()==11);CHECK(StromscoreProcessor::profileNames()[8]=="Howard Shore");CHECK(StromscoreProcessor::profileNames()[customStyleIndex]=="CUSTOM");
  // Actual selector, project restore, and former CUSTOM migration.
  {auto p=std::make_unique<StromscoreProcessor>();setParam(*p,"komponist",8);CHECK(p->currentSettings().profile==ProfileId::howardShore&&!p->currentSettings().customField);
   juce::MemoryBlock state;p->getStateInformation(state);auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));CHECK(restored->currentSettings().profile==ProfileId::howardShore&&!restored->currentSettings().customField);

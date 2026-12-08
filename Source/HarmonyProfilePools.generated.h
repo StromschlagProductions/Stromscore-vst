@@ -25,6 +25,8 @@ inline constexpr auto profileScore6=[] {auto result=playbackPool(std::array<int,
 return result;}();
 inline constexpr auto profileScore8=[] {auto result=playbackPool(std::array<int,51>{{403,404,405,406,407,408,409,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,428,429,430,431,432,433,434,435,436,437,438,439,440,441,442,443,444,445,446,447,448,449,450,451,452,453}});
 return result;}();
+inline constexpr auto profileScore9=[] {auto result=playbackPool(std::array<int,50>{{454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,483,484,485,486,487,488,489,490,491,492,493,494,495,496,497,498,499,500,501,502,503}});
+return result;}();
 inline constexpr int profilePoolCapacity=94;
 inline constexpr const Wendung* scoreProfileTable(composition::ProfileId id){switch(id){
 case composition::ProfileId::johnBarry:return profileScore1.data();
@@ -34,6 +36,7 @@ case composition::ProfileId::ennioMorricone:return profileScore4.data();
 case composition::ProfileId::johnCarpenter:return profileScore5.data();
 case composition::ProfileId::jerryGoldsmith:return profileScore6.data();
 case composition::ProfileId::howardShore:return profileScore8.data();
+case composition::ProfileId::xmas:return profileScore9.data();
 default:return kWendungen.data();}}
 inline constexpr int scoreProfileCount(composition::ProfileId id){switch(id){
 case composition::ProfileId::johnBarry:return profileScore1.size();
@@ -43,5 +46,6 @@ case composition::ProfileId::ennioMorricone:return profileScore4.size();
 case composition::ProfileId::johnCarpenter:return profileScore5.size();
 case composition::ProfileId::jerryGoldsmith:return profileScore6.size();
 case composition::ProfileId::howardShore:return profileScore8.size();
+case composition::ProfileId::xmas:return profileScore9.size();
 default:return kNumWendungen;}}
 }
