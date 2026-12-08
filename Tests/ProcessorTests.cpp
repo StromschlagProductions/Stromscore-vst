@@ -223,6 +223,8 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "ShoreProcessorTests.h"
 #include "XmasDrums.generated.h"
 #include "XmasProcessorTests.h"
+#include "AmericanaDrums.generated.h"
+#include "AmericanaProcessorTests.h"
 #include "MusicalOpeningProcessorTests.h"
 #include "AlternativeProcessorTests.h"
 #include "HarmonyLockProcessorTests.h"
@@ -255,6 +257,7 @@ int main(int argc,char** argv)
     if(argc==2&&std::string(argv[1])=="--barry-morph")return testBarryMorphProcessor();
     if(argc==2&&std::string(argv[1])=="--morph-m3")return testMusicalMorphM3Processor();
     if(argc==2&&std::string(argv[1])=="--morph-m4")return testMusicalMorphM4Processor();
+    if(argc==2&&std::string(argv[1])=="--americana")return testAmericanaProcessor();
     if(argc==2&&std::string(argv[1])=="--xmas")return testXmasProcessor();
     if(argc==2&&std::string(argv[1])=="--shore")return testShoreProcessor();
     if(argc==2&&std::string(argv[1])=="--morph-m6")return testMusicalMorphM6Processor();
@@ -1265,9 +1268,10 @@ int main(int argc,char** argv)
         };find(*editor);
         CHECK(profile&&mood&&label&&!score&&!pop);
         CHECK(profile->getNumItems()==static_cast<int>(stromscore::composition::compositionProfiles.size())+1&&profile->getSelectedId()==1&&profile->getText()=="Neutral");
-        const int visibleIds[]={0,3,1,6,2,4,8,9,5,7};
-        for(int i=0;i<10;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==StromscoreProcessor::profileNames()[visibleIds[i]]);}
-        for(int i=0;i<10;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]);}
+        const int visibleIds[]={0,1,6,2,4,8,3,11,9,5,7,10};
+        for(int i=0;i<12;++i){CHECK(profile->getItemId(i)==visibleIds[i]+1);CHECK(profile->getItemText(i)==(visibleIds[i]==7?juce::String("80s Pop/Rock"):StromscoreProcessor::profileNames()[visibleIds[i]]));}
+        for(int i=0;i<11;++i){profile->setSelectedItemIndex(i,juce::sendNotificationSync);CHECK(static_cast<int>(q.currentSettings().profile)==visibleIds[i]&&!q.currentSettings().customField);}
+        profile->setSelectedId(11,juce::sendNotificationSync);CHECK(q.currentSettings().customField);
         setParam(q,"komponist",0);
         CHECK(label->getText()=="STIL"&&label->getBounds()==juce::Rectangle<int>(256,82,142,18));
         CHECK(profile->getBounds()==juce::Rectangle<int>(256,102,142,24));
