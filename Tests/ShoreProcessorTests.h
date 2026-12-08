@@ -7,7 +7,7 @@ static int testShoreProcessor(){
   auto tree=juce::ValueTree::fromXml(*juce::AudioProcessor::getXmlFromBinary(state.getData(),int(state.getSize())));tree.setProperty("styleSchema",4,nullptr);auto xml=tree.createXml();juce::AudioProcessor::copyXmlToBinary(*xml,state);restored->setStateInformation(state.getData(),int(state.getSize()));CHECK(restored->currentSettings().customField);}
  using Row=std::tuple<long long,int,int,int,int>;int cases=0;
  struct Path{const char* name;float x,y,toX,toY;bool drive;};
- const Path paths[]={{"01-verlorene-hallen",.08f,.04f,.08f,.04f,false},{"02-pastorale",.9f,.05f,.8f,.41f,true},{"03-archaische-bewegung",.24f,.63f,.24f,.63f,false},{"04-triumph",.96f,.96f,.96f,.96f,false},{"05-unruhe",.15f,.12f,.15f,.12f,false},{"06-feldfahrt",.04f,.04f,.96f,.96f,true}};
+ const Path paths[]={{"01-verlorene-hallen",.08f,.04f,.08f,.04f,false},{"02-pastorale",.9f,.05f,.8f,.41f,true},{"03-archaische-bewegung",.24f,.63f,.24f,.63f,false},{"04-triumph",.94f,.74f,.94f,.74f,false},{"05-unruhe",.15f,.12f,.15f,.12f,false},{"06-feldfahrt",.04f,.04f,.96f,.96f,true},{"07-bedrohlicher-klang",.04f,.92f,.04f,.92f,false},{"08-terzlose-textur",.48f,.04f,.44f,.38f,true}};
  for(const auto& path:paths)for(float swing:{0.f,.6f}){
   auto processor=std::make_unique<StromscoreProcessor>();auto& p=*processor;FakeHost host;host.bpm=100;host.numerator=4;host.denominator=4;host.playing=false;p.setPlayHead(&host);p.prepareToPlay(48000,512);
   setParam(p,"komponist",8);setParam(p,"aufbau",0);setParam(p,"szenenLaenge",0);setParam(p,"wurf",23);setParam(p,"key",2);setParam(p,"faerbung",path.x);setParam(p,"intensitaet",path.y);setParam(p,"unruhe",std::string(path.name)=="05-unruhe"?1.f:0.f);setParam(p,"swing",swing);setParam(p,"melodie",1);setParam(p,"motiv",1);setParam(p,"melodieMotiv",1);setParam(p,"dynamikCc",1);
@@ -26,5 +26,5 @@ static int testShoreProcessor(){
  }
  // Switches, stopped changes, warm seek/loop and user range/transpose use the same real processor.
  for(int theme=0;theme<2;++theme){auto p=std::make_unique<StromscoreProcessor>();p->uiTheme.store(theme);setParam(*p,"komponist",8);std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());CHECK(editor);editor->setVisible(true);}
- std::cout<<"Shore real selector/state/CUSTOM migration, 12 actual MIDI+CC live/export comparisons, both GUI themes passed\n";return 0;
+ std::cout<<"Shore real selector/state/CUSTOM migration, 16 actual MIDI+CC live/export comparisons, both GUI themes passed\n";return 0;
 }

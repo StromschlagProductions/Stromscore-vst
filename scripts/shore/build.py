@@ -65,7 +65,7 @@ def outputs():
     attacks.append(dict(at=e['einsatz']*atunit,duration=e['dauer']*atunit,velocity=e['velocity'],reference=ref,pitch=pitch))
    # Full figure validation is still performed by shared layerFits at the performed harmonic context.
    centres=byR.get(r['id'],[]);y=sum(p[1]for p in centres)/len(centres)if centres else .35
-   figures.append(dict(id=101000+int(r['id'][1:])*10+list(roles).index(lane),source='HS-'+r['id'],part=roles[lane],period=period,events=attacks,y=y,z=.1,xLow=0.,xHigh=1.,group=0))
+   figures.append(dict(id=101000+int(r['id'][1:])*10+list(roles).index(lane),source='HS-'+r['id'],part=roles[lane],period=period,events=attacks,y=y,z=.1,xLow=0.,xHigh=1.,group=0,bass_degrees=roles[lane]in('bassLong','bassShort')and any(a['reference']!='bass'for a in attacks)))
  # Original complete motifs only; source-specific harmonic masks, no global modal guess.
  motifs=[];motif_deferred=[]
  for m in M:
@@ -77,11 +77,11 @@ def outputs():
   try:
    for c in m['stuetzakkorde']:
     pcs,b=chord(c['akkord']);melodic={n['offset']%12 for n in m['noten']if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz']}
-    contexts.append(dict(harmony=sum(1<<p for p in pcs),melodic=sum(1<<p for p in melodic),bass=b))
+    contexts.append(dict(harmony=sum(1<<p for p in pcs),melodic=sum(1<<p for p in melodic),bass=b,begin=c['einsatz']*240,end=(c['einsatz']+c['dauer'])*240,notes=sum(1<<i for i,n in enumerate(m['noten'])if n['einsatz']<c['einsatz']+c['dauer']and n['einsatz']+n['dauer']>c['einsatz'])))
   except KeyError:why.append('Unsupported exact source chord')
   if any('tt'in c['akkord']for c in m['stuetzakkorde']):why.append('Tritone dyad context not imported into harmonic pool.')
   if why:motif_deferred.append(dict(id='HS-'+m['id'],reason=' '.join(why)));continue
-  motifs.append(dict(id=102000+int(m['id'][1:]),source='HS-'+m['id'],notes=m['noten'],steps=m['laenge_schritte'],xy=m['xy'],dialog=m['rolle']=='Gegenstimme',contexts=contexts))
+  motifs.append(dict(id=102000+int(m['id'][1:]),source='HS-'+m['id'],notes=m['noten'],steps=m['laenge_schritte'],xy=m['xy'],dialog=m['rolle']=='Gegenstimme',contexts=contexts,collection=sum(1<<p for p in m['skala_tonklassen'])))
  # Existing finite layer performer, no separate Shore clock or composition engine.
  header='// Generated offline by scripts/shore/build.py; original research remains immutable.\n#pragma once\n#include "LayerPlan.h"\n#include "AuthoredMotifSource.h"\nnamespace stromscore::composition::shore {\ninline constexpr HarmonicLayerBinding harmonies[]={\n'
  for b in bindings:header+='{'+str(b['harmony'])+','+str(b['source'])+','+str(b['pedal'])+','+str(b['high'])+',-1,0,{},false,0,{},'+str(b['bass_register'])+',{'+','.join(map(str,b['bass']))+'}},\n'
@@ -89,13 +89,13 @@ def outputs():
  for f in figures:
   header+='[]{LayerFigure s;s.id='+str(f['id'])+';s.reference='+json.dumps(f['source'])+';s.part=FigurePart::'+f['part']+';s.period=Tick{'+str(f['period'])+'};s.count='+str(len(f['events']))+';s.y='+str(float(f['y']))+'f;s.z=.1f;'
   for i,e in enumerate(f['events']):header+='s.attacks['+str(i)+']={Tick{'+str(e['at'])+'},Tick{'+str(e['duration'])+'},'+str(e['pitch'])+','+str(e['velocity'])+',PitchReference::'+e['reference']+",{'A',-1}};"
-  header+='s.bassDegrees=true;return s;}(),\n'
+  header+='s.bassDegrees='+str(f['bass_degrees']).lower()+';return s;}(),\n'
  header+='};\n'
  for m in motifs:
-  header+='inline constexpr AuthoredHarmonyContext context'+str(m['id'])+'[]={'+','.join('{'+str(c['harmony'])+','+str(c['melodic'])+','+str(c['bass'])+'}'for c in m['contexts'])+'};\n'
+  header+='inline constexpr AuthoredHarmonyContext context'+str(m['id'])+'[]={'+','.join('{'+str(c['harmony'])+','+str(c['melodic'])+','+str(c['bass'])+',Tick{'+str(c['begin'])+'},Tick{'+str(c['end'])+'},'+str(c['notes'])+'u}'for c in m['contexts'])+'};\n'
  header+='inline constexpr AuthoredMotifSource motifs[]={\n'
  for m in motifs:
-  header+='[]{AuthoredMotifSource s{};s.id='+str(m['id'])+';s.num=s.den=4;s.steps='+str(m['steps'])+';s.count='+str(len(m['notes']))+';s.x='+str(m['xy'][0])+'f;s.y='+str(m['xy'][1])+'f;s.z=.1f;s.dialogOnly='+str(m['dialog']).lower()+';s.contexts=context'+str(m['id'])+';s.contextCount='+str(len(m['contexts']))+';'
+  header+='[]{AuthoredMotifSource s{};s.id='+str(m['id'])+';s.num=s.den=4;s.steps='+str(m['steps'])+';s.count='+str(len(m['notes']))+';s.x='+str(m['xy'][0])+'f;s.y='+str(m['xy'][1])+'f;s.z=.1f;s.dialogOnly='+str(m['dialog']).lower()+';s.contexts=context'+str(m['id'])+';s.contextCount='+str(len(m['contexts']))+';s.collectionMask='+str(m['collection'])+'u;'
   for i,n in enumerate(m['notes']):header+='s.pitches['+str(i)+']='+str(48+n['offset'])+';s.at['+str(i)+']='+str(n['einsatz'])+';s.lengths['+str(i)+']='+str(n['dauer'])+';'
   header+='return s;}(),\n'
  header+='};\n}\n'

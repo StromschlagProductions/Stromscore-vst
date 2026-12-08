@@ -4682,6 +4682,97 @@
       "pedals": []
     },
     {
+      "source": "HS-H62",
+      "runtime_id": 100062,
+      "template": {
+        "id": 100062,
+        "symbol": "shoreH62",
+        "name": "HS-H62 – Sekundmacht",
+        "xyz": [
+          0.04,
+          0.92,
+          0.1
+        ],
+        "genres": [
+          "score"
+        ],
+        "tonality": {
+          "center_pc": 0,
+          "mode": "automatic"
+        },
+        "source_ref": "shore_phase2",
+        "chords": [
+          {
+            "root": 0,
+            "type": "MinorAddFlat9",
+            "bars": 2,
+            "bass": 0
+          },
+          {
+            "root": 1,
+            "type": "Min",
+            "bars": 1,
+            "bass": 0
+          },
+          {
+            "root": 0,
+            "type": "MinorAddFlat9",
+            "bars": 1,
+            "bass": 0
+          }
+        ],
+        "period_bars": 4,
+        "coloration": "flexible",
+        "voicings": [
+          {
+            "notes": [
+              -9,
+              -5,
+              0,
+              1
+            ],
+            "held": [
+              -5,
+              1
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -11,
+              -4,
+              1,
+              4
+            ],
+            "held": [
+              1
+            ],
+            "bass": -24
+          },
+          {
+            "notes": [
+              -12,
+              -5,
+              1,
+              3
+            ],
+            "held": [
+              1
+            ],
+            "bass": -24
+          }
+        ]
+      },
+      "texture": "T_tutti",
+      "suggested_rhythms": [
+        "R28",
+        "R29"
+      ],
+      "pedals": [
+        0
+      ]
+    },
+    {
       "source": "HS-H69",
       "runtime_id": 100069,
       "template": {
@@ -5453,7 +5544,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101020,
@@ -5473,7 +5565,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101022,
@@ -5493,7 +5586,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101032,
@@ -5513,7 +5607,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101065,
@@ -5540,7 +5635,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101083,
@@ -5567,7 +5663,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101081,
@@ -5594,7 +5691,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101093,
@@ -5621,7 +5719,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101111,
@@ -5662,7 +5761,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101135,
@@ -5682,7 +5782,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101144,
@@ -5751,7 +5852,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101154,
@@ -5848,7 +5950,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101165,
@@ -5882,7 +5985,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101174,
@@ -6105,7 +6209,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101193,
@@ -6132,7 +6237,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101203,
@@ -6187,7 +6293,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101211,
@@ -6214,7 +6321,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101223,
@@ -6269,7 +6377,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101244,
@@ -6394,7 +6503,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101261,
@@ -6435,7 +6545,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101273,
@@ -6462,7 +6573,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101283,
@@ -6580,7 +6692,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101293,
@@ -6603,11 +6716,12 @@
           "pitch": 0
         }
       ],
-      "y": 0.63,
+      "y": 0.775,
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101313,
@@ -6641,7 +6755,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101344,
@@ -6689,7 +6804,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101355,
@@ -6723,7 +6839,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     },
     {
       "id": 101362,
@@ -6750,7 +6867,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": true
     },
     {
       "id": 101374,
@@ -6812,7 +6930,8 @@
       "z": 0.1,
       "xLow": 0.0,
       "xHigh": 1.0,
-      "group": 0
+      "group": 0,
+      "bass_degrees": false
     }
   ],
   "motifs": [
@@ -6871,14 +6990,21 @@
         {
           "harmony": 145,
           "melodic": 660,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 5760,
+          "notes": 127
         },
         {
           "harmony": 2180,
           "melodic": 4,
-          "bass": 7
+          "bass": 7,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 128
         }
-      ]
+      ],
+      "collection": 2741
     },
     {
       "id": 102002,
@@ -6930,19 +7056,29 @@
         {
           "harmony": 529,
           "melodic": 656,
-          "bass": 9
+          "bass": 9,
+          "begin": 0,
+          "end": 1920,
+          "notes": 7
         },
         {
           "harmony": 545,
           "melodic": 52,
-          "bass": 5
+          "bass": 5,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 56
         },
         {
           "harmony": 145,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 64
         }
-      ]
+      ],
+      "collection": 2741
     },
     {
       "id": 102004,
@@ -6984,24 +7120,37 @@
         {
           "harmony": 145,
           "melodic": 16,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 1
         },
         {
           "harmony": 545,
           "melodic": 48,
-          "bass": 0
+          "bass": 0,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 6
         },
         {
           "harmony": 133,
           "melodic": 4,
-          "bass": 7
+          "bass": 7,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 8
         },
         {
           "harmony": 145,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 16
         }
-      ]
+      ],
+      "collection": 2741
     },
     {
       "id": 102005,
@@ -7053,19 +7202,29 @@
         {
           "harmony": 145,
           "melodic": 149,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 15
         },
         {
           "harmony": 2180,
           "melodic": 2052,
-          "bass": 7
+          "bass": 7,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 48
         },
         {
           "harmony": 145,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 64
         }
-      ]
+      ],
+      "collection": 2485
     },
     {
       "id": 102006,
@@ -7112,19 +7271,29 @@
         {
           "harmony": 137,
           "melodic": 168,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 7
         },
         {
           "harmony": 133,
           "melodic": 12,
-          "bass": 7
+          "bass": 7,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 24
         },
         {
           "harmony": 137,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 32
         }
-      ]
+      ],
+      "collection": 1453
     },
     {
       "id": 102007,
@@ -7176,19 +7345,29 @@
         {
           "harmony": 265,
           "melodic": 384,
-          "bass": 8
+          "bass": 8,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 289,
           "melodic": 40,
-          "bass": 5
+          "bass": 5,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 12
         },
         {
           "harmony": 1060,
           "melodic": 1029,
-          "bass": 10
+          "bass": 10,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 112
         }
-      ]
+      ],
+      "collection": 1453
     },
     {
       "id": 102008,
@@ -7240,19 +7419,29 @@
         {
           "harmony": 137,
           "melodic": 9,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 545,
           "melodic": 672,
-          "bass": 5
+          "bass": 5,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 28
         },
         {
           "harmony": 137,
           "melodic": 160,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 96
         }
-      ]
+      ],
+      "collection": 1709
     },
     {
       "id": 102009,
@@ -7294,14 +7483,21 @@
         {
           "harmony": 137,
           "melodic": 269,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 15
         },
         {
           "harmony": 1160,
           "melodic": 128,
-          "bass": 7
+          "bass": 7,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 16
         }
-      ]
+      ],
+      "collection": 1453
     },
     {
       "id": 102010,
@@ -7343,24 +7539,37 @@
         {
           "harmony": 145,
           "melodic": 144,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 545,
           "melodic": 512,
-          "bass": 5
+          "bass": 5,
+          "begin": 1920,
+          "end": 2880,
+          "notes": 4
         },
         {
           "harmony": 289,
           "melodic": 256,
-          "bass": 5
+          "bass": 5,
+          "begin": 2880,
+          "end": 3840,
+          "notes": 8
         },
         {
           "harmony": 145,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 16
         }
-      ]
+      ],
+      "collection": 4029
     },
     {
       "id": 102011,
@@ -7407,19 +7616,29 @@
         {
           "harmony": 129,
           "melodic": 129,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 1060,
           "melodic": 32,
-          "bass": 10
+          "bass": 10,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 4
         },
         {
           "harmony": 129,
           "melodic": 129,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 56
         }
-      ]
+      ],
+      "collection": 1717
     },
     {
       "id": 102012,
@@ -7451,14 +7670,21 @@
         {
           "harmony": 1060,
           "melodic": 160,
-          "bass": 10
+          "bass": 10,
+          "begin": 0,
+          "end": 960,
+          "notes": 3
         },
         {
           "harmony": 129,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 960,
+          "end": 3840,
+          "notes": 4
         }
-      ]
+      ],
+      "collection": 1717
     },
     {
       "id": 102013,
@@ -7515,19 +7741,29 @@
         {
           "harmony": 137,
           "melodic": 169,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 31
         },
         {
           "harmony": 1060,
           "melodic": 1536,
-          "bass": 10
+          "bass": 10,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 96
         },
         {
           "harmony": 137,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 128
         }
-      ]
+      ],
+      "collection": 1709
     },
     {
       "id": 102014,
@@ -7574,29 +7810,45 @@
         {
           "harmony": 129,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 1
         },
         {
           "harmony": 1056,
           "melodic": 1024,
-          "bass": 10
+          "bass": 10,
+          "begin": 1920,
+          "end": 2880,
+          "notes": 2
         },
         {
           "harmony": 264,
           "melodic": 256,
-          "bass": 8
+          "bass": 8,
+          "begin": 2880,
+          "end": 3840,
+          "notes": 4
         },
         {
           "harmony": 129,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 8
         },
         {
           "harmony": 1056,
           "melodic": 1025,
-          "bass": 10
+          "bass": 10,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 48
         }
-      ]
+      ],
+      "collection": 1453
     },
     {
       "id": 102015,
@@ -7653,19 +7905,29 @@
         {
           "harmony": 145,
           "melodic": 1153,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 15
         },
         {
           "harmony": 545,
           "melodic": 640,
-          "bass": 5
+          "bass": 5,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 48
         },
         {
           "harmony": 1060,
           "melodic": 160,
-          "bass": 10
+          "bass": 10,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 192
         }
-      ]
+      ],
+      "collection": 1717
     },
     {
       "id": 102016,
@@ -7712,19 +7974,29 @@
         {
           "harmony": 145,
           "melodic": 384,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 290,
           "melodic": 48,
-          "bass": 1
+          "bass": 1,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 12
         },
         {
           "harmony": 145,
           "melodic": 19,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 56
         }
-      ]
+      ],
+      "collection": 1459
     },
     {
       "id": 102017,
@@ -7766,19 +8038,29 @@
         {
           "harmony": 137,
           "melodic": 136,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 2880,
+          "notes": 3
         },
         {
           "harmony": 529,
           "melodic": 528,
-          "bass": 9
+          "bass": 9,
+          "begin": 2880,
+          "end": 5760,
+          "notes": 12
         },
         {
           "harmony": 578,
           "melodic": 64,
-          "bass": 6
+          "bass": 6,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 16
         }
-      ]
+      ],
+      "collection": 1755
     },
     {
       "id": 102019,
@@ -7820,19 +8102,29 @@
         {
           "harmony": 161,
           "melodic": 32,
-          "bass": 5
+          "bass": 5,
+          "begin": 0,
+          "end": 1920,
+          "notes": 1
         },
         {
           "harmony": 129,
           "melodic": 132,
-          "bass": 0
+          "bass": 0,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 6
         },
         {
           "harmony": 133,
           "melodic": 5,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 24
         }
-      ]
+      ],
+      "collection": 1453
     },
     {
       "id": 102020,
@@ -7874,24 +8166,37 @@
         {
           "harmony": 137,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 1
         },
         {
           "harmony": 2312,
           "melodic": 384,
-          "bass": 8
+          "bass": 8,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 6
         },
         {
           "harmony": 2116,
           "melodic": 192,
-          "bass": 11
+          "bass": 11,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 24
         },
         {
           "harmony": 137,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 16
         }
-      ]
+      ],
+      "collection": 4095
     },
     {
       "id": 102021,
@@ -7943,19 +8248,29 @@
         {
           "harmony": 137,
           "melodic": 3,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 31
         },
         {
           "harmony": 2180,
           "melodic": 2049,
-          "bass": 7
+          "bass": 7,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 96
         },
         {
           "harmony": 137,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 64
         }
-      ]
+      ],
+      "collection": 4095
     },
     {
       "id": 102024,
@@ -8012,19 +8327,29 @@
         {
           "harmony": 145,
           "melodic": 129,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 545,
           "melodic": 1537,
-          "bass": 5
+          "bass": 5,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 28
         },
         {
           "harmony": 1060,
           "melodic": 1029,
-          "bass": 10
+          "bass": 10,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 224
         }
-      ]
+      ],
+      "collection": 1717
     },
     {
       "id": 102025,
@@ -8081,19 +8406,29 @@
         {
           "harmony": 145,
           "melodic": 177,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 31
         },
         {
           "harmony": 545,
           "melodic": 544,
-          "bass": 5
+          "bass": 5,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 96
         },
         {
           "harmony": 145,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 128
         }
-      ]
+      ],
+      "collection": 2741
     },
     {
       "id": 102026,
@@ -8140,19 +8475,29 @@
         {
           "harmony": 145,
           "melodic": 21,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 15
         },
         {
           "harmony": 1060,
           "melodic": 5,
-          "bass": 10
+          "bass": 10,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 48
         },
         {
           "harmony": 145,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 32
         }
-      ]
+      ],
+      "collection": 1717
     },
     {
       "id": 102027,
@@ -8199,14 +8544,21 @@
         {
           "harmony": 137,
           "melodic": 137,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 3840,
+          "notes": 7
         },
         {
           "harmony": 145,
           "melodic": 145,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 7680,
+          "notes": 56
         }
-      ]
+      ],
+      "collection": 4029
     },
     {
       "id": 102028,
@@ -8243,24 +8595,37 @@
         {
           "harmony": 145,
           "melodic": 16,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 1
         },
         {
           "harmony": 545,
           "melodic": 32,
-          "bass": 5
+          "bass": 5,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 2
         },
         {
           "harmony": 145,
           "melodic": 128,
-          "bass": 4
+          "bass": 4,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 4
         },
         {
           "harmony": 549,
           "melodic": 32,
-          "bass": 2
+          "bass": 2,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 8
         }
-      ]
+      ],
+      "collection": 2741
     },
     {
       "id": 102029,
@@ -8307,24 +8672,37 @@
         {
           "harmony": 137,
           "melodic": 12,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 3
         },
         {
           "harmony": 265,
           "melodic": 1,
-          "bass": 8
+          "bass": 8,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 4
         },
         {
           "harmony": 1060,
           "melodic": 1024,
-          "bass": 10
+          "bass": 10,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 8
         },
         {
           "harmony": 265,
           "melodic": 384,
-          "bass": 8
+          "bass": 8,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 48
         }
-      ]
+      ],
+      "collection": 1453
     },
     {
       "id": 102031,
@@ -8366,24 +8744,37 @@
         {
           "harmony": 137,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 0,
+          "end": 1920,
+          "notes": 1
         },
         {
           "harmony": 137,
           "melodic": 12,
-          "bass": 0
+          "bass": 0,
+          "begin": 1920,
+          "end": 3840,
+          "notes": 6
         },
         {
           "harmony": 545,
           "melodic": 1,
-          "bass": 0
+          "bass": 0,
+          "begin": 3840,
+          "end": 5760,
+          "notes": 8
         },
         {
           "harmony": 137,
           "melodic": 128,
-          "bass": 0
+          "bass": 0,
+          "begin": 5760,
+          "end": 7680,
+          "notes": 16
         }
-      ]
+      ],
+      "collection": 1709
     }
   ],
   "deferred_rhythm_lanes": [

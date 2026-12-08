@@ -55,5 +55,7 @@ struct LayerPolicy {
  unsigned outputs=0; // zero preserves the existing complete layer contract
  float minimumAffinity=0.f; // source selection may prefer no optional figure
  bool protectVoicingHolds=false;
+ bool flexibleRegisters=false; // Authored geometry preferred; use the existing valid voicing plan when unavailable.
+ float unrestAffinity=.64f; // Zero for rhythm vocabularies without authored Z anchors.
 };
 }

@@ -143,10 +143,32 @@ def audit():
   file=midi_index[m['id']];unit=file['ppq']*4//m['raster_pro_takt']
   expected=[[n['einsatz']*unit,(n['einsatz']+n['dauer'])*unit-5,0,72+n['offset'],84]for n in m['noten']]
   assert sorted(n for n in file['notes']if n[2]==0)==sorted(expected),(m['id'],'source motif MIDI differs from JSON')
+ # Rhythm examples are explicitly illustrated over C minor, not universal
+ # authorisations for other harmonic contexts (notably the illustrative NX).
+ demo={'B':[36],'B+12':[48],'B-12':[24],'Q':[43],'T':[51],'P':[36],'NX':[38],
+       'A1':[48],'A2':[51],'A3':[55],'A4':[60],'A5':[63],'A6':[67],'A*':[60],
+       'V':[48,51,55,60],'V-':[48,51,55],
+       'DR:tief':[41],'DR:fell':[45],'DR:mittel':[47],'DR:hoch':[50],'DR:metall':[56]}
+ for r in R:
+  file=midi_index[r['id']];unit=file['ppq']*4//r['raster_pro_takt']
+  for lane,(role,events) in enumerate(r['spuren'].items()):
+   channel=9 if role=='Drums'else lane;actual=[n for n in file['notes']if n[2]==channel];count=sum(len(demo[e['tonfunktion']])for e in events)
+   assert len(actual)%count==0;repeats=len(actual)//count;assert repeats>0;period=r['spur_perioden'].get(role,r['periode_schritte']);expected=[]
+   for rep in range(repeats):
+    for e in events:
+     at=(rep*period+e['einsatz'])*unit;duration=e['dauer']*unit-10
+     if role=='Drums':duration=max(30,duration)
+     expected += [[at,at+duration,channel,pitch,e['velocity']]for pitch in demo[e['tonfunktion']]]
+   assert sorted(actual)==sorted(expected),(r['id'],role,'source rhythm MIDI differs from complete source events')
+ for f in MF['familien']:
+  file=midi_index[f['id']];q=file['ppq'];at=0;expected=[]
+  for c in f['zustaende']:
+   end=at+c['dauer_viertel']*q-10;expected.append([at,end,0,48+c['bass'],66]);expected += [[at,end,1,48+n,62]for n in c['ober']];at+=c['dauer_viertel']*q
+  assert sorted(file['notes'])==sorted(expected),(f['id'],'source morph MIDI differs from JSON')
  for m in midi:m.pop('notes')
 
  assert len({r['id']for r in records})==len(records)
- out=dict(reference='558b1426a07081bac629f61941f4909fbc90e5cc',method='Independent explicit interval theory, complete duration/pitch/role inspection and SMF decoding; no original package scripts imported or executed.',counts=dict(collections.Counter(r['category']for r in records)),records=records,midi=midi,limitations=['No original-score similarity check possible without comparison corpus.','Musical character remains provisional until hearing.','Package Gaussian coverage is not engine selection coverage.'])
+ out=dict(reference='558b1426a07081bac629f61941f4909fbc90e5cc',registry_chord_count=len(types),registry_sha256=hashlib.sha256((ROOT/'data/harmony/chord_types.json').read_bytes()).hexdigest(),method='Independent explicit interval theory, complete duration/pitch/role inspection and SMF decoding; no original package scripts imported or executed.',counts=dict(collections.Counter(r['category']for r in records)),records=records,midi=midi,limitations=['No original-score similarity check possible without comparison corpus.','Musical character remains provisional until hearing.','Package Gaussian coverage is not engine selection coverage.'])
  (DIR/'TECHNICAL_INVENTORY.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(out['counts']);print(collections.Counter((r['category'],r['status'])for r in records));print('SMF',len(midi),'notes',sum(m['note_ons']for m in midi))
 if __name__=='__main__':audit()

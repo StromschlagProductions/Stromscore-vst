@@ -30818,6 +30818,85 @@
       ]
     },
     {
+      "id": 100062,
+      "symbol": "shoreH62",
+      "name": "HS-H62 – Sekundmacht",
+      "xyz": [
+        0.04,
+        0.92,
+        0.1
+      ],
+      "genres": [
+        "score"
+      ],
+      "tonality": {
+        "center_pc": 0,
+        "mode": "automatic"
+      },
+      "source_ref": "shore_phase2",
+      "chords": [
+        {
+          "root": 0,
+          "type": "MinorAddFlat9",
+          "bars": 2,
+          "bass": 0
+        },
+        {
+          "root": 1,
+          "type": "Min",
+          "bars": 1,
+          "bass": 0
+        },
+        {
+          "root": 0,
+          "type": "MinorAddFlat9",
+          "bars": 1,
+          "bass": 0
+        }
+      ],
+      "period_bars": 4,
+      "coloration": "flexible",
+      "voicings": [
+        {
+          "notes": [
+            -9,
+            -5,
+            0,
+            1
+          ],
+          "held": [
+            -5,
+            1
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -11,
+            -4,
+            1,
+            4
+          ],
+          "held": [
+            1
+          ],
+          "bass": -24
+        },
+        {
+          "notes": [
+            -12,
+            -5,
+            1,
+            3
+          ],
+          "held": [
+            1
+          ],
+          "bass": -24
+        }
+      ]
+    },
+    {
       "id": 100069,
       "symbol": "shoreH69",
       "name": "HS-H69 – Wende (Konvergenz)",

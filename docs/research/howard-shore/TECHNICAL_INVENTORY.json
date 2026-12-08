@@ -1,5 +1,7 @@
 {
   "reference": "558b1426a07081bac629f61941f4909fbc90e5cc",
+  "registry_chord_count": 67,
+  "registry_sha256": "f3ffc62592a719ee65318e2acdfbd444dceaccadecdcb778636801b4b6ec1019",
   "method": "Independent explicit interval theory, complete duration/pitch/role inspection and SMF decoding; no original package scripts imported or executed.",
   "counts": {
     "harmony": 80,
@@ -1236,17 +1238,17 @@
     {
       "id": "HS-H62",
       "category": "harmony",
-      "status": "extension_required",
-      "reason": "No exact engine chord definition (0, 1, 3, 7)",
+      "status": "bounded_projection",
+      "reason": "Exact whole-bar period, PC sets, explicit bass and authored voicing fit existing catalog/layer performer. Multiple pedal tones remain an explicit additional requirement.",
       "xy": [
         0.04,
         0.92
       ],
       "period_quarters": 16,
       "chord_types": [
-        null,
+        "MinorAddFlat9",
         "Min",
-        null
+        "MinorAddFlat9"
       ],
       "slots": 3,
       "pedals": [
@@ -3256,8 +3258,8 @@
     {
       "id": "HS-MF12",
       "category": "morph",
-      "status": "deferred_endpoint",
-      "reason": "Complete endpoint(s) not currently representable: H62. Do not force intermediate partial models.",
+      "status": "regular_transition_available",
+      "reason": "Both complete endpoints fit the existing harmonic/layer performer. Their different slot/root/bass timelines are not replaced with the illustrative multi-bar chain; existing actual common-tone ownership and regular entrance apply.",
       "source": "H09",
       "target": "H62",
       "states": 4,

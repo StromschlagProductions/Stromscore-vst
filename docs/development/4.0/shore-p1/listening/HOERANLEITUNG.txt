@@ -1,0 +1,21 @@
+HOWARD SHORE P1 – experimenteller DEV-Hörstand
+
+STROMSCORE bleibt Version 4.0 DEV. Das offizielle Release und akzeptierte Referenzen bleiben unverändert. Instrumentierung frei in der DAW; keine enthaltenen Audiosamples und keine Transkriptionen bekannter Shore-Themen.
+
+Plugin-Hörtest: Stil HOWARD SHORE wählen. 4/4, DAW-Tempo etwa 72–100 BPM, AUTO für Fläche/Bass/AR, Folgt Akkorden EIN, DICHTE zunächst 100 %, WECHSEL NÄCHSTER SCHLAG, Aufbau/Fahrt zunächst AUS. Bestehende persönliche Instrumentenbereiche und Oktaven prüfen. Das Profil muss auch ohne Hauptmelodie und Gegenstimme tragen.
+
+Feldwege bei UNRUHE 0 (X=Färbung, Y=Intensität):
+- Versunkene Hallen: X 8 %, Y 4 %. Dann langsam über X 16/26/40 % bei Y 2–12 %; ruhige Farb- und Pedalentwicklung hören.
+- Pastorale Texturbeziehung: von X 96 %, Y 2 % nach X 80 %, Y 41 %. Den Weg langsam spielen, zurückkehren, mittendrin umkehren und anschließend schnell ans Ziel springen. Gemeinsamer C-Bezug, Hinzutreten rhythmischer Bassbewegung. Kein Pflicht-Durchspielen einer Kette.
+- Terzlose/mehrdeutige Beziehung: von X 48 %, Y 4 % nach X 44 %, Y 38 %. Bass- und Texturentwicklung mit denselben Richtungswechseln prüfen.
+- Archaische/asymmetrische Bewegung: X 24 %, Y 63 %. Die vollständigen Fünfer-/Siebenerzyklen setzen ihre Phase über den 4/4-Takt fort; nicht jede Variation muss denselben Zyklus wählen.
+- Bedrohlicher Klang: X 4 %, Y 92 % (HS-H62 im lokalen Materialumfeld). C–Des–Es–G als ausdrückliches Klangobjekt; C-Pedal unter der folgenden Cis-Moll-Oberstruktur ist beabsichtigt.
+- Monumentale Aufhellung: X 94–96 %, Y 74–96 %. Danach weit nach links oder unten springen; keine künstlich erzwungenen Zwischenstufen.
+
+UNRUHE separat von 0 bis 100 % ausprobieren, auch bei Y 5–15 %. RISS bleibt ab dem vorhandenen Extrembereich aktiv. Die zusätzliche Materialbibliothek erfordert UNRUHE nicht als Zugang zum Morphing.
+
+MIDI-Dateien: tatsächlich vom Plugin exportiert, D als Tonart, 100 BPM, 32 Takte, neun tonale Rollen auf MIDI-Kanälen 1–9, CC1/CC11 eingeschaltet. '-A-Neutral' dient als Vergleich mit identischen Einstellungen. '-straight' und '-swing' sind Shore-Ausgaben mit Swing 0 bzw. 60 %. Die Dateinamen beschreiben den Testweg, keine Filmthemen. Die Fahrt-Dateien erreichen das Ziel über die bestehende 12-Takt-Fahrt; beim direkten Spielen im Plugin bestimmt ausschließlich das eingestellte Wechselraster den musikalischen Eingriff.
+
+Grenzen: 29 Harmoniemodelle und fünf Motivgrundformen bleiben zurückgestellt. Insbesondere keine gerundeten halbtaktigen Harmoniewechsel, keine entfernten Polychordkomponenten und keine abgeschnittenen Motive. Zwei explizite räumliche Texturbeziehungen; sonst reguläre harmonische Übergänge mit physisch gebundenen gemeinsamen Stimmen. Die ausnotierten 30 Forschungs-Morphketten werden nicht automatisch abgespult. Der Authoring-Adapter für die speziellen Figuren/Motive verwendet derzeit den vorhandenen 4/4-Vertrag; andere Hostmeter nutzen den regulären gemeinsamen Kompositionspfad. Separate Tremolo-/Glissando-Rollen sind nicht implementiert.
+
+Musikalische Qualität und Stilnähe sind bis zur praktischen Studio-One-Abnahme vorläufig. Eine Ähnlichkeitsprüfung mit Originalpartituren war ohne Vergleichskorpus nicht möglich.

@@ -5,7 +5,7 @@
 #include <array>
 namespace stromscore::composition {
 struct TemplatePreference {WendungId id;std::array<float,9> weights;};
-inline constexpr std::array<TemplatePreference,453> templatePreferences {{
+inline constexpr std::array<TemplatePreference,454> templatePreferences {{
 {WendungId::scoreHalbtonNachbarn,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::scoreGrundtonTeppich,{{1.0f,1.4f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::scoreLauern,{{1.0f,1.3f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
@@ -452,6 +452,7 @@ inline constexpr std::array<TemplatePreference,453> templatePreferences {{
 {WendungId::shoreH50,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::shoreH54,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::shoreH55,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
+{WendungId::shoreH62,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::shoreH69,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::shoreH70,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},
 {WendungId::shoreH73,{{1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f,1.0f}}},

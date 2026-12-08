@@ -3,7 +3,7 @@
 #include "ArrangementTypes.h"
 #include "HarmonyCatalog.generated.h"
 namespace stromscore {
-inline constexpr std::array<ArrangementRecipe,453> defaultArrangements {{
+inline constexpr std::array<ArrangementRecipe,454> defaultArrangements {{
 {{ArpCircle,ArpCell},{BassPendulum,BassHeld},PadHeld,-1},
 {{ArpCircle,ArpDown},{BassPulse,BassEighth},PadHeld,-1},
 {{ArpCircle,ArpCell},{BassHeld,BassPendulum},PadHeld,-1},
@@ -450,6 +450,7 @@ inline constexpr std::array<ArrangementRecipe,453> defaultArrangements {{
 {{ArpCell,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},
 {{ArpUp,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},
 {{ArpUp,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},
+{{ArpCell,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},
 {{ArpCell,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},
 {{ArpUp,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},
 {{ArpUp,ArpCircle},{BassHalf,BassPulse},PadHeld,-1},

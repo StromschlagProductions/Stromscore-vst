@@ -2,7 +2,7 @@
 #pragma once
 #include "HarmonyTypes.h"
 namespace stromscore {
-inline constexpr std::array<HarmonyTemplate,453> harmonyTemplates {{
+inline constexpr std::array<HarmonyTemplate,454> harmonyTemplates {{
 {WendungId::scoreHalbtonNachbarn,"Halbton-Nachbarn",0.12f,0.3f,0.75f,4,{{{0,Min,2,-1},{11,Min,2,-1},{0,Min,2,-1},{0,MinMaj7,2,-1}}},{0,composition::Mode::automatic},1,"catalog_reference_1",ChordColoration::flexible},
 {WendungId::scoreGrundtonTeppich,"Grundton-Teppich",0.1f,0.45f,0.5f,2,{{{0,Min,4,-1},{1,Maj,4,-1}}},{0,composition::Mode::automatic},1,"catalog_reference_1",ChordColoration::flexible},
 {WendungId::scoreLauern,"Lauern",0.08f,0.1f,0.6f,1,{{{0,Min,8,-1}}},{0,composition::Mode::automatic},1,"catalog_reference_1",ChordColoration::flexible},
@@ -449,6 +449,7 @@ inline constexpr std::array<HarmonyTemplate,453> harmonyTemplates {{
 {WendungId::shoreH50,"HS-H50 – Äolischer Schub",0.46f,0.62f,0.1f,3,{{{8,Maj,1,8},{10,Maj,1,10},{0,Min,2,0}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-9,-4,0,3},2,{0,3},-28},{4,{-7,-2,2,5},0,{},-26},{4,{-5,0,3,7},0,{},-24}}}},
 {WendungId::shoreH54,"HS-H54 – Dur-Erlösung",0.66f,0.62f,0.1f,2,{{{0,Min,2,0},{0,Maj,2,0}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-9,-5,0,7},3,{-5,0,7},-24},{4,{-8,-5,0,7},3,{-5,0,7},-24}}}},
 {WendungId::shoreH55,"HS-H55 – Pantriadische Brücke",0.72f,0.58f,0.1f,4,{{{0,Maj,1,0},{4,Maj,1,4},{8,Maj,1,8},{2,Maj,1,2}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-5,0,4,7},0,{},-24},{4,{-4,-1,4,8},1,{4},-20},{4,{-4,0,3,8},2,{-4,8},-28},{4,{-6,-3,2,9},0,{},-22}}}},
+{WendungId::shoreH62,"HS-H62 – Sekundmacht",0.04f,0.92f,0.1f,3,{{{0,MinorAddFlat9,2,0},{1,Min,1,0},{0,MinorAddFlat9,1,0}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-9,-5,0,1},2,{-5,1},-24},{4,{-11,-4,1,4},1,{1},-24},{4,{-12,-5,1,3},1,{1},-24}}}},
 {WendungId::shoreH69,"HS-H69 – Wende (Konvergenz)",0.56f,0.88f,0.1f,4,{{{0,Min,1,0},{4,Maj,1,4},{9,Min,1,9},{0,Maj,1,0}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-9,-5,0,7},3,{-5,0,7},-24},{4,{-8,-4,-1,8},0,{},-20},{4,{-8,-3,0,9},1,{-8},-27},{4,{-8,-5,0,7},2,{-8,0},-24}}}},
 {WendungId::shoreH70,"HS-H70 – Sieg mit Narben",0.7f,0.86f,0.1f,4,{{{0,Maj,1,0},{3,Maj,1,3},{5,Min,1,5},{0,Maj,1,0}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-8,-5,0,7},4,{-8,-5,0,7},-24},{4,{-9,-5,-2,7},2,{-5,7},-21},{4,{-7,-4,0,5},0,{},-19},{4,{-8,-5,0,7},1,{0},-24}}}},
 {WendungId::shoreH73,"HS-H73 – Triumph-Mediante",0.96f,0.96f,0.1f,4,{{{0,Maj,1,0},{9,Maj,1,9},{5,Maj,1,5},{0,Maj,1,0}}},{0,composition::Mode::automatic},1,"shore_phase2",ChordColoration::flexible ,{{{4,{-5,0,4,7},4,{-5,0,4,7},-24},{4,{-3,1,4,9},1,{4},-27},{4,{-3,0,5,9},2,{-3,9},-31},{4,{-5,0,4,7},1,{0},-24}}}},

@@ -5189,6 +5189,19 @@
       "hook": null
     },
     {
+      "id": "shore_62",
+      "arp": [
+        "ArpCell",
+        "ArpCircle"
+      ],
+      "bass": [
+        "BassHalf",
+        "BassPulse"
+      ],
+      "pad": "PadHeld",
+      "hook": null
+    },
+    {
       "id": "shore_69",
       "arp": [
         "ArpCell",
@@ -7064,6 +7077,10 @@
     {
       "template_id": 100055,
       "recipe": "shore_55"
+    },
+    {
+      "template_id": 100062,
+      "recipe": "shore_62"
     },
     {
       "template_id": 100069,

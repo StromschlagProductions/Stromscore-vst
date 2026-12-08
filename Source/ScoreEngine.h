@@ -888,7 +888,7 @@ private:
         if(a.customMorphHold!=b.customMorphHold||a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
         if(a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
-            ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount||a.policy.authoredXAffinity!=b.policy.authoredXAffinity)return false;
+            ||a.policy.authoredSources!=b.policy.authoredSources||a.policy.authoredCount!=b.policy.authoredCount||a.policy.temporalMotifSources!=b.policy.temporalMotifSources||a.policy.authoredXAffinity!=b.policy.authoredXAffinity||a.policy.layers.flexibleRegisters!=b.policy.layers.flexibleRegisters||a.policy.layers.unrestAffinity!=b.policy.layers.unrestAffinity)return false;
         if(a.policy.sequences.bassTransitions!=b.policy.sequences.bassTransitions||a.policy.sequences.contextualEvents!=b.policy.sequences.contextualEvents||a.policy.sequences.enabled!=b.policy.sequences.enabled||a.policy.sequences.sources!=b.policy.sequences.sources
             ||a.policy.sequences.count!=b.policy.sequences.count
             ||a.policy.sequences.independentHarmony!=b.policy.sequences.independentHarmony
@@ -1421,7 +1421,7 @@ private:
             for(int part=0;at<end&&part<32;++part)
             {
                 const auto h=motifHarmonyAt(at,s);unsigned mask=0;
-                mask=motifPitchMask(h.chord,s,output);
+                mask=motifPitchMask(h.chord,s,output,&plan.figure,i,at-plan.begin);
                 if(!(mask&composition::pitchBit(pitch))){
                     const int index=plan.figure.passingIndex;
                     if(s.genre!=GenreScore||i!=index||i<1||i+1>=plan.figure.count)return false;
@@ -1439,7 +1439,7 @@ private:
                     if(!passing.valid||passing.pitch!=pitch||passing.begin!=at||passing.end!=end)return false;
                 }
                 if(h.end<=at)return false;
-                at=std::min(end,h.end);
+                at=std::min(end,motifSupportEnd(s,output,plan.figure,plan.begin,at,h.end));
             }
             if(at<end)return false;
         }
@@ -1467,8 +1467,8 @@ private:
             else
             {
                 const auto h=motifHarmonyAt(at,s);
-                masks[i]=motifPitchMask(h.chord,s,output);
-                const auto end=execution::nominalAt(musicaltime::toQuarters(h.end),execution::Timing::groove,s.swing);
+                masks[i]=motifPitchMask(h.chord,s,output,&figure,i,at-previous.begin);
+                const auto end=execution::nominalAt(musicaltime::toQuarters(motifSupportEnd(s,output,figure,previous.begin,at,h.end)),execution::Timing::groove,s.swing);
                 limits[i]=std::min(note.length,end-at);
                 if(i+1<figure.count)limits[i]=std::min(limits[i],figure.notes[i+1].at-note.at);
             }
@@ -1651,10 +1651,10 @@ private:
                 if(adaptive)
                 {
                     const auto h=motifHarmonyAt(tick,s);allowed[i]=0;
-                    allowed[i]=motifPitchMask(h.chord,s,output);
+                    allowed[i]=motifPitchMask(h.chord,s,output,&figure,i,tick-at);
                     // A groove-domain gate must finish at the nominal harmony boundary,
                     // also when an odd-meter bar ends on a swung subdivision.
-                    const auto releaseLimit=execution::nominalAt(musicaltime::toQuarters(h.end),execution::Timing::groove,s.swing);
+                    const auto releaseLimit=execution::nominalAt(musicaltime::toQuarters(motifSupportEnd(s,output,figure,at,tick,h.end)),execution::Timing::groove,s.swing);
                     limits[i]=std::min(n.length,releaseLimit-tick);
                     if(i+1<figure.count)limits[i]=std::min(limits[i],figure.notes[i+1].at-n.at);
                     continue;
@@ -1663,8 +1663,8 @@ private:
                 for(int step=0;tick<finish&&step<32;++step)
                 {
                     const auto h=motifHarmonyAt(tick,s);unsigned mask=0;
-                    mask=motifPitchMask(h.chord,s,output);
-                    allowed[i]&=mask;if(h.end<=tick)return;tick=std::min(finish,h.end);
+                    mask=motifPitchMask(h.chord,s,output,&figure,i,tick-at);
+                    allowed[i]&=mask;const auto boundary=motifSupportEnd(s,output,figure,at,tick,h.end);if(boundary<=tick)return;tick=std::min(finish,boundary);
                 }
                 if(tick<finish||!allowed[i])return;
             }
@@ -1746,12 +1746,32 @@ private:
         for(const auto& source:composition::williamsMotifs)if(static_cast<uint32_t>(source.id)==id)return &source;
         return nullptr;
     }
-    unsigned motifPitchMask(const Chord& chord,const Settings& s,int output)const
+    static bool originalAuthoredFigure(const composition::AuthoredMotifSource& source,const composition::MotifFigure& figure)
+    {
+        if(figure.variation!=composition::MotifVariation::original||figure.count!=source.count)return false;
+        for(int i=0;i<source.count;++i){const auto& n=figure.notes[i];
+            if(n.at!=musicaltime::sixteenth*source.at[i]||n.interval!=source.pitches[i]-source.pitches[0]
+                ||n.length>musicaltime::sixteenth*source.lengths[i])return false;
+        }return true;
+    }
+    unsigned motifPitchMask(const Chord& chord,const Settings& s,int output,
+        const composition::MotifFigure* figure=nullptr,int note=-1,musicaltime::Tick relative=musicaltime::Tick{-1})const
     {
         unsigned mask=0;for(int j=0;j<kShapes[chord.type].n;++j)mask|=composition::pitchBit(s.key+chord.root+kShapes[chord.type].iv[j]);
-        if(const auto* source=authoredMaterial(s,output))
+        if(const auto* source=authoredMaterial(s,output)){
+            if(source->contexts&&figure&&originalAuthoredFigure(*source,*figure))
+                return composition::authoredPitchMask(*source,mask,s.key+bassRoot(chord),s.key,modalContextFor(s),note,relative);
             return composition::authoredPitchMask(*source,mask,s.key+bassRoot(chord),s.key,modalContextFor(s));
-        return mask;
+        }return mask;
+    }
+    musicaltime::Tick motifSupportEnd(const Settings& s,int output,const composition::MotifFigure& figure,
+        musicaltime::Tick begin,musicaltime::Tick at,musicaltime::Tick harmonicEnd)const
+    {
+        // Prepared capability flag: legacy profiles do not pay another source lookup.
+        if(!s.policy.temporalMotifSources)return harmonicEnd;
+        const auto* source=authoredMaterial(s,output);
+        return source&&source->contexts&&originalAuthoredFigure(*source,figure)
+            ?std::min(harmonicEnd,begin+composition::authoredContextBoundary(*source,at-begin)):harmonicEnd;
     }
     struct AuthoredMotif {const composition::AuthoredMotifSource* source=nullptr;int base=-1;};
     // Scratch only for one read-only nextOnset query. It never survives a
@@ -1819,10 +1839,12 @@ private:
                 {
                     const auto position=locate(at);const auto h=chordFor(position,kOutputLayer[output],s);unsigned chord=0;
                     for(int j=0;j<kShapes[h.type].n;++j)chord|=composition::pitchBit(s.key+h.root+kShapes[h.type].iv[j]);
-                    if(williams)chord=composition::authoredPitchMask(source,chord,s.key+bassRoot(h),s.key,context);
+                    if(williams)chord=composition::authoredPitchMask(source,chord,s.key+bassRoot(h),s.key,context,i,at-p.phraseStartTime);
                     // Unpredictable automation cannot rewrite an already heard prefix.
                     if(!recorded.vocabularyId||at>=p.time)masks[i]&=chord;
-                    if(position.chordEndTime<=at){valid=false;break;}at=std::min(end,position.chordEndTime);
+                    auto boundary=position.chordEndTime;
+                    if(source.contexts)boundary=std::min(boundary,p.phraseStartTime+composition::authoredContextBoundary(source,at-p.phraseStartTime));
+                    if(boundary<=at){valid=false;break;}at=std::min(end,boundary);
                 }
                 if(at<end||!masks[i])valid=false;
             }
