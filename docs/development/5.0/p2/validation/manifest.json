@@ -14,13 +14,18 @@
     },
     {
       "path": "GUI_KONZEPT.md",
-      "bytes": 5125,
-      "sha256": "8ab28d5b930804be5689ef7f0eb4ae8a7cf2019e354cc632709f7dbdf187af75"
+      "bytes": 5918,
+      "sha256": "e6321b080bcf2aee101506b9b988b583195a0598aa2f4cc6d855ee6769900bf1"
     },
     {
       "path": "IMPLEMENTIERUNGSPLAN.md",
-      "bytes": 20581,
-      "sha256": "f3ca2f250efa485009c3b440228fadbf10fd4a4f4ff6d89337ac60eeb33d4bd5"
+      "bytes": 21436,
+      "sha256": "3de398e801b312f1008a9b6a2e3726667c3062f0a18e7211289314a9f616a937"
+    },
+    {
+      "path": "INSTRUMENTENPROFILE.md",
+      "bytes": 6217,
+      "sha256": "68aec8763d326bfc784a7996bb3069af138bb3a4c002f38154b32094c01e7e14"
     },
     {
       "path": "PATCHTEST_ANLEITUNG.md",
@@ -29,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2904,
-      "sha256": "b99991ef6ef0858682b9fde072e0c0561f6dbe82cd912dbfa2994793e57de135"
+      "bytes": 3217,
+      "sha256": "ef2876390ae47c29add9d2e6a9da64882b63da1ab2a79001ee8af1521250f3e3"
     },
     {
       "path": "START_HIER.txt",
@@ -39,8 +44,8 @@
     },
     {
       "path": "VALIDIERUNG.md",
-      "bytes": 3417,
-      "sha256": "76b0e4c92e81cb772368b6222b3b50b722ac9c9a3565d1edfaee888d79246c11"
+      "bytes": 4105,
+      "sha256": "2dc3e8d724be118993c72bc1b044ab51467fcf8af744e75f391dc3d2f83eb587"
     },
     {
       "path": "patchtest/00_HORNS_MUSIK_OHNE_KEYSWITCH.mid",
@@ -97,5 +102,6 @@
       "bytes": 1048,
       "sha256": "4c118175e28765b2b253e787920729c20684fd8b7cb12b19acaa7e0d9911c556"
     }
-  ]
+  ],
+  "profile_addendum": "Sechs priorisierte mitgelieferte Profile geplant; tatsächliche Anwenderzuordnungen und Patchprüfungen ausstehend; keine aktiven Vorlagen."
 }

@@ -25,7 +25,8 @@ Sforzando      [ ]          [—]              [Lernen]  nicht verfügbar
 Tenuto         [ ]          [—]              [Lernen]  nicht zugeordnet
 Swell          [ ]          [—]              [Lernen]  Dauervertrag offen
 
-[Eigene Zuordnung laden] [Eigene Zuordnung speichern]
+Profil wählen: [Mitgeliefert / Eigene Profile]
+[Eigene Zuordnung laden] [Als eigenes Profil speichern]
 Ausgewählte Zuordnung: Modus / Velocity / Off / geprüfter Vorlauf
 Hinweis/Konflikt: konkret benennen, keine automatische Reparatur
 ```
@@ -42,7 +43,9 @@ Absolute **MIDI 0–127** ist die primäre Anzeige, optional ergänzt um den bis
 
 Ein eigenes Instrumentenprofil enthält die bibliotheksunabhängigen technischen Zuordnungen und explizite Patchfähigkeiten. Dateiname/Librarytext sind informativ, nicht Teil der musikalischen Entscheidung. Projektzustand speichert die konkrete verwendete Zuordnung als Snapshot; ein später geändertes externes Profil darf alte Projekte nicht verdeckt umstellen. Laden/Speichern/Validierung erfolgen außerhalb des Audiothreads, Runtime erhält einen vorbereiteten unveränderlichen Snapshot mit Revision.
 
-„Fest / keine Umschaltung“ ist vollständig nutzbar und erzeugt keine Keyswitches. „Automatisch“ ist erst mit gültiger und ausdrücklich bestätigter Zuordnung wirksam. Fehlende Technik, Tastenkollision, inkompatibler geteilter Kanal oder unklarer Trigger-Modus erscheinen als konkreter Konflikt. Keine geratenen ARO-/BBC-Defaults; zunächst nur selbst angelegte geprüfte Profile. Das Offline-Prüfprofil dieses Auftrags ist bewusst **noch kein fertig importierbares Plugin-Profilformat**.
+„Fest / keine Umschaltung“ ist vollständig nutzbar und erzeugt keine Keyswitches. „Automatisch“ ist erst mit gültiger und ausdrücklich bestätigter Zuordnung wirksam. Fehlende Technik, Tastenkollision, inkompatibler geteilter Kanal oder unklarer Trigger-Modus erscheinen als konkreter Konflikt. Keine geratenen ARO-/BBC-Defaults. Sobald entsprechende Anwenderdaten vorliegen und geprüft sind, stehen auch **mitgelieferte Instrumentenprofile** zur Wahl. Priorität und Prüfumfang: [INSTRUMENTENPROFILE.md](INSTRUMENTENPROFILE.md). Aktuell sind noch keine solchen Profile freigegeben. Das Offline-Prüfprofil dieses Auftrags ist bewusst **noch kein fertig importierbares Plugin-Profilformat**.
+
+Auch nach Wahl eines mitgelieferten Profils bleiben alle Tasten, verfügbaren Funktionen und technischen Zuordnungen editierbar bzw. erlernbar. Änderungen erfolgen in einer eigenen Kopie und lassen sich mit eigenem Namen speichern; die ursprüngliche Vorlage bleibt wiederherstellbar. Geänderte Zuordnungen werden nicht weiter als unverändert geprüft dargestellt. Profilupdates überschreiben eigene Kopien oder Projekt-Snapshots nicht ungefragt. Keine Bibliothekserkennung oder automatische Kanalumstellung durch die Profilauswahl.
 
 Das ist technische Instrumentenkonfiguration wie Kanal/Register, kein neuer kreativer XY-Regler. Ein Stilwechsel ändert sie nicht. MERKEN/CUSTOM speichert musikalische Artikulationsabsichten, keine installierte Library-/Keyswitchabhängigkeit. Unterschiedliche Instanzen teilen allenfalls explizit gespeicherte Profildateien, niemals ihren laufenden Artikulationszustand.
 

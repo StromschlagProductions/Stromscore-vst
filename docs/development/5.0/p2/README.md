@@ -15,6 +15,7 @@ Dieser Schritt bereitet die Patchprüfung und den konkreten Implementierungsplan
 
 - [Architektur und aufeinander aufbauende Umsetzung](IMPLEMENTIERUNGSPLAN.md): abstrakte Absicht, technische Ziele, Notenbesitz, Vorlauf, Transport, Export und gezielte Abnahme.
 - [Kompakte instrumentenspezifische GUI](GUI_KONZEPT.md): ARTIKULATIONEN im vorhandenen Kasten; die identischen Außenkanten bleiben erhalten.
+- [Geprüfte mitgelieferte und eigene Instrumentenprofile](INSTRUMENTENPROFILE.md): verbindliche Priorität der sechs ARO-Patches, individuelle Bearbeitung und Speichern, tatsächliche Artikulationsverfügbarkeit und geprüfte Umschalteigenschaften. Anwenderzuordnungen stehen noch aus; keine geratenen Defaults.
 - [Tatsächliche P1-Codeverträge](CODE_ABGLEICH.md): feste Runtime-Referenzen statt überholter Neuner-Layout-Annahmen der ursprünglichen Studie.
 - [Technische Prüfung der gelieferten Dateien](VALIDIERUNG.md): reproduzierbare Checks und Grenzen. Akustische Ergebnisse bleiben ausdrücklich offen.
 

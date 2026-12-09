@@ -32,3 +32,7 @@ Die Quell-/Datenbäume werden beim Sichern nochmals mit diesen Referenzen vergli
 ## Praktisch weiterhin offen
 
 Tatsächliche KS-Nummern, Library-/Pluginversion, Trigger-Modus, Effekte auf gehaltene Stimmen, Patchpolyphonie, sichere Vorlaufzeiten und Studio-One-Chase-/Loop-/Gleichzeitigkeitsverhalten. Keine dieser Eigenschaften kann aus einer gültigen MIDI-Datei allein bestätigt werden. Horns-Ergebnisse gelten nicht automatisch für Trumpets, Low Brass oder BBC Pro. Automatische Runtime-Implementierung bleibt bis zur praktischen Prüfung aus.
+
+## Dokumentationsnachtrag: mitgelieferte Profile
+
+Die sechs priorisierten ARO-Profile, deren Prüfvoraussetzungen und vollständig editierbare eigene Kopien sind in [INSTRUMENTENPROFILE.md](INSTRUMENTENPROFILE.md) aufgenommen. Implementierungsplan und GUI-Konzept entsprechend abgestimmt. Noch keine bestätigten Zuordnungen nachgereicht oder aktiven Profilvorlagen erzeugt. Testwerkzeug, Musikreferenz und Prüfdaten unverändert; die bestehenden acht Werkzeugprüfungen bleiben gültig und werden für diesen reinen Dokumentationsnachtrag nicht wiederholt. Paketmanifest und ZIP werden auf den vollständigen neuen Dokumentationsstand aktualisiert und auf Inhalt/Prüfsummen geprüft.
