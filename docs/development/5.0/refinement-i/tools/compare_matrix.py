@@ -28,9 +28,9 @@ for index,name in enumerate(names[:a.limit]):
   for file in ['events.csv','states.jsonl']:
    with gzip.open(str(dest/file)+'.gz','wb')as f:f.write((dest/file).read_bytes())
    (dest/file).unlink()
-  (dest/'meta.json').write_text(json.dumps({**meta,'command':command,'stdout':r.stdout,'reference':'525a8d2 / runtime97f5f0f'},indent=2)+'\n')
- left=gzip.open(before/'events.csv.gz','rb').read();right=gzip.open(dest/'events.csv.gz','rb').read();L=load(left);R=load(right);ls=summary(L);rs=summary(R);assert not rs['errors'],(name,rs['errors'][:3]);assert collections.Counter(x[:4]for x in rs['notes']).total()>=0
- ln=[x for x in L if x[1]&240 in[128,144]];rn=[x for x in R if x[1]&240 in[128,144]];lc=collections.Counter(ln);rc=collections.Counter(rn);removed=list((lc-rc).elements());added=list((rc-lc).elements());channels=sorted({x[1]%16+1 for x in removed+added});ccchanges={str(ch):{'before':len(ls['cc'].get((ch,cc),[])),'after':len(rs['cc'].get((ch,cc),[])),'before_range':[min([v for _,v in ls['cc'].get((ch,cc),[])]or[None]),max([v for _,v in ls['cc'].get((ch,cc),[])]or[None])],'after_range':[min([v for _,v in rs['cc'].get((ch,cc),[])]or[None]),max([v for _,v in rs['cc'].get((ch,cc),[])]or[None])]}for ch in range(1,17)for cc in [1,11]if ls['cc'].get((ch,cc),[])!=rs['cc'].get((ch,cc),[])}
+  (dest/'meta.json').write_text(json.dumps({**meta,'command':command,'stdout':r.stdout,'reference':'525a8d2 / runtime97f5f0f','source_tree':subprocess.check_output(['git','rev-parse','HEAD:Source'],cwd=ROOT,text=True).strip()},indent=2)+'\n')
+ left=gzip.open(before/'events.csv.gz','rb').read();right=gzip.open(dest/'events.csv.gz','rb').read();L=load(left);R=load(right);ls=summary(L);rs=summary(R);assert not rs['errors'],(name,rs['errors'][:3])
+ ln=[x for x in L if x[1]&240 in[128,144]];rn=[x for x in R if x[1]&240 in[128,144]];lc=collections.Counter(ln);rc=collections.Counter(rn);removed=list((lc-rc).elements());added=list((rc-lc).elements());channels=sorted({x[1]%16+1 for x in removed+added})
  # Controller-qualified detail has a distinct key, not one overwriting the other.
  ccchanges={f'{ch}:{cc}':{'before':ls['cc'].get((ch,cc),[]),'after':rs['cc'].get((ch,cc),[])}for ch in range(1,17)for cc in [1,11]if ls['cc'].get((ch,cc),[])!=rs['cc'].get((ch,cc),[])}
  if removed or added or ccchanges:

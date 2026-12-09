@@ -1,0 +1,30 @@
+{
+  "case": "CUSTOM-Mix5-p7-z1-j1",
+  "style": 10,
+  "path": 7,
+  "z": 1,
+  "seed": 23,
+  "bars": 64,
+  "jam": 1,
+  "field": "CUSTOM-Mix5",
+  "command": [
+    "/workspace/work/refinement-diagnostics/ProductionProbe",
+    "10",
+    "7",
+    "1",
+    "23",
+    "64",
+    "/workspace/work/stromscore-final/docs/development/5.0/refinement-i/validation/production/CUSTOM-Mix5-p7-z1-j1",
+    "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Mix5.stromscore-field",
+    "1"
+  ],
+  "stdout": "natural processor observation completed 10 7 1 23\n",
+  "sr": 48000,
+  "block": 256,
+  "bpm": 100,
+  "key": 2,
+  "auto_articulations": true,
+  "density": 1,
+  "unforced": true,
+  "reference": "525a8d2 / runtime97f5f0f"
+}

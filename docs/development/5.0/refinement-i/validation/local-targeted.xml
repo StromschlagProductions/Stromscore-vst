@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="16"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="f4b5cbf95b2c"
+	time="25"
+	timestamp="2026-12-09T17:31:48"
+	>
+	<testcase name="MusicalRefinement" classname="MusicalRefinement" time="2.20805" status="run">
+		<properties/>
+		<system-out>A01 independent RISS preserves the already valid long Barry chord
+A02 complete RISS pitches/relative velocities/240-tick gates at simultaneous ordinary chord attack
+A03 actual role/context/destination preparation: no phantom LB/AR/GS/HM attacks in five reproductions
+B01 resolved hands: pure redistribution, overlapping holds, unchanged source bass duties, unresolved virtual wide grip retained
+B02 actual sustained horn CC1/CC11 phrasing: 55 / 64 distinct values, unchanged written attacks
+</system-out>
+	</testcase>
+	<testcase name="Articulations" classname="Articulations" time="3.19611" status="run">
+		<properties/>
+		<system-out>Articulation: actual prepared contexts, 12 keys, lead 0/10/50, swing, blocks, transport, coherent claims; 328 technical attacks
+</system-out>
+	</testcase>
+	<testcase name="OrchestralColours" classname="OrchestralColours" time="2.55673" status="run">
+		<properties/>
+		<system-out>profile 0 colour attacks 56 piano 29 horns 27 trumpets 0 low 0
+profile 1 colour attacks 10 piano 10 horns 0 trumpets 0 low 0
+profile 2 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 3 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 4 colour attacks 8 piano 8 horns 0 trumpets 0 low 0
+profile 5 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 6 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 7 colour attacks 164 piano 164 horns 0 trumpets 0 low 0
+profile 8 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 9 colour attacks 44 piano 0 horns 18 trumpets 16 low 10
+profile 11 colour attacks 103 piano 57 horns 29 trumpets 6 low 11
+Actual coloured ideas recalled in CUSTOM with and without palette: 6
+Prepared brass contexts actually admitted in twelve keys: 1 2 3 4 5 6 7 8 9 10 11 12 13 15 
+OC ownership, original solo isolation, 11 natural style paths, no allocations, full note balance, blocks, 12 keys passed; piano cells 5, brass contexts 5
+</system-out>
+	</testcase>
+	<testcase name="TransportSemantics" classname="TransportSemantics" time="0.535665" status="run">
+		<properties/>
+		<system-out>Transport pause: eight styles preserve scene, material, motifs and learned experience; build continues
+Transport starts: arbitrary host position, full first chord, Home identity without new seed, style and key changes, eighth meters and swing passed
+Transport intent: valid XYZ material retained; unsuitable old context re-enters at opening; known seek uses scene-relative harmony
+Transport determinism, block partitions and complete note ownership passed
+</system-out>
+	</testcase>
+	<testcase name="RissVelocity" classname="RissVelocity" time="0.0192009" status="run">
+		<properties/>
+		<system-out>0.75 base=67 hits=0
+0.8 base=67 hits=2
+0.82 base=70 hits=2
+0.9 base=85 hits=8
+0.95 base=95 hits=28
+1 base=105 hits=32
+</system-out>
+	</testcase>
+	<testcase name="CarrierHandovers" classname="CarrierHandovers" time="1.49823" status="run">
+		<properties/>
+		<system-out>Carrier handover: actual automatic Morricone return q10, twelve keys; eight profiles, both directions, pad/bass, manual/Auto, follow, swing, blocks, physical ledger and no allocation passed
+</system-out>
+	</testcase>
+	<testcase name="MusicalExpression" classname="MusicalExpression" time="6.02807" status="run">
+		<properties/>
+		<system-out>Expression: measured gestures, no energy input, non-decaying continuations, articulations, eight styles, shared channels, ranges, density, drive, eighth meters, note identity and allocation/block determinism passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorArticulations" classname="ProcessorArticulations" time="1.64654" status="run">
+		<properties/>
+		<system-out>P2 actual processor: 8 live/export pairs with KS/drums/swing, 7 technical attacks, profile/project/MIDI0/learning/isolation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursExport" classname="ProcessorColoursExport" time="1.78111" status="run">
+		<properties/>
+		<system-out>22 actual processor live/export comparisons including colour notes and CC passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.385604" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBassTransitions" classname="ProcessorBassTransitions" time="1.03119" status="run">
+		<properties/>
+		<system-out>Auto bass transitions: 12 real processor drive/live/export cases passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorRoleReentry" classname="ProcessorRoleReentry" time="0.200806" status="run">
+		<properties/>
+		<system-out>Eight real processor Mute/Solo/channel/pattern reentries with CC passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTransport" classname="ProcessorTransport" time="0.259301" status="run">
+		<properties/>
+		<system-out>Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorLive" classname="ProcessorLive" time="0.978731" status="run">
+		<properties/>
+		<system-out>LIVE: eight full MIDI/CC neutrality renders, loop, stop, enabled observer, callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorExpression" classname="ProcessorExpression" time="0.58227" status="run">
+		<properties/>
+		<system-out>Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="2.53162" status="run">
+		<properties/>
+		<system-out>CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,16 @@
+{
+  "runtime_commit": "28e31e3",
+  "source_tree": "714066167060ba68c594ef21603c1de57ab01c10",
+  "research_reference": "525a8d2",
+  "baseline_runtime": "97f5f0f",
+  "hashes": {
+    "Source/ScoreEngine.h": "717011fcd5bfb25ba9902d4773f09fd4d071e1887f2438b48c4eb4aa643d1127",
+    "Source/OrchestralColours.h": "09071952954cc922043ae022b76140930924c64aad3fc9b3aee8bd8b42b86e28",
+    "Source/OrchestralColoursAdapter.h": "9995510935b590a5e6ab616fffe060193807c178858a72eb6ddf6edd7d0fb484",
+    "Source/LayerAdapter.h": "5289d1f5f24eca31147debfd2d2fe575d32c5c928cdfbe3420efa9ca6d19217b",
+    "Source/MusicalMorphAdapter.h": "eaf5ff4d6059785c5b11a6b2208967ed0d86aad506f8a6623ca3bdae466562b9",
+    "Source/LiveProcessor.inc": "5adb2fb186715450ec7df76a8bd5bb89658e24b791894244f8e2f8d313c12eb8",
+    "/workspace/work/refinement-baseline/ProductionProbe": "a888284645a9b06b1a87f024c5c31285d04cac82b9a7706bbd77ef9b099bc720",
+    "/workspace/work/refinement-diagnostics/ProductionProbe": "a555f576d46888396affa4ae32827cebe88f7aa5b36c8da80c81fc0111b625c8"
+  }
+}

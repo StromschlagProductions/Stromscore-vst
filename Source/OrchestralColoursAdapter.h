@@ -327,6 +327,15 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
  if(execution::coincides(performed(time,currentTiming),currentPerformanceQuarter))renderColours(time,s,offset,out,previous.cell!=pianoColour.cell||previousBrass.score!=brassColour.score);
  currentTiming=savedTiming;
 }
+bool colourEntryBeforeLayers(musicaltime::Tick at)const
+{
+ if(!pianoColour.admitted)return false;
+ const unsigned takeover=pianoColour.cell->replaces|(pianoColour.bass&&pianoColour.cell->bassMode?12u:0u);
+ if(!(takeover&~colourReplacement))return false;
+ const auto first=pianoColour.notes.begin(),last=first+pianoColour.count;
+ const auto note=std::lower_bound(first,last,at,[](const auto& note,musicaltime::Tick time){return note.at<time;});
+ return note!=last&&note->at==at;
+}
 musicaltime::Tick nextColourOnset(musicaltime::Tick at)const
 {
  using musicaltime::Tick;Tick next{INT64_MAX};

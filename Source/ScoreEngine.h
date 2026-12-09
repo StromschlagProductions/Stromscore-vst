@@ -4010,7 +4010,7 @@ private:
         preparePedal(time,p,s,offset,out);
         prepareSequences(time,s,offset,out);prepareFigureEvent(time,s,offset,out);prepareLeadEvent(time,s,offset,out);
         if(foregroundChanged)reconcileMorphForeground(p,s,offset,out);
-        const unsigned stockHandover=prepareStockHandover(time,p,s);
+        const unsigned stockHandover=prepareStockHandover(time,p,s,offset,out);
         // Density is a separate optional-event mask. EndOpen's explicit energy rise is retained.
         if (yAdd > 0.001f)
         {
@@ -4355,8 +4355,10 @@ private:
         const float yPad = layerY (s, kFlaeche), yBass = layerY (s, kBass);
 
         if(structural&&!layerStrategy(s))prepareColours(time,s,offset,out);
-        if(!structural&&s.colours)renderColours(time,s,offset,out);
+        const bool coloursFirst=!structural&&s.colours&&layerStrategy(s)&&colourEntryBeforeLayers(time);
+        if(coloursFirst)renderColours(time,s,offset,out);
         if(layerStrategy(s))renderLayers(time,p,s,offset,out,structural);
+        if(!structural&&s.colours&&!coloursFirst)renderColours(time,s,offset,out);
         if(!structural&&sequenceStrategy(s))renderSequences(time,s,offset,out);
         if (structural&&(chordStart||restart))
         {

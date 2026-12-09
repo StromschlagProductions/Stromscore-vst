@@ -52,7 +52,7 @@ void finishStockHandover(const Settings& s,int offset,EventList& out,unsigned ad
 }
 // Reuse the existing carrier-transfer bits and physical claims. An Auto return
 // to a held performer needs a real entry at WECHSEL, even without new harmony.
-unsigned prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings& s)
+unsigned prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out)
 {
     const int pad=choosePad(s),bass=chooseBass(s,p.phrase);
     const auto previousPad=observedStock[OutPadLong].material,previousBass=observedStock[OutBassLong].material;
@@ -69,10 +69,19 @@ unsigned prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings
     if(!bassAuto||(bass!=BassHeld&&bass!=BassPedal))musicalMorph.retire&=~8u;
     unsigned mask=0;if(on[kFlaeche]&&(musicalMorph.retire&4u))mask|=1u;
     if(on[kBass]&&!bassRest&&(musicalMorph.retire&8u))mask|=2u;
-    // Choose the fallback now, but admit destination performers before emitting
-    // it. A real piano/bass takeover at this deadline must not get a zero-gate
-    // held fallback immediately beforehand. Leading rests still keep it alive.
-    return isChangePoint(p,s)?mask:0u;
+    if(!isChangePoint(p,s))return 0u;
+    // Keep the historical ordering of ordinary carriers. Only a possible
+    // written piano-bass entry needs destination admission before its fallback.
+    // This is not a reservation: an absent/failed/leading-rest entry still gets
+    // the fallback at this very deadline after preparation.
+    unsigned deferred=0;
+    if((mask&2u)&&s.colours&&on[kPiano])for(const auto& cell:colours::pianoCells){
+        if(!cell.bassMode)continue;
+        for(const auto& route:colours::pianoRoutes)if(pianoRouteFits(route,cell,p,s)){deferred=2u;break;}
+        if(deferred)break;
+    }
+    if(mask&~deferred){const bool saved=extendOnly;extendOnly=true;sustained(p,s,offset,out,true,mask&~deferred);extendOnly=saved;}
+    return mask&deferred;
 }
 
 int morphCorridor(const Settings& s,float& coordinate)const
