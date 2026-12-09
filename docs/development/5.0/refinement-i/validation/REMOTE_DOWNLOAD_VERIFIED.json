@@ -1,0 +1,34 @@
+{
+  "pushed_evidence_commit": "106b374f881ce1eb9b22c9f8ae36d5ac98cc729c",
+  "runtime_commit": "58791c68c5ddad4661fc274915a7a9c880f9697b",
+  "downloads": [
+    {
+      "path": "windows/STROMSCORE-5.0-DEV-Refinement-I-58791c6-Windows-x64.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/106b374f881ce1eb9b22c9f8ae36d5ac98cc729c/docs/development/5.0/refinement-i/windows/STROMSCORE-5.0-DEV-Refinement-I-58791c6-Windows-x64.zip",
+      "http_status": 200,
+      "size": 3679201,
+      "sha256": "c453930d5193d60ff7b9b63407a003bb7f613a75205605a93f734839c1a267a8"
+    },
+    {
+      "path": "REFINEMENT_I_MIDI_AB.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/106b374f881ce1eb9b22c9f8ae36d5ac98cc729c/docs/development/5.0/refinement-i/REFINEMENT_I_MIDI_AB.zip",
+      "http_status": 200,
+      "size": 166033,
+      "sha256": "944f709befe1035bb196efdba49a369e555d516da77641a3e2f96bdfb12b491f"
+    },
+    {
+      "path": "IMPLEMENTATION.md",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/106b374f881ce1eb9b22c9f8ae36d5ac98cc729c/docs/development/5.0/refinement-i/IMPLEMENTATION.md",
+      "http_status": 200,
+      "size": 15597,
+      "sha256": "f0814c4455ab2981087465a3e5ddda508aec05b8bc55b18e8070a4eaa6fa8362"
+    },
+    {
+      "path": "HOERTEST.md",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/106b374f881ce1eb9b22c9f8ae36d5ac98cc729c/docs/development/5.0/refinement-i/HOERTEST.md",
+      "http_status": 200,
+      "size": 5526,
+      "sha256": "bf341797d42e7fd8ab8d2a99d661685305afa38ecbd4c2de50ac17e77bb3244a"
+    }
+  ]
+}
