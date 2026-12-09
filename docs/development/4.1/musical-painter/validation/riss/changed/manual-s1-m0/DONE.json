@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/manual-s1-m0/input.json",
+    "/workspace/work/painter-replay/riss/recordings/manual-s1-m0"
+  ],
+  "input_sha256": "7d97d1360a85e275a8be0d5d6bc6cb008f0c69f59db95d679c59e19b2eaf43ca",
+  "stdout": "Actual processor completed manual-s1-m0\n"
+}

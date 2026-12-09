@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/supp-pattern-s0-2/input.json",
+    "/workspace/work/painter-replay/riss/recordings/supp-pattern-s0-2"
+  ],
+  "input_sha256": "2c30e7480046f24500eb15530426c5fac81da3632f70193eb846ddd32bbd885d",
+  "stdout": "Actual processor completed supp-pattern-s0-2\n"
+}

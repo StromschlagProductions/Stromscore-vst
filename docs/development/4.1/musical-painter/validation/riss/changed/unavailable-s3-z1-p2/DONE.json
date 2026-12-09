@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/unavailable-s3-z1-p2/input.json",
+    "/workspace/work/painter-replay/riss/recordings/unavailable-s3-z1-p2"
+  ],
+  "input_sha256": "1d860497a2fb1a33d69c9c2484c9f1cf8564810b295ac1775ac04ac4a3ef6d12",
+  "stdout": "Actual processor completed unavailable-s3-z1-p2\n"
+}

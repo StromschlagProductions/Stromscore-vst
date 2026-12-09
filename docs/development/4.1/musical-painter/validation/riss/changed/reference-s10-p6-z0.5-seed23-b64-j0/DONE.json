@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/reference-s10-p6-z0.5-seed23-b64-j0/input.json",
+    "/workspace/work/painter-replay/riss/recordings/reference-s10-p6-z0.5-seed23-b64-j0"
+  ],
+  "input_sha256": "2a7fa8b615692a4098f68ee80c8d29ce59f25e054c5321bede40e8715865b4f6",
+  "stdout": "Actual processor completed reference-s10-p6-z0.5-seed23-b64-j0\n"
+}

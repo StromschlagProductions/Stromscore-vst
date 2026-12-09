@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/full-unrest-s10-z0.8-p9-seed7/input.json",
+    "/workspace/work/painter-replay/riss/recordings/full-unrest-s10-z0.8-p9-seed7"
+  ],
+  "input_sha256": "c59c63a21a795bd388e7943e9e594d60ed887c6a3a84a05c1f41050089981e55",
+  "stdout": "Actual processor completed full-unrest-s10-z0.8-p9-seed7\n"
+}

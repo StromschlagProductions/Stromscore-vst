@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/reference-CUSTOM-Mix8-p8-z0.5-j1/input.json",
+    "/workspace/work/painter-replay/riss/recordings/reference-CUSTOM-Mix8-p8-z0.5-j1"
+  ],
+  "input_sha256": "d68bdad9eb2264223a70f81aabaadcba96a7a1bb8b12d01cc278ed385808c386",
+  "stdout": "Actual processor completed reference-CUSTOM-Mix8-p8-z0.5-j1\n"
+}

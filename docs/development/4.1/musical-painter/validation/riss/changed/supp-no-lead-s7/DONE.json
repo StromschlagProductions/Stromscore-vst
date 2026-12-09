@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/supp-no-lead-s7/input.json",
+    "/workspace/work/painter-replay/riss/recordings/supp-no-lead-s7"
+  ],
+  "input_sha256": "8bc3526fa40fb0b5f716d2db267941c7061f2f076e403795133c1c6e1f01231b",
+  "stdout": "Actual processor completed supp-no-lead-s7\n"
+}

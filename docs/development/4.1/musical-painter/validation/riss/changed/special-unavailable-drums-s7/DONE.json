@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/special-unavailable-drums-s7/input.json",
+    "/workspace/work/painter-replay/riss/recordings/special-unavailable-drums-s7"
+  ],
+  "input_sha256": "cd46c0beec064f68ce8830d35f41ede4e4cf1ba2ccf8ee2e45c1f50406c25fb7",
+  "stdout": "Actual processor completed special-unavailable-drums-s7\n"
+}

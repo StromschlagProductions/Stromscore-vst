@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/transport-s1-z1-seek-loop/input.json",
+    "/workspace/work/painter-replay/riss/recordings/transport-s1-z1-seek-loop"
+  ],
+  "input_sha256": "c4eb4bfb91bb9b44dbefd3c3d932ac328eefa7d3385eecd08c95c02fc3a09385",
+  "stdout": "Actual processor completed transport-s1-z1-seek-loop\n"
+}

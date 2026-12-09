@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/transport-s1-z1-stopped-change/input.json",
+    "/workspace/work/painter-replay/riss/recordings/transport-s1-z1-stopped-change"
+  ],
+  "input_sha256": "425935d0b6a9266ea932e558199d1469b6525e540e7c2f9013c24945dc127510",
+  "stdout": "Actual processor completed transport-s1-z1-stopped-change\n"
+}

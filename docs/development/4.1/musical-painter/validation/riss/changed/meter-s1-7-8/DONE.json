@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/meter-s1-7-8/input.json",
+    "/workspace/work/painter-replay/riss/recordings/meter-s1-7-8"
+  ],
+  "input_sha256": "7808db5900bce2996c1f4b26c1beea38fa8d9c26ea68ffbc0015b570c3cbaa1c",
+  "stdout": "Actual processor completed meter-s1-7-8\n"
+}

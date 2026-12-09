@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/cc-switch-s0/input.json",
+    "/workspace/work/painter-replay/riss/recordings/cc-switch-s0"
+  ],
+  "input_sha256": "567d5e969c80f955e46183f0f595d2ade0b98c78afdf2f839fbf2cfb73733afe",
+  "stdout": "Actual processor completed cc-switch-s0\n"
+}

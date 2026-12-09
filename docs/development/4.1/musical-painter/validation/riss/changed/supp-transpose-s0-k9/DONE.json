@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/riss/ActualProcessor",
+    "/workspace/work/painter-replay/riss/recordings/supp-transpose-s0-k9/input.json",
+    "/workspace/work/painter-replay/riss/recordings/supp-transpose-s0-k9"
+  ],
+  "input_sha256": "acdf712f1e3c2c7ff5cd1f185c38eede5d293d8b358b0c1025a03795fcb7538b",
+  "stdout": "Actual processor completed supp-transpose-s0-k9\n"
+}
