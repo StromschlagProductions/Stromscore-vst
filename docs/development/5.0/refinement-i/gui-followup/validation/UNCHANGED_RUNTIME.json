@@ -1,0 +1,63 @@
+{
+  "source_commit": "21b7f82d8630cf2d334399f0ec9bb77072659b36",
+  "reference": "58791c6",
+  "runtime_files": [
+    {
+      "file": "Source/ScoreEngine.h",
+      "unchanged": true,
+      "sha256": "40b688577b643924fef7bebcf06d34ba060a1878aaea415045e2fbae80a82563"
+    },
+    {
+      "file": "Source/OrchestralColours.h",
+      "unchanged": true,
+      "sha256": "09071952954cc922043ae022b76140930924c64aad3fc9b3aee8bd8b42b86e28"
+    },
+    {
+      "file": "Source/OrchestralColoursAdapter.h",
+      "unchanged": true,
+      "sha256": "7d14ae02a6a77239b7be56177cded3dfb9210d4c094d9af53b3f0cc67ca5f5e2"
+    },
+    {
+      "file": "Source/LayerAdapter.h",
+      "unchanged": true,
+      "sha256": "5289d1f5f24eca31147debfd2d2fe575d32c5c928cdfbe3420efa9ca6d19217b"
+    },
+    {
+      "file": "Source/MusicalMorphAdapter.h",
+      "unchanged": true,
+      "sha256": "cc6034d5c96c1061e832ecca98014dadd81526e86659db374ad4a0258070d4e6"
+    },
+    {
+      "file": "Source/PluginProcessor.cpp",
+      "unchanged": true,
+      "sha256": "78314b86fd42cb332ad59edc70946474cb91ebc537cd8957033b9050dc870db8"
+    },
+    {
+      "file": "Source/PluginProcessor.h",
+      "unchanged": true,
+      "sha256": "a0e02ad175ce07639789f7edccf200efb16f8c97d677ce721a1c7d94e4ee07c0"
+    },
+    {
+      "file": "Source/Articulation.h",
+      "unchanged": true,
+      "sha256": "746c718e381ea13d6253b3c0c9fc38a470437d4feb903d0c967348bf778550f7"
+    },
+    {
+      "file": "Source/ArticulationState.h",
+      "unchanged": true,
+      "sha256": "6348c6bc3330afacd67ab96e2a63c28f66b71ffc229eb0f13ee3e07284e2bb72"
+    },
+    {
+      "file": "Source/MidiEvents.h",
+      "unchanged": true,
+      "sha256": "194600dda95d2f57fc0cabbd77162239c7c626bfa76f39d9a27ee43076d5f77a"
+    },
+    {
+      "file": "Source/LiveProcessor.inc",
+      "unchanged": true,
+      "sha256": "5adb2fb186715450ec7df76a8bd5bb89658e24b791894244f8e2f8d313c12eb8"
+    }
+  ],
+  "data_tree_unchanged": true,
+  "note": "Only editor/profile-file UI and tests changed. Project ArticulationState schema and atomic bank unchanged. Existing musical reference393 remains archived; GUI/runtime export checks are separate."
+}

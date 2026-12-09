@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="6"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="f4b5cbf95b2c"
+	time="9"
+	timestamp="2026-12-09T19:03:14"
+	>
+	<testcase name="ProcessorArticulations" classname="ProcessorArticulations" time="1.7307" status="run">
+		<properties/>
+		<system-out>Profile library: confirmed/unconfirmed templates, edit/copy/reset, duplicate names, invalid files, central discovery, cross-instance isolation and self-contained project snapshots passed
+P2 actual processor: 8 live/export pairs with KS/drums/swing, 7 technical attacks, profile/project/MIDI0/learning/isolation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursExport" classname="ProcessorColoursExport" time="1.67037" status="run">
+		<properties/>
+		<system-out>22 actual processor live/export comparisons including colour notes and CC passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursGui" classname="ProcessorColoursGui" time="1.61468" status="run">
+		<properties/>
+		<system-out>Compact UI: pages/fold/size/theme preserve all musical parameters; one M/S owner; 664/724 height; personal persistence and state roundtrip; 16 actual snapshots passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.393461" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorState" classname="ProcessorState" time="1.93268" status="run">
+		<properties/>
+		<system-out>Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="2.58733" status="run">
+		<properties/>
+		<system-out>CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+</testsuite>

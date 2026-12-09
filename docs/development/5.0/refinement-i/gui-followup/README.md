@@ -50,4 +50,8 @@ Dateioperationen und Listensuche erfolgen ausschließlich auf dem GUI-Thread. Di
 
 ## Prüfungen und Windows-Paket
 
-Die abschließenden Prüfungen, Screenshots beider Themes, Commit und der geprüfte Windows-Download werden nach der lokalen visuellen Kontrolle ergänzt. Die bisherigen Refinement-I-Nachweise bleiben unverändert gesichert.
+GUI-Source: **21b7f82**. Sechs gezielte lokale Prozessor-Testgruppen bestanden: Artikulationen einschließlich neuer Profilbibliothek/GUI, Colours-GUI, 22 Colours-Live-/Export-Vergleiche, Zustand, Ownership und CC-Ausgabe. Zusätzlich enthält die Artikulationsprüfung acht Live-/Export-Paare, 64-Sample-Produktionsfahrt, MIDI-0-Lernen, alle drei Foundations-Vorlagen, gesperrte ungeprüfte Einträge, zentrale Speicherung/Neuentdeckung, doppelte Profilnamen, ungültige Dateien, unabhängige Instanzen und Wiederherstellung ohne Profildatei.
+
+Tatsächliche Dialoge beider Themes wurden visuell geprüft: [Protokoll](validation/VISUAL_REVIEW.md), [Screenshots](screenshots/). [Runtime-/Datenintegrität](validation/UNCHANGED_RUNTIME.json): elf unmittelbar relevante Runtime-Dateien und der gesamte Datenbaum sind bytegleich zu 58791c6. Keine erneute allgemeine musikalische Grundlagenuntersuchung oder vollständiger Linux-/Sanitizer-Zyklus.
+
+Der integrierte Windows-GUI-DEV-Lauf [48370129512](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48370129512) läuft auf genau diesem Source-Commit. Endergebnis und geprüfter dauerhafter Download werden nach Abschluss ergänzt. Der zuvor für die Namenskontrastkorrektur abgebrochene interne Lauf 48369689957 ist kein Endnachweis; kein Zwischenpaket wurde ausgeliefert. Die bisherigen Refinement-I-Nachweise bleiben unverändert gesichert.

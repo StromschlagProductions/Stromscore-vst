@@ -1,0 +1,17 @@
+Test project /workspace/work/build-oc
+    Start 127: ProcessorArticulations
+1/6 Test #127: ProcessorArticulations ...........   Passed    1.73 sec
+    Start 129: ProcessorColoursExport
+2/6 Test #129: ProcessorColoursExport ...........   Passed    1.67 sec
+    Start 130: ProcessorColoursGui
+3/6 Test #130: ProcessorColoursGui ..............   Passed    1.61 sec
+    Start 131: ProcessorOwnership
+4/6 Test #131: ProcessorOwnership ...............   Passed    0.39 sec
+    Start 134: ProcessorState
+5/6 Test #134: ProcessorState ...................   Passed    1.93 sec
+    Start 168: ProcessorCcOutput
+6/6 Test #168: ProcessorCcOutput ................   Passed    2.59 sec
+
+100% tests passed out of 6
+
+Total Test time (real) =   9.94 sec
