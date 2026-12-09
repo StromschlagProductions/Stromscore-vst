@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>STROMSCORE – Horns-Patchprüfung</title>
+<style>
+body{font:16px/1.45 system-ui,sans-serif;background:#18282c;color:#edf0ed;max-width:850px;margin:2em auto;padding:0 1em}h1{font-size:1.55em;color:#ff8a28}fieldset{border:1px solid #53666a;margin:1em 0}label{display:block;margin:.65em 0}input,select,button{font:inherit;padding:.35em;background:#263a3f;color:#fff;border:1px solid #789095;border-radius:4px}input[type=number]{width:6em}input[type=text]{width:90%}button{margin:.4em .4em .4em 0;cursor:pointer}button:focus,input:focus,select:focus{outline:2px solid #ff8a28}#status{white-space:pre-wrap;color:#ffd9ad;min-height:3em}small{color:#c3d0d2}a{color:#ffb36b}
+</style>
+<h1>STROMSCORE 5.0 P2 – Horns-Patchprüfung</h1>
+<p>Eigenständige Offline-Testhilfe, keine Änderung am Plugin. Kein Internetzugriff, kein Klang, keine Verbindung zur DAW. Die beiden Keyswitch-Felder sind absichtlich leer. Absolute MIDI-Nummern im tatsächlichen Patch prüfen; MIDI 60 ist dieselbe Taste unabhängig vom angezeigten Oktavnamen.</p>
+<fieldset><legend>Tatsächlicher Patch</legend>
+<label>Patch / Version <input id="patch" type="text" value="Abbey Road One – Orchestral Foundations Horns"></label>
+<label>Konkrete Kurzartikulation <input id="short_technique" type="text" placeholder="z. B. tatsächlich gewähltes Short Staccatissimo"></label>
+<label>Ausgangskanal <input id="channel" type="number" min="1" max="16" value="12"> <small>P1-Voreinstellung, frei anpassen</small></label>
+<label>Musik-Basiston MIDI <input id="music_base" type="number" min="0" max="120" value="60"> <small>Testtöne zusätzlich +2, +4, +7; keine Herstellerregisterangabe</small></label>
+<label>Long-Keyswitch MIDI <input id="long_note" type="number" min="0" max="127"></label>
+<label>Short-Keyswitch MIDI <input id="short_note" type="number" min="0" max="127"></label>
+<label><input id="mapping_confirmed" type="checkbox"> Diese beiden Tasten habe ich am geladenen Patch überprüft; alle vier Musiktöne liegen im spielbaren Bereich.</label>
+</fieldset>
+<fieldset><legend>Zu prüfender technischer Modus</legend>
+<label>Umschalttaste <select id="mode"><option value="pulse">Testimpuls, danach Note-off</option><option value="held">Bis zur nächsten Umschaltung halten</option></select></label>
+<label>Impulsdauer <input id="pulse_ms" type="number" min="1" max="500" value="50"> ms <small>Testwert, kein bestätigter Patchbedarf</small></label>
+<label>Keyswitch-Velocity <input id="switch_velocity" type="number" min="1" max="127" value="96"> <small>Testwert; etwaige Velocity-Zuordnung am Patch prüfen</small></label>
+<p>100 BPM, 4/4, 960 PPQ, 32 Takte (76,8 Sekunden). T09 hält die Short-Taste in beiden Modi ausdrücklich zwei Viertel. Test zuerst mit geringer Abhörlautstärke auf einer separaten Instrumentenspur.</p>
+</fieldset>
+<button id="midi">Umschalt-MIDI speichern</button><button id="reference">Musik ohne Keyswitches speichern</button><button id="csv">Ereignisliste speichern</button>
+<button id="profile">Eigene Zuordnung speichern</button><label>Eigene Zuordnung laden <input id="load" type="file" accept=".json,application/json"></label>
+<p id="status" role="status" aria-live="polite">Keine Keyswitch-Nummern vorgegeben. Bitte zuerst die Anleitung lesen.</p>
+<p><a href="../PATCHTEST_ANLEITUNG.md">Vollständige deutsche Prüfanleitung</a> · Beim Öffnen außerhalb des Pakets die separat gelieferte Anleitung verwenden.</p>
+<script id="test-plan" type="application/json">__PLAN__</script>
+<script>
+__CORE__
+const plan=JSON.parse(document.getElementById('test-plan').textContent);
+const field=id=>document.getElementById(id);
+function config(){
+  const c={schema:1,acoustic_status:'ungeprüft'};
+  for(const k of ['patch','short_technique','mode'])c[k]=field(k).value;
+  for(const k of ['channel','music_base','long_note','short_note','pulse_ms','switch_velocity'])c[k]=field(k).value.trim()===''?null:Number(field(k).value);
+  c.mapping_confirmed=field('mapping_confirmed').checked;return c;
+}
+function save(name,bytes,type){const url=URL.createObjectURL(new Blob([bytes],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
+function run(action){try{action();}catch(e){field('status').textContent=e.message;}}
+field('midi').onclick=()=>run(()=>{const c=config();save('HORNS_PATCHTEST_'+c.mode+'.mid',buildMidi(plan,c,true),'audio/midi');field('status').textContent='Testdatei erzeugt. Zuordnung ist bestätigt, akustisches Umschaltverhalten bleibt ungeprüft. Nicht durch STROMSCORE leiten; direkt auf den Patch.';});
+field('reference').onclick=()=>run(()=>{save('HORNS_MUSIK_OHNE_KEYSWITCH.mid',buildMidi(plan,config(),false),'audio/midi');field('status').textContent='Nur Musiknoten und Metadaten; keine Keyswitches oder Controller.';});
+field('csv').onclick=()=>run(()=>save('HORNS_PATCHTEST_EREIGNISSE.csv',buildCsv(plan,config(),true),'text/csv;charset=utf-8'));
+field('profile').onclick=()=>run(()=>{const c=config();validateConfig(c,false);save('HORNS_EIGENE_ZUORDNUNG.json',JSON.stringify(c,null,2)+'\n','application/json');});
+field('load').onchange=()=>run(async()=>{try{const file=field('load').files[0];if(!file)return;if(file.size>32768)throw Error('Profildatei ist zu groß');const c=JSON.parse(await file.text());if(c.schema!==1)throw Error('Unbekannte Profilversion');validateConfig(c,false);for(const k of ['patch','short_technique','mode','channel','music_base','long_note','short_note','pulse_ms','switch_velocity'])field(k).value=c[k]??'';field('mapping_confirmed').checked=false;field('status').textContent='Eigene Zuordnung geladen. Aktuell geladenen Patch und Tasten erneut bestätigen; kein akustischer Prüfnachweis übernommen.';}catch(e){field('status').textContent=e.message;}});
+</script></html>

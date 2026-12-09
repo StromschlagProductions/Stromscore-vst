@@ -1,0 +1,13 @@
+test_generation_is_deterministic (__main__.PatchTest.test_generation_is_deterministic) ... ok
+test_invalid_profiles_never_become_note_zero (__main__.PatchTest.test_invalid_profiles_never_become_note_zero) ... ok
+test_keys_unchanged_under_music_transposition_and_routing (__main__.PatchTest.test_keys_unchanged_under_music_transposition_and_routing) ... ok
+test_lead_sweep_and_off_before_same_pitch_on (__main__.PatchTest.test_lead_sweep_and_off_before_same_pitch_on) ... ok
+test_node_renderer_is_byte_identical (__main__.PatchTest.test_node_renderer_is_byte_identical) ... ok
+test_reference_has_music_only_and_expected_timing (__main__.PatchTest.test_reference_has_music_only_and_expected_timing) ... ok
+test_simultaneous_order_and_explicit_release_probe (__main__.PatchTest.test_simultaneous_order_and_explicit_release_probe) ... ok
+test_standalone_html_buttons_and_validation (__main__.PatchTest.test_standalone_html_buttons_and_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.097s
+
+OK

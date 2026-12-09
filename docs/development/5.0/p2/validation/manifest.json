@@ -1,0 +1,101 @@
+{
+  "p1_runtime": "852703cc13b28e931b0f272ee837365a407ba6b4",
+  "source_tree": "468c5cf476a9408da88f1c2530034bbb7dd4a415",
+  "data_tree": "837884a7314af85ad6f3326b69a38e8d8090241a",
+  "checks_passed": 8,
+  "acoustic_patch_test": "ausstehend",
+  "runtime_changed": false,
+  "windows_build_created": false,
+  "files": [
+    {
+      "path": "CODE_ABGLEICH.md",
+      "bytes": 6359,
+      "sha256": "e806902d71dbe17a463935bc5efa79a4b10ab21254edaca62069fbe3d5dba797"
+    },
+    {
+      "path": "GUI_KONZEPT.md",
+      "bytes": 5125,
+      "sha256": "8ab28d5b930804be5689ef7f0eb4ae8a7cf2019e354cc632709f7dbdf187af75"
+    },
+    {
+      "path": "IMPLEMENTIERUNGSPLAN.md",
+      "bytes": 20581,
+      "sha256": "f3ca2f250efa485009c3b440228fadbf10fd4a4f4ff6d89337ac60eeb33d4bd5"
+    },
+    {
+      "path": "PATCHTEST_ANLEITUNG.md",
+      "bytes": 11138,
+      "sha256": "b9c0fcb56b169bf55ae7c6312ff73305e21d7bf948160591a61c622dba56c0f3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2904,
+      "sha256": "b99991ef6ef0858682b9fde072e0c0561f6dbe82cd912dbfa2994793e57de135"
+    },
+    {
+      "path": "START_HIER.txt",
+      "bytes": 920,
+      "sha256": "b07965eba3bd985e5cae15c99d9c36f12e9b8916f14993ae8d6f01afeb5360b4"
+    },
+    {
+      "path": "VALIDIERUNG.md",
+      "bytes": 3417,
+      "sha256": "76b0e4c92e81cb772368b6222b3b50b722ac9c9a3565d1edfaee888d79246c11"
+    },
+    {
+      "path": "patchtest/00_HORNS_MUSIK_OHNE_KEYSWITCH.mid",
+      "bytes": 1628,
+      "sha256": "5e4f7407d7047410a1f6b4698b45c704097f05e3b5d8b9c0ec4774ff240b9c28"
+    },
+    {
+      "path": "patchtest/00_MUSIK_EREIGNISSE.csv",
+      "bytes": 4281,
+      "sha256": "612a33e6ad022cce998575a8f488fd8a30ce624fa80e216368c5bf4b0754ecdb"
+    },
+    {
+      "path": "patchtest/ERGEBNISSE_LEER.csv",
+      "bytes": 1170,
+      "sha256": "77937692ce012037539533379d544a6587cba86533b4b4916133e4910fca6439"
+    },
+    {
+      "path": "patchtest/PATCHTEST_KONFIGURIEREN.html",
+      "bytes": 21404,
+      "sha256": "1b650745d147c1866c8f0cd55647aa308e8e68d94dfc4eb537917d08daf7ef01"
+    },
+    {
+      "path": "patchtest/erstellen.py",
+      "bytes": 11163,
+      "sha256": "2f053a5565cfe6e745508e8396242422d2f44c89e5c5623286046e6215847164"
+    },
+    {
+      "path": "patchtest/konfigurator.template.html",
+      "bytes": 5924,
+      "sha256": "6e995bf872036076feb33f71b9ff1762ea1e43a0035a868f36c8495a5b31723d"
+    },
+    {
+      "path": "patchtest/patchprofil_LEER.json",
+      "bytes": 579,
+      "sha256": "56f674100ef4e69eb50c39da7b70bcca8c566a493e5f79f6e60b7dbc814d74dc"
+    },
+    {
+      "path": "patchtest/patchtest.js",
+      "bytes": 3886,
+      "sha256": "88973774403de790a8f0b7c09a4c8d798dd18fdaa9c15cdfd9e89719cbd3558e"
+    },
+    {
+      "path": "patchtest/pruefablauf.json",
+      "bytes": 16425,
+      "sha256": "b0644f8c0873cfddabd81a4b983f947cf209f2ac77579380920cac5d05d78841"
+    },
+    {
+      "path": "patchtest/pruefen.py",
+      "bytes": 9432,
+      "sha256": "c052b42602f2c92642b268fb9db4e5dca1d42977ecfe96b8767870c9556c8c9a"
+    },
+    {
+      "path": "validation/patchtest.log",
+      "bytes": 1048,
+      "sha256": "4c118175e28765b2b253e787920729c20684fd8b7cb12b19acaa7e0d9911c556"
+    }
+  ]
+}

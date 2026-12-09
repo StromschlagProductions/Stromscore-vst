@@ -1,0 +1,100 @@
+tick,takt,viertel_im_takt,ereignis,midi_note,velocity,absicht
+0,1,1.0,marker,,,Ein Takt Vorlauf; keine Hersteller-Keyswitches vorausgesetzt
+3840,2,1.0,marker,,,T01: Long und Short getrennt
+3840,2,1.0,music_on,60,80,long
+5760,2,3.0,music_off,60,0,long
+7680,3,1.0,music_on,64,80,short
+7920,3,1.25,music_off,64,0,short
+11520,4,1.0,marker,,,"T02: Long klingt weiter, dann Short auf anderer Tonhöhe"
+11520,4,1.0,music_on,60,80,long
+15360,5,1.0,music_on,67,80,short
+15600,5,1.25,music_off,67,0,short
+17280,5,3.0,music_off,60,0,long
+19200,6,1.0,marker,,,T03: Short-Gate und neue Long-Note überlappen
+19200,6,1.0,music_on,64,80,short
+19680,6,1.5,music_on,60,80,long
+20160,6,2.0,music_off,64,0,short
+21600,6,3.5,music_off,60,0,long
+26880,8,1.0,marker,,,"T04a: Gleicher Tick: KS Long, Note, KS Short, Note"
+26880,8,1.0,music_on,60,80,long
+26880,8,1.0,music_on,64,80,short
+27360,8,1.5,music_off,64,0,short
+28800,8,3.0,music_off,60,0,long
+30720,9,1.0,marker,,,T04b: Umgekehrte Reihenfolge am selben Tick
+30720,9,1.0,music_on,64,80,short
+30720,9,1.0,music_on,60,80,long
+31200,9,1.5,music_off,64,0,short
+32640,9,3.0,music_off,60,0,long
+34560,10,1.0,marker,,,"T05: Identische Tonhöhe, explizites Off vor Neuanschlag"
+34560,10,1.0,music_on,60,80,long
+35520,10,2.0,music_off,60,0,long
+35520,10,2.0,music_on,60,80,short
+35760,10,2.25,music_off,60,0,short
+38400,11,1.0,music_on,60,80,long
+39360,11,2.0,music_off,60,0,long
+42240,12,1.0,marker,,,T06: Identische Tonhöhe absichtlich überlappend: MIDI-Grenzfall
+42240,12,1.0,music_on,60,80,long
+44160,12,3.0,music_on,60,80,short
+44640,12,3.5,music_off,60,0,short
+46080,13,1.0,music_off,60,0,long
+49920,14,1.0,marker,,,T07: Long-Dreiklang und kurzer Einwurf
+49920,14,1.0,music_on,60,80,long
+49920,14,1.0,music_on,64,80,long
+49920,14,1.0,music_on,67,80,long
+51840,14,3.0,music_on,62,80,short
+52080,14,3.25,music_off,62,0,short
+53760,15,1.0,music_off,60,0,long
+53760,15,1.0,music_off,64,0,long
+53760,15,1.0,music_off,67,0,long
+57600,16,1.0,marker,,,"T08-0ms: Short-Vorlauf Soll 0 ms, Ist 0 Ticks"
+58080,16,1.5,music_on,60,80,long
+58560,16,2.0,music_off,60,0,long
+59520,16,3.0,music_on,64,80,short
+59760,16,3.25,music_off,64,0,short
+61440,17,1.0,marker,,,"T08-1ms: Short-Vorlauf Soll 1 ms, Ist 2 Ticks"
+61920,17,1.5,music_on,60,80,long
+62400,17,2.0,music_off,60,0,long
+63360,17,3.0,music_on,64,80,short
+63600,17,3.25,music_off,64,0,short
+65280,18,1.0,marker,,,"T08-2ms: Short-Vorlauf Soll 2 ms, Ist 3 Ticks"
+65760,18,1.5,music_on,60,80,long
+66240,18,2.0,music_off,60,0,long
+67200,18,3.0,music_on,64,80,short
+67440,18,3.25,music_off,64,0,short
+69120,19,1.0,marker,,,"T08-5ms: Short-Vorlauf Soll 5 ms, Ist 8 Ticks"
+69600,19,1.5,music_on,60,80,long
+70080,19,2.0,music_off,60,0,long
+71040,19,3.0,music_on,64,80,short
+71280,19,3.25,music_off,64,0,short
+72960,20,1.0,marker,,,"T08-10ms: Short-Vorlauf Soll 10 ms, Ist 16 Ticks"
+73440,20,1.5,music_on,60,80,long
+73920,20,2.0,music_off,60,0,long
+74880,20,3.0,music_on,64,80,short
+75120,20,3.25,music_off,64,0,short
+76800,21,1.0,marker,,,"T08-20ms: Short-Vorlauf Soll 20 ms, Ist 32 Ticks"
+77280,21,1.5,music_on,60,80,long
+77760,21,2.0,music_off,60,0,long
+78720,21,3.0,music_on,64,80,short
+78960,21,3.25,music_off,64,0,short
+80640,22,1.0,marker,,,"T08-50ms: Short-Vorlauf Soll 50 ms, Ist 80 Ticks"
+81120,22,1.5,music_on,60,80,long
+81600,22,2.0,music_off,60,0,long
+82560,22,3.0,music_on,64,80,short
+82800,22,3.25,music_off,64,0,short
+84480,23,1.0,marker,,,"T09: Short-Taste zwei Viertel halten, dann Rückkehr prüfen"
+84960,23,1.5,music_on,64,80,short
+85200,23,1.75,music_off,64,0,short
+86880,23,3.5,music_on,64,80,nach KS-Off: Patchverhalten unbekannt
+87120,23,3.75,music_off,64,0,nach KS-Off: Patchverhalten unbekannt
+92160,25,1.0,marker,,,T10: STOP/PLAY manuell bei 25.3 und mitten im Long-Feld
+92160,25,1.0,music_on,60,80,long
+94080,25,3.0,marker,,,Hier manuell STOP; unverändert PLAY; separater Versuch ab 25.3
+96960,26,2.0,music_on,67,80,short
+97200,26,2.25,music_off,67,0,short
+97920,26,3.0,music_off,60,0,long
+103680,28,1.0,marker,,,T11: Seek und Loop: 28.1 bis 30.1; anschließend Start 29.2
+103680,28,1.0,music_on,60,80,long
+106560,28,4.0,music_off,60,0,long
+108480,29,2.0,music_on,64,80,short
+108720,29,2.25,music_off,64,0,short
+115200,31,1.0,marker,,,Geplante Töne beendet; Ausklang; keine CC-Resets

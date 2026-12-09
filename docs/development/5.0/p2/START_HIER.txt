@@ -1,0 +1,16 @@
+STROMSCORE 5.0 – Orchestral Colours P2: praktische Patchprüfung
+
+1. Das ganze ZIP entpacken.
+2. PATCHTEST_ANLEITUNG.md lesen (deutsch).
+3. patchtest/PATCHTEST_KONFIGURIEREN.html lokal im Browser öffnen.
+4. Am geladenen Abbey-Road-One-Foundations-Horns-Patch die beiden
+   tatsächlichen Keyswitch-Noten prüfen und als absolute MIDI-Zahlen eintragen.
+   Es sind absichtlich keine Tasten vorgegeben.
+5. Umschalt-MIDI speichern und direkt auf den Patch in Studio One routen.
+   Nicht durch STROMSCORE leiten. 4/4, 100 BPM, Import an Takt 1.
+6. Die Tests laut Anleitung hören und ERGEBNISSE_LEER.csv ausfüllen.
+
+Die Datei 00_HORNS_MUSIK_OHNE_KEYSWITCH.mid enthält bereits spielbare Musik,
+aber keine Umschaltbefehle. Musiklage und Kanal sind im Konfigurator anpassbar.
+Die Testhilfe benötigt keine Installation und keine Internetverbindung.
+Es wurde keine Plugin-Runtime verändert und kein Windows-Build erstellt.
