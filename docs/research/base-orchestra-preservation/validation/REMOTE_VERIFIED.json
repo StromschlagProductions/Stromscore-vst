@@ -1,0 +1,46 @@
+{
+  "verified_commit": "327921a07a8934339df8e5b53b531519d819b794",
+  "refs": [
+    "600748dc9e5523583a2e1b0a39c8902a7665eb14\trefs/heads/archive/base-orchestra-accepted-600748d",
+    "056b1853919251f9bd8bb815b00e1e91d47f57ab\trefs/heads/archive/oc-paused-20261209-056b185",
+    "056b1853919251f9bd8bb815b00e1e91d47f57ab\trefs/heads/develop/musical-refinement-5.0",
+    "327921a07a8934339df8e5b53b531519d819b794\trefs/heads/research/base-orchestra-preservation-5.0"
+  ],
+  "downloads": [
+    {
+      "path": "docs/research/base-orchestra-preservation/BASE_ORCHESTRA_COMPARISON.md",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/327921a07a8934339df8e5b53b531519d819b794/docs/research/base-orchestra-preservation/BASE_ORCHESTRA_COMPARISON.md",
+      "http_status": 200,
+      "bytes": 24210,
+      "sha256": "a5394275802c50623f2a2df2b2dd05738f4e4cbba83335ca9744cdb803c559c5"
+    },
+    {
+      "path": "docs/research/base-orchestra-preservation/BASE_ORCHESTRA_AB.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/327921a07a8934339df8e5b53b531519d819b794/docs/research/base-orchestra-preservation/BASE_ORCHESTRA_AB.zip",
+      "http_status": 200,
+      "bytes": 90372,
+      "sha256": "a956f5dcfc5f537604dbd3d1c07056963fd50830d7452e72ea3e8bbc2342b473"
+    },
+    {
+      "path": "docs/research/base-orchestra-preservation/SUMMARY.json",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/327921a07a8934339df8e5b53b531519d819b794/docs/research/base-orchestra-preservation/SUMMARY.json",
+      "http_status": 200,
+      "bytes": 813,
+      "sha256": "edc4e31f38bacc4b0f8402338832694f2a8bb8f9bab878139af5765dab0e16ba"
+    },
+    {
+      "path": "docs/development/4.0/quality-revision/windows/Stromscore-v4.0-DEV-600748d-Windows-VST3.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/327921a07a8934339df8e5b53b531519d819b794/docs/development/4.0/quality-revision/windows/Stromscore-v4.0-DEV-600748d-Windows-VST3.zip",
+      "http_status": 200,
+      "bytes": 3616322,
+      "sha256": "3e4baa0c269fdd8e064797d37921bbedc7c2caacea83970410df825ced4c1cd8"
+    },
+    {
+      "path": "docs/development/5.0/refinement-i/gui-followup/windows/Stromscore-v5.0-DEV-21b7f82-Windows-VST3.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/327921a07a8934339df8e5b53b531519d819b794/docs/development/5.0/refinement-i/gui-followup/windows/Stromscore-v5.0-DEV-21b7f82-Windows-VST3.zip",
+      "http_status": 200,
+      "bytes": 3690514,
+      "sha256": "fb8f9df7451772fb873b0a12d127aa86d8a57b49a2810338e8bbe01f48c73dc7"
+    }
+  ]
+}
