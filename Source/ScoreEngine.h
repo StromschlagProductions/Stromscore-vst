@@ -1011,7 +1011,7 @@ private:
 
     static constexpr float kKeepRatio = 0.5f;   // so gut muss die laufende Wendung mindestens passen, sonst wird gewechselt
 
-    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1; };
+    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1;bool independentAccent=false; };
     composition::PedalPlan independentPedal;
     void resetLayers(){layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};}
     std::array<composition::LayerUse,kNumBaseOutputs> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
@@ -2967,13 +2967,16 @@ private:
                 else ++i;
         }
         const bool expressionWasSounding=outputSounding(o);
+        // RISS and the ordinary KF carrier share a channel, but keep separate
+        // gate obligations even when they happen to use the same physical key.
+        const bool accentClaim=o==OutPadShort&&colourEmission&&!layerEmission;
         int own = -1; bool existing = false, sameStep = false, heldPedal=pedalOwner;
         for (int i = 0; i < numActive; ++i)
         {
             const auto& a = active[(size_t) i];
             if (a.channel != channel || a.note != note) continue;
             existing = true; sameStep = sameStep || a.attack == dispatchIdentity;heldPedal|=a.pedalOwner||a.layerAnchor||(a.out==o&&a.transitionCarry)||(o==OutBassLong&&a.out==OutBassLong&&bassHandover.boundLong);
-            if (a.out == o) own = i;
+            if (a.out == o&&a.independentAccent==accentClaim) own = i;
         }
         if (own < 0 && numActive >= kMaxActive) return;
         if (! existing || (! sameStep && ! extendOnly && !heldPedal))
@@ -3014,6 +3017,7 @@ private:
         }
         else active[(size_t) numActive++] = { (uint8_t) channel, (uint8_t) note, (uint8_t) o, endTime, currentTiming, dispatchIdentity, pedalOwner,static_cast<int8_t>(octaveOf(o)),layerEmission,layerAnchor };
         active[static_cast<size_t>(receiptOwner)].material=receipt.use;
+        active[static_cast<size_t>(receiptOwner)].independentAccent=accentClaim;
         int performedVelocity=velocity;
         if(!receipt.physical)for(int i=0;i<numActive;++i)if(i!=receiptOwner&&active[i].channel==channel&&active[i].note==note){performedVelocity=active[i].velocity;break;}
         if(receipt.physical)for(int i=0;i<numActive;++i)if(active[i].channel==channel&&active[i].note==note)active[i].velocity=static_cast<uint8_t>(velocity);
@@ -3323,7 +3327,7 @@ private:
             {
                 const auto& a=active[static_cast<size_t>(i)];bool wanted=false;
                 for(int j=0;j<voiced.n;++j)wanted|=a.note==sounding(o,voiced.notes[j]);
-                if(a.out==o&&!wanted)removeActive(i,offset,out);else ++i;
+                if(a.out==o&&!a.independentAccent&&!wanted)removeActive(i,offset,out);else ++i;
             }
         };
         // A finite-polyphony instrument must not steal a bound common tone when
@@ -3364,7 +3368,7 @@ private:
         if(on[kFlaeche])
         {
             voiceleading::ChordVoicing played;
-            for(int i=0;i<numActive&&played.n<6;++i)if(active[static_cast<size_t>(i)].out==o)
+            for(int i=0;i<numActive&&played.n<6;++i)if(active[static_cast<size_t>(i)].out==o&&!active[static_cast<size_t>(i)].independentAccent)
                 played.notes[played.n++]=active[static_cast<size_t>(i)].note;
             if(played.n){voiceleading::sort(played);heardHarmony.pad=played;
                 heardHarmony.root=(s.key+chord.root)%12;heardHarmony.type=chord.type;}
@@ -4365,6 +4369,7 @@ private:
         const bool optional=densityAllows(p);
         // Structural cues and complete thematic/answer figures bypass the density mask.
         if((templateSlot||time==p.chordStartTime||time==accentMiddle(p)||(entryTime[kAkzent]&&time==*entryTime[kAkzent]))&&(optional||prepStich||akzentForced))accents(time,p,s,offset,out);
+        if(templateSlot&&optional)riss(time,p,s,offset,out);
 
         // --- Flaeche: Schlaege, Puls oder Staccato
         const int pad = sequenceOwns(OutPadShort,s)?-1:choosePad (s);
@@ -4388,10 +4393,6 @@ private:
             padChord (p, s, OutPadShort, offset, time + musicaltime::sixteenth*1, (int) (48 + 40 * yPad) + (group ? 6 : 0), out);
         else if (!coordinated.harmony.active && templateSlot && optional && pad == PadGated && p.pos % 2 == 0)                 // gehackte Achtel wie ein Gate
             padChord (p, s, OutPadShort, offset, time + musicaltime::sixteenth*1, (int) (46 + 40 * yPad) + (group ? 10 : 0), out);
-
-        // Reconcile the ordinary harmonic carrier BEFORE emitting the separate
-        // dissonant accent. A fresh RISS is not an obsolete chord member.
-        if(templateSlot&&optional)riss(time,p,s,offset,out);
 
         // --- Bass
         if(!sequenceBassless(s)&&!sequenceOwns(OutBassShort,s)&&independentPedal.relation==composition::BassRelation::chordBound)
