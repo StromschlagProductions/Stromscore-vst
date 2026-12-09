@@ -1,0 +1,216 @@
+{
+  "conclusion": "success",
+  "headSha": "a2358685bc99749b87483fcc618a48ef18720bfb",
+  "jobs": [
+    {
+      "completedAt": "2026-12-09T21:43:42Z",
+      "conclusion": "success",
+      "databaseId": 148676145821,
+      "name": "build",
+      "startedAt": "2026-12-09T21:21:33Z",
+      "status": "completed",
+      "steps": [
+        {
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Run actions/checkout@v4",
+          "number": 2,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Version lesen",
+          "number": 3,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Release vorab pruefen",
+          "number": 4,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Screenshot-Version vor Veroeffentlichung pruefen",
+          "number": 5,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Herstelleridentitaet pruefen",
+          "number": 6,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Eingefrorene Performance-Referenz vorbereiten",
+          "number": 7,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Konfigurieren",
+          "number": 8,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Bauen",
+          "number": 9,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "DEV-Plugin und gezielte Funktionstests bauen",
+          "number": 10,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Gebaute VST3-Version pruefen",
+          "number": 11,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Regressionstests",
+          "number": 12,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Gezielte DEV-Funktionspruefung und harmonische Reaktionsfaehigkeit",
+          "number": 13,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Performance-Vergleichsprozessoren bauen",
+          "number": 14,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Gezielte Echtzeitmessung gegen 121671b",
+          "number": 15,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Performance-Messdaten sichern",
+          "number": 16,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Node fuer echten LIVE-Verbindungstest bereitstellen",
+          "number": 17,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "LIVE bidirektional mit zwei echten Plugininstanzen pruefen",
+          "number": 18,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "DEV-Pruefergebnisse sichern",
+          "number": 19,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Stimmfuehrungs-Vergleich sichern",
+          "number": 20,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Plugin bereitstellen",
+          "number": 21,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Stabilitaetstest (pluginval)",
+          "number": 22,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "pluginval-Protokolle sichern",
+          "number": 23,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Release-Pruefer testen",
+          "number": 24,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "ZIP packen",
+          "number": 25,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Installations-ZIP pruefen und Pruefsumme erzeugen",
+          "number": 26,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Geprueften Testbuild bereitstellen",
+          "number": 27,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Offene DEV-Funktionsbefunde sichtbar halten",
+          "number": 28,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Linux-Abnahme desselben Commits abwarten",
+          "number": 29,
+          "status": "completed"
+        },
+        {
+          "conclusion": "skipped",
+          "name": "Release mit ZIP erstellen",
+          "number": 30,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Post Node fuer echten LIVE-Verbindungstest bereitstellen",
+          "number": 59,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@v4",
+          "number": 60,
+          "status": "completed"
+        },
+        {
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 61,
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48408179830/job/148676145821"
+    }
+  ],
+  "status": "completed"
+}

@@ -12,4 +12,10 @@ Interne Schritte:
 4. 1.649 passende tatsächliche Prozessorfälle und dichtes Auswahlraster wiederverwenden. Individuelle kausale Zuordnung jeder musikalischen Änderung. Relevante Funktion/Transport/Ownership/LIVE/Export/Performance-Prüfungen, tatsächliche GUI in beiden Themes.
 5. Ein integrierter Windows-x64-VST3-DEV-Build einschließlich pluginval Strictness 8, Paketprüfung, dauerhaftem Paket und Bericht. Kein Zwischenpaket, Release oder Homepage-Eingriff.
 
-**Status: Umsetzung und Prüfung laufen. Noch keine neue musikalische Abnahme oder Produktionsfreigabe.**
+**Status: Integrierte 4.1-DEV-Umsetzung abgeschlossen; praktische musikalische Hörabnahme steht aus. Entwicklungsstopp zur Hörabnahme.**
+
+- [Installierbarer Windows-x64-VST3-DEV-Build](https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/refs/heads/develop/musical-painter-4.1/docs/development/4.1/musical-painter/windows/Stromscore-v4.1-DEV-a235868-Windows-VST3.zip) – geprüftes CI-Original, Build a2358685.
+- [Entwicklungs- und musikalischer Vergleichsbericht](IMPLEMENTATION.md), [technische Abnahme und Grenzen](VALIDATION.md), [kurze Hörtestanleitung](HOERTEST.md).
+- [Sieben MIDI-A/B-Paare als ZIP](MIDI_AB_HOERBEISPIELE.zip), [15 tatsächliche GUI-Screenshots](screenshots), [Einzelklassifikation aller 1.649 Fälle](CLASSIFICATION.json).
+
+Harmonieverläufe 1.649/1.649 und dichtes Auswahlraster 84.150/84.150 unverändert. Vollständige MIDI-/CC-Identität außerhalb der ausdrücklich erklärten Fehlerfolgen. Windows86/86, LIVE9/9 und pluginval Strictness8 bestanden. **271 bereits vorhandene Vordergrund-Null-Gates bleiben ausdrücklich zurückgestellt**, weil die breite A03-Umordnung U01 verändern würde. Keine künstliche Behauptung vollständiger Fehlerfreiheit. Die musikalische Goldreferenz hat Vorrang; das offizielle Release4.0 bleibt unverändert.

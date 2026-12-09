@@ -4,7 +4,7 @@ Das integrierte DEV-Paket enthält die ursprünglichen elf Stile und CUSTOM auf 
 
 ## Installation und Oberfläche
 
-Studio One vor dem Austausch des VST3-Bundles schließen. Das mitgelieferte Windows-Installationsskript verwenden oder `Stromscore.vst3` gemäß Paket-README im üblichen VST3-Verzeichnis ersetzen. Produkt-/Pluginidentität entsprechen weiterhin der Vierer-Version. Bestehende Vierer-Projekte, MIDI-Kanäle und CUSTOM-Felder können verwendet werden. 5.0-spezifische Piano-/Blech- und Artikulationszustände sind nicht Teil dieses Builds.
+Studio One vor dem Austausch des VST3-Bundles schließen. Das ZIP entpacken und den vollständigen Ordner `Stromscore.vst3` im üblichen Windows-VST3-Verzeichnis ersetzen (normalerweise `C:\Program Files\Common Files\VST3`). Das Paket enthält das Bundle, keinen separaten Installer. Produkt-/Pluginidentität entsprechen weiterhin der Vierer-Version. Bestehende Vierer-Projekte, MIDI-Kanäle und CUSTOM-Felder können verwendet werden. 5.0-spezifische Piano-/Blech- und Artikulationszustände sind nicht Teil dieses Builds.
 
 SZENE / FAHRT ist zunächst eingeklappt. Ein Klick auf die Kopfzeile öffnet die vorhandenen Einstellungen; die letzte Ansicht wird als persönliche Oberflächeneinstellung gespeichert. Das Einklappen schaltet Aufbau oder Fahrt nicht um. „Szene beenden“ bleibt rechts jederzeit erreichbar. Das XY-Feld bleibt gleich groß, die sechs Instrumentenkästen sind gleich hoch. Keine neue musikalische Bedienung ist erforderlich.
 

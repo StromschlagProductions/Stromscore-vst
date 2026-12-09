@@ -1,0 +1,19 @@
+{
+  "runtime_commit": "a2358685bc99749b87483fcc618a48ef18720bfb",
+  "windows_run": 48408179830,
+  "windows_tests_passed": 86,
+  "live_groups_passed": 9,
+  "pluginval_strictness": 8,
+  "package_check": "passed on Windows and after download",
+  "linux_processor_groups": 30,
+  "linux_processor_final": "29 initial passes plus unchanged native GUI passed on uncontended repeat; original failures retained",
+  "linux_core_groups_passed": 21,
+  "linux_core_preexisting_failed": "Execution original test fails at the same first-start oracle on 600748d; not rewritten or counted passed",
+  "asan_ubsan_scope": "MusicalPainterCorrections natural A01/A02/A03 cases including allocation and ownership guards",
+  "performance_paired_runs": 408,
+  "performance_additional_outlier_runs": 32,
+  "remaining_old_foreground_zero_gates": 271,
+  "no_new_zero_gates": true,
+  "u01_entire_midi_cc_unchanged": true,
+  "source_data_after_windows": "documentation only"
+}

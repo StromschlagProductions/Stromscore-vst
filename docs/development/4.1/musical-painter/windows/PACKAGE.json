@@ -1,0 +1,16 @@
+{
+  "run": 48408179830,
+  "source": "a2358685bc99749b87483fcc618a48ef18720bfb",
+  "runtime_sources": "1d73f5bd",
+  "artifact_id": 16339445479,
+  "package": "Stromscore-v4.1-DEV-a235868-Windows-VST3.zip",
+  "bytes": 3617218,
+  "sha256": "880dc22a992bceef50f1105f70e377b36f8e82aa6b1a8059a184423a78e2d59a",
+  "windows_tests": 86,
+  "windows_failures": 0,
+  "live_groups": 9,
+  "pluginval_strictness": 8,
+  "conclusion": "success",
+  "official_release": false,
+  "archive_note": "Exact workflow ZIP, not repacked. Permanent Git copy replaces the expiring Actions download."
+}
