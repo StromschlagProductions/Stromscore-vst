@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="1"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="f4b5cbf95b2c"
+	time="6"
+	timestamp="2026-12-09T08:35:11"
+	>
+	<testcase name="ProcessorDrums" classname="ProcessorDrums" time="6.07926" status="run">
+		<properties/>
+		<system-out>Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+</system-out>
+	</testcase>
+</testsuite>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Win32-MSBuild"
+	tests="23"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="runnervmadfh8"
+	time="156"
+	timestamp="2026-12-09T07:31:29"
+	>
+	<testcase name="OrchestralColours" classname="OrchestralColours" time="2.90571" status="run">
+		<properties/>
+		<system-out>profile 0 colour attacks 56 piano 29 horns 27 trumpets 0 low 0
+profile 1 colour attacks 10 piano 10 horns 0 trumpets 0 low 0
+profile 2 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 3 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 4 colour attacks 8 piano 8 horns 0 trumpets 0 low 0
+profile 5 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 6 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 7 colour attacks 164 piano 164 horns 0 trumpets 0 low 0
+profile 8 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 9 colour attacks 44 piano 0 horns 18 trumpets 16 low 10
+profile 11 colour attacks 103 piano 57 horns 29 trumpets 6 low 11
+Actual coloured ideas recalled in CUSTOM with and without palette: 6
+Prepared brass contexts actually admitted in twelve keys: 1 2 3 4 5 6 7 8 9 10 11 12 13 15 
+OC ownership, original solo isolation, 11 natural style paths, no allocations, full note balance, blocks, 12 keys passed; piano cells 5, brass contexts 5
+</system-out>
+	</testcase>
+	<testcase name="OrchestralColoursData" classname="OrchestralColoursData" time="0.079045" status="run">
+		<properties/>
+		<system-out>OC P1: 11 piano cell variants, 16 prepared brass contexts; canonical sources unchanged
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColours" classname="ProcessorColours" time="0.541947" status="run">
+		<properties/>
+		<system-out>Processor colour mode 0: 0 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 1: 59 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 2: 46 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 3: 90 attacks, zero hanging/duplicate notes or RT allocation
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursExport" classname="ProcessorColoursExport" time="2.00267" status="run">
+		<properties/>
+		<system-out>22 actual processor live/export comparisons including colour notes and CC passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursGui" classname="ProcessorColoursGui" time="1.49365" status="run">
+		<properties/>
+		<system-out>Compact UI: pages/fold/size/theme preserve all musical parameters; one M/S owner; 664/724 height; personal persistence and state roundtrip; 16 actual snapshots passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.410967" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorState" classname="ProcessorState" time="2.59011" status="run">
+		<properties/>
+		<system-out>Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorStylesV4" classname="ProcessorStylesV4" time="1.31265" status="run">
+		<properties/>
+		<system-out>4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomStyle" classname="ProcessorCustomStyle" time="2.66473" status="run">
+		<properties/>
+		<system-out>CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDensity" classname="ProcessorDensity" time="0.777829" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorHarmonyLock" classname="ProcessorHarmonyLock" time="0.748752" status="run">
+		<properties/>
+		<system-out>Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorAlternatives" classname="ProcessorAlternatives" time="1.20243" status="run">
+		<properties/>
+		<system-out>Alternative actual processor style 0: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 1: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 2: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 3: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 4: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 5: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 6: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 7: 3 decisions, unchanged parameters, state/live/export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorAlternativesGui" classname="ProcessorAlternativesGui" time="3.08104" status="run">
+		<properties/>
+		<system-out>Alternative GUI: both themes, timer-driven status/history, compact controls, 208x208 XYZ, queued command passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTransport" classname="ProcessorTransport" time="0.287483" status="run">
+		<properties/>
+		<system-out>Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTooltipsGui" classname="ProcessorTooltipsGui" time="2.28033" status="run">
+		<properties/>
+		<system-out>Tooltip preference: both themes, immediate hide, XY/dialog filtering, shared instances, process/disk persistence and project independence passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJam" classname="ProcessorCustomJam" time="0.996622" status="run">
+		<properties/>
+		<system-out>Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 8/8, block/ownership, state, additive LIVE and actual export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJamGui" classname="ProcessorCustomJamGui" time="15.2245" status="run">
+		<properties/>
+		<system-out>Native click custom-view-button 150,79
+Native click custom-jam 544,116
+Native click custom-close 896,146
+Native click custom-view-button 150,79
+Native click custom-edit 478,116
+Native click custom-close 896,146
+Native click custom-view-button 156,82
+Native click custom-jam 566,120
+Native click custom-close 932,152
+Native click custom-view-button 156,82
+Native click custom-edit 497,120
+Native click custom-close 932,152
+Custom Jam GUI: native EDIT/JAM/XY drag, wheel/knob, immutability, main-view position and normal z, two themes/scales passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorRevision11Gui" classname="ProcessorRevision11Gui" time="94.8341" status="run">
+		<properties/>
+		<system-out>Native click  781,33
+Native click  825,185
+Native click cc-range-channel 932,77
+Native click  749,100
+Native click cc-range-channel 932,77
+Native click  749,119
+Native click cc-range-channel 932,77
+Native click  749,138
+Native click cc-range-channel 932,77
+Native click  749,157
+Native click cc-range-channel 932,77
+Native click  749,176
+Native click cc-range-channel 932,77
+Native click  749,196
+Native click cc-range-channel 932,77
+Native click  749,215
+Native click cc-range-channel 932,77
+Native click  749,234
+Native click cc-range-channel 932,77
+Native click  749,253
+Native click cc-range-channel 932,77
+Native click  749,272
+Native click cc-range-channel 932,77
+Native click  749,292
+Native click cc-range-channel 932,77
+Native click  749,311
+Native click cc-range-channel 932,77
+Native click  749,330
+Native click cc-range-channel 932,77
+Native click  749,349
+Native click cc-range-channel 932,77
+Native click  749,368
+Native click cc-range-channel 932,77
+Native click  749,388
+Native click custom-view-button 150,7...
+[This part of the test output was removed since it exceeds the threshold of 1024 bytes.]
+</system-out>
+	</testcase>
+	<testcase name="ProcessorLive" classname="ProcessorLive" time="1.45267" status="run">
+		<properties/>
+		<system-out>LIVE: eight full MIDI/CC neutrality renders, loop, stop, enabled observer, callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorExpression" classname="ProcessorExpression" time="0.768479" status="run">
+		<properties/>
+		<system-out>Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="2.69702" status="run">
+		<properties/>
+		<system-out>CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrums" classname="ProcessorDrums" time="9.92623" status="run">
+		<properties/>
+		<system-out>Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrumGui" classname="ProcessorDrumGui" time="8.55698" status="run">
+		<properties/>
+		<system-out>Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+</system-out>
+	</testcase>
+</testsuite>

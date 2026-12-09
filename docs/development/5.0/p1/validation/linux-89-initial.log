@@ -1,0 +1,189 @@
+Test project /workspace/work/build-oc
+      Start   6: OrchestralColours
+ 1/89 Test   #6: OrchestralColours .................   Passed    2.29 sec
+      Start   7: OrchestralColoursData
+ 2/89 Test   #7: OrchestralColoursData .............   Passed    0.11 sec
+      Start   8: MorriconeTransitions
+ 3/89 Test   #8: MorriconeTransitions ..............   Passed    0.82 sec
+      Start   9: Goldsmith
+ 4/89 Test   #9: Goldsmith .........................   Passed    2.63 sec
+      Start  11: DarkSynth
+ 5/89 Test  #11: DarkSynth .........................   Passed    0.94 sec
+      Start  15: Drums
+ 6/89 Test  #15: Drums .............................   Passed    0.07 sec
+      Start  16: IndependentSequences
+ 7/89 Test  #16: IndependentSequences ..............   Passed    0.76 sec
+      Start  17: BassTransitions
+ 8/89 Test  #17: BassTransitions ...................   Passed    3.63 sec
+      Start  18: MaterialHandovers
+ 9/89 Test  #18: MaterialHandovers .................   Passed    1.98 sec
+      Start  19: RoleReentry
+10/89 Test  #19: RoleReentry .......................   Passed    0.22 sec
+      Start  20: HarmonicResponsiveness
+11/89 Test  #20: HarmonicResponsiveness ............   Passed   25.08 sec
+      Start  21: MusicalOpening
+12/89 Test  #21: MusicalOpening ....................   Passed    5.46 sec
+      Start  22: TransportHarmonyAnchor
+13/89 Test  #22: TransportHarmonyAnchor ............   Passed    4.12 sec
+      Start  23: TransportChaseContext
+14/89 Test  #23: TransportChaseContext .............   Passed    1.41 sec
+      Start  24: TransportSemantics
+15/89 Test  #24: TransportSemantics ................   Passed    0.56 sec
+      Start  25: BarryLowerField
+16/89 Test  #25: BarryLowerField ...................   Passed    6.03 sec
+      Start  26: BarryRhythmCache
+17/89 Test  #26: BarryRhythmCache ..................   Passed    0.02 sec
+      Start  27: BarryMorph
+18/89 Test  #27: BarryMorph ........................   Passed    4.36 sec
+      Start  28: MusicalMorphUnrest
+19/89 Test  #28: MusicalMorphUnrest ................   Passed    4.31 sec
+      Start  29: MusicalMorphM3
+20/89 Test  #29: MusicalMorphM3 ....................   Passed   34.04 sec
+      Start  30: MusicalMorphM4
+21/89 Test  #30: MusicalMorphM4 ....................   Passed   26.24 sec
+      Start  31: MusicalTransitionData
+22/89 Test  #31: MusicalTransitionData .............   Passed    3.73 sec
+      Start  32: Alternatives_baseline
+23/89 Test  #32: Alternatives_baseline .............   Passed    0.93 sec
+      Start  33: Alternatives_decisions
+24/89 Test  #33: Alternatives_decisions ............   Passed    7.28 sec
+      Start  34: Alternatives_constraints
+25/89 Test  #34: Alternatives_constraints ..........   Passed   26.54 sec
+      Start  35: Alternatives_lifecycle
+26/89 Test  #35: Alternatives_lifecycle ............   Passed    8.82 sec
+      Start  36: AutonomousSelection
+27/89 Test  #36: AutonomousSelection ...............   Passed    0.65 sec
+      Start  37: HarmonyLock
+28/89 Test  #37: HarmonyLock .......................   Passed    9.48 sec
+      Start  38: MusicalMorphM5
+29/89 Test  #38: MusicalMorphM5 ....................   Passed  176.10 sec
+      Start  39: MusicalMorphM5WarmSeek
+30/89 Test  #39: MusicalMorphM5WarmSeek ............   Passed    0.01 sec
+      Start  40: CustomCaptureRecency
+31/89 Test  #40: CustomCaptureRecency ..............   Passed    0.01 sec
+      Start  41: PlanningQueryNeutrality
+32/89 Test  #41: PlanningQueryNeutrality ...........   Passed    0.90 sec
+      Start  42: RissVelocity
+33/89 Test  #42: RissVelocity ......................   Passed    0.02 sec
+      Start  43: CustomHarmonicMorph
+34/89 Test  #43: CustomHarmonicMorph ...............   Passed    2.63 sec
+      Start  44: AmericanaData
+35/89 Test  #44: AmericanaData .....................   Passed    0.48 sec
+      Start  45: MusicalQualityRevision
+36/89 Test  #45: MusicalQualityRevision ............   Passed    0.01 sec
+      Start  46: MusicalQualityRevisionData
+37/89 Test  #46: MusicalQualityRevisionData ........   Passed    1.92 sec
+      Start  47: AmericanaProduction
+38/89 Test  #47: AmericanaProduction ...............   Passed    8.53 sec
+      Start  48: XmasData
+39/89 Test  #48: XmasData ..........................   Passed    0.45 sec
+      Start  49: HarmonicSpans
+40/89 Test  #49: HarmonicSpans .....................   Passed    0.01 sec
+      Start  50: XmasProduction
+41/89 Test  #50: XmasProduction ....................   Passed    6.18 sec
+      Start  51: ShoreProduction
+42/89 Test  #51: ShoreProduction ...................   Passed    5.71 sec
+      Start  52: MusicalMorphM6
+43/89 Test  #52: MusicalMorphM6 ....................   Passed    1.51 sec
+      Start  53: CarrierHandovers
+44/89 Test  #53: CarrierHandovers ..................   Passed    1.36 sec
+      Start  54: MusicalExpression
+45/89 Test  #54: MusicalExpression .................   Passed    5.76 sec
+      Start  55: ExpressionReferenceData
+46/89 Test  #55: ExpressionReferenceData ...........   Passed    0.11 sec
+      Start  56: CustomIdentity
+47/89 Test  #56: CustomIdentity ....................   Passed    3.25 sec
+      Start  57: CompositionDensity
+48/89 Test  #57: CompositionDensity ................   Passed    6.57 sec
+      Start  58: CompositionDensityMaximum
+49/89 Test  #58: CompositionDensityMaximum .........   Passed    0.18 sec
+      Start  59: Development_memory
+50/89 Test  #59: Development_memory ................   Passed    0.28 sec
+      Start  60: Development_determinism
+51/89 Test  #60: Development_determinism ...........   Passed    3.80 sec
+      Start  61: Development_constraints
+52/89 Test  #61: Development_constraints ...........   Passed    7.58 sec
+      Start  62: Development_lifecycle
+53/89 Test  #62: Development_lifecycle .............   Passed    3.64 sec
+      Start  63: MusicalState
+54/89 Test  #63: MusicalState ......................   Passed    2.27 sec
+      Start  64: HarmonicLayers
+55/89 Test  #64: HarmonicLayers ....................   Passed    8.82 sec
+      Start  68: ExecutionReleaseBoundary
+56/89 Test  #68: ExecutionReleaseBoundary ..........   Passed    0.03 sec
+      Start 125: ProcessorColours
+57/89 Test #125: ProcessorColours ..................   Passed    0.51 sec
+      Start 126: ProcessorColoursExport
+58/89 Test #126: ProcessorColoursExport ............   Passed    1.46 sec
+      Start 127: ProcessorColoursGui
+59/89 Test #127: ProcessorColoursGui ...............   Passed    1.24 sec
+      Start 128: ProcessorOwnership
+60/89 Test #128: ProcessorOwnership ................   Passed    0.37 sec
+      Start 131: ProcessorState
+61/89 Test #131: ProcessorState ....................   Passed    1.71 sec
+      Start 135: ProcessorStylesV4
+62/89 Test #135: ProcessorStylesV4 .................   Passed    1.24 sec
+      Start 139: ProcessorCustomStyle
+63/89 Test #139: ProcessorCustomStyle ..............   Passed    2.30 sec
+      Start 140: ProcessorDensity
+64/89 Test #140: ProcessorDensity ..................   Passed    0.69 sec
+      Start 141: ProcessorHarmonyLock
+65/89 Test #141: ProcessorHarmonyLock ..............   Passed    0.77 sec
+      Start 142: ProcessorAlternatives
+66/89 Test #142: ProcessorAlternatives .............   Passed    1.15 sec
+      Start 143: ProcessorAlternativesGui
+67/89 Test #143: ProcessorAlternativesGui ..........   Passed    2.80 sec
+      Start 144: ProcessorBassTransitions
+68/89 Test #144: ProcessorBassTransitions ..........   Passed    0.95 sec
+      Start 145: ProcessorRoleReentry
+69/89 Test #145: ProcessorRoleReentry ..............   Passed    0.19 sec
+      Start 146: ProcessorTransport
+70/89 Test #146: ProcessorTransport ................   Passed    0.26 sec
+      Start 147: ProcessorTooltipsGui
+71/89 Test #147: ProcessorTooltipsGui ..............   Passed    1.95 sec
+      Start 148: ProcessorHarmonicResponsiveness
+72/89 Test #148: ProcessorHarmonicResponsiveness ...   Passed    0.62 sec
+      Start 149: ProcessorBarryMorph
+73/89 Test #149: ProcessorBarryMorph ...............   Passed    1.33 sec
+      Start 150: ProcessorMusicalMorphM3
+74/89 Test #150: ProcessorMusicalMorphM3 ...........   Passed    4.29 sec
+      Start 151: ProcessorMusicalMorphM4
+75/89 Test #151: ProcessorMusicalMorphM4 ...........   Passed    4.04 sec
+      Start 152: ProcessorMusicalMorphM5
+76/89 Test #152: ProcessorMusicalMorphM5 ...........   Passed    5.24 sec
+      Start 153: ProcessorAmericana
+77/89 Test #153: ProcessorAmericana ................   Passed    3.93 sec
+      Start 154: ProcessorXmas
+78/89 Test #154: ProcessorXmas .....................   Passed    3.41 sec
+      Start 155: ProcessorShore
+79/89 Test #155: ProcessorShore ....................   Passed    2.80 sec
+      Start 156: ProcessorMusicalMorphM6
+80/89 Test #156: ProcessorMusicalMorphM6 ...........   Passed    3.08 sec
+      Start 157: ProcessorMusicalOpening
+81/89 Test #157: ProcessorMusicalOpening ...........   Passed    3.56 sec
+      Start 160: ProcessorCustomJam
+82/89 Test #160: ProcessorCustomJam ................   Passed    0.82 sec
+      Start 161: ProcessorCustomJamGui
+83/89 Test #161: ProcessorCustomJamGui .............   Passed   15.08 sec
+      Start 162: ProcessorRevision11Gui
+84/89 Test #162: ProcessorRevision11Gui ............   Passed   94.88 sec
+      Start 163: ProcessorLive
+85/89 Test #163: ProcessorLive .....................   Passed    0.98 sec
+      Start 164: ProcessorExpression
+86/89 Test #164: ProcessorExpression ...............   Passed    0.56 sec
+      Start 165: ProcessorCcOutput
+87/89 Test #165: ProcessorCcOutput .................   Passed    2.56 sec
+      Start 171: ProcessorDrums
+88/89 Test #171: ProcessorDrums ....................***Failed    0.50 sec
+/workspace/work/stromscore-final/Tests/DrumProcessorTests.h:76: allowed
+
+      Start 172: ProcessorDrumGui
+89/89 Test #172: ProcessorDrumGui ..................   Passed    9.00 sec
+
+99% tests passed, 1 tests failed out of 89
+
+Total Test time (real) = 604.99 sec
+
+The following tests FAILED:
+	171 - ProcessorDrums (Failed)
+Errors while running CTest

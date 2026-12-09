@@ -1,0 +1,499 @@
+Start testing: Dec 09 07:31 Coordinated Universal Time
+----------------------------------------------------------
+5/152 Testing: OrchestralColours
+5/152 Test: OrchestralColours
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/Release/OrchestralColoursTests.exe"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"OrchestralColours" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+profile 0 colour attacks 56 piano 29 horns 27 trumpets 0 low 0
+profile 1 colour attacks 10 piano 10 horns 0 trumpets 0 low 0
+profile 2 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 3 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 4 colour attacks 8 piano 8 horns 0 trumpets 0 low 0
+profile 5 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 6 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 7 colour attacks 164 piano 164 horns 0 trumpets 0 low 0
+profile 8 colour attacks 0 piano 0 horns 0 trumpets 0 low 0
+profile 9 colour attacks 44 piano 0 horns 18 trumpets 16 low 10
+profile 11 colour attacks 103 piano 57 horns 29 trumpets 6 low 11
+Actual coloured ideas recalled in CUSTOM with and without palette: 6
+Prepared brass contexts actually admitted in twelve keys: 1 2 3 4 5 6 7 8 9 10 11 12 13 15 
+OC ownership, original solo isolation, 11 natural style paths, no allocations, full note balance, blocks, 12 keys passed; piano cells 5, brass contexts 5
+<end of output>
+Test time =   2.91 sec
+----------------------------------------------------------
+Test Passed.
+"OrchestralColours" end time: Dec 09 07:31 Coordinated Universal Time
+"OrchestralColours" time elapsed: 00:00:02
+----------------------------------------------------------
+
+6/152 Testing: OrchestralColoursData
+6/152 Test: OrchestralColoursData
+Command: "C:/hostedtoolcache/windows/Python/3.15.2/x64/python3.exe" "D:/a/Stromscore-vst/Stromscore-vst/scripts/orchestral_colours/build.py" "--check"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"OrchestralColoursData" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+OC P1: 11 piano cell variants, 16 prepared brass contexts; canonical sources unchanged
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"OrchestralColoursData" end time: Dec 09 07:31 Coordinated Universal Time
+"OrchestralColoursData" time elapsed: 00:00:00
+----------------------------------------------------------
+
+103/152 Testing: ProcessorColours
+103/152 Test: ProcessorColours
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--colours"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorColours" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Processor colour mode 0: 0 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 1: 59 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 2: 46 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 3: 90 attacks, zero hanging/duplicate notes or RT allocation
+<end of output>
+Test time =   0.54 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorColours" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorColours" time elapsed: 00:00:00
+----------------------------------------------------------
+
+104/152 Testing: ProcessorColoursExport
+104/152 Test: ProcessorColoursExport
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--colours-export"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorColoursExport" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+22 actual processor live/export comparisons including colour notes and CC passed
+<end of output>
+Test time =   2.00 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorColoursExport" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorColoursExport" time elapsed: 00:00:02
+----------------------------------------------------------
+
+105/152 Testing: ProcessorColoursGui
+105/152 Test: ProcessorColoursGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--colours-gui" "D:/a/Stromscore-vst/Stromscore-vst/build/colours-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorColoursGui" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Compact UI: pages/fold/size/theme preserve all musical parameters; one M/S owner; 664/724 height; personal persistence and state roundtrip; 16 actual snapshots passed
+<end of output>
+Test time =   1.49 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorColoursGui" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorColoursGui" time elapsed: 00:00:01
+----------------------------------------------------------
+
+106/152 Testing: ProcessorOwnership
+106/152 Test: ProcessorOwnership
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--production-ownership"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorOwnership" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Production ownership: music/thru/audition on all 16 channels passed
+<end of output>
+Test time =   0.41 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorOwnership" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorOwnership" time elapsed: 00:00:00
+----------------------------------------------------------
+
+109/152 Testing: ProcessorState
+109/152 Test: ProcessorState
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--production-state"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorState" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+<end of output>
+Test time =   2.59 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorState" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorState" time elapsed: 00:00:02
+----------------------------------------------------------
+
+113/152 Testing: ProcessorStylesV4
+113/152 Test: ProcessorStylesV4
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--styles-v4"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorStylesV4" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+<end of output>
+Test time =   1.31 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorStylesV4" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorStylesV4" time elapsed: 00:00:01
+----------------------------------------------------------
+
+117/152 Testing: ProcessorCustomStyle
+117/152 Test: ProcessorCustomStyle
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--custom"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCustomStyle" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+<end of output>
+Test time =   2.66 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomStyle" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorCustomStyle" time elapsed: 00:00:02
+----------------------------------------------------------
+
+118/152 Testing: ProcessorDensity
+118/152 Test: ProcessorDensity
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--density"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorDensity" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+<end of output>
+Test time =   0.78 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDensity" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorDensity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+119/152 Testing: ProcessorHarmonyLock
+119/152 Test: ProcessorHarmonyLock
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--harmony-lock"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorHarmonyLock" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Harmony lock processor style 0: XYZ/state/live/export/ownership passed
+Harmony lock processor style 1: XYZ/state/live/export/ownership passed
+Harmony lock processor style 2: XYZ/state/live/export/ownership passed
+Harmony lock processor style 3: XYZ/state/live/export/ownership passed
+Harmony lock processor style 4: XYZ/state/live/export/ownership passed
+Harmony lock processor style 5: XYZ/state/live/export/ownership passed
+Harmony lock processor style 6: XYZ/state/live/export/ownership passed
+Harmony lock processor style 7: XYZ/state/live/export/ownership passed
+<end of output>
+Test time =   0.75 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorHarmonyLock" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorHarmonyLock" time elapsed: 00:00:00
+----------------------------------------------------------
+
+120/152 Testing: ProcessorAlternatives
+120/152 Test: ProcessorAlternatives
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--alternatives"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorAlternatives" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative actual processor style 0: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 1: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 2: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 3: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 4: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 5: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 6: 3 decisions, unchanged parameters, state/live/export passed
+Alternative actual processor style 7: 3 decisions, unchanged parameters, state/live/export passed
+<end of output>
+Test time =   1.20 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorAlternatives" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorAlternatives" time elapsed: 00:00:01
+----------------------------------------------------------
+
+121/152 Testing: ProcessorAlternativesGui
+121/152 Test: ProcessorAlternativesGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--alternatives-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorAlternativesGui" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Alternative GUI: both themes, timer-driven status/history, compact controls, 208x208 XYZ, queued command passed
+<end of output>
+Test time =   3.08 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorAlternativesGui" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorAlternativesGui" time elapsed: 00:00:03
+----------------------------------------------------------
+
+124/152 Testing: ProcessorTransport
+124/152 Test: ProcessorTransport
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--transport"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorTransport" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+<end of output>
+Test time =   0.29 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorTransport" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorTransport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+125/152 Testing: ProcessorTooltipsGui
+125/152 Test: ProcessorTooltipsGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--tooltips-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorTooltipsGui" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Tooltip preference: both themes, immediate hide, XY/dialog filtering, shared instances, process/disk persistence and project independence passed
+<end of output>
+Test time =   2.28 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorTooltipsGui" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorTooltipsGui" time elapsed: 00:00:02
+----------------------------------------------------------
+
+138/152 Testing: ProcessorCustomJam
+138/152 Test: ProcessorCustomJam
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--custom-jam"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCustomJam" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 8/8, block/ownership, state, additive LIVE and actual export passed
+<end of output>
+Test time =   1.00 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomJam" end time: Dec 09 07:31 Coordinated Universal Time
+"ProcessorCustomJam" time elapsed: 00:00:00
+----------------------------------------------------------
+
+139/152 Testing: ProcessorCustomJamGui
+139/152 Test: ProcessorCustomJamGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--custom-jam-gui" "D:/a/Stromscore-vst/Stromscore-vst/build/custom13-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCustomJamGui" start time: Dec 09 07:31 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Native click custom-view-button 150,79
+Native click custom-jam 544,116
+Native click custom-close 896,146
+Native click custom-view-button 150,79
+Native click custom-edit 478,116
+Native click custom-close 896,146
+Native click custom-view-button 156,82
+Native click custom-jam 566,120
+Native click custom-close 932,152
+Native click custom-view-button 156,82
+Native click custom-edit 497,120
+Native click custom-close 932,152
+Custom Jam GUI: native EDIT/JAM/XY drag, wheel/knob, immutability, main-view position and normal z, two themes/scales passed
+<end of output>
+Test time =  15.22 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCustomJamGui" end time: Dec 09 07:32 Coordinated Universal Time
+"ProcessorCustomJamGui" time elapsed: 00:00:15
+----------------------------------------------------------
+
+140/152 Testing: ProcessorRevision11Gui
+140/152 Test: ProcessorRevision11Gui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--revision11-gui" "D:/a/Stromscore-vst/Stromscore-vst/build/revision11-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorRevision11Gui" start time: Dec 09 07:32 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Native click  781,33
+Native click  825,185
+Native click cc-range-channel 932,77
+Native click  749,100
+Native click cc-range-channel 932,77
+Native click  749,119
+Native click cc-range-channel 932,77
+Native click  749,138
+Native click cc-range-channel 932,77
+Native click  749,157
+Native click cc-range-channel 932,77
+Native click  749,176
+Native click cc-range-channel 932,77
+Native click  749,196
+Native click cc-range-channel 932,77
+Native click  749,215
+Native click cc-range-channel 932,77
+Native click  749,234
+Native click cc-range-channel 932,77
+Native click  749,253
+Native click cc-range-channel 932,77
+Native click  749,272
+Native click cc-range-channel 932,77
+Native click  749,292
+Native click cc-range-channel 932,77
+Native click  749,311
+Native click cc-range-channel 932,77
+Native click  749,330
+Native click cc-range-channel 932,77
+Native click  749,349
+Native click cc-range-channel 932,77
+Native click  749,368
+Native click cc-range-channel 932,77
+Native click  749,388
+Native click custom-view-button 150,79
+Native click custom-favorites 144,264
+Native click custom-favorites 144,291
+Native click custom-add 94,378
+Native click custom-forget 221,378
+Native click  813,34
+Native click  859,194
+Native click cc-range-channel 970,80
+Native click  781,104
+Native click cc-range-channel 970,80
+Native click  781,124
+Native click cc-range-channel 970,80
+Native click  781,144
+Native click cc-range-channel 970,80
+Native click  781,164
+Native click cc-range-channel 970,80
+Native click  781,184
+Native click cc-range-channel 970,80
+Native click  781,204
+Native click cc-range-channel 970,80
+Native click  781,224
+Native click cc-range-channel 970,80
+Native click  781,244
+Native click cc-range-channel 970,80
+Native click  781,264
+Native click cc-range-channel 970,80
+Native click  781,284
+Native click cc-range-channel 970,80
+Native click  781,304
+Native click cc-range-channel 970,80
+Native click  781,324
+Native click cc-range-channel 970,80
+Native click  781,344
+Native click cc-range-channel 970,80
+Native click  781,364
+Native click cc-range-channel 970,80
+Native click  781,384
+Native click cc-range-channel 970,80
+Native click  781,404
+Native click custom-view-button 156,82
+Native click custom-favorites 150,274
+Native click custom-favorites 150,302
+Native click custom-add 97,393
+Native click custom-forget 230,393
+Revision11 GUI: OS pointer menu/dropdown, all16 channel ranges/state, two themes/scales, stable favorite identity/list, multi-timer drag/drop, source labels and immutable musical material passed
+<end of output>
+Test time =  94.83 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorRevision11Gui" end time: Dec 09 07:33 Coordinated Universal Time
+"ProcessorRevision11Gui" time elapsed: 00:01:34
+----------------------------------------------------------
+
+141/152 Testing: ProcessorLive
+141/152 Test: ProcessorLive
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--live"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorLive" start time: Dec 09 07:33 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+LIVE: eight full MIDI/CC neutrality renders, loop, stop, enabled observer, callback heap guards passed
+<end of output>
+Test time =   1.45 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorLive" end time: Dec 09 07:33 Coordinated Universal Time
+"ProcessorLive" time elapsed: 00:00:01
+----------------------------------------------------------
+
+142/152 Testing: ProcessorExpression
+142/152 Test: ProcessorExpression
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--expression"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorExpression" start time: Dec 09 07:33 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed
+<end of output>
+Test time =   0.77 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorExpression" end time: Dec 09 07:33 Coordinated Universal Time
+"ProcessorExpression" time elapsed: 00:00:00
+----------------------------------------------------------
+
+143/152 Testing: ProcessorCcOutput
+143/152 Test: ProcessorCcOutput
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--cc-output"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorCcOutput" start time: Dec 09 07:33 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+<end of output>
+Test time =   2.70 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorCcOutput" end time: Dec 09 07:33 Coordinated Universal Time
+"ProcessorCcOutput" time elapsed: 00:00:02
+----------------------------------------------------------
+
+149/152 Testing: ProcessorDrums
+149/152 Test: ProcessorDrums
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--drums"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorDrums" start time: Dec 09 07:33 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+<end of output>
+Test time =   9.93 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrums" end time: Dec 09 07:33 Coordinated Universal Time
+"ProcessorDrums" time elapsed: 00:00:09
+----------------------------------------------------------
+
+150/152 Testing: ProcessorDrumGui
+150/152 Test: ProcessorDrumGui
+Command: "D:/a/Stromscore-vst/Stromscore-vst/build/ProcessorTests_artefacts/Release/ProcessorTests.exe" "--drums-gui" "D:/a/Stromscore-vst/Stromscore-vst/build/drum-gui"
+Directory: D:/a/Stromscore-vst/Stromscore-vst/build
+"ProcessorDrumGui" start time: Dec 09 07:33 Coordinated Universal Time
+Output:
+----------------------------------------------------------
+Real native drum GUI, both looks, resizing, mouse edits, confirmations and concurrent MIDI passed
+<end of output>
+Test time =   8.56 sec
+----------------------------------------------------------
+Test Passed.
+"ProcessorDrumGui" end time: Dec 09 07:34 Coordinated Universal Time
+"ProcessorDrumGui" time elapsed: 00:00:08
+----------------------------------------------------------
+
+End testing: Dec 09 07:34 Coordinated Universal Time

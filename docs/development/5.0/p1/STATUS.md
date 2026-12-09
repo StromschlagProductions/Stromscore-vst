@@ -2,6 +2,16 @@
 
 Ausgangspunkt: a3b7b2e (Studie), musikalische Referenz 600748d / Abschluss 4478f35. Eigener Branch develop/orchestral-colours-p1; keine Änderung der unabhängigen 4.x-Linie.
 
+## Abschluss, 9. Dezember 2026
+
+P1 einschließlich des ergänzenden GUI-Auftrags umgesetzt und gesichert. Gegenstimme und Melodie haben wie sämtliche anderen Basiskästen 204 Pixel Höhe und identische Außenkanten. 16 tatsächliche kompakte Ansichten geprüft. Runtime **852703c**; [geprüftes Windows-Paket und Hörtestanleitung](WINDOWS.md), [Implementierungsbericht](P1.md), [Performance](PERFORMANCE.md), [MIDI-A/B](listening/README.md).
+
+Finaler Windows-Lauf 48251746575 erfolgreich: 23/23 gezielte Gruppen, 9/9 LIVE-Gruppen, pluginval Strictness 8 und Paketprüfung. Vorheriger unveränderter Engine-Stand: 87/89, zwei veraltete Testannahmen korrigiert und im finalen Lauf bestanden. Lokal vollständiger Lauf 88/89 plus erfolgreicher korrigierter Drum-Solo-Test. Alle 89 vorgesehenen Prüfgruppen damit über die protokollierten Läufe abgedeckt, kein einzelner 89/89-Lauf behauptet. ASan/UBSan für den musikalischen Kern ohne Befund. Je 72 exakte AUS-Vergleiche mit 600748d lokal und Windows; 22 reale Live-/SMF-Vergleiche; je 396 Performancefälle lokal und Windows dokumentiert.
+
+Verbleibend: musikalische Anwender-Hörabnahme, OC-P06/Antwort-Ownership, weitere nicht integrierte Blechkontexte und bekannte Start-/seltene Linux-Lastspitzen. Kein weiterer Entwicklungsschritt begonnen. Kein Release, kein Tag, keine Änderung an 4.x.
+
+Die folgenden Abschnitte sind chronologische Zwischenstände; ihre damaligen offenen Abschlussprüfungen sind durch die oben verlinkten finalen Nachweise ersetzt.
+
 ## Materialprüfung, 9. Dezember 2026
 
 Originalpaket unverändert unter docs/research/orchestral-colours/p1/canonical archiviert. Exportprüfung mit tatsächlichem Repository: 52 Studien, 4.576 Notenereignisse, null Befunde. Mutationstest: 26/26 erkannt. Vier Griffweitenhinweise sind keine Freigabe zur Änderung der Quellvoicings. Protokolle unter validation/.

@@ -1,0 +1,37 @@
+{
+  "runtime_commit": "852703cc13b28e931b0f272ee837365a407ba6b4",
+  "source_tree": "468c5cf476a9408da88f1c2530034bbb7dd4a415",
+  "data_tree": "837884a7314af85ad6f3326b69a38e8d8090241a",
+  "workflow": 48251746575,
+  "conclusion": "success",
+  "windows_targeted_tests": 23,
+  "live_groups": 9,
+  "pluginval_strictness": 8,
+  "pluginval": "SUCCESS",
+  "package": {
+    "file": "Stromscore-v5.0-DEV-852703c-Windows-VST3.zip",
+    "bytes": 3646731,
+    "sha256": "a4e9a9cf15c47ca3b2f001d0420f9a74df54edc5ca1c889eb7f054e087e758ea"
+  },
+  "engine_milestone": {
+    "workflow": 48245365427,
+    "commit": "e74a835",
+    "tests": 89,
+    "passed": 87,
+    "obsolete_assertions": [
+      "ProcessorDrums: inactive new colours are not solo groups",
+      "ProcessorDrumGui: old fixed M/S coordinates"
+    ],
+    "both_corrected_and_passed_in_final": true,
+    "exact_600748d_controls": 72,
+    "performance_cases": 396
+  },
+  "linux": {
+    "tests": 89,
+    "first_passed": 88,
+    "corrected_rerun": "ProcessorDrums passed",
+    "sanitizers": "ASan/UBSan focused musical core, no findings; GUI covered by actual native tests and pluginval, not a full GUI sanitizer run"
+  },
+  "release": false,
+  "tag": false
+}
