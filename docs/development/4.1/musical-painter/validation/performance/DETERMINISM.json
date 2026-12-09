@@ -1,0 +1,29 @@
+{
+  "contexts": 102,
+  "each_version_deterministic_between_repeats": true,
+  "byte_digest_equal_contexts": 99,
+  "changed_contexts": [
+    [
+      0,
+      5,
+      64,
+      48000,
+      1
+    ],
+    [
+      1,
+      5,
+      64,
+      48000,
+      1
+    ],
+    [
+      3,
+      5,
+      64,
+      48000,
+      1
+    ]
+  ],
+  "note": "Performance paths are distinct from the classified actual 1649-case musical matrix; digests include complete emitted MIDI/CC, intended RISS/gate consequences may differ."
+}

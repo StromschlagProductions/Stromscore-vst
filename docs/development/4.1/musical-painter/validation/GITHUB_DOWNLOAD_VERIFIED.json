@@ -1,0 +1,41 @@
+{
+  "archival_commit": "c31f4ba45e70a338eca9b778338890471860b85d",
+  "verified_via": "Public immutable GitHub raw download, exact bytes compared locally",
+  "files": [
+    {
+      "file": "windows/Stromscore-v4.1-DEV-a235868-Windows-VST3.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/c31f4ba45e70a338eca9b778338890471860b85d/docs/development/4.1/musical-painter/windows/Stromscore-v4.1-DEV-a235868-Windows-VST3.zip",
+      "status": 200,
+      "bytes": 3617218,
+      "sha256": "880dc22a992bceef50f1105f70e377b36f8e82aa6b1a8059a184423a78e2d59a"
+    },
+    {
+      "file": "MIDI_AB_HOERBEISPIELE.zip",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/c31f4ba45e70a338eca9b778338890471860b85d/docs/development/4.1/musical-painter/MIDI_AB_HOERBEISPIELE.zip",
+      "status": 200,
+      "bytes": 89749,
+      "sha256": "2721a1d2345402f7fe7000da96b3950778a558ce1520f421bdf2cfc386054741"
+    },
+    {
+      "file": "IMPLEMENTATION.md",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/c31f4ba45e70a338eca9b778338890471860b85d/docs/development/4.1/musical-painter/IMPLEMENTATION.md",
+      "status": 200,
+      "bytes": 10965,
+      "sha256": "da8318e9572e47afc5523d57ea4d27aaaf474721ae102db5db16bb1bb8bd975f"
+    },
+    {
+      "file": "VALIDATION.md",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/c31f4ba45e70a338eca9b778338890471860b85d/docs/development/4.1/musical-painter/VALIDATION.md",
+      "status": 200,
+      "bytes": 9739,
+      "sha256": "815838b7702614da62c9ffd736a866952b422a9832929c0f708c37c7ab70aeb7"
+    },
+    {
+      "file": "HOERTEST.md",
+      "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/c31f4ba45e70a338eca9b778338890471860b85d/docs/development/4.1/musical-painter/HOERTEST.md",
+      "status": 200,
+      "bytes": 3702,
+      "sha256": "e0fbff3efa55006dc74968f71018b6bd9cadb4507a6070c4373d7508e37d05e6"
+    }
+  ]
+}
