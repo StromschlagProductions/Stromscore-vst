@@ -11,5 +11,13 @@
   "final_gui_commit": "97f5f0fa5e8e28baf62a5bd980ec05e08fb87039",
   "core_unchanged_in_final_gui_fix": true,
   "probe_source_commit": "c98c4eeba7612f4369375e603f878044a0caa991",
-  "probe_sha256": "3377f26c14fe774b42a01a945709ea724d184b7f174bdb1068b6e37b923f10ac"
+  "probe_sha256": "3377f26c14fe774b42a01a945709ea724d184b7f174bdb1068b6e37b923f10ac",
+  "processor_asan_ubsan": {
+    "source_commit": "97f5f0fa5e8e28baf62a5bd980ec05e08fb87039",
+    "flags": "-O1 -g1 -DNDEBUG -fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer; no Release LTO",
+    "ASAN_OPTIONS": "detect_leaks=1:halt_on_error=1",
+    "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1",
+    "command": "ProcessorTests --articulations articulation-gui",
+    "result": "passed: 8 live/export pairs, physical claims, MIDI0, learning, profiles, GUI both themes, external state preservation"
+  }
 }
