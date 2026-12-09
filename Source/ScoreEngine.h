@@ -3838,6 +3838,8 @@ private:
         if (sceneEnded) return;
         preparePedal(actual,structural,s,0,out);
         prepareSequences(actual,s,0,out);prepareFigureEvent(actual,s,0,out);prepareLeadEvent(actual,s,0,out);
+        // Reconstruct known layer destinations before chasing their old claims.
+        if(layerStrategy(s)&&layerHarmony)prepareLayers(actual,s,0,out);
         prepareBassPhrase(p,s);
         if (ppq > musicaltime::toQuarters(structural.chordStartTime) + 1e-9)
             sustained (structural, s, 0, out, true);
@@ -4459,7 +4461,8 @@ private:
                     }
                     break;
                 case BassPedal:   // Orgelpunkt: liegt (in sustained), bei viel Intensitaet zusaetzlich ein Puls auf den Schlaegen
-                    if (yBass > 0.6f && beat && time != p.chordStartTime) noteOn (OutBassShort, root, vel - 12, time + musicaltime::sixteenth, offset, out);
+                    // This is an additional pulse of the held pedal, not a change of carrier.
+                    if (yBass > 0.6f && beat && time != p.chordStartTime) noteOn (OutBassShort, root, vel - 12, time + musicaltime::sixteenth, offset, out,false,false,true);
                     break;
                 case BassHiNrg:   // Grundton und Oberoktave im Wechsel, sehr aufgewuehlt in Sechzehnteln
                 {

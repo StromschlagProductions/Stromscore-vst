@@ -122,10 +122,12 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
     struct Replacement {int output,pitch,velocity;musicaltime::Tick end;execution::Timing timing;};
     std::array<Replacement,kMaxActive> replacements{};int count=0;
     for(int i=0;i<numActive;){const auto a=active[i];
-        const bool sourceOwned=s.policy.layers.enabled&&(a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event);
+        const bool sourceOwned=(a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event);
         // Independent source intentions are revalidated by their own existing
         // sequence/event consumer, never reduced to the lower component chord.
         if((a.out!=OutArp&&a.out!=OutCounter&&a.out!=OutMelody)||a.layerOwner||a.pedalOwner||sourceOwned){++i;continue;}
+        // A notated free-line breath already ends this voice at this deadline.
+        if(a.out==OutCounter&&!s.motif){const auto line=freeLinePhrase(p,s);if(line.valid&&p.time>=line.breath){++i;continue;}}
         const auto chord=chordFor(p,kOutputLayer[a.out],s);unsigned mask=0;
         if(a.out==OutArp){const auto& shape=kShapes[padType(chord.type,s.z)];for(int n=0;n<shape.n;++n)mask|=composition::pitchBit(s.key+chord.root+shape.iv[n]);}
         else mask=motifPitchMask(chord,s,a.out);
