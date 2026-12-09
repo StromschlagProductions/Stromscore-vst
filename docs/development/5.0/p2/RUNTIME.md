@@ -34,10 +34,14 @@ Eigene gehaltene technische Tasten erhalten sichere Freigaben bei Stop, Bypass, 
 
 Für die erste Auto-Stufe muss der konfigurierte Zielkanal konfliktfrei sein. Geteilte STROMSCORE-Ausgangskanäle, Drums oder aktives Keyboard/Audition auf dem Ziel sowie Kollisionen geplanter Musiktöne mit den konfigurierten KS-Tasten führen zur festen bisherigen Aufführung mit sichtbarem Konfliktstatus, nicht zu einer Kanalumleitung oder einem musikalischen Aussetzer. Externe weitere Plugins/andere Instanzen auf demselben DAW-Ziel kann STROMSCORE nicht automatisch erkennen.
 
+Die vollständige Register-/Keyswitch-Verträglichkeit wird beim vorbereiteten Satz geprüft. Die Vorausschau verwendet diese Ergebnisse nur bei identischen Tasten, Tonart, Oktave und Registergrenzen; eine binäre Onsetsuche ersetzt wiederholte Vollscans. Bei Auto AUS wird keine solche Quellprüfung ausgeführt. Technische Konfigurationsänderungen starten keine unabhängige Pianozelle neu.
+
 Die vorhandene CC-Dynamik/Expression und deren AUS-Reset bleiben zuständig ausschließlich für ihre eigenen Controller; Keyswitches sind keine CCs. Noch keine automatische Artikulations-CC-Ausgabe. Keine Abhängigkeit von Studio One Sound Variations. MERKEN/CUSTOM/ALTERNATIVE behalten dieselbe musikalische Quellen-/Satzidentität und speichern keine Keyswitchs als Motivnoten. LIVE meldet optional den technischen Artikulationsstatus der Blechfarben, ohne zusätzliche musikalische Claims oder Audiothread-Netzwerkzugriff.
 
 ## Prüfstand
 
 Die Kernprüfung besteht für die vorbereiteten Blechkontexte in zwölf Tonarten, 0/10/50 ms Vorlauf, Swing, Blockgrößen 64/511, tatsächliche Note-Ownership und Positionswechsel. Der musikalische Strom ohne technische Events stimmt im geprüften 0-ms-Kernvergleich mit der festen P1-Ausführung überein; ungenutzte geänderte Zuordnungen bei Auto AUS verändern die Ausgabe nicht.
 
-Offen sind der vollständige tatsächliche Prozessor-/Export-/GUI-Nachweis, exakte direkte P1-Kontrollen mit und ohne Palette, Performance 64/128 bei 44,1/48 kHz, Sanitizer und integrierter Windows-Build einschließlich pluginval Strictness 8. Akustische Studio-One-Abnahme bleibt anschließend Aufgabe des Anwenders. Die unabhängige 4.x-Linie und das offizielle Release werden nicht verändert.
+In einem negativen Entwicklungsfall mit verworfener Vorwahl unter gehaltenen Stimmen wurde eine wiederholte Deadline erkannt. Abgewiesene Vorwahlzeitpunkte werden jetzt einmalig konsumiert, während Rundung am Blockrand separat berücksichtigt bleibt; der zusätzliche Negativtest läuft durch.
+
+Offen sind der abschließende tatsächliche Prozessor-/Export-/GUI-Nachweis, exakte direkte P1-Kontrollen mit und ohne Palette, Performance 64/128 bei 44,1/48 kHz, Sanitizer und integrierter Windows-Build einschließlich pluginval Strictness 8. Akustische Studio-One-Abnahme bleibt anschließend Aufgabe des Anwenders. Die unabhängige 4.x-Linie und das offizielle Release werden nicht verändert.

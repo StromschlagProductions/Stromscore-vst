@@ -9,6 +9,7 @@ unsigned colourReplacement=0;
 std::array<articulation::State,3> articulationStates;
 void configureArticulations(const Settings& s,const Transport& t,EventList& out){
  for(int i=0;i<3;++i){const int output=OutHorns+i,channel=s.channel[output];const auto& c=s.articulations[i];
+  if(!c.automatic&&!articulationStates[i].enabled&&articulationStates[i].key<0){articulationStates[i].status=articulation::fixed;continue;}
   bool allowed=c.automatic&&c.valid()&&s.colours&&s.colourEnabled[i+1]&&muteSoloOk(s,kHorns+i)&&t.playing;
   int reason=articulation::fixed;
   if(allowed&&c.keys[i==1?articulation::Marcato:articulation::Long]<0){allowed=false;reason=articulation::unmapped;}
@@ -19,11 +20,13 @@ void configureArticulations(const Settings& s,const Transport& t,EventList& out)
  }
 }
 bool articulationSafe(int i,const Settings& s)const{
- if(!brassColour.admitted)return true;const int output=OutHorns+i;const auto& score=*brassColour.score;
- for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];if(note.output!=output)continue;
-  const int pitch=note.pitch+s.key+brassColour.shift[output-OutPiano]+12*s.octave[kOutputLayer[output]];
-  for(int key:s.articulations[i].keys)if(key>=0&&pitch==key)return false;}
- return true;
+ // Complete prepared placement already checks every source note. A cache hit
+ // requires the same keys, transposition, octave and user register; no full
+ // score scan is repeated in nextOnset/per-block lookahead.
+ const int r=kOutputRange[OutHorns+i];return brassColour.admitted&&brassColour.articulationChecked[i]
+  &&brassColour.articulationKeys[i]==s.articulations[i].keys&&brassColour.tonic==s.key
+  &&brassColour.octave[i]==s.octave[kHorns+i]&&brassColour.rangeOn[i]==s.rangeOn[r]
+  &&brassColour.rangeLow[i]==s.rangeLo[r]&&brassColour.rangeHigh[i]==s.rangeHi[r];
 }
 struct ArticulationDue{double at=std::numeric_limits<double>::infinity(),onset=0;int function=0;};
 ArticulationDue upcomingArticulation(int i,double from,const Settings& s,double bpm)const{
@@ -33,12 +36,14 @@ ArticulationDue upcomingArticulation(int i,double from,const Settings& s,double 
  // Only the next actual attack is eligible. Never preselect across an intervening
  // note which still needs the old technique. Existing score/phase is the lookahead.
  for(int pass=0;pass<2;++pass){if(score.once&&turn+pass>0)break;
-  for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];if(note.output!=OutHorns+i)continue;
-   const auto at=brassColour.origin+score.period*(turn+pass)+note.at;const double onset=execution::quarters(at,execution::Timing::groove,s.swing);
+  const auto origin=brassColour.origin+score.period*(turn+pass);const auto* first=score.harmonicRelative?brassColour.relative.data():score.notes;const auto* last=first+score.count;
+  const auto* begin=std::lower_bound(first,last,nominal-origin,[](const auto& n,musicaltime::Tick at){return n.at<at;});
+  for(const auto* n=begin;n!=last;++n){const auto& note=*n;if(note.output!=OutHorns+i)continue;
+   const auto at=origin+note.at;const double onset=execution::quarters(at,execution::Timing::groove,s.swing);
    if(onset<=from+1.e-12)continue;
    if(note.articulation==state.sent||state.config.keys[note.articulation]<0)return due;
    const double when=musicaltime::toQuarters(musicaltime::fromQuarters(onset-state.config.leadMs*bpm/60000.));
-   if(when>=from-articulationSampleTolerance)due={when,onset,note.articulation};return due;
+   if(when>=from-1.e-12)due={when,onset,note.articulation};return due;
   }}return due;
 }
 double nextArticulation(double from,const Settings& s,double bpm)const{
@@ -49,7 +54,7 @@ double nextArticulation(double from,const Settings& s,double bpm)const{
 }
 void executeArticulations(double time,const Settings& s,double bpm,int offset,EventList& out){
  for(int i=0;i<3;++i){auto& state=articulationStates[i];state.expire(time,offset,OutHorns+i,out);
-  const auto due=upcomingArticulation(i,time,s,bpm);
+  const auto due=upcomingArticulation(i,time-articulationSampleTolerance,s,bpm);
   if(std::abs(due.at-time)<=articulationSampleTolerance+1.e-12)state.select(due.function,i==1?articulation::Marcato:articulation::Long,time,due.onset,bpm,outputSounding(OutHorns+i),offset,OutHorns+i,out);}
 }
 void articulateAttack(int output,int function,const Settings& s,int offset,EventList& out){
@@ -260,7 +265,9 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
   if(!fit||(score.replaces&3u)&&(s.padPattern!=PadAuto||!s.follow[kFlaeche])||(score.replaces&12u)&&(s.bassPattern!=BassAuto||!s.follow[kBass]||independentPedal.contains(time)))continue;
   if(score.once&&outputSounding(OutMelody))continue;
   if(score.leadCondition){const bool present=on[kMelodie]&&leadEvent.ready&&leadEvent.figure.id==std::abs(score.leadCondition)&&outputSounding(OutMelody);if((score.leadCondition>0)!=present)continue;}
-  colours::BrassPlan plan;plan.score=&score;plan.origin=wendungTime;
+  colours::BrassPlan plan;plan.score=&score;plan.origin=wendungTime;plan.tonic=s.key;
+  for(int i=0;i<3;++i){const int r=kOutputRange[OutHorns+i];plan.articulationKeys[i]=s.articulations[i].keys;plan.articulationChecked[i]=s.articulations[i].automatic;plan.octave[i]=s.octave[kHorns+i];plan.rangeOn[i]=s.rangeOn[r];plan.rangeLow[i]=s.rangeLo[r];plan.rangeHigh[i]=s.rangeHi[r];}
+
   const auto* source=findHarmonyTemplate(W().id);if(!source)continue;
   musicaltime::Tick before{};for(int n=0;n<p.chordIdx;++n)before+=chordDuration(W().ch[n],musicaltime::fromGridStep(meter.len));plan.origin=p.chordStartTime-before;
   if(score.harmonicRelative){

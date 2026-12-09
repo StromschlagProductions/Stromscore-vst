@@ -5,6 +5,7 @@ static int testArticulationProcessor(const char* screenshots){
   auto p=std::make_unique<StromscoreProcessor>();FakeHost h;h.bpm=120;h.numerator=4;h.denominator=4;p->setPlayHead(&h);p->prepareToPlay(48000,127);
   for(const char* id:{"orchestralColours","colourEnabled1","colourEnabled2","colourEnabled3","colourEnabled4","melodie","motiv","melodieMotiv","dynamikCc"})setParam(*p,id,1);
   setParam(*p,"komponist",float(style));setParam(*p,"wurf",23);setParam(*p,"aufbau",0);setParam(*p,"swing",swing);setParam(*p,"faerbung",.17f);setParam(*p,"intensitaet",.335f);setParam(*p,"unruhe",0);
+  setParam(*p,"umfang9",1);setParam(*p,"tief9",48);setParam(*p,"hoch9",84);
   auto config=p->articulations.document();for(auto& c:config.settings){c.automatic=true;c.leadMs=drums?10:0;}CHECK(p->articulations.replace(config));CHECK(p->currentSettings().articulations[0].automatic);
   if(drums)p->drums.edit([](auto& d){d.settings.enabled=true;d.settings.lanes[0].steps=0x5555u;});
   auto append=[](auto& rows,const juce::MidiMessage& m,long long tick){if(m.isNoteOnOrOff())rows.emplace_back(tick,m.isNoteOn()?1:0,m.getChannel(),m.getNoteNumber(),m.isNoteOn()?m.getVelocity():0);else if(m.isController()&&!m.isAllNotesOff())rows.emplace_back(tick,2,m.getChannel(),m.getControllerNumber(),m.getControllerValue());};

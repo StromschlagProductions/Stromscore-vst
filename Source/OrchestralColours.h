@@ -17,5 +17,7 @@ struct BrassScore {int id=0;const char* name=nullptr;int profile=0,harmony=0;con
 // physical note owner. Neither a harmonic selector nor a second execution clock.
 struct Note {Tick at{},end{};int pitch=0,velocity=0,hand=0;bool tied=false;char intent='A';};
 struct PianoPlan {const PianoCell* cell=nullptr;Tick origin{},begin{},end{};std::array<Note,128> notes{};int count=0,shift=0;bool bass=false,admitted=false;uint64_t key=0;};
-struct BrassPlan {const BrassScore* score=nullptr;Tick origin{};std::array<int,4> shift{};uint64_t key=0;bool admitted=false;std::array<BrassNote,4> relative{};};
+struct BrassPlan {const BrassScore* score=nullptr;Tick origin{};std::array<int,4> shift{};uint64_t key=0;bool admitted=false;std::array<BrassNote,4> relative{};
+ std::array<std::array<int,7>,3> articulationKeys{};std::array<bool,3> articulationChecked{},rangeOn{};std::array<int,3> octave{},rangeLow{},rangeHigh{};int tonic=0;
+};
 }

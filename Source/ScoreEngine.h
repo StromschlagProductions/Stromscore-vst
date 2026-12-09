@@ -813,7 +813,7 @@ public:
         if(!hasWendung()){allNotesOff(out,0);curChord=-1;cur=nullptr;return;}
         auto expressionCursor=nominalCursor;
         bool inputEvent=configurationChanged||reenter;
-        double articulationCursor=t.ppq;
+        double articulationCursor=t.ppq-articulationSampleTolerance;
         for(;;)
         {
             const auto nominalOnset=nextOnset(nominalCursor,s);
