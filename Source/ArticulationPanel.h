@@ -64,6 +64,7 @@ class ArticulationPanel:public juce::Component,private juce::Timer {
   namePrompt=std::make_unique<juce::AlertWindow>("Eigenes Instrumentenprofil",tr("Neue Kopie im lokalen Profilordner speichern. Vorhandene Profile bleiben erhalten."),juce::MessageBoxIconType::NoIcon,this);
   namePrompt->setLookAndFeel(&getLookAndFeel());namePrompt->setColour(juce::AlertWindow::backgroundColourId,panel);namePrompt->setColour(juce::AlertWindow::textColourId,text);namePrompt->setColour(juce::AlertWindow::outlineColourId,accent.withAlpha(.5f));
   namePrompt->addTextEditor("name",doc.names[role],"Profilname");auto* name=namePrompt->getTextEditor("name");name->setInputRestrictions(128);name->setColour(juce::TextEditor::backgroundColourId,panel.contrasting(.05f));name->setColour(juce::TextEditor::textColourId,text);
+  name->applyColourToAllText(text);name->setColour(juce::TextEditor::highlightColourId,accent.withAlpha(.25f));name->setColour(juce::TextEditor::highlightedTextColourId,text);name->setColour(juce::CaretComponent::caretColourId,text);
   namePrompt->addButton("Speichern",1,juce::KeyPress(juce::KeyPress::returnKey));namePrompt->addButton("Abbrechen",0,juce::KeyPress(juce::KeyPress::escapeKey));
   juce::Component::SafePointer<ArticulationPanel> safe(this);namePrompt->enterModalState(true,juce::ModalCallbackFunction::create([safe](int result){if(!safe)return;
    if(result==1)safe->saveOwnProfile(safe->namePrompt->getTextEditorContents("name"));safe->namePrompt.reset();}),false);
