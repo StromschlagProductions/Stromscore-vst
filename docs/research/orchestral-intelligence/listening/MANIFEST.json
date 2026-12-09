@@ -1,0 +1,62 @@
+[
+  {
+    "case": "s1-p1-z1-seed23-b32-j0",
+    "file": "s1-p1-z1-seed23-b32-j0.mid",
+    "midi_events": 1548,
+    "sha256": "0560b6454000e07e01ec5857d359efe63f37c4dd651bdf066f6761a9d9414f02",
+    "type": 0,
+    "ppq": 960,
+    "bpm": 100,
+    "origin": "unmodified actual processor CSV, only sample-to-tick rounding; no reconstruction or enhancement"
+  },
+  {
+    "case": "s0-p3-z1-seed23-b32-j0",
+    "file": "s0-p3-z1-seed23-b32-j0.mid",
+    "midi_events": 3387,
+    "sha256": "14c4c12a7a3ebab2e8a9461c8a377f1e0ec7bbc5d0dbbc8f8a0787e5bd9942b8",
+    "type": 0,
+    "ppq": 960,
+    "bpm": 100,
+    "origin": "unmodified actual processor CSV, only sample-to-tick rounding; no reconstruction or enhancement"
+  },
+  {
+    "case": "s0-p2-z0.5-seed23-b256-j0",
+    "file": "s0-p2-z0.5-seed23-b256-j0.mid",
+    "midi_events": 17716,
+    "sha256": "ba7c9847835af133b3391ce1b2d85d8bce3cd7d11237653d6340a37a5c5d4bdb",
+    "type": 0,
+    "ppq": 960,
+    "bpm": 100,
+    "origin": "unmodified actual processor CSV, only sample-to-tick rounding; no reconstruction or enhancement"
+  },
+  {
+    "case": "s3-p2-z0.5-seed23-b256-j0",
+    "file": "s3-p2-z0.5-seed23-b256-j0.mid",
+    "midi_events": 22847,
+    "sha256": "9d664d49dfdc125d1ec606d216bea729601e1a32492b0c16b0cb3e7f5636b937",
+    "type": 0,
+    "ppq": 960,
+    "bpm": 100,
+    "origin": "unmodified actual processor CSV, only sample-to-tick rounding; no reconstruction or enhancement"
+  },
+  {
+    "case": "s11-p2-z0.5-seed23-b256-j0",
+    "file": "s11-p2-z0.5-seed23-b256-j0.mid",
+    "midi_events": 21643,
+    "sha256": "7fddc26ef7c347df3f1741ad2933a511370547f52a5042b7148f149d805e87d2",
+    "type": 0,
+    "ppq": 960,
+    "bpm": 100,
+    "origin": "unmodified actual processor CSV, only sample-to-tick rounding; no reconstruction or enhancement"
+  },
+  {
+    "case": "CUSTOM-Mix5-p7-z0-j0",
+    "file": "CUSTOM-Mix5-p7-z0-j0.mid",
+    "midi_events": 4968,
+    "sha256": "b2c9eefcc202f61534ee2cf26feed079f6d7a2bd851b75196e705fbab6644132",
+    "type": 0,
+    "ppq": 960,
+    "bpm": 100,
+    "origin": "unmodified actual processor CSV, only sample-to-tick rounding; no reconstruction or enhancement"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "natural_cases": 393,
+  "bars": 21696,
+  "stored_ledger_errors": 0,
+  "zero_gate_events": 746,
+  "SMF": [
+    {
+      "file": "s1-p1-z1-seed23-b32-j0.mid",
+      "events": 1548,
+      "complete_csv_sequence_and_order": true,
+      "ledger_closed": true
+    },
+    {
+      "file": "s0-p3-z1-seed23-b32-j0.mid",
+      "events": 3387,
+      "complete_csv_sequence_and_order": true,
+      "ledger_closed": true
+    },
+    {
+      "file": "s0-p2-z0.5-seed23-b256-j0.mid",
+      "events": 17716,
+      "complete_csv_sequence_and_order": true,
+      "ledger_closed": true
+    },
+    {
+      "file": "s3-p2-z0.5-seed23-b256-j0.mid",
+      "events": 22847,
+      "complete_csv_sequence_and_order": true,
+      "ledger_closed": true
+    },
+    {
+      "file": "s11-p2-z0.5-seed23-b256-j0.mid",
+      "events": 21643,
+      "complete_csv_sequence_and_order": true,
+      "ledger_closed": true
+    },
+    {
+      "file": "CUSTOM-Mix5-p7-z0-j0.mid",
+      "events": 4968,
+      "complete_csv_sequence_and_order": true,
+      "ledger_closed": true
+    }
+  ],
+  "relative_links_checked": 54,
+  "runtime_diff_against_7cc193a": "empty",
+  "source_tree": "1964d2fbf844a1b07169fcac34d530fa9ad01b40",
+  "data_tree": "837884a7314af85ad6f3326b69a38e8d8090241a",
+  "new_product_tests_or_builds": false,
+  "meaning": "artifact consistency only; no acoustic or exhaustive runtime approval"
+}

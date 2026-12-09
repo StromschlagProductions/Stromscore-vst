@@ -1,0 +1,546 @@
+[
+  {
+    "id": "A01",
+    "category": "A",
+    "priority": "P0",
+    "title": "Unabhängiger RISS beendet Barry-Langfläche",
+    "confidence": "nativ reproduziert und Ursache im privaten Fixture isoliert",
+    "sources": [
+      "Source/ScoreEngine.h:2959",
+      "Source/ScoreEngine.h:3461"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Barry, X/Y/Z 20/20/100 %, Fall s1-p1-z1-seed23-b32-j0.",
+    "midi_evidence": {
+      "file": "FOCUSED_NOTE_EVIDENCE.json",
+      "q": 0,
+      "LF_pitches": [
+        62,
+        73,
+        76,
+        77,
+        81
+      ],
+      "velocity": [
+        49,
+        45,
+        45,
+        45,
+        45
+      ],
+      "gate_samples": 0,
+      "KF_riss": [
+        93,
+        94,
+        106
+      ],
+      "KF_velocity": [
+        105,
+        105,
+        97
+      ],
+      "ablation": "measurements/causes/1-{base,noriss,noswap}.*; LF-Notenzeit 3 gegen 128 Viertel im 32-Viertel-Fixture"
+    },
+    "musical_consequence": "Der unabhängige kurze Einwurf ersetzt ungewollt den harmonischen Hintergrund; eine ausgeglichene Notenbilanz verbirgt das.",
+    "cause": "Die allgemeine Barry-Auto-Lang/Kurz-Ablösung in noteOn behandelt den RISS auf KF wie die Entscheidung für eine neue normale Flächenartikulation. Der erste RISS-Ton räumt LF ab.",
+    "recommendation": "Den unabhängigen Gestenursprung bei genau dieser Ablösung beachten. Regulären Auto-Lang/Kurz-Wechsel erhalten; weder RISS noch Morphing global deaktivieren.",
+    "expected_benefit": "Dissonanter Akzent über bestehendem harmonischem Fundament, keine unbeabsichtigte Lücke.",
+    "possible_side_effects": "Ein zu breiter Ausnahmetatbestand könnte wirklich ersetzte LF und KF doppeln. CUSTOM mit zusätzlicher UNRUHE und normale Barry-Pulse mitprüfen.",
+    "acceptance": [
+      "Im exakten Fall bleiben gültige LF-Ansprüche erhalten; RISS behält Tonhöhen, Velocity, Timing und Dauer.",
+      "Normaler musikalischer Wechsel Held→Pulse beendet weiterhin den alten Träger.",
+      "CUSTOM-Barry, Mute/Solo, Stop und Export mitprüfen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "A02",
+    "category": "A",
+    "priority": "P0",
+    "title": "Frischer RISS wird von nachfolgender Akkordbereinigung gelöscht",
+    "confidence": "nativ reproduziert und Callstack/Ablationen isoliert",
+    "sources": [
+      "Source/ScoreEngine.h:3318",
+      "Source/ScoreEngine.h:4362"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Neutral, X/Y/Z 80/60/100 %, Fall s0-p3-z1-seed23-b32-j0.",
+    "midi_evidence": {
+      "file": "FOCUSED_NOTE_EVIDENCE.json",
+      "q": 2,
+      "sample": 57600,
+      "KF_riss_on": [
+        [
+          86,
+          105
+        ],
+        [
+          87,
+          105
+        ],
+        [
+          99,
+          97
+        ]
+      ],
+      "immediate_off": [
+        87,
+        99
+      ],
+      "ordinary_KF_on": [
+        [
+          61,
+          78
+        ],
+        [
+          69,
+          78
+        ],
+        [
+          78,
+          78
+        ]
+      ],
+      "fixture": "0-base:20 KF-Null-Gates; 0-noriss:0; 0-noswap:20; 0-nomorph:0"
+    },
+    "musical_consequence": "Charakteristische Reibungstöne verlieren ihren vorgesehenen Sechzehntel-Gate. Ein One-Shot kann noch reagieren, ein gehaltenes Patch anders; akustische Wirkung offen.",
+    "cause": "render gibt RISS vor der normalen kurzen Fläche aus. releaseObsolete in padChord bereinigt nach dem Anschlag alle nicht zum neuen Voicing gehörenden KF-Ansprüche, auch die soeben bewusst fremden RISS-Töne.",
+    "recommendation": "Reihenfolge bzw. bestehende Gestenzuständigkeit lokal korrigieren: normale harmonische Bereinigung darf neue unabhängige Akzente nicht rückwirkend für Alttöne halten. Kein neuer Kompositionspfad.",
+    "expected_benefit": "Vollständiger notierter RISS statt geräteabhängiger Null-Gates; Morphing bleibt wirksam.",
+    "possible_side_effects": "Gemeinsame Tasten, Maximalpolyphonie KF=9 und wirklich veraltete harmonische Ansprüche beachten. Nicht alle fremden Töne dauerhaft von Bereinigung ausnehmen.",
+    "acceptance": [
+      "Exaktes Ereignis bei q2 mit tatsächlichen 240-Tick-RISS-Dauern prüfen.",
+      "Gleichzeitige Akkord-/RISS-Einsätze, Doppelstoß, Richtungsumkehr und polyphone Grenze prüfen.",
+      "RISS AUS und UNRUHE unter dem Einsatzbereich bleiben unverändert."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "A03",
+    "category": "A",
+    "priority": "P1",
+    "title": "Weitere sofort beendete Angriffe sind noch nicht kausal zugeordnet",
+    "confidence": "MIDI-Phänomen bestätigt; Absicht und Ursache je Fall offen",
+    "sources": [
+      "Source/ScoreEngine.h:2788",
+      "Source/ScoreEngine.h:4330",
+      "ZERO_GATE_EVIDENCE.json"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. u. a. Neutral, unregelmäßiger Weg p8, Z50, bei q24.",
+    "midi_evidence": {
+      "case": "s0-p8-z0.5-seed23-b64-j0",
+      "q": 24,
+      "channel": 8,
+      "on": [
+        66,
+        83
+      ],
+      "off_same_sample": true,
+      "other_zero_gate_totals": {
+        "LB": 16,
+        "AR": 4,
+        "GS": 16,
+        "HM": 8
+      }
+    },
+    "musical_consequence": "Ein unnötig gesendeter Angriff kann auf einem Akzentpatch hörbar sein, obwohl die Stimme denselben Zeitpunkt bereits wieder verlässt. Das beweist weder einen Hänger noch eine minutenlange Lücke.",
+    "cause": "Noch nicht vollständig zugeordnet. Gleichzeitige Vorbereitung, Rollenübergabe und nachfolgende Freigabe müssen pro Beispiel getraced werden; nicht pauschal dieselbe RISS-Ursache behaupten.",
+    "recommendation": "Die belegten einzelnen Dispatches vor einer Korrektur trennen. Falls die musikalische Entscheidung den Angriff verwirft, ihn vor Ausgabe entscheiden; falls der Angriff gelten soll, seine korrekte Lebensdauer erhalten.",
+    "expected_benefit": "Weniger widersprüchliche Artikulationen ohne neue Mindestlängen oder pauschale Sperren.",
+    "possible_side_effects": "Ein pauschales Verlängern aller Null-Gates erzeugt unerlaubte Überlagerungen. Keine solche Reparatur.",
+    "acceptance": [
+      "Raw-Event-Reihenfolge des genannten GS-Falls mit Rollenbesitz nachweisen.",
+      "Beabsichtigte und unbeabsichtigte Ablösungen getrennt akzeptieren."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "B01",
+    "category": "B",
+    "priority": "P1",
+    "title": "Piano-Vollvoicing nutzt den notierten Handvertrag nicht",
+    "confidence": "tatsächlicher Satz und fehlende Runtime-Prüfung bestätigt",
+    "sources": [
+      "Source/OrchestralColoursAdapter.h:189",
+      "docs/research/orchestral-colours/p1/canonical/05_Aufgabenuebernahmen_und_Uebergaenge.md:47"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Neutral, X/Y/Z50/50/50, 256 Takte; q64/17. Takt.",
+    "midi_evidence": {
+      "case": "s0-p2-z0.5-seed23-b256-j0",
+      "harmony": "1024 Fremde Orte / D7b9",
+      "score": 500011,
+      "piano_pitches": [
+        38,
+        50,
+        62,
+        69,
+        75,
+        78,
+        84
+      ],
+      "velocities": [
+        100,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "best_contiguous_two_hand_max_span_semitones": 22
+    },
+    "musical_consequence": "Ein gültiger Orchesterflächen-Griff wird als Klaviergriff behandelt. Keine Aufteilung dieser Gleichzeitigkeit auf zwei Hände bleibt innerhalb der dokumentierten 16 Halbtöne. Das ist eine Satzvertragslücke, kein Beweis schlechten Samplerklangs.",
+    "cause": "V-Voicing-Referenzen expandieren gemeinsame breite Stimmführung. makePiano prüft Gesamtlage und Polyphonie, aber keine Hände/Griffweite.",
+    "recommendation": "Bestehende Handinformation bis zur aufgelösten Gleichzeitigkeit auswerten, mögliche reine Handumverteilung vornehmen und verbleibende Fälle als solche ausweisen. Keine heimliche Tonlöschung, Farbverarmung oder generelle Arpeggierung.",
+    "expected_benefit": "Bewusster zweihändiger Klaviersatz statt ungeprüfter Übernahme einer Streicherlage.",
+    "possible_side_effects": "Streng greifbare und bewusst breite virtuelle Klanggesten unterscheiden; kein pauschales Verbot weiter Klänge.",
+    "acceptance": [
+      "D7b9-Farbtöne erhalten und beabsichtigte Gleichzeitigkeit separat bewerten.",
+      "Zwei Hände, Überbindungen, Wiederanschläge und eingeschränkte Register prüfen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "B02",
+    "category": "B",
+    "priority": "P1",
+    "title": "Lange Blechfarben bekommen nur konstante Kurzrollen-CCs",
+    "confidence": "Quellzweig und vollständige tatsächliche CC-Verläufe bestätigt",
+    "sources": [
+      "Source/ScoreEngine.h:4592",
+      "Source/MusicalExpression.h:28"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Neutral, statisch50/50/50, 256 Takte; zusätzlich Herrmann p8/Z100.",
+    "midi_evidence": {
+      "cases": [
+        "s0-p2-z0.5-seed23-b256-j0",
+        "s2-p8-z1-seed23-b64-j0"
+      ],
+      "horns_CC1": [
+        87
+      ],
+      "horns_CC11": [
+        127
+      ],
+      "low_brass_CC1": [
+        87
+      ],
+      "low_brass_CC11": [
+        127
+      ],
+      "neutral_LF_CC1_range": [
+        60,
+        122
+      ],
+      "neutral_LF_CC11_range": [
+        60,
+        127
+      ]
+    },
+    "musical_consequence": "Lange Hornchoräle und tiefe Blechtöne erhalten keine eigene aus dem musikalischen Gedanken stammende CC-Phrasierung, obwohl diese Fähigkeit für LF/LB/HM vorhanden ist.",
+    "cause": "dynamicsCc definiert sustained ausschließlich für LF/LB und melodic für GS/HM. Horns/Low Brass/Piano landen trotz langer Noten im steady-Zweig. Der Klavierkonstantwert ist häufig sinnvoll; die gleiche Begründung gilt nicht pauschal für lange Bläser.",
+    "recommendation": "Den vorhandenen Ausdruckspfad für tatsächlich lange Blechgedanken prüfen und gezielt anbinden. Kurze Einwürfe behalten ihre kurze Artikulation; Piano nicht pauschal mitschwingen lassen. Keine neuen Kurven und keine automatischen Sample-Swells.",
+    "expected_benefit": "Organischer Blechbogen mit vorhandenem Modell, ohne zusätzliche Noten oder Lautstärkeregler.",
+    "possible_side_effects": "Libraries mit anderer CC-Belegung oder gekoppeltem CC1/11 brauchen akustische Kontrolle. Keine obligatorische Welle pro gehaltenem Akkord.",
+    "acceptance": [
+      "Exakte ungekürzte CC-Vorher/Nachher-Kurven für B01/B02/B05/B06 vergleichen.",
+      "Noten/Timing/Ownership unverändert, automatische Sample-Swells weiterhin AUS.",
+      "Gemeinsame MIDI-Kanäle und manuelle Controllerbereiche respektieren."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "C01",
+    "category": "C",
+    "priority": "P2",
+    "title": "Vorhandene Piano- und Blechmöglichkeiten sind profilspezifisch schmal angebunden",
+    "confidence": "Registry und natürliche Ausgabe bestätigt",
+    "sources": [
+      "Source/OrchestralColoursAdapter.h:166",
+      "data/orchestral_colours/performers.json",
+      "measurements/runtime-tables.json"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Alle 11 Stile, jeweils29 natürliche Fälle; Details PRODUCTION_TABLES.md.",
+    "midi_evidence": {
+      "natural_attacks": {
+        "Goldsmith_Piano": 0,
+        "Shore_Piano": 0,
+        "Herrmann_Piano": 4,
+        "Williams_Piano": 24,
+        "Americana_Piano": 2696
+      },
+      "specific_brass_assignments": 16,
+      "generic_neutral_horn_assignment": 1
+    },
+    "musical_consequence": "Aktivierte neue Instrumente können lange schweigen; dies liegt häufig an fehlender Satzroute und nicht an einem defekten MIDI-Kanal. Americana besitzt erheblich mehr konkrete Piano-Aufgaben als Shore oder Goldsmith.",
+    "cause": "P1 hat eine kleine quellenbezogene Satzteilmenge erschlossen. Goldsmith/Shore besitzen keine Piano-Route, mehrere Stile keine Brass-Route. Andere vorhandene Harmonie-IDs sind nicht automatisch Orchestrierungen dieser Sätze.",
+    "recommendation": "Zuerst die vorhandenen wenigen Sätze musikalisch verfeinern und deren belegte Kontexte sichtbar dokumentieren. Gegebenenfalls später bestehende geeignete Quell-ID präzise besetzen; keine generischen Pflichtbläser für alle Harmonieobjekte.",
+    "expected_benefit": "Verlässliche Erwartung und gezielte Nutzung statt größerer zufälliger Aktivität.",
+    "possible_side_effects": "Eine breite ungeprüfte Übertragung könnte Stilfarben, Polychorde und Pausen nivellieren.",
+    "acceptance": [
+      "Neue Satzroute später nur mit benannter bestehender Quelle und natürlicher Erreichbarkeit abnehmen.",
+      "Nicht jede aktivierte Rolle muss in jedem Verlauf spielen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "C02",
+    "category": "C",
+    "priority": "P2",
+    "title": "OC-P06 ist kompiliert, aber bewusst nicht zugelassen",
+    "confidence": "explizites return false; kein versteckter Runtime-Fehler",
+    "sources": [
+      "Source/OrchestralColoursAdapter.h:179"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Americana und CUSTOM mit entsprechender Herkunft.",
+    "midi_evidence": {
+      "cell": 500009,
+      "observed_attacks": 0,
+      "context": 7
+    },
+    "musical_consequence": "Eine bereits notierte dreitönige Klavierantwort steht musikalisch noch nicht zur Verfügung.",
+    "cause": "Die vorhandene Antwortplanung besitzt die genaue Motividentität; P1 verhindert bewusst eine zweite unkoordinierte Antwort. V-Tonauflösung ist ebenfalls nicht pauschal freigegeben.",
+    "recommendation": "Zurückstellung offen ausweisen. Falls später priorisiert, genau den vorhandenen Antwortplan nutzen und dessen Tonabsichten belegen; den Schutz nicht einfach entfernen.",
+    "expected_benefit": "Vorhandenes Material könnte ohne neue Motiv-Engine sinnvoll eingesetzt werden.",
+    "possible_side_effects": "Ungeprüfte Aktivierung konkurriert mit GS/HM oder lizenziert nicht aufgelöste Vorhalte.",
+    "acceptance": [
+      "Antwortbezug, Tonabsicht V mit Ziel und Exklusivität des Vordergrundfensters nachweisen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "C03",
+    "category": "C",
+    "priority": "P2",
+    "title": "Freie eingeführte Motive können kanonische Neueinführung lange ausschließen",
+    "confidence": "Code bestätigt, Wirkung als Präferenz akustisch offen",
+    "sources": [
+      "Source/ScoreEngine.h:1835",
+      "Source/ScoreEngine.h:1969"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Williams bei statisch50/50/50, unbegrenzt.",
+    "midi_evidence": {
+      "case": "s3-p2-z0.5-seed23-b256-j0",
+      "HM_q": [
+        0,
+        16,
+        40,
+        96
+      ],
+      "pitches": [
+        [
+          78,
+          74,
+          69,
+          78
+        ],
+        [
+          82,
+          78,
+          73,
+          82
+        ],
+        [
+          81,
+          77,
+          72,
+          81
+        ],
+        [
+          78,
+          74,
+          69,
+          78
+        ]
+      ],
+      "relative_rhythm_q": [
+        0,
+        2,
+        3,
+        3.5
+      ],
+      "heard_vocabulary_id": 0
+    },
+    "musical_consequence": "Erkennbare Wiederkehr funktioniert, kann aber länger eine freie statt eine kanonische stilprägende Kontur etablieren. Die Größe des importierten Motivkatalogs ist kein Nachweis seines hörbaren Anteils.",
+    "cause": "Ein bereits gehörter freier Präfix darf nicht nachträglich als anderes kanonisches Motiv umgedeutet werden; die Provenienzsperre bleibt bis zu einer echten neuen Gedankenentscheidung wirksam.",
+    "recommendation": "Den sinnvollen Identitätsschutz erhalten. Erst am vorhandenen abgeschlossenen Ersetzungs-/Neugedankenpunkt die Provenienzwahl beurteilen; keine Erhöhung der Einsatzwahrscheinlichkeit und kein Austauschen einer halben Phrase.",
+    "expected_benefit": "Stilprägnanz gezielt prüfen, ohne erfolgreiche Wiedererkennbarkeit zu zerstören.",
+    "possible_side_effects": "Zu frühes Ersetzen beseitigt das gerade etablierte Motiv; häufigere kanonische IDs allein wären kein Qualitätsziel.",
+    "acceptance": [
+      "Einführung, erste Reprise, spätere Varianten und echte Ersetzung anhand derselben Notenbeispiele beurteilen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "D01",
+    "category": "D",
+    "priority": "P2",
+    "title": "Generische Hornbindung überschreitet die ursprüngliche Atemvorgabe",
+    "confidence": "physischer Gate bestätigt; musikalische Bewertung kontextabhängig",
+    "sources": [
+      "Source/OrchestralColoursAdapter.h:217",
+      "Source/ScoreEngine.h:179",
+      "docs/research/orchestral-colours/p1/canonical/05_Aufgabenuebernahmen_und_Uebergaenge.md:58"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Neutral, statisch50/50/50, langer Fall.",
+    "midi_evidence": {
+      "case": "s0-p2-z0.5-seed23-b256-j0",
+      "pitch": 60,
+      "velocity": 64,
+      "q": [
+        368,
+        400,
+        432
+      ],
+      "gate_q": 24,
+      "seconds": 14.4,
+      "score": 510017
+    },
+    "musical_consequence": "Ein einzelner virtueller Hornpart hält sechs Takte ohne notierte Atemlücke; die kanonische Satzvorgabe verlangt spätestens vier Takte. Ein Ensemble kann versetzt atmen, der einzelne MIDI-Part beschreibt dies nicht.",
+    "cause": "Generischer gehaltener Hornsatz und Bindungsverwaltung nutzen gültige Gemeinsamtöne; kein expliziter Atempunkt im generischen Part.",
+    "recommendation": "Zuerst akustisch Solo-/Ensemble-Ziel festlegen. Bestehende Schluss-/Teilphrasen für Atem nutzen oder eine beabsichtigte Ensemblebindung dokumentieren; keine globale Vier-Takt-Abschaltung.",
+    "expected_benefit": "Nachvollziehbare instrumentale Phrase ohne Verlust des harmonischen Hintergrunds.",
+    "possible_side_effects": "Zusätzliche pauschale Atemlöcher zerstören schwebende Klangfelder; ein Sampler kann bewusst länger tragen.",
+    "acceptance": [
+      "Nur benannte Phrasenschlüsse verändern; Gesamtharmonie bleibt bei versetztem Atem vollständig."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "E01",
+    "category": "E",
+    "priority": "P3",
+    "title": "Dreifache exakte Tonverdopplungen sind akustisch zu beurteilen",
+    "confidence": "MIDI bestätigt; kein Fehler aus der Anzahl ableitbar",
+    "sources": [
+      "DOUBLING_EXAMPLES.json",
+      "Source/OrchestralColoursAdapter.h:217"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Neutral, X/Y/Z0/0/0; bei q48.",
+    "midi_evidence": {
+      "case": "s0-p0-z0-seed23-b32-j0",
+      "harmony": "Gm",
+      "pitch": 58,
+      "roles": [
+        "LF",
+        "PIANO",
+        "HORNS"
+      ]
+    },
+    "musical_consequence": "B♭2 wird als Liegeton, Klavierton und Hornfarbe gleichzeitig vertreten. Das kann Wärme und Artikulation verbinden oder ein Detail verdecken.",
+    "cause": "Ergänzender Hornsatz und einzelne Pianonote teilen bewusst harmonische Substanz; keine unabhängigen widersprüchlichen Akkorde.",
+    "recommendation": "Unverändertes Hörpaar mit verschiedenen tatsächlichen Instrumentierungen beurteilen. Nur bei belegter Maskierung lokal Rolle/Register/Aufgabe anpassen.",
+    "expected_benefit": "Bewusste Klangbalance statt pauschaler Verdopplungsverbote.",
+    "possible_side_effects": "Automatisches Entfernen des gleichen Pitchs kann Choralcharakter oder zentrale Farbe ausdünnen.",
+    "acceptance": [
+      "Instrumentierung und Pegel dokumentieren; nicht nur MIDI-Anzahl vergleichen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "E02",
+    "category": "E",
+    "priority": "P2",
+    "title": "Lange melodische Pausen und kurze Zellen benötigen gezielte Hörwertung",
+    "confidence": "Notenfolgen/Pausen gemessen; kein belegter genereller Gedächtnisfehler",
+    "sources": [
+      "EPISODES.json",
+      "ROLE_METRICS.csv",
+      "Source/ScoreEngine.h:1339"
+    ],
+    "reproduction": "D, 100 BPM, 4/4, 48 kHz, Block 256, Seed 23, Dichte 100 %, Aufbau/Fahrt AUS, unbegrenzt, Palette und alle Rollen AN, AUTO/Follow, Artikulationsauto 0 ms; keine erzwungene Material-ID. Statisch50/50/50,256Takte; mehrere Stile.",
+    "midi_evidence": {
+      "Barry_HM_longest_silence_bars": 74,
+      "Shore_GS_longest_silence_bars": 138.5,
+      "Williams_HM_longest_silence_bars": 15,
+      "episodes": "3717 Gruppen mit Analyse-Silenzschwelle 2 Viertel, keine semantischen Motivzählungen"
+    },
+    "musical_consequence": "Je nach Szene ist dies willkommenes Underscoring oder zu seltene Wiedererkennung. Drei Noten können eine prägnante Zelle sein; bloße Länge definiert keine Qualität.",
+    "cause": "Aktivierungs-/Antwortfenster, Provenienz und harmonische Eignung wirken zusammen. CUSTOM der ersten Matrix enthält absichtlich nur sehr ruhige Barry-Quellen; gemischte Felder erzeugen HM/GS.",
+    "recommendation": "Die beigefügten langen unveränderten Beispiele unter Sprache hören und konkret die wiedererkannte Kontur benennen. Keine Aktivitätsquote, keine permanente Lead-Melodie.",
+    "expected_benefit": "Qualitätsentscheidung am musikalischen Ergebnis statt an Note-on-Zahlen.",
+    "possible_side_effects": "Eine pauschale Freigabe kann den bewährten Vordergrund-/Hintergrundwechsel verschlechtern.",
+    "acceptance": [
+      "Original und angepasste Reprise getrennt benennen; Pausen in realem Szenenkontext beurteilen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "E03",
+    "category": "E",
+    "priority": "P1",
+    "title": "Artikulationsschalter sind technisch geprüft, Patchverhalten noch Hypothese",
+    "confidence": "P2 technische Nachweise wiederverwendet; kein akustischer Patchtest durch Agent",
+    "sources": [
+      "docs/development/5.0/p2/RUNTIME.md",
+      "docs/development/5.0/p2/HOERTEST.md",
+      "Source/Articulation.h"
+    ],
+    "reproduction": "Abbey Road One Foundations Horns/Trumpets/Low Brass, bestätigte MIDI0–6; Auto0/10/50ms technisch, tatsächlicher nötiger Vorlauf unbekannt.",
+    "midi_evidence": {
+      "observed_mapping_channels": "12/13/14; natürliche KS: 0,1,2,3 je zulässigem Part",
+      "auto_swells": false,
+      "p1_off_control": "192 bytegleiche rohe Vergleiche je Plattform"
+    },
+    "musical_consequence": "Eine korrekte Off/KS/On-Reihenfolge beweist nicht, ob die tatsächliche Library ein Sample rechtzeitig oder nur für neue Noten umschaltet.",
+    "cause": "Akustische Umschalteigenschaften sind keine aus MIDI ableitbare Engineeigenschaft.",
+    "recommendation": "Vor musikalischen Konstanten nur die vorbereitete Studio-One-Patchprüfung durchführen. Keine geratenen Defaults für andere Libraries und keine aktivierten Swell-Samples.",
+    "expected_benefit": "Belastbare Interpretation statt technisch erfolgreicher aber unpassender Sampleanwahl.",
+    "possible_side_effects": "Mehr Vorlauf kann bei kaltem Start fehlen; Musik darf dafür nicht allgemein verzögert werden.",
+    "acceptance": [
+      "Long/Short-Wechsel, gehaltene Töne, Wiederanschläge und 0ms in echten Patches prüfen."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "F01",
+    "category": "F",
+    "priority": "P2",
+    "title": "Startlast und seltene Linux-Spitzen bleiben reale offene Grenzen",
+    "confidence": "vorhandene P1/P2-Messungen, keine neue Zeitmessung aus Loggingprobe",
+    "sources": [
+      "docs/development/5.0/p2/PERFORMANCE.md",
+      "Source/ScoreEngine.h:1802",
+      "Source/ScoreEngine.h:3717",
+      "Source/OrchestralColoursAdapter.h:231"
+    ],
+    "reproduction": "Bereits gesicherte P2-Windows-/Linux-Fälle64/128Samples44,1/48kHz; keine neue Benchmark-Matrix dieses Audits.",
+    "midi_evidence": {
+      "Windows_auto0ms_budget_exceedances": 13,
+      "Windows_auto20ms_budget_exceedances": 13,
+      "Windows_location": "ausschließlich erster Block q0/64Samples; je gleiche13 bereits bei P1",
+      "Linux": "seltene CPU-Spitzen bereits P1 und P2; nicht abschließend zugeordnet"
+    },
+    "musical_consequence": "Unter kleinen Puffern kann der Start mehr Arbeit als das Blockbudget beanspruchen; seltene Linux-CPU-Spitzen sind nicht allein Scheduling.",
+    "cause": "nextOnset verwendet bewusst einen pro Abfrage begrenzten Memo, Colour-Vorbereitung hat vollständige Kontext-/Strukturschlüssel und vorbereitete binäre Anschlagsuche. Ein vermeintlich statisches XY beweist keinen statischen Motiv-/Harmoniezustand.",
+    "recommendation": "Keine spekulative Cache-Verlängerung. Vor Optimierung konkrete Spitzen mit Thread-CPU und vollständigem Kontext isolieren; vorhandene gültige Platzierungsdaten weiterverwenden.",
+    "expected_benefit": "Gezielter späterer Performancegewinn ohne musikalische Vereinfachung oder unsichere Treffer.",
+    "possible_side_effects": "Unvollständige Cache-Schlüssel können hörbare falsche Entscheidungen erzeugen. Diagnose-I/O verfälscht Benchmarks.",
+    "acceptance": [
+      "Exakte MIDI/CC-Vergleiche aller betroffenen Kontexte; Start und laufende Blöcke separat."
+    ],
+    "implemented": false
+  },
+  {
+    "id": "F02",
+    "category": "F",
+    "priority": "P3",
+    "title": "LIVE meldet noch die alte Produktversionszeichenfolge",
+    "confidence": "Quellbefund, keine musikalische Wirkung nachgewiesen",
+    "sources": [
+      "Source/LiveProcessor.inc:151"
+    ],
+    "reproduction": "P2-Binary Version5.0, öffentliche LIVE-Zustandsbeschreibung.",
+    "midi_evidence": {
+      "version_literal": "4.0 DEV",
+      "midi_difference": "nicht anwendbar; Metadaten"
+    },
+    "musical_consequence": "Diagnoseclients können den Stand falsch benennen. Kein Nachweis falscher musikalischer Steuerung.",
+    "cause": "Hart codierte alte Produktbezeichnung im Status; Protokollversion davon getrennt behandeln.",
+    "recommendation": "Später nur Produktlabel aus bestehender Versionsquelle ableiten; kein Protokollumbau.",
+    "expected_benefit": "Verlässliche Diagnoseangabe.",
+    "possible_side_effects": "Nicht versehentlich den unabhängig versionierten LIVE-Vertrag ändern.",
+    "acceptance": [
+      "Nur Statuslabel vergleichen; MIDI/CC und Protokoll bleiben unverändert."
+    ],
+    "implemented": false
+  }
+]
