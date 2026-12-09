@@ -19,4 +19,4 @@ Entwicklungsstopp nach Sicherung dieses Pakets. C01–C03, automatische Sample-S
 
 ## Gesicherter GUI-Nachtrag
 
-Auf ausdrücklichen Folgeauftrag: GUI-Source **21b7f82**, ohne Änderung der musikalischen Runtime von 58791c6. AUTO-Kopftexte entfernt, VERFÜGBAR, echte Artikulationsprofilauswahl und persönliche lokale Profilbibliothek. Sechs lokale Prüfgruppen und die visuelle Kontrolle beider Themes bestanden. Windows-Lauf48370129512:26/26, LIVE9/9, pluginval8 und Paketprüfung erfolgreich. [Bericht und neuer Download](gui-followup/README.md). Der ursprüngliche Refinement-I-Build58791c6 bleibt separat und unverändert erhalten.
+Auf ausdrücklichen Folgeauftrag: GUI-Source **21b7f82**, ohne Änderung der musikalischen Runtime von 58791c6. AUTO-Kopftexte entfernt, VERFÜGBAR, echte Artikulationsprofilauswahl und persönliche lokale Profilbibliothek. Sechs lokale Prüfgruppen und die visuelle Kontrolle beider Themes bestanden. Windows-Lauf 48370129512: 26/26, LIVE 9/9, pluginval 8 und Paketprüfung erfolgreich. [Bericht und neuer Download](gui-followup/README.md). Der ursprüngliche Refinement-I-Build 58791c6 bleibt separat und unverändert erhalten.
