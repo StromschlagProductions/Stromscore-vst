@@ -1,0 +1,10 @@
+{
+  "source": "056b185",
+  "input_sha256": "be40a53996b40254caebfa9030f460b696dbc388675ccae2c7f293bc5d2d8d94",
+  "command": [
+    "/workspace/work/base-preservation/056b185/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/supp-z-sweep-s5.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/056b185/supp-z-sweep-s5"
+  ],
+  "stdout": "Actual processor completed supp-z-sweep-s5\n"
+}

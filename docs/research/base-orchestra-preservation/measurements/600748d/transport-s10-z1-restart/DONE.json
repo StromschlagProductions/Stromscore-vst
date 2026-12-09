@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "04c098f232472ee9786bd358a7584449ac97c523e17d684390a88f6724fe4af2",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/transport-s10-z1-restart.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/transport-s10-z1-restart"
+  ],
+  "stdout": "Actual processor completed transport-s10-z1-restart\n"
+}

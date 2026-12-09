@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "0236f0214b6454d3dd79e85c780eb817abe94fb1f43fc65b9ebd4aa4b26475b6",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/manual-s7-m1.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/manual-s7-m1"
+  ],
+  "stdout": "Actual processor completed manual-s7-m1\n"
+}

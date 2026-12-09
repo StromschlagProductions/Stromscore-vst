@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "3fdd9fad7b12261276856710384c843902f476633e04cec23988a488738dc263",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/transport-s9-z1-continue.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/transport-s9-z1-continue"
+  ],
+  "stdout": "Actual processor completed transport-s9-z1-continue\n"
+}

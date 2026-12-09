@@ -1,0 +1,20 @@
+# Kontrolle der tatsächlichen Pfade bei Palette AUS
+
+Quellvergleich direkt von 600748d zu eingefrorenem 056b185. Kein Produktcode geändert. Die folgenden Aussagen werden durch neue Ausgaben überprüft und ersetzen diese nicht.
+
+| Bereich | Tatsächlicher Pfad / Schutz |
+| --- | --- |
+| Bestehendes musikalisches Material | Alle bisherigen generierten Harmonie-, Profil-, Rhythmus- und Motivdaten bleiben unverändert. Neu hinzugekommen ist ausschließlich der zusätzliche Orchestral-Colours-Satzbestand. Bestehende Anker/Profilgewichte werden nicht pauschal ersetzt. |
+| Auswahl und autonome Entwicklung | Erweiterte Beobachtungs-/Erfahrungsarrays erhalten vier leere Rollen. Bestehende Hashpfade behandeln die neun Basisrollen weiterhin wie zuvor; zusätzliche Identitäten gehen nur bei vorhandenem Farbmaterial ein. Das dichte reale Anfangsauswahlraster ist zusätzlich direkt verglichen. |
+| Verfügbarkeit und Solo | `hasSolo`, `muteSoloOk`, `levelOn` und die zusätzlichen Rollen in `updateScene` berücksichtigen Palette und individuelle Freigabe. Ein Solo auf einem nicht verfügbaren Farbinstrument darf keine Basisrolle und keine Drums sperren. |
+| Aufbau | Die bestehende sechsfach besetzte Einführungsreihenfolge und deren Auswahlhash verwenden ausdrücklich die sechs Basisrollen, keine vier stummen Zusatzrollen. |
+| Sequenzen / Schichtfiguren / Pop-Hooks | Gemeinsame Patch-/Kanalprüfungen, Bassfiguren, Arp-/Motivaufnahmen und reguläre Rhythmusquellen iterieren über die neun Basisziele. Konfigurierte, aber nicht verfügbare Farbkanäle dürfen diese Quellen nicht blockieren. |
+| Colours-Performer | `nextColourOnset`, farbbezogener Chase, Pop-Pianoprojektion und tatsächliche Ausgabe sind an Palette EIN gebunden. `prepareColours` räumt alte Farbzustände auf, wenn die Palette deaktiviert wird. Kein neuer Pianoplan für Palette AUS. |
+| Harmonie / Stimmführung | Bei Palette AUS kein Pop-Pianotransfer, kein Colour-Suppression-Anspruch und keine zusätzliche Farbtonsuche. Die unabhängige RISS-Korrektur ist hingegen absichtlich generell wirksam. |
+| Blech-CC | `longExpression` wird nur durch tatsächliche lange Horn-/Low-Brass-Anschläge gesetzt. Solche Ansprüche dürfen bei Palette AUS nicht entstehen. Die vorhandene Basis-CC-Planung wird nicht pauschal durch eine neue Blechkurve ersetzt. |
+| Stop / CC / MIDI-Export | Konfigurierte Kanäle werden bei Palette AUS auf die Basisziele begrenzt. Technische Artikulationsereignisse besitzen eigene Identität; ohne solche Ereignisse wird die MIDI-Ausgabe nicht durch diesen Mergepfad verändert. Stop-CC und Export werden ungefiltert verglichen. |
+| CUSTOM | Vollständige bestehende 4.x-Felder sind in beiden Versionen identisch geladen. Neue nicht leere Farbabsichten und Farbrollen sind zusätzliche gespeicherte Inhalte, keine heimliche Ergänzung alter Felder. Ein nachträgliches Manipulieren solcher Attribute ohne neue Prüfsumme ist kein gültiger A/B-Eingang. |
+| Einstellungen nicht verfügbarer Instrumente | `sameSettings` begrenzt Routing-/Rollen-/Registervergleiche bei Palette AUS auf das Basisorchester. Die Artikulationsbank wird trotzdem auf Änderungen geprüft; ob dadurch musikalische Neuentscheidungen entstehen, wird ausdrücklich mit wechselnden inaktiven Einstellungen untersucht. Eine zusätzliche Abfrage allein ist kein bewiesener musikalischer Eingriff. |
+| GUI / Snapshots | Der letzte GUI-Nachtrag ändert keine musikalischen Runtime-Dateien. Die neue Instrumentenprofilbibliothek wird nicht vom Audiopfad als Auswahlquelle gelesen. |
+
+Die allgemein wirksamen Änderungen aus Musical Refinement I werden getrennt behandelt: RISS hält eigene Ansprüche und beendet LF nicht mehr; harmonische Bereinigung entfernt die unabhängige Geste nicht; tatsächliche Ziel-/Vordergrundvorbereitung erfolgt vor einem ansonsten sofort verworfenen Ersatzanschlag; unabhängige Quellen werden von ihrem eigenen Verbraucher geprüft. Diese Änderungen sind bei ausgeschalteter Palette zu erwarten. Ob jede beobachtete Folge musikalisch genau dazu gehört, wird anhand ihrer Ereignisse bewertet, nicht allein anhand des Commitnamens.

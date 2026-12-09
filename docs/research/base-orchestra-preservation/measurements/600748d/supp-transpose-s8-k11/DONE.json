@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "edc59b0835e9c3ef241bf9e21f444b501bf1e298c4e92c1eebfac3d4a7d8e117",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/supp-transpose-s8-k11.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k11"
+  ],
+  "stdout": "Actual processor completed supp-transpose-s8-k11\n"
+}

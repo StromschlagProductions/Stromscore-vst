@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "d0aa84e3b288277b88bf267ef39bf833d3e6faec4f83913a8572f7bcfab60080",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/host-s3-b127-sr48000-key11.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/host-s3-b127-sr48000-key11"
+  ],
+  "stdout": "Actual processor completed host-s3-b127-sr48000-key11\n"
+}

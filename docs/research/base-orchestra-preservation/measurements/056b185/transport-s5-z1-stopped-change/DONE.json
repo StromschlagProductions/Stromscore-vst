@@ -1,0 +1,10 @@
+{
+  "source": "056b185",
+  "input_sha256": "57be14302d3e71a897a7805d66d575880517ff48469b4c13eca9699ca96b0ec6",
+  "command": [
+    "/workspace/work/base-preservation/056b185/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/transport-s5-z1-stopped-change.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/056b185/transport-s5-z1-stopped-change"
+  ],
+  "stdout": "Actual processor completed transport-s5-z1-stopped-change\n"
+}

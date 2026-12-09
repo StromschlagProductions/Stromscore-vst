@@ -1,0 +1,309 @@
+{
+  "points_per_version": 84150,
+  "all_three_byte_equal": true,
+  "sha256": {
+    "600748d": "9314060bbc3d92e3db94499b7a332679992b1c7e76beffa110afb9efd56d7677",
+    "97f5f0f": "9314060bbc3d92e3db94499b7a332679992b1c7e76beffa110afb9efd56d7677",
+    "056b185": "9314060bbc3d92e3db94499b7a332679992b1c7e76beffa110afb9efd56d7677"
+  },
+  "styles": [
+    {
+      "style": 0,
+      "points": 7650,
+      "distinct_initial_harmonies": 46,
+      "dominance": [
+        [
+          "1003",
+          751
+        ],
+        [
+          "1028",
+          648
+        ],
+        [
+          "1048",
+          612
+        ],
+        [
+          "1039",
+          521
+        ],
+        [
+          "1004",
+          448
+        ]
+      ]
+    },
+    {
+      "style": 1,
+      "points": 7650,
+      "distinct_initial_harmonies": 45,
+      "dominance": [
+        [
+          "30001",
+          873
+        ],
+        [
+          "30043",
+          660
+        ],
+        [
+          "30023",
+          371
+        ],
+        [
+          "30038",
+          321
+        ],
+        [
+          "30035",
+          304
+        ]
+      ]
+    },
+    {
+      "style": 2,
+      "points": 7650,
+      "distinct_initial_harmonies": 47,
+      "dominance": [
+        [
+          "70076",
+          1341
+        ],
+        [
+          "70057",
+          724
+        ],
+        [
+          "70035",
+          603
+        ],
+        [
+          "70046",
+          464
+        ],
+        [
+          "70051",
+          435
+        ]
+      ]
+    },
+    {
+      "style": 3,
+      "points": 7650,
+      "distinct_initial_harmonies": 43,
+      "dominance": [
+        [
+          "40012",
+          615
+        ],
+        [
+          "40034",
+          526
+        ],
+        [
+          "40041",
+          501
+        ],
+        [
+          "40017",
+          463
+        ],
+        [
+          "40003",
+          401
+        ]
+      ]
+    },
+    {
+      "style": 4,
+      "points": 7650,
+      "distinct_initial_harmonies": 13,
+      "dominance": [
+        [
+          "50011",
+          2957
+        ],
+        [
+          "50022",
+          1630
+        ],
+        [
+          "50014",
+          628
+        ],
+        [
+          "50019",
+          519
+        ],
+        [
+          "50017",
+          422
+        ]
+      ]
+    },
+    {
+      "style": 5,
+      "points": 7650,
+      "distinct_initial_harmonies": 76,
+      "dominance": [
+        [
+          "61011",
+          701
+        ],
+        [
+          "61036",
+          628
+        ],
+        [
+          "61034",
+          495
+        ],
+        [
+          "61050",
+          465
+        ],
+        [
+          "61032",
+          441
+        ]
+      ]
+    },
+    {
+      "style": 6,
+      "points": 7650,
+      "distinct_initial_harmonies": 56,
+      "dominance": [
+        [
+          "90077",
+          910
+        ],
+        [
+          "90018",
+          853
+        ],
+        [
+          "90061",
+          660
+        ],
+        [
+          "90009",
+          401
+        ],
+        [
+          "90012",
+          370
+        ]
+      ]
+    },
+    {
+      "style": 7,
+      "points": 7650,
+      "distinct_initial_harmonies": 36,
+      "dominance": [
+        [
+          "2037",
+          1010
+        ],
+        [
+          "2001",
+          777
+        ],
+        [
+          "2006",
+          773
+        ],
+        [
+          "2020",
+          620
+        ],
+        [
+          "2024",
+          424
+        ]
+      ]
+    },
+    {
+      "style": 8,
+      "points": 7650,
+      "distinct_initial_harmonies": 71,
+      "dominance": [
+        [
+          "100062",
+          473
+        ],
+        [
+          "100060",
+          447
+        ],
+        [
+          "100077",
+          432
+        ],
+        [
+          "100071",
+          411
+        ],
+        [
+          "100001",
+          377
+        ]
+      ]
+    },
+    {
+      "style": 9,
+      "points": 7650,
+      "distinct_initial_harmonies": 46,
+      "dominance": [
+        [
+          "110038",
+          933
+        ],
+        [
+          "110016",
+          782
+        ],
+        [
+          "110022",
+          522
+        ],
+        [
+          "110048",
+          447
+        ],
+        [
+          "110021",
+          411
+        ]
+      ]
+    },
+    {
+      "style": 11,
+      "points": 7650,
+      "distinct_initial_harmonies": 53,
+      "dominance": [
+        [
+          "120052",
+          1125
+        ],
+        [
+          "120022",
+          617
+        ],
+        [
+          "120001",
+          612
+        ],
+        [
+          "120004",
+          393
+        ],
+        [
+          "120069",
+          340
+        ]
+      ]
+    }
+  ],
+  "limitations": "fresh initial selections; autonomous later chord development and CUSTOM are covered by actual processor recordings, not this grid"
+}

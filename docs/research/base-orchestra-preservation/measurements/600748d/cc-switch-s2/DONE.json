@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "a4bb77d0294176b6c0a9eb868474348b5d7a6cb8ec8911b58d09588d26b0cfb3",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/cc-switch-s2.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/cc-switch-s2"
+  ],
+  "stdout": "Actual processor completed cc-switch-s2\n"
+}

@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "be0ccdb29beaa119b0978ef5b510bb52d78f7fef091b47fc45baf7672bd14910",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/transport-s2-z0-seek-loop.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/transport-s2-z0-seek-loop"
+  ],
+  "stdout": "Actual processor completed transport-s2-z0-seek-loop\n"
+}

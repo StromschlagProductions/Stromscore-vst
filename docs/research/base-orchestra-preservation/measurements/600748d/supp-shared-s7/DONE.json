@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "6ebdbce1ce073f640ec1617dd465a02379b500c8a5aa624231f43ee1001a72ac",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/supp-shared-s7.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/supp-shared-s7"
+  ],
+  "stdout": "Actual processor completed supp-shared-s7\n"
+}

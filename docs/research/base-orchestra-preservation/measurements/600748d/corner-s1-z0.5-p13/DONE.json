@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "ce685ef88c61a056dad22568e4cbe6a8cf276a36b18b6f62ca802498675b68a2",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/corner-s1-z0.5-p13.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/corner-s1-z0.5-p13"
+  ],
+  "stdout": "Actual processor completed corner-s1-z0.5-p13\n"
+}

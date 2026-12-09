@@ -1,0 +1,523 @@
+[
+  {
+    "id": "special-unavailable-drums-s0",
+    "style": 0,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      2
+    ],
+    "changed_cc_channels": [],
+    "before_sha256": "606ab212c2ebc464d4d8f062cb6368c1fea0cfbe807d1e643f0171fad175c321",
+    "after_sha256": "53274f91b6e0c48441e8fdb3a90a7fba5172f328380f35d65c24468cbb265ada",
+    "before_zeros": [
+      [
+        1526400,
+        2,
+        93,
+        76
+      ],
+      [
+        1526400,
+        2,
+        94,
+        76
+      ],
+      [
+        2563200,
+        2,
+        87,
+        76
+      ],
+      [
+        3571200,
+        2,
+        87,
+        76
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s1",
+    "style": 1,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      1,
+      2
+    ],
+    "changed_cc_channels": [
+      1
+    ],
+    "before_sha256": "edd960647ee839ef459ef2bc720c02c680c3a392239a2e50d185ae65ca406a02",
+    "after_sha256": "2f789998cd805fb59427cfe292d48ce6e7d36749c331baf598f9ed5fb7d250ef",
+    "before_zeros": [
+      [
+        1209600,
+        2,
+        86,
+        76
+      ],
+      [
+        1209600,
+        2,
+        87,
+        76
+      ],
+      [
+        1641600,
+        1,
+        77,
+        42
+      ],
+      [
+        1641600,
+        1,
+        72,
+        42
+      ],
+      [
+        2476800,
+        1,
+        86,
+        59
+      ],
+      [
+        2476800,
+        1,
+        61,
+        55
+      ],
+      [
+        2476800,
+        1,
+        76,
+        55
+      ],
+      [
+        2476800,
+        1,
+        77,
+        55
+      ],
+      [
+        2736000,
+        1,
+        76,
+        41
+      ],
+      [
+        2736000,
+        1,
+        68,
+        37
+      ],
+      [
+        2736000,
+        1,
+        75,
+        37
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s2",
+    "style": 2,
+    "path": 9,
+    "z": 0.85,
+    "equal": true,
+    "harmony_equal": true,
+    "note_sequence_equal": true,
+    "note_multiset_equal": true,
+    "changed_note_channels": [],
+    "changed_cc_channels": [],
+    "before_sha256": "9a420971adcdcb24b704cb96f0f8f35b83958b1f74331954e34029283af65a1e",
+    "after_sha256": "9a420971adcdcb24b704cb96f0f8f35b83958b1f74331954e34029283af65a1e",
+    "before_zeros": [],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": null
+  },
+  {
+    "id": "special-unavailable-drums-s3",
+    "style": 3,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      1,
+      2
+    ],
+    "changed_cc_channels": [],
+    "before_sha256": "6cb88534d00a939d50b99f15f05cfdcc0c77b01670efed9ff800b25cff158f84",
+    "after_sha256": "a848e83bde12fc15052b331c97d98d669a2479a083f7bc96a765a49d53c0292f",
+    "before_zeros": [
+      [
+        3542400,
+        2,
+        93,
+        76
+      ],
+      [
+        3542400,
+        2,
+        94,
+        76
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s4",
+    "style": 4,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      8
+    ],
+    "changed_cc_channels": [],
+    "before_sha256": "107cf31c6352dca54649c6aae5a621f6dd9f1e684e3b2a4cf38675de18a6d1a1",
+    "after_sha256": "3577879be2c27bbbe97647ec04357c9498e1e6a28e41e13ed70628d4401448ce",
+    "before_zeros": [],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s5",
+    "style": 5,
+    "path": 9,
+    "z": 0.85,
+    "equal": true,
+    "harmony_equal": true,
+    "note_sequence_equal": true,
+    "note_multiset_equal": true,
+    "changed_note_channels": [],
+    "changed_cc_channels": [],
+    "before_sha256": "74a3daea92ddcef84e36dcb5d73adfde7cc63bd0166b266ba1dd62b669a63b06",
+    "after_sha256": "74a3daea92ddcef84e36dcb5d73adfde7cc63bd0166b266ba1dd62b669a63b06",
+    "before_zeros": [],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": null
+  },
+  {
+    "id": "special-unavailable-drums-s6",
+    "style": 6,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": true,
+    "changed_note_channels": [],
+    "changed_cc_channels": [],
+    "before_sha256": "b3dcdf9fb8160e10f9039d09e54b4addf615da7d50e2911b2701135eb438fa43",
+    "after_sha256": "60eaf6ca39320db9464d8fedee2888082d1edecf95cbef66ef925eaa1933be7a",
+    "before_zeros": [],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s7",
+    "style": 7,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      2
+    ],
+    "changed_cc_channels": [],
+    "before_sha256": "0daaec3b4d5ac63a470e48c766ada25aa0ecb9d9a082eafabfecdab87136afcb",
+    "after_sha256": "8c2a7c7791d1866ac1353be5da8bdda6891ce8289ba1f970abab9e46724416af",
+    "before_zeros": [
+      [
+        57600,
+        2,
+        87,
+        76
+      ],
+      [
+        1814400,
+        2,
+        93,
+        76
+      ],
+      [
+        1814400,
+        2,
+        94,
+        76
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s8",
+    "style": 8,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      8
+    ],
+    "changed_cc_channels": [
+      8
+    ],
+    "before_sha256": "6316fd92817f7ab0cf627e4efe56a5c1589eaef491c99efb6a536c08210c8172",
+    "after_sha256": "26950aee45d67983bc33149d8b591e9c9580eab10fab829b745f411740c7dc5f",
+    "before_zeros": [
+      [
+        115200,
+        8,
+        69,
+        90
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s9",
+    "style": 9,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": true,
+    "changed_note_channels": [],
+    "changed_cc_channels": [],
+    "before_sha256": "115ea273eda70243d94fa3829cefc3b19cbd45f5b10b352d874235323aaa9705",
+    "after_sha256": "e461f41f79c9d26b4e226565c9e122d64d43164b7298da95840f24b911566241",
+    "before_zeros": [],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s10",
+    "style": 10,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      1
+    ],
+    "changed_cc_channels": [
+      1
+    ],
+    "before_sha256": "9b756814d7c45384a5f692e808a197d48d54e7fc55ea3e97aaa59a8b83dcf87d",
+    "after_sha256": "2e1a44d7a2847e5d38906e6d937fb891668d49ea05e4ba4df5cce32bb83c7c02",
+    "before_zeros": [
+      [
+        1036800,
+        1,
+        47,
+        40
+      ],
+      [
+        1382400,
+        1,
+        85,
+        37
+      ],
+      [
+        2476800,
+        1,
+        62,
+        41
+      ],
+      [
+        2476800,
+        1,
+        84,
+        37
+      ],
+      [
+        2476800,
+        1,
+        77,
+        37
+      ],
+      [
+        2476800,
+        1,
+        69,
+        37
+      ],
+      [
+        2764800,
+        1,
+        83,
+        40
+      ],
+      [
+        2851200,
+        1,
+        49,
+        37
+      ],
+      [
+        2851200,
+        1,
+        77,
+        37
+      ],
+      [
+        2851200,
+        1,
+        69,
+        37
+      ],
+      [
+        2851200,
+        1,
+        62,
+        41
+      ],
+      [
+        3139200,
+        1,
+        49,
+        37
+      ],
+      [
+        3139200,
+        1,
+        77,
+        37
+      ],
+      [
+        3139200,
+        1,
+        69,
+        37
+      ],
+      [
+        3139200,
+        1,
+        62,
+        41
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  },
+  {
+    "id": "special-unavailable-drums-s11",
+    "style": 11,
+    "path": 9,
+    "z": 0.85,
+    "equal": false,
+    "harmony_equal": true,
+    "note_sequence_equal": false,
+    "note_multiset_equal": false,
+    "changed_note_channels": [
+      8
+    ],
+    "changed_cc_channels": [],
+    "before_sha256": "aeb4deb964dc3bd5f544002420af945b541c8e816c0e36b774323cd44887ee73",
+    "after_sha256": "5cebc7005d9d3378de431f663dcc48f266a1bbff2a186ff687688f0bdab9aae0",
+    "before_zeros": [
+      [
+        864000,
+        8,
+        65,
+        84
+      ]
+    ],
+    "after_zeros": [],
+    "ledger_errors": [],
+    "before_ledger_errors": [],
+    "causal": {
+      "pre_refinement_equals_4x": true,
+      "pre_refinement_harmony_equals_4x": true,
+      "current_equals_pre_refinement": false
+    }
+  }
+]

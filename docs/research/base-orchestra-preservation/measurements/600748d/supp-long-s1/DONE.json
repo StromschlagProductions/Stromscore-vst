@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "50b639fe4bdbebe1424516531c27ec07064f942ce10c0e30969dc6092748d1bf",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/supp-long-s1.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/supp-long-s1"
+  ],
+  "stdout": "Actual processor completed supp-long-s1\n"
+}

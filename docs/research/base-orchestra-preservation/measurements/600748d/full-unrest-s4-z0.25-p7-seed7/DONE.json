@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "abc6b4a39279689e20e42f342acb89df6563ade4a706a36c55163cbdf07c20ba",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/full-unrest-s4-z0.25-p7-seed7.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s4-z0.25-p7-seed7"
+  ],
+  "stdout": "Actual processor completed full-unrest-s4-z0.25-p7-seed7\n"
+}

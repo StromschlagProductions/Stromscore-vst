@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "2c714be8e0459087b47abc1989bf2e5d76f06d68d64533fa5f1e9766330d20ca",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/reference-s10-p8-z0-seed23-b64-j0.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/reference-s10-p8-z0-seed23-b64-j0"
+  ],
+  "stdout": "Actual processor completed reference-s10-p8-z0-seed23-b64-j0\n"
+}

@@ -30,12 +30,5 @@ for s in range(12):
 for xy in [0,.02,.05,.08,.1,.12,.15,.2,.25,.3,.35]:
  for z in [0,.5]:
   for seed in [7,23]:add(f'barry-lower-{xy}-z{z}-seed{seed}',style=1,x=xy,y=xy,z=z,seed=seed,bars=32)
-# Only extra orchestration intentions differ. The exact same file is accepted
-# by both versions; 4.x ignores those unknown attributes, no musical data is removed.
-tree=ET.parse(old/'inputs/CUSTOM-Mix5.stromscore-field')
-for t in tree.findall('.//INTERPRETATION'):t.set('piano','1');t.set('brass','1')
-extra=inputs/'CUSTOM-extra-intentions.stromscore-field';tree.write(extra,encoding='utf-8',xml_declaration=True)
-for z in [0,.5,1]:
- for path in [2,7,8,9]:add(f'custom-extra-intentions-z{z}-p{path}',style=10,path=path,z=z,field=str(extra.resolve()))
 for c in cases:(inputs/(c['id']+'.json')).write_text(json.dumps(c,indent=2)+'\n')
 (OUT/'CASES.json').write_text(json.dumps(cases,indent=2)+'\n');print(len(cases),'new actual processor inputs')

@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "0dfdced9137e92da8ce38daa08a4d83f6779eb0e05d14c00d61c8a4cc2be5ce4",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/unavailable-s3-z0-p2.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s3-z0-p2"
+  ],
+  "stdout": "Actual processor completed unavailable-s3-z0-p2\n"
+}

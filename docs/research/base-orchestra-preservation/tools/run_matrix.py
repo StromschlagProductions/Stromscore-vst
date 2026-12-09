@@ -3,7 +3,7 @@
 """
 from pathlib import Path
 import subprocess,json,gzip,csv,hashlib,collections,time,os,concurrent.futures
-ROOT=next(p for p in Path(__file__).resolve().parents if(p/'Source').is_dir());OUT=ROOT/'docs/research/base-orchestra-preservation';WORK=Path('/workspace/work/base-preservation');cases=json.loads((OUT/'CASES.json').read_text());start=time.time();result=[]
+ROOT=next(p for p in Path(__file__).resolve().parents if(p/'Source').is_dir());OUT=ROOT/'docs/research/base-orchestra-preservation';WORK=Path('/workspace/work/base-preservation');cases=json.loads((OUT/os.environ.get('STROMSCORE_PRESERVATION_PLAN','CASES.json')).read_text());start=time.time();result=[]
 def read(folder):
  return [tuple(map(int,[r['sample'],r['status'],r['note'],r['value']]))for r in csv.DictReader(gzip.open(folder/'events.csv.gz','rt'))]
 def run(ref,c):
@@ -49,5 +49,5 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=3)as pool:
   result.append(r)
   if i%48==0:
    print(i+1,'/',len(cases),'exact',sum(x['equal']for x in result),'harmony_changes',sum(not x['harmony_equal']for x in result),round(time.time()-start,1),'s',flush=True)
-   (OUT/'PROGRESS.json').write_text(json.dumps({'processed':len(result),'total':len(cases),'last':r['id'],'unexpected_pre_refinement_cases':[x['id']for x in result if x['causal']and not x['causal']['pre_refinement_equals_4x']]},indent=2)+'\n')
-(OUT/'RESULTS.json').write_text(json.dumps(result,indent=2)+'\n');print('DONE exact',sum(x['equal']for x in result),'/',len(result),'harmony_changes',sum(not x['harmony_equal']for x in result),flush=True)
+   (OUT/os.environ.get('STROMSCORE_PRESERVATION_PROGRESS','PROGRESS.json')).write_text(json.dumps({'processed':len(result),'total':len(cases),'last':r['id'],'unexpected_pre_refinement_cases':[x['id']for x in result if x['causal']and not x['causal']['pre_refinement_equals_4x']]},indent=2)+'\n')
+(OUT/os.environ.get('STROMSCORE_PRESERVATION_RESULTS','RESULTS.json')).write_text(json.dumps(result,indent=2)+'\n');print('DONE exact',sum(x['equal']for x in result),'/',len(result),'harmony_changes',sum(not x['harmony_equal']for x in result),flush=True)

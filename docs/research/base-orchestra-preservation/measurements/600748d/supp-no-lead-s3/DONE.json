@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "69a10dc1f0debe816542f0029ce9fa4e8387c18f593a6192926ba83b30a3147f",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/supp-no-lead-s3.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/supp-no-lead-s3"
+  ],
+  "stdout": "Actual processor completed supp-no-lead-s3\n"
+}

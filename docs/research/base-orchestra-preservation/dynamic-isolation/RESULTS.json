@@ -1,0 +1,33 @@
+{
+  "files": {
+    "056b185-0.csv": {
+      "rows": 76115,
+      "sha256": "4b4622ad324961ab2feb2083a9e6692225537c79ca6f40ea05544f943aa634bc"
+    },
+    "056b185-1.csv": {
+      "rows": 76185,
+      "sha256": "cfa8a3c6e149f8e5a7c45b0efb342ae8c872d7e626ca57629688da2bdb98ef66"
+    },
+    "600748d-0.csv": {
+      "rows": 76150,
+      "sha256": "0bdf71d10532f9e746e07e6787a7903183f8dc4099af0fb095284aac88cdd7f7"
+    },
+    "600748d-1.csv": {
+      "rows": 76150,
+      "sha256": "0bdf71d10532f9e746e07e6787a7903183f8dc4099af0fb095284aac88cdd7f7"
+    },
+    "97f5f0f-0.csv": {
+      "rows": 76150,
+      "sha256": "0bdf71d10532f9e746e07e6787a7903183f8dc4099af0fb095284aac88cdd7f7"
+    },
+    "97f5f0f-1.csv": {
+      "rows": 76220,
+      "sha256": "7ce3976c8780bf50c27590b556339fb1436070e763e702fdbb0f8e32e9e89eda"
+    }
+  },
+  "invisible_control_changes_byte_equal": {
+    "600748d": true,
+    "97f5f0f": false,
+    "056b185": false
+  }
+}

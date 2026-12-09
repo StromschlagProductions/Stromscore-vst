@@ -22,11 +22,11 @@ Keine erzwungenen Katalogindizes. Keine Änderungen oder Ablationen in Produktqu
 
 ## Tatsächlicher Prozessor: identische Eingaben
 
-`CASES.json` und die einzelnen `inputs/*.json` enthalten die exakten Ausgangseinstellungen und Verläufe. 1.421 Fälle umfassen:
+`CASES.json` und die einzelnen `inputs/*.json` enthalten die exakten Ausgangseinstellungen und Verläufe. 1.409 Hauptfälle sowie 228 ergänzende Fälle und zwölf zusätzliche Drums-/Verfügbarkeitsfälle umfassen:
 
 - elf bestehende Stile plus CUSTOM mit drei tatsächlich gespeicherten Feldern, mit/ohne JAM;
 - statische Punkte, langsame horizontale/vertikale/diagonale Fahrten, schnelle Fahrten, Positionssprünge und zusätzliche Eckbereiche;
-- feinere UNRUHE-Stützstellen bis 100 %, einschließlich 79/80/85/90/95 %, zusätzlicher kontinuierlicher UNRUHE-Verlauf wird getrennt ergänzt;
+- feinere UNRUHE-Stützstellen bis 100 %, einschließlich 79/80/85/90/95 %, zusätzlichen kontinuierlichen UNRUHE-Verlauf;
 - mehrere Seeds, Dichte/Folgen/Motiv-/Melodieschalter, Mute, Drums, tonalen Stich, Kanal- und Instrumenteinstellungen;
 - 44,1/48 kHz, verschiedene Blockgrößen, Swing, Tonarten und 3/8, 5/8, 7/8;
 - Stop/Fortsetzen, Rückkehr zum Anfang, kalten und warmen Seek, wiederholte Looppositionen, HARMONIE HALTEN, Änderungen während Stop sowie CC-Ab-/Anschaltung.

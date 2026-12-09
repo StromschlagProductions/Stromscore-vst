@@ -1,0 +1,10 @@
+{
+  "source": "600748d",
+  "input_sha256": "b3415209c536c982ecc1c7a5fa016956a65c31909dd0d845d1f1d0b5e732327e",
+  "command": [
+    "/workspace/work/base-preservation/600748d/ProductionComparison",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/inputs/meter-s3-3-8.json",
+    "/workspace/work/stromscore-final/docs/research/base-orchestra-preservation/measurements/600748d/meter-s3-3-8"
+  ],
+  "stdout": "Actual processor completed meter-s3-3-8\n"
+}
