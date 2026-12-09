@@ -1011,7 +1011,7 @@ private:
 
     static constexpr float kKeepRatio = 0.5f;   // so gut muss die laufende Wendung mindestens passen, sonst wird gewechselt
 
-    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1;bool independentAccent=false; };
+    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1;bool independentAccent=false,longExpression=false; };
     composition::PedalPlan independentPedal;
     void resetLayers(){layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};}
     std::array<composition::LayerUse,kNumBaseOutputs> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
@@ -2787,7 +2787,7 @@ private:
     {
         const auto a = active[(size_t) i];
         active[(size_t) i] = active[(size_t) --numActive];
-        if(a.out==OutPadLong&&!outputSounding(a.out))expressionGestures[a.out].released(dispatchIdentity);
+        if((a.out==OutPadLong||a.longExpression)&&!outputSounding(a.out))expressionGestures[a.out].released(dispatchIdentity);
         if(a.out==OutBassLong&&bassHandover.boundLong){
             bool remains=false;for(int j=0;j<numActive;++j)remains|=active[j].out==OutBassLong;
             if(!remains)bassHandover.boundLong=false;
@@ -2915,7 +2915,7 @@ private:
     // Note anschlagen. Mehrere Ausgaenge duerfen auf demselben Kanal liegen: Trifft ein Ton auf einen schon klingenden
     // gleichen Ton desselben Kanals, wird er im selben Schritt nur verlaengert, sonst neu angeschlagen. Jeder Ausgang
     // behaelt seinen eigenen Anspruch; erst das Ende des letzten Anspruchs beendet die physische MIDI-Note.
-    void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
+    void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false,bool longExpression=false)
     {
         if(cur&&cur->colours&&colourSuppresses(o))return;
         if(favoriteSwitchAt&&favoriteHandover.roles[o].retireAt&&nowTime>=*favoriteHandover.roles[o].retireAt)return;
@@ -3018,11 +3018,15 @@ private:
         else active[(size_t) numActive++] = { (uint8_t) channel, (uint8_t) note, (uint8_t) o, endTime, currentTiming, dispatchIdentity, pedalOwner,static_cast<int8_t>(octaveOf(o)),layerEmission,layerAnchor };
         active[static_cast<size_t>(receiptOwner)].material=receipt.use;
         active[static_cast<size_t>(receiptOwner)].independentAccent=accentClaim;
+        active[static_cast<size_t>(receiptOwner)].longExpression=longExpression;
         int performedVelocity=velocity;
         if(!receipt.physical)for(int i=0;i<numActive;++i)if(i!=receiptOwner&&active[i].channel==channel&&active[i].note==note){performedVelocity=active[i].velocity;break;}
         if(receipt.physical)for(int i=0;i<numActive;++i)if(active[i].channel==channel&&active[i].note==note)active[i].velocity=static_cast<uint8_t>(velocity);
         active[static_cast<size_t>(receiptOwner)].velocity=static_cast<uint8_t>(performedVelocity);
         auto expressionEnd=endTime;
+        bool longBrass=false;
+        if(o==OutHorns||o==OutLowBrass)for(int i=0;i<numActive;++i)if(active[i].out==o&&active[i].longExpression){
+            longBrass=true;expressionEnd=std::max(expressionEnd,active[i].endTime);}
         const bool melodic=o==OutCounter||o==OutMelody;
         if(melodic){const auto& state=voice(o);
             if(state.recurrence.plan.active)expressionEnd=std::max(expressionEnd,state.recurrence.plan.end);
@@ -3033,7 +3037,7 @@ private:
         expressionGestures[o].role(o);
         // A channel-wide fader cannot re-attack just the new chord member
         // while other long-pad notes are still sounding. Their phrase continues.
-        const bool continuousPad=o==OutPadLong&&(expressionWasSounding||expressionGestures[o].releasedAt(dispatchIdentity));
+        const bool continuousPad=(o==OutPadLong||longBrass)&&(expressionWasSounding||expressionGestures[o].releasedAt(dispatchIdentity));
         const bool expressionJoined=joined||continuousPad;
         expressionGestures[o].attack(attackTime,gateEnd,velocity,expressionJoined,receipt.physical,!expressionWasSounding&&!continuousPad);
         if(melodic&&voice(o).recurrence.plan.active)
@@ -3044,10 +3048,10 @@ private:
         if(melodic&&voice(o).recurrence.plan.active){const auto& figure=voice(o).recurrence.plan.figure;if(figure.count>1)contour=figure.notes[figure.count-1].interval-figure.notes[0].interval;}
         else if(o==OutMelody&&leadEvent.ready&&leadEvent.figure.tones>1)contour=leadEvent.figure.pitches[leadEvent.figure.tones-1]-leadEvent.figure.pitches[0];
         else if(melodic&&voice(o).note>=0)contour=note-sounding(o,voice(o).note);
-        else if(o==OutPadLong){auto colour=[](int type){const auto& shape=kShapes[type];int colour=0;for(int n=0;n<shape.n;++n){const int iv=shape.iv[n]%12;colour+=iv==1||iv==6||iv==11?2:iv==2||iv==10?1:0;}return colour;};contour=colour(curNextType)-colour(curType);}
+        else if(o==OutPadLong||longBrass){auto colour=[](int type){const auto& shape=kShapes[type];int colour=0;for(int n=0;n<shape.n;++n){const int iv=shape.iv[n]%12;colour+=iv==1||iv==6||iv==11?2:iv==2||iv==10?1:0;}return colour;};contour=colour(curNextType)-colour(curType);}
         if(melodic&&voice(o).recurrence.plan.active){const auto& plan=voice(o).recurrence.plan;expressionGestures[o].phrase(musicaltime::fromQuarters(performed(plan.begin,currentTiming)),musicaltime::fromQuarters(performed(plan.end,currentTiming)),contour);}
         else if(o==OutMelody&&leadEvent.ready)expressionGestures[o].phrase(musicaltime::fromQuarters(performed(leadEvent.begin,currentTiming)),musicaltime::fromQuarters(performed(leadEvent.end(),currentTiming)),contour);
-        else if(o==OutPadLong||o==OutBassLong){const auto pos=locate(nowTime);expressionGestures[o].phrase(pos.phraseStartTime,musicaltime::fromQuarters(performed(pos.phraseEndTime,currentTiming)),contour);}
+        else if(o==OutPadLong||o==OutBassLong||longBrass){const auto pos=locate(nowTime);expressionGestures[o].phrase(pos.phraseStartTime,musicaltime::fromQuarters(performed(pos.phraseEndTime,currentTiming)),contour);}
         else expressionGestures[o].intention(contour);
         expressionDirty|=1u<<(channel-1);
         receipt.admitted=true;receipt.note=note;
@@ -3971,7 +3975,8 @@ private:
         }else sourceMovementObserved=sourceHarmonicMove=false;
         applyInterpretation(time,s,offset,out);
         ensurePhrase (phrase, s);
-        const bool morphRestart=updateMusicalMorph(time,s,offset,out);
+        bool foregroundChanged=false;
+        const bool morphRestart=updateMusicalMorph(time,s,offset,out,false,&foregroundChanged);
         if(favoriteReconciling&&s.genre==GenreScore&&!s.custom
             &&(favoritePreviousHarmony.pad.n||favoritePreviousHarmony.bass>=0)){
             const auto begin=std::max(locate(time).phraseStartTime,wendungTime);
@@ -4004,7 +4009,8 @@ private:
         beginAuthoredThought(p,s);
         preparePedal(time,p,s,offset,out);
         prepareSequences(time,s,offset,out);prepareFigureEvent(time,s,offset,out);prepareLeadEvent(time,s,offset,out);
-        prepareStockHandover(time,p,s,offset,out);
+        if(foregroundChanged)reconcileMorphForeground(p,s,offset,out);
+        const unsigned stockHandover=prepareStockHandover(time,p,s);
         // Density is a separate optional-event mask. EndOpen's explicit energy rise is retained.
         if (yAdd > 0.001f)
         {
@@ -4016,6 +4022,12 @@ private:
             cur = saved;
         }
         else render (time, offset, p, restart, phrase, s, out, true);
+        if(stockHandover){
+            unsigned remaining=stockHandover;
+            if(colourSuppresses(OutPadLong)){remaining&=~1u;musicalMorph.retire&=~4u;}
+            if(colourSuppresses(OutBassLong)){remaining&=~2u;musicalMorph.retire&=~8u;}
+            if(remaining){const bool saved=extendOnly;extendOnly=true;sustained(p,s,offset,out,true,remaining);extendOnly=saved;}
+        }
         finishFavoriteHandover(offset,out);
     }
 
@@ -4343,8 +4355,8 @@ private:
         const float yPad = layerY (s, kFlaeche), yBass = layerY (s, kBass);
 
         if(structural&&!layerStrategy(s))prepareColours(time,s,offset,out);
-        if(layerStrategy(s))renderLayers(time,p,s,offset,out,structural);
         if(!structural&&s.colours)renderColours(time,s,offset,out);
+        if(layerStrategy(s))renderLayers(time,p,s,offset,out,structural);
         if(!structural&&sequenceStrategy(s))renderSequences(time,s,offset,out);
         if (structural&&(chordStart||restart))
         {
@@ -4596,13 +4608,13 @@ private:
             std::array<float,2> sum{};float weights=0,envelope=0;int representative=0;
             for(int o=0;o<kNumOutputs;++o)if(s.channel[o]==channel&&outputSounding(o)){
                 const int layer=kOutputLayer[o];const bool melodic=o==OutCounter||o==OutMelody;
-                const bool sustained=o==OutPadLong||o==OutBassLong;
+                bool sustained=o==OutPadLong||o==OutBassLong;
                 // A held chord/common-tone anchor is still an expressive player.
                 // Only an explicitly independent/manual pedal requests stable CC.
                 bool pedal=o==OutBassLong&&s.bassPattern==BassPedal;
                 if(o==OutBassLong)if(const auto* binding=layerBinding(s))pedal|=binding->pedal>=0;
                 bool allPedal=true;int claims=0;
-                for(int n=0;n<numActive;++n)if(active[n].out==o){allPedal&=active[n].pedalOwner;++claims;}
+                for(int n=0;n<numActive;++n)if(active[n].out==o){allPedal&=active[n].pedalOwner;sustained|=active[n].longExpression;++claims;}
                 pedal|=claims>0&&allPedal;
                 auto target=expressionGestures[o].target(time,sustained,melodic,pedal);
                 const float weight=melodic?2.f:1.f;

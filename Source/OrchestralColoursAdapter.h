@@ -209,6 +209,7 @@ colours::PianoPlan makePiano(const colours::PianoCell& cell,const Pos& p,const S
    fits&=voices<=cap.polyphony;}
   if(fits){result.shift=shift;fit=true;break;}}
  if(!fit)return {};
+ colours::assignPianoHands(result);
  // Simultaneous unisons are reconciled by noteOn. Later attacks inherit the
  // remaining hold, so the two hands cannot prematurely release the same key.
  if(!densitySpanAdmits(OutPiano,result.begin,result.end,s))return {};
@@ -366,7 +367,8 @@ void renderColours(musicaltime::Tick time,const Settings& s,int offset,EventList
   MaterialScope scope(*this,output,{{composition::MaterialKind::colour,static_cast<uint32_t>(source),colours::notationFingerprint^uint64_t(source)},pianoColour.admitted&&output==OutPiano?pianoColour.begin:brassColour.origin,W().id});
   int endVelocity=static_cast<int>(std::lround(velocity*(1.f+.5f*s.layerIntensity[kOutputLayer[output]])));
   const int oldDensity=densityEmissionOutput;densityEmissionOutput=output;
-  noteOn(output,pitch,endVelocity,end,offset,out);densityEmissionOutput=oldDensity;extendOnly=oldExtend;
+  const bool longExpression=(output==OutHorns||output==OutLowBrass)&&function==articulation::Long&&end-time>=musicaltime::quarter;
+  noteOn(output,pitch,endVelocity,end,offset,out,false,false,longExpression);densityEmissionOutput=oldDensity;extendOnly=oldExtend;
   if(realization[output].admissions>admittedBefore){
    unsigned mask=output==OutPiano?pianoColour.cell->replaces:brassColour.score->takeover[output-OutPiano];
    if(output==OutPiano&&bass&&pianoColour.bass){colourBassOwned=true;mask|=12u;}

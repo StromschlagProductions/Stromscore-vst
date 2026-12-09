@@ -452,10 +452,10 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
   // Admit the newly entered preferred bass BEFORE inventing its held fallback.
   // Only an actually due, unswung attack (or an already sounding authored gate)
   // is performed here. The regular onset pass shares the same dispatch identity.
-  const unsigned earlyBass=morphShortLayerBass(s)?entered&(1u<<OutBassShort):0u;
+  const unsigned earlyBass=morphShortLayerBass(s)?(1u<<OutBassShort):0u;
   if(earlyBass){const auto saved=currentTiming;currentTiming=execution::Timing::groove;
    if(execution::coincides(performed(time,currentTiming),currentPerformanceQuarter))renderLayerFigures(time,p,s,offset,out,false,earlyBass);
-   renderLayerFigures(time,p,s,offset,out,true,earlyBass);currentTiming=saved;}
+   renderLayerFigures(time,p,s,offset,out,true,earlyBass&entered);currentTiming=saved;}
   renderLayerHarmony(time,p,s,offset,out);
   if(b->bassMode==1||b->bassMode==2)for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutBassLong)removeActive(i,offset,out);else ++i;
   if(b->bassMode==2&&on[kBass]&&layerOwns(OutBassShort,s)&&(entering||changing))layerEmit(OutBassShort,b->bassRegister+s.key+bassRoot(chordFor(p,kBass,s)),68,time+musicaltime::sixteenth,offset,s,out);

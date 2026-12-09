@@ -52,7 +52,7 @@ void finishStockHandover(const Settings& s,int offset,EventList& out,unsigned ad
 }
 // Reuse the existing carrier-transfer bits and physical claims. An Auto return
 // to a held performer needs a real entry at WECHSEL, even without new harmony.
-void prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings& s,int offset,EventList& out)
+unsigned prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings& s)
 {
     const int pad=choosePad(s),bass=chooseBass(s,p.phrase);
     const auto previousPad=observedStock[OutPadLong].material,previousBass=observedStock[OutBassLong].material;
@@ -69,7 +69,10 @@ void prepareStockHandover(musicaltime::Tick time,const Pos& p,const Settings& s,
     if(!bassAuto||(bass!=BassHeld&&bass!=BassPedal))musicalMorph.retire&=~8u;
     unsigned mask=0;if(on[kFlaeche]&&(musicalMorph.retire&4u))mask|=1u;
     if(on[kBass]&&!bassRest&&(musicalMorph.retire&8u))mask|=2u;
-    if(mask&&isChangePoint(p,s)){const bool saved=extendOnly;extendOnly=true;sustained(p,s,offset,out,true,mask);extendOnly=saved;}
+    // Choose the fallback now, but admit destination performers before emitting
+    // it. A real piano/bass takeover at this deadline must not get a zero-gate
+    // held fallback immediately beforehand. Leading rests still keep it alive.
+    return isChangePoint(p,s)?mask:0u;
 }
 
 int morphCorridor(const Settings& s,float& coordinate)const
@@ -122,10 +125,13 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
     struct Replacement {int output,pitch,velocity;musicaltime::Tick end;execution::Timing timing;};
     std::array<Replacement,kMaxActive> replacements{};int count=0;
     for(int i=0;i<numActive;){const auto a=active[i];
-        const bool sourceOwned=s.policy.layers.enabled&&(a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event);
+        const bool sourceOwned=a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event;
         // Independent source intentions are revalidated by their own existing
         // sequence/event consumer, never reduced to the lower component chord.
         if((a.out!=OutArp&&a.out!=OutCounter&&a.out!=OutMelody)||a.layerOwner||a.pedalOwner||sourceOwned){++i;continue;}
+        // The established foreground coordinator can end a countervoice at the
+        // very same deadline. Do not invent a replacement attack for that tail.
+        if(!on[kOutputLayer[a.out]]||(a.out==OutCounter&&!dialogueMayLead(p,s))){++i;continue;}
         const auto chord=chordFor(p,kOutputLayer[a.out],s);unsigned mask=0;
         if(a.out==OutArp){const auto& shape=kShapes[padType(chord.type,s.z)];for(int n=0;n<shape.n;++n)mask|=composition::pitchBit(s.key+chord.root+shape.iv[n]);}
         else mask=motifPitchMask(chord,s,a.out);
@@ -147,7 +153,7 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
 }
 
 // Called only at the existing unswung change deadline (or transport chase).
-bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
+bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false,bool* deferredForeground=nullptr)
 {
     if(s.customField){
         // HARMONIE HALTEN freezes the actually performed projection, not the
@@ -174,7 +180,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         // existing PPQ phase. Only the prepared colour intention changes.
         planValid=dispositionValid=false;authoredRhythmCache={};
         const auto p=locate(time);rememberHarmonicEntry(time,current,s,p.chordIdx);
-        reconcileMorphForeground(p,s,offset,out);
+        if(deferredForeground)*deferredForeground=true;else reconcileMorphForeground(p,s,offset,out);
         return true;
     }
     const bool firstInput=!musicalMorphPoint;
@@ -255,7 +261,7 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
     if(bassChanged){musicalMorph.bassEnteredAt=time;musicalMorph.bassLastAt.reset();}
     planValid=dispositionValid=false;authoredRhythmCache={};
     const auto p=locate(time);
-    if(harmonic){rememberHarmonicEntry(time,previous,s,p.chordIdx);reconcileMorphForeground(p,s,offset,out);
+    if(harmonic){rememberHarmonicEntry(time,previous,s,p.chordIdx);if(deferredForeground)*deferredForeground=true;else reconcileMorphForeground(p,s,offset,out);
         if(stockScope){const auto c=chordFor(p,kFlaeche,s);unsigned mask=0;const auto& shape=kShapes[padType(c.type,s.z)];
             for(int i=0;i<shape.n;++i)mask|=composition::pitchBit(s.key+c.root+shape.iv[i]);
             for(int i=0;i<numActive;){const auto& a=active[i];if(a.out==OutPadLong&&!a.pedalOwner&&!a.layerOwner&&!(composition::pitchBit(a.note)&mask)){removeActive(i,offset,out);continue;}++i;}

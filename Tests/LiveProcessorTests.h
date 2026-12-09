@@ -50,6 +50,7 @@ static int testLiveNeutrality(){
  for(int style=0;style<8;++style){
   StromscoreProcessor plain,linked;FakeHost a,b;a.numerator=b.numerator=4;a.denominator=b.denominator=4;
   auto setup=[&](StromscoreProcessor& p,FakeHost& host){p.setPlayHead(&host);p.prepareToPlay(48000,512);setParam(p,"komponist",style);setParam(p,"aufbau",0);setParam(p,"faerbung",.45f);setParam(p,"intensitaet",.8f);setParam(p,"unruhe",.65f);setParam(p,"swing",.6f);setParam(p,"dynamikCc",1);setParam(p,"melodie",1);};setup(plain,a);setup(linked,b);linked.setLiveEnabled(true,dir);
+  CHECK(linked.liveState()["version"].toString()==juce::String(PLUGIN_VERSION_TEXT));
   // An authenticated real TCP peer observes without issuing any commands.
   for(int n=0;!linked.liveDescriptor().existsAsFile()&&n<200;++n)juce::Thread::sleep(5);
   CHECK(linked.liveDescriptor().existsAsFile());const auto descriptor=juce::JSON::parse(linked.liveDescriptor().loadFileAsString());

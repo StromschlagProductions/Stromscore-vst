@@ -118,7 +118,7 @@ jobs:
         if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'dev_gui'
         run: >-
           cmake --build build --config Release --parallel 2 --target
-          Stromscore_VST3 ProcessorTests ArticulationTests OrchestralColoursTests AlternativeTests AutonomyTests
+          Stromscore_VST3 ProcessorTests ArticulationTests OrchestralColoursTests MusicalRefinementTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
           MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests AmericanaTests QualityRevisionTests HarmonicSpanTests DrumTests
 
@@ -126,7 +126,7 @@ jobs:
       # still compile the real plugin and run processor, export, state and GUI gates.
       - name: GUI-DEV-Plugin und zugehoerige Prozessorpruefungen bauen
         if: env.TARGETED_DEV == 'true' && inputs.test_scope == 'dev_gui'
-        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests ArticulationTests OrchestralColoursTests
+        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests ArticulationTests OrchestralColoursTests MusicalRefinementTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -156,11 +156,11 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Articulations|Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|OrchestralColours|OrchestralColoursData|Processor(Articulations|Colours|ColoursGui|ColoursExport|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
-          $expected = 91
+          $filter = '^(MusicalRefinement|Articulations|Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|OrchestralColours|OrchestralColoursData|Processor(Articulations|Colours|ColoursGui|ColoursExport|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
+          $expected = 92
           if ("${{ inputs.test_scope }}" -eq "dev_gui") {
-            $filter = '^(Articulations|OrchestralColours|OrchestralColoursData|Processor(Articulations|Colours|ColoursGui|ColoursExport|Drums|DrumGui|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|CcOutput|Live|Expression|Revision11Gui))$'
-            $expected = 25
+            $filter = '^(MusicalRefinement|Articulations|OrchestralColours|OrchestralColoursData|Processor(Articulations|Colours|ColoursGui|ColoursExport|Drums|DrumGui|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|CcOutput|Live|Expression|Revision11Gui))$'
+            $expected = 26
           }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
