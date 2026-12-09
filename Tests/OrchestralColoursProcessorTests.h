@@ -1,23 +1,38 @@
 // Actual processor/GUI integration, not forced catalog playback.
 static int testOrchestralColoursGui(const char* directory){
- auto p=std::make_unique<StromscoreProcessor>();p->prepareToPlay(48000,64);
- std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());editor->setVisible(true);
- auto find=[&](const juce::String& id){juce::Component* result=nullptr;std::function<void(juce::Component&)> scan=[&](auto& c){if(c.getComponentID()==id)result=&c;for(auto* child:c.getChildren())scan(*child);};scan(*editor);return result;};
- auto* page=dynamic_cast<juce::Button*>(find("colour-page"));auto* base=dynamic_cast<juce::Button*>(find("basis-page"));auto* master=dynamic_cast<juce::Button*>(find("colour-palette"));CHECK(page&&base&&master);
- std::vector<float> before;for(auto* parameter:p->getParameters())before.push_back(parameter->getValue());
- auto click=[&](juce::Button& b){if(b.onClick)b.onClick();juce::Timer::callPendingTimersSynchronously();};
- click(*page);CHECK(page->getToggleState());
- for(int i=0;i<4;++i){auto* field=find("colour-field-"+juce::String(i+1));auto* enabled=find("colour-enabled-"+juce::String(i+1));CHECK(field&&enabled&&field->isVisible());CHECK(field->getWidth()==287);CHECK(field->getRight()<=1200);}
- for(int i=0;i<11;++i){auto* tile=find("role-overview-"+juce::String(i));CHECK(tile&&tile->isVisible());CHECK(tile->getHeight()==36);CHECK(tile->getBottom()<=StromscoreProcessor::kUiHeight);}
- for(int i=0;i<int(before.size());++i)CHECK(before[i]==p->getParameters()[i]->getValue());
- CHECK(!p->currentSettings().colours);
- if(directory){auto path=juce::File(juce::String(directory));path.createDirectory();auto snapshot=editor->createComponentSnapshot(editor->getLocalBounds(),true,1.f);juce::FileOutputStream stream(path.getChildFile("colours-dark.png"));CHECK(juce::PNGImageFormat().writeImageToStream(snapshot,stream));}
- // The same page is rendered in both existing themes, not a new theme system.
- if(directory){juce::MemoryBlock themed;p->getStateInformation(themed);auto xml=juce::AudioProcessor::getXmlFromBinary(themed.getData(),int(themed.getSize()));CHECK(xml);xml->setAttribute("theme",1);juce::MemoryBlock data;juce::AudioProcessor::copyXmlToBinary(*xml,data);auto light=std::make_unique<StromscoreProcessor>();light->setStateInformation(data.getData(),int(data.getSize()));std::unique_ptr<juce::AudioProcessorEditor> view(light->createEditor());view->setVisible(true);std::function<void(juce::Component&)> scan=[&](auto& c){if(c.getComponentID()=="colour-page")if(auto* b=dynamic_cast<juce::Button*>(&c))if(b->onClick)b->onClick();for(auto* child:c.getChildren())scan(*child);};scan(*view);auto snapshot=view->createComponentSnapshot(view->getLocalBounds(),true,1.f);juce::FileOutputStream stream(juce::File(juce::String(directory)).getChildFile("colours-light.png"));CHECK(juce::PNGImageFormat().writeImageToStream(snapshot,stream));}
- click(*base);for(int i=0;i<int(before.size());++i)CHECK(before[i]==p->getParameters()[i]->getValue());
- setParam(*p,"orchestralColours",1);setParam(*p,"colourEnabled1",1);setParam(*p,"kanal10",13);setParam(*p,"intensitaet7",.25f);setParam(*p,"umfang8",1);setParam(*p,"tief8",21);setParam(*p,"hoch8",108);setParam(*p,"oct7",3);
- juce::MemoryBlock state;p->getStateInformation(state);auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));const auto settings=restored->currentSettings();CHECK(settings.colours&&settings.colourEnabled[0]&&settings.channel[stromscore::OutPiano]==14);CHECK(settings.octave[stromscore::kPiano]==1&&settings.rangeLo[7]==21&&settings.rangeHi[7]==108&&settings.rangeOn[7]);CHECK(std::abs(settings.layerIntensity[stromscore::kPiano]-.25f)<.00001f);
- std::cout<<"Colour pages: UI only, all 11 overview groups, bounds, defaults and state roundtrip passed\n";return 0;
+ auto& prefs=StromscoreUiPreferences::instance();const bool previous=prefs.sceneExpanded();prefs.setSceneExpanded(false);
+ int snapshots=0;
+ for(int theme=0;theme<2;++theme){auto p=std::make_unique<StromscoreProcessor>();p->uiTheme.store(theme);p->prepareToPlay(48000,64);
+  std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());editor->setVisible(true);
+  auto find=[&](const juce::String& id){return drumFind(*editor,id);};
+  auto button=[&](const char* id){auto* b=dynamic_cast<juce::Button*>(find(id));CHECK(b&&b->onClick);return b;};
+  auto click=[](juce::Button& b){b.onClick();};
+  auto* page=button("colour-page");auto* base=button("basis-page");auto* fold=button("scene-fold");CHECK(find("scene-finish"));
+  std::vector<float> before;for(auto* parameter:p->getParameters())before.push_back(parameter->getValue());
+  for(bool expanded:{false,true}){if(prefs.sceneExpanded()!=expanded)click(*fold);
+   CHECK(editor->getHeight()==(expanded?724:664));CHECK(prefs.sceneExpanded()==expanded);
+   juce::PropertiesFile::Options options;juce::PropertiesFile disk(prefs.file(),options);CHECK(disk.getBoolValue("sceneExpanded",false)==expanded);
+   CHECK(find("fahrtStart")->isVisible()==expanded);CHECK(find("scene-finish")->isVisible());
+   for(bool colour:{false,true}){click(colour?*page:*base);CHECK(page->getToggleState()==colour);const int height=editor->getHeight();click(colour?*page:*base);CHECK(editor->getHeight()==height);
+    auto* detail=find(colour?"colour-field-1":"instrument-detail-1");CHECK(detail&&detail->isVisible());
+    for(int i=0;i<11;++i){auto* tile=find("role-overview-"+juce::String(i));CHECK(tile&&tile->isVisible());CHECK(tile->getHeight()==36&&tile->getY()>page->getBottom()&&tile->getBottom()<detail->getY());}
+    for(int i=0;i<10;++i){auto* field=find("instrument-detail-"+juce::String(i+1));if(!field&&i>=6)field=find("colour-field-"+juce::String(i-5));CHECK(field);
+     for(auto* child:field->getChildren())if(auto* b=dynamic_cast<juce::Button*>(child))CHECK(b->getButtonText()!="M"&&b->getButtonText()!="S");
+     for(auto* child:field->getChildren())if(child->isVisible())CHECK(field->getLocalBounds().contains(child->getBounds()));
+    }
+    for(int width:{1200,960}){editor->setSize(width,juce::roundToInt(width*(expanded?724.:664.)/1200.));
+     if(directory){juce::File folder(juce::String::fromUTF8(directory));folder.createDirectory();const auto name=juce::String(theme?"light-":"dark-")+(colour?"colours-":"basis-")+(expanded?"expanded-":"collapsed-")+juce::String(width)+".png";juce::FileOutputStream stream(folder.getChildFile(name));CHECK(stream.setPosition(0)&&stream.truncate().wasOk());CHECK(juce::PNGImageFormat().writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),stream));++snapshots;}
+    }editor->setSize(1200,expanded?724:664);
+   }
+  }
+  for(int i=0;i<int(before.size());++i)CHECK(before[i]==p->getParameters()[i]->getValue());CHECK(!p->currentSettings().colours);
+  // Preference is personal; a fresh instance sees it, no APVTS parameter exists.
+  auto second=std::make_unique<StromscoreProcessor>();std::unique_ptr<juce::AudioProcessorEditor> next(second->createEditor());CHECK(next->getHeight()==724);CHECK(!second->apvts.getParameter("sceneExpanded"));
+  setParam(*p,"orchestralColours",1);setParam(*p,"colourEnabled1",1);setParam(*p,"kanal10",13);setParam(*p,"intensitaet7",.25f);setParam(*p,"umfang8",1);setParam(*p,"tief8",21);setParam(*p,"hoch8",108);setParam(*p,"oct7",3);
+  juce::MemoryBlock state;p->getStateInformation(state);auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));const auto settings=restored->currentSettings();CHECK(settings.colours&&settings.colourEnabled[0]&&settings.channel[stromscore::OutPiano]==14);CHECK(settings.octave[stromscore::kPiano]==1&&settings.rangeLo[7]==21&&settings.rangeHi[7]==108&&settings.rangeOn[7]);CHECK(std::abs(settings.layerIntensity[stromscore::kPiano]-.25f)<.00001f);CHECK(prefs.sceneExpanded());
+  prefs.setSceneExpanded(false);
+ }
+ prefs.setSceneExpanded(previous);std::cout<<"Compact UI: pages/fold/size/theme preserve all musical parameters; one M/S owner; 664/724 height; personal persistence and state roundtrip; "<<snapshots<<" actual snapshots passed\n";return 0;
 }
 static int testOrchestralColoursProcessor(){
  using namespace stromscore;

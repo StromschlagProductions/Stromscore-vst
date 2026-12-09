@@ -53,3 +53,9 @@ Aktueller tatsächlicher Prozessor: 22 Live-/SMF-Export-Vergleiche (elf Stile, g
 B06 wird jetzt im gezielten Zwölf-Tonarten-Test tatsächlich zugelassen (14 unterschiedliche vorbereitete Blechkontexte insgesamt erreicht). Eine lokale Dichtezulassung verwendet die tatsächlich beteiligte hörbare Blechsektion, damit bewusste individuelle Intensitätsanhebung auch bei einem Satz ohne Hornpart ihren Vorrang behält. Kein Einfluss auf Palette AUS.
 
 Noch offen: Abschluss-Regression/aktuelle Sanitizer-Prüfung, aktuelle exakte Referenzrenderings, vollständige Performance-Matrix und geprüfter Windows-Build.
+
+## Ergänzender GUI-Auftrag
+
+Verbindliche Vorgabe unverändert unter GUI_AUFTRAG.md archiviert. Umsetzung: globale Instrumentenleiste direkt unter Seitenwahl, keine M/S-/Aktivitätsduplikate in Detailkästen und nur eine Parameterbindung pro M/S. Inhaltshöhen 148/176/204 Pixel, gleiche 24-Pixel-Bedienelemente mit vier Pixeln Abstand. Persönliches SZENE/FAHRT-Aufklappen außerhalb APVTS, neue Installation eingeklappt. Status und ein einziges „Szene beenden“ bleiben in der Kopfzeile erreichbar. Logisches Normalfenster 1200×664 eingeklappt / 1200×724 aufgeklappt; Seitenwechsel stabil, gespeicherte Breite/Skalierung bleiben maßgeblich. Größere Drum-/CUSTOM-Editoren bekommen bei Bedarf mindestens 712 Pixel Höhe und die globale Leiste oberhalb ihrer Bedienfläche.
+
+Die musikalischen Generatorquellen sind seit e74a835 unverändert. Ein früherer Windows-Lauf prüft diesen musikalischen Stand; er ist noch kein Abschlussbuild der nachgereichten GUI. Die neue Oberfläche wird gerade gebaut; 16 tatsächliche Ansichten (Seiten × Faltung × Themes × 1200/960 Pixel Breite) und Neutralität aller APVTS-Werte werden gezielt geprüft. Noch keine visuelle Abnahme dieses kompakten Entwurfs behauptet.

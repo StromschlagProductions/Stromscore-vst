@@ -305,27 +305,13 @@ void LayerView::paint (juce::Graphics& g)
 
     g.setColour (active ? accent : dim);
     g.setFont (juce::FontOptions (12.0f, juce::Font::bold));
-    g.drawFittedText (title, 12, 8, (int) r.getWidth() - 100, 16, juce::Justification::centredLeft, 1, 0.75f);
-
-    // Lampe(n) rechts neben Solo: ein Punkt je Ausgang
-    for (int i = 0; i < numLamps; ++i)
-    {
-        const float d = numLamps == 1 ? 12.0f : 9.0f;
-        const juce::Rectangle<float> lamp (numLamps == 1 ? r.getWidth() - 26.0f : r.getWidth() - 31.0f + (float) i * 11.0f, 16.0f - d * 0.5f, d, d);
-        g.setColour (line);
-        g.fillEllipse (lamp);
-        if (activity[i] > 0.02f)
-        {
-            g.setColour (accent.withAlpha (juce::jlimit (0.0f, 1.0f, activity[i])));
-            g.fillEllipse (lamp);
-        }
-    }
+    g.drawFittedText (title, 12, 8, (int) r.getWidth() - (index>=stromscore::kPiano?76:24), 16, juce::Justification::centredLeft, 1, 0.75f);
 
     g.setColour (active ? text : dim);
     g.setFont (juce::FontOptions (11.5f));
     for (int i = 0; i < 4; ++i)
-        if (rowLabel[i].isNotEmpty())
-            g.drawFittedText (rowLabel[i], 12, 34 + i * 28, kLabelW, 24, juce::Justification::centredLeft, 1, 0.8f);
+        if (rowLabel[i].isNotEmpty()&&rowY[i]>=0)
+            g.drawFittedText (rowLabel[i], 12, rowY[i], kLabelW, 24, juce::Justification::centredLeft, 1, 0.8f);
 }
 
 // ---------------------------------------------------------------- Tonumfang
@@ -867,10 +853,11 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
 StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEditor (&p), processor (p), customView(p), drumsView(p)
 {
     addAndMakeVisible (content);
+    sceneExpanded=StromscoreUiPreferences::instance().sceneExpanded();
     setResizable (true, true);
-    setResizeLimits (kBaseW / 2, kBaseH / 2, kBaseW * 3, kBaseH * 3);
+    setResizeLimits (kBaseW / 2, logicalHeight() / 2, kBaseW * 3, logicalHeight() * 3);
     if (auto* c = getConstrainer())
-        c->setFixedAspectRatio ((double) kBaseW / (double) kBaseH);
+        c->setFixedAspectRatio ((double) kBaseW / (double) logicalHeight());
 
     logo = juce::ImageCache::getFromMemory (BinaryData::logo_png, BinaryData::logo_pngSize);
     theme = processor.uiTheme.load() == 1 ? lightTheme() : darkTheme();
@@ -1044,7 +1031,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         auto& lv = layers[i];
         const juce::String n (i + 1);
         lv.title = u8 (kLayerTitle[i]);
-        lv.index = i;
+        lv.index = i;lv.setComponentID("instrument-detail-"+juce::String(i+1));
         const bool two = i == stromscore::kFlaeche || i == stromscore::kBass || i == stromscore::kAkzent;
         lv.numLamps = two ? 2 : 1;
         lv.setTooltip (u8 (kLayerTip[i]));
@@ -1095,14 +1082,6 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
             lv.rangeButton2.onClick = [this] { showRangePanel (5); };
         }
 
-        lv.muteButton.setButtonText ("M");
-        lv.soloButton.setButtonText ("S");
-        lv.soloButton.setClickingTogglesState (true);
-        lv.muteButton.setClickingTogglesState (true);
-        lv.soloButton.setTooltip (u8 ("Solo: nur diese Ebene spielt (mehrere Ebenen können gleichzeitig solo sein)."));
-        lv.muteButton.setTooltip (u8 ("Mute: diese Ebene schweigt."));
-        soloAttachment[i] = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "solo" + n, lv.soloButton);
-        muteAttachment[i] = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "mute" + n, lv.muteButton);
         lv.intensity.setSliderStyle (juce::Slider::LinearBar);
         lv.intensity.setTextValueSuffix ("");
         intensityAttachment[i] = std::make_unique<APVTS::SliderAttachment> (processor.apvts, "intensitaet" + n, lv.intensity);
@@ -1161,7 +1140,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     melody.legatoButton.setTooltip(u8("Eigene Melodie-Phrasierung: gebundene Gates bei Legato, sonst kurze Abstaende. Monophones Ziel: keine zusaetzlichen Notenueberlappungen."));
     melody.motifButton.setTooltip(u8("An: gespeichertes Motiv mit Wiederkehr und Variation. Aus: harmonische Linie ohne gezielte Motivwiederkehr."));
     melodyEnabledButton.setComponentID("melodie");
-    melodyEnabledButton.setButtonText("Aktiv");melodyEnabledButton.setClickingTogglesState(true);melody.addAndMakeVisible(melodyEnabledButton);
+    melodyEnabledButton.setButtonText("Aktiv");melodyEnabledButton.setClickingTogglesState(true);melody.addAndMakeVisible(melodyEnabledButton);melody.extraControl=&melodyEnabledButton;
     melodyAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"melodie",melodyEnabledButton);
     melodyLegatoAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"melodieLegato",melody.legatoButton);
     melodyMotifAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"melodieMotiv",melody.motifButton);
@@ -1296,6 +1275,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     layers[2].combo2.setTooltip (u8 ("Tempo des Arps. Auto: ruhig Viertel, mittel Achtel, aufgewühlt Sechzehntel."));
     for (auto& lv : layers) lv.resized();
 
+    themeButton.setComponentID("theme-button");
     themeButton.onClick = [this]
     {
         theme = theme.dark ? lightTheme() : darkTheme();
@@ -1346,6 +1326,10 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     paletteButton.setClickingTogglesState(true);paletteAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"orchestralColours",paletteButton);
     paletteButton.setTooltip(u8("Gesamte Orchestral-Colours-Palette freigeben. AUS erhält die bisherige Komposition; individuelle Einstellungen bleiben gespeichert."));
 
+    content.addAndMakeVisible(sceneFoldButton);sceneFoldButton.setComponentID("scene-fold");
+    sceneFoldButton.setTooltip(u8("SZENE / FAHRT ein- oder ausklappen. Nur Ansicht; laufende Szene und Fahrt bleiben unverändert. Persönliche Einstellung für alle Instanzen."));
+    sceneFoldButton.onClick=[this]{setSceneExpanded(!sceneExpanded);};
+    finishButton.setComponentID("scene-finish");
     // Reparent the existing body without changing any control's coordinates.
     std::vector<juce::Component*> body;
     for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
@@ -1360,7 +1344,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     rememberButton.setTooltip(u8("Die zuletzt tatsächlich gehörte Spielart sichern. Frühere Spielarten können im Custom Builder gewählt werden."));
     rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setToggleState(ok,juce::dontSendNotification);rememberFeedback=45;rememberButton.setTooltip(ok?u8("Spielart gemerkt. Im Custom Builder platzieren."):u8("Noch keine gehörte Spielart verfügbar. Wiedergabe oder Vorhören starten."));};
     content.addChildComponent(customView);customView.onClose=[this]{customView.setVisible(false);setDrumView(false);};
-    builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);};
+    builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);resizeForLayout();};
     const char* overviewNames[]={"FLÄCHE","BASS","ARP","AKZENTE","GEGENSTIMME","MELODIE","PIANO","HORNS","TRUMPETS","LOW BRASS","DRUMS"};
     for(int i=0;i<11;++i){auto& tile=overview[i];tile.title=u8(overviewNames[i]);tile.setComponentID("role-overview-"+juce::String(i));content.addAndMakeVisible(tile);
         tile.lamps=(i==0||i==1||i==3)?2:1;
@@ -1369,12 +1353,14 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     overview[10].mute.setVisible(false);overview[10].solo.setVisible(false);overview[10].addAndMakeVisible(drumMuteButton);overview[10].addAndMakeVisible(drumSoloButton);
     drumsLabel.setVisible(false);drumLamp.setVisible(false);
     setColourPage(false);
+    setSceneExpanded(sceneExpanded,false);
     setDrumView(false);
     updateInterpretationStatus();
+    updateSceneStatus();
     applyTheme();
     const int savedW = processor.uiWidth.load();
     const int restoredW = juce::jlimit (kBaseW / 2, kBaseW * 3, savedW);
-    setSize (restoredW, juce::roundToInt ((float) restoredW * (float) kBaseH / (float) kBaseW));
+    setSize (restoredW, juce::roundToInt ((float) restoredW * (float) logicalHeight() / (float) kBaseW));
     sizeReady = true;
     startTimerHz (30);
 }
@@ -1385,12 +1371,29 @@ void StromscoreEditor::setColourPage(bool colours)
     for(int i=0;i<stromscore::kNumLayers;++i)layers[i].setVisible((i>=stromscore::kPiano)==colours);
 }
 
+int StromscoreEditor::logicalHeight()const
+{return drumsView.isVisible()||customView.isVisible()?std::max(712,kBaseH+(sceneExpanded?60:0)):kBaseH+(sceneExpanded?60:0);}
+void StromscoreEditor::resizeForLayout()
+{
+    const int height=logicalHeight();setResizeLimits(kBaseW/2,height/2,kBaseW*3,height*3);
+    if(auto* c=getConstrainer())c->setFixedAspectRatio(double(kBaseW)/height);
+    if(sizeReady){setSize(getWidth(),juce::roundToInt(float(getWidth())*height/kBaseW));resized();}
+}
+void StromscoreEditor::setSceneExpanded(bool expanded,bool persist)
+{
+    sceneExpanded=expanded;if(persist)StromscoreUiPreferences::instance().setSceneExpanded(expanded);
+    sceneFoldButton.setButtonText(expanded?u8("▾ SZENE / FAHRT"):u8("▸ SZENE / FAHRT"));
+    for(auto* c:std::initializer_list<juce::Component*>{&sceneLabel,&driveLabel,&entryLabel,&lengthLabel,&endLabel,&startLabel,&durLabel,&curveLabel,&sceneButton,&driveButton,&diceButton,&buildBox,&entryBox,&lengthBox,&endBox,&startBox,&durBox,&curveBox,&hardness})c->setVisible(expanded);
+    resizeForLayout();
+}
+
 void StromscoreEditor::setDrumView(bool visible)
 {
     customView.setVisible(false);musicBody.setVisible(!visible);drumsView.setVisible(visible);
     drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
     if(visible){drumsView.refresh();drumsView.toFront(false);}
+    resizeForLayout();
 }
 
 void StromscoreEditor::updateInterpretationStatus()
@@ -1563,8 +1566,10 @@ void StromscoreEditor::timerCallback()
     if (ccButton.getToggleState() != ccEnabled) ccButton.setToggleState (ccEnabled, juce::dontSendNotification);
     const bool wantsDark = processor.uiTheme.load() != 1;
     if (theme.dark != wantsDark) { theme = wantsDark ? darkTheme() : lightTheme(); applyTheme(); }
+    if(sceneExpanded!=StromscoreUiPreferences::instance().sceneExpanded())setSceneExpanded(StromscoreUiPreferences::instance().sceneExpanded(),false);
     const int width = processor.uiWidth.load();
-    if (getWidth() != width) setSize (width, juce::roundToInt ((float) width * kBaseH / kBaseW));
+    const int wantedHeight=juce::roundToInt(float(width)*logicalHeight()/kBaseW);
+    if(getWidth()!=width||getHeight()!=wantedHeight)setSize(width,wantedHeight);
 
     // Akkord-Anzeige
     const int w = processor.wendung.load();
@@ -1659,11 +1664,11 @@ void StromscoreEditor::timerCallback()
     static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody, stromscore::OutPiano, stromscore::OutHorns, stromscore::OutTrumpets, stromscore::OutLowBrass };
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
-        auto& lv = layers[i];
+        auto& lv = layers[i];auto& tile=overview[i];
         for (int c = 0; c < lv.numLamps; ++c)
         {
             const float a = processor.activity[firstOut[i] + c].exchange (0.0f);
-            lv.activity[c] = std::max (a, lv.activity[c] * 0.88f);
+            tile.activity[c] = std::max (a, tile.activity[c] * 0.88f);
         }
         lv.active = stromscore::Generator::layerActive (s, i);
         const bool anySolo=stromscore::hasSolo(s);
@@ -1686,7 +1691,7 @@ void StromscoreEditor::timerCallback()
         }
         if (lv.entry != entry) { lv.entry = entry; lv.intensity.updateText(); }
         lv.repaint();
-        auto& tile=overview[i];for(int c=0;c<lv.numLamps;++c)tile.activity[c]=lv.activity[c];tile.repaint();
+        tile.repaint();
     }
     overview[10].activity[0]=drumLamp.activity;overview[10].repaint();
     pad.repaint();   // der Unruhe-Ring zappelt
@@ -1746,6 +1751,7 @@ void StromscoreEditor::updateSceneStatus()
     else compact="T " + juce::String(bar+1);
     if(s.sceneBars>0)compact<<u8(" · ")<<s.sceneBars<<" T, Rest "<<std::max(0,s.sceneBars-std::max(0,bar));
     else compact<<u8(" · unbegrenzt");
+    if(bar<0&&s.scene)compact<<u8(" · Aufbau an");
     if(bar>=0&&s.scene&&bar<s.buildBars)compact<<u8(" · Aufbau bis ")<<s.buildBars;
     if(s.drive){const float progress=processor.driveProgress.load();if(bar<0)compact<<u8(" · Fahrt bereit");
         else if(progress<0||processor.publishedDriveGeneration.load()!=processor.driveGeneration.load())compact<<u8(" · Fahrt ab T ")<<((processor.driveFromLive.load()>=0?processor.driveFromLive.load():s.driveFrom)+1);
@@ -1885,6 +1891,8 @@ void StromscoreEditor::paint (juce::Graphics& g)
         g.drawText ("f", (int) (x0 + 49.0f), (int) (y0 + 18.0f), 12, 16, juce::Justification::centred);
     }
 
+    if(!musicBody.isVisible())return;
+
     // Obere Karte
     g.setColour (theme.panel);
     g.fillRoundedRectangle (12.0f, 76.0f, (float) W - 24.0f, 244.0f, 8.0f);
@@ -1895,25 +1903,26 @@ void StromscoreEditor::paint (juce::Graphics& g)
 
     // Szene und Fahrt
     g.setColour (theme.panel);
-    g.fillRoundedRectangle (12.0f, 330.0f, (float) W - 24.0f, 84.0f, 8.0f);
+    g.fillRoundedRectangle (12.0f, 330.0f, (float) W - 24.0f, sceneExpanded?88.0f:28.0f, 8.0f);
     g.setColour (theme.line);
-    g.drawRoundedRectangle (12.5f, 330.5f, (float) W - 25.0f, 83.0f, 8.0f, 1.0f);
-    g.fillRect (24.0f, 371.5f, (float) W - 48.0f, 1.0f);
+    g.drawRoundedRectangle (12.5f, 330.5f, (float) W - 25.0f, sceneExpanded?87.0f:27.0f, 8.0f, 1.0f);
+
 }
 
 void StromscoreEditor::resized()
 {
     if (sizeReady)
         processor.uiWidth.store (getWidth());
-    uiScale = std::min ((float) getWidth() / kBaseW, (float) getHeight() / kBaseH);
+    const int height=logicalHeight();
+    uiScale = std::min ((float) getWidth() / kBaseW, (float) getHeight() / height);
     content.setTransform (juce::AffineTransform::scale (uiScale));
-    content.setBounds (0, 0, kBaseW, kBaseH);
+    content.setBounds (0, 0, kBaseW, height);
     repaint();
 
     const int w = kBaseW;
-    musicBody.setBounds(0,0,kBaseW,kBaseH);
-    drumsView.setBounds(0,64,kBaseW,616);
-    customView.setBounds(0,64,kBaseW,616);
+    musicBody.setBounds(0,0,kBaseW,height);
+    drumsView.setBounds(0,116,kBaseW,height-128);
+    customView.setBounds(0,116,kBaseW,height-128);
     rememberButton.setBounds(24,80,94,20);builderButton.setBounds(124,80,108,20);
     // Kopfzeile: CC-Knopf klein links neben dem Look-Schalter
     helpButton.setBounds (w - 44, 18, 30, 28);
@@ -1921,7 +1930,7 @@ void StromscoreEditor::resized()
     const int ccX = std::max (juce::roundToInt (subtitleEnd() + 12.0f + kSymbolW + 14.0f), w - 150 - 8 - 150);
     ccButton.setBounds (ccX, 18, w - 150 - 8 - ccX, 28);
     drumButton.setBounds(ccX-134,18,126,28);
-    helpScroll.setBounds (12, 76, w - 24, kBaseH - 88);
+    helpScroll.setBounds (12, 76, w - 24, height - 88);
     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
 
     // Stimmungsfeld, darunter Unruhe
@@ -1960,30 +1969,29 @@ void StromscoreEditor::resized()
 
     // Szene (obere Zeile) und Fahrt (untere Zeile)
     {
-        const int y1 = 340, y2 = 381, h = 24;
+        const int y1 = 362, y2 = 390, h = 24;
+        sceneFoldButton.setBounds(22,332,218,24);finishButton.setBounds(1054,332,124,24);
         sceneLabel.setBounds (22, y1, 58, h);
         sceneButton.setBounds(80,y1,60,h);buildBox.setBounds(144,y1,64,h);
         entryLabel.setBounds(214,y1,44,h);entryBox.setBounds(256,y1,112,h);
         diceButton.setBounds(372,y1,82,h);hardness.setBounds(462,y1,110,h);
         lengthLabel.setBounds(580,y1,36,h);lengthBox.setBounds(616,y1,98,h);
-        finishButton.setBounds(720,y1,132,h);endLabel.setBounds(0,0,0,0);endBox.setBounds(858,y1,118,h);
+        endLabel.setBounds(0,0,0,0);endBox.setBounds(720,y1,118,h);
         driveLabel.setBounds(22,y2,54,h);driveButton.setBounds(76,y2,60,h);
         startLabel.setBounds(144,y2,36,h);startBox.setBounds(180,y2,68,h);
         durLabel.setBounds(256,y2,40,h);durBox.setBounds(296,y2,68,h);
         curveLabel.setBounds(372,y2,36,h);curveBox.setBounds(408,y2,116,h);
-        // Match title, M, S and the single lamp of the melody box below exactly.
-        const int melodyX=12+static_cast<int>(stromscore::kMelodie)*197;
-        sceneStatus.setBounds(536,y2,melodyX+4-536,h);
-        sceneStatus.setBounds(536,y2,w-548,h);
+        sceneStatus.setBounds(sceneExpanded?536:252,sceneExpanded?y2:332,sceneExpanded?w-548:790,h);
     }
 
     // Ebenen
-    basisPageButton.setBounds(12,424,180,26);colourPageButton.setBounds(200,424,234,26);paletteButton.setBounds(970,424,218,26);
-    for(int i=0;i<stromscore::kNumBaseLayers;++i)layers[i].setBounds(12+i*197,460,188,220);
-    for(int i=0;i<4;++i)layers[stromscore::kPiano+i].setBounds(12+i*296,460,287,220);
-    for(int i=0;i<11;++i)overview[i].setBounds(12+i*107,688,102,36);
+    const int tabsY=sceneExpanded?428:368,barY=tabsY+34,detailY=barY+46;
+    basisPageButton.setBounds(12,tabsY,180,26);colourPageButton.setBounds(200,tabsY,234,26);paletteButton.setBounds(970,tabsY,218,26);
+    for(int i=0;i<stromscore::kNumBaseLayers;++i)layers[i].setBounds(12+i*197,detailY,188,layers[i].detailHeight());
+    for(int i=0;i<4;++i)layers[stromscore::kPiano+i].setBounds(12+i*296,detailY,287,layers[stromscore::kPiano+i].detailHeight());
+    const int overviewY=drumsView.isVisible()||customView.isVisible()?72:barY;
+    for(int i=0;i<11;++i)overview[i].setBounds(12+i*107,overviewY,102,36);
     drumMuteButton.setBounds(52,15,22,18);drumSoloButton.setBounds(77,15,22,18);
-    melodyEnabledButton.setBounds(12,90,164,24);
     if (slots.isVisible()) slots.toFront (false);
     helpScroll.toFront (false);
 }

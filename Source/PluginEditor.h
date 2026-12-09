@@ -176,7 +176,7 @@ private:
     int dragAxis = -1;
 };
 
-// Ein Kasten pro Ebene. Kopfzeile: Name, Mute, Solo (wie in Studio One), Lampe (bei zwei Ausgaengen zwei Punkte).
+// Instrument detail only. Mute/Solo and activity have one global presentation.
 // Darunter Zeilen mit Beschriftung links: MIDI-Kanal (Flaeche und Bass: lang und kurz, Akzent: Tupfer und Stich,
 // je mit eigenem Tonumfang), Muster, Tempo (Arp), Legato (Gegenstimme), "folgt / bleibt", Intensitaet, Oktave und Umfang.
 class LayerView : public juce::Component, public juce::SettableTooltipClient
@@ -184,7 +184,7 @@ class LayerView : public juce::Component, public juce::SettableTooltipClient
 public:
     LayerView()
     {
-        for (auto* c : std::initializer_list<juce::Component*> { &muteButton, &soloButton, &intensity, &octBox, &chanBox[0] }) addAndMakeVisible (c);
+        for (auto* c : std::initializer_list<juce::Component*> { &intensity, &octBox, &chanBox[0] }) addAndMakeVisible (c);
         for (auto* c : std::initializer_list<juce::Component*> { &chanBox[1], &rangeButton, &rangeButton2, &followButton, &legatoButton, &motifButton, &combo1, &combo2 })
             addChildComponent (c);
     }
@@ -193,38 +193,35 @@ public:
     juce::String rowLabel[4];           // Beschriftungen der Zeilen 1 ... 4
     int index = 0, numLamps = 1;
     bool active = true;
-    float activity[2] {};
-    juce::TextButton soloButton, muteButton, followButton, rangeButton, rangeButton2, legatoButton, motifButton;
+    juce::TextButton followButton, rangeButton, rangeButton2, legatoButton, motifButton;
     juce::Slider intensity;
     juce::ComboBox combo1, combo2, octBox, chanBox[2];
     juce::Label fixedArticulation,autoLabel;
     void paint (juce::Graphics& g) override;
+    juce::Component* extraControl=nullptr;
+    int rowY[4]={-1,-1,-1,-1};
+    int detailHeight()const{return index==stromscore::kGegenstimme?148:index==stromscore::kMelodie||index>=stromscore::kPiano?176:204;}
     void resized() override
     {
-        const int w = getWidth();
-        const int cx = kLabelW + 14, cw = w - cx - 12;   // Spalte der Bedienelemente
-        auto row = [] (int i) { return 34 + i * 28; };
-        muteButton.setBounds (w - 82, 6, 22, 20);
-        soloButton.setBounds (w - 57, 6, 22, 20);
-        const bool accent = index == stromscore::kAkzent;
-        chanBox[0].setBounds (cx, row (0), cw, 24);
-        chanBox[1].setBounds (cx, row (accent ? 2 : 1), cw, 24);
-        if (accent)   // Akzent: Tupfer und Stich je mit eigener Zeile fuer den Tonumfang darunter
-        {
-            rangeButton.setBounds (cx, row (1), cw, 24);
-            rangeButton2.setBounds (cx, row (3), cw, 24);
+        const int w=getWidth(),cx=kLabelW+14,cw=w-cx-12;int y=30;
+        for(int& row:rowY)row=-1;
+        auto row=[&](juce::Component& c,int label=-1){c.setBounds(cx,y,cw,24);if(label>=0)rowY[label]=y;y+=28;};
+        row(chanBox[0],0);
+        if(index==stromscore::kAkzent){row(rangeButton,1);row(chanBox[1],2);row(rangeButton2,3);}
+        else{
+            if(chanBox[1].isVisible())row(chanBox[1],1);
+            else if(combo2.isVisible())row(combo2,1);
+            else if(legatoButton.isVisible()){
+                rowY[1]=y;legatoButton.setBounds(cx,y,cw/2-2,24);motifButton.setBounds(cx+cw/2+2,y,cw-cw/2-2,24);y+=28;
+            }else if(fixedArticulation.isVisible())row(fixedArticulation,1);
+            if(combo1.isVisible())row(combo1,2);
+            if(extraControl){extraControl->setBounds(12,y,w-24,24);y+=28;}
+            if(followButton.isVisible()){followButton.setBounds(12,y,w-24,24);y+=28;}
         }
-        combo2.setBounds (cx, row (1), cw, 24);         // Arp: Tempo
-        legatoButton.setBounds (cx, row (1), cw / 2 - 2, 24);                 // Gegenstimme: Legato und Motiv
-        motifButton.setBounds (cx + cw / 2 + 2, row (1), cw - cw / 2 - 2, 24);
-
-        combo1.setBounds (cx, row (2), cw, 24);         // Muster
-        followButton.setBounds (12, row (3), w - 24, 24);
-        fixedArticulation.setBounds(cx,row(1),cw,24);autoLabel.setBounds(cx,row(2),cw,24);
-        intensity.setBounds (12, getHeight() - 64, w - 24, 24);
-        const int okW = accent ? w - 24 : 78;
-        octBox.setBounds (12, getHeight() - 34, okW, 24);
-        if (! accent) rangeButton.setBounds (12 + okW + 6, getHeight() - 34, w - 24 - okW - 6, 24);
+        autoLabel.setBounds(w-60,4,48,24);
+        intensity.setBounds(12,y,w-24,24);y+=28;
+        const int okW=index==stromscore::kAkzent?w-24:78;octBox.setBounds(12,y,okW,24);
+        if(index!=stromscore::kAkzent)rangeButton.setBounds(12+okW+6,y,w-24-okW-6,24);
     }
     static constexpr int kLabelW = 46;
 };
@@ -433,6 +430,9 @@ private:
     void showWendungInfo();
     void updateMidiLabel();
     void setColourPage(bool colours);
+    void setSceneExpanded(bool expanded,bool persist=true);
+    int logicalHeight()const;
+    void resizeForLayout();
     void showRangePanel (int rangeIndex);
     void showOwnedCallout(std::unique_ptr<juce::Component>,juce::Rectangle<int>);
     void closeOwnedCallout();
@@ -488,7 +488,8 @@ private:
     ChordDisplay chordDisplay;
 
     juce::TextButton basisPageButton,colourPageButton,paletteButton;
-    bool colourPage=false;
+    bool colourPage=false,sceneExpanded=false;
+    juce::TextButton sceneFoldButton;
     std::unique_ptr<APVTS::ButtonAttachment> paletteAttachment;
     struct OverviewTile:juce::Component {
         juce::String title;juce::Colour panel,line,text,dim,accent;float activity[2]{};int lamps=1;
@@ -506,7 +507,6 @@ private:
     std::unique_ptr<APVTS::ButtonAttachment> colourEnableAttachment[4];
     juce::TextButton melodyEnabledButton;
     std::unique_ptr<APVTS::ButtonAttachment> melodyAttachment, melodyLegatoAttachment, melodyMotifAttachment;
-    std::unique_ptr<APVTS::ButtonAttachment> soloAttachment[stromscore::kNumLayers], muteAttachment[stromscore::kNumLayers];
     std::unique_ptr<APVTS::SliderAttachment> intensityAttachment[stromscore::kNumLayers];
     std::unique_ptr<APVTS::ButtonAttachment> followAttachment[3];
     std::unique_ptr<APVTS::ComboBoxAttachment> patternAttachment[4], octaveAttachment[stromscore::kNumLayers], channelAttachment[stromscore::kNumOutputs];
