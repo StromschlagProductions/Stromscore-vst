@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="18"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="f4b5cbf95b2c"
+	time="35"
+	timestamp="2026-12-09T14:09:42"
+	>
+	<testcase name="ProcessorArticulations" classname="ProcessorArticulations" time="1.65494" status="run">
+		<properties/>
+		<system-out>P2 actual processor: 8 live/export pairs with KS/drums/swing, 7 technical attacks, profile/project/MIDI0/learning/isolation passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColours" classname="ProcessorColours" time="0.510003" status="run">
+		<properties/>
+		<system-out>Processor colour mode 0: 0 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 1: 59 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 2: 46 attacks, zero hanging/duplicate notes or RT allocation
+Processor colour mode 3: 90 attacks, zero hanging/duplicate notes or RT allocation
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursExport" classname="ProcessorColoursExport" time="1.46227" status="run">
+		<properties/>
+		<system-out>22 actual processor live/export comparisons including colour notes and CC passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorColoursGui" classname="ProcessorColoursGui" time="1.15817" status="run">
+		<properties/>
+		<system-out>Compact UI: pages/fold/size/theme preserve all musical parameters; one M/S owner; 664/724 height; personal persistence and state roundtrip; 16 actual snapshots passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorOwnership" classname="ProcessorOwnership" time="0.372972" status="run">
+		<properties/>
+		<system-out>Production ownership: music/thru/audition on all 16 channels passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorChannels" classname="ProcessorChannels" time="5.16531" status="run">
+		<properties/>
+		<system-out>Production routing/CC: 224 native configurations, all 16 channels, rerouting and stopped custom CC reset passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorNativeRouting" classname="ProcessorNativeRouting" time="5.36496" status="run">
+		<properties/>
+		<system-out>Native automatic routing: 224 complete event translations across all 16 channels, 7 styles and both genres passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorState" classname="ProcessorState" time="1.71851" status="run">
+		<properties/>
+		<system-out>Production state: all ranges, octaves, channels, CC, drums, 7 styles, 2 themes, independent instances and editor lifecycle passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorStylesV4" classname="ProcessorStylesV4" time="1.2427" status="run">
+		<properties/>
+		<system-out>4.0 styles: 14 legacy imports, eight new roundtrips; obsolete genre inert; routing and octaves preserved
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomStyle" classname="ProcessorCustomStyle" time="2.16183" status="run">
+		<properties/>
+		<system-out>CustomStyle: eight actual styles; capture, replay, relocation, notes/CC export, field/project files, invalid references, independent instances, allocation guard, both GUI themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorBassTransitions" classname="ProcessorBassTransitions" time="0.947618" status="run">
+		<properties/>
+		<system-out>Auto bass transitions: 12 real processor drive/live/export cases passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorTransport" classname="ProcessorTransport" time="0.258741" status="run">
+		<properties/>
+		<system-out>Transport actual processor: eight styles pause/Home/style/key; Custom/Jam; displayed state and balanced notes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorMusicalMorphM6" classname="ProcessorMusicalMorphM6" time="2.91875" status="run">
+		<properties/>
+		<system-out>M6.2 processor: actual heard harmonic plans, stale/forged cache, same-ID colours, portable intermediate snapshots, 8 actual MIDI/CC live-export pairs passed
+M6 processor: real remembered mixed fields, validated persisted cache/stale edits, project/file round trips, 12 actual MIDI/CC export-live cases, both Builder themes and allocation/ownership passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCustomJam" classname="ProcessorCustomJam" time="0.899504" status="run">
+		<properties/>
+		<system-out>Custom Jam: eight normal styles unchanged, eight immutable custom sources, actual tension 8/8, block/ownership, state, additive LIVE and actual export passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorLive" classname="ProcessorLive" time="0.97815" status="run">
+		<properties/>
+		<system-out>LIVE: eight full MIDI/CC neutrality renders, loop, stop, enabled observer, callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorExpression" classname="ProcessorExpression" time="0.638145" status="run">
+		<properties/>
+		<system-out>Expression processor: eight real notes+CC live/export renders, range/state/density, mapping union reset, individual IDs and callback heap guards passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorCcOutput" classname="ProcessorCcOutput" time="2.50487" status="run">
+		<properties/>
+		<system-out>CC output: 44 profile/genre/transport cases, one-shot reset, ranges, presets, mapping, instances and both themes passed
+</system-out>
+	</testcase>
+	<testcase name="ProcessorDrums" classname="ProcessorDrums" time="5.54463" status="run">
+		<properties/>
+		<system-out>Global drum monitoring: all profiles, all nine targets, multi-solo, phase, activity, export and state passed
+Drum processor: seven contexts, musical neutrality, odd meters, tempo/block/export, shared routing and state passed
+</system-out>
+	</testcase>
+</testsuite>

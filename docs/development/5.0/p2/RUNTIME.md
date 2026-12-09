@@ -1,6 +1,6 @@
 # STROMSCORE 5.0 DEV – Automatic Articulations P2
 
-Implementierungsstand auf P1-Runtime 852703c, separater Branch `develop/orchestral-colours-p2`. 9. Dezember 2026. **Arbeitsbericht: abschließende Prozessor-/Windows-/Performance-Prüfung läuft noch. Kein abgeschlossener Hörbuild behauptet.**
+Implementierungsstand auf P1-Runtime 852703c, separater Branch `develop/orchestral-colours-p2`. 9. Dezember 2026. **Lokale Kern-, Prozessor-, GUI-, P1-Vergleichs- und Sanitizer-Prüfungen bestanden; abschließende Windows-Abnahme läuft noch.**
 
 ## Bestätigte Belegung und offene Eigenschaften
 
@@ -44,4 +44,4 @@ Die Kernprüfung besteht für die vorbereiteten Blechkontexte in zwölf Tonarten
 
 In einem negativen Entwicklungsfall mit verworfener Vorwahl unter gehaltenen Stimmen wurde eine wiederholte Deadline erkannt. Abgewiesene Vorwahlzeitpunkte werden jetzt einmalig konsumiert, während Rundung am Blockrand separat berücksichtigt bleibt; der zusätzliche Negativtest läuft durch.
 
-Offen sind der abschließende tatsächliche Prozessor-/Export-/GUI-Nachweis, exakte direkte P1-Kontrollen mit und ohne Palette, Performance 64/128 bei 44,1/48 kHz, Sanitizer und integrierter Windows-Build einschließlich pluginval Strictness 8. Akustische Studio-One-Abnahme bleibt anschließend Aufgabe des Anwenders. Die unabhängige 4.x-Linie und das offizielle Release werden nicht verändert.
+Lokal sind 18 Prozessorprüfungen, die ergänzende GUI-Zustandsregression, acht Live-/Exportpaare einschließlich Drums/Swing/Keyswitches, 192 bytegleiche direkte P1-MIDI/CC-Kontrollen bei Auto AUS, 192 Performancefälle und 63 Spitzenwiederholungen bestanden bzw. erfasst. ASan/UBSan des migrierten Artikulationskerns blieb fehlerfrei. Die Performancezahlen enthalten weiterhin einzelne Budgetüberschreitungen; sie sind keine harte Echtzeitgarantie. Die ursprüngliche Kontrollreihe war eine Ereignisprüfung; ein Teil ihrer Laufzeitmessungen fiel in eine lokale Linkphase. Die separate Performance-Reihe und die Wiederholungen liefen ohne parallelen lokalen Build. Die letzte Änderung betrifft allein den GUI-Auto-Schalter: Er bewahrt inzwischen extern geladene Einstellungen anderer Instrumente. Kern, Prozessor-Audiopfad und Vergleichsprobe sind gegenüber dem dokumentierten Quellstand unverändert. Offen ist der integrierte Windows-Build einschließlich pluginval Strictness 8. Akustische Studio-One-Abnahme bleibt anschließend Aufgabe des Anwenders. Die unabhängige 4.x-Linie und das offizielle Release werden nicht verändert.

@@ -1,0 +1,41 @@
+Test project /workspace/work/build-oc
+      Start 126: ProcessorArticulations
+ 1/18 Test #126: ProcessorArticulations ...........   Passed    1.65 sec
+      Start 127: ProcessorColours
+ 2/18 Test #127: ProcessorColours .................   Passed    0.51 sec
+      Start 128: ProcessorColoursExport
+ 3/18 Test #128: ProcessorColoursExport ...........   Passed    1.46 sec
+      Start 129: ProcessorColoursGui
+ 4/18 Test #129: ProcessorColoursGui ..............   Passed    1.16 sec
+      Start 130: ProcessorOwnership
+ 5/18 Test #130: ProcessorOwnership ...............   Passed    0.37 sec
+      Start 131: ProcessorChannels
+ 6/18 Test #131: ProcessorChannels ................   Passed    5.17 sec
+      Start 132: ProcessorNativeRouting
+ 7/18 Test #132: ProcessorNativeRouting ...........   Passed    5.36 sec
+      Start 133: ProcessorState
+ 8/18 Test #133: ProcessorState ...................   Passed    1.72 sec
+      Start 137: ProcessorStylesV4
+ 9/18 Test #137: ProcessorStylesV4 ................   Passed    1.24 sec
+      Start 141: ProcessorCustomStyle
+10/18 Test #141: ProcessorCustomStyle .............   Passed    2.16 sec
+      Start 146: ProcessorBassTransitions
+11/18 Test #146: ProcessorBassTransitions .........   Passed    0.95 sec
+      Start 148: ProcessorTransport
+12/18 Test #148: ProcessorTransport ...............   Passed    0.26 sec
+      Start 158: ProcessorMusicalMorphM6
+13/18 Test #158: ProcessorMusicalMorphM6 ..........   Passed    2.92 sec
+      Start 162: ProcessorCustomJam
+14/18 Test #162: ProcessorCustomJam ...............   Passed    0.90 sec
+      Start 165: ProcessorLive
+15/18 Test #165: ProcessorLive ....................   Passed    0.98 sec
+      Start 166: ProcessorExpression
+16/18 Test #166: ProcessorExpression ..............   Passed    0.64 sec
+      Start 167: ProcessorCcOutput
+17/18 Test #167: ProcessorCcOutput ................   Passed    2.50 sec
+      Start 173: ProcessorDrums
+18/18 Test #173: ProcessorDrums ...................   Passed    5.54 sec
+
+100% tests passed out of 18
+
+Total Test time (real) =  35.51 sec

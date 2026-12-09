@@ -1,0 +1,15 @@
+{
+  "commit": "c98c4eeba7612f4369375e603f878044a0caa991",
+  "source_tree": "b0dc3ca60e3e8dede612998d3d4f0d9a5a8bfb0f",
+  "data_tree": "837884a7314af85ad6f3326b69a38e8d8090241a",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "sanitizer": "address,undefined; detect_leaks=1; halt_on_error=1; fresh execution fixture; -O1 -g",
+  "core_release": "-O3 LTO; 328 technical attacks, actual prepared context, 12 keys, lead 0/10/50, swing, blocks 64/511, 44.1/48kHz, transport/ownership",
+  "p1_probe_sha256": "f68a9be46baa9f83a2cf20e99aea903acffb502fad95a38ee67ed65cf4c64e9e",
+  "p1_reference": "852703cc13b28e931b0f272ee837365a407ba6b4",
+  "final_gui_commit": "97f5f0fa5e8e28baf62a5bd980ec05e08fb87039",
+  "core_unchanged_in_final_gui_fix": true,
+  "probe_source_commit": "c98c4eeba7612f4369375e603f878044a0caa991",
+  "probe_sha256": "3377f26c14fe774b42a01a945709ea724d184b7f174bdb1068b6e37b923f10ac"
+}

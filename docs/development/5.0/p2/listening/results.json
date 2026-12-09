@@ -1,0 +1,166 @@
+[
+  {
+    "file": "Neutral-XY-FEST.mid",
+    "sha256": "ebf24ce69783ae748d8fce7ea2c4f791dc516cf9bd756d1857e748e392769aca",
+    "technical_attacks": {},
+    "probe_digest": "13995377614539484479",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "0",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Neutral-XY-FEST.csv",
+      "3",
+      "0"
+    ]
+  },
+  {
+    "file": "Neutral-XY-AUTO.mid",
+    "sha256": "2938c3e2673b647676cb7258952a886727d2d2c6c658d2db3fa684e622c9e71e",
+    "technical_attacks": {
+      "12:0": 1
+    },
+    "probe_digest": "12938928110640284065",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "0",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Neutral-XY-AUTO.csv",
+      "3",
+      "1"
+    ]
+  },
+  {
+    "file": "Barry-XY-FEST.mid",
+    "sha256": "d046b84d77dccd9d3442f6a3fa27cbdcb44c148dc87ee512f0f9c7e2118746f4",
+    "technical_attacks": {},
+    "probe_digest": "12874132844621504063",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "1",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Barry-XY-FEST.csv",
+      "3",
+      "0"
+    ]
+  },
+  {
+    "file": "Barry-XY-AUTO.mid",
+    "sha256": "6e88efaa2dbd5a70f4643f9283185083af7725f9eae6f536fbfb60d7cc2b2706",
+    "technical_attacks": {
+      "12:0": 1
+    },
+    "probe_digest": "2844726977559132049",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "1",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Barry-XY-AUTO.csv",
+      "3",
+      "1"
+    ]
+  },
+  {
+    "file": "Williams-XY-FEST.mid",
+    "sha256": "a669dff5548c8c08e6118229268ec1ed37616b50079ba518522cd67471be1879",
+    "technical_attacks": {},
+    "probe_digest": "5815349696891158264",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "3",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Williams-XY-FEST.csv",
+      "3",
+      "0"
+    ]
+  },
+  {
+    "file": "Williams-XY-AUTO.mid",
+    "sha256": "def41670609bf8dc69fa25401423e77eb66546a4c5129a08d8bce988ec12e96d",
+    "technical_attacks": {
+      "14:0": 1
+    },
+    "probe_digest": "14436529733181942422",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "3",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Williams-XY-AUTO.csv",
+      "3",
+      "1"
+    ]
+  },
+  {
+    "file": "Americana-XY-FEST.mid",
+    "sha256": "34211059f51e9438de020402f6c7d77e42906dd65524117a021028e002c103f5",
+    "technical_attacks": {},
+    "probe_digest": "12231837951622256396",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "11",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Americana-XY-FEST.csv",
+      "3",
+      "0"
+    ]
+  },
+  {
+    "file": "Americana-XY-AUTO.mid",
+    "sha256": "0452ec613fa45aa927ede31a72220ad65067bedf7206de4171488ccc64f586fb",
+    "technical_attacks": {
+      "12:3": 1,
+      "12:1": 1,
+      "12:0": 1,
+      "13:2": 1,
+      "14:0": 1
+    },
+    "probe_digest": "9614738815623676190",
+    "command": [
+      "/workspace/work/build-oc/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe",
+      "11",
+      "5",
+      "64",
+      "48000",
+      "32",
+      "23",
+      "0",
+      "docs/development/5.0/p2/listening/Americana-XY-AUTO.csv",
+      "3",
+      "1"
+    ]
+  }
+]
