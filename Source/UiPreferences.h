@@ -13,6 +13,8 @@ public:
         settings.setValue("showTooltips",enabled);settings.saveIfNeeded();
         listeners.call([](Listener& l){l.tooltipPreferenceChanged();});
     }
+    bool sceneExpanded()const{return settings.getBoolValue("sceneExpanded",false);}
+    void setSceneExpanded(bool expanded){if(expanded==sceneExpanded())return;settings.setValue("sceneExpanded",expanded);settings.saveIfNeeded();}
     void addListener(Listener* l){listeners.add(l);}
     void removeListener(Listener* l){listeners.remove(l);}
     const juce::File& file()const{return settings.getFile();}

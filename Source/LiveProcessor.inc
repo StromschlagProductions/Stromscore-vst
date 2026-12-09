@@ -146,7 +146,7 @@ juce::var StromscoreProcessor::liveState(){
  }
  const char* statuses[]={"ready","searching","waiting","applied","unavailable","back_unavailable","cancelled","stopped","expired"};
  const int status=juce::jlimit(0,8,alternativeStatus.load());
- return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version","4.0 DEV"},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},{"capabilities",liveObject({{"customUnrest",true}})},
+ return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version",PLUGIN_VERSION_TEXT},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},{"capabilities",liveObject({{"customUnrest",true}})},
   {"library",liveObject({{"revision",juce::int64(revision)},{"activeIndex",library.active},{"fields",fields}})},
   {"customField",field},{"performedCustomField",actualField},
   {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(requestedIdentity)},{"resolved",observed.requested.valid||(style==stromscore::composition::customStyleIndex&&requestedIdentity!=0)},{"interpretation",liveInterpretation(observed.requested)}})},

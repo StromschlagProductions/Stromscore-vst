@@ -416,6 +416,9 @@ public:
     void paint (juce::Graphics&) override;
     void resized() override;
     void setDrumView(bool visible);
+    void setSceneExpanded(bool expanded,bool persist=true);
+    int logicalHeight()const;
+    void resizeForLayout();
 
 private:
     using APVTS = juce::AudioProcessorValueTreeState;
@@ -438,7 +441,7 @@ private:
     void updateSceneStatus();
     float subtitleEnd() const;
 
-    static constexpr int kBaseW = StromscoreProcessor::kUiWidth, kBaseH = StromscoreProcessor::kUiHeight;
+    static constexpr int kBaseW = StromscoreProcessor::kUiWidth, kBaseH = 600;
     static constexpr float kSubtitleX = 244.0f, kSymbolW = 64.0f;
 
     StromscoreProcessor& processor;
@@ -483,6 +486,8 @@ private:
     SlotPanel slots;
     std::unique_ptr<APVTS::ComboBoxAttachment> slotAttachment[3 * stromscore::kMaxChords];
     ChordDisplay chordDisplay;
+    bool sceneExpanded=false;
+    juce::TextButton sceneFoldButton;
 
     LayerView layers[stromscore::kNumLayers];
     juce::TextButton melodyEnabledButton;

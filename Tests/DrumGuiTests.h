@@ -32,15 +32,15 @@ private:
     combo("fahrtStart").setText("4096",juce::sendNotificationSync);combo("fahrtTakte").setText("3072",juce::sendNotificationSync);combo("fahrtKurve").setSelectedId(4,juce::sendNotificationSync);
     CHECK(processor.apvts.getRawParameterValue("fahrtStart")->load()==4096&&processor.apvts.getRawParameterValue("fahrtTakte")->load()==3072);
     CHECK(processor.apvts.getParameter("fahrtStart")->getNormalisableRange().end==4096&&processor.apvts.getParameter("fahrtTakte")->getNormalisableRange().end==4096);
-    CHECK(find("drum-global-mute").getY()==383&&find("drum-global-solo").getHeight()==20);
+    CHECK(find("drum-global-mute").getY()==334&&find("drum-global-solo").getHeight()==20);
     CHECK(button("drum-global-mute").getButtonText()=="M"&&button("drum-global-solo").getButtonText()=="S");
     CHECK(!find("drum-global-mute").getBounds().intersects(find("scene-status").getBounds()));
     CHECK(combo("fahrtStart").getWidth()==68&&combo("fahrtTakte").getWidth()==68);
     LayerView* melody=nullptr;auto& body=find("music-body");for(int i=0;i<body.getNumChildComponents();++i)if(auto* v=dynamic_cast<LayerView*>(body.getChildComponent(i)))if(v->index==stromscore::kMelodie)melody=v;CHECK(melody);
-    CHECK(find("drum-monitor-label").getX()==melody->getX()+12);
-    CHECK(find("drum-global-mute").getX()==melody->getX()+melody->muteButton.getX());
-    CHECK(find("drum-global-solo").getX()==melody->getX()+melody->soloButton.getX());
-    CHECK(find("drum-midi-activity").getBounds().getCentreX()==melody->getRight()-20);
+    CHECK(find("drum-monitor-label").getRight()<=find("drum-global-mute").getX());
+    CHECK(find("drum-global-mute").getRight()<find("drum-global-solo").getX());
+    CHECK(find("drum-global-solo").getRight()<find("drum-midi-activity").getX());
+    CHECK(find("drum-midi-activity").getRight()<find("scene-finish").getX());
     CHECK(!processor.drums.outputEnabled()&&!find("drum-editor").isVisible());click("drum-view-button");break;}
    case 2:CHECK(find("drum-editor").isShowing()&&!find("music-body").isShowing());CHECK(!processor.drums.outputEnabled());combo("drum-presets").setSelectedId(5,juce::sendNotificationSync);break;
    case 4:CHECK(processor.drums.document().settings.lanes[2].steps!=0);click("drum-enable");break;

@@ -231,6 +231,7 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "DensityProcessorTests.h"
 #include "CustomStyleProcessorTests.h"
 #include "Revision11GuiTests.h"
+#include "MusicalPainterGuiTests.h"
 #include "CustomJamProcessorTests.h"
 #include "RoleReentryProcessorTests.h"
 #include "TransportProcessorTests.h"
@@ -245,6 +246,7 @@ int main(int argc,char** argv)
     if(argc==2&&std::string(argv[1])=="--role-reentry")return testRoleReentryProcessor();
     if(argc>=2&&std::string(argv[1])=="--custom-jam")return testCustomJamProcessor();
     if(argc>=2&&std::string(argv[1])=="--custom-jam-gui")return testCustomJamGui(argc>2?argv[2]:nullptr);
+    if(argc>=2&&std::string(argv[1])=="--painter-gui")return musicalPainterGuiTests(argc>2?argv[2]:"");
     if(argc>=2&&std::string(argv[1])=="--revision11-gui")return testRevision11Gui(argc>2?argv[2]:nullptr);
     if(argc==3&&std::string(argv[1])=="--live-host")return runLiveHost(argv[2]);
     if(argc==2&&std::string(argv[1])=="--live")return testLiveNeutrality();
