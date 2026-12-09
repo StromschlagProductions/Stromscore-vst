@@ -63,19 +63,21 @@ static void testDrumActualCollision(bool monitor=false){
  CHECK(retrigger&&ledger.open[std::make_pair(1,pitch)]==(monitor?0:1));host.playing=false;midi.clear();q.processBlock(audio,midi);collect(midi,ledger);CHECK(!ledger.broken&&ledger.ons==ledger.offs);
 }
 static void testDrumMonitoring(){
- // Every musical solo group (nine targets) shares the existing selection with drums.
+ // The six original groups share their nine targets with drums. Disabled
+ // optional colour groups are intentionally absent from the solo selection.
  for(int context=0;context<7;++context){const int p=context==6?0:context,g=context==6?1:0;
   const auto reference=drumRenderProcessor(p,g,false,128);
   CHECK(drumRenderProcessor(p,g,true,128,true,10,120,4,4,true)==reference);
   const auto drumsOnly=drumRenderProcessor(p,g,true,128,true,10,120,4,4,false,true);
   CHECK(!drumsOnly.empty());for(auto row:drumsOnly)CHECK(std::get<2>(row)==10);
   CHECK(drumRenderProcessor(p,g,false,128,true,10,120,4,4,false,true)==reference); // disabled solo ignored
-  for(int group=0;group<stromscore::kNumLayers;++group)for(bool join:{false,true}){
+  for(int group=0;group<stromscore::kNumBaseLayers;++group)for(bool join:{false,true}){
    const int solos=1<<group;const auto events=drumRenderProcessor(p,g,true,128,true,10,120,4,4,false,join,solos);
    int drumHits=0;for(auto row:events){const int ch=std::get<2>(row);if(ch==10){CHECK(join);drumHits+=std::get<1>(row)==1;}
-    else {bool allowed=false;for(int o=0;o<stromscore::kNumOutputs;++o)allowed|=stromscore::kOutputLayer[o]==group&&ch==o+1;CHECK(allowed);}}
+    else {bool allowed=false;for(int o=0;o<stromscore::kNumBaseOutputs;++o)allowed|=stromscore::kOutputLayer[o]==group&&ch==stromscore::kDefaultChannel[o];CHECK(allowed);}}
    CHECK((drumHits>0)==join);
   }
+  if(context==0){const auto full=drumRenderProcessor(p,g,true,128);for(int group=stromscore::kNumBaseLayers;group<stromscore::kNumLayers;++group)CHECK(drumRenderProcessor(p,g,true,128,false,10,120,4,4,false,false,1<<group)==full);}
   const auto both=drumRenderProcessor(p,g,true,128,true,10,120,4,4,true,true,3);
   for(auto row:both)CHECK(std::get<2>(row)==10||std::get<2>(row)<=4); // multi-solo, solo > global mute
  }
