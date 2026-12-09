@@ -2956,7 +2956,9 @@ private:
         // A newly playable Auto articulation replaces the old long patch of the
         // same Barry part. Otherwise a held chord/bass can mask the new rhythm
         // for the rest of an eight-bar field. Manual and other profiles are untouched.
-        if(cur&&fieldAccompaniment(*cur)&&((o==OutPadShort&&cur->padPattern==PadAuto)
+        // The independent RISS uses KF without choosing a new accompaniment
+        // articulation. Its scoped emission must not retire the valid LF part.
+        if(!colourEmission&&cur&&fieldAccompaniment(*cur)&&((o==OutPadShort&&cur->padPattern==PadAuto)
             ||(o==OutBassShort&&cur->bassPattern==BassAuto)))
         {
             for(int i=0;i<numActive;)
