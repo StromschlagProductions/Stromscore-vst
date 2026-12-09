@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/supp-no-lead-s1/input.json",
+    "/workspace/work/painter-replay/final/recordings/supp-no-lead-s1"
+  ],
+  "input_sha256": "a941e984529bedfeedefce60e38a2fb38e3a40164e9da96a20be1b04a5300838",
+  "stdout": "Actual processor completed supp-no-lead-s1\n"
+}

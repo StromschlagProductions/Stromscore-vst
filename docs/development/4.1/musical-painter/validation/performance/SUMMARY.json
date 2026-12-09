@@ -1,0 +1,43 @@
+{
+  "method": "102 paired contexts, each twice; alternating order; 48/44.1kHz64/128samples;102contexts\u00d72repeats\u00d72versions. Medians are across case statistics, not pooled percentiles. No concurrent local builds or other rendering. Musical output need not be equal for intended fixes; full1649comparison is separate.",
+  "executables": {
+    "current": "398bd6f7d1acfb1ca8d68c33329b83a686649a7737f40ab2adc49c766ae5564c",
+    "baseline": "3df5531bef8feacee179936200032ef93b4fcb9c07dcfe0f1cab816bd454c0c1"
+  },
+  "summaries": {
+    "baseline": {
+      "runs": 204,
+      "median_of_case_cpu_statistics": {
+        "mean": 7.8411347265,
+        "median": 4.2010000000000005,
+        "p95": 9.939,
+        "p99": 42.7885,
+        "p999": 152.93200000000002,
+        "max": 1568.8195
+      },
+      "highest_cpu_us": 11134.42,
+      "highest_wall_us": 11136.149,
+      "cpu_over_budget": 264,
+      "wall_over_budget": 279,
+      "startup_cpu_over_budget_in_top_peaks": 33,
+      "runs_with_running_cpu_over_budget": 61
+    },
+    "current": {
+      "runs": 204,
+      "median_of_case_cpu_statistics": {
+        "mean": 7.5928499305,
+        "median": 4.1815,
+        "p95": 9.224,
+        "p99": 40.9855,
+        "p999": 148.425,
+        "max": 1403.5635
+      },
+      "highest_cpu_us": 16412.706,
+      "highest_wall_us": 16414.796,
+      "cpu_over_budget": 220,
+      "wall_over_budget": 228,
+      "startup_cpu_over_budget_in_top_peaks": 36,
+      "runs_with_running_cpu_over_budget": 55
+    }
+  }
+}

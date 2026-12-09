@@ -1,0 +1,27 @@
+{
+  "id": "transport-s6-z0-continue",
+  "style": 6,
+  "seed": 23,
+  "bars": 32,
+  "z": 0,
+  "path": 8,
+  "block": 64,
+  "sr": 48000,
+  "bpm": 100,
+  "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+  "sections": [
+    {
+      "duration": 32,
+      "hostQ": 0
+    },
+    {
+      "duration": 1,
+      "hostQ": 32,
+      "playing": false
+    },
+    {
+      "duration": 32,
+      "hostQ": 32
+    }
+  ]
+}

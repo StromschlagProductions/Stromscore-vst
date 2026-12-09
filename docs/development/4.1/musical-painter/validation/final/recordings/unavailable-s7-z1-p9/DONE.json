@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/unavailable-s7-z1-p9/input.json",
+    "/workspace/work/painter-replay/final/recordings/unavailable-s7-z1-p9"
+  ],
+  "input_sha256": "ddd51c387b69a771997a659753ef34b9c582fa3da8ad6dcc4304a6d5c35d6659",
+  "stdout": "Actual processor completed unavailable-s7-z1-p9\n"
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/supp-z-sweep-s3/input.json",
+    "/workspace/work/painter-replay/final/recordings/supp-z-sweep-s3"
+  ],
+  "input_sha256": "8bea46d5d5372470a56f30f6c8d32879f0ca81c1de2c5f5eb2ddb6fa347024d2",
+  "stdout": "Actual processor completed supp-z-sweep-s3\n"
+}

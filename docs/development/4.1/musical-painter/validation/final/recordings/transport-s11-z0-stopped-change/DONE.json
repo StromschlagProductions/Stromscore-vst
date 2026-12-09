@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/transport-s11-z0-stopped-change/input.json",
+    "/workspace/work/painter-replay/final/recordings/transport-s11-z0-stopped-change"
+  ],
+  "input_sha256": "91fda04b8e451086c35fe99d30d57033956c26c165a8f8450221afc0718822ae",
+  "stdout": "Actual processor completed transport-s11-z0-stopped-change\n"
+}

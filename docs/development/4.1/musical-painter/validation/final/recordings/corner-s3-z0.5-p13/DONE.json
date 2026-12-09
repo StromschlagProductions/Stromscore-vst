@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/corner-s3-z0.5-p13/input.json",
+    "/workspace/work/painter-replay/final/recordings/corner-s3-z0.5-p13"
+  ],
+  "input_sha256": "650e8a12bd5e77055934c3d4d48966d6c255cbadcf0f85bb2a76b3aff4c51f01",
+  "stdout": "Actual processor completed corner-s3-z0.5-p13\n"
+}

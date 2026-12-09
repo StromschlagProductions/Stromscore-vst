@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/meter-s2-7-8/input.json",
+    "/workspace/work/painter-replay/final/recordings/meter-s2-7-8"
+  ],
+  "input_sha256": "577a88c84e297940ea1a5933433ec35a1c31a8e9cd22da99bd3274d75611c9f0",
+  "stdout": "Actual processor completed meter-s2-7-8\n"
+}

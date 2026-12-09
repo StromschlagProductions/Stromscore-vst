@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/transport-s3-z0-continue/input.json",
+    "/workspace/work/painter-replay/final/recordings/transport-s3-z0-continue"
+  ],
+  "input_sha256": "127652b00c1e5d11a2fb8dcbe19d499503223a13480b510598a10323cd74c85b",
+  "stdout": "Actual processor completed transport-s3-z0-continue\n"
+}

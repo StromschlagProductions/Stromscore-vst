@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/supp-long-s3/input.json",
+    "/workspace/work/painter-replay/final/recordings/supp-long-s3"
+  ],
+  "input_sha256": "574361d4561890135ecd9f2495104dd8ec7a2b7582bfd0db2568806c93aa6229",
+  "stdout": "Actual processor completed supp-long-s3\n"
+}

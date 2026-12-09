@@ -236,5 +236,7 @@
       "-Wl,-Map=/workspace/work/painter-replay/gui/link.map"
     ]
   ],
-  "binary_sha256": "4874b4550f4f81cb231209a2b7484695cb43739625634b375be76ada870e09d5"
+  "binary_sha256": "4874b4550f4f81cb231209a2b7484695cb43739625634b375be76ada870e09d5",
+  "validated_source_commit": "52374899cbc74cebda291328882f724f7f687d10",
+  "validation_note": "Built before committing GUI-only changes; recorded source hashes verified byte-for-byte against the completed GUI-only commit."
 }

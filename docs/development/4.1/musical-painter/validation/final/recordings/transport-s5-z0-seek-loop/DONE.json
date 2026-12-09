@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/transport-s5-z0-seek-loop/input.json",
+    "/workspace/work/painter-replay/final/recordings/transport-s5-z0-seek-loop"
+  ],
+  "input_sha256": "7271eaae7e349917372e801fe0a610bb33a4ed66edc977feb346e1127200d27b",
+  "stdout": "Actual processor completed transport-s5-z0-seek-loop\n"
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/host-s10-b64-sr48000-key0/input.json",
+    "/workspace/work/painter-replay/final/recordings/host-s10-b64-sr48000-key0"
+  ],
+  "input_sha256": "82fffc35e87cfc5bc40acc6c7a4d9dce45f71038a5525d44cfd6dba9b754295b",
+  "stdout": "Actual processor completed host-s10-b64-sr48000-key0\n"
+}

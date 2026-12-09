@@ -1,0 +1,72 @@
+Test project /workspace/work/build-painter
+      Start 124: ProcessorOwnership
+ 1/30 Test #124: ProcessorOwnership ................   Passed    0.14 sec
+      Start 125: ProcessorChannels
+ 2/30 Test #125: ProcessorChannels .................   Passed    6.90 sec
+      Start 126: ProcessorNativeRouting
+ 3/30 Test #126: ProcessorNativeRouting ............   Passed   11.40 sec
+      Start 127: ProcessorState
+ 4/30 Test #127: ProcessorState ....................   Passed    4.85 sec
+      Start 131: ProcessorStylesV4
+ 5/30 Test #131: ProcessorStylesV4 .................   Passed    1.25 sec
+      Start 135: ProcessorCustomStyle
+ 6/30 Test #135: ProcessorCustomStyle ..............   Passed    6.09 sec
+      Start 136: ProcessorDensity
+ 7/30 Test #136: ProcessorDensity ..................   Passed    1.56 sec
+      Start 137: ProcessorHarmonyLock
+ 8/30 Test #137: ProcessorHarmonyLock ..............   Passed    1.24 sec
+      Start 138: ProcessorAlternatives
+ 9/30 Test #138: ProcessorAlternatives .............   Passed    2.35 sec
+      Start 139: ProcessorAlternativesGui
+10/30 Test #139: ProcessorAlternativesGui ..........   Passed    3.64 sec
+      Start 140: ProcessorBassTransitions
+11/30 Test #140: ProcessorBassTransitions ..........   Passed    2.78 sec
+      Start 141: ProcessorRoleReentry
+12/30 Test #141: ProcessorRoleReentry ..............   Passed    0.09 sec
+      Start 142: ProcessorTransport
+13/30 Test #142: ProcessorTransport ................   Passed    0.60 sec
+      Start 143: ProcessorTooltipsGui
+14/30 Test #143: ProcessorTooltipsGui ..............   Passed    2.82 sec
+      Start 144: ProcessorHarmonicResponsiveness
+15/30 Test #144: ProcessorHarmonicResponsiveness ...   Passed    2.10 sec
+      Start 145: ProcessorBarryMorph
+16/30 Test #145: ProcessorBarryMorph ...............   Passed    3.48 sec
+      Start 146: ProcessorMusicalMorphM3
+17/30 Test #146: ProcessorMusicalMorphM3 ...........   Passed   12.01 sec
+      Start 147: ProcessorMusicalMorphM4
+18/30 Test #147: ProcessorMusicalMorphM4 ...........   Passed   11.28 sec
+      Start 148: ProcessorMusicalMorphM5
+19/30 Test #148: ProcessorMusicalMorphM5 ...........   Passed   15.09 sec
+      Start 152: ProcessorMusicalMorphM6
+20/30 Test #152: ProcessorMusicalMorphM6 ...........   Passed    6.78 sec
+      Start 153: ProcessorMusicalOpening
+21/30 Test #153: ProcessorMusicalOpening ...........   Passed    9.29 sec
+      Start 156: ProcessorCustomJam
+22/30 Test #156: ProcessorCustomJam ................   Passed    2.81 sec
+      Start 157: ProcessorCustomJamGui
+23/30 Test #157: ProcessorCustomJamGui .............   Passed   15.80 sec
+      Start 158: ProcessorMusicalPainterGui
+24/30 Test #158: ProcessorMusicalPainterGui ........   Passed    7.99 sec
+      Start 159: ProcessorRevision11Gui
+25/30 Test #159: ProcessorRevision11Gui ............***Failed    2.50 sec
+Native click  781,33
+/workspace/work/stromscore-4.1/Tests/Revision11GuiTests.h:40: menu
+
+      Start 160: ProcessorLive
+26/30 Test #160: ProcessorLive .....................   Passed    2.69 sec
+      Start 161: ProcessorExpression
+27/30 Test #161: ProcessorExpression ...............   Passed    1.20 sec
+      Start 162: ProcessorCcOutput
+28/30 Test #162: ProcessorCcOutput .................   Passed    3.82 sec
+      Start 168: ProcessorDrums
+29/30 Test #168: ProcessorDrums ....................   Passed   14.18 sec
+      Start 169: ProcessorDrumGui
+30/30 Test #169: ProcessorDrumGui ..................   Passed   15.31 sec
+
+97% tests passed, 1 tests failed out of 30
+
+Total Test time (real) = 172.11 sec
+
+The following tests FAILED:
+	159 - ProcessorRevision11Gui (Failed)
+Errors while running CTest

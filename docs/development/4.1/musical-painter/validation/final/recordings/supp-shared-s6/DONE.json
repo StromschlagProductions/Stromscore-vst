@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/supp-shared-s6/input.json",
+    "/workspace/work/painter-replay/final/recordings/supp-shared-s6"
+  ],
+  "input_sha256": "34b7f42591c4d0eeaf1d44edb35d9c3e089856b3a239d772510bf6ba5f0efb7f",
+  "stdout": "Actual processor completed supp-shared-s6\n"
+}

@@ -1,0 +1,56 @@
+Test project /workspace/work/build-painter
+      Start  6: MorriconeTransitions
+ 1/22 Test  #6: MorriconeTransitions .............   Passed    0.82 sec
+      Start  7: Goldsmith
+ 2/22 Test  #7: Goldsmith ........................   Passed    2.49 sec
+      Start 15: BassTransitions
+ 3/22 Test #15: BassTransitions ..................   Passed    3.49 sec
+      Start 16: MaterialHandovers
+ 4/22 Test #16: MaterialHandovers ................   Passed    1.99 sec
+      Start 17: RoleReentry
+ 5/22 Test #17: RoleReentry ......................   Passed    0.25 sec
+      Start 20: TransportHarmonyAnchor
+ 6/22 Test #20: TransportHarmonyAnchor ...........   Passed    4.13 sec
+      Start 21: TransportChaseContext
+ 7/22 Test #21: TransportChaseContext ............   Passed    1.39 sec
+      Start 22: TransportSemantics
+ 8/22 Test #22: TransportSemantics ...............   Passed    0.53 sec
+      Start 35: HarmonyLock
+ 9/22 Test #35: HarmonyLock ......................   Passed    9.17 sec
+      Start 36: MusicalMorphM5
+10/22 Test #36: MusicalMorphM5 ...................   Passed  174.33 sec
+      Start 37: MusicalMorphM5WarmSeek
+11/22 Test #37: MusicalMorphM5WarmSeek ...........   Passed    0.02 sec
+      Start 40: MusicalPainterCorrections
+12/22 Test #40: MusicalPainterCorrections ........   Passed    1.02 sec
+      Start 41: RissVelocity
+13/22 Test #41: RissVelocity .....................   Passed    0.02 sec
+      Start 42: CustomHarmonicMorph
+14/22 Test #42: CustomHarmonicMorph ..............   Passed    2.42 sec
+      Start 44: MusicalQualityRevision
+15/22 Test #44: MusicalQualityRevision ...........   Passed    0.03 sec
+      Start 51: MusicalMorphM6
+16/22 Test #51: MusicalMorphM6 ...................   Passed    1.64 sec
+      Start 56: CompositionDensity
+17/22 Test #56: CompositionDensity ...............   Passed    6.45 sec
+      Start 57: CompositionDensityMaximum
+18/22 Test #57: CompositionDensityMaximum ........   Passed    0.21 sec
+      Start 63: HarmonicLayers
+19/22 Test #63: HarmonicLayers ...................   Passed    8.58 sec
+      Start 66: Execution
+20/22 Test #66: Execution ........................***Failed    0.07 sec
+fallback output=7 start=16.5 block=64 actual=0
+/workspace/work/stromscore-4.1/Tests/ExecutionTests.cpp:186: first==static_cast<int64_t>(start==16.5?36000:0)
+
+      Start 67: ExecutionReleaseBoundary
+21/22 Test #67: ExecutionReleaseBoundary .........   Passed    0.02 sec
+      Start 69: MotifConsistency
+22/22 Test #69: MotifConsistency .................   Passed    0.02 sec
+
+95% tests passed, 1 tests failed out of 22
+
+Total Test time (real) = 219.13 sec
+
+The following tests FAILED:
+	 66 - Execution (Failed)
+Errors while running CTest

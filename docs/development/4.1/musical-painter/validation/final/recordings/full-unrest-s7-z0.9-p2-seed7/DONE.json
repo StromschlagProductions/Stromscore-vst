@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/full-unrest-s7-z0.9-p2-seed7/input.json",
+    "/workspace/work/painter-replay/final/recordings/full-unrest-s7-z0.9-p2-seed7"
+  ],
+  "input_sha256": "91db08260be783acc26ec65bfe7008906a00667a38125f6a15551d67f26651ce",
+  "stdout": "Actual processor completed full-unrest-s7-z0.9-p2-seed7\n"
+}

@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/barry-lower-0.25-z0.5-seed23/input.json",
+    "/workspace/work/painter-replay/final/recordings/barry-lower-0.25-z0.5-seed23"
+  ],
+  "input_sha256": "a20e7b918d362e1958d31767e38382844856ed88dbe9ede3c144ec07cce63257",
+  "stdout": "Actual processor completed barry-lower-0.25-z0.5-seed23\n"
+}

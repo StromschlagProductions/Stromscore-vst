@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/supp-transpose-s4-k8/input.json",
+    "/workspace/work/painter-replay/final/recordings/supp-transpose-s4-k8"
+  ],
+  "input_sha256": "f960ef5dcdc3a9554767c71fb4be2b5ae9037e09d13f67741e667048dec09814",
+  "stdout": "Actual processor completed supp-transpose-s4-k8\n"
+}

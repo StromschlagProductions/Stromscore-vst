@@ -1,0 +1,37 @@
+{
+  "id": "cc-switch-s11",
+  "style": 11,
+  "seed": 23,
+  "bars": 32,
+  "z": 0.95,
+  "path": 9,
+  "block": 256,
+  "sr": 48000,
+  "bpm": 100,
+  "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+  "sections": [
+    {
+      "duration": 16,
+      "hostQ": 0
+    },
+    {
+      "duration": 1,
+      "hostQ": 16,
+      "playing": false,
+      "params": {
+        "dynamikCc": 0
+      }
+    },
+    {
+      "duration": 16,
+      "hostQ": 16
+    },
+    {
+      "duration": 16,
+      "hostQ": 32,
+      "params": {
+        "dynamikCc": 1
+      }
+    }
+  ]
+}

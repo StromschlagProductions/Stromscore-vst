@@ -1,0 +1,32 @@
+{
+  "id": "transport-s4-z1-restart",
+  "style": 4,
+  "seed": 23,
+  "bars": 32,
+  "z": 1,
+  "path": 8,
+  "block": 64,
+  "sr": 48000,
+  "bpm": 100,
+  "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+  "sections": [
+    {
+      "duration": 32,
+      "hostQ": 12
+    },
+    {
+      "duration": 1,
+      "hostQ": 44,
+      "playing": false
+    },
+    {
+      "duration": 1,
+      "hostQ": 0,
+      "playing": false
+    },
+    {
+      "duration": 32,
+      "hostQ": 0
+    }
+  ]
+}

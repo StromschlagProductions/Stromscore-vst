@@ -1,0 +1,20 @@
+{
+  "reference": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+  "runtime": "1d73f5bd",
+  "gui_equal": 1649,
+  "cases": 1649,
+  "full_midi_cc_equal": 1260,
+  "same_note_time_pitch_velocity": 1276,
+  "harmony_equal": 1649,
+  "riss_changed_cases": 378,
+  "a03_changed_cases": 13,
+  "unexplained": 0,
+  "zero_gates_before": 3515,
+  "zero_gates_after_riss": 288,
+  "zero_gates_final": 271,
+  "new_zero_gates": 0,
+  "unbalanced_notes": 0,
+  "u01_full_midi_cc_equal": true,
+  "export_cases": 36,
+  "export_byte_equal": 30
+}

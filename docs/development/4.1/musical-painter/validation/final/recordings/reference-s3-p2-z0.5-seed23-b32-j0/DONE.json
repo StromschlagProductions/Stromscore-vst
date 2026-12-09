@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/reference-s3-p2-z0.5-seed23-b32-j0/input.json",
+    "/workspace/work/painter-replay/final/recordings/reference-s3-p2-z0.5-seed23-b32-j0"
+  ],
+  "input_sha256": "a38dd416b7961e839b16273f5813f0983bcb134f060a40cb527a0d4d8d5c7377",
+  "stdout": "Actual processor completed reference-s3-p2-z0.5-seed23-b32-j0\n"
+}

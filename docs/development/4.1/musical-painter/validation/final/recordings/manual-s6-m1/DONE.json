@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/workspace/work/painter-replay/final/ActualProcessor",
+    "/workspace/work/painter-replay/final/recordings/manual-s6-m1/input.json",
+    "/workspace/work/painter-replay/final/recordings/manual-s6-m1"
+  ],
+  "input_sha256": "9abaa5577dc7038e38e04a431d0182b8d2829f99ca4ae80da61f992c208109c0",
+  "stdout": "Actual processor completed manual-s6-m1\n"
+}

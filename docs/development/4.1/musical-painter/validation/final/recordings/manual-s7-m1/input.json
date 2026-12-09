@@ -1,0 +1,21 @@
+{
+  "id": "manual-s7-m1",
+  "style": 7,
+  "seed": 23,
+  "bars": 32,
+  "z": 0.95,
+  "path": 9,
+  "block": 256,
+  "sr": 48000,
+  "bpm": 100,
+  "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+  "params": {
+    "dichte": 0.3,
+    "follow1": 0,
+    "follow2": 0,
+    "follow3": 0,
+    "melodie": 0
+  },
+  "drums": false,
+  "export": true
+}
