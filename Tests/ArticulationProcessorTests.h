@@ -1,4 +1,32 @@
+#include "ArticulationPanel.h"
+static void testArticulationProfileLibrary(){
+ const auto folder=juce::File::getSpecialLocation(juce::File::tempDirectory).getNonexistentChildFile("stromscore-profile-test",{},false);CHECK(folder.createDirectory().wasOk());
+ ArticulationProfiles library(folder);juce::String error;ArticulationProfiles::Entry saved,copy;
+ const auto factory=ArticulationProfiles::factoryConfig();auto own=factory;own.automatic=true;own.keys[1]=7;own.leadMs=17;own.switchingVerified=true;
+ CHECK(library.save(own,juce::String::fromUTF8("Geprüftes Horn"),saved,error));CHECK(library.save(own,saved.name,copy,error));CHECK(saved.file!=copy.file);CHECK(ArticulationProfiles::factoryConfig()==factory);
+ CHECK(ArticulationProfiles::write(folder.getChildFile("export.strominstrument"),own,"Exportiertes Horn",error));ArticulationProfiles::Entry imported;CHECK(ArticulationProfiles::read(folder.getChildFile("export.strominstrument"),imported,error)&&imported.config==own);
+ auto invalid=own;invalid.keys[1]=0;CHECK(!ArticulationProfiles::write(folder.getChildFile("invalid.strominstrument"),invalid,"Invalid",error));
+ CHECK(ArticulationState::profile(invalid,"Invalid").createXml()->writeTo(folder.getChildFile("invalid.strominstrument")));CHECK(folder.getChildFile("large.strominstrument").replaceWithText(juce::String::repeatedString("x",65537)));
+ int rejected=0;CHECK(library.scan(&rejected).size()==3&&rejected==2);
+ auto p=std::make_unique<StromscoreProcessor>(),q=std::make_unique<StromscoreProcessor>();const auto original=p->articulations.document();
+ ArticulationPanel panel(*p,0,juce::Colours::black,juce::Colours::white,juce::Colours::orange,folder);
+ ArticulationPanel second(*q,1,juce::Colours::white,juce::Colours::black,juce::Colours::orange,folder);
+ auto* choices=dynamic_cast<juce::ComboBox*>(drumFind(panel,"articulation-profile"));auto* others=dynamic_cast<juce::ComboBox*>(drumFind(second,"articulation-profile"));CHECK(choices&&others);
+ CHECK(p->articulations.document().settings==original.settings&&p->articulations.document().names==original.names);CHECK(choices->getSelectedId()==1&&others->getSelectedId()==2);
+ for(int i=1;i<=3;++i){choices->setSelectedId(i,juce::dontSendNotification);choices->onChange();CHECK(p->articulations.document().settings[0]==factory);CHECK(choices->getText()==ArticulationProfiles::factoryName(i-1));}
+ for(int i=4;i<=6;++i)CHECK(!choices->isItemEnabled(i));
+ choices->setSelectedId(100,juce::dontSendNotification);choices->onChange();CHECK(p->articulations.document().settings[0]==own);CHECK(q->articulations.document().settings[1]==factory);
+ auto* key=dynamic_cast<juce::ComboBox*>(drumFind(panel,"articulation-key-2"));CHECK(key);key->setSelectedId(129,juce::dontSendNotification);key->onChange();CHECK(p->articulations.document().settings[0].keys[2]==127);CHECK(choices->getSelectedId()==7);
+ CHECK(panel.saveOwnProfile(juce::String::fromUTF8("Mein persönliches Horn")));second.reloadProfiles();int local=0;for(int i=0;i<others->getNumItems();++i)if(others->getItemText(i)==juce::String::fromUTF8("Mein persönliches Horn"))local=others->getItemId(i);CHECK(local>=100);
+ others->setSelectedId(local,juce::dontSendNotification);others->onChange();CHECK(q->articulations.document().settings[1].keys[2]==127);
+ juce::MemoryBlock state;p->getStateInformation(state);const auto snapshot=p->articulations.document();CHECK(folder.deleteRecursively());auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));CHECK(restored->articulations.document().settings==snapshot.settings&&restored->articulations.document().names==snapshot.names);
+ panel.reloadProfiles();CHECK(choices->getSelectedId()==7);CHECK(p->articulations.document().settings==snapshot.settings);
+ auto* reset=dynamic_cast<juce::Button*>(drumFind(panel,"articulation-reset"));CHECK(reset);reset->onClick();CHECK(p->articulations.document().settings[0]==factory);CHECK(choices->getSelectedId()==1);
+ CHECK(!panel.saveOwnProfile("   "));CHECK(library.scan().empty());CHECK(!folder.exists()||folder.deleteRecursively());
+ std::cout<<"Profile library: confirmed/unconfirmed templates, edit/copy/reset, duplicate names, invalid files, central discovery, cross-instance isolation and self-contained project snapshots passed\n";
+}
 static int testArticulationProcessor(const char* screenshots){
+ testArticulationProfileLibrary();
  using namespace stromscore;using Row=std::tuple<long long,int,int,int,int>;
  int technicalAttacks=0;
  for(int style:{0,11})for(float swing:{0.f,.27f})for(bool drums:{false,true}){
@@ -41,6 +69,10 @@ static int testArticulationProcessor(const char* screenshots){
  if(screenshots)for(int theme:{0,1}){auto p=std::make_unique<StromscoreProcessor>();p->uiTheme.store(theme);p->prepareToPlay(48000,64);std::unique_ptr<juce::AudioProcessorEditor> editor(p->createEditor());editor->setVisible(true);auto* page=dynamic_cast<juce::Button*>(drumFind(*editor,"colour-page"));CHECK(page);page->onClick();auto* b=dynamic_cast<juce::Button*>(drumFind(*editor,"articulations-0"));CHECK(b&&b->isVisible());b->onClick();auto* dialog=drumFind(*editor,"articulation-panel");CHECK(dialog);bool umlauts=false;for(auto* child:dialog->getChildren())if(auto* label=dynamic_cast<juce::Label*>(child)){CHECK(!label->getText().contains(juce::String::charToString(0xc3)));umlauts|=label->getText().contains(juce::String::fromUTF8("bestätigt"));}CHECK(umlauts);
   auto* key=dynamic_cast<juce::ComboBox*>(drumFind(*dialog,"articulation-key-0"));CHECK(key&&key->getText()=="C-2"&&key->getSelectedId()==2);auto* toggle=dynamic_cast<juce::Button*>(drumFind(*dialog,"articulation-auto"));CHECK(toggle);toggle->setToggleState(true,juce::dontSendNotification);toggle->onClick();CHECK(p->articulations.document().settings[0].automatic);auto external=p->articulations.document();external.settings[1].leadMs=37;external.names[1]="Extern geladen";CHECK(p->articulations.replace(external));toggle->setToggleState(false,juce::dontSendNotification);toggle->onClick();CHECK(p->articulations.document().settings[1]==external.settings[1]&&p->articulations.document().names[1]==external.names[1]);auto* reset=dynamic_cast<juce::Button*>(drumFind(*dialog,"articulation-reset"));CHECK(reset);reset->onClick();CHECK(!p->articulations.document().settings[0].automatic);for(auto* child:dialog->getChildren())CHECK(dialog->getLocalBounds().contains(child->getBounds()));
   juce::File folder(juce::String::fromUTF8(screenshots));folder.createDirectory();juce::FileOutputStream stream(folder.getChildFile(theme?"articulations-light.png":"articulations-dark.png"));CHECK(stream.setPosition(0)&&stream.truncate().wasOk());CHECK(juce::PNGImageFormat().writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),stream));
+  auto shot=[&](juce::Component& c,const char* stem){juce::FileOutputStream file(folder.getChildFile(juce::String(stem)+(theme?"-light.png":"-dark.png")));CHECK(file.setPosition(0)&&file.truncate().wasOk());CHECK(juce::PNGImageFormat().writeImageToStream(c.createComponentSnapshot(c.getLocalBounds()),file));};
+  auto* profile=dynamic_cast<juce::ComboBox*>(drumFind(*dialog,"articulation-profile"));CHECK(profile&&profile->getText()==ArticulationProfiles::factoryName(0));profile->showPopup();bool menuShot=false;
+  for(int i=0;i<juce::Desktop::getInstance().getNumComponents();++i){auto* c=juce::Desktop::getInstance().getComponent(i);if(c->isVisible()&&c->getName()=="menu"){shot(*c,"profile-menu");menuShot=true;}}CHECK(menuShot);juce::PopupMenu::dismissAllActiveMenus();
+  auto* save=dynamic_cast<juce::Button*>(drumFind(*dialog,"articulation-save"));CHECK(save);save->onClick();juce::AlertWindow* prompt=nullptr;for(int i=0;i<juce::TopLevelWindow::getNumTopLevelWindows();++i)if(auto* a=dynamic_cast<juce::AlertWindow*>(juce::TopLevelWindow::getTopLevelWindow(i)))prompt=a;CHECK(prompt&&prompt->getTextEditor("name"));shot(*prompt,"profile-save");prompt->exitModalState(0);
  }
  std::cout<<"P2 actual processor: 8 live/export pairs with KS/drums/swing, "<<technicalAttacks<<" technical attacks, profile/project/MIDI0/learning/isolation passed\n";return 0;
 }

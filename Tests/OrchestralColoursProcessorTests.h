@@ -15,6 +15,7 @@ static int testOrchestralColoursGui(const char* directory){
    CHECK(find("fahrtStart")->isVisible()==expanded);CHECK(find("scene-finish")->isVisible());
    for(bool colour:{false,true}){click(colour?*page:*base);CHECK(page->getToggleState()==colour);const int height=editor->getHeight();click(colour?*page:*base);CHECK(editor->getHeight()==height);
     auto* detail=find(colour?"colour-field-1":"instrument-detail-1");CHECK(detail&&detail->isVisible());
+    for(int i=0;i<4;++i){auto* field=find("colour-field-"+juce::String(i+1));auto* available=dynamic_cast<juce::Button*>(find("colour-enabled-"+juce::String(i+1)));CHECK(field&&available&&available->getButtonText()==juce::String::fromUTF8("VERFÜGBAR"));for(auto* child:field->getChildren())if(auto* label=dynamic_cast<juce::Label*>(child))CHECK(label->getText()!="AUTO");}
     for(int i=0;i<6;++i){auto* field=find("instrument-detail-"+juce::String(i+1));CHECK(field&&field->getY()==find("instrument-detail-1")->getY()&&field->getHeight()==204);}
     for(int i=0;i<11;++i){auto* tile=find("role-overview-"+juce::String(i));CHECK(tile&&tile->isVisible());CHECK(tile->getHeight()==36&&tile->getY()>page->getBottom()&&tile->getBottom()<detail->getY());}
     for(int i=0;i<10;++i){auto* field=find("instrument-detail-"+juce::String(i+1));if(!field&&i>=6)field=find("colour-field-"+juce::String(i-5));CHECK(field);

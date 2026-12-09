@@ -306,7 +306,7 @@ void LayerView::paint (juce::Graphics& g)
 
     g.setColour (active ? accent : dim);
     g.setFont (juce::FontOptions (12.0f, juce::Font::bold));
-    g.drawFittedText (title, 12, 8, (int) r.getWidth() - (index>=stromscore::kPiano?76:24), 16, juce::Justification::centredLeft, 1, 0.75f);
+    g.drawFittedText (title, 12, 8, (int) r.getWidth() - 24, 16, juce::Justification::centredLeft, 1, 0.75f);
 
     g.setColour (active ? text : dim);
     g.setFont (juce::FontOptions (11.5f));
@@ -1112,8 +1112,8 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
             lv.rowLabel[1]="Patch";lv.rowLabel[2]="Satz";
             const char* patches[]={"Konzertflügel · polyphon","Long · polyphon","Short / Marcato","Long · polyphon"};
             lv.fixedArticulation.setText(u8(patches[i-stromscore::kPiano]),juce::dontSendNotification);
-            lv.autoLabel.setText("AUTO",juce::dontSendNotification);lv.addAndMakeVisible(lv.fixedArticulation);lv.addAndMakeVisible(lv.autoLabel);
-            lv.followButton.setButtonText("Aktiv");lv.followButton.setClickingTogglesState(true);lv.followButton.setVisible(true);
+            lv.addAndMakeVisible(lv.fixedArticulation);
+            lv.followButton.setButtonText(u8("VERFÜGBAR"));lv.followButton.setClickingTogglesState(true);lv.followButton.setVisible(true);
             lv.followButton.setComponentID("colour-enabled-"+juce::String(i-stromscore::kPiano+1));
             colourEnableAttachment[i-stromscore::kPiano]=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"colourEnabled"+juce::String(i-stromscore::kPiano+1),lv.followButton);
             if(i>stromscore::kPiano){lv.fixedArticulation.setVisible(false);lv.articulationButton.setButtonText("ARTIKULATIONEN");lv.articulationButton.setComponentID("articulations-"+juce::String(i-stromscore::kHorns));lv.addAndMakeVisible(lv.articulationButton);
@@ -1810,7 +1810,7 @@ void StromscoreEditor::applyTheme()
     chordDisplay.panel = inner; chordDisplay.line = theme.line; chordDisplay.accent = theme.accent; chordDisplay.text = theme.text; chordDisplay.dim = theme.dim;
     midiDrag.panel = theme.panel; midiDrag.line = theme.line; midiDrag.accent = theme.accent; midiDrag.text = theme.text; midiDrag.dim = theme.dim;
     slots.panel = theme.panel; slots.line = theme.line; slots.accent = theme.accent; slots.text = theme.text; slots.dim = theme.dim;
-    for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; l.fixedArticulation.setColour(juce::Label::textColourId,theme.text);l.autoLabel.setColour(juce::Label::textColourId,theme.text); }
+    for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; l.fixedArticulation.setColour(juce::Label::textColourId,theme.text); }
     for(auto& tile:overview){tile.panel=theme.panel;tile.line=theme.line;tile.text=theme.text;tile.dim=theme.dim;tile.accent=theme.accent;}
     drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     customView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);

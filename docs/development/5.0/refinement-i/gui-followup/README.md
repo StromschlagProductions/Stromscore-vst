@@ -1,0 +1,53 @@
+# Ergänzende GUI-Korrekturen – Musical Refinement I
+
+9. Dezember 2026. Grundlage: abgeschlossene Runtime 58791c6, gesicherter Refinement-Abschluss e8cc412. Die musikalische Runtime einschließlich RISS-/Übergabekorrekturen und Blech-Ausdruck bleibt erhalten. Keine Änderung der unabhängigen 4.x-Linie und kein offizielles Release.
+
+## Instrumentenfelder
+
+Die vier nicht bedienbaren AUTO-Schriftzüge im rechten oberen Bereich sind entfernt. Der bisherige individuelle Schalter heißt **VERFÜGBAR** und verwendet denselben bestehenden Parameter. Die Farbgebung der Instrumententitel, **PALETTE AKTIV**, Mute/Solo, Instrumentengrenzen und die gesamte musikalische Freigabe bleiben unverändert. Der freie Platz kommt dem Instrumententitel zugute.
+
+## Artikulationsprofile wählen
+
+Im Dialog ARTIKULATIONEN ersetzt eine echte Pulldown-Auswahl das bisherige Namens-Textfeld. Die drei vollständigen Vorlagen **Abbey Road One Foundations Horns**, **Trumpets** und **Low Brass** verwenden ausschließlich die vom Anwender bestätigten Tasten:
+
+| Funktion | Taste | MIDI intern |
+| --- | --- | ---: |
+| Long | C-2 | 0 |
+| Staccatissimo | C♯-2 | 1 |
+| Marcato | D-2 | 2 |
+| Tenuto | D♯-2 | 3 |
+| Swell kurz | E-2 | 4 |
+| Swell mittel | F-2 | 5 |
+| Swell lang | F♯-2 | 6 |
+
+Die Vorlagen starten wie bisher mit **Automatik AUS**, 0 ms Vorlauf, 30 ms KS-Dauer und KS-Velocity 96. Unveränderte gehaltene Noten und die ausreichende Wirkung bei 0 ms Vorlauf bleiben Arbeitshypothesen; „Umschaltverhalten praktisch geprüft“ ist nicht automatisch gesetzt. Keine neue automatische Verwendung der Sample-Swells.
+
+**Thematic Horns**, **Thematic Trumpets** und **Grand Brass** stehen ausdrücklich als **noch nicht konfiguriert** in der Liste und sind nicht als einsatzbereite Vorlage auswählbar. Es wurden keine Keyswitches übertragen oder erfunden. Eine selbst geprüfte Belegung lässt sich weiterhin unter eigenem Namen anlegen.
+
+**Benutzerdefiniert** erhält die aktuellen Einstellungen. Änderungen an einer Vorlage betreffen den vollständigen Projekt-Snapshot; ein vom Original abweichender Zustand erscheint unter „Benutzerdefiniert – …“. Die eingebauten Originaldaten werden nicht geändert. **Vorlage zurücksetzen** stellt die bestätigte Foundations-Vorlage der betreffenden Instrumentengruppe wieder her.
+
+## Eigene Profile
+
+1. Vorlage wählen oder aktuelle Zuordnung bearbeiten beziehungsweise per MIDI lernen.
+2. **Eigenes Profil speichern** anklicken und einen Namen eingeben.
+3. Das Profil erscheint in der Rubrik **Eigene Instrumentenprofile**, auch in anderen Plugininstanzen. Beim Öffnen des Dialogs und beim Aufklappen der Liste wird der Ordner neu eingelesen.
+
+Zentraler persönlicher Ordner unter Windows:
+
+`%APPDATA%\Stromschlag Audio\STROMSCORE\Instrument Profiles`
+
+Unter Linux: `$XDG_CONFIG_HOME/Stromschlag Audio/STROMSCORE/Instrument Profiles`, ersatzweise `~/.config/...`. Der tatsächlich verwendete Pfad steht auch im Tooltip der Profilauswahl. Der Ordner wird erst beim bewussten Speichern angelegt; keine Schreiboperation beim Wiedergabestart.
+
+Gespeichert werden vollständige `.strominstrument`-Dateien im bestehenden Format: Name, alle sieben Zuordnungen einschließlich unzugewiesener Techniken, Automatik-/Halte-/Prüfstatus, Vorlauf, Pulsdauer und Velocity. Jede Speicherung legt eine neue eigene Kopie an; vorhandene Dateien und eingebauter Originalbestand werden nicht überschrieben. Doppelte Namen werden anhand des Dateinamens unterschieden. Verwaltung oder Weitergabe ist direkt in diesem Ordner möglich.
+
+**Datei importieren** und **Datei exportieren** behalten den manuellen Dateiaustausch. Eine importierte externe Datei ist unmittelbar im Projekt wirksam; „Eigenes Profil speichern“ übernimmt sie zusätzlich in den zentralen Ordner. Dateien, die bereits dort liegen, werden automatisch angeboten. Nicht lesbare, zu große oder ungültige Zuordnungen werden nicht als gültige Profile angeboten und bei Import/Anwahl mit einem Fehler gemeldet.
+
+## Projekte bleiben eigenständig
+
+Die Projektzustandsstruktur ist unverändert. Sie enthält weiterhin die vollständigen Einstellungen und den Namen, keine Abhängigkeit von einem Pfad oder einer installierten Profildatei. Ein später umbenanntes, gelöschtes oder extern geändertes Profil verändert einen geladenen Projekt-Snapshot nicht. Bei einer ausdrücklichen Neuauswahl wird die Datei frisch geprüft. Änderungen in anderen Instrumentengruppen werden durch die aktuelle Dialogbearbeitung nicht überschrieben.
+
+Dateioperationen und Listensuche erfolgen ausschließlich auf dem GUI-Thread. Die vorhandene atomare Artikulationsbank, technische Keyswitch-Identität, MIDI-Reihenfolge, Transport-, Timing-, Ownership- und Exportpfade bleiben unverändert. Nur eine bewusste Profil-/Zuordnungsänderung verändert wie bisher die Instrumentenkonfiguration.
+
+## Prüfungen und Windows-Paket
+
+Die abschließenden Prüfungen, Screenshots beider Themes, Commit und der geprüfte Windows-Download werden nach der lokalen visuellen Kontrolle ergänzt. Die bisherigen Refinement-I-Nachweise bleiben unverändert gesichert.

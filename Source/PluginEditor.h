@@ -196,7 +196,7 @@ public:
     juce::TextButton followButton, rangeButton, rangeButton2, legatoButton, motifButton;
     juce::Slider intensity;
     juce::ComboBox combo1, combo2, octBox, chanBox[2];
-    juce::Label fixedArticulation,autoLabel;juce::TextButton articulationButton;
+    juce::Label fixedArticulation;juce::TextButton articulationButton;
     void paint (juce::Graphics& g) override;
     juce::Component* extraControl=nullptr;
     int rowY[4]={-1,-1,-1,-1};
@@ -219,7 +219,6 @@ public:
             if(extraControl){extraControl->setBounds(12,y,w-24,24);y+=28;}
             if(followButton.isVisible()){followButton.setBounds(12,y,w-24,24);y+=28;}
         }
-        autoLabel.setBounds(w-60,4,48,24);
         intensity.setBounds(12,y,w-24,24);y+=28;
         const int okW=index==stromscore::kAkzent?w-24:78;octBox.setBounds(12,y,okW,24);
         if(index!=stromscore::kAkzent)rangeButton.setBounds(12+okW+6,y,w-24-okW-6,24);
