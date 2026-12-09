@@ -31,7 +31,7 @@ Keine erzwungenen Katalogindizes. Keine Änderungen oder Ablationen in Produktqu
 - 44,1/48 kHz, verschiedene Blockgrößen, Swing, Tonarten und 3/8, 5/8, 7/8;
 - Stop/Fortsetzen, Rückkehr zum Anfang, kalten und warmen Seek, wiederholte Looppositionen, HARMONIE HALTEN, Änderungen während Stop sowie CC-Ab-/Anschaltung.
 
-Der aktuelle Prozessor erhält explizit **Palette AUS**. Zusätzliche Kontrollfälle konfigurieren die nicht verfügbaren Farben trotzdem mit Solo, kollidierenden MIDI-Kanälen, Oktavverschiebung und Artikulationsautomatik. Diese Einstellungen müssen bei Palette AUS wirkungslos bleiben. Eine rein diagnostische CUSTOM-Metadatenvariante mit zusätzlichen Piano-/Brass-Absichten wird gesondert behandelt; sie darf nicht mit einem unverändert vorbereiteten alten Morphingplan verwechselt werden.
+Der aktuelle Prozessor erhält explizit **Palette AUS**. Zusätzliche Kontrollfälle konfigurieren die nicht verfügbaren Farben trotzdem mit Solo, kollidierenden MIDI-Kanälen, Oktavverschiebung und Artikulationsautomatik. Diese Einstellungen müssen bei Palette AUS wirkungslos bleiben. Zwölf diagnostisch manipulierte CUSTOM-Metadatenvarianten wurden wegen nicht passender Materialprüfsumme ausgeschlossen und als Negativfälle dokumentiert. Sie gelten nicht als musikalische Vergleichseingaben. Zusätzlich unterscheiden 144 neue tatsächliche Prozessoraufnahmen dynamisch wechselnde Artikulationseinstellungen von den übrigen inaktiven Zusatzeinstellungen.
 
 Sämtliche ausgegebenen MIDI-Bytes auf allen 16 Kanälen werden mit Sampleposition gespeichert, einschließlich CC und Stop-/Sicherheitsmeldungen. **Keine Ausgabe wird herausgefiltert, um Gleichheit herzustellen.** Die öffentlichen LIVE-Snapshots erfassen Harmonie, wirksame Position und tatsächlich geplante/gehörte Rollenquellen. Neue, nicht verfügbare Rollen und reine Beobachtungsmetadaten werden separat von musikalischen Unterschieden ausgewiesen.
 
@@ -48,3 +48,7 @@ Bytegleichheit, vollständige Notenereignisse, CC-Verläufe und Harmonie-/Rollen
 Jede Abweichung wird einer beauftragten Refinement-I-Fehlerkorrektur, einer unbeabsichtigten Orchestral-Colours-Wirkung, einer sonstigen unbeabsichtigten Änderung oder einer noch nicht geklärten Ursache zugeordnet. Ein Unterschied allein innerhalb eines Refinement-Commits ist noch kein Beweis seiner musikalischen Berechtigung. Konkrete Ausgabefolgen und gegebenenfalls zusätzliche private Ursachenprüfungen sind entscheidend.
 
 Die praktischen Klangqualitäten der neuen Instrumente werden nicht erneut verteidigt oder hiermit freigegeben. Die abschließende Aussage betrifft die nachweisbare Erhaltung des bewährten Basisorchesters innerhalb der konkret dokumentierten Prüfmatrix. Ein endliches Raster ist keine Vollprüfung sämtlicher denkbarer Einstellungen.
+
+## Abschluss
+
+Die direkte Auswertung ist abgeschlossen: [Vergleichsbericht](BASE_ORCHESTRA_COMPARISON.md). Keine uneingeschränkte Bestandsgarantie: Kategorie 2 ist reproduziert, ein Kategorie-4-Teilbefund bleibt offen. Alle Rohaufnahmen und Diagnosewerkzeuge sind dauerhaft gesichert. Die ausschließlich neu erstellten Diagnoseprogramme sind keine Runtime-Änderungen. Keine neue Windows-/Sanitizer-Prüfung und kein neuer Produktbuild als Abnahme dieser Untersuchung behauptet.

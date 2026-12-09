@@ -1,0 +1,32 @@
+{
+  "baseline": "600748d",
+  "current": "056b185",
+  "pre_refinement": "97f5f0f",
+  "cases": 1649,
+  "full_midi_cc_equal": 850,
+  "same_note_time_pitch_velocity": 1081,
+  "harmony_equal": 1649,
+  "heard_and_planned_sources_equal": 1607,
+  "planned_sources_equal": 1648,
+  "before_zero_gates": 3515,
+  "after_zero_gates": 15,
+  "new_zero_gates": 0,
+  "category1_cases": 799,
+  "category4_partial_cases": [
+    "unavailable-s6-z0-p9"
+  ],
+  "native_dynamic_recordings": 144,
+  "category2_profiles": [
+    "Bernard Herrmann",
+    "Jerry Goldsmith",
+    "Howard Shore",
+    "X-MAS",
+    "Cinematic Americana"
+  ],
+  "native_dynamic_ledger_errors": 0,
+  "native_harmony_changed": 0,
+  "export_cases": 36,
+  "export_full_midi_cc_equal": 30,
+  "runtime_changes": false,
+  "unconditional_preservation_confirmed": false
+}

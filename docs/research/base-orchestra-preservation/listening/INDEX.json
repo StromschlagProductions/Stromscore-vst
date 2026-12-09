@@ -1,0 +1,137 @@
+[
+  {
+    "name": "01_Williams_Ruhig",
+    "input": "reference-s3-p2-z0-seed23-b32-j0",
+    "config": {
+      "id": "reference-s3-p2-z0-seed23-b32-j0",
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "z": 0,
+      "path": 2,
+      "block": 256,
+      "sr": 48000,
+      "bpm": 100,
+      "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": 0
+    },
+    "sources": [
+      "600748d",
+      "056b185"
+    ]
+  },
+  {
+    "name": "02_Barry_RISS_und_Uebergaenge",
+    "input": "reference-s1-p8-z1-seed23-b64-j0",
+    "config": {
+      "id": "reference-s1-p8-z1-seed23-b64-j0",
+      "style": 1,
+      "seed": 23,
+      "bars": 64,
+      "z": 1,
+      "path": 8,
+      "block": 256,
+      "sr": 48000,
+      "bpm": 100,
+      "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": 0
+    },
+    "sources": [
+      "600748d",
+      "056b185"
+    ]
+  },
+  {
+    "name": "03_Neutral_RISS",
+    "input": "reference-s0-p3-z1-seed23-b32-j0",
+    "config": {
+      "id": "reference-s0-p3-z1-seed23-b32-j0",
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "z": 1,
+      "path": 3,
+      "block": 256,
+      "sr": 48000,
+      "bpm": 100,
+      "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": 0
+    },
+    "sources": [
+      "600748d",
+      "056b185"
+    ]
+  },
+  {
+    "name": "04_DarkSynth_Quellgate",
+    "input": "reference-s5-p5-z0-seed23-b64-j0",
+    "config": {
+      "id": "reference-s5-p5-z0-seed23-b64-j0",
+      "style": 5,
+      "seed": 23,
+      "bars": 64,
+      "z": 0,
+      "path": 5,
+      "block": 256,
+      "sr": 48000,
+      "bpm": 100,
+      "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": 0
+    },
+    "sources": [
+      "600748d",
+      "056b185"
+    ]
+  },
+  {
+    "name": "05_CUSTOM_Langflaeche",
+    "input": "reference-s10-p0-z0.5-seed23-b32-j0",
+    "config": {
+      "id": "reference-s10-p0-z0.5-seed23-b32-j0",
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "z": 0.5,
+      "path": 0,
+      "block": 256,
+      "sr": 48000,
+      "bpm": 100,
+      "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": 0
+    },
+    "sources": [
+      "600748d",
+      "056b185"
+    ]
+  },
+  {
+    "name": "07_Goldsmith_Klaerungsfall",
+    "input": "unavailable-s6-z0-p9",
+    "config": {
+      "id": "unavailable-s6-z0-p9",
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "z": 0,
+      "path": 9,
+      "block": 256,
+      "sr": 48000,
+      "bpm": 100,
+      "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+      "extraNoise": 1
+    },
+    "sources": [
+      "600748d",
+      "056b185"
+    ]
+  },
+  {
+    "name": "06_Herrmann_Inaktive_Artikulationen",
+    "input": "native-dynamic/dynamic-s2-m0 vs m2",
+    "sources": [
+      "056b185",
+      "056b185"
+    ],
+    "condition": "Palette immer AUS; nur Artikulationseinstellungen nicht verfügbarer Blechgruppen ändern sich."
+  }
+]

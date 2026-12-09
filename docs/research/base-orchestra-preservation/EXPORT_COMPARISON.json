@@ -1,0 +1,326 @@
+[
+  {
+    "id": "manual-s0-m0",
+    "profile": "Neutral",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "d263ccfef7080d058a10a2df34ff60720248511f2b55a532ac336ce267685553",
+    "after_sha256": "d263ccfef7080d058a10a2df34ff60720248511f2b55a532ac336ce267685553"
+  },
+  {
+    "id": "manual-s0-m1",
+    "profile": "Neutral",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "c4b30108def0e9df1517a58b0abd8c5e80784209c0dc6d6b52c274eaf405b0bc",
+    "after_sha256": "c4b30108def0e9df1517a58b0abd8c5e80784209c0dc6d6b52c274eaf405b0bc"
+  },
+  {
+    "id": "manual-s0-m2",
+    "profile": "Neutral",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "633139e834ad458317d473a6b6666bd5b197d6010a3ec90ceb7deb715b66e55c",
+    "after_sha256": "633139e834ad458317d473a6b6666bd5b197d6010a3ec90ceb7deb715b66e55c"
+  },
+  {
+    "id": "manual-s1-m0",
+    "profile": "John Barry",
+    "bytes_equal": false,
+    "midi_events_equal": false,
+    "notes_equal": false,
+    "before_sha256": "034b3b32e2ef85d3731b0ddd4c73b23683748897307fa984c4f02755398b0f65",
+    "after_sha256": "a4b11e601a5f96563fac5b2ce173adab817d647870c9409a4140102e30c9053b"
+  },
+  {
+    "id": "manual-s1-m1",
+    "profile": "John Barry",
+    "bytes_equal": false,
+    "midi_events_equal": false,
+    "notes_equal": false,
+    "before_sha256": "727ec0c175bbbb7dde5a22e2716a2f99cb6ece1ea84e35eec1347d3f31ed5967",
+    "after_sha256": "d6f80d93441522218cd90ed04e5bc6735808e0f50dfd964b85001ec27be1f236"
+  },
+  {
+    "id": "manual-s1-m2",
+    "profile": "John Barry",
+    "bytes_equal": false,
+    "midi_events_equal": false,
+    "notes_equal": false,
+    "before_sha256": "508db82e2841d7cebb13cf76626e9e137e23dc590e55ee08d01794afe23324fc",
+    "after_sha256": "304bcdc09c4dee4d07b45d83910fb3a9a56df5ffa690a46c1084e71f7cbad293"
+  },
+  {
+    "id": "manual-s2-m0",
+    "profile": "Bernard Herrmann",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "667ec2e0e247819e07fbb61d2301ea42082e604cbacb50de011ab0500a4df09d",
+    "after_sha256": "667ec2e0e247819e07fbb61d2301ea42082e604cbacb50de011ab0500a4df09d"
+  },
+  {
+    "id": "manual-s2-m1",
+    "profile": "Bernard Herrmann",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "73b6549b81ec6afe6656d346eb18e41cd2087a4918a45641b8cbb6e396527e56",
+    "after_sha256": "73b6549b81ec6afe6656d346eb18e41cd2087a4918a45641b8cbb6e396527e56"
+  },
+  {
+    "id": "manual-s2-m2",
+    "profile": "Bernard Herrmann",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "56c3aabeac7b78cf70edf0fddd82852d2402616c87829d1f0fa7a7b775b16688",
+    "after_sha256": "56c3aabeac7b78cf70edf0fddd82852d2402616c87829d1f0fa7a7b775b16688"
+  },
+  {
+    "id": "manual-s3-m0",
+    "profile": "John Williams",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "f3e9e0ba1295415e5f4c529a75adecd251828c1af2d63e1ec11fb1d04c87ba8f",
+    "after_sha256": "f3e9e0ba1295415e5f4c529a75adecd251828c1af2d63e1ec11fb1d04c87ba8f"
+  },
+  {
+    "id": "manual-s3-m1",
+    "profile": "John Williams",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "5f843a8a69e510fb2394a08663f4247e81f2eed543a089b8b3ec97f9ff60d9d7",
+    "after_sha256": "5f843a8a69e510fb2394a08663f4247e81f2eed543a089b8b3ec97f9ff60d9d7"
+  },
+  {
+    "id": "manual-s3-m2",
+    "profile": "John Williams",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "805d4b39fdf304e93cc9c0adfee2ef4b553056423563102db27e3c25c959759b",
+    "after_sha256": "805d4b39fdf304e93cc9c0adfee2ef4b553056423563102db27e3c25c959759b"
+  },
+  {
+    "id": "manual-s4-m0",
+    "profile": "Ennio Morricone",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "628a979298abef6a9c72590bad822f911e5a0daa1f2a7d6035a193fe4e58f397",
+    "after_sha256": "628a979298abef6a9c72590bad822f911e5a0daa1f2a7d6035a193fe4e58f397"
+  },
+  {
+    "id": "manual-s4-m1",
+    "profile": "Ennio Morricone",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "88f1da62dc29660150f49c976eb9723f35643d43edacf2267c038e6642c29b56",
+    "after_sha256": "88f1da62dc29660150f49c976eb9723f35643d43edacf2267c038e6642c29b56"
+  },
+  {
+    "id": "manual-s4-m2",
+    "profile": "Ennio Morricone",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "40206a5b4719ebfe6220048f062d4e7ab4ce3c70890df6d623a0cd7729340559",
+    "after_sha256": "40206a5b4719ebfe6220048f062d4e7ab4ce3c70890df6d623a0cd7729340559"
+  },
+  {
+    "id": "manual-s5-m0",
+    "profile": "Dark Synth",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "f280ca23e28b17a1382924b5ec8530fc5f8d3cf422020fdf1aab02b378bb3fef",
+    "after_sha256": "f280ca23e28b17a1382924b5ec8530fc5f8d3cf422020fdf1aab02b378bb3fef"
+  },
+  {
+    "id": "manual-s5-m1",
+    "profile": "Dark Synth",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "a9c795cac4d772e67f98d10887bbc49281f7230d340329cc6871dd7a57afa0bc",
+    "after_sha256": "a9c795cac4d772e67f98d10887bbc49281f7230d340329cc6871dd7a57afa0bc"
+  },
+  {
+    "id": "manual-s5-m2",
+    "profile": "Dark Synth",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "747baf1cba191f2059fa71f2c629b5293c40a976e3c9d94f65accf07df3ce140",
+    "after_sha256": "747baf1cba191f2059fa71f2c629b5293c40a976e3c9d94f65accf07df3ce140"
+  },
+  {
+    "id": "manual-s6-m0",
+    "profile": "Jerry Goldsmith",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "3865bb0ac30e51de922e97e65b02601f4ea080b3a0a52516dca79cd27af421b5",
+    "after_sha256": "3865bb0ac30e51de922e97e65b02601f4ea080b3a0a52516dca79cd27af421b5"
+  },
+  {
+    "id": "manual-s6-m1",
+    "profile": "Jerry Goldsmith",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "db8f71aff0930e3de686bee77abbca977f7dd12ac556b370af3c0ea38549ea8f",
+    "after_sha256": "db8f71aff0930e3de686bee77abbca977f7dd12ac556b370af3c0ea38549ea8f"
+  },
+  {
+    "id": "manual-s6-m2",
+    "profile": "Jerry Goldsmith",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "2456a531c9834b54b42f66c855258cf11f812df08da25405448e1676b76c59db",
+    "after_sha256": "2456a531c9834b54b42f66c855258cf11f812df08da25405448e1676b76c59db"
+  },
+  {
+    "id": "manual-s7-m0",
+    "profile": "80s Pop-Rock",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "ac644d16481ec872a9557f94907890af0907445235315680dfdfe49d8f1a9700",
+    "after_sha256": "ac644d16481ec872a9557f94907890af0907445235315680dfdfe49d8f1a9700"
+  },
+  {
+    "id": "manual-s7-m1",
+    "profile": "80s Pop-Rock",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "b569bcff4baac27f3e1ccb5b309ec787d5d21b0a54b194ca77614905b484e7dd",
+    "after_sha256": "b569bcff4baac27f3e1ccb5b309ec787d5d21b0a54b194ca77614905b484e7dd"
+  },
+  {
+    "id": "manual-s7-m2",
+    "profile": "80s Pop-Rock",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "f3c7b117561b1f796acf5474dde49d7b00813492ffd1721be1a90fbb271917a2",
+    "after_sha256": "f3c7b117561b1f796acf5474dde49d7b00813492ffd1721be1a90fbb271917a2"
+  },
+  {
+    "id": "manual-s8-m0",
+    "profile": "Howard Shore",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "e194d54a30691f3e15052822999dff56992c9ac70a9345526abac1dd18cbf923",
+    "after_sha256": "e194d54a30691f3e15052822999dff56992c9ac70a9345526abac1dd18cbf923"
+  },
+  {
+    "id": "manual-s8-m1",
+    "profile": "Howard Shore",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "76d85105c2aae95b0f612e467c24326558f4493ea44038b6172e62c71631f346",
+    "after_sha256": "76d85105c2aae95b0f612e467c24326558f4493ea44038b6172e62c71631f346"
+  },
+  {
+    "id": "manual-s8-m2",
+    "profile": "Howard Shore",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "43b305feeb86bdbe250bd80aa68c9d6c499f859da280ba896b912651363fb928",
+    "after_sha256": "43b305feeb86bdbe250bd80aa68c9d6c499f859da280ba896b912651363fb928"
+  },
+  {
+    "id": "manual-s9-m0",
+    "profile": "X-MAS",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "f8fc64dd35901931ebdae04267742c78b90d6ce6d086e1a85f6f9e2d7c53b9a9",
+    "after_sha256": "f8fc64dd35901931ebdae04267742c78b90d6ce6d086e1a85f6f9e2d7c53b9a9"
+  },
+  {
+    "id": "manual-s9-m1",
+    "profile": "X-MAS",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "25ea7967618aeb71b9a922fdcebecdf74688d3f8d92d3f0db0b0d9c5fa51c75d",
+    "after_sha256": "25ea7967618aeb71b9a922fdcebecdf74688d3f8d92d3f0db0b0d9c5fa51c75d"
+  },
+  {
+    "id": "manual-s9-m2",
+    "profile": "X-MAS",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "49002e10641c3e2472114e3040f0b8694c3368980aab5ee7de7db23a2541368e",
+    "after_sha256": "49002e10641c3e2472114e3040f0b8694c3368980aab5ee7de7db23a2541368e"
+  },
+  {
+    "id": "manual-s10-m0",
+    "profile": "CUSTOM",
+    "bytes_equal": false,
+    "midi_events_equal": false,
+    "notes_equal": false,
+    "before_sha256": "e6a8ec90edd9cd9b809364945feb0de3288a303c2b4a6533c500e166c2b0342a",
+    "after_sha256": "403484d2dc18d3826b3ec46b2d737f517ecf5abc30d25dbece6e4b626dece72c"
+  },
+  {
+    "id": "manual-s10-m1",
+    "profile": "CUSTOM",
+    "bytes_equal": false,
+    "midi_events_equal": false,
+    "notes_equal": false,
+    "before_sha256": "d9bbdc2b2c2531534168325465493ac8bc4674eaaf570ca355900dccada7e204",
+    "after_sha256": "1a88fcb4d07fa11c8424bcadbc656e9d3cb0b54aa6cc51895bf48f9979f2efad"
+  },
+  {
+    "id": "manual-s10-m2",
+    "profile": "CUSTOM",
+    "bytes_equal": false,
+    "midi_events_equal": false,
+    "notes_equal": false,
+    "before_sha256": "b90c70120e1cea67bd5a060d09b368ae45e21604242a8e75867087051cb43e47",
+    "after_sha256": "5fa35c33ab070578ffd6feff77b8c2767ff224994722b4d56e956584a49367d7"
+  },
+  {
+    "id": "manual-s11-m0",
+    "profile": "Cinematic Americana",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "2aa3c6c1e8fc59459471d525850c4096ed7861ad8e42703ebf5b39b55601000f",
+    "after_sha256": "2aa3c6c1e8fc59459471d525850c4096ed7861ad8e42703ebf5b39b55601000f"
+  },
+  {
+    "id": "manual-s11-m1",
+    "profile": "Cinematic Americana",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "bb0c02648a619c8d8a740d867dcc882322e13ec1e40cdb6be07529e0d57d7ded",
+    "after_sha256": "bb0c02648a619c8d8a740d867dcc882322e13ec1e40cdb6be07529e0d57d7ded"
+  },
+  {
+    "id": "manual-s11-m2",
+    "profile": "Cinematic Americana",
+    "bytes_equal": true,
+    "midi_events_equal": true,
+    "notes_equal": true,
+    "before_sha256": "5887323f238e3711439f794fa024e34c76186fa4799bb3cab8f9e8b93a897440",
+    "after_sha256": "5887323f238e3711439f794fa024e34c76186fa4799bb3cab8f9e8b93a897440"
+  }
+]
