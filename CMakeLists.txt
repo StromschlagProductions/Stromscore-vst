@@ -331,7 +331,7 @@ if(BUILD_TESTING)
     add_test(NAME PlanningQueryNeutrality COMMAND PlanningQueryTests)
 
     add_executable(MusicalPainterTests Tests/MusicalPainterTests.cpp)
-target_include_directories(MusicalPainterTests PRIVATE Source)
+target_include_directories(MusicalPainterTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
 if(MSVC)
     target_compile_options(MusicalPainterTests PRIVATE /utf-8)
     target_link_options(MusicalPainterTests PRIVATE /STACK:8388608)

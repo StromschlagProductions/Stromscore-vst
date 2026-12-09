@@ -13,4 +13,11 @@ static std::vector<Row> run(Settings s,int quarters=8,int block=256){auto g=std:
  out->clear();g->process({false,double(quarters),100,48000},s,64,*out);add(total);for(auto&c:ledger)for(int n:c)CHECK(!n);return rows;
 }
 static void rissLong(){for(int block:{64,128,256}){auto rows=run(fixture(1,.2f,.2f,1),8,block);int lf=0,riss=0,ended=0;for(auto r:rows)if(r.sample==0){if(r.output==OutPadLong){lf+=r.velocity>0;ended+=r.velocity==0;}if(r.output==OutPadShort&&r.velocity>0)++riss;}CHECK(lf>=3&&riss==3&&ended==0);}std::cout<<"A01 independent RISS retains the valid long Barry chord; 64/128/256 samples\n";}
-int main(int argc,char**argv){static_assert(kNumLayers==6&&kNumOutputs==9);rissLong();}
+namespace stromscore {struct ExecutionTestAccess {
+ static void sharedRissKey(){Settings s;s.key=2;auto g=std::make_unique<Generator>();auto out=std::make_unique<EventList>();g->process({true,0,100,48000},s,64,*out);g->allNotesOff(*out,0);out->clear();g->cur=&s;g->forceOn=true;g->beginDispatch(0);g->nowTime={};
+  g->noteOn(OutPadShort,86,105,musicaltime::Tick{240},0,*out,false,false,true);g->noteOn(OutPadShort,86,78,musicaltime::Tick{720},0,*out);CHECK(out->size==1&&out->events[0].velocity==105);int claims=0;for(int n=0;n<g->numActive;++n)claims+=g->active[n].out==OutPadShort;CHECK(claims==2);
+  out->clear();g->releaseAt(.25,0,*out);CHECK(out->size==0);g->releaseAt(.75,0,*out);CHECK(out->size==1&&out->events[0].velocity==0);g->cur=nullptr;
+ }
+};}
+static void rissGate(){for(int block:{64,128,256}){auto rows=run(fixture(0,.8f,.6f,1),8,block);int attacks=0;for(auto r:rows)if(r.sample==57600&&r.output==OutPadShort&&r.velocity>0&&(r.note==86||r.note==87||r.note==99)){CHECK(r.velocity==(r.note==99?97:105));++attacks;int64_t end=-1;for(auto off:rows)if(off.sample>=r.sample&&off.output==r.output&&off.note==r.note&&off.velocity==0){end=off.sample;break;}CHECK(end==64800);}CHECK(attacks==3);}ExecutionTestAccess::sharedRissKey();std::cout<<"A02 independent physical RISS claims, exact 86/87/99, velocities105/105/97 and 240-tick gates; shared normal claim retained\n";}
+int main(int argc,char**argv){static_assert(kNumLayers==6&&kNumOutputs==9);rissLong();rissGate();}
