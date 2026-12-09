@@ -36,6 +36,11 @@ struct EventList
         if (size >= kCapacity) { overflow = true; return; }
         events[(size_t) size++] = { offset, (uint8_t) channel, (uint8_t) controller, (uint8_t) std::clamp (value, 0, 127), 1, (uint8_t) out };
     }
+    // Technical keyswitch on/off. Never a musical note or expression controller.
+    void addTechnical(int offset,int channel,int key,int velocity,int out){
+        if(size>=kCapacity){overflow=true;return;}
+        events[static_cast<size_t>(size++)]={offset,uint8_t(channel),uint8_t(key),uint8_t(velocity),2,uint8_t(out)};
+    }
 };
 
 }

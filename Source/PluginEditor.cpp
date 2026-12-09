@@ -1,4 +1,5 @@
 #include "PluginEditor.h"
+#include "ArticulationPanel.h"
 #include <BinaryData.h>
 
 namespace
@@ -1115,6 +1116,8 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
             lv.followButton.setButtonText("Aktiv");lv.followButton.setClickingTogglesState(true);lv.followButton.setVisible(true);
             lv.followButton.setComponentID("colour-enabled-"+juce::String(i-stromscore::kPiano+1));
             colourEnableAttachment[i-stromscore::kPiano]=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"colourEnabled"+juce::String(i-stromscore::kPiano+1),lv.followButton);
+            if(i>stromscore::kPiano){lv.fixedArticulation.setVisible(false);lv.articulationButton.setButtonText("ARTIKULATIONEN");lv.articulationButton.setComponentID("articulations-"+juce::String(i-stromscore::kHorns));lv.addAndMakeVisible(lv.articulationButton);
+                lv.articulationButton.onClick=[this,i]{auto dialog=std::make_unique<ArticulationPanel>(processor,i-stromscore::kHorns,theme.panel,theme.text,theme.accent);dialog->setLookAndFeel(&look);auto& b=layers[i].articulationButton;showOwnedCallout(std::move(dialog),content.getLocalArea(&b,b.getLocalBounds()));};}
             lv.fixedArticulation.setTooltip(u8("Feste Artikulationskonfiguration für P1. Den entsprechenden Patch in der DAW laden; STROMSCORE sendet keine Keyswitches."));
             lv.followButton.setTooltip(u8("Diese zusätzliche Instrumentengruppe freigeben. Die zentrale Palette muss ebenfalls aktiv sein. Die musikalische Eignung entscheidet über den Einsatz."));
         }

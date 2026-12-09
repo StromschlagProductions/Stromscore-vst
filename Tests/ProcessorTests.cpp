@@ -236,10 +236,12 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "TransportProcessorTests.h"
 #include "TooltipPreferenceTests.h"
 #include "OrchestralColoursProcessorTests.h"
+#include "ArticulationProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--articulations")return testArticulationProcessor(argc>2?argv[2]:nullptr);
     if(argc>=2&&std::string(argv[1])=="--colours-gui")return testOrchestralColoursGui(argc>2?argv[2]:nullptr);
     if(argc==2&&std::string(argv[1])=="--colours")return testOrchestralColoursProcessor();
     if(argc==2&&std::string(argv[1])=="--colours-export")return testOrchestralColoursExport();

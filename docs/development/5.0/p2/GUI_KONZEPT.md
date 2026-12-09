@@ -35,7 +35,7 @@ Die Darstellung ist schematisch; keine fertigen Checkbox-/Factorywerte. Beim tat
 
 ## Absolute Tasten und Lernen
 
-Absolute **MIDI 0–127** ist die primäre Anzeige, optional ergänzt um den bisherigen Notennamen und den ausdrücklichen Hinweis „MIDI 60 = C3 in STROMSCORE“. Kein Oktavname als alleinige Identität. Musik-Benutzeroktave und Umfangsanlernen verändern die technische Taste nicht.
+Nach dem ausdrücklichen Anwendernachtrag sind **Notennamen die primäre Anzeige**, beispielsweise C-2, C♯-2 und D-2. Die absolute MIDI-Nummer bleibt ergänzend im Tooltip: C-2 = MIDI 0, C3 = MIDI 60. Intern und in Profildateien bleiben absolute MIDI-Zahlen eindeutig erhalten. Musik-Benutzeroktave und Umfangsanlernen verändern die technische Taste nicht.
 
 „Lernen“ aktiviert genau eine Zielfunktion, zeigt den eintreffenden absoluten MIDI-Wert und verlangt eine bewusste Übernahme. Ein bereits laufendes anderes Anlernen wird beendet. ESC/Schließen bricht ab. Ein leerer Wert ist „nicht zugeordnet“, niemals Note 0. Das bestehende Keyboard-Thru ist sichtbar zu berücksichtigen; eine gelernte KS-Taste darf nicht versehentlich als Konzertton angespielt oder in ein Motiv aufgenommen werden. Kein automatischer Testton beim bloßen Öffnen des Dialogs.
 

@@ -1,6 +1,6 @@
 # Mitgelieferte und eigene Instrumentenprofile – verbindlicher P2-Nachtrag
 
-9. Dezember 2026. Ergänzung des Anwenders zur P2-Vorbereitung. **Nur Planung; keine Runtime-Implementierung oder bereits ausgelieferten aktiven Patchzuordnungen.**
+9. Dezember 2026. Ergänzung des Anwenders zur P2-Vorbereitung. Historischer Plan mit aktuellem Nachtrag: Die ersten drei Foundations-Vorlagen werden inzwischen im [P2-Runtime-Auftrag](RUNTIME.md) implementiert. Die akustische Abnahme steht aus.
 
 ## Priorisierte geprüfte Profile
 
@@ -8,16 +8,16 @@ Neben vollständig manuellen und per MIDI erlernbaren Zuordnungen sollen später
 
 | Priorität | Instrument / Patch | Aktueller Stand |
 |---|---|---|
-| 1 | Abbey Road One Foundations Horns | Tatsächliche Zuordnungen und praktische Prüfergebnisse des Anwenders ausstehend; Horns-Prüfpaket vorbereitet |
-| 2 | Abbey Road One Foundations Trumpets | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
-| 3 | Abbey Road One Foundations Low Brass | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
+| 1 | Abbey Road One Foundations Horns | Belegung 0–6 vom Anwender bestätigt; Vorlage implementiert; Umschaltverhalten/Vorlauf praktisch offen |
+| 2 | Abbey Road One Foundations Trumpets | Belegung 0–6 bestätigt; Vorlage implementiert; Umschalteigenschaften praktisch offen |
+| 3 | Abbey Road One Foundations Low Brass | Belegung 0–6 bestätigt; Vorlage implementiert; Umschalteigenschaften praktisch offen |
 | 4 | Thematic Horns | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
 | 5 | Thematic Trumpets | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
 | 6 | Grand Brass | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
 
 Perspektivisch weitere Abbey-Road-One-Instrumente und **BBC Symphony Orchestra Professional**. Die Reihenfolge ist eine Arbeitspriorität, keine musikalische Qualitätsrangfolge. Foundations, Thematic und Grand Brass sind getrennte Patchverträge. Keine Keynummern, Artikulationslisten, Polyphonie- oder Umschalteigenschaften allein wegen derselben Herstellerfamilie übertragen.
 
-Die tatsächlichen Zuordnungen reicht der Anwender anhand seiner installierten Instrumente nach. Bis dahin bleiben alle nicht bestätigten Keyswitch-Werte leer. Die archivierte Herstellerrecherche kann Technikkandidaten benennen, ersetzt aber nicht die praktische Bestätigung am konkreten Patch. Aktuell ist **keines** dieser sechs Profile als vollständig geprüft freigegeben.
+Die tatsächlichen Zuordnungen reicht der Anwender anhand seiner installierten Instrumente nach. Bis dahin bleiben alle nicht bestätigten Keyswitch-Werte leer. Die archivierte Herstellerrecherche kann Technikkandidaten benennen, ersetzt aber nicht die praktische Bestätigung am konkreten Patch. Aktuell ist **keines** dieser sechs Profile als vollständig akustisch geprüft freigegeben. Für die drei Foundations-Profile sind die Tastenbelegungen inzwischen bestätigt; die ausdrücklich als Hypothese gekennzeichnete Umschaltung wird im P2-Auftrag erprobt.
 
 ## Inhalt eines geprüften Profils
 

@@ -3,6 +3,7 @@
 #include "ScoreEngine.h"
 #include "AlternativeSession.h"
 #include "DrumState.h"
+#include "ArticulationState.h"
 #include "DrumMidiMerge.h"
 #include "CustomStyleLibrary.h"
 #include "LiveBridge.h"
@@ -13,6 +14,9 @@ class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProc
 public:
     StromscoreProcessor();
     ~StromscoreProcessor() override;
+    ArticulationState articulations;
+    std::atomic<int> articulationLearn{-1},articulationLearned{-1};
+    std::array<std::atomic<int>,3> articulationStatus{};
     void serviceDrive();   // Fahrt: Ankunft bei B oder Abbruch -> der klingende Punkt wird zu A (laeuft im Timer, im Test von Hand)
 
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
@@ -113,7 +117,7 @@ public:
     std::atomic<int> drumPlayhead{-1};
     std::atomic<float> drumActivity{0.0f};
     bool drumOutputAudible() const;
-    stromscore::Settings currentSettings(int* fieldIndex=nullptr,uint64_t* pointIdentity=nullptr,uint64_t* fieldRevision=nullptr) const;
+    stromscore::Settings currentSettings(int* fieldIndex=nullptr,uint64_t* pointIdentity=nullptr,uint64_t* fieldRevision=nullptr,const stromscore::articulation::Bank* articulationSnapshot=nullptr) const;
     // Message-thread configuration and integration seam; no musical parameter.
     void setLiveEnabled(bool,const juce::File& directory={});
     bool liveEnabled()const{return liveCapture.load();}
@@ -194,6 +198,9 @@ private:
     std::atomic<float> stopX { 0.5f }, stopY { 0.1f };
     static juce::AudioProcessorValueTreeState::ParameterLayout createLayout();
     void processSlice (juce::AudioBuffer<float>&, juce::MidiBuffer&, const stromscore::Transport&);
+    stromscore::articulation::Bank articulationAudio;uint32_t articulationRevision=0;
+    juce::MidiBuffer technicalMidi,technicalMerged;std::array<std::bitset<128>,16> technicalSounding{};
+    void finishTechnical(juce::MidiBuffer&);
     juce::MidiBuffer inputBuffer, sliceBuffer, thruBuffer, auditionBuffer, additionalMerged;
     stromscore::drums::MidiMerge keyboardClaims, auditionClaims;
     bool additionalMixActive=false;
@@ -225,7 +232,7 @@ private:
     std::atomic<uint64_t> restoreRevision{0},restoredRevision{0};
     std::atomic<uint64_t> alternativeRequest{0},alternativeSerial{0};
     uint64_t alternativeConsumed=0;
-    std::bitset<128> thruSounding[16];
+    std::bitset<128> thruSounding[16],articulationLearnSuppressed[16];
     int thruActiveMask = 0;
     std::atomic<int> auditionNoteReq { -1 }, auditionMaskReq { 0 };
     int auditionNote = -1, auditionMask = 0, auditionLeft = 0;

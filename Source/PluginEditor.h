@@ -196,7 +196,7 @@ public:
     juce::TextButton followButton, rangeButton, rangeButton2, legatoButton, motifButton;
     juce::Slider intensity;
     juce::ComboBox combo1, combo2, octBox, chanBox[2];
-    juce::Label fixedArticulation,autoLabel;
+    juce::Label fixedArticulation,autoLabel;juce::TextButton articulationButton;
     void paint (juce::Graphics& g) override;
     juce::Component* extraControl=nullptr;
     int rowY[4]={-1,-1,-1,-1};
@@ -213,7 +213,8 @@ public:
             else if(combo2.isVisible())row(combo2,1);
             else if(legatoButton.isVisible()){
                 rowY[1]=y;legatoButton.setBounds(cx,y,cw/2-2,24);motifButton.setBounds(cx+cw/2+2,y,cw-cw/2-2,24);y+=28;
-            }else if(fixedArticulation.isVisible())row(fixedArticulation,1);
+            }else if(articulationButton.isVisible())row(articulationButton,1);
+            else if(fixedArticulation.isVisible())row(fixedArticulation,1);
             if(combo1.isVisible())row(combo1,2);
             if(extraControl){extraControl->setBounds(12,y,w-24,24);y+=28;}
             if(followButton.isVisible()){followButton.setBounds(12,y,w-24,24);y+=28;}

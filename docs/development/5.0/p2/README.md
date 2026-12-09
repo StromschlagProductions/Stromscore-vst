@@ -1,4 +1,6 @@
-# STROMSCORE 5.0 P2 – Vorbereitung der Artikulationssteuerung
+# STROMSCORE 5.0 P2 – Artikulationssteuerung
+
+**Aktueller Entwicklungsauftrag: [Automatic Articulations – Implementierungsbericht](RUNTIME.md).** Die folgenden Abschnitte dokumentieren die zuvor gesicherte Vorbereitung; deren damalige Implementierungssperre wurde durch den neuen Anwenderauftrag aufgehoben. Die Runtime-Prüfung ist noch nicht abgeschlossen.
 
 9. Dezember 2026. Runtime-Referenz **852703cc13b28e931b0f272ee837365a407ba6b4**, Dokumentationsstand P1 **252226f**. Die praktische P1-Orchester-Hörabnahme wird hier nicht als abgeschlossen vorausgesetzt.
 

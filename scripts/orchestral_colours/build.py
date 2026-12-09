@@ -114,7 +114,20 @@ for b in brass:
    notes=sorted(combined,key=lambda n:(n['at'],n['o'],n['p']))
    assert all(n['dur']<=480 for n in notes if n['o']==11)
    name=b['id'].replace('-','_')+'_'+hid.replace('-','_')+'_'+form
-   lines.append(f'inline constexpr BrassNote {name}[]={{'+','.join(f'{{Tick{{{n["at"]}}},Tick{{{n["dur"]}}},{n["o"]},{n["p"]},{n["v"]},{str(n["tie"]).lower()},\'{n["intent"]}\',{n["target"]}}}'for n in notes)+'};')
+   # P2: musical intent, independent of library keys or XYZ. P1 gates unchanged.
+   for n in notes:
+    n['art']=2 if n['o']==11 else 0
+    if n['o']==11 and n['dur']<=240:n['art']=1
+    if b['id']=='OC-B02' and n['o']==10 and n['dur']<=480:n['art']=1 if n['dur']<=240 else 3
+    if b['id']=='OC-B04' and n['o']==12 and n['dur']<=480:n['art']=1 if n['dur']<=240 else 3
+   # One compatible state per section/onset. MIDI 1.0 cannot assign two
+   # different simultaneous patch states to notes on the same target channel.
+   groups={}
+   for n in notes:groups.setdefault((n['o'],n['at']),[]).append(n)
+   for group in groups.values():
+    intent=next(a for a in (0,2,3,1) if any(n['art']==a for n in group))
+    for n in group:n['art']=intent
+   lines.append(f'inline constexpr BrassNote {name}[]={{'+','.join(f'{{Tick{{{n["at"]}}},Tick{{{n["dur"]}}},{n["o"]},{n["p"]},{n["v"]},{str(n["tie"]).lower()},\'{n["intent"]}\',{n["target"]},{n["art"]}}}'for n in notes)+'};')
    replacements={'OC-B01':1 if form=='voll' else 0,'OC-B02':0,'OC-B03':2,'OC-B04':8,'OC-B05':6,'OC-B06':37,'OC-B07':11,'OC-B08':5}[b['id']]
    required=sum(1<<(o-9)for o in set(n['o']for n in notes));forms.append((b,profile,hid,form,name,period,replacements,required));inventory.append({'module':b['id'],'profile':profile,'harmony':hid,'form':form,'notes':len(notes)})
   except (ValueError,AssertionError) as e:raise ValueError(f'{b["id"]}/{hid}/{form}: {e}')

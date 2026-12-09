@@ -19,6 +19,10 @@ int main(int argc,char** argv){juce::ScopedJuceInitialiser_GUI gui; if(argc<8)re
  // Optional P1 instrumentation; zero leaves the historical baseline untouched.
  const int colours=argc>9?std::atoi(argv[9]):0;
  if(colours){param(*p,"orchestralColours",1);for(int i=0;i<4;++i)param(*p,("colourEnabled"+std::to_string(i+1)).c_str(),colours==3||(colours==1&&i==0)||(colours==2&&i>0)?1.f:0.f);}
+
+#ifdef STROMSCORE_HAS_ARTICULATIONS
+ if(argc>10&&std::atoi(argv[10])){auto d=p->articulations.document();for(auto& c:d.settings){c.automatic=true;c.leadMs=std::atoi(argv[10])==2?20:0;}p->articulations.replace(d);}
+#endif
  juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(65536);rtprobe::Series cpu,wall,cycleCounts;const auto total=int64_t(bars*4*sr*.6);cpu.values.reserve(total/block+1);wall.values.reserve(total/block+1);cycleCounts.values.reserve(total/block+1);rtprobe::Hash hash;
  struct Peak{double cpu,wall;uint64_t cycles;double q,x,y;int w,chord;};auto score=[](const Peak& a){
 #ifdef _WIN32

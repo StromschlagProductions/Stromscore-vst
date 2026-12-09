@@ -6,6 +6,59 @@ bool colourEmission=false,colourBassOwned=false;
 uint64_t colourPreparedKey=0,colourStructureKey=0;
 unsigned colourReplacement=0;
 
+std::array<articulation::State,3> articulationStates;
+void configureArticulations(const Settings& s,const Transport& t,EventList& out){
+ for(int i=0;i<3;++i){const int output=OutHorns+i,channel=s.channel[output];const auto& c=s.articulations[i];
+  bool allowed=c.automatic&&c.valid()&&s.colours&&s.colourEnabled[i+1]&&muteSoloOk(s,kHorns+i)&&t.playing;
+  int reason=articulation::fixed;
+  if(allowed&&c.keys[i==1?articulation::Marcato:articulation::Long]<0){allowed=false;reason=articulation::unmapped;}
+  if(allowed){reason=articulation::ready;
+   if(s.articulationBlocked&(1u<<(channel-1))){allowed=false;reason=articulation::sharedChannel;}
+   for(int o=0;o<kNumOutputs;++o)if(o!=output&&s.channel[o]==channel){allowed=false;reason=articulation::sharedChannel;}}
+  articulationStates[i].configure(c,channel,allowed,reason,0,output,out);
+ }
+}
+bool articulationSafe(int i,const Settings& s)const{
+ if(!brassColour.admitted)return true;const int output=OutHorns+i;const auto& score=*brassColour.score;
+ for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];if(note.output!=output)continue;
+  const int pitch=note.pitch+s.key+brassColour.shift[output-OutPiano]+12*s.octave[kOutputLayer[output]];
+  for(int key:s.articulations[i].keys)if(key>=0&&pitch==key)return false;}
+ return true;
+}
+struct ArticulationDue{double at=std::numeric_limits<double>::infinity(),onset=0;int function=0;};
+ArticulationDue upcomingArticulation(int i,double from,const Settings& s,double bpm)const{
+ ArticulationDue due;const auto& state=articulationStates[i];if(!state.enabled||state.config.leadMs<=0||!brassColour.admitted||!on[kHorns+i]||!articulationSafe(i,s))return due;
+ const auto& score=*brassColour.score;const auto nominal=execution::nominalAt(from,execution::Timing::groove,s.swing);
+ const auto turn=std::max<int64_t>(0,floorDiv((nominal-brassColour.origin).value,score.period.value));
+ // Only the next actual attack is eligible. Never preselect across an intervening
+ // note which still needs the old technique. Existing score/phase is the lookahead.
+ for(int pass=0;pass<2;++pass){if(score.once&&turn+pass>0)break;
+  for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];if(note.output!=OutHorns+i)continue;
+   const auto at=brassColour.origin+score.period*(turn+pass)+note.at;const double onset=execution::quarters(at,execution::Timing::groove,s.swing);
+   if(onset<=from+1.e-12)continue;
+   if(note.articulation==state.sent||state.config.keys[note.articulation]<0)return due;
+   const double when=musicaltime::toQuarters(musicaltime::fromQuarters(onset-state.config.leadMs*bpm/60000.));
+   if(when>=from-articulationSampleTolerance)due={when,onset,note.articulation};return due;
+  }}return due;
+}
+double nextArticulation(double from,const Settings& s,double bpm)const{
+ double next=std::numeric_limits<double>::infinity();for(int i=0;i<3;++i){const auto& state=articulationStates[i];
+  if(state.key>=0)next=std::min(next,musicaltime::toQuarters(state.release));
+  next=std::min(next,upcomingArticulation(i,from,s,bpm).at);}
+ return next;
+}
+void executeArticulations(double time,const Settings& s,double bpm,int offset,EventList& out){
+ for(int i=0;i<3;++i){auto& state=articulationStates[i];state.expire(time,offset,OutHorns+i,out);
+  const auto due=upcomingArticulation(i,time,s,bpm);
+  if(std::abs(due.at-time)<=articulationSampleTolerance+1.e-12)state.select(due.function,i==1?articulation::Marcato:articulation::Long,time,due.onset,bpm,outputSounding(OutHorns+i),offset,OutHorns+i,out);}
+}
+void articulateAttack(int output,int function,const Settings& s,int offset,EventList& out){
+ if(output<OutHorns||output>OutLowBrass)return;const int i=output-OutHorns;auto& state=articulationStates[i];if(!state.enabled)return;
+ if(!articulationSafe(i,s)){state.clear(offset,output,out);state.status=articulation::keyConflict;return;}
+ state.select(function,i==1?articulation::Marcato:articulation::Long,currentPerformanceQuarter,currentPerformanceQuarter,articulationBpm,outputSounding(output),offset,output,out);
+}
+double articulationBpm=120,articulationSampleTolerance=1.e-12;
+
 unsigned colourMask(const Pos& p,const Settings& s)const
 {
  const auto c=chordFor(p,kFlaeche,s);unsigned mask=layerChordMask(c,s,true);
@@ -92,12 +145,13 @@ bool colourSourceSelected(int id,const Settings& s,bool exactVariant=false)const
  }
  return false;
 }
-uint64_t colourContextKey(musicaltime::Tick time,const Settings& s,bool coordinates=true)const
+uint64_t colourContextKey(musicaltime::Tick time,const Settings& s,bool coordinates=true,bool articulationInputs=true)const
 {
  composition::MaterialHash key;key.add(s.colours);key.add(static_cast<int>(s.profile));key.add(static_cast<int>(W().id));key.add(s.key);key.add(sceneTime.value);key.add(wendungTime.value);key.add(chordBase);
  key.add(s.meterNum);key.add(s.meterDen);key.add(s.seed);key.add(phraseOf(time));key.add(layerGroup);key.add(layerGroupEnd.value);key.add(leadEvent.ready?leadEvent.figure.id:0);key.add(outputSounding(OutMelody));
  auto real=[&](float v){uint32_t bits;std::memcpy(&bits,&v,sizeof(bits));key.add(bits);};if(coordinates){real(s.x);real(s.y);real(s.z);real(s.density);}
  const auto current=locate(time);key.add(current.chordIdx);key.add(chordFor(current,kFlaeche,s).type);
+ for(int i=0;i<3;++i)if(articulationInputs&&s.articulations[i].automatic){key.add(0x41525400+i);key.add(s.articulations[i].preservesHeld);for(int note:s.articulations[i].keys)key.add(note);}
  for(int i=0;i<4;++i){const int l=kPiano+i,r=7+i;key.add(s.colourEnabled[i]);key.add(s.mute[l]);key.add(s.solo[l]);key.add(s.channel[OutPiano+i]);key.add(s.octave[l]);key.add(s.rangeOn[r]);key.add(s.rangeLo[r]);key.add(s.rangeHi[r]);if(coordinates)real(s.layerIntensity[l]);else key.add(s.layerIntensity[l]>0.f);}
  for(int l=0;l<kNumBaseLayers;++l){key.add(s.mute[l]);key.add(s.solo[l]);key.add(on[l]);}
  for(const auto& use:layerUses){key.add(use.source?use.source->id:0);key.add(use.origin.value);}
@@ -175,11 +229,12 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
  const auto p=locate(time);const auto structure=colourContextKey(time,s,false);
  const bool cycle=(pianoColour.cell&&pianoColour.cell->cyclic&&(time<pianoColour.begin||time>=pianoColour.end))||(brassColour.score&&brassColour.score->harmonicRelative&&time>=brassColour.origin+brassColour.score->period);
  if(structure==colourStructureKey&&!cycle&&!isChangePoint(p,s))return;
- const auto key=colourContextKey(time,s);
+ const auto key=colourContextKey(time,s);const bool hasArticulation=s.articulations[0].automatic||s.articulations[1].automatic||s.articulations[2].automatic;const auto pianoKey=hasArticulation?colourContextKey(time,s,true,false):key;
  if(key==colourPreparedKey&&!cycle)return;
  colourStructureKey=structure;
  colourPreparedKey=key;const auto previous=pianoColour;const auto previousBrass=brassColour;const auto oldMask=colourReplacement;
- if(on[kPiano]&&!sceneEnded){
+ if(pianoColour.key==pianoKey&&!cycle){/* Brass-only configuration must not restart a piano cell. */}
+ else if(on[kPiano]&&!sceneEnded){
   colours::PianoPlan selected;double best=1.e30;
   // Original instrumentation participates as an equal orchestration choice.
   const auto epoch=p.phrase-phraseOf(sceneTime);const auto content=developmentHarmonyContent(W(),s);
@@ -193,9 +248,9 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
    const double affinity=projection?1.:std::exp(-(.4*dx*dx+dy*dy)/.06);
    const double rank=-std::log(composition::MaterialExperience::unit(s.seed,content^uint64_t(cell.id),epoch,9012u))/std::max(.000001,affinity);
    if(rank<best||(interpretation.valid&&interpretation.piano==cell.id)||(s.customField&&s.favorite.idea.piano==cell.id)){best=rank;selected=plan;}}
-  if(cycle&&previous.cell&&selected.cell==previous.cell)selected.key=key;
+  selected.key=pianoKey;
   pianoColour=selected;
- }else pianoColour={};
+ }else {pianoColour={};pianoColour.key=pianoKey;}
  // Brass frames are prepared from complete source harmony, exact component and
  // fixed-articulation contracts. Incomplete configured ensembles keep stock roles.
  brassColour={};bool brassSolo=false;for(int i=1;i<4;++i)brassSolo|=s.solo[kPiano+i]&&s.colourEnabled[i];double best=brassSolo?1.e30: -std::log(composition::MaterialExperience::unit(s.seed,static_cast<int>(W().id),p.phrase,9021u));
@@ -215,10 +270,15 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
   }
   const auto* scoreNotes=score.harmonicRelative?plan.relative.data():score.notes;
   for(int o=OutHorns;o<=OutLowBrass&&fit;++o){bool used=false;for(int n=0;n<score.count;++n)used|=scoreNotes[n].output==o;if(!used)continue;
+   const int articulationIndex=o-OutHorns;
+   if(s.articulations[articulationIndex].automatic&&!s.articulations[articulationIndex].preservesHeld&&articulationStates[articulationIndex].enabled&&outputSounding(o)&&articulationStates[articulationIndex].sent!=articulation::Long){
+    bool needsLong=false;for(int n=0;n<score.count;++n)needsLong|=scoreNotes[n].output==o&&scoreNotes[n].articulation==articulation::Long;
+    if(needsLong){articulationStates[articulationIndex].status=articulation::heldConflict;fit=false;break;}}
    const auto cap=outputDescription(s,o).track.instrument;bool placed=false;if(score.peak[o-OutPiano]>cap.polyphony){fit=false;break;}
    for(int shift:{0,-12,12,-24,24}){bool valid=true;
     for(int n=0;n<score.count;++n){const auto& note=scoreNotes[n];if(note.output!=o)continue;const int physical=note.pitch+s.key+shift+12*s.octave[kOutputLayer[o]];
      valid&=physical>=cap.range.low&&physical<=cap.range.high&&physical>=0&&physical<=127&&note.duration<=cap.maxDuration;
+     if(s.articulations[o-OutHorns].automatic)for(int key:s.articulations[o-OutHorns].keys)if(key>=0&&key==physical)valid=false;
      const auto at=plan.origin+note.at;const auto mask=colourMask(locate(at),s);
      if(note.intent=='A')valid&=bool(mask&composition::pitchBit(physical));
      else if(note.intent=='F'){const auto* binding=layerBinding(s);valid&=score.separatedComponents&&binding&&binding->upperRoot>=0&&!layerFused(*binding,s)&&bool(mask&composition::pitchBit(physical));}
@@ -291,8 +351,9 @@ void renderColours(musicaltime::Tick time,const Settings& s,int offset,EventList
   const int capacity=outputDescription(s,output).track.instrument.polyphony;
   for(int i=0;i<numActive&&voices>capacity;)if(active[i].out==output&&!wanted[active[i].note]){occupied[active[i].note]=false;removeActive(i,offset,out);--voices;}else ++i;
  }
- auto emit=[&](int output,int pitch,int velocity,musicaltime::Tick end,bool tied,int source,bool bass){
+ auto emit=[&](int output,int pitch,int velocity,musicaltime::Tick end,bool tied,int source,bool bass,int function=0){
   if(end<=time)return;
+  if(on[kOutputLayer[output]])articulateAttack(output,function,s,offset,out);
   const auto admittedBefore=realization[output].admissions;const int transferBegin=out.size;
   const bool oldExtend=extendOnly;extendOnly|=tied;
   MaterialScope scope(*this,output,{{composition::MaterialKind::colour,static_cast<uint32_t>(source),colours::notationFingerprint^uint64_t(source)},pianoColour.admitted&&output==OutPiano?pianoColour.begin:brassColour.origin,W().id});
@@ -314,6 +375,6 @@ void renderColours(musicaltime::Tick time,const Settings& s,int offset,EventList
  if(brassColour.admitted){const auto& score=*brassColour.score;const auto turn=std::max<int64_t>(0,floorDiv((time-brassColour.origin).value,score.period.value));
   if(!score.once||turn==0)for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];const auto at=brassColour.origin+score.period*turn+note.at,end=at+note.duration;
    if(at!=time&&!(reconstruct&&at<time&&end>time))continue;
-   const int pitch=note.pitch+s.key+brassColour.shift[note.output-OutPiano];emit(note.output,pitch,note.velocity,colourEnd(at,end,pitch,s),note.tied,510000+score.id,false);}}
+   const int pitch=note.pitch+s.key+brassColour.shift[note.output-OutPiano];emit(note.output,pitch,note.velocity,colourEnd(at,end,pitch,s),note.tied,510000+score.id,false,note.articulation);}}
  colourEmission=saved;
 }

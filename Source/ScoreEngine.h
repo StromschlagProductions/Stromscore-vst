@@ -1,6 +1,7 @@
 #include "OrchestralColours.generated.h"
 #include <string_view>
 #include "OutputLayout.h"
+#include "Articulation.h"
 #pragma once
 // Stromscore: regelbasierter Noten-Generator (kein JUCE, echtzeitfest, ohne Speicheranforderung im Audiopfad).
 // Deterministisch bei gleichem Szenenstart, Wurf, Einstellungen und Steuerungsverlauf; erzeugtes MIDI kann festgehalten werden.
@@ -85,6 +86,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 struct Settings
 {
     bool colours=false; bool colourEnabled[4]={}; // Central and individual opt-in, disabled by default.
+    articulation::Bank articulations;unsigned articulationBlocked=0;
     bool musicalMorphing=true; // Internal test seam; no host parameter/preset control.
     bool customField=false,customSelectionAvailable=true,customMorphHold=false;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;composition::CustomMorphRequest customMorph;
     composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
@@ -308,7 +310,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { pianoColour={};brassColour={};colourPreparedKey=colourStructureKey=0;colourReplacement=0;colourBassOwned=false;colourEmission=false;musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { articulationStates={};pianoColour={};brassColour={};colourPreparedKey=colourStructureKey=0;colourReplacement=0;colourBassOwned=false;colourEmission=false;musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -321,6 +323,7 @@ public:
         r.alternativePending=pendingInterpretation.valid;r.alternativeAt=interpretationAt;r.adopted=interpretation;r.requested=pendingInterpretation;
         for(int o=0;o<kNumOutputs;++o){const auto& source=realization[o];r.roles[o].attacks=source.physicalAttacks;r.roles[o].planned=source.plan.selected.material;r.roles[o].heard=source.lastAttack.use.material;r.roles[o].lastAttack=source.lastAttack.at;}
         for(int i=0;i<numActive;++i){auto& role=r.roles[active[i].out];++role.claims;role.channels|=1u<<(active[i].channel-1);}
+        for(int i=0;i<3;++i){r.articulationStatus[i]=articulationStates[i].status;r.articulationFunction[i]=articulationStates[i].sent;}
         return r;
     }
 
@@ -552,6 +555,7 @@ public:
 
     void allNotesOff (EventList& out, int offset)
     {
+        for(int i=0;i<3;++i){articulationStates[i].off(offset,OutHorns+i,out);articulationStates[i].sent=-1;}
         while (numActive > 0) removeActive (numActive - 1, offset, out);
         independentPedal={};
         pianoColour={};brassColour={};colourReplacement=0;colourBassOwned=false;colourPreparedKey=colourStructureKey=0;
@@ -641,6 +645,7 @@ public:
         }
         driveGenerationSeen = s.driveGeneration;
         cur = &s;
+        articulationSampleTolerance=t.sampleRate>0&&t.bpm>0?.51/(t.sampleRate*60./t.bpm):1.e-12;articulationBpm=t.bpm;configureArticulations(s,t,out);
         meter = Meter::from (s.meterNum, s.meterDen);
         custom = customWendung (s);
         const int bars = s.custom ? wendungBars (custom) : kPhraseBars;
@@ -808,6 +813,7 @@ public:
         if(!hasWendung()){allNotesOff(out,0);curChord=-1;cur=nullptr;return;}
         auto expressionCursor=nominalCursor;
         bool inputEvent=configurationChanged||reenter;
+        double articulationCursor=t.ppq;
         for(;;)
         {
             const auto nominalOnset=nextOnset(nominalCursor,s);
@@ -821,7 +827,7 @@ public:
             const auto event=execution::first({nominal,execution::Timing::nominal,execution::Kind::planning,true},
                 {pulse,execution::Timing::groove,execution::Kind::rhythm,true},s.swing);
             const auto release=nextRelease();
-            const double when=std::max(t.ppq,std::min(execution::when(event,s.swing),execution::when(release,s.swing)));
+            const double when=std::max(t.ppq,std::min({execution::when(event,s.swing),execution::when(release,s.swing),nextArticulation(articulationCursor,s,t.bpm)}));
             // Advance expression between already determined musical deadlines.
             // Never re-enter a musical planner just because a CC frame is due.
             auto expressionAt=execution::atOrAfter(expressionCursor,composition::expressionPulse);
@@ -843,6 +849,7 @@ public:
             const bool expressionEvent=s.dynamics&&execution::coincides(musicaltime::toQuarters(expressionAt),when);
             beginDispatch(when);
             capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
+            executeArticulations(when,s,t.bpm,offset,out);articulationCursor=when+1.e-9;
             releaseAt(when,offset,out,planning);
             capturePerformance(samplePpq,when,samplesPerQuarter,s,out);
             if(planning)
@@ -889,9 +896,13 @@ public:
         cur = nullptr;
     }
 
+public:
+    std::array<int,3> articulationStatus()const{return {articulationStates[0].status,articulationStates[1].status,articulationStates[2].status};}
+
 private:
     static bool sameSettings(const Settings& a,const Settings& b)
     {
+        for(int i=0;i<3;++i)if(a.articulations[i].automatic!=b.articulations[i].automatic||(a.articulations[i].automatic&&(a.articulations[i]!=b.articulations[i]||a.articulationBlocked!=b.articulationBlocked)))return false;
         if(a.colours!=b.colours)return false;
         if(a.colours)for(int i=0;i<4;++i)if(a.colourEnabled[i]!=b.colourEnabled[i])return false;
         if(a.customMorphHold!=b.customMorphHold||a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
