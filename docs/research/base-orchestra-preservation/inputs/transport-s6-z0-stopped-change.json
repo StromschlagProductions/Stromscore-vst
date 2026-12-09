@@ -1,0 +1,39 @@
+{
+  "id": "transport-s6-z0-stopped-change",
+  "style": 6,
+  "seed": 23,
+  "bars": 32,
+  "z": 0,
+  "path": 8,
+  "block": 64,
+  "sr": 48000,
+  "bpm": 100,
+  "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+  "sections": [
+    {
+      "duration": 16,
+      "hostQ": 0
+    },
+    {
+      "duration": 1,
+      "hostQ": 16,
+      "playing": false,
+      "params": {
+        "key": 5,
+        "komponist": 7
+      },
+      "point": {
+        "faerbung": 0.8,
+        "intensitaet": 0.75
+      }
+    },
+    {
+      "duration": 32,
+      "hostQ": 16,
+      "point": {
+        "faerbung": 0.8,
+        "intensitaet": 0.75
+      }
+    }
+  ]
+}

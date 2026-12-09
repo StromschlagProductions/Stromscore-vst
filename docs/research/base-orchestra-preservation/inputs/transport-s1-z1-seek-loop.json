@@ -1,0 +1,38 @@
+{
+  "id": "transport-s1-z1-seek-loop",
+  "style": 1,
+  "seed": 23,
+  "bars": 32,
+  "z": 1,
+  "path": 8,
+  "block": 64,
+  "sr": 48000,
+  "bpm": 100,
+  "field": "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+  "sections": [
+    {
+      "duration": 24,
+      "hostQ": 0
+    },
+    {
+      "duration": 16,
+      "hostQ": 48,
+      "hold": true
+    },
+    {
+      "duration": 16,
+      "hostQ": 8,
+      "loop": true
+    },
+    {
+      "duration": 16,
+      "hostQ": 8,
+      "loop": true
+    },
+    {
+      "duration": 16,
+      "hostQ": 24,
+      "hold": false
+    }
+  ]
+}
