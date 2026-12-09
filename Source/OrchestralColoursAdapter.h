@@ -232,7 +232,8 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
     if(note.output==OutLowBrass)bottomHigh=std::max(bottomHigh,pitch);if(note.output==OutTrumpets)upperLow=std::min(upperLow,pitch);}
    fit=upperLow>bottomHigh;
   }
-  if(!fit||!densitySpanAdmits(OutHorns,plan.origin,plan.origin+score.period,s))continue;const auto epoch=p.phrase;const double rank=-std::log(composition::MaterialExperience::unit(s.seed,static_cast<int>(W().id)^score.id,epoch,9022u));
+  int densityCarrier=-1;for(int i=1;i<4;++i)if((score.required&(1u<<i))&&on[kPiano+i]){if(densityCarrier<0||s.layerIntensity[kPiano+i]>0.f)densityCarrier=OutPiano+i;}
+  if(!fit||densityCarrier<0||!densitySpanAdmits(densityCarrier,plan.origin,plan.origin+score.period,s))continue;const auto epoch=p.phrase;const double rank=-std::log(composition::MaterialExperience::unit(s.seed,static_cast<int>(W().id)^score.id,epoch,9022u));
   if(rank<best||(interpretation.valid&&interpretation.brass==score.id)||(s.customField&&s.favorite.idea.brass==score.id)){best=rank;plan.admitted=true;brassColour=plan;}
  }
  if(colourBassOwned&&!pianoColour.bass){

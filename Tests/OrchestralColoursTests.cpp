@@ -61,6 +61,6 @@ int main(){NoDenormals denormals;ExecutionTestAccess::ownership();
    s.harmonyLock=true;s.lockedHarmony.valid=true;s.lockedHarmony.profile=s.profile;s.lockedHarmony.source=h->id;s.lockedHarmony.count=h->count;for(int i=0;i<h->count;++i)s.lockedHarmony.chords[i]=h->chords[i];
    auto result=render(s,480,32);for(int id:result.brass)preparedHeard.insert(id);
   }}
- std::cout<<"Prepared brass contexts actually admitted in twelve keys: ";for(int id:preparedHeard)std::cout<<id<<' ';std::cout<<'\n';CHECK(preparedHeard.size()>=8);
+ std::cout<<"Prepared brass contexts actually admitted in twelve keys: ";for(int id:preparedHeard)std::cout<<id<<' ';std::cout<<'\n';CHECK(preparedHeard.size()>=8);CHECK(preparedHeard.count(12));
  std::cout<<"OC ownership, original solo isolation, 11 natural style paths, no allocations, full note balance, blocks, 12 keys passed; piano cells "<<heardPiano.size()<<", brass contexts "<<heardBrass.size()<<'\n';
 }

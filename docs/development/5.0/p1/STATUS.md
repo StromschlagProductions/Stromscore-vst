@@ -45,3 +45,11 @@ CUSTOM/MERKEN, Interpretation, Alternative, Zustandsdateien und LIVE um die tats
 Erweiterte Kernprüfung: Mute, unspielbares Register, Palette AUS/EIN, geteilter Kanal, Transposition im Lauf und Rücksprung, 64/511 Samples exakt gleich, volle Notenbilanz. 13 vorbereitete Blechkontexte wurden mit öffentlichem gespeicherten Harmoniematerial in zwölf Transpositionen zugelassen. Dabei wurde eine P1-spezifische Fehlklassifikation der oberen Herrmann-Polychordkomponente gefunden: ausdrücklich lizenzierte Komponententöne sind keine auflösungsbedürftigen Durchgangstöne. Der Compiler kennzeichnet sie jetzt separat; der Verbraucher verlangt weiterhin den exakten, getrennten, nicht verschmolzenen Quellenkontext und tatsächliche Tonklassenverträglichkeit. Erneute Prüfung dieses Pfads läuft.
 
 Die vollständige Windows- und Abschlussvalidierung ist noch nicht erfolgt. OC-P06 bleibt mit begründeter Antwort-Ownership-Lücke zurückgestellt. Von den Blechmöglichkeiten sind 16 exakte Quellenkontexte sowie der generische Neutral-Hornsatz vorbereitet; nicht jede zulässige Forschungskombination wird damit behauptet.
+
+## Integrationsprüfungen bestanden
+
+Aktueller tatsächlicher Prozessor: 22 Live-/SMF-Export-Vergleiche (elf Stile, gerade und Swing .27) einschließlich zusätzlicher Noten und CC exakt gleich auf der gemeinsamen 960-PPQ-Zeitbasis. Die gehörten CUSTOM-Identitäten der vier Ausgabekonfigurationen bestehen Validierung und vollständige Serialisierung. Neue Instrumentenseite in beiden Themes gerendert; Seitenwechsel/Bounds und Projekt-Roundtrip bestanden.
+
+B06 wird jetzt im gezielten Zwölf-Tonarten-Test tatsächlich zugelassen (14 unterschiedliche vorbereitete Blechkontexte insgesamt erreicht). Eine lokale Dichtezulassung verwendet die tatsächlich beteiligte hörbare Blechsektion, damit bewusste individuelle Intensitätsanhebung auch bei einem Satz ohne Hornpart ihren Vorrang behält. Kein Einfluss auf Palette AUS.
+
+Noch offen: Abschluss-Regression/aktuelle Sanitizer-Prüfung, aktuelle exakte Referenzrenderings, vollständige Performance-Matrix und geprüfter Windows-Build.
