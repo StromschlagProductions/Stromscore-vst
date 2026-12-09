@@ -2,7 +2,7 @@
 void StromscoreProcessor::observeCustom(const stromscore::Generator& g,const stromscore::Settings& s)
 {
     const auto used=g.customMaterialInUse();if(used.id!=playedCustomSerial){customPlayedView.publish(used);playedCustomSerial=used.id;}
-    if(used.valid()){const auto claims=g.customRoleClaims();for(int i=0;i<9;++i)customRoleActivity[i].store(claims[i],std::memory_order_relaxed);}
+    if(used.valid()){const auto claims=g.customRoleClaims();for(int i=0;i<stromscore::kNumOutputs;++i)customRoleActivity[i].store(claims[i],std::memory_order_relaxed);}
     const auto serial=g.customObservationSerial();if(serial==heardSerial)return;heardSerial=serial;
     const auto material=g.captureCustomIdentity(s);if(!material.valid())return;
     heardHistory.add(material);heardView.publish(heardHistory);

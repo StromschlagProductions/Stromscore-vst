@@ -209,7 +209,7 @@ bool sequenceRoute(int output,const Settings& s)const
  if(output==OutBassShort&&s.channel[OutBassLong]==s.channel[OutBassShort]&&(sequenceRetainsBass(s)||independentPedal.contains(nowTime)))return false;
  // A pitched independent mono figure cannot claim the same patch as another
  // active part whose polyphony/articulation contract is unknown.
- for(int other=0;other<kNumOutputs;++other)
+ for(int other=0;other<kNumBaseOutputs;++other)
   if(other!=output&&!(kOutputLayer[other]==kBass&&kOutputLayer[output]==kBass)&&on[kOutputLayer[other]]&&s.channel[other]==s.channel[output])return false;
  return true;
 }

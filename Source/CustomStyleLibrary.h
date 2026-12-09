@@ -26,7 +26,7 @@ inline juce::String materialName(const CustomIdentity& f){
     for(const auto& m:f.motifs)if(m.complete){name<<" / Motiv "<<m.count<<" Toene";break;}return name;
 }
 inline juce::String validate(const CustomIdentity& f){
-    if(!f.valid()||!validLockedHarmony(f.harmony)||!std::isfinite(f.x)||!std::isfinite(f.y)||!std::isfinite(f.z)||f.x<0||f.x>1||f.y<0||f.y>1||f.z<0||f.z>1||f.heard>511)return "Ungueltige musikalische Identitaet";
+    if(!f.valid()||!validLockedHarmony(f.harmony)||!std::isfinite(f.x)||!std::isfinite(f.y)||!std::isfinite(f.z)||f.x<0||f.x>1||f.y<0||f.y>1||f.z<0||f.z>1||f.heard>8191)return "Ungueltige musikalische Identitaet";
     if(f.seed<0||f.seed>9999||f.seedReference<0||f.seedReference>9999)return "Ungueltiger Entwicklungskontext";
     if(f.explicitStyles>7u||(f.explicitArpPulse.value!=0&&f.explicitArpPulse!=musicaltime::sixteenth&&f.explicitArpPulse!=2*musicaltime::sixteenth&&f.explicitArpPulse!=musicaltime::quarter))return "Ungueltige Spielweisenzeit";
     for(float swing:f.motifSwing)if(!std::isfinite(swing)||swing<0||swing>1)return "Ungueltiger Motiv-Swing";
@@ -39,6 +39,12 @@ inline juce::String validate(const CustomIdentity& f){
     for(int o=0;o<9;++o){const auto& m=f.performed[o];
         if(m.kind==composition::MaterialKind::sequence){bool found=false;for(int i=0;i<s.policy.sequences.count;++i){const auto& source=s.policy.sequences.sources[i];if(static_cast<uint32_t>(source.id)==m.id)found=composition::musicalContent(source)==m.content;}if(!found)return "Sequenzquelle fehlt oder hat sich geaendert";}
         if(m.kind==composition::MaterialKind::layer){bool found=false;for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];if(static_cast<uint32_t>(source.id)==m.id)found=composition::musicalContent(source)==m.content;}if(!found)return "Schichtquelle fehlt oder hat sich geaendert";}
+    }
+    for(int o=kNumBaseOutputs;o<kNumOutputs;++o){const auto& m=f.performed[o];if(!m.known())continue;
+        if(o==OutPiano&&f.idea.profile==composition::ProfileId::popRock80s&&m.kind==composition::MaterialKind::stockPad&&m.id>0&&m.id<=kNumPadPatterns)continue;
+        const bool piano=o==OutPiano&&m.id>500000&&m.id<=500000+std::size(colours::pianoCells);
+        const bool brass=o!=OutPiano&&m.id>510000&&m.id<=510000+std::size(colours::brassScores);
+        if(m.kind!=composition::MaterialKind::colour||(!piano&&!brass)||m.content!=(colours::notationFingerprint^m.id))return "Unbekannter Orchestral-Colours-Satz";
     }
     for(int id:f.rhythms)if(id){bool found=false;for(const auto& r:composition::barry::rhythms)found|=r.id==id;
         for(const auto& r:composition::williamsRhythms)found|=r.rhythm==id||r.bassId==id;if(!found)return "Unbekannte Rhythmusreferenz";}
@@ -66,8 +72,8 @@ inline juce::ValueTree materialState(const CustomIdentity& f){
     t.setProperty("heard",static_cast<int>(f.heard),nullptr);t.setProperty("heardChords",static_cast<int>(f.heardChords),nullptr);t.setProperty("explicitStyles",static_cast<int>(f.explicitStyles),nullptr);t.setProperty("explicitArpPulse",static_cast<juce::int64>(f.explicitArpPulse.value),nullptr);
     for(int i=0;i<3;++i)t.setProperty("motifSwing"+juce::String(i),f.motifSwing[i],nullptr);
     t.addChild(interpretationState(f.idea),-1,nullptr);t.addChild(harmonyLockState(f.harmony),-1,nullptr);
-    for(int o=0;o<9;++o){juce::ValueTree r("ROLE");r.setProperty("output",o,nullptr);const auto& m=f.performed[o];
-        r.setProperty("kind",static_cast<int>(m.kind),nullptr);r.setProperty("source",static_cast<int>(m.id),nullptr);r.setProperty("content",hex(m.content),nullptr);r.setProperty("rhythm",f.rhythms[o],nullptr);t.addChild(r,-1,nullptr);}
+    for(int o=0;o<kNumOutputs;++o){juce::ValueTree r("ROLE");r.setProperty("output",o,nullptr);const auto& m=f.performed[o];
+        r.setProperty("kind",static_cast<int>(m.kind),nullptr);r.setProperty("source",static_cast<int>(m.id),nullptr);r.setProperty("content",hex(m.content),nullptr);r.setProperty("rhythm",o<kNumBaseOutputs?f.rhythms[o]:0,nullptr);t.addChild(r,-1,nullptr);}
     for(int i=0;i<2;++i)t.setProperty("event"+juce::String(i),f.events[i],nullptr);
     for(int i=0;i<3;++i){const auto& m=f.motifs[i];if(!m.complete)continue;juce::ValueTree v("MOTIF");v.setProperty("voice",i,nullptr);
         v.setProperty("identity",hex(m.identity),nullptr);v.setProperty("source",static_cast<int>(m.vocabularyId),nullptr);v.setProperty("origin",m.origin,nullptr);
@@ -83,9 +89,9 @@ inline bool materialFromState(const juce::ValueTree& t,CustomIdentity& f,juce::S
     f.heard=static_cast<int>(t.getProperty("heard",0));f.heardChords=static_cast<int>(t.getProperty("heardChords",0));
     f.idea=interpretationFromState(t.getChildWithName("INTERPRETATION"));f.harmony=harmonyLockFromState(t.getChildWithName("HARMONY_LOCK"));
     unsigned seenRoles=0,seenVoices=0;
-    for(auto child:t){if(child.hasType("ROLE")){const int o=child.getProperty("output",-1);if(o<0||o>=9||(seenRoles&(1u<<o))){error="Ungueltige Rollenreferenz";return false;}seenRoles|=1u<<o;
-            const int kind=child.getProperty("kind",-1);if(kind<0||kind>static_cast<int>(composition::MaterialKind::answer)){error="Unbekannte Materialart";return false;}
-            f.performed[o]={static_cast<composition::MaterialKind>(kind),static_cast<uint32_t>(static_cast<int>(child.getProperty("source",0))),number(child,"content")};f.rhythms[o]=child.getProperty("rhythm",0);
+    for(auto child:t){if(child.hasType("ROLE")){const int o=child.getProperty("output",-1);if(o<0||o>=kNumOutputs||(seenRoles&(1u<<o))){error="Ungueltige Rollenreferenz";return false;}seenRoles|=1u<<o;
+            const int kind=child.getProperty("kind",-1);if(kind<0||kind>static_cast<int>(composition::MaterialKind::colour)){error="Unbekannte Materialart";return false;}
+            f.performed[o]={static_cast<composition::MaterialKind>(kind),static_cast<uint32_t>(static_cast<int>(child.getProperty("source",0))),number(child,"content")};if(o<kNumBaseOutputs)f.rhythms[o]=child.getProperty("rhythm",0);
         }else if(child.hasType("MOTIF")){const int i=child.getProperty("voice",-1);if(i<0||i>2||(seenVoices&(1u<<i))||child.getNumChildren()<2||child.getNumChildren()>8){error="Ungueltige Motivstimme";return false;}seenVoices|=1u<<i;
             auto& m=f.motifs[i];m.complete=true;m.identity=number(child,"identity");m.vocabularyId=static_cast<int>(child.getProperty("source",0));m.origin=child.getProperty("origin",0);
             m.legatoAtCapture=child.getProperty("legato",false);m.performedTiming=child.getProperty("performed",false);m.cycleLength={static_cast<juce::int64>(child.getProperty("cycle",0))};m.count=child.getNumChildren();

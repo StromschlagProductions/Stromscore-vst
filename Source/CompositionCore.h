@@ -435,7 +435,7 @@ struct OutputDescription
 };
 inline bool validOutputs(const OutputDescription* entries,int count)
 {
-    if(!entries||count!=kNumOutputs)return false; // Current adapter layout, not a musical role limit.
+    if(!entries||(count!=kNumBaseOutputs&&count!=kNumOutputs))return false; // Current adapter layout, not a musical role limit.
     for(int i=0;i<count;++i)
     {
         const auto& e=entries[i];const auto& c=e.track.instrument;

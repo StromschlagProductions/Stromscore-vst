@@ -16,6 +16,9 @@ int main(int argc,char** argv){juce::ScopedJuceInitialiser_GUI gui; if(argc<8)re
  int style=std::atoi(argv[1]),path=std::atoi(argv[2]),block=std::atoi(argv[3]),bars=std::atoi(argv[5]),seed=std::atoi(argv[6]);double sr=std::atof(argv[4]);float z=std::atof(argv[7]);
  auto p=std::make_unique<StromscoreProcessor>();Host host;p->setPlayHead(&host);p->prepareToPlay(sr,block);param(*p,"komponist",style);param(*p,"wurf",seed);param(*p,"aufbau",0);param(*p,"fahrt",0);param(*p,"szenenLaenge",0);param(*p,"key",2);param(*p,"melodie",1);param(*p,"motiv",1);param(*p,"melodieMotiv",1);param(*p,"dynamikCc",1);
  if(style==stromscore::composition::customStyleIndex){const char* path=std::getenv("STROMSCORE_RT_CUSTOM_FILE");juce::String error;if(!path||!p->loadCustomField(juce::File(juce::String(path)),error)){std::cerr<<"CUSTOM fixture rejected "<<error;return 3;}}
+ // Optional P1 instrumentation; zero leaves the historical baseline untouched.
+ const int colours=argc>9?std::atoi(argv[9]):0;
+ if(colours){param(*p,"orchestralColours",1);for(int i=0;i<4;++i)param(*p,("colourEnabled"+std::to_string(i+1)).c_str(),colours==3||(colours==1&&i==0)||(colours==2&&i>0)?1.f:0.f);}
  juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(65536);rtprobe::Series cpu,wall,cycleCounts;const auto total=int64_t(bars*4*sr*.6);cpu.values.reserve(total/block+1);wall.values.reserve(total/block+1);cycleCounts.values.reserve(total/block+1);rtprobe::Hash hash;
  struct Peak{double cpu,wall;uint64_t cycles;double q,x,y;int w,chord;};auto score=[](const Peak& a){
 #ifdef _WIN32
@@ -23,7 +26,7 @@ int main(int argc,char** argv){juce::ScopedJuceInitialiser_GUI gui; if(argc<8)re
 #else
  return a.cpu;
 #endif
- };std::vector<Peak> peaks;peaks.reserve(128);std::ofstream dump;if(argc>8)dump.open(argv[8]);
+ };std::vector<Peak> peaks;peaks.reserve(128);std::ofstream dump;if(argc>8&&std::string(argv[8])!="-")dump.open(argv[8]);
  for(int64_t at=0;at<total;at+=block){const double q=at/(sr*.6);float x=.17f,y=.335f;
   if(path==1){x=.17f+.008f*std::sin(q*.7);y=.335f+.035f*std::sin(q*.4);}if(path==2){x=.2f+.195f*std::sin(q*3.1);y=.225f+.22f*std::sin(q*2.7);}if(path==3){x=.4f*std::fmod(q/32.,1.);y=.225f+.22f*std::sin(q*.2);}if(path==4){x=.17f;y=std::fmod(q,8)<4?.30f:.37f;}if(path==5){x=.5f+.49f*std::sin(q*.73);y=.5f+.49f*std::sin(q*.51);}
   param(*p,"faerbung",x);param(*p,"intensitaet",y);param(*p,"unruhe",z);host.ppq=q;midi.clear();

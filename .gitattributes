@@ -40,3 +40,6 @@ docs/research/jerry-goldsmith/JG_Vokabular.json -text
 docs/research/jerry-goldsmith/JG_Qualitaetspruefung.md -text
 docs/research/jerry-goldsmith/JG_Studien_Ereignisse.csv -text
 docs/research/jerry-goldsmith/JG_Studien_MIDI.zip -text
+
+# Orchestral Colours: uploaded originals must also survive Windows checkout byte-for-byte.
+docs/research/orchestral-colours/p1/canonical/** -text

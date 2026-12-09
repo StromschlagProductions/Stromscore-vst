@@ -99,7 +99,7 @@ jobs:
       - name: Eingefrorene Performance-Referenz vorbereiten
         if: inputs.performance_check
         shell: pwsh
-        run: python docs/development/4.0/realtime-regression/export_source.py 121671b rt-baseline
+        run: python docs/development/4.0/realtime-regression/export_source.py 600748d rt-baseline
 
       - name: Konfigurieren
         shell: pwsh
@@ -118,7 +118,7 @@ jobs:
         if: env.TARGETED_DEV == 'true'
         run: >-
           cmake --build build --config Release --parallel 2 --target
-          Stromscore_VST3 ProcessorTests AlternativeTests AutonomyTests
+          Stromscore_VST3 ProcessorTests OrchestralColoursTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
           MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests AmericanaTests QualityRevisionTests HarmonicSpanTests DrumTests
 
@@ -150,12 +150,12 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|OrchestralColours|OrchestralColoursData|Processor(Colours|ColoursGui|ColoursExport|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 84) { throw "Erwartet: genau 84 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne 89) { throw "Erwartet: genau 89 gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }
@@ -174,6 +174,9 @@ jobs:
           Copy-Item docs/development/4.0/ROLE_DROPOUT_AUDIT.md dev-validation/
           Copy-Item docs/development/4.0/MUSICAL_OPENING.md dev-validation/
           Copy-Item docs/development/4.0/LIVE_INTERFACE.md dev-validation/
+          New-Item -ItemType Directory -Force dev-validation/orchestral-colours-p1 | Out-Null
+          Copy-Item docs/development/5.0/p1/*.md dev-validation/orchestral-colours-p1/
+          Copy-Item docs/development/5.0/p1/validation dev-validation/orchestral-colours-p1/ -Recurse
           ctest --test-dir build -C Release -R $filter --output-on-failure --output-junit "${{ github.workspace }}/dev-validation/results.xml"
           if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }
 
@@ -181,10 +184,14 @@ jobs:
         if: inputs.performance_check
         run: cmake --build build --config Release --parallel 2 --target RealtimeRegressionProbe RealtimeRegressionBaseline
 
-      - name: Gezielte Echtzeitmessung gegen 121671b
+      - name: Gezielte Orchestral-Colours-Echtzeitmessung gegen 600748d
         if: inputs.performance_check
         shell: pwsh
-        run: python docs/development/4.0/morph-m62/performance_check.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe performance-validation dev-validation/m62-listening/M62-vorbereitet.stromscore-field
+        run: |
+          python docs/development/5.0/p1/probe.py build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe performance-validation/controls --suite controls
+          if ($LASTEXITCODE -ne 0) { throw "Palette-AUS-Vergleich fehlgeschlagen" }
+          python docs/development/5.0/p1/probe.py build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe performance-validation/colours --suite performance
+          if ($LASTEXITCODE -ne 0) { throw "Palette-Performancepruefung fehlgeschlagen" }
 
       - name: Performance-Messdaten sichern
         if: always() && inputs.performance_check

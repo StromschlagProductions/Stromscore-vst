@@ -197,6 +197,7 @@ public:
     juce::TextButton soloButton, muteButton, followButton, rangeButton, rangeButton2, legatoButton, motifButton;
     juce::Slider intensity;
     juce::ComboBox combo1, combo2, octBox, chanBox[2];
+    juce::Label fixedArticulation,autoLabel;
     void paint (juce::Graphics& g) override;
     void resized() override
     {
@@ -219,6 +220,7 @@ public:
 
         combo1.setBounds (cx, row (2), cw, 24);         // Muster
         followButton.setBounds (12, row (3), w - 24, 24);
+        fixedArticulation.setBounds(cx,row(1),cw,24);autoLabel.setBounds(cx,row(2),cw,24);
         intensity.setBounds (12, getHeight() - 64, w - 24, 24);
         const int okW = accent ? w - 24 : 78;
         octBox.setBounds (12, getHeight() - 34, okW, 24);
@@ -430,6 +432,7 @@ private:
     void showCcRanges (int channel, juce::Component& anchor);
     void showWendungInfo();
     void updateMidiLabel();
+    void setColourPage(bool colours);
     void showRangePanel (int rangeIndex);
     void showOwnedCallout(std::unique_ptr<juce::Component>,juce::Rectangle<int>);
     void closeOwnedCallout();
@@ -484,7 +487,23 @@ private:
     std::unique_ptr<APVTS::ComboBoxAttachment> slotAttachment[3 * stromscore::kMaxChords];
     ChordDisplay chordDisplay;
 
+    juce::TextButton basisPageButton,colourPageButton,paletteButton;
+    bool colourPage=false;
+    std::unique_ptr<APVTS::ButtonAttachment> paletteAttachment;
+    struct OverviewTile:juce::Component {
+        juce::String title;juce::Colour panel,line,text,dim,accent;float activity[2]{};int lamps=1;
+        juce::TextButton mute,solo;
+        OverviewTile(){addAndMakeVisible(mute);addAndMakeVisible(solo);mute.setButtonText("M");solo.setButtonText("S");mute.setClickingTogglesState(true);solo.setClickingTogglesState(true);}
+        void resized()override{mute.setBounds(getWidth()-50,15,22,18);solo.setBounds(getWidth()-25,15,22,18);}
+        void paint(juce::Graphics& g)override{
+            auto r=getLocalBounds().toFloat();g.setColour(panel);g.fillRoundedRectangle(r,4);g.setColour(line);g.drawRoundedRectangle(r.reduced(.5f),4,1);
+            g.setColour(text);g.setFont(juce::FontOptions(10.5f,juce::Font::bold));g.drawFittedText(title,5,1,getWidth()-8,13,juce::Justification::centredLeft,1,.75f);
+            for(int i=0;i<lamps;++i){const juce::Rectangle<float> lamp(7.f+13.f*i,20.f,8.f,8.f);g.setColour(line);g.fillEllipse(lamp);if(activity[i]>.02f){g.setColour(accent.withAlpha(juce::jlimit(0.f,1.f,activity[i])));g.fillEllipse(lamp);}}
+        }
+    } overview[11];
+    std::unique_ptr<APVTS::ButtonAttachment> overviewMute[10],overviewSolo[10];
     LayerView layers[stromscore::kNumLayers];
+    std::unique_ptr<APVTS::ButtonAttachment> colourEnableAttachment[4];
     juce::TextButton melodyEnabledButton;
     std::unique_ptr<APVTS::ButtonAttachment> melodyAttachment, melodyLegatoAttachment, melodyMotifAttachment;
     std::unique_ptr<APVTS::ButtonAttachment> soloAttachment[stromscore::kNumLayers], muteAttachment[stromscore::kNumLayers];

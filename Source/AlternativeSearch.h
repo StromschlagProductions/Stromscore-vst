@@ -73,8 +73,8 @@ public:
     uint64_t resultFingerprint()const{return selectedFingerprint;}
 private:
     struct Proof {
-        std::array<composition::MaterialHash,9> hashes{};
-        std::array<int,9> attacks{};
+        std::array<composition::MaterialHash,kNumOutputs> hashes{};
+        std::array<int,kNumOutputs> attacks{};
         std::array<std::array<int,128>,16> held{};
         std::array<int,12> pitches{},initial{},last{};
         composition::MaterialHash gates,rearticulations;
@@ -91,7 +91,7 @@ private:
             // compare the sounding pitch-class counts and subsequent attacks.
             struct Record {int64_t tick;int output,pc,gate,channel,note;};
             std::array<Record,EventList::kCapacity> records{};int n=0;
-            for(int i=0;i<list.size;++i){const auto& e=list.events[i];if(e.type||e.out>=9)continue;
+            for(int i=0;i<list.size;++i){const auto& e=list.events[i];if(e.type||e.out>=kNumOutputs)continue;
                 const auto time=musicaltime::fromQuarters(t.ppq+e.offset/t.sampleRate*t.bpm/60.);if(time>=end)continue;
                 records[n++]={time.value-origin.value,e.out,e.note%12,e.velocity>0,e.channel-1,e.note};
             }
@@ -121,6 +121,7 @@ private:
     static uint64_t fingerprint(const composition::MusicalIdentity& id,const Idea& idea){
         composition::MaterialHash h;h.add(id.harmonicContent);h.add(idea.pad);h.add(idea.bass);h.add(idea.arp);
         for(int output=0;output<kNumBaseOutputs;++output){const auto& role=id.roles[output];h.add(static_cast<int>(role.foundation.kind));h.add(role.foundation.kind==composition::MaterialKind::harmonicAnchor?id.harmonicContent:role.foundation.content?role.foundation.content:role.foundation.id);h.add(role.rhythm.content);h.add(role.companions);}
+        for(int o=kNumBaseOutputs;o<kNumOutputs;++o)if(id.roles[o].foundation.known()){const auto& m=id.roles[o].foundation;h.add(0x4f430000+o);h.add(static_cast<int>(m.kind));h.add(m.content?m.content:m.id);}
         return h.value;
     }
     void remember(uint64_t f){if(recentSize==static_cast<int>(recent.size())){std::move(recent.begin()+1,recent.end(),recent.begin());--recentSize;}recent[recentSize++]=f;}
@@ -137,7 +138,7 @@ private:
         const auto& actual=entry;
         const auto difference=composition::compareIdentity(reference,actual);
         bool heard=false;
-        for(int o=0;o<9;++o){const bool material=!composition::sameMaterial(reference.roles[o].foundation,actual.roles[o].foundation)
+        for(int o=0;o<kNumOutputs;++o){const bool material=!composition::sameMaterial(reference.roles[o].foundation,actual.roles[o].foundation)
             ||!composition::sameMaterial(reference.roles[o].rhythm,actual.roles[o].rhythm)
             ||reference.roles[o].companions!=actual.roles[o].companions
             ||(o<2&&referenceIdea.pad!=candidate.pad)||(o>=2&&o<=3&&referenceIdea.bass!=candidate.bass)||(o==OutArp&&referenceIdea.arp!=candidate.arp);

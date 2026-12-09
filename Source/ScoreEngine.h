@@ -308,7 +308,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { pianoColour={};brassColour={};colourPreparedKey=0;colourReplacement=0;colourBassOwned=false;colourEmission=false;musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { pianoColour={};brassColour={};colourPreparedKey=colourStructureKey=0;colourReplacement=0;colourBassOwned=false;colourEmission=false;musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -554,7 +554,7 @@ public:
     {
         while (numActive > 0) removeActive (numActive - 1, offset, out);
         independentPedal={};
-        pianoColour={};brassColour={};colourReplacement=0;colourBassOwned=false;colourPreparedKey=0;
+        pianoColour={};brassColour={};colourReplacement=0;colourBassOwned=false;colourPreparedKey=colourStructureKey=0;
         bassHandover={};
         favoriteReconciling=false;favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};
     }
@@ -3293,6 +3293,15 @@ private:
     {
         if(layerOwns(o,s)&&!layerEmission)return;
         const auto voiced = padVoicing (p, s, o);
+        std::optional<MaterialScope> pianoProjection;
+        if(s.colours&&s.genre==GenrePopRock&&o==OutPadShort&&on[kPiano]&&s.padPattern==PadAuto&&s.follow[kFlaeche]){
+            const auto context=static_cast<uint64_t>(W().id);const auto epoch=p.phrase-phraseOf(sceneTime);
+            const bool chosen=s.solo[kPiano]||composition::MaterialExperience::unit(s.seed,context,epoch,9031u)<composition::MaterialExperience::unit(s.seed,context,epoch,9032u);
+            const auto cap=outputDescription(s,OutPiano).track.instrument;bool fits=voiced.n>0&&voiced.n<=cap.polyphony;
+            for(int n=0;n<voiced.n;++n){const int pitch=voiced.notes[n]+12*s.octave[kPiano];fits&=pitch>=cap.range.low&&pitch<=cap.range.high&&pitch>=0&&pitch<=127;}
+            if(chosen&&fits){o=OutPiano;pianoProjection.emplace(*this,o,composition::MaterialUse{{composition::MaterialKind::stockPad,static_cast<uint32_t>(choosePad(s)+1),0},p.phraseStartTime,W().id});}
+        }
+
         const auto* source=findHarmonyTemplate(W().id);
         const bool orderedSource=o==OutPadLong&&source&&source->voicings[0].count;
         auto releaseObsolete=[&]
@@ -3459,10 +3468,12 @@ private:
             for(int n=72;n<108;++n)if(authoredPitch(c,n,s)&&authoredPitch(c,n+1,s)&&std::abs(n-t)<distance){best=n;distance=std::abs(n-t);}
             if(best<0)return;t=best;
         }
+        const bool previousColourEmission=colourEmission;colourEmission=true; // RISS retains the independent short-string gesture.
         const int v = (int) (67 + 38 * r) - (second ? 10 : 0);
         noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
         noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
         if (r >= 0.75f && (!rissRestricted()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
+        colourEmission=previousColourEmission;
     }
 
     // Preserve the existing accent vocabulary's quantised middle symbol.
@@ -4118,7 +4129,7 @@ private:
         if(on[kMelodie]||s.genre!=GenreScore||!s.motif||s.arpFigure!=ArpCell||s.scene||s.meterNum!=4||s.meterDen!=4
             ||phraseBars<4||!on[kArp]||!on[kGegenstimme])return false;
         const auto catalog=outputCatalog(s);
-        if(!composition::validOutputs(catalog.data(),kNumOutputs))return true;
+        if(!composition::validOutputs(catalog.data(),s.colours?kNumOutputs:kNumBaseOutputs))return true;
         const composition::PlayingTrack tracks[2]={catalog[OutCounter].track,catalog[OutArp].track};
         composition::RoleNeed question;question.polyphony=2;question.range=tracks[0].instrument.range;
         composition::RoleNeed answer;answer.role=composition::MusicalRole::answer;

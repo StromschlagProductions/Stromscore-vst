@@ -23,7 +23,7 @@ struct CustomIdentity {
     float x=.5f,y=.5f,z=0;
     int seed=1,seedReference=1;
     unsigned heard=0,heardChords=0;
-    std::array<MaterialReference,9> performed{};
+    std::array<MaterialReference,kNumOutputs> performed{};
     std::array<RememberedMotif,3> motifs{}; // Origins relative to tonic and user octave.
     std::array<float,3> motifSwing{};
     unsigned explicitStyles=0;
@@ -43,7 +43,9 @@ inline uint64_t customFamilyHash(const CustomIdentity& f)
     }
     h.add(f.idea.pad);h.add(f.idea.bass);h.add(f.idea.arp);h.add(f.idea.group);
     for(int id:f.idea.layers)h.add(id);for(int id:f.idea.sequences)h.add(id);
-    for(auto m:f.performed){h.add(static_cast<int>(m.kind));h.add(m.id);h.add(m.content);}
+    for(int o=0;o<kNumBaseOutputs;++o){const auto& m=f.performed[o];h.add(static_cast<int>(m.kind));h.add(m.id);h.add(m.content);}
+    if(f.idea.piano||f.idea.brass){h.add(0x4f435031);h.add(f.idea.piano);h.add(f.idea.brass);}
+    for(int o=kNumBaseOutputs;o<kNumOutputs;++o)if(f.performed[o].known()){const auto& m=f.performed[o];h.add(0x4f430000+o);h.add(m.id);h.add(m.content);}
     for(int i=0;i<3;++i){const auto& m=f.motifs[i];h.add(m.complete?m.identity:0);if(m.complete&&m.performedTiming)h.add(static_cast<int64_t>(std::lround(f.motifSwing[i]*1000000)));}
     h.add(f.explicitStyles);h.add(f.explicitArpPulse.value);
     for(int id:f.rhythms)h.add(id);for(int id:f.events)h.add(id);

@@ -66,6 +66,17 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
             default:break;
         }
     }
+    for(int o=OutPiano;o<kNumOutputs;++o){const auto& r=customHeardReceipt(o);
+        if(r.result!=AttemptResult::physicalAttack||r.style!=s.profile||r.use.executionEpoch!=observationEpoch||r.use.harmony!=W().id||(r.use.material.kind!=MaterialKind::colour&&!(o==OutPiano&&r.use.material.kind==MaterialKind::stockPad)))continue;
+        f.heard|=1u<<o;f.performed[o]=r.use.material;if(curChord>=0)f.heardChords|=1u<<curChord;
+        const int id=static_cast<int>(r.use.material.id);
+        if(o==OutPiano&&id>500000&&id<=500000+int(std::size(colours::pianoCells))){f.idea.piano=id-500000;
+            const auto& cell=colours::pianoCells[f.idea.piano-1];
+            // A heard projection retains its complete original source when recalled
+            // with the palette disabled; technical channel/patch data is excluded.
+            for(int source:cell.sources)if(source)for(int j=0;j<s.policy.layers.count;++j)if(s.policy.layers.figures[j].id==source){const int part=static_cast<int>(s.policy.layers.figures[j].part);if(part<kNumBaseOutputs)f.idea.layers[part]=source;}
+        }else if(o!=OutPiano&&id>510000&&id<=510000+int(std::size(colours::brassScores)))f.idea.brass=id-510000;
+    }
     // Long and short outputs describe one performer. Array order is not
     // chronology: an old short attack must not overwrite a newer held return.
     auto latestStyle=[&](int first,int second,MaterialKind kind){
@@ -77,6 +88,7 @@ composition::CustomIdentity captureCustomIdentity(const Settings& settings)const
     };
     f.idea.pad=latestStyle(OutPadLong,OutPadShort,MaterialKind::stockPad);
     f.idea.bass=latestStyle(OutBassLong,OutBassShort,MaterialKind::stockBass);
+    if(f.performed[OutPiano].kind==MaterialKind::stockPad)f.idea.pad=static_cast<int>(f.performed[OutPiano].id)-1;
     if(f.idea.pad>0)f.explicitStyles|=(customEmittedStyles[OutPadLong]|customEmittedStyles[OutPadShort])&1u;
     if(f.idea.bass>0)f.explicitStyles|=(customEmittedStyles[OutBassLong]|customEmittedStyles[OutBassShort])&2u;
     if(f.idea.arp>0)f.explicitStyles|=customEmittedStyles[OutArp]&4u;
@@ -110,6 +122,8 @@ uint64_t customObservationSerial()const{
     composition::MaterialHash h;h.add(observationEpoch);
     for(int o=0;o<9;++o){h.add(realization[o].physicalAttacks);const auto& r=customHeardReceipt(o);
         h.add(static_cast<int>(r.use.material.kind));h.add(r.use.material.id);h.add(r.use.material.content);h.add(static_cast<int>(r.use.harmony));}
+    for(int o=OutPiano;o<kNumOutputs;++o)if(realization[o].physicalAttacks){const auto& r=customHeardReceipt(o);
+        h.add(5010+o);h.add(realization[o].physicalAttacks);h.add(static_cast<int>(r.use.material.kind));h.add(r.use.material.id);h.add(r.use.material.content);h.add(static_cast<int>(r.use.harmony));}
 
     for(const auto& v:voices){const auto& m=v.motif.material(motifCatalog);h.add(m.complete?m.identity:0);}
     h.add(activeFavorite.id);return h.value;

@@ -655,7 +655,8 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         }
     }
     ccOutputWasEnabled=settings.dynamics;
-    if(settings.dynamics)for(int channel:settings.channel){
+    if(settings.dynamics)for(int output=0;output<stromscore::kNumOutputs;++output)if(output<stromscore::kNumBaseOutputs||(settings.colours&&settings.colourEnabled[output-stromscore::kNumBaseOutputs])){
+        const int channel=settings.channel[output];
         if(settings.ccDynamics>0)expressionControllers[channel-1].set(settings.ccDynamics);
         if(settings.ccExpression>0)expressionControllers[channel-1].set(settings.ccExpression);
     }

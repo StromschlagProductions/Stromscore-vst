@@ -40,7 +40,7 @@ public:
     void getStateInformation (juce::MemoryBlock& destData) override;
     void setStateInformation (const void* data, int sizeInBytes) override;
 
-    static constexpr int kUiWidth = 1200, kUiHeight = 656;
+    static constexpr int kUiWidth = 1200, kUiHeight = 736;
     static juce::StringArray profileNames();
     static juce::StringArray keyNames();
     static juce::StringArray meterNames();

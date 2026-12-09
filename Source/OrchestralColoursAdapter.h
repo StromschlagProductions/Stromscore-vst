@@ -3,7 +3,7 @@
 colours::PianoPlan pianoColour;
 colours::BrassPlan brassColour;
 bool colourEmission=false,colourBassOwned=false;
-uint64_t colourPreparedKey=0;
+uint64_t colourPreparedKey=0,colourStructureKey=0;
 unsigned colourReplacement=0;
 
 unsigned colourMask(const Pos& p,const Settings& s)const
@@ -19,15 +19,17 @@ struct ColourHarmony {std::array<int,6> upper{};int count=0,bass=-1;unsigned mas
 ColourHarmony colourHarmony(musicaltime::Tick at,const Settings& s)
 {
  const auto p=locate(at);const auto c=chordFor(p,kFlaeche,s);ColourHarmony h;h.mask=colourMask(p,s);
- if(const auto* source=findHarmonyTemplate(W().id);source&&source->count>p.chordIdx){
+ if(const auto* source=findHarmonyTemplate(W().id);source&&source->count>p.chordIdx&&!s.customField){
   const auto& v=sourceVoicing(*source,p.chordIdx,c.type);h.count=v.count;
   for(int n=0;n<v.count;++n)h.upper[n]=60+s.key+v.notes[n];
   h.bass=60+s.key+v.bass;
   for(int n=0;n<v.heldCount;++n)h.held|=composition::pitchBit(s.key+v.held[n]);
  }
  if(!h.count){prepareVoicingPlan(p,s);const auto& v=harmonicPlan.slots[p.chordIdx*2];
-  h.count=v.pad.n;for(int n=0;n<h.count;++n)h.upper[n]=v.pad.notes[n];h.bass=v.bass;}
- if(const auto* b=layerBinding(s))h.bass=s.key+layerBass(*b,p.chordIdx);
+  h.count=v.pad.n;for(int n=0;n<h.count;++n)h.upper[n]=v.pad.notes[n];h.bass=v.bass;
+  if(const auto* source=findHarmonyTemplate(W().id);source&&source->count>p.chordIdx){const auto& intent=sourceVoicing(*source,p.chordIdx,c.type);
+   for(int n=0;n<intent.heldCount;++n){const auto bit=composition::pitchBit(s.key+intent.held[n]);if(h.mask&bit)h.held|=bit;}}}
+ if(const auto* b=layerBinding(s);b&&!s.customField)h.bass=s.key+layerBass(*b,p.chordIdx);
  return h;
 }
 int colourPitches(const colours::PitchRef& ref,musicaltime::Tick at,const Settings& s,int* notes)
@@ -75,14 +77,28 @@ bool colourHarmonyMatches(int id,const Settings& s)const
  }
  return true;
 }
-bool colourSourceSelected(int id)const
-{if(!id)return true;for(const auto& use:layerUses)if(use.source&&(use.source->id==id||composition::layerSourceFamily(*use.source)==id))return true;return false;}
-uint64_t colourContextKey(musicaltime::Tick time,const Settings& s)const
+bool colourSourceSelected(int id,const Settings& s,bool exactVariant=false)const
+{
+ if(!id)return true;
+ for(const auto& use:layerUses)if(use.source&&(use.source->id==id||(!exactVariant&&composition::layerSourceFamily(*use.source)==id)))return true;
+ // A source bundle is a musical thought even when its old physical AR/KB lane
+ // is silent or solo-masked. The new performer preflights the COMPLETE cell
+ // with its own capabilities; availability of a flute patch cannot bar a piano.
+ // No second source/group selection: only the already selected shared bundle.
+ if(!layerBinding(s)||!layerGroup)return false;
+ for(int i=0;i<s.policy.layers.count;++i){const auto& source=s.policy.layers.figures[i];
+  if((source.id==id||(!exactVariant&&composition::layerSourceFamily(source)==id))
+   &&layerFigureGroup(source,s)==layerGroup&&composition::layerUnrestAllows(source,s.z))return true;
+ }
+ return false;
+}
+uint64_t colourContextKey(musicaltime::Tick time,const Settings& s,bool coordinates=true)const
 {
  composition::MaterialHash key;key.add(s.colours);key.add(static_cast<int>(s.profile));key.add(static_cast<int>(W().id));key.add(s.key);key.add(sceneTime.value);key.add(wendungTime.value);key.add(chordBase);
- key.add(s.meterNum);key.add(s.meterDen);key.add(s.seed);key.add(phraseOf(time));
- auto real=[&](float v){uint32_t bits;std::memcpy(&bits,&v,sizeof(bits));key.add(bits);};real(s.x);real(s.y);real(s.z);real(s.density);
- for(int i=0;i<4;++i){const int l=kPiano+i,r=7+i;key.add(s.colourEnabled[i]);key.add(s.mute[l]);key.add(s.solo[l]);key.add(s.channel[OutPiano+i]);key.add(s.octave[l]);key.add(s.rangeOn[r]);key.add(s.rangeLo[r]);key.add(s.rangeHi[r]);real(s.layerIntensity[l]);}
+ key.add(s.meterNum);key.add(s.meterDen);key.add(s.seed);key.add(phraseOf(time));key.add(layerGroup);key.add(layerGroupEnd.value);key.add(leadEvent.ready?leadEvent.figure.id:0);key.add(outputSounding(OutMelody));
+ auto real=[&](float v){uint32_t bits;std::memcpy(&bits,&v,sizeof(bits));key.add(bits);};if(coordinates){real(s.x);real(s.y);real(s.z);real(s.density);}
+ const auto current=locate(time);key.add(current.chordIdx);key.add(chordFor(current,kFlaeche,s).type);
+ for(int i=0;i<4;++i){const int l=kPiano+i,r=7+i;key.add(s.colourEnabled[i]);key.add(s.mute[l]);key.add(s.solo[l]);key.add(s.channel[OutPiano+i]);key.add(s.octave[l]);key.add(s.rangeOn[r]);key.add(s.rangeLo[r]);key.add(s.rangeHi[r]);if(coordinates)real(s.layerIntensity[l]);else key.add(s.layerIntensity[l]>0.f);}
  for(int l=0;l<kNumBaseLayers;++l){key.add(s.mute[l]);key.add(s.solo[l]);key.add(on[l]);}
  for(const auto& use:layerUses){key.add(use.source?use.source->id:0);key.add(use.origin.value);}
  key.add(s.padPattern);key.add(s.bassPattern);key.add(s.arpFigure);key.add(s.arpRate);for(bool b:s.follow)key.add(b);
@@ -93,11 +109,8 @@ bool pianoRouteFits(const colours::PianoRoute& route,const colours::PianoCell& c
 {
  if(route.profile!=static_cast<int>(s.profile)||route.family!=cell.family||(cell.family==2&&route.cellB!=(cell.name[6]=='b')))return false;
  if(route.harmony&&!colourHarmonyMatches(route.harmony,s))return false;
- if(route.source&&!colourSourceSelected(route.source))return false;
- if(cell.twin!=(cell.sources[0]>=121500&&s.z>=.425f))return false;
- if(cell.family==2&&cell.name[6]=='a'&&cell.twin!=(s.z>=.425f))return false;
- if(cell.family==4&&cell.twin!=(s.z>=.425f))return false;
- if(cell.sources[0]&&route.source&&!colourSourceSelected(cell.sources[0]))return false;
+ if(route.source&&!colourSourceSelected(route.source,s))return false;
+ if(cell.sources[0]&&route.source&&!colourSourceSelected(cell.sources[0],s,true))return false;
  const auto c=chordFor(p,kFlaeche,s);const auto& sh=kShapes[c.type];bool colour=false,add9=false;
  for(int n=0;n<sh.n;++n){const int iv=sh.iv[n]%12;colour|=iv==2||iv==10||iv==11;add9|=iv==2;}
  if((route.context==3&&!colour)||(route.context==5&&!add9))return false;
@@ -117,8 +130,8 @@ colours::PianoPlan makePiano(const colours::PianoCell& cell,const Pos& p,const S
  if(!cell.cyclic)result.origin=p.time;
  const auto turn=cell.cyclic?floorDiv((p.time-result.origin).value,cell.period.value):0;
  result.begin=result.origin+cell.period*turn;result.end=result.begin+cell.period;
- result.bass=cell.bassMode==1&&s.bassPattern==BassAuto&&s.follow[kBass]&&!independentPedal.contains(p.time);
- if(cell.bassMode==2)result.bass=!on[kBass]&&s.bassPattern==BassAuto&&s.follow[kBass];
+ result.bass=cell.bassMode==1&&s.bassPattern==BassAuto&&s.follow[kBass]&&(!independentPedal.contains(p.time)||!muteSoloOk(s,kBass));
+ if(cell.bassMode==2)result.bass=!outputSounding(OutBassLong)&&!outputSounding(OutBassShort)&&s.bassPattern==BassAuto&&s.follow[kBass];
  for(int e=0;e<cell.count;++e){const auto& event=cell.attacks[e];
   if(event.hand&&cell.bassMode&&!result.bass)continue;
   const auto at=result.begin+event.at;int notes[6];const int n=colourPitches(event.pitch,at,s,notes);if(!n)return {};
@@ -142,57 +155,96 @@ colours::PianoPlan makePiano(const colours::PianoCell& cell,const Pos& p,const S
  if(!densitySpanAdmits(OutPiano,result.begin,result.end,s))return {};
  result.admitted=true;return result;
 }
+voiceleading::ChordVoicing colourHornPair(musicaltime::Tick at,const Settings& s)
+{
+ const auto c=chordFor(locate(at),kFlaeche,s);unsigned intervals=0;for(int n=0;n<kShapes[c.type].n;++n)intervals|=composition::pitchBit(kShapes[c.type].iv[n]);
+ int third=-1,colour=-1;for(int iv:{4,3,2,5})if(intervals&(1u<<iv)){third=iv;break;}if(third<0)return {};
+ for(int iv:{10,11,2,9,1,6,8,7})if(iv!=third&&(intervals&(1u<<iv))){colour=iv;break;}if(colour<0)return {};
+ const auto cap=outputDescription(s,OutHorns).track.instrument;const int octave=12*s.octave[kHorns];
+ const int lo=std::max(0,cap.range.low-octave),hi=std::min(127,cap.range.high-octave);
+ voiceleading::ChordVoicing anchor,previous;anchor.n=2;
+ for(int i=0;i<2;++i){const int pc=(s.key+c.root+(i?colour:third))%12;int chosen=-1,distance=10000;
+  for(int pitch=lo;pitch<=hi;++pitch)if(pitch%12==pc&&std::abs(pitch-(i?64:58))<distance){chosen=pitch;distance=std::abs(pitch-(i?64:58));}
+  if(chosen<0)return {};anchor.notes[i]=chosen;}
+ for(int i=0;i<numActive&&previous.n<2;++i)if(active[i].out==OutHorns)previous.notes[previous.n++]=active[i].note-octave;
+ auto result=voiceleading::lead(anchor,previous,lo,hi);voiceleading::sort(result);return result;
+}
 void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
 {
- if(!s.colours){if(pianoColour.cell||brassColour.score){pianoColour={};brassColour={};colourReplacement=0;colourBassOwned=false;colourPreparedKey=0;enterNow[kBass]=on[kBass];enterNow[kFlaeche]=on[kFlaeche];}return;}
- const auto p=locate(time);const auto key=colourContextKey(time,s);
- const bool cycle=pianoColour.cell&&pianoColour.cell->cyclic&&(time<pianoColour.begin||time>=pianoColour.end);
+ if(!s.colours){if(pianoColour.cell||brassColour.score){pianoColour={};brassColour={};colourReplacement=0;colourBassOwned=false;colourPreparedKey=colourStructureKey=0;enterNow[kBass]=on[kBass];enterNow[kFlaeche]=on[kFlaeche];}return;}
+ const auto p=locate(time);const auto structure=colourContextKey(time,s,false);
+ const bool cycle=(pianoColour.cell&&pianoColour.cell->cyclic&&(time<pianoColour.begin||time>=pianoColour.end))||(brassColour.score&&brassColour.score->harmonicRelative&&time>=brassColour.origin+brassColour.score->period);
+ if(structure==colourStructureKey&&!cycle&&!isChangePoint(p,s))return;
+ const auto key=colourContextKey(time,s);
  if(key==colourPreparedKey&&!cycle)return;
+ colourStructureKey=structure;
  colourPreparedKey=key;const auto previous=pianoColour;const auto previousBrass=brassColour;const auto oldMask=colourReplacement;
  if(on[kPiano]&&!sceneEnded){
   colours::PianoPlan selected;double best=1.e30;
   // Original instrumentation participates as an equal orchestration choice.
   const auto epoch=p.phrase-phraseOf(sceneTime);const auto content=developmentHarmonyContent(W(),s);
-  const double original=-std::log(composition::MaterialExperience::unit(s.seed,content,epoch,9011u));best=original;
-  for(const auto& cell:colours::pianoCells){bool allowed=false;
+  const double original=-std::log(composition::MaterialExperience::unit(s.seed,content,epoch,9011u));best=s.solo[kPiano]?1.e30:original;
+  for(const auto& cell:colours::pianoCells){if(interpretation.valid&&interpretation.piano&&interpretation.piano!=cell.id)continue;
+   if(s.customField&&s.favorite.idea.piano&&s.favorite.idea.piano!=cell.id)continue;bool allowed=false;
    for(const auto& route:colours::pianoRoutes)if(pianoRouteFits(route,cell,p,s)){allowed=true;break;}if(!allowed)continue;
    auto plan=makePiano(cell,p,s);if(!plan.admitted)continue;
-   const double rank=-std::log(composition::MaterialExperience::unit(s.seed,content^uint64_t(cell.id),epoch,9012u));
-   if(rank<best){best=rank;selected=plan;}}
+   const bool projection=cell.sources[0]&&colourSourceSelected(cell.sources[0],s,true);
+   const float dx=s.x-cell.x,dy=layerY(s,kPiano)-cell.y;
+   const double affinity=projection?1.:std::exp(-(.4*dx*dx+dy*dy)/.06);
+   const double rank=-std::log(composition::MaterialExperience::unit(s.seed,content^uint64_t(cell.id),epoch,9012u))/std::max(.000001,affinity);
+   if(rank<best||(interpretation.valid&&interpretation.piano==cell.id)||(s.customField&&s.favorite.idea.piano==cell.id)){best=rank;selected=plan;}}
   if(cycle&&previous.cell&&selected.cell==previous.cell)selected.key=key;
   pianoColour=selected;
  }else pianoColour={};
  // Brass frames are prepared from complete source harmony, exact component and
  // fixed-articulation contracts. Incomplete configured ensembles keep stock roles.
- brassColour={};double best= -std::log(composition::MaterialExperience::unit(s.seed,static_cast<int>(W().id),p.phrase,9021u));
- for(const auto& score:colours::brassScores){if(s.meterNum!=4||s.meterDen!=4)continue;if(score.profile!=static_cast<int>(s.profile)||!colourHarmonyMatches(score.harmony,s))continue;
-  bool fit=true;for(int i=1;i<4;++i)if((score.required&(1u<<i))&&!on[kPiano+i])fit=false;
+ brassColour={};bool brassSolo=false;for(int i=1;i<4;++i)brassSolo|=s.solo[kPiano+i]&&s.colourEnabled[i];double best=brassSolo?1.e30: -std::log(composition::MaterialExperience::unit(s.seed,static_cast<int>(W().id),p.phrase,9021u));
+ for(const auto& score:colours::brassScores){if(interpretation.valid&&interpretation.brass&&interpretation.brass!=score.id)continue;if(s.customField&&s.favorite.idea.brass&&s.favorite.idea.brass!=score.id)continue;if(s.meterNum!=4||s.meterDen!=4)continue;if(score.profile!=static_cast<int>(s.profile)||(!score.harmonicRelative&&!colourHarmonyMatches(score.harmony,s)))continue;
+  bool fit=true;for(int i=1;i<4;++i)if((score.required&(1u<<i))&&!s.colourEnabled[i])fit=false;
+  bool audible=false;for(int i=1;i<4;++i)audible|=(score.required&(1u<<i))&&on[kPiano+i];if(!audible)continue;
   if(!fit||(score.replaces&3u)&&(s.padPattern!=PadAuto||!s.follow[kFlaeche])||(score.replaces&12u)&&(s.bassPattern!=BassAuto||!s.follow[kBass]||independentPedal.contains(time)))continue;
   if(score.once&&outputSounding(OutMelody))continue;
-  const bool reduced=std::string_view(score.form)=="ausgeduennt";
-  if(std::string_view(score.name)=="OC-B08"&&reduced!=(leadEvent.ready&&leadEvent.figure.id==95017))continue;
+  if(score.leadCondition){const bool present=on[kMelodie]&&leadEvent.ready&&leadEvent.figure.id==std::abs(score.leadCondition)&&outputSounding(OutMelody);if((score.leadCondition>0)!=present)continue;}
   colours::BrassPlan plan;plan.score=&score;plan.origin=wendungTime;
   const auto* source=findHarmonyTemplate(W().id);if(!source)continue;
   musicaltime::Tick before{};for(int n=0;n<p.chordIdx;++n)before+=chordDuration(W().ch[n],musicaltime::fromGridStep(meter.len));plan.origin=p.chordStartTime-before;
-  for(int o=OutHorns;o<=OutLowBrass&&fit;++o){bool used=false;for(int n=0;n<score.count;++n)used|=score.notes[n].output==o;if(!used)continue;
-   const auto cap=outputDescription(s,o).track.instrument;bool placed=false;
+  if(score.harmonicRelative){
+   if(!levelOn(s,kFlaeche)||s.padPattern!=PadAuto||!s.follow[kFlaeche])continue;
+   plan.origin=sceneTime+score.period*floorDiv((time-sceneTime).value,score.period.value);
+   for(int n=0;n<score.count;++n){auto note=score.notes[n];const auto pair=colourHornPair(plan.origin+note.at,s);if(pair.n!=2){fit=false;break;}note.pitch=pair.notes[n%2]-s.key;plan.relative[n]=note;}
+  }
+  const auto* scoreNotes=score.harmonicRelative?plan.relative.data():score.notes;
+  for(int o=OutHorns;o<=OutLowBrass&&fit;++o){bool used=false;for(int n=0;n<score.count;++n)used|=scoreNotes[n].output==o;if(!used)continue;
+   const auto cap=outputDescription(s,o).track.instrument;bool placed=false;if(score.peak[o-OutPiano]>cap.polyphony){fit=false;break;}
    for(int shift:{0,-12,12,-24,24}){bool valid=true;
-    for(int n=0;n<score.count;++n){const auto& note=score.notes[n];if(note.output!=o)continue;const int physical=note.pitch+s.key+shift+12*s.octave[kOutputLayer[o]];
+    for(int n=0;n<score.count;++n){const auto& note=scoreNotes[n];if(note.output!=o)continue;const int physical=note.pitch+s.key+shift+12*s.octave[kOutputLayer[o]];
      valid&=physical>=cap.range.low&&physical<=cap.range.high&&physical>=0&&physical<=127&&note.duration<=cap.maxDuration;
      const auto at=plan.origin+note.at;const auto mask=colourMask(locate(at),s);
      if(note.intent=='A')valid&=bool(mask&composition::pitchBit(physical));
+     else if(note.intent=='F'){const auto* binding=layerBinding(s);valid&=score.separatedComponents&&binding&&binding->upperRoot>=0&&!layerFused(*binding,s)&&bool(mask&composition::pitchBit(physical));}
      else valid&=note.target>=0&&std::abs(note.target-note.pitch)<=2&&bool(colourMask(locate(at+note.duration),s)&composition::pitchBit(note.target+s.key));
-     int voices=0;for(int j=0;j<score.count;++j){const auto& other=score.notes[j];voices+=other.output==o&&other.at<=note.at&&other.at+other.duration>note.at;}valid&=voices<=cap.polyphony;
+
     }if(valid){plan.shift[o-OutPiano]=shift;placed=true;break;}}
    fit&=placed;
   }
+  if(fit&&score.separatedComponents){int bottomHigh=-1000,upperLow=1000;
+   for(int n=0;n<score.count;++n){const auto& note=scoreNotes[n];const int pitch=note.pitch+s.key+plan.shift[note.output-OutPiano]+12*s.octave[kOutputLayer[note.output]];
+    if(note.output==OutLowBrass)bottomHigh=std::max(bottomHigh,pitch);if(note.output==OutTrumpets)upperLow=std::min(upperLow,pitch);}
+   fit=upperLow>bottomHigh;
+  }
   if(!fit||!densitySpanAdmits(OutHorns,plan.origin,plan.origin+score.period,s))continue;const auto epoch=p.phrase;const double rank=-std::log(composition::MaterialExperience::unit(s.seed,static_cast<int>(W().id)^score.id,epoch,9022u));
-  if(rank<best){best=rank;plan.admitted=true;brassColour=plan;}
+  if(rank<best||(interpretation.valid&&interpretation.brass==score.id)||(s.customField&&s.favorite.idea.brass==score.id)){best=rank;plan.admitted=true;brassColour=plan;}
  }
- if(pianoColour.cell!=previous.cell||pianoColour.begin!=previous.begin)colourBassOwned=false;
+ if(colourBassOwned&&!pianoColour.bass){
+  for(int i=0;i<numActive;){auto& a=active[i];if(a.out!=OutPiano){++i;continue;}musicaltime::Tick rightEnd{};bool left=false;
+   for(int n=0;n<previous.count;++n){const auto& note=previous.notes[n];if(note.pitch+previous.shift+12*a.pedalOctave!=a.note||note.end<=time)continue;if(note.hand)left=true;else rightEnd=std::max(rightEnd,note.end);}
+   if(left&&rightEnd<=time){removeActive(i,offset,out);continue;}if(left)limitClaim(a,rightEnd,execution::Timing::groove);++i;
+  }
+ }
+ if(pianoColour.cell!=previous.cell||pianoColour.begin!=previous.begin||!pianoColour.bass)colourBassOwned=false;
  colourReplacement=0;
  if(pianoColour.cell&&pianoColour.cell==previous.cell)colourReplacement|=oldMask&pianoColour.cell->replaces;
- if(brassColour.score&&brassColour.score==previousBrass.score)colourReplacement|=oldMask&brassColour.score->replaces;
+ if(brassColour.score&&brassColour.score==previousBrass.score)for(int i=1;i<4;++i)if(on[kPiano+i])colourReplacement|=oldMask&brassColour.score->takeover[i];
  if(colourBassOwned)colourReplacement|=12u;
  if((oldMask&~colourReplacement)&12u)enterNow[kBass]=on[kBass];
  if((oldMask&~colourReplacement)&3u)enterNow[kFlaeche]=on[kFlaeche];
@@ -209,10 +261,13 @@ void prepareColours(musicaltime::Tick time,const Settings& s,int offset,EventLis
 musicaltime::Tick nextColourOnset(musicaltime::Tick at)const
 {
  using musicaltime::Tick;Tick next{INT64_MAX};
- if(pianoColour.admitted)for(int n=0;n<pianoColour.count;++n)if(pianoColour.notes[n].at>=at)next=std::min(next,pianoColour.notes[n].at);
- if(pianoColour.admitted&&pianoColour.cell->cyclic&&pianoColour.end>=at)next=std::min(next,pianoColour.end);
+ if(pianoColour.admitted){const auto first=pianoColour.notes.begin(),last=first+pianoColour.count;
+  const auto found=std::lower_bound(first,last,at,[](const auto& note,Tick at){return note.at<at;});
+  if(found!=last)next=found->at;if(pianoColour.cell->cyclic&&pianoColour.end>=at)next=std::min(next,pianoColour.end);}
  if(brassColour.admitted){const auto& score=*brassColour.score;const auto turn=std::max<int64_t>(0,floorDiv((at-brassColour.origin).value,score.period.value));
-  if(!score.once||turn==0)for(int n=0;n<score.count;++n){auto time=brassColour.origin+score.period*turn+score.notes[n].at;if(time<at&&!score.once)time+=score.period;if(time>=at)next=std::min(next,time);}}
+  if(!score.once||turn==0){const auto origin=brassColour.origin+score.period*turn;
+   const auto* first=score.notes;const auto* last=first+score.count;const auto found=std::lower_bound(first,last,at-origin,[](const auto& note,Tick at){return note.at<at;});
+   if(found!=last)next=std::min(next,origin+found->at);else if(!score.once)next=std::min(next,origin+score.period+first->at);}}
  return next;
 }
 bool colourSuppresses(int output)const
@@ -223,16 +278,28 @@ bool colourSuppresses(int output)const
 void renderColours(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool reconstruct=false)
 {
  if(!s.colours)return;const bool saved=colourEmission;colourEmission=true;
+ // Resolve finite-polyphony handover at an actual written entry. Valid common
+ // keys remain owned; only obsolete tails yield when the new complete voicing
+ // would otherwise exceed this one instrument's capacity.
+ for(int output=OutPiano;output<kNumOutputs;++output){std::array<bool,128> wanted{};bool due=false;
+  if(output==OutPiano&&pianoColour.admitted)for(int n=0;n<pianoColour.count;++n){const auto& note=pianoColour.notes[n];due|=note.at==time||(reconstruct&&note.at<time&&note.end>time);if(note.at<=time&&note.end>time){const int pitch=note.pitch+pianoColour.shift+12*s.octave[kPiano];if(pitch>=0&&pitch<128)wanted[pitch]=true;}}
+  if(output!=OutPiano&&brassColour.admitted){const auto& score=*brassColour.score;const auto turn=std::max<int64_t>(0,floorDiv((time-brassColour.origin).value,score.period.value));
+   if(!score.once||turn==0)for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];if(note.output!=output)continue;const auto at=brassColour.origin+score.period*turn+note.at;
+    due|=at==time||(reconstruct&&at<time&&at+note.duration>time);if(at<=time&&at+note.duration>time){const int pitch=note.pitch+s.key+brassColour.shift[output-OutPiano]+12*s.octave[kOutputLayer[output]];if(pitch>=0&&pitch<128)wanted[pitch]=true;}}}
+  if(!due)continue;auto occupied=wanted;int voices=0;for(int i=0;i<numActive;++i)if(active[i].out==output)occupied[active[i].note]=true;for(bool key:occupied)voices+=key;
+  const int capacity=outputDescription(s,output).track.instrument.polyphony;
+  for(int i=0;i<numActive&&voices>capacity;)if(active[i].out==output&&!wanted[active[i].note]){occupied[active[i].note]=false;removeActive(i,offset,out);--voices;}else ++i;
+ }
  auto emit=[&](int output,int pitch,int velocity,musicaltime::Tick end,bool tied,int source,bool bass){
   if(end<=time)return;
   const auto admittedBefore=realization[output].admissions;const int transferBegin=out.size;
   const bool oldExtend=extendOnly;extendOnly|=tied;
-  MaterialScope scope(*this,output,{{composition::MaterialKind::colour,static_cast<uint32_t>(source),0},pianoColour.admitted&&output==OutPiano?pianoColour.begin:brassColour.origin,W().id});
+  MaterialScope scope(*this,output,{{composition::MaterialKind::colour,static_cast<uint32_t>(source),colours::notationFingerprint^uint64_t(source)},pianoColour.admitted&&output==OutPiano?pianoColour.begin:brassColour.origin,W().id});
   int endVelocity=static_cast<int>(std::lround(velocity*(1.f+.5f*s.layerIntensity[kOutputLayer[output]])));
   const int oldDensity=densityEmissionOutput;densityEmissionOutput=output;
   noteOn(output,pitch,endVelocity,end,offset,out);densityEmissionOutput=oldDensity;extendOnly=oldExtend;
   if(realization[output].admissions>admittedBefore){
-   unsigned mask=output==OutPiano?pianoColour.cell->replaces:brassColour.score->replaces;
+   unsigned mask=output==OutPiano?pianoColour.cell->replaces:brassColour.score->takeover[output-OutPiano];
    if(output==OutPiano&&bass&&pianoColour.bass){colourBassOwned=true;mask|=12u;}
    colourReplacement|=mask;
    for(int i=0;i<numActive;)if(active[i].out<OutPiano&&(mask&(1u<<active[i].out))&&!active[i].pedalOwner)removeActive(i,offset,out);else ++i;
@@ -244,7 +311,7 @@ void renderColours(musicaltime::Tick time,const Settings& s,int offset,EventList
   const auto h=colourHarmony(time,s);const bool tied=pianoColour.cell->family==3&&time==locate(time).chordStartTime&&(h.held&composition::pitchBit(note.pitch));
   emit(OutPiano,note.pitch+pianoColour.shift,note.velocity,note.end,tied,500000+pianoColour.cell->id,note.hand&&pianoColour.cell->bassMode);}
  if(brassColour.admitted){const auto& score=*brassColour.score;const auto turn=std::max<int64_t>(0,floorDiv((time-brassColour.origin).value,score.period.value));
-  if(!score.once||turn==0)for(int n=0;n<score.count;++n){const auto& note=score.notes[n];const auto at=brassColour.origin+score.period*turn+note.at,end=at+note.duration;
+  if(!score.once||turn==0)for(int n=0;n<score.count;++n){const auto& note=score.harmonicRelative?brassColour.relative[n]:score.notes[n];const auto at=brassColour.origin+score.period*turn+note.at,end=at+note.duration;
    if(at!=time&&!(reconstruct&&at<time&&end>time))continue;
    const int pitch=note.pitch+s.key+brassColour.shift[note.output-OutPiano];emit(note.output,pitch,note.velocity,colourEnd(at,end,pitch,s),note.tied,510000+score.id,false);}}
  colourEmission=saved;

@@ -13,6 +13,7 @@ static uint64_t customInterpretationContent(const Settings& s){composition::Mate
 // Pure catalog/value validation: no engine state or planner, also usable off-thread.
 static bool interpretationAllowed(const composition::Interpretation& idea,const Settings& s,bool retaining=false)
 {
+    if(idea.piano<0||idea.piano>int(std::size(colours::pianoCells))||idea.brass<0||idea.brass>int(std::size(colours::brassScores)))return false;
     if(!idea.valid||idea.profile!=s.profile||idea.genre!=s.genre||idea.custom!=s.custom)return false;
     if(s.custom&&idea.customContent!=customInterpretationContent(s))return false;
     if(!s.custom&&idea.borrowed!=idea.harmony)return false;
@@ -42,6 +43,7 @@ composition::Interpretation captureInterpretation(const Settings& s)
     result.group=layerGroup;
     for(int i=0;i<9;++i)if(layerUses[i].source)result.layers[i]=layerUses[i].source->id;
     for(int i=0;i<3;++i)if(sequences[i].source)result.sequences[i]=sequences[i].source->id;
+    result.piano=pianoColour.admitted?pianoColour.cell->id:0;result.brass=brassColour.admitted?brassColour.score->id:0;
     cur=saved;return result;
 }
 // For isolated candidate generation only. The temporary selector is never

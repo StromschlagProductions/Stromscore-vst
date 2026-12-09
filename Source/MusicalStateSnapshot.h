@@ -59,6 +59,9 @@ inline composition::MusicalState Generator::musicalState()const
             for(int j=0;j<9;++j)if(j!=o&&source->group&&layerUses[j].source&&layerUses[j].source->group==source->group)idea.roles[o].companions|=1u<<j;
         }
     }
+    for(int o=OutPiano;o<kNumOutputs;++o){auto& role=progress.roles[o];role.enabled=on[kOutputLayer[o]];role.selected=observedPlan(o);role.authority=role.selected.material.kind;idea.roles[o].foundation=role.selected.material;
+        if(o==OutPiano&&pianoColour.admitted){role.period=role.cycle=pianoColour.cell->period;role.phase=nowTime-pianoColour.begin;}
+        else if(brassColour.admitted){role.period=role.cycle=brassColour.score->period;role.phase=nowTime-brassColour.origin;}}
     const int sequenceOutputs[]={OutBassShort,OutArp,OutCounter};
     auto useDescription=[&](const SequenceUse& use){return MaterialUse{
         use.source?MaterialReference{MaterialKind::sequence,static_cast<uint32_t>(use.source->id),musicalContent(*use.source)}:MaterialReference{},use.origin,idea.harmony};};

@@ -14,6 +14,7 @@ struct Interpretation {
     uint64_t customContent=0;
     WendungId harmony=WendungId::invalid,borrowed=WendungId::invalid;
     int pad=-1,bass=-1,arp=-1,group=0;
+    int piano=0,brass=0; // Heard orchestration identity, never routing or patch settings.
     std::array<int,9> layers{};
     std::array<int,3> sequences{};
 };

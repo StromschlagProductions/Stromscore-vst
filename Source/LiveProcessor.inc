@@ -16,7 +16,7 @@ juce::String liveSetError(const juce::var& values){
 juce::var liveMaterial(stromscore::composition::MaterialReference m){return liveObject({{"kind",int(m.kind)},{"id",int(m.id)},{"content",stromscore::customstyle::hex(m.content)}});}
 juce::var liveInterpretation(const stromscore::composition::Interpretation& i){
  if(!i.valid)return {};
- return liveObject({{"sourceStyle",int(i.profile)},{"harmonyId",int(i.harmony)},{"pad",i.pad},{"bass",i.bass},{"arp",i.arp},{"group",i.group}});
+ return liveObject({{"sourceStyle",int(i.profile)},{"harmonyId",int(i.harmony)},{"pad",i.pad},{"bass",i.bass},{"arp",i.arp},{"group",i.group},{"piano",i.piano},{"brass",i.brass}});
 }
 }
 void StromscoreProcessor::setLiveEnabled(bool enabled,const juce::File& directory){
@@ -117,10 +117,12 @@ juce::var StromscoreProcessor::liveState(){
  const auto roleNames=outputNames();
  juce::Array<juce::var> roles;const char* codes[]={"LF","KF","LB","KB","AR","TU","ST","GS","HM"};
  for(int o=0;o<9;++o){const auto& r=observed.roles[o];roles.add(liveObject({{"output",codes[o]},{"name",roleNames[o]},{"channel",settings.channel[o]},{"activeChannelMask",int(r.channels)},{"claims",r.claims},{"active",r.claims>0},{"attacks",juce::int64(r.attacks)},{"lastAttackTick",juce::int64(r.lastAttack.value)},{"planned",liveMaterial(r.planned)},{"heard",liveMaterial(r.heard)}}));}
+ juce::Array<juce::var> colourRoles;const char* colourCodes[]={"PIANO","HORNS","TRUMPETS","LOW_BRASS"};
+ for(int i=0;i<4;++i){const int o=stromscore::OutPiano+i;const auto& r=observed.roles[o];colourRoles.add(liveObject({{"output",colourCodes[i]},{"name",roleNames[o]},{"channel",settings.channel[o]},{"enabled",settings.colours&&settings.colourEnabled[i]},{"active",r.claims>0},{"claims",r.claims},{"attacks",juce::int64(r.attacks)},{"planned",liveMaterial(r.planned)},{"heard",liveMaterial(r.heard)}}));}
  if(auto* f=field.getDynamicObject()){
   f->setProperty("index",library.active);f->setProperty("revision",juce::int64(revision));
   f->setProperty("activeIdentity",stromscore::customstyle::hex(observed.customIdentity));f->setProperty("targetIdentity",stromscore::customstyle::hex(requestedIdentity));
-  f->setProperty("playing",observed.playing);f->setProperty("x",settings.x);f->setProperty("y",settings.y);f->setProperty("z",settings.z);f->setProperty("density",settings.density);f->setProperty("harmonyLock",settings.harmonyLock);f->setProperty("roles",roles);
+  f->setProperty("playing",observed.playing);f->setProperty("x",settings.x);f->setProperty("y",settings.y);f->setProperty("z",settings.z);f->setProperty("density",settings.density);f->setProperty("harmonyLock",settings.harmonyLock);f->setProperty("roles",roles);f->setProperty("colours",colourRoles);
  }
  // A field index is meaningful only in its observed library revision.
  // Retain a proven historical description while held; never infer provenance
@@ -153,6 +155,6 @@ juce::var StromscoreProcessor::liveState(){
   {"performed",liveObject({{"observed",observed.observed},{"sequence",juce::int64(observed.sequence)},{"atTick",juce::int64(observed.at.value)},{"sourceStyle",observed.style},{"label",performedLabel},{"customIdentity",stromscore::customstyle::hex(observed.customIdentity)},{"x",observed.x},{"y",observed.y},{"z",observed.z},{"density",observed.density},{"key",observed.key},{"harmonyLocked",observed.locked},{"interpretation",liveInterpretation(observed.adopted)}})},
   {"transition",liveObject({{"customPending",observed.customPending},{"customAtTick",juce::int64(observed.customAt.value)},{"alternativePending",observed.alternativePending},{"alternativeAtTick",juce::int64(observed.alternativeAt.value)}})},
   {"harmony",liveObject({{"valid",observed.harmonicValid&&observed.chord>=0},{"templateId",observed.harmony},{"templateName",harmonyName},{"chordIndex",observed.chord},{"rootRelative",observed.root},{"type",observed.type},{"name",chordName},{"key",observed.key}})},
-  {"roles",roles},{"alternative",liveObject({{"status",statuses[status]},{"history",alternativeHistory.load()},{"backAvailable",alternativeHistory.load()>0}})},
+  {"roles",roles},{"colours",colourRoles},{"alternative",liveObject({{"status",statuses[status]},{"history",alternativeHistory.load()},{"backAvailable",alternativeHistory.load()>0}})},
   {"transport",liveObject({{"observed",observed.observed},{"playing",observed.playing},{"hostPlaying",observed.playing&&!observed.preview},{"preview",observed.preview},{"bypassed",observed.bypassed}})}});
 }

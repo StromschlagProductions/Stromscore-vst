@@ -10,6 +10,11 @@ composition::MaterialUse observedPlan(int o)const
 {
     using K=composition::MaterialKind;const auto harmony=hasWendung()?W().id:WendungId::invalid;
     const Settings* settings=cur?cur:previousSettings?&*previousSettings:nullptr;
+    if(o>=OutPiano){
+        if(o==OutPiano&&pianoColour.admitted)return {{K::colour,static_cast<uint32_t>(500000+pianoColour.cell->id),colours::notationFingerprint^uint64_t(500000+pianoColour.cell->id)},pianoColour.begin,harmony};
+        if(o!=OutPiano&&brassColour.admitted)return {{K::colour,static_cast<uint32_t>(510000+brassColour.score->id),colours::notationFingerprint^uint64_t(510000+brassColour.score->id)},brassColour.origin,harmony};
+        return {};
+    }
     if(settings&&layerOwns(o,*settings)){
         if(layerUses[o].source)return {{K::layer,static_cast<uint32_t>(layerUses[o].source->id),0},layerUses[o].origin,harmony};
         const auto* binding=layerBinding(*settings);

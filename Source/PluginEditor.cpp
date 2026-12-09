@@ -12,7 +12,7 @@ const char* kLayerTip[stromscore::kNumLayers] = {
     "Arp: gebrochene Akkorde und Figuren, auch als Ostinato.",
     "Akzent: gelegentliche kurze Einwürfe, nie ein stehender Ton. Der Tupfer spielt einzelne hohe Töne auf Zwischenzeiten, etwa für Celesta, Glocken oder Pizzicato. Der Stich ist ein einzelner kurzer Schlag an Akkordwechseln und am Ende der Phrase: fest auf einer Taste, etwa für eine Pauke oder große Trommel, oder auf dem Grundton des Akkords, etwa für Klavier oder einen Synth-Stab. Bei wenig Intensität spielt nur der Tupfer, mit mehr kommt der Stich dazu und antwortet. Bei Unruhe kommt ein fremder, reibender Ton in der Mitte des Akkords hinzu.",
     "Gegenstimme: eine begleitende melodische Linie, in mittlerer Lage. Sie geht schrittweise von Akkord zu Akkord, bewegter mit mehr Intensität, bei Unruhe mit Vorhalten. Gedacht für Horn, Cello, Oboe oder ein Lead-Instrument.",
-    "Optionale Vordergrundmelodie. Standardmaessig aus; Dialog pausiert beim Fuehren." };
+    "Optionale Vordergrundmelodie. Standardmaessig aus; Dialog pausiert beim Fuehren." , "Piano: gemeinsamer zweihändiger Satz. Fester polyphoner Klavierpatch, AUTO.", "Horns: gebundener polyphoner Hornsatz. Feste Long-Artikulation.", "Trumpets: kurze gezielte Gesten. Feste Short-/Marcato-Artikulation.", "Low Brass: tiefe Bläserblöcke und Fundamente. Feste polyphone Long-Artikulation." };
 }
 
 // ---------------------------------------------------------------- Stimmungsfeld
@@ -1127,6 +1127,18 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
             lv.combo1.setVisible (true);
             lv.rowLabel[2] = "Muster";
         }
+        if(i>=stromscore::kPiano){
+            lv.setComponentID("colour-field-"+juce::String(i-stromscore::kPiano+1));
+            lv.rowLabel[1]="Patch";lv.rowLabel[2]="Satz";
+            const char* patches[]={"Konzertflügel · polyphon","Long · polyphon","Short / Marcato","Long · polyphon"};
+            lv.fixedArticulation.setText(u8(patches[i-stromscore::kPiano]),juce::dontSendNotification);
+            lv.autoLabel.setText("AUTO",juce::dontSendNotification);lv.addAndMakeVisible(lv.fixedArticulation);lv.addAndMakeVisible(lv.autoLabel);
+            lv.followButton.setButtonText("Aktiv");lv.followButton.setClickingTogglesState(true);lv.followButton.setVisible(true);
+            lv.followButton.setComponentID("colour-enabled-"+juce::String(i-stromscore::kPiano+1));
+            colourEnableAttachment[i-stromscore::kPiano]=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"colourEnabled"+juce::String(i-stromscore::kPiano+1),lv.followButton);
+            lv.fixedArticulation.setTooltip(u8("Feste Artikulationskonfiguration für P1. Den entsprechenden Patch in der DAW laden; STROMSCORE sendet keine Keyswitches."));
+            lv.followButton.setTooltip(u8("Diese zusätzliche Instrumentengruppe freigeben. Die zentrale Palette muss ebenfalls aktiv sein. Die musikalische Eignung entscheidet über den Einsatz."));
+        }
         content.addAndMakeVisible (lv);
     }
     layers[2].rowLabel[1] = "Tempo";
@@ -1327,6 +1339,13 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     drumMuteAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumMute",drumMuteButton);
     drumSoloAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumSolo",drumSoloButton);
 
+    for(auto* button:{&basisPageButton,&colourPageButton,&paletteButton})content.addAndMakeVisible(button);
+    basisPageButton.setButtonText("BASISORCHESTER");colourPageButton.setButtonText("ORCHESTRAL COLOURS");paletteButton.setButtonText("Palette aktiv");
+    basisPageButton.setComponentID("basis-page");colourPageButton.setComponentID("colour-page");paletteButton.setComponentID("colour-palette");
+    basisPageButton.onClick=[this]{setColourPage(false);};colourPageButton.onClick=[this]{setColourPage(true);};
+    paletteButton.setClickingTogglesState(true);paletteAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"orchestralColours",paletteButton);
+    paletteButton.setTooltip(u8("Gesamte Orchestral-Colours-Palette freigeben. AUS erhält die bisherige Komposition; individuelle Einstellungen bleiben gespeichert."));
+
     // Reparent the existing body without changing any control's coordinates.
     std::vector<juce::Component*> body;
     for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
@@ -1342,6 +1361,14 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setToggleState(ok,juce::dontSendNotification);rememberFeedback=45;rememberButton.setTooltip(ok?u8("Spielart gemerkt. Im Custom Builder platzieren."):u8("Noch keine gehörte Spielart verfügbar. Wiedergabe oder Vorhören starten."));};
     content.addChildComponent(customView);customView.onClose=[this]{customView.setVisible(false);setDrumView(false);};
     builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);};
+    const char* overviewNames[]={"FLÄCHE","BASS","ARP","AKZENTE","GEGENSTIMME","MELODIE","PIANO","HORNS","TRUMPETS","LOW BRASS","DRUMS"};
+    for(int i=0;i<11;++i){auto& tile=overview[i];tile.title=u8(overviewNames[i]);tile.setComponentID("role-overview-"+juce::String(i));content.addAndMakeVisible(tile);
+        tile.lamps=(i==0||i==1||i==3)?2:1;
+        if(i<10){overviewMute[i]=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"mute"+juce::String(i+1),tile.mute);overviewSolo[i]=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"solo"+juce::String(i+1),tile.solo);tile.mute.setTooltip("Mute: "+tile.title);tile.solo.setTooltip("Solo: "+tile.title);}
+    }
+    overview[10].mute.setVisible(false);overview[10].solo.setVisible(false);overview[10].addAndMakeVisible(drumMuteButton);overview[10].addAndMakeVisible(drumSoloButton);
+    drumsLabel.setVisible(false);drumLamp.setVisible(false);
+    setColourPage(false);
     setDrumView(false);
     updateInterpretationStatus();
     applyTheme();
@@ -1350,6 +1377,12 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     setSize (restoredW, juce::roundToInt ((float) restoredW * (float) kBaseH / (float) kBaseW));
     sizeReady = true;
     startTimerHz (30);
+}
+
+void StromscoreEditor::setColourPage(bool colours)
+{
+    colourPage=colours;basisPageButton.setToggleState(!colours,juce::dontSendNotification);colourPageButton.setToggleState(colours,juce::dontSendNotification);
+    for(int i=0;i<stromscore::kNumLayers;++i)layers[i].setVisible((i>=stromscore::kPiano)==colours);
 }
 
 void StromscoreEditor::setDrumView(bool visible)
@@ -1394,7 +1427,7 @@ void StromscoreEditor::updateCcButton()
 
 juce::TextButton& StromscoreEditor::rangeButtonFor (int r)
 {
-    return r == 5 ? layers[stromscore::kAkzent].rangeButton2 : layers[r==6?stromscore::kMelodie:juce::jlimit (0, stromscore::kNumLayers - 1, r)].rangeButton;
+    return r == 5 ? layers[stromscore::kAkzent].rangeButton2 : layers[r>=7?r-1:r==6?stromscore::kMelodie:juce::jlimit (0, stromscore::kNumLayers - 1, r)].rangeButton;
 }
 
 void StromscoreEditor::showRangePanel (int r)
@@ -1635,7 +1668,8 @@ void StromscoreEditor::timerCallback()
         lv.active = stromscore::Generator::layerActive (s, i);
         const bool anySolo=stromscore::hasSolo(s);
         juce::String entry;
-        if(i==stromscore::kMelodie&&!s.melody)entry="aus";
+        if(i>=stromscore::kPiano)entry=s.colours&&s.colourEnabled[i-stromscore::kPiano]?"AUTO":"aus";
+        else if(i==stromscore::kMelodie&&!s.melody)entry="aus";
         else if (anySolo ? ! s.solo[i] : s.mute[i]) entry = "stumm";
         else
         {
@@ -1652,7 +1686,9 @@ void StromscoreEditor::timerCallback()
         }
         if (lv.entry != entry) { lv.entry = entry; lv.intensity.updateText(); }
         lv.repaint();
+        auto& tile=overview[i];for(int c=0;c<lv.numLamps;++c)tile.activity[c]=lv.activity[c];tile.repaint();
     }
+    overview[10].activity[0]=drumLamp.activity;overview[10].repaint();
     pad.repaint();   // der Unruhe-Ring zappelt
 }
 
@@ -1763,7 +1799,8 @@ void StromscoreEditor::applyTheme()
     chordDisplay.panel = inner; chordDisplay.line = theme.line; chordDisplay.accent = theme.accent; chordDisplay.text = theme.text; chordDisplay.dim = theme.dim;
     midiDrag.panel = theme.panel; midiDrag.line = theme.line; midiDrag.accent = theme.accent; midiDrag.text = theme.text; midiDrag.dim = theme.dim;
     slots.panel = theme.panel; slots.line = theme.line; slots.accent = theme.accent; slots.text = theme.text; slots.dim = theme.dim;
-    for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; }
+    for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; l.fixedArticulation.setColour(juce::Label::textColourId,theme.text);l.autoLabel.setColour(juce::Label::textColourId,theme.text); }
+    for(auto& tile:overview){tile.panel=theme.panel;tile.line=theme.line;tile.text=theme.text;tile.dim=theme.dim;tile.accent=theme.accent;}
     drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     customView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
     themeButton.setButtonText (theme.dark ? "Look: Dunkel" : "Look: Hell");
@@ -1875,8 +1912,8 @@ void StromscoreEditor::resized()
 
     const int w = kBaseW;
     musicBody.setBounds(0,0,kBaseW,kBaseH);
-    drumsView.setBounds(0,64,kBaseW,kBaseH-64);
-    customView.setBounds(0,64,kBaseW,kBaseH-64);
+    drumsView.setBounds(0,64,kBaseW,616);
+    customView.setBounds(0,64,kBaseW,616);
     rememberButton.setBounds(24,80,94,20);builderButton.setBounds(124,80,108,20);
     // Kopfzeile: CC-Knopf klein links neben dem Look-Schalter
     helpButton.setBounds (w - 44, 18, 30, 28);
@@ -1937,13 +1974,15 @@ void StromscoreEditor::resized()
         // Match title, M, S and the single lamp of the melody box below exactly.
         const int melodyX=12+static_cast<int>(stromscore::kMelodie)*197;
         sceneStatus.setBounds(536,y2,melodyX+4-536,h);
-        drumsLabel.setBounds(melodyX+12,y2,88,h);drumMuteButton.setBounds(melodyX+106,y2+2,22,20);
-        drumSoloButton.setBounds(melodyX+131,y2+2,22,20);drumLamp.setBounds(melodyX+159,y2,18,h);
+        sceneStatus.setBounds(536,y2,w-548,h);
     }
 
     // Ebenen
-    for (int i = 0; i < stromscore::kNumLayers; ++i)
-        layers[i].setBounds (12 + i * 197, 424, 188, kBaseH - 436);
+    basisPageButton.setBounds(12,424,180,26);colourPageButton.setBounds(200,424,234,26);paletteButton.setBounds(970,424,218,26);
+    for(int i=0;i<stromscore::kNumBaseLayers;++i)layers[i].setBounds(12+i*197,460,188,220);
+    for(int i=0;i<4;++i)layers[stromscore::kPiano+i].setBounds(12+i*296,460,287,220);
+    for(int i=0;i<11;++i)overview[i].setBounds(12+i*107,688,102,36);
+    drumMuteButton.setBounds(52,15,22,18);drumSoloButton.setBounds(77,15,22,18);
     melodyEnabledButton.setBounds(12,90,164,24);
     if (slots.isVisible()) slots.toFront (false);
     helpScroll.toFront (false);

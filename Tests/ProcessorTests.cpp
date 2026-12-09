@@ -235,10 +235,14 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "RoleReentryProcessorTests.h"
 #include "TransportProcessorTests.h"
 #include "TooltipPreferenceTests.h"
+#include "OrchestralColoursProcessorTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--colours-gui")return testOrchestralColoursGui(argc>2?argv[2]:nullptr);
+    if(argc==2&&std::string(argv[1])=="--colours")return testOrchestralColoursProcessor();
+    if(argc==2&&std::string(argv[1])=="--colours-export")return testOrchestralColoursExport();
     if(argc==2&&std::string(argv[1])=="--transport")return testTransportProcessor();
     if(argc==2&&std::string(argv[1])=="--tooltips-gui")return testTooltipPreferenceGui();
     if(argc==3&&std::string(argv[1])=="--tooltip-pref")return testTooltipPreferenceRead(std::string(argv[2])=="1");

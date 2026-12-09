@@ -56,7 +56,7 @@ void Bridge::run(){
  #if !JUCE_WINDOWS
  if(chmod(directory.getFullPathName().toRawUTF8(),0700)!=0){const juce::ScopedLock g(lock);error="LIVE-Verzeichnis nicht privat";return;}
  #endif
- juce::DynamicObject::Ptr descriptor=new juce::DynamicObject;descriptor->setProperty("schema",schema);descriptor->setProperty("instanceId",instance);descriptor->setProperty("host","127.0.0.1");descriptor->setProperty("port",listener.getBoundPort());descriptor->setProperty("token",token);descriptor->setProperty("version","4.0 DEV");
+ juce::DynamicObject::Ptr descriptor=new juce::DynamicObject;descriptor->setProperty("schema",schema);descriptor->setProperty("instanceId",instance);descriptor->setProperty("host","127.0.0.1");descriptor->setProperty("port",listener.getBoundPort());descriptor->setProperty("token",token);descriptor->setProperty("version","5.0 DEV");
  // A private temporary file is atomically installed. No partial credentials.
  const auto temp=file.getSiblingFile(instance+".tmp");temp.create();
  #if !JUCE_WINDOWS
