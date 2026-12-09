@@ -1,0 +1,1832 @@
+kind,id,canonical,name,profiles,compiled,source,period_bars,events,xyz
+harmony,1001,Halbton-Nachbarn,Halbton-Nachbarn,[0],True,data/harmony/catalog.json,8,4,"[0.12, 0.3, 0.75]"
+harmony,1002,Grundton-Teppich,Grundton-Teppich,[0],True,data/harmony/catalog.json,8,2,"[0.1, 0.45, 0.5]"
+harmony,1003,Lauern,Lauern,"[0, 1]",True,data/harmony/catalog.json,8,1,"[0.08, 0.1, 0.6]"
+harmony,1004,Trauer,Trauer,[0],True,data/harmony/catalog.json,8,4,"[0.28, 0.15, 0.08]"
+harmony,1005,Agentenfarbe,Agentenfarbe,[0],True,data/harmony/catalog.json,8,3,"[0.3, 0.45, 0.45]"
+harmony,1006,Septakkord-Paare,Septakkord-Paare,[0],True,data/harmony/catalog.json,8,4,"[0.22, 0.55, 0.55]"
+harmony,1007,Schiefer,Schiefer Walzer,[0],True,data/harmony/catalog.json,8,4,"[0.2, 0.55, 0.35]"
+harmony,1008,Unruhiger,Unruhiger Schlaf,[0],True,data/harmony/catalog.json,8,8,"[0.25, 0.35, 0.4]"
+harmony,1009,Moll-Inseln,Moll-Inseln,[0],True,data/harmony/catalog.json,8,4,"[0.3, 0.45, 0.3]"
+harmony,1010,Grusel-Orchester,Grusel-Orchester,[0],True,data/harmony/catalog.json,8,4,"[0.15, 0.5, 0.5]"
+harmony,1011,Geisterball,Geisterball,[0],True,data/harmony/catalog.json,8,4,"[0.15, 0.55, 0.55]"
+harmony,1012,Terz-Treppe,Terz-Treppe,[0],True,data/harmony/catalog.json,8,4,"[0.2, 0.8, 0.6]"
+harmony,1013,Tritonus-Schock,Tritonus-Schock,[0],True,data/harmony/catalog.json,8,4,"[0.08, 0.88, 0.88]"
+harmony,1014,Verfolgung,Verfolgung,[0],True,data/harmony/catalog.json,8,8,"[0.25, 0.95, 0.8]"
+harmony,1015,Achse,Achse,[0],True,data/harmony/catalog.json,8,4,"[0.15, 0.7, 0.75]"
+harmony,1016,Sog,Sog,[0],True,data/harmony/catalog.json,8,8,"[0.3, 0.7, 0.7]"
+harmony,1017,Moll-Marsch,Moll-Marsch,[0],True,data/harmony/catalog.json,8,4,"[0.32, 0.75, 0.2]"
+harmony,1018,Epische,Epische Spannung,[0],True,data/harmony/catalog.json,8,4,"[0.45, 0.6, 0.15]"
+harmony,1019,Ermittlung,Ermittlung,[0],True,data/harmony/catalog.json,8,4,"[0.4, 0.5, 0.2]"
+harmony,1020,Sequenzer-Nacht,Sequenzer-Nacht,[0],True,data/harmony/catalog.json,8,4,"[0.3, 0.5, 0.2]"
+harmony,1021,Nacht-Flächen,Nacht-Flächen,[0],True,data/harmony/catalog.json,8,4,"[0.45, 0.3, 0.1]"
+harmony,1022,Synth-Groove,Synth-Groove,[0],True,data/harmony/catalog.json,8,4,"[0.55, 0.7, 0.15]"
+harmony,1023,Funk-Spannung,Funk-Spannung,[0],True,data/harmony/catalog.json,8,4,"[0.5, 0.65, 0.25]"
+harmony,1024,Fremde,Fremde Orte,[0],True,data/harmony/catalog.json,8,4,"[0.3, 0.5, 0.45]"
+harmony,1025,Wurmloch,Wurmloch,[0],True,data/harmony/catalog.json,8,4,"[0.4, 0.55, 0.55]"
+harmony,1026,Quarten-Ruf,Quarten-Ruf,[0],True,data/harmony/catalog.json,8,4,"[0.55, 0.6, 0.3]"
+harmony,1027,Geheimnis,Geheimnis,[0],True,data/harmony/catalog.json,8,4,"[0.45, 0.3, 0.5]"
+harmony,1028,Quarten-Weite,Quarten-Weite,[0],True,data/harmony/catalog.json,8,4,"[0.6, 0.45, 0.45]"
+harmony,1029,Schneelinien,Schneelinien,[0],True,data/harmony/catalog.json,8,4,"[0.55, 0.3, 0.1]"
+harmony,1030,Dorischer,Dorischer Schimmer,[0],True,data/harmony/catalog.json,8,4,"[0.6, 0.45, 0.05]"
+harmony,1031,Gleiten,Gleiten,[0],True,data/harmony/catalog.json,8,4,"[0.6, 0.35, 0.25]"
+harmony,1032,Offene,Offene Quinten,[0],True,data/harmony/catalog.json,8,4,"[0.65, 0.3, 0.05]"
+harmony,1033,Bewegter,Bewegter Abschied,[0],True,data/harmony/catalog.json,8,4,"[0.6, 0.35, 0.15]"
+harmony,1034,Sehnsucht,Sehnsucht,[0],True,data/harmony/catalog.json,8,4,"[0.62, 0.2, 0]"
+harmony,1035,Weite,Weite,[0],True,data/harmony/catalog.json,8,4,"[0.65, 0.15, 0.05]"
+harmony,1036,Erhaben,Erhaben,[0],True,data/harmony/catalog.json,8,5,"[0.7, 0.3, 0]"
+harmony,1037,Romantik,Romantik,[0],True,data/harmony/catalog.json,8,4,"[0.75, 0.3, 0]"
+harmony,1038,Wärme,Wärme,[0],True,data/harmony/catalog.json,8,4,"[0.8, 0.18, 0]"
+harmony,1039,Lydisches,Lydisches Staunen,[0],True,data/harmony/catalog.json,8,4,"[0.85, 0.35, 0.1]"
+harmony,1040,Terrassen,Terrassen,[0],True,data/harmony/catalog.json,8,7,"[0.8, 0.4, 0.1]"
+harmony,1041,Abenteuer,Abenteuer,[0],True,data/harmony/catalog.json,8,4,"[0.7, 0.55, 0.1]"
+harmony,1042,Terzverwandtschaft,Terzverwandtschaft,"[0, 2]",True,data/harmony/catalog.json,8,4,"[0.72, 0.68, 0.3]"
+harmony,1043,Heiter,Heiter,[0],True,data/harmony/catalog.json,8,4,"[0.82, 0.5, 0.05]"
+harmony,1044,Western,Western,[0],True,data/harmony/catalog.json,8,4,"[0.85, 0.55, 0.05]"
+harmony,1045,Erhebung,Erhebung,[0],True,data/harmony/catalog.json,8,8,"[0.75, 0.7, 0.15]"
+harmony,1046,Fanfare,Fanfare,[0],True,data/harmony/catalog.json,8,4,"[0.7, 0.85, 0.2]"
+harmony,1047,Heldisch,Heldisch,[0],True,data/harmony/catalog.json,8,4,"[0.8, 0.75, 0.1]"
+harmony,1048,Triumph,Triumph,[0],True,data/harmony/catalog.json,8,4,"[0.88, 0.92, 0.05]"
+harmony,2001,Kalte,Kalte Welle,[7],True,data/harmony/catalog.json,8,2,"[0.12, 0.45, 0.45]"
+harmony,2002,Neonregen,Neonregen,[7],True,data/harmony/catalog.json,8,4,"[0.35, 0.25, 0.1]"
+harmony,2003,Nachtfahrt,Nachtfahrt,[7],True,data/harmony/catalog.json,8,4,"[0.3, 0.4, 0.15]"
+harmony,2004,Sequenzer-Fieber,Sequenzer-Fieber,[7],True,data/harmony/catalog.json,8,4,"[0.3, 0.55, 0.25]"
+harmony,2005,Miami-Nacht,Miami-Nacht,[7],True,data/harmony/catalog.json,8,4,"[0.45, 0.35, 0.1]"
+harmony,2006,Kalter,Kalter Krieg,[7],True,data/harmony/catalog.json,8,4,"[0.1, 0.75, 0.85]"
+harmony,2007,Jagd,Jagd durch L.A.,[7],True,data/harmony/catalog.json,8,8,"[0.15, 0.95, 0.7]"
+harmony,2008,Bombast,Bombast,[7],True,data/harmony/catalog.json,8,3,"[0.2, 0.9, 0.55]"
+harmony,2009,Rebellenschrei,Rebellenschrei,[7],True,data/harmony/catalog.json,8,4,"[0.25, 0.85, 0.4]"
+harmony,2010,Kommando,Kommando,[7],True,data/harmony/catalog.json,8,4,"[0.3, 0.8, 0.3]"
+harmony,2011,Galopp,Galopp,[7],True,data/harmony/catalog.json,8,5,"[0.4, 0.85, 0.35]"
+harmony,2012,Dunkler,Dunkler Glanz,[7],True,data/harmony/catalog.json,8,4,"[0.45, 0.65, 0.25]"
+harmony,2013,Synth-Funk,Synth-Funk,[7],True,data/harmony/catalog.json,8,4,"[0.55, 0.7, 0.15]"
+harmony,2014,Mosaik,Mosaik,[7],True,data/harmony/catalog.json,8,4,"[0.6, 0.55, 0.1]"
+harmony,2015,Tanzsaal,Tanzsaal,[7],True,data/harmony/catalog.json,8,4,"[0.65, 0.65, 0.15]"
+harmony,2016,Powerballade,Powerballade,[7],True,data/harmony/catalog.json,8,4,"[0.7, 0.3, 0.05]"
+harmony,2017,Machtakkorde,Machtakkorde,[7],True,data/harmony/catalog.json,8,4,"[0.7, 0.8, 0.3]"
+harmony,2018,Sunset,Sunset Strip,[7],True,data/harmony/catalog.json,8,4,"[0.8, 0.45, 0.05]"
+harmony,2019,Sonnenseite,Sonnenseite,[7],True,data/harmony/catalog.json,8,3,"[0.8, 0.65, 0.1]"
+harmony,2020,Stadionhymne,Stadionhymne,[7],True,data/harmony/catalog.json,8,6,"[0.85, 0.9, 0.1]"
+harmony,2021,Feindkontakt,Feindkontakt,[7],True,data/harmony/catalog.json,8,4,"[0.18, 0.8, 0.55]"
+harmony,2022,Teufelsgeiger,Teufelsgeiger,[7],True,data/harmony/catalog.json,8,8,"[0.32, 0.7, 0.25]"
+harmony,2023,Vorahnung,Vorahnung,[7],True,data/harmony/catalog.json,8,4,"[0.38, 0.45, 0.45]"
+harmony,2024,Einsamer,Einsamer Planet,[7],True,data/harmony/catalog.json,8,5,"[0.4, 0.2, 0.1]"
+harmony,2025,Weltraum-Disco,Weltraum-Disco,[7],True,data/harmony/catalog.json,8,5,"[0.48, 0.62, 0.2]"
+harmony,2026,Serenade,Serenade,[7],True,data/harmony/catalog.json,8,4,"[0.72, 0.45, 0.05]"
+harmony,2027,Startfreigabe,Startfreigabe,[7],True,data/harmony/catalog.json,8,4,"[0.78, 0.75, 0.15]"
+harmony,2028,Tanzflächenlicht,Tanzflächenlicht,[7],True,data/harmony/catalog.json,8,5,"[0.76, 0.69, 0.08]"
+harmony,2029,Gegenlicht,Gegenlicht,[7],True,data/harmony/catalog.json,8,4,"[0.52, 0.38, 0.12]"
+harmony,2030,Rückspiegel,Rückspiegel,[7],True,data/harmony/catalog.json,8,4,"[0.36, 0.18, 0.06]"
+harmony,2031,Stahlpuls,Stahlpuls,[7],True,data/harmony/catalog.json,8,4,"[0.34, 0.83, 0.22]"
+harmony,2032,Drahtseil,Drahtseil,[7],True,data/harmony/catalog.json,8,4,"[0.2, 0.57, 0.42]"
+harmony,2033,Sequenzmotor,Sequenzmotor,[7],True,data/harmony/catalog.json,8,4,"[0.46, 0.78, 0.17]"
+harmony,2034,Spiegelpalast,Spiegelpalast,[7],True,data/harmony/catalog.json,8,7,"[0.7, 0.71, 0.26]"
+harmony,2035,Sonntagmorgen,Sonntagmorgen,[7],True,data/harmony/catalog.json,8,4,"[0.88, 0.48, 0.03]"
+harmony,2036,Licht,Licht im Fenster,[7],True,data/harmony/catalog.json,8,4,"[0.57, 0.23, 0.04]"
+harmony,2037,WC-H01,WC-H01 – Mixolydischer Kreis mit Sus-Auflösung,[7],True,data/harmony/catalog.json,8,5,"[0.75, 0.5, 0.3]"
+harmony,2038,WC-H11,WC-H11 – Dorische Wendung,[7],True,data/harmony/catalog.json,8,5,"[0.4, 0.5, 0.3]"
+harmony,2039,WC-H19,WC-H19 – Dunkle Quint-Maschine,[7],True,data/harmony/catalog.json,8,3,"[0.15, 0.9, 0.2]"
+harmony,30001,JB-H01,JB-H01 – Ein-Akkord-Ostinato: Moll-Dur7,"[1, 2]",True,data/harmony/catalog.json,8,1,"[0.2, 0.3, 0.3]"
+harmony,30002,JB-H02,JB-H02 – Ein-Akkord: Moll mit Sexte,[1],True,data/harmony/catalog.json,8,1,"[0.25, 0.3, 0.25]"
+harmony,30003,JB-H03,JB-H03 – Ein-Akkord: Dur mit None (add9),[1],True,data/harmony/catalog.json,8,1,"[0.8, 0.2, 0.1]"
+harmony,30004,JB-H04,JB-H04 – Ein-Akkord: Dur-Septime weit,[1],True,data/harmony/catalog.json,8,1,"[0.75, 0.15, 0.05]"
+harmony,30005,JB-H05,JB-H05 – Terzverschiebung mM7,[1],True,data/harmony/catalog.json,8,2,"[0.3, 0.5, 0.45]"
+harmony,30006,JB-H06,JB-H06 – Dur-Pendel Grund–Quinte,[1],True,data/harmony/catalog.json,8,2,"[0.7, 0.35, 0.25]"
+harmony,30007,JB-H07,JB-H07 – Moll mit tiefer Terzfarbe,[1],True,data/harmony/catalog.json,8,2,"[0.35, 0.45, 0.3]"
+harmony,30008,JB-H08,JB-H08 – Pedal c mit bVII,[1],True,data/harmony/catalog.json,8,2,"[0.45, 0.4, 0.3]"
+harmony,30009,JB-H09,JB-H09 – Absteigende Moll-Kadenz Cm–Ab–Bb,[1],True,data/harmony/catalog.json,8,4,"[0.35, 0.5, 0.35]"
+harmony,30010,JB-H10,JB-H10 – Moll-Plagal Cm–Fm–Cm,[1],True,data/harmony/catalog.json,8,3,"[0.3, 0.35, 0.25]"
+harmony,30011,JB-H11,JB-H11 – Dur-Ostinato mit Pedal c,[1],True,data/harmony/catalog.json,8,2,"[0.8, 0.3, 0.1]"
+harmony,30012,JB-H12,JB-H12 – Schwebende Sus-Folge,[1],True,data/harmony/catalog.json,8,2,"[0.6, 0.25, 0.25]"
+harmony,30013,JB-H13,JB-H13 – Halbton-Pendel mM7,[1],True,data/harmony/catalog.json,8,2,"[0.3, 0.6, 0.7]"
+harmony,30014,JB-H14,JB-H14 – Tritonus-Pendel Moll,[1],True,data/harmony/catalog.json,8,2,"[0.2, 0.65, 0.65]"
+harmony,30015,JB-H15,JB-H15 – Mediantenpaar hell,[1],True,data/harmony/catalog.json,8,2,"[0.65, 0.35, 0.2]"
+harmony,30016,JB-H16,JB-H16 – Lydische Färbung über Pedal,[1],True,data/harmony/catalog.json,8,2,"[0.85, 0.3, 0.2]"
+harmony,30017,JB-H17,JB-H17 – Bright Pedal mit bVII–IV,[1],True,data/harmony/catalog.json,8,3,"[0.65, 0.5, 0.3]"
+harmony,30018,JB-H18,JB-H18 – Quint-Pedal c–g (mit Linie oder als leerer Klang),[1],True,data/harmony/catalog.json,8,1,"[0.25, 0.55, 0.6]"
+harmony,30019,JB-H19,JB-H19 – Phrygisches Pendel,[1],True,data/harmony/catalog.json,8,2,"[0.15, 0.55, 0.55]"
+harmony,30020,JB-H20,JB-H20 – Schnelles Phrygisch-Pendel,[1],True,data/harmony/catalog.json,8,4,"[0.15, 0.75, 0.7]"
+harmony,30021,JB-H21,JB-H21 – Bittersüßes Dur-Moll-Pendel,[1],True,data/harmony/catalog.json,8,2,"[0.5, 0.3, 0.3]"
+harmony,30022,JB-H22,JB-H22 – Mollsubdominante hell,[1],True,data/harmony/catalog.json,8,2,"[0.45, 0.3, 0.25]"
+harmony,30023,JB-H23,JB-H23 – Moll-Diminished-Wechsel,[1],True,data/harmony/catalog.json,8,4,"[0.15, 0.8, 0.85]"
+harmony,30024,JB-H24,JB-H24 – Chromatische Mollreihe aufwärts,[1],True,data/harmony/catalog.json,8,4,"[0.2, 0.9, 0.9]"
+harmony,30025,JB-H25,JB-H25 – Ein-Akkord: Moll-None,[1],True,data/harmony/catalog.json,8,1,"[0.3, 0.35, 0.35]"
+harmony,30026,JB-H26,JB-H26 – Moll-Septakkord-Kette,[1],True,data/harmony/catalog.json,8,2,"[0.45, 0.25, 0.2]"
+harmony,30027,JB-H27,JB-H27 – Quintaufstieg hell,[1],True,data/harmony/catalog.json,8,4,"[0.9, 0.65, 0.4]"
+harmony,30028,JB-H28,JB-H28 – Hymnisches Plagal,[1],True,data/harmony/catalog.json,8,4,"[0.75, 0.4, 0.15]"
+harmony,30029,JB-H29,JB-H29 – Absteigende Moll-Kadenz i–♭VII–♭VI–V (Zentrum c oder a),[1],True,data/harmony/catalog.json,8,4,"[0.25, 0.5, 0.4]"
+harmony,30030,JB-H30,JB-H30 – Lamento-Kadenz,[1],True,data/harmony/catalog.json,8,4,"[0.25, 0.4, 0.35]"
+harmony,30031,JB-H31,JB-H31 – Dominantpedal,[1],True,data/harmony/catalog.json,8,2,"[0.3, 0.7, 0.65]"
+harmony,30032,JB-H32,JB-H32 – Moll-Dur-Wechsel mit Septime,[1],True,data/harmony/catalog.json,8,2,"[0.5, 0.4, 0.4]"
+harmony,30034,JB-H34,JB-H34 – Terzkette abwärts,[1],True,data/harmony/catalog.json,8,4,"[0.3, 0.5, 0.4]"
+harmony,30035,JB-H35,JB-H35 – Tritonus-Dur,[1],True,data/harmony/catalog.json,8,2,"[0.6, 0.7, 0.8]"
+harmony,30036,JB-H36,JB-H36 – Moll-Schluss mit Aufhellung,[1],True,data/harmony/catalog.json,8,3,"[0.4, 0.3, 0.2]"
+harmony,30037,JB-H37,JB-H37 – Pedal c mit absteigenden Dreiklängen,[1],True,data/harmony/catalog.json,8,4,"[0.5, 0.6, 0.5]"
+harmony,30038,JB-H38,JB-H38 – Leises Flirren (Moll-Verminderung),[1],True,data/harmony/catalog.json,8,2,"[0.15, 0.3, 0.65]"
+harmony,30039,JB-H39,JB-H39 – Wackelnder Bass unter Moll,[1],True,data/harmony/catalog.json,8,4,"[0.2, 0.25, 0.6]"
+harmony,30041,JB-H41,JB-H41 – Schwerer Plagalschritt,[1],True,data/harmony/catalog.json,8,2,"[0.2, 0.8, 0.3]"
+harmony,30042,JB-H42,JB-H42 – Heller Schimmer,[1],True,data/harmony/catalog.json,8,1,"[0.85, 0.2, 0.65]"
+harmony,30043,JB-H43,JB-H43 – Helles Flirren-Pendel,[1],True,data/harmony/catalog.json,8,2,"[0.85, 0.25, 0.65]"
+harmony,30044,JB-H44,JB-H44 – Fanfare statisch,[1],True,data/harmony/catalog.json,8,1,"[0.9, 0.85, 0.2]"
+harmony,30045,JB-H45,JB-H45 – Triumph über Pedal,[1],True,data/harmony/catalog.json,8,2,"[0.9, 0.8, 0.25]"
+harmony,30046,JB-H46,JB-H46 – Heller Quintaufstieg beschleunigt,[1],True,data/harmony/catalog.json,8,8,"[0.9, 0.9, 0.8]"
+harmony,30047,JB-H47,JB-H47 – Heller Tritonus-Wechsel,[1],True,data/harmony/catalog.json,8,4,"[0.8, 0.85, 0.85]"
+harmony,40001,JW-H01,JW-H01 – Mixolydische Fanfarenachse,[3],True,data/harmony/catalog.json,8,6,"[0.8, 0.75, 0.3]"
+harmony,40002,JW-H02,JW-H02 – Subtonischer Halbschluss (♭VII–V),[3],True,data/harmony/catalog.json,8,6,"[0.75, 0.7, 0.4]"
+harmony,40003,JW-H03,JW-H03 – Lydische Schwebe (II♯ über Tonikapedal),[3],True,data/harmony/catalog.json,8,5,"[0.85, 0.3, 0.25]"
+harmony,40004,JW-H04,JW-H04 – Lydischer Aufschwung,[3],True,data/harmony/catalog.json,8,7,"[0.9, 0.65, 0.35]"
+harmony,40006,JW-H06,JW-H06 – Tonikapedal mit Mischklängen,[3],True,data/harmony/catalog.json,8,6,"[0.65, 0.35, 0.2]"
+harmony,40007,JW-H07,JW-H07 – Dominantpedal mit wechselnden Oberklängen,[3],True,data/harmony/catalog.json,8,5,"[0.6, 0.6, 0.45]"
+harmony,40008,JW-H08,JW-H08 – Chromatische Großterz-Rückung,[3],True,data/harmony/catalog.json,8,6,"[0.8, 0.65, 0.4]"
+harmony,40009,JW-H09,JW-H09 – Chromatisch modulierende Kadenzauflösung,[3],True,data/harmony/catalog.json,8,6,"[0.75, 0.55, 0.45]"
+harmony,40010,JW-H10,JW-H10 – Gemischte Plagalkadenz,[3],True,data/harmony/catalog.json,8,7,"[0.7, 0.45, 0.15]"
+harmony,40011,JW-H11,JW-H11 – Moll-Tonika zur Dur-Subdominante,[3],True,data/harmony/catalog.json,8,5,"[0.4, 0.3, 0.35]"
+harmony,40012,JW-H12,JW-H12 – Moll-Dreiklänge im Kleinterzzyklus,[3],True,data/harmony/catalog.json,8,7,"[0.15, 0.35, 0.55]"
+harmony,40013,JW-H13,JW-H13 – Moll-Pendel i–♭vi (hexatonisch),[3],True,data/harmony/catalog.json,8,8,"[0.15, 0.75, 0.4]"
+harmony,40014,JW-H14,JW-H14 – Tritonus-Mollwechsel,[3],True,data/harmony/catalog.json,8,5,"[0.2, 0.45, 0.6]"
+harmony,40015,JW-H15,JW-H15 – Dur-Tritonus-Schweben,[3],True,data/harmony/catalog.json,8,5,"[0.7, 0.3, 0.5]"
+harmony,40016,JW-H16,JW-H16 – Kleinterz-Durzyklus,[3],True,data/harmony/catalog.json,8,8,"[0.55, 0.7, 0.75]"
+harmony,40017,JW-H17,JW-H17 – Durklang über Halbton-Bass,[3],True,data/harmony/catalog.json,8,4,"[0.3, 0.85, 0.8]"
+harmony,40019,JW-H19,JW-H19 – Oktatonischer Basslauf,[3],True,data/harmony/catalog.json,8,8,"[0.35, 0.65, 0.7]"
+harmony,40024,JW-H24,JW-H24 – Hexatonischer Pol,[3],True,data/harmony/catalog.json,8,5,"[0.45, 0.35, 0.5]"
+harmony,40025,JW-H25,JW-H25 – Hexatonischer Zyklus,"[2, 3]",True,data/harmony/catalog.json,8,7,"[0.45, 0.45, 0.6]"
+harmony,40028,JW-H28,JW-H28 – Sus-Pendel C2 – G7sus4,[3],True,data/harmony/catalog.json,8,8,"[0.8, 0.45, 0.35]"
+harmony,40029,JW-H29,JW-H29 – Großterzzyklus in Dur,[3],True,data/harmony/catalog.json,8,7,"[0.7, 0.55, 0.5]"
+harmony,40030,JW-H30,JW-H30 – Chromatischer Basslink,[3],True,data/harmony/catalog.json,8,8,"[0.55, 0.4, 0.45]"
+harmony,40031,JW-H31,JW-H31 – Verminderter Septakkord statt Dominante,[3],True,data/harmony/catalog.json,8,6,"[0.65, 0.45, 0.35]"
+harmony,40033,JW-H33,JW-H33 – Heroische Mischung ♭VI–♭VII–I,[3],True,data/harmony/catalog.json,8,6,"[0.8, 0.85, 0.3]"
+harmony,40034,JW-H34,JW-H34 – Moll-Trauer mit Sextakkord,[3],True,data/harmony/catalog.json,8,7,"[0.25, 0.3, 0.2]"
+harmony,40035,JW-H35,JW-H35 – Undulation Tonika–Mediante,[3],True,data/harmony/catalog.json,8,8,"[0.5, 0.25, 0.15]"
+harmony,40036,JW-H36,JW-H36 – Pandiatonische Add-Fläche,[3],True,data/harmony/catalog.json,8,5,"[0.75, 0.2, 0.1]"
+harmony,40037,JW-H37,JW-H37 – Quintfallsequenz mit Septimen und Zwischendominante,[3],True,data/harmony/catalog.json,8,8,"[0.6, 0.45, 0.25]"
+harmony,40038,JW-H38,JW-H38 – Romantische Mischklänge über Pedal,[3],True,data/harmony/catalog.json,8,8,"[0.6, 0.35, 0.3]"
+harmony,40039,JW-H39,JW-H39 – Chromatisch fallender Lamentobass,[3],True,data/harmony/catalog.json,8,8,"[0.25, 0.45, 0.4]"
+harmony,40040,JW-H40,JW-H40 – Gemeinsamer-Ton-Wanderung über C,[3],True,data/harmony/catalog.json,8,8,"[0.3, 0.25, 0.4]"
+harmony,40041,JW-H41,JW-H41 – Phrygische Lauer-Achse,[3],True,data/harmony/catalog.json,8,6,"[0.15, 0.25, 0.45]"
+harmony,40042,JW-H42,JW-H42 – Dorisch-mystische Fläche,[3],True,data/harmony/catalog.json,8,6,"[0.35, 0.3, 0.25]"
+harmony,40043,JW-H43,JW-H43 – Ungarisch-Moll-Aktionsklang,[3],True,data/harmony/catalog.json,8,6,"[0.2, 0.75, 0.65]"
+harmony,40046,JW-H46,JW-H46 – Dissonanzbass unter statischem Moll,[3],True,data/harmony/catalog.json,8,4,"[0.15, 0.6, 0.7]"
+harmony,40049,JW-H49,JW-H49 – Heroische Medianten-Rückung,[3],True,data/harmony/catalog.json,8,6,"[0.85, 0.9, 0.45]"
+harmony,40050,JW-H50,JW-H50 – Pantriadisches Staunen über Pedal,[3],True,data/harmony/catalog.json,8,6,"[0.75, 0.4, 0.5]"
+harmony,40051,JW-H51,JW-H51 – Scherzando-Chromatik,[3],True,data/harmony/catalog.json,8,8,"[0.75, 0.5, 0.7]"
+harmony,40052,JW-H52,JW-H52 – Marsch mit einem chromatischen Moment,[3],True,data/harmony/catalog.json,8,8,"[0.8, 0.45, 0.45]"
+harmony,40054,JW-H54,JW-H54 – Oktatonische Moll-Parallelterzen über Pedal,[3],True,data/harmony/catalog.json,8,4,"[0.25, 0.45, 0.7]"
+harmony,40055,JW-H55,JW-H55 – Epische Breite mit langem harmonischem Rhythmus,[3],True,data/harmony/catalog.json,8,3,"[0.7, 0.55, 0.2]"
+harmony,40056,JW-H56,JW-H56 – Archaische Mollkadenz,[3],True,data/harmony/catalog.json,8,7,"[0.2, 0.75, 0.25]"
+harmony,40057,JW-H57,JW-H57 – Schweres Moll über Orgelpunkt,[3],True,data/harmony/catalog.json,8,4,"[0.15, 0.85, 0.2]"
+harmony,40059,JW-H59,JW-H59 – Lydisch-♯2-Farbe,[3],True,data/harmony/catalog.json,8,7,"[0.7, 0.3, 0.65]"
+harmony,40061,JW-H61,JW-H61 – Sus-Farbwechsel über Pedal,[3],True,data/harmony/catalog.json,8,8,"[0.7, 0.2, 0.6]"
+harmony,40063,JW-H63,JW-H63 – Mixolydische Maj7-Farbe ohne Dominante,[3],True,data/harmony/catalog.json,8,7,"[0.8, 0.6, 0.5]"
+harmony,40067,JW-H67,JW-H67 – Tritonusoszillation mit stufenweisem Abstieg,[3],True,data/harmony/catalog.json,8,8,"[0.15, 0.75, 0.35]"
+harmony,40069,JW-H69,"JW-H69 – Dies-irae-Bass, choralartig (Typ 2)",[3],True,data/harmony/catalog.json,8,8,"[0.15, 0.8, 0.25]"
+harmony,40076,JW-H76,JW-H76 – Pantriadische Kleinterzkette zur überhöhten Kadenz,[3],True,data/harmony/catalog.json,8,7,"[0.3, 0.55, 0.55]"
+harmony,50004,EM-H004,EM-H004 – Moll-add9 – ♭VI-maj7 – iv-add9 – Rückkehr,[4],True,data/harmony/catalog.json,8,4,"[0.4, 0.35, 0.2]"
+harmony,50005,EM-H005,EM-H005 – Fallende Moll-add9-Kette,[4],True,data/harmony/catalog.json,8,4,"[0.35, 0.4, 0.3]"
+harmony,50009,EM-H009,EM-H009 – Moll-add9 über ♭III-maj7 zur Subdominante,[4],True,data/harmony/catalog.json,8,4,"[0.5, 0.3, 0.2]"
+harmony,50010,EM-H010,EM-H010 – Moll-add9 – ♭VI-add9 – ♭III-add9 – ♭VII-sus2,[4],True,data/harmony/catalog.json,8,4,"[0.55, 0.5, 0.2]"
+harmony,50011,EM-H011,EM-H011 – Halbverminderter Weg zum offenen Halbschluss,[4],True,data/harmony/catalog.json,8,4,"[0.25, 0.4, 0.45]"
+harmony,50014,EM-H014,EM-H014 – Äolische Kadenz ♭VI–♭VII–i,[4],True,data/harmony/catalog.json,8,3,"[0.4, 0.55, 0.15]"
+harmony,50016,EM-H016,EM-H016 – Plagale Terzkette I–vi–IV–I in add9-Farben,[4],True,data/harmony/catalog.json,8,4,"[0.75, 0.3, 0.15]"
+harmony,50017,EM-H017,EM-H017 – Plagale Terzkette mit iii-Einschub,[4],True,data/harmony/catalog.json,8,4,"[0.7, 0.25, 0.2]"
+harmony,50019,EM-H019,EM-H019 – Fallende Terzkette zum Halbschluss,[4],True,data/harmony/catalog.json,8,5,"[0.7, 0.35, 0.3]"
+harmony,50022,EM-H022,EM-H022 – Dur-add9 mit Moll-♭VI-Einfärbung,[4],True,data/harmony/catalog.json,8,3,"[0.7, 0.4, 0.25]"
+harmony,50023,EM-H023,EM-H023 – Dur-Tonika mit Moll-Subdominante,[4],True,data/harmony/catalog.json,8,4,"[0.6, 0.3, 0.25]"
+harmony,50051,EM-H051,EM-H051 – Selbsttragende Gemeinsamton-Kette (None-Bindung),[4],True,data/harmony/catalog.json,8,4,"[0.45, 0.3, 0.2]"
+harmony,50056,EM-H056,EM-H056 – Plagale Mollterzkette i–♭VI–iv–i,[4],True,data/harmony/catalog.json,8,4,"[0.35, 0.3, 0.15]"
+harmony,50057,EM-H057,EM-H057 – Terzverwandte Dur-Mediante ♭III–I,[4],True,data/harmony/catalog.json,8,4,"[0.7, 0.4, 0.3]"
+harmony,60001,JC-H001,JC-H001 – Kalte Quintleere,[5],True,data/harmony/catalog.json,8,1,"[0.25, 0.3, 0.2]"
+harmony,60003,JC-H003,JC-H003 – Quint-Oktav-Turm,[5],True,data/harmony/catalog.json,8,1,"[0.35, 0.7, 0.2]"
+harmony,60004,JC-H004,JC-H004 – Quintenstapel mit None,[5],True,data/harmony/catalog.json,8,1,"[0.65, 0.3, 0.15]"
+harmony,60006,JC-H006,JC-H006 – Quintpendel Grundton–♭VI,[5],True,data/harmony/catalog.json,8,2,"[0.2, 0.5, 0.2]"
+harmony,60007,JC-H007,JC-H007 – Quintpendel Grundton–♭VII,[5],True,data/harmony/catalog.json,8,2,"[0.3, 0.6, 0.2]"
+harmony,60015,JC-H015,JC-H015 – Halbton-Blockpendel der Quinte,[5],True,data/harmony/catalog.json,8,2,"[0.3, 0.65, 0.75]"
+harmony,60017,JC-H017,JC-H017 – Moll-Grundklang für Pulse,[5],True,data/harmony/catalog.json,8,1,"[0.3, 0.55, 0.3]"
+harmony,60018,JC-H018,JC-H018 – Offener Moll für Pulse,[5],True,data/harmony/catalog.json,8,1,"[0.4, 0.5, 0.25]"
+harmony,60023,JC-H023,JC-H023 – Äolischer Kreis,[5],True,data/harmony/catalog.json,8,4,"[0.5, 0.6, 0.3]"
+harmony,60024,JC-H024,JC-H024 – Kreis mit vermindertem ii,[5],True,data/harmony/catalog.json,8,4,"[0.4, 0.6, 0.5]"
+harmony,60026,JC-H026,JC-H026 – Abwärts-Kreis ♭VII–♭VI,[5],True,data/harmony/catalog.json,8,4,"[0.5, 0.7, 0.2]"
+harmony,60027,JC-H027,JC-H027 – Kreis i–iv–♭VII–♭III,[5],True,data/harmony/catalog.json,8,4,"[0.65, 0.6, 0.2]"
+harmony,60029,JC-H029,JC-H029 – Kreis i–♭III–♭VII–iv,[5],True,data/harmony/catalog.json,8,4,"[0.6, 0.5, 0.2]"
+harmony,60030,JC-H030,JC-H030 – Kreis mit unaufgelöster Dominante,[5],True,data/harmony/catalog.json,8,4,"[0.4, 0.7, 0.5]"
+harmony,60031,JC-H031,JC-H031 – Phrygischer Abstieg,[5],True,data/harmony/catalog.json,8,4,"[0.3, 0.7, 0.4]"
+harmony,60032,JC-H032,JC-H032 – Aufwärts schreitend,[5],True,data/harmony/catalog.json,8,4,"[0.4, 0.5, 0.4]"
+harmony,60033,JC-H033,JC-H033 – Schreitende leere Quinten abwärts,[5],True,data/harmony/catalog.json,8,4,"[0.2, 0.7, 0.25]"
+harmony,60035,JC-H035,JC-H035 – Chromatische Moll-Parallelen,[5],True,data/harmony/catalog.json,8,4,"[0.15, 0.65, 0.8]"
+harmony,60037,JC-H037,JC-H037 – Moll wird Dur,[5],True,data/harmony/catalog.json,8,2,"[0.6, 0.3, 0.3]"
+harmony,60039,JC-H039,JC-H039 – Dur wird Moll,[5],True,data/harmony/catalog.json,8,2,"[0.4, 0.3, 0.4]"
+harmony,60040,JC-H040,JC-H040 – Moll und Dur-IV,[5],True,data/harmony/catalog.json,8,2,"[0.7, 0.35, 0.2]"
+harmony,60041,JC-H041,JC-H041 – Kalte Mediante,[5],True,data/harmony/catalog.json,8,2,"[0.75, 0.4, 0.6]"
+harmony,60054,JC-H054,"JC-H054 – Achse Quinte, Dur/Moll/sus4",[5],True,data/harmony/catalog.json,8,4,"[0.5, 0.3, 0.3]"
+harmony,60063,JC-H063,JC-H063 – Kleinterz-Pendel der Quinten,[5],True,data/harmony/catalog.json,8,2,"[0.3, 0.7, 0.3]"
+harmony,60064,JC-H064,JC-H064 – Quinten i–iv,[5],True,data/harmony/catalog.json,8,2,"[0.4, 0.7, 0.2]"
+harmony,60065,JC-H065,JC-H065 – Kleinterzkette,[5],True,data/harmony/catalog.json,8,4,"[0.3, 0.75, 0.65]"
+harmony,60066,JC-H066,JC-H066 – Riffgerüst i–♭VII–♭VI,[5],True,data/harmony/catalog.json,8,3,"[0.3, 0.75, 0.3]"
+harmony,60068,JC-H068,JC-H068 – Dur über fremdem Pedal,[5],True,data/harmony/catalog.json,8,1,"[0.6, 0.5, 0.6]"
+harmony,60074,JC-H074,JC-H074 – Phrygische Mystery,[5],True,data/harmony/catalog.json,8,2,"[0.2, 0.3, 0.5]"
+harmony,60084,JC-H084,JC-H084 – Helles Halbton-Blockpendel,[5],True,data/harmony/catalog.json,8,2,"[0.8, 0.65, 0.8]"
+harmony,70002,HE-H02,HE-H02 – Moll-Dur-Septakkord über der Quinte,[2],True,data/harmony/catalog.json,8,1,"[0.2, 0.35, 0.55]"
+harmony,70003,HE-H03,HE-H03 – Halbtonpendel zweier Moll-Dur-Septakkorde,[2],True,data/harmony/catalog.json,8,4,"[0.15, 0.45, 0.7]"
+harmony,70005,HE-H05,HE-H05 – Moll-Dur-Septakkord über Tritonusbass,[2],True,data/harmony/catalog.json,8,1,"[0.1, 0.3, 0.75]"
+harmony,70006,HE-H06,HE-H06 – Moll-Dur-Septakkord ↔ übermäßiger Dreiklang,[2],True,data/harmony/catalog.json,8,4,"[0.3, 0.25, 0.55]"
+harmony,70007,HE-H07,HE-H07 – Liegender Hitchcock-Klang über fallendem Bass,[2],True,data/harmony/catalog.json,8,4,"[0.15, 0.35, 0.6]"
+harmony,70008,HE-H08,HE-H08 – Moll-Dur-Septakkorde in kleinen Terzen,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.55, 0.7]"
+harmony,70009,HE-H09,HE-H09 – Mollphrase endet auf dem Hitchcock-Klang,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.3, 0.45]"
+harmony,70010,HE-H10,HE-H10 – Moll-Dur-Septnonakkord in hoher Lage,[2],True,data/harmony/catalog.json,8,1,"[0.55, 0.2, 0.45]"
+harmony,70011,HE-H11,HE-H11 – Tritonuspendel des Moll-Dur-Septakkords,[2],True,data/harmony/catalog.json,8,2,"[0.15, 0.6, 0.8]"
+harmony,70013,HE-H13,HE-H13 – Übermäßiger Dreiklang als Achse,[2],True,data/harmony/catalog.json,8,1,"[0.45, 0.2, 0.55]"
+harmony,70014,HE-H14,HE-H14 – Kippende Achse,[2],True,data/harmony/catalog.json,8,4,"[0.35, 0.25, 0.5]"
+harmony,70015,HE-H15,HE-H15 – Übermäßige Dreiklänge chromatisch abwärts,[2],True,data/harmony/catalog.json,8,4,"[0.35, 0.45, 0.7]"
+harmony,70016,HE-H16,HE-H16 – Übermäßiger Dreiklang mit großer Septime,[2],True,data/harmony/catalog.json,8,1,"[0.55, 0.25, 0.55]"
+harmony,70017,HE-H17,HE-H17 – Übermäßig ↔ Moll mit zwei gemeinsamen Tönen,[2],True,data/harmony/catalog.json,8,4,"[0.3, 0.3, 0.45]"
+harmony,70018,HE-H18,HE-H18 – Übermäßiger Dreiklang über Halbtonpedal,[2],True,data/harmony/catalog.json,8,1,"[0.2, 0.35, 0.7]"
+harmony,70019,HE-H19,HE-H19 – Halbverminderter Liegeklang,[2],True,data/harmony/catalog.json,8,1,"[0.25, 0.2, 0.45]"
+harmony,70020,HE-H20,HE-H20 – Vermindert färbt sich halbvermindert,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.35, 0.55]"
+harmony,70021,HE-H21,HE-H21 – Zwei verminderte Septakkorde im Halbtonabstand,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.55, 0.75]"
+harmony,70022,HE-H22,HE-H22 – Halbverminderte Akkorde parallel abwärts,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.45, 0.65]"
+harmony,70023,HE-H23,HE-H23 – Verminderte Septakkorde über festem Pedal,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.4, 0.7]"
+harmony,70024,HE-H24,HE-H24 – Halbvermindert ↔ Moll-Dur-Septakkord,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.25, 0.5]"
+harmony,70025,HE-H25,"HE-H25 – Dominantsept mit kleiner None, nicht aufgelöst",[2],True,data/harmony/catalog.json,8,1,"[0.25, 0.4, 0.6]"
+harmony,70028,HE-H28,HE-H28 – Dominantsept mit kleiner None in Halbtonrückung,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.55, 0.75]"
+harmony,70030,HE-H30,HE-H30 – Übermäßige Sexte ohne Dominante,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.35, 0.45]"
+harmony,70032,HE-H32,HE-H32 – Große Septakkorde gleiten abwärts,[2],True,data/harmony/catalog.json,8,4,"[0.55, 0.35, 0.55]"
+harmony,70033,HE-H33,HE-H33 – Moll-Septakkorde parallel abwärts,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.35, 0.55]"
+harmony,70035,HE-H35,HE-H35 – Parallele Molldreiklänge chromatisch steigend,[2],True,data/harmony/catalog.json,8,8,"[0.2, 0.65, 0.75]"
+harmony,70036,HE-H36,HE-H36 – Halbtonpendel ganzer Molltonarten,[2],True,data/harmony/catalog.json,8,2,"[0.2, 0.45, 0.6]"
+harmony,70037,HE-H37,HE-H37 – Moll in Ganztönen abwärts,[2],True,data/harmony/catalog.json,8,4,"[0.15, 0.4, 0.55]"
+harmony,70038,HE-H38,HE-H38 – Dur-Tritonuspolarität,[2],True,data/harmony/catalog.json,8,3,"[0.55, 0.3, 0.55]"
+harmony,70039,HE-H39,HE-H39 – Mollklänge in kleinen Terzen,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.4, 0.55]"
+harmony,70040,HE-H40,HE-H40 – Hexatonischer Pol,[2],True,data/harmony/catalog.json,8,2,"[0.4, 0.3, 0.55]"
+harmony,70043,HE-H43,HE-H43 – Neapolitanischer Schatten ohne Kadenz,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.25, 0.45]"
+harmony,70045,HE-H45,HE-H45 – Dur-Moll-Umfärbung gleichen Grundtons,[2],True,data/harmony/catalog.json,8,2,"[0.4, 0.2, 0.35]"
+harmony,70046,HE-H46,HE-H46 – Mollfolge mit offenem Ausgang,[2],True,data/harmony/catalog.json,8,4,"[0.2, 0.3, 0.3]"
+harmony,70048,HE-H48,HE-H48 – Übermäßige Dreiklänge im Ganztonabstand,[2],True,data/harmony/catalog.json,8,4,"[0.5, 0.3, 0.55]"
+harmony,70066,HE-H66,HE-H66 – Dur über Tritonusbass,[2],True,data/harmony/catalog.json,8,1,"[0.55, 0.25, 0.6]"
+harmony,70067,HE-H67,HE-H67 – Moll über Halbtonpedal,[2],True,data/harmony/catalog.json,8,1,"[0.15, 0.3, 0.65]"
+harmony,70076,HE-H76,HE-H76 – Kalte Dur-Septnonakkorde in Blöcken abwärts,[2],True,data/harmony/catalog.json,8,4,"[0.8, 0.2, 0.35]"
+harmony,70078,HE-H78,HE-H78 – Lyrischer Vorhalt-Aufstieg,[2],True,data/harmony/catalog.json,8,4,"[0.3, 0.4, 0.3]"
+harmony,70082,HE-H82,HE-H82 – Kadenzattrappe,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.4, 0.5]"
+harmony,70085,HE-H85,HE-H85 – Moll öffnet sich in die chromatische Mediante,[2],True,data/harmony/catalog.json,8,2,"[0.4, 0.35, 0.45]"
+harmony,70093,HE-H93,"HE-H93 – Übermäßige Dreiklänge parallel steigend, hell",[2],True,data/harmony/catalog.json,8,8,"[0.65, 0.8, 0.8]"
+harmony,70096,HE-H96,HE-H96 – Dur über eigener Septime,[2],True,data/harmony/catalog.json,8,1,"[0.65, 0.15, 0.4]"
+harmony,70051,HE-H51,"HE-H51 – Moll über Moll im Tritonus, getrennt",[2],True,data/harmony/catalog.json,8,1,"[0.15, 0.25, 0.65]"
+harmony,70053,HE-H53,"HE-H53 – Moll über Moll in großer Septime, weit",[2],True,data/harmony/catalog.json,8,1,"[0.15, 0.3, 0.6]"
+harmony,70057,HE-H57,"HE-H57 – Dur über Dur im Tritonus, hell verschmolzen",[2],True,data/harmony/catalog.json,8,1,"[0.7, 0.8, 0.75]"
+harmony,70058,HE-H58,HE-H58 – Chromatische Mediante über Dur,[2],True,data/harmony/catalog.json,8,1,"[0.6, 0.3, 0.5]"
+harmony,70060,HE-H60,HE-H60 – Polychord rückt zusammen,[2],True,data/harmony/catalog.json,8,1,"[0.15, 0.55, 0.65]"
+harmony,70064,HE-H64,HE-H64 – Liegeton oben als Blick,[2],True,data/harmony/catalog.json,8,4,"[0.25, 0.25, 0.45]"
+harmony,70068,HE-H68,HE-H68 – Hochpedal über tiefem Moll,[2],True,data/harmony/catalog.json,8,1,"[0.45, 0.15, 0.55]"
+harmony,61001,DS-H01,DS-H01 – Schattenpaar ♭VImaj7,[5],True,data/harmony/catalog.json,8,2,"[0.57, 0.3, 0.2]"
+harmony,61002,DS-H02,DS-H02 – Schattenpaar mit Fluchtweg,[5],True,data/harmony/catalog.json,20,9,"[0.57, 0.35, 0.2]"
+harmony,61003,DS-H03,DS-H03 – Schattenpaar über Grundtonpedal,[5],True,data/harmony/catalog.json,8,2,"[0.53, 0.35, 0.2]"
+harmony,61004,DS-H04,DS-H04 – Schattenpaar in Dur,[5],True,data/harmony/catalog.json,8,2,"[0.75, 0.3, 0.17]"
+harmony,61005,DS-H05,DS-H05 – Schattenpaar mit None,[5],True,data/harmony/catalog.json,8,2,"[0.62, 0.3, 0.2]"
+harmony,61006,DS-H06,DS-H06 – Dreifacher Schatten,[5],True,data/harmony/catalog.json,16,4,"[0.62, 0.35, 0.2]"
+harmony,61007,DS-H07,DS-H07 – Bassrotation unter Am7-Oberbau,[5],True,data/harmony/catalog.json,16,8,"[0.5, 0.35, 0.25]"
+harmony,61008,DS-H08,DS-H08 – Pendel im Bass,[5],True,data/harmony/catalog.json,8,2,"[0.53, 0.3, 0.2]"
+harmony,61009,DS-H09,"DS-H09 – Bassrotation unter Mollklang, dorisch",[5],True,data/harmony/catalog.json,16,4,"[0.62, 0.3, 0.23]"
+harmony,61010,DS-H10,DS-H10 – Bassrotation unter Cmaj7-Oberbau,[5],True,data/harmony/catalog.json,16,4,"[0.75, 0.3, 0.2]"
+harmony,61011,DS-H11,DS-H11 – Halbton-Bassrotation,[5],True,data/harmony/catalog.json,16,4,"[0.2, 0.35, 0.75]"
+harmony,61012,DS-H12,DS-H12 – Rufbass-Rotation unter Quinte,[5],True,data/harmony/catalog.json,16,4,"[0.55, 0.25, 0.2]"
+harmony,61013,DS-H13,DS-H13 – Dur-Oberbau mit wanderndem Bass,[5],True,data/harmony/catalog.json,16,4,"[0.8, 0.3, 0.2]"
+harmony,61014,DS-H14,DS-H14 – Choral-Oberbau über schreitendem Bass,[5],True,data/harmony/catalog.json,16,4,"[0.53, 0.5, 0.2]"
+harmony,61015,DS-H15,DS-H15 – Nebelgang,[5],True,data/harmony/catalog.json,16,8,"[0.53, 0.4, 0.28]"
+harmony,61016,DS-H16,DS-H16 – Terzkaskade,[5],True,data/harmony/catalog.json,12,6,"[0.4, 0.5, 0.3]"
+harmony,61017,DS-H17,DS-H17 – Aufsteigende Lichtkette,[5],True,data/harmony/catalog.json,16,7,"[0.7, 0.4, 0.2]"
+harmony,61018,DS-H18,DS-H18 – Mollkreis mit Moll-v,[5],True,data/harmony/catalog.json,16,7,"[0.45, 0.5, 0.2]"
+harmony,61019,DS-H19,DS-H19 – Dorische Wanderung,[5],True,data/harmony/catalog.json,14,6,"[0.65, 0.5, 0.2]"
+harmony,61020,DS-H20,DS-H20 – Phrygische Kette,[5],True,data/harmony/catalog.json,14,6,"[0.3, 0.5, 0.4]"
+harmony,61021,DS-H21,DS-H21 – Asymmetrische Kette,[5],True,data/harmony/catalog.json,16,7,"[0.53, 0.5, 0.3]"
+harmony,61022,DS-H22,DS-H22 – Moll-Septkette,[5],True,data/harmony/catalog.json,16,7,"[0.57, 0.35, 0.2]"
+harmony,61023,DS-H23,DS-H23 – Lange Nachtkette,[5],True,data/harmony/catalog.json,24,12,"[0.53, 0.4, 0.23]"
+harmony,61024,DS-H24,DS-H24 – Liegeton E über chromatischen Klängen,[5],True,data/harmony/catalog.json,20,5,"[0.57, 0.3, 0.5]"
+harmony,61025,DS-H25,DS-H25 – Liegeton Grundton,[5],True,data/harmony/catalog.json,16,4,"[0.43, 0.3, 0.3]"
+harmony,61026,DS-H26,"DS-H26 – Liegeton C, chromatisch",[5],True,data/harmony/catalog.json,20,5,"[0.38, 0.3, 0.53]"
+harmony,61027,DS-H27,DS-H27 – Liegeton ♭7,[5],True,data/harmony/catalog.json,20,5,"[0.53, 0.3, 0.4]"
+harmony,61028,DS-H28,DS-H28 – Drone-Wechsel phrygisch,[5],True,data/harmony/catalog.json,16,4,"[0.33, 0.35, 0.4]"
+harmony,61029,DS-H29,DS-H29 – Dur-Schichten über Drone,[5],True,data/harmony/catalog.json,16,4,"[0.62, 0.35, 0.2]"
+harmony,61030,DS-H30,DS-H30 – Choralwechsel über Drone,[5],True,data/harmony/catalog.json,16,4,"[0.53, 0.5, 0.17]"
+harmony,61031,DS-H31,DS-H31 – Fremdklang über Drone,[5],True,data/harmony/catalog.json,16,4,"[0.2, 0.65, 0.75]"
+harmony,61032,DS-H32,DS-H32 – Lichtwechsel über Drone,[5],True,data/harmony/catalog.json,16,4,"[0.85, 0.3, 0.17]"
+harmony,61033,DS-H33,DS-H33 – Schwebeklänge über Drone,[5],True,data/harmony/catalog.json,32,4,"[0.68, 0.25, 0.15]"
+harmony,61034,DS-H34,DS-H34 – Gruftklang,[5],True,data/harmony/catalog.json,32,2,"[0.15, 0.2, 0.15]"
+harmony,61035,DS-H35,DS-H35 – Tiefe Quartklang-Ruhe,[5],True,data/harmony/catalog.json,32,2,"[0.17, 0.2, 0.15]"
+harmony,61036,DS-H36,DS-H36 – Drängende Lichtkette,[5],True,data/harmony/catalog.json,12,6,"[0.7, 0.8, 0.7]"
+harmony,61037,DS-H37,DS-H37 – Große Terz im Puls,[5],True,data/harmony/catalog.json,8,4,"[0.7, 0.8, 0.7]"
+harmony,61038,DS-H38,DS-H38 – Choral i–iv–♭VI–♭VII,[5],True,data/harmony/catalog.json,20,5,"[0.4, 0.65, 0.17]"
+harmony,61039,DS-H39,DS-H39 – Plagaler Dur-Choral mit Moll-iv,[5],True,data/harmony/catalog.json,16,4,"[0.8, 0.55, 0.15]"
+harmony,61040,DS-H40,DS-H40 – Choral mit Dominante,[5],True,data/harmony/catalog.json,16,4,"[0.4, 0.65, 0.2]"
+harmony,61041,DS-H41,DS-H41 – Requiem-Kette,[5],True,data/harmony/catalog.json,24,6,"[0.38, 0.7, 0.15]"
+harmony,61042,DS-H42,DS-H42 – Phrygischer Choral,[5],True,data/harmony/catalog.json,16,4,"[0.3, 0.65, 0.3]"
+harmony,61043,DS-H43,DS-H43 – Dorischer Choral,[5],True,data/harmony/catalog.json,16,4,"[0.65, 0.55, 0.17]"
+harmony,61044,DS-H44,DS-H44 – Tarnhelm-Schritt,[5],True,data/harmony/catalog.json,8,2,"[0.33, 0.35, 0.62]"
+harmony,61045,DS-H45,DS-H45 – Doppel-Tarnhelm,[5],True,data/harmony/catalog.json,16,4,"[0.3, 0.45, 0.72]"
+harmony,61046,DS-H46,DS-H46 – Spieluhr-Dur über Moll-Drone,[5],True,data/harmony/catalog.json,16,1,"[0.75, 0.25, 0.53]"
+harmony,61047,DS-H47,DS-H47 – Großterzfall in Dur-Septakkorden,[5],True,data/harmony/catalog.json,12,3,"[0.75, 0.4, 0.62]"
+harmony,61048,DS-H48,DS-H48 – Tritonus-Spiegel,[5],True,data/harmony/catalog.json,16,2,"[0.55, 0.3, 0.72]"
+harmony,61050,DS-H50,DS-H50 – Helle Ortlosigkeit,[5],True,data/harmony/catalog.json,8,2,"[0.8, 0.35, 0.8]"
+harmony,61051,DS-H51,DS-H51 – Nostalgie hell,[5],True,data/harmony/catalog.json,20,5,"[0.82, 0.3, 0.17]"
+harmony,61052,DS-H52,DS-H52 – Imaj7–vi9-Wiege,[5],True,data/harmony/catalog.json,8,2,"[0.8, 0.3, 0.17]"
+harmony,61053,DS-H53,DS-H53 – Weicher Kreis mit Moll-iv,[5],True,data/harmony/catalog.json,8,4,"[0.8, 0.4, 0.2]"
+harmony,61054,DS-H54,DS-H54 – Sus2-Lichtung,[5],True,data/harmony/catalog.json,16,4,"[0.82, 0.25, 0.15]"
+harmony,61055,DS-H55,DS-H55 – Add9-Wiege mit Moll-iv,[5],True,data/harmony/catalog.json,16,4,"[0.8, 0.3, 0.17]"
+harmony,61056,DS-H56,DS-H56 – Warmes ♭VII,[5],True,data/harmony/catalog.json,16,4,"[0.8, 0.5, 0.17]"
+harmony,61057,DS-H57,DS-H57 – Erinnerungs-Dur mit ♭VI,[5],True,data/harmony/catalog.json,16,4,"[0.8, 0.4, 0.28]"
+harmony,61058,DS-H58,DS-H58 – Halbtonkette über Pedal,[5],True,data/harmony/catalog.json,8,4,"[0.2, 0.7, 0.8]"
+harmony,61059,DS-H59,DS-H59 – Diatonischer Sekundchor,[5],True,data/harmony/catalog.json,16,1,"[0.3, 0.5, 0.7]"
+harmony,61060,DS-H60,DS-H60 – Verminderte Schwelle,[5],True,data/harmony/catalog.json,8,4,"[0.23, 0.65, 0.75]"
+harmony,61061,DS-H61,DS-H61 – Moll über Tritonusbass,[5],True,data/harmony/catalog.json,16,2,"[0.2, 0.65, 0.8]"
+harmony,61062,DS-H62,DS-H62 – Kraftvoller Halbtonblock,[5],True,data/harmony/catalog.json,8,4,"[0.23, 0.8, 0.75]"
+harmony,61063,DS-H63,DS-H63 – Pendel 2+1,[5],True,data/harmony/catalog.json,3,2,"[0.53, 0.45, 0.4]"
+harmony,61064,DS-H64,DS-H64 – Pendel 4+2 mit Farbwechsel,[5],True,data/harmony/catalog.json,12,4,"[0.53, 0.4, 0.3]"
+harmony,61065,DS-H65,DS-H65 – Pendel mit drittem Glied,[5],True,data/harmony/catalog.json,12,5,"[0.57, 0.4, 0.2]"
+harmony,90001,JG-H-001,"JG-H-001 – Moll-Terzpaar-Pendel, Gemeinsamton oben",[6],True,data/harmony/catalog.json,4,2,"[0.225, 0.3, 0.35]"
+harmony,90002,JG-H-002,JG-H-002 – Moll-Terzpaar über liegendem Grundton (Pedal-Lesart),[6],True,data/harmony/catalog.json,4,2,"[0.375, 0.25, 0.2]"
+harmony,90003,JG-H-003,"JG-H-003 – Moll-Terzpaar, steigende Oberstimme",[6],True,data/harmony/catalog.json,4,2,"[0.5, 0.25, 0.4]"
+harmony,90004,JG-H-004,JG-H-004 – Hexatonischer Pol (kein Gemeinsamton),[6],True,data/harmony/catalog.json,4,2,"[0.3, 0.5, 0.55]"
+harmony,90006,JG-H-006,JG-H-006 – Großterzzyklus Moll (Dm–F♯m–B♭m),[6],True,data/harmony/catalog.json,6,3,"[0.2, 0.44999999999999996, 0.44999999999999996]"
+harmony,90007,JG-H-007,JG-H-007 – Moll-Terzpaar mit Sexte im Rahmen,[6],True,data/harmony/catalog.json,4,2,"[0.4, 0.25, 0.35]"
+harmony,90008,JG-H-008,"JG-H-008 – Dominantsept-Tritonuspaar, zwei Haltetöne",[6],True,data/harmony/catalog.json,2,2,"[0.4, 0.65, 0.75]"
+harmony,90009,JG-H-009,JG-H-009 – Halbvermindertes Tritonuspaar,[6],True,data/harmony/catalog.json,2,2,"[0.2, 0.3, 0.65]"
+harmony,90010,JG-H-010,JG-H-010 – Gemischtes Tritonuspaar Dominant/halbvermindert,[6],True,data/harmony/catalog.json,2,2,"[0.3, 0.44999999999999996, 0.65]"
+harmony,90011,JG-H-011,JG-H-011 – Moll-Septakkorde im Tritonus (kein Gemeinsamton),[6],True,data/harmony/catalog.json,2,2,"[0.2, 0.55, 0.8]"
+harmony,90012,JG-H-012,JG-H-012 – Verminderter Septakkord mit Tritonus-Bassdeutung,[6],True,data/harmony/catalog.json,4,2,"[0.15, 0.25, 0.5]"
+harmony,90013,JG-H-013,JG-H-013 – Kleinterzkette Dur/Moll abwärts (sammlungsintern),[6],True,data/harmony/catalog.json,8,4,"[0.4, 0.44999999999999996, 0.5]"
+harmony,90016,JG-H-016,JG-H-016 – Sammlungswechsel durch Halbtonrückung,[6],True,data/harmony/catalog.json,8,4,"[0.2, 0.55, 0.7]"
+harmony,90018,JG-H-018,JG-H-018 – Tritonus-Dreiklangspaar Dur↔Dur,[6],True,data/harmony/catalog.json,2,2,"[0.65, 0.75, 0.75]"
+harmony,90019,JG-H-019,JG-H-019 – Großterz-Mediante abwärts mit gehaltener Oberstimme,[6],True,data/harmony/catalog.json,4,2,"[0.7, 0.35, 0.2]"
+harmony,90020,JG-H-020,JG-H-020 – Großterz-Mediante aufwärts (Aufschluss),[6],True,data/harmony/catalog.json,4,2,"[0.8, 0.55, 0.2]"
+harmony,90021,JG-H-021,JG-H-021 – Kleinterz-Mediante abwärts (gleichgeschlechtlich),[6],True,data/harmony/catalog.json,4,2,"[0.8, 0.3, 0.3]"
+harmony,90022,JG-H-022,JG-H-022 – Kleinterz-Mediante aufwärts,[6],True,data/harmony/catalog.json,4,2,"[0.55, 0.3, 0.3]"
+harmony,90023,JG-H-023,JG-H-023 – Doppelt chromatische Mediante (Fremdklang),[6],True,data/harmony/catalog.json,4,2,"[0.5, 0.3, 0.5]"
+harmony,90024,JG-H-024,JG-H-024 – Großterzkreis Dur abwärts (übermäßiger Zyklus),[6],True,data/harmony/catalog.json,6,3,"[0.8, 0.65, 0.3]"
+harmony,90025,JG-H-025,JG-H-025 – Lydische Weite über Tonikabass,[6],True,data/harmony/catalog.json,4,2,"[0.85, 0.4, 0.2]"
+harmony,90026,JG-H-026,JG-H-026 – Typ 1: Bass-Orgelpunkt mit wechselnder Oberharmonik (Moll),[6],True,data/harmony/catalog.json,8,4,"[0.25, 0.5, 0.25]"
+harmony,90027,JG-H-027,JG-H-027 – Typ 1: Halbton-Nachbarklänge über Orgelpunkt,[6],True,data/harmony/catalog.json,8,4,"[0.3, 0.3, 0.5]"
+harmony,90028,JG-H-028,JG-H-028 – Typ 2: hoher Liegeton über wechselnder Harmonie (konsonant gedeutet),[6],True,data/harmony/catalog.json,10,5,"[0.7, 0.25, 0.25]"
+harmony,90031,JG-H-031,JG-H-031 – Typ 3 über tiefem Orgelpunkt (wandernde Mittelstimme),[6],True,data/harmony/catalog.json,8,4,"[0.2, 0.25, 0.4]"
+harmony,90032,JG-H-032,JG-H-032 – Typ 4: Liegeton plus lyrische Linie mit übermäßiger Quinte,[6],True,data/harmony/catalog.json,6,3,"[0.44999999999999996, 0.25, 0.35]"
+harmony,90033,JG-H-033,JG-H-033 – Tonika-Pedal-Prolongation (zwei Ideen über einem Bass),[6],True,data/harmony/catalog.json,8,4,"[0.8, 0.39999999999999997, 0.15]"
+harmony,90034,JG-H-034,JG-H-034 – Halbton-Superposition: Moll-Septakkord über Dur,[6],True,data/harmony/catalog.json,4,1,"[0.2, 0.6, 0.65]"
+harmony,90039,JG-H-039,JG-H-039 – Wiegenlied-Harmonik mit Halbton-Fremdton oben,[6],True,data/harmony/catalog.json,8,4,"[0.6000000000000001, 0.2, 0.4]"
+harmony,90040,JG-H-040,JG-H-040 – Ganzton-Mollpendel in Grundstellung (Mixtur),[6],True,data/harmony/catalog.json,4,2,"[0.3, 0.35, 0.2]"
+harmony,90041,JG-H-041,JG-H-041 – Ganzton-Mollpendel mit Gegenbewegung im Bass,[6],True,data/harmony/catalog.json,4,2,"[0.3, 0.3, 0.2]"
+harmony,90042,JG-H-042,JG-H-042 – Ganzton-Mollpendel mit add9 und gemeinsamem F,[6],True,data/harmony/catalog.json,4,2,"[0.4, 0.25, 0.15]"
+harmony,90043,JG-H-043,JG-H-043 – Mixolydisches Ganztonpendel über Pedal (hell),[6],True,data/harmony/catalog.json,4,2,"[0.8, 0.3, 0.15]"
+harmony,90044,JG-H-044,JG-H-044 – Halbtonrückung Moll → Dur (Aufschluss),[6],True,data/harmony/catalog.json,4,2,"[0.55, 0.5, 0.35]"
+harmony,90045,JG-H-045,JG-H-045 – Halbtonrückung Dur → Moll abwärts (Verdunklung),[6],True,data/harmony/catalog.json,4,2,"[0.25, 0.3, 0.4]"
+harmony,90047,JG-H-047,"JG-H-047 – Additiver Diatonik-Cluster (weich, fragil)",[6],True,data/harmony/catalog.json,5,4,"[0.5, 0.2, 0.3]"
+harmony,90048,JG-H-048,JG-H-048 – Additiver Halbtoncluster tief (Bedrohung),[6],True,data/harmony/catalog.json,5,4,"[0.1, 0.5, 0.65]"
+harmony,90049,JG-H-049,JG-H-049 – Mystery-Topos i → ♭VI6,[6],True,data/harmony/catalog.json,4,2,"[0.44999999999999996, 0.25, 0.2]"
+harmony,90050,JG-H-050,JG-H-050 – Mystery-Pedal i → ♭VI6 → iv6/4 → i,[6],True,data/harmony/catalog.json,8,4,"[0.44999999999999996, 0.25, 0.15]"
+harmony,90051,JG-H-051,JG-H-051 – Heartstring: I – iv6 – I mit ♭6-Färbung,[6],True,data/harmony/catalog.json,6,3,"[0.7, 0.25, 0.15]"
+harmony,90052,JG-H-052,JG-H-052 – Heartstring: IV – iv – I (absteigende Mittelstimme),[6],True,data/harmony/catalog.json,6,3,"[0.7, 0.35, 0.15]"
+harmony,90053,JG-H-053,JG-H-053 – Downstep-Modulation (eigene Definition),[6],True,data/harmony/catalog.json,6,4,"[0.65, 0.44999999999999996, 0.2]"
+harmony,90054,JG-H-054,JG-H-054 – Moll-Linienklischee mit chromatischer Innenstimme,[6],True,data/harmony/catalog.json,8,4,"[0.4, 0.25, 0.2]"
+harmony,90055,JG-H-055,JG-H-055 – Nostalgisches Jazzpendel m9 ↔ maj7♯11,[6],True,data/harmony/catalog.json,4,2,"[0.55, 0.25, 0.15]"
+harmony,90057,JG-H-057,JG-H-057 – Einsamkeit: leere Quinte mit Sekundfärbung,[6],True,data/harmony/catalog.json,6,3,"[0.15, 0.15, 0.15]"
+harmony,90058,JG-H-058,JG-H-058 – Lyrische Dur-maj9-Parallelführung (Hoffnung),[6],True,data/harmony/catalog.json,6,3,"[0.85, 0.5, 0.15]"
+harmony,90060,JG-H-060,JG-H-060 – Wiegenlied mit fremder Mediante (unheimlich-schön),[6],True,data/harmony/catalog.json,6,3,"[0.6000000000000001, 0.2, 0.3]"
+harmony,90061,JG-H-061,JG-H-061 – Tragische Monumentalität i – ♭VI – ♭II6 – V,[6],True,data/harmony/catalog.json,8,4,"[0.2, 0.8, 0.2]"
+harmony,90062,JG-H-062,JG-H-062 – Gleichnamige Umfärbung Dur → Moll → Dur,[6],True,data/harmony/catalog.json,6,3,"[0.5, 0.3, 0.4]"
+harmony,90063,JG-H-063,JG-H-063 – Ritual: leere Quinte über Tritonus-Bass,[6],True,data/harmony/catalog.json,4,2,"[0.15, 0.7, 0.2]"
+harmony,90064,JG-H-064,JG-H-064 – Phrygisches Ritual i – ♭II/i,[6],True,data/harmony/catalog.json,6,3,"[0.2, 0.55, 0.2]"
+harmony,90065,JG-H-065,JG-H-065 – Modaler Moll-Choral ohne Leitton,[6],True,data/harmony/catalog.json,6,5,"[0.25, 0.7, 0.15]"
+harmony,90066,JG-H-066,"JG-H-066 – Quartenschichtung, parallel verschoben (archaisch)",[6],True,data/harmony/catalog.json,6,3,"[0.2, 0.35, 0.3]"
+harmony,90067,JG-H-067,JG-H-067 – Bordun-Feld für monodische Linie,[6],True,data/harmony/catalog.json,4,1,"[0.15, 0.4, 0.2]"
+harmony,90068,JG-H-068,JG-H-068 – Quintschichtung parallel (kosmische Weite),[6],True,data/harmony/catalog.json,6,3,"[0.8, 0.4, 0.15]"
+harmony,90069,JG-H-069,JG-H-069 – Übermäßiger Großsept-Schimmer über Tonika,[6],True,data/harmony/catalog.json,6,3,"[0.85, 0.3, 0.35]"
+harmony,90070,JG-H-070,"JG-H-070 – Reihe A, vertikal in Trichorde segmentiert",[6],True,data/harmony/catalog.json,4,4,"[0.2, 0.3, 0.55]"
+harmony,90071,JG-H-071,"JG-H-071 – Reihe A, vertikal in Tetrachorde segmentiert",[6],True,data/harmony/catalog.json,6,3,"[0.2, 0.44999999999999996, 0.55]"
+harmony,90072,JG-H-072,JG-H-072 – Reihe B als Dyadenfeld,[6],True,data/harmony/catalog.json,6,6,"[0.25, 0.2, 0.44999999999999996]"
+harmony,90073,JG-H-073,JG-H-073 – Pantriadisches Dreiklangsgleiten,[6],True,data/harmony/catalog.json,4,4,"[0.4, 0.8, 0.75]"
+harmony,90074,JG-H-074,JG-H-074 – Halbverminderte Parallelkette abwärts,[6],True,data/harmony/catalog.json,4,3,"[0.2, 0.44999999999999996, 0.7]"
+harmony,90075,JG-H-075,JG-H-075 – Moll-Mediante i – ♭vi – i (dunkle Monumentalität),[6],True,data/harmony/catalog.json,6,3,"[0.15, 0.75, 0.2]"
+harmony,90077,JG-H-077,JG-H-077 – Ganzton-Schimmer: übermäßige Dreiklänge über liegendem C,[6],True,data/harmony/catalog.json,2,2,"[0.7749999999999999, 0.3, 0.75]"
+harmony,100001,HS-H01,HS-H01 – Versunkene Halle,[8],True,data/harmony/catalog.json,8,4,"[0.08, 0.04, 0.1]"
+harmony,100002,HS-H02,HS-H02 – Aschenatem,[8],True,data/harmony/catalog.json,8,4,"[0.04, 0.08, 0.1]"
+harmony,100003,HS-H03,HS-H03 – Leere Ebene,[8],True,data/harmony/catalog.json,8,4,"[0.16, 0.02, 0.1]"
+harmony,100004,HS-H04,HS-H04 – Tarnhelm-Dämmer,[8],True,data/harmony/catalog.json,8,4,"[0.14, 0.13, 0.1]"
+harmony,100005,HS-H05,HS-H05 – Grabgesang,[8],True,data/harmony/catalog.json,8,5,"[0.22, 0.09, 0.1]"
+harmony,100006,HS-H06,HS-H06 – Verlassene Kapelle,[8],True,data/harmony/catalog.json,8,4,"[0.27, 0.05, 0.1]"
+harmony,100007,HS-H07,HS-H07 – Sumpflicht,[8],True,data/harmony/catalog.json,8,4,"[0.2, 0.17, 0.1]"
+harmony,100008,HS-H08,HS-H08 – Kleinterz-Rotation,[8],True,data/harmony/catalog.json,8,4,"[0.32, 0.12, 0.1]"
+harmony,100009,HS-H09,HS-H09 – Hijaz-Bordun,[8],True,data/harmony/catalog.json,8,5,"[0.36, 0.05, 0.1]"
+harmony,100010,HS-H10,HS-H10 – Hexatonischer Zyklus,[8],True,data/harmony/catalog.json,6,6,"[0.42, 0.18, 0.1]"
+harmony,100011,HS-H11,HS-H11 – Quartenturm,[8],True,data/harmony/catalog.json,8,4,"[0.4, 0.07, 0.1]"
+harmony,100012,HS-H12,HS-H12 – Moos und Stein,[8],True,data/harmony/catalog.json,8,4,"[0.3, 0.21, 0.1]"
+harmony,100013,HS-H13,HS-H13 – Terzlose Schwebe,[8],True,data/harmony/catalog.json,8,5,"[0.48, 0.04, 0.1]"
+harmony,100014,HS-H14,HS-H14 – Necker-Würfel,[8],True,data/harmony/catalog.json,8,4,"[0.52, 0.12, 0.1]"
+harmony,100015,HS-H15,HS-H15 – Nebelmediante,[8],True,data/harmony/catalog.json,8,4,"[0.46, 0.15, 0.1]"
+harmony,100016,HS-H16,HS-H16 – Ferne Mediante,[8],True,data/harmony/catalog.json,8,4,"[0.66, 0.14, 0.1]"
+harmony,100017,HS-H17,HS-H17 – Sternenlicht über Ruinen,[8],True,data/harmony/catalog.json,8,4,"[0.6, 0.08, 0.1]"
+harmony,100018,HS-H18,HS-H18 – Abschiedsglanz,[8],True,data/harmony/catalog.json,8,4,"[0.72, 0.16, 0.1]"
+harmony,100019,HS-H19,HS-H19 – Wehmütiger Abstieg,[8],True,data/harmony/catalog.json,8,5,"[0.64, 0.22, 0.1]"
+harmony,100020,HS-H20,HS-H20 – Lydische Lichtung,[8],True,data/harmony/catalog.json,8,4,"[0.7, 0.05, 0.1]"
+harmony,100021,HS-H21,HS-H21 – Mondlicht-Pedal,[8],True,data/harmony/catalog.json,8,4,"[0.58, 0.03, 0.1]"
+harmony,100022,HS-H22,HS-H22 – Herdfeuer-Bordun,[8],True,data/harmony/catalog.json,8,6,"[0.9, 0.05, 0.1]"
+harmony,100023,HS-H23,HS-H23 – Pentatonische Weide,[8],True,data/harmony/catalog.json,8,4,"[0.84, 0.12, 0.1]"
+harmony,100024,HS-H24,HS-H24 – Erinnerungsdämmerung,[8],True,data/harmony/catalog.json,8,5,"[0.76, 0.07, 0.1]"
+harmony,100026,HS-H26,HS-H26 – Kaminglut,[8],True,data/harmony/catalog.json,4,2,"[0.96, 0.02, 0.1]"
+harmony,100027,HS-H27,HS-H27 – Halbton-Sog,[8],True,data/harmony/catalog.json,8,5,"[0.14, 0.24, 0.1]"
+harmony,100028,HS-H28,HS-H28 – Schattenplagal,[8],True,data/harmony/catalog.json,4,2,"[0.2, 0.34, 0.1]"
+harmony,100029,HS-H29,HS-H29 – Chromatische Innenstimme,[8],True,data/harmony/catalog.json,4,4,"[0.26, 0.3, 0.1]"
+harmony,100030,HS-H30,HS-H30 – Ringgeister-Sekunden,[8],True,data/harmony/catalog.json,4,4,"[0.08, 0.4, 0.1]"
+harmony,100033,HS-H33,HS-H33 – Ruinenkönig,[8],True,data/harmony/catalog.json,8,6,"[0.33, 0.26, 0.1]"
+harmony,100034,HS-H34,HS-H34 – Neapolitanische Klage,[8],True,data/harmony/catalog.json,8,6,"[0.29, 0.38, 0.1]"
+harmony,100035,HS-H35,HS-H35 – Grenzwacht-Quintsäulen,[8],True,data/harmony/catalog.json,4,4,"[0.34, 0.47, 0.1]"
+harmony,100036,HS-H36,HS-H36 – Dorischer Horizont,[8],True,data/harmony/catalog.json,4,2,"[0.48, 0.26, 0.1]"
+harmony,100038,HS-H38,HS-H38 – Lydische Weite,[8],True,data/harmony/catalog.json,4,4,"[0.7, 0.31, 0.1]"
+harmony,100039,HS-H39,HS-H39 – Würdiges Ankommen,[8],True,data/harmony/catalog.json,4,4,"[0.72, 0.43, 0.1]"
+harmony,100040,HS-H40,HS-H40 – Tritonus-Pendel,[8],True,data/harmony/catalog.json,4,2,"[0.44, 0.38, 0.1]"
+harmony,100042,HS-H42,HS-H42 – Ländliches Kreisen,[8],True,data/harmony/catalog.json,4,4,"[0.8, 0.41, 0.1]"
+harmony,100043,HS-H43,HS-H43 – Morgengrauen,[8],True,data/harmony/catalog.json,4,4,"[0.67, 0.45, 0.1]"
+harmony,100048,HS-H48,HS-H48 – Bedrohte Wacht,[8],True,data/harmony/catalog.json,4,4,"[0.24, 0.63, 0.1]"
+harmony,100049,HS-H49,HS-H49 – Dorischer Aufstieg,[8],True,data/harmony/catalog.json,4,4,"[0.54, 0.52, 0.1]"
+harmony,100050,HS-H50,HS-H50 – Äolischer Schub,[8],True,data/harmony/catalog.json,4,3,"[0.46, 0.62, 0.1]"
+harmony,100054,HS-H54,HS-H54 – Dur-Erlösung,[8],True,data/harmony/catalog.json,4,2,"[0.66, 0.62, 0.1]"
+harmony,100055,HS-H55,HS-H55 – Pantriadische Brücke,[8],True,data/harmony/catalog.json,4,4,"[0.72, 0.58, 0.1]"
+harmony,100062,HS-H62,HS-H62 – Sekundmacht,[8],True,data/harmony/catalog.json,4,3,"[0.04, 0.92, 0.1]"
+harmony,100069,HS-H69,HS-H69 – Wende (Konvergenz),[8],True,data/harmony/catalog.json,4,4,"[0.56, 0.88, 0.1]"
+harmony,100070,HS-H70,HS-H70 – Sieg mit Narben,[8],True,data/harmony/catalog.json,4,4,"[0.7, 0.86, 0.1]"
+harmony,100073,HS-H73,HS-H73 – Triumph-Mediante,[8],True,data/harmony/catalog.json,4,4,"[0.96, 0.96, 0.1]"
+harmony,100074,HS-H74,HS-H74 – Krönungsglocken,[8],True,data/harmony/catalog.json,4,4,"[0.94, 0.74, 0.1]"
+harmony,100075,HS-H75,HS-H75 – Einsamer Wanderer,[8],True,data/harmony/catalog.json,8,4,"[0.24, 0.12, 0.1]"
+harmony,100076,HS-H76,HS-H76 – Nebelhorn,[8],True,data/harmony/catalog.json,8,4,"[0.26, 0.11, 0.1]"
+harmony,100077,HS-H77,HS-H77 – Lauernde Stille,[8],True,data/harmony/catalog.json,8,4,"[0.1, 0.2, 0.1]"
+harmony,110001,XM-H01,XM-H01 – Schneestille,[9],True,data/harmony/catalog.json,8,4,"[0.06, 0.03, 0.1]"
+harmony,110002,XM-H02,XM-H02 – Gefrorener See,[9],True,data/harmony/catalog.json,8,4,"[0.11, 0.09, 0.1]"
+harmony,110003,XM-H03,XM-H03 – Leere Straße,[9],True,data/harmony/catalog.json,8,4,"[0.17, 0.06, 0.1]"
+harmony,110004,XM-H04,XM-H04 – Frostlinie,[9],True,data/harmony/catalog.json,8,4,"[0.22, 0.14, 0.1]"
+harmony,110005,XM-H05,XM-H05 – Offener Winterschluss,[9],True,data/harmony/catalog.json,4,4,"[0.32, 0.12, 0.1]"
+harmony,110006,XM-H06,XM-H06 – Einsame Laterne,[9],True,data/harmony/catalog.json,8,4,"[0.3, 0.07, 0.1]"
+harmony,110007,XM-H07,XM-H07 – Magische Nacht,[9],True,data/harmony/catalog.json,8,4,"[0.44, 0.05, 0.1]"
+harmony,110008,XM-H08,XM-H08 – Mondglanz,[9],True,data/harmony/catalog.json,8,4,"[0.5, 0.12, 0.1]"
+harmony,110009,XM-H09,XM-H09 – Sternenkette,[9],True,data/harmony/catalog.json,8,4,"[0.4, 0.16, 0.1]"
+harmony,110010,XM-H10,XM-H10 – Funkelnder Stern,[9],True,data/harmony/catalog.json,4,4,"[0.58, 0.07, 0.1]"
+harmony,110011,XM-H11,XM-H11 – Schneefeld,[9],True,data/harmony/catalog.json,8,4,"[0.66, 0.04, 0.1]"
+harmony,110012,XM-H12,XM-H12 – Aufziehende Spieluhr,[9],True,data/harmony/catalog.json,8,6,"[0.62, 0.17, 0.1]"
+harmony,110013,XM-H13,XM-H13 – Schneekugel,[9],True,data/harmony/catalog.json,4,4,"[0.6, 0.15, 0.1]"
+harmony,110014,XM-H14,XM-H14 – Kerzenlicht,[9],True,data/harmony/catalog.json,8,4,"[0.84, 0.04, 0.1]"
+harmony,110015,XM-H15,XM-H15 – Stilles Zuhause,[9],True,data/harmony/catalog.json,6,6,"[0.78, 0.12, 0.1]"
+harmony,110016,XM-H16,XM-H16 – Amen-Heimat,[9],True,data/harmony/catalog.json,8,5,"[0.92, 0.09, 0.1]"
+harmony,110017,XM-H17,XM-H17 – Moll-Plagal-Seufzer,[9],True,data/harmony/catalog.json,4,4,"[0.74, 0.07, 0.1]"
+harmony,110018,XM-H18,XM-H18 – Kirchenlicht,[9],True,data/harmony/catalog.json,4,4,"[0.8, 0.2, 0.1]"
+harmony,110019,XM-H19,XM-H19 – Kaminzimmer-Kreis,[9],True,data/harmony/catalog.json,4,4,"[0.9, 0.25, 0.1]"
+harmony,110020,XM-H20,XM-H20 – Tritonus-Wärme,[9],True,data/harmony/catalog.json,4,5,"[0.96, 0.38, 0.1]"
+harmony,110021,XM-H21,XM-H21 – Wintermärchen,[9],True,data/harmony/catalog.json,4,4,"[0.18, 0.3, 0.1]"
+harmony,110022,XM-H22,XM-H22 – Eulenruf,[9],True,data/harmony/catalog.json,4,4,"[0.12, 0.24, 0.1]"
+harmony,110023,XM-H23,XM-H23 – Nordlicht,[9],True,data/harmony/catalog.json,4,4,"[0.24, 0.38, 0.1]"
+harmony,110024,XM-H24,XM-H24 – Schleichende Celesta,[9],True,data/harmony/catalog.json,4,6,"[0.26, 0.46, 0.1]"
+harmony,110025,XM-H25,XM-H25 – Einbrecher-Schleichen,[9],True,data/harmony/catalog.json,4,7,"[0.32, 0.54, 0.1]"
+harmony,110026,XM-H26,XM-H26 – Knarrende Treppe,[9],True,data/harmony/catalog.json,4,6,"[0.18, 0.54, 0.1]"
+harmony,110027,XM-H27,XM-H27 – Zauberwalzer,[9],True,data/harmony/catalog.json,4,4,"[0.48, 0.34, 0.1]"
+harmony,110028,XM-H28,XM-H28 – Glanzschleife,[9],True,data/harmony/catalog.json,4,4,"[0.56, 0.44, 0.1]"
+harmony,110029,XM-H29,XM-H29 – Wunderwende,[9],True,data/harmony/catalog.json,4,6,"[0.46, 0.48, 0.1]"
+harmony,110030,XM-H30,XM-H30 – Lichtwechsel,[9],True,data/harmony/catalog.json,4,4,"[0.76, 0.34, 0.1]"
+harmony,110031,XM-H31,XM-H31 – Bittersüßer Stich,[9],True,data/harmony/catalog.json,4,5,"[0.58, 0.26, 0.1]"
+harmony,110032,XM-H32,XM-H32 – Goldene Leinwand,[9],True,data/harmony/catalog.json,4,4,"[0.7, 0.18, 0.1]"
+harmony,110033,XM-H33,XM-H33 – Standardbogen,[9],True,data/harmony/catalog.json,4,4,"[0.74, 0.3, 0.1]"
+harmony,110034,XM-H34,XM-H34 – Schritt ins Licht,[9],True,data/harmony/catalog.json,4,4,"[0.84, 0.48, 0.1]"
+harmony,110035,XM-H35,XM-H35 – Tin-Pan-Wärme,[9],True,data/harmony/catalog.json,4,5,"[0.8, 0.4, 0.1]"
+harmony,110036,XM-H36,XM-H36 – Familien-Scherzo,[9],True,data/harmony/catalog.json,4,7,"[0.72, 0.6, 0.1]"
+harmony,110037,XM-H37,XM-H37 – Schelmenkadenz,[9],True,data/harmony/catalog.json,4,8,"[0.66, 0.52, 0.1]"
+harmony,110038,XM-H38,XM-H38 – Wintersturm,[9],True,data/harmony/catalog.json,2,4,"[0.1, 0.8, 0.1]"
+harmony,110039,XM-H39,XM-H39 – Eisige Jagd,[9],True,data/harmony/catalog.json,2,4,"[0.24, 0.9, 0.1]"
+harmony,110040,XM-H40,XM-H40 – Frostklirren,[9],True,data/harmony/catalog.json,4,4,"[0.04, 0.7, 0.1]"
+harmony,110041,XM-H41,XM-H41 – Nachtzug,[9],True,data/harmony/catalog.json,4,4,"[0.3, 0.66, 0.1]"
+harmony,110042,XM-H42,XM-H42 – Kindliches Abenteuer,[9],True,data/harmony/catalog.json,2,4,"[0.42, 0.74, 0.1]"
+harmony,110043,XM-H43,XM-H43 – Wunder über der Dominante,[9],True,data/harmony/catalog.json,4,5,"[0.5, 0.8, 0.1]"
+harmony,110044,XM-H44,XM-H44 – Rettung,[9],True,data/harmony/catalog.json,4,4,"[0.64, 0.86, 0.1]"
+harmony,110045,XM-H45,XM-H45 – Sternenwunder,[9],True,data/harmony/catalog.json,4,5,"[0.7, 0.92, 0.1]"
+harmony,110046,XM-H46,XM-H46 – Heimkehr,[9],True,data/harmony/catalog.json,8,9,"[0.68, 0.66, 0.1]"
+harmony,110047,XM-H47,XM-H47 – Hymnenbass,[9],True,data/harmony/catalog.json,4,8,"[0.76, 0.74, 0.1]"
+harmony,110048,XM-H48,XM-H48 – Festliche Ankunft,[9],True,data/harmony/catalog.json,4,5,"[0.86, 0.92, 0.1]"
+harmony,110049,XM-H49,XM-H49 – Carol-Tutti,[9],True,data/harmony/catalog.json,4,7,"[0.92, 0.76, 0.1]"
+harmony,110050,XM-H50,XM-H50 – Glockenjubel,[9],True,data/harmony/catalog.json,4,8,"[0.96, 0.94, 0.1]"
+harmony,120001,AM-H01,AM-H01 – Verlassene Farm,[11],True,data/harmony/catalog.json,8,4,"[0.05, 0.03, 0.1]"
+harmony,120002,AM-H02,AM-H02 – Rostige Windmühle,[11],True,data/harmony/catalog.json,8,4,"[0.11, 0.08, 0.1]"
+harmony,120003,AM-H03,AM-H03 – Leeres Klassenzimmer,[11],True,data/harmony/catalog.json,6,7,"[0.15, 0.07, 0.1]"
+harmony,120004,AM-H04,AM-H04 – Staub und Wind,[11],True,data/harmony/catalog.json,8,4,"[0.03, 0.12, 0.1]"
+harmony,120005,AM-H05,AM-H05 – Einsame Landstraße,[11],True,data/harmony/catalog.json,8,4,"[0.2, 0.1, 0.1]"
+harmony,120006,AM-H06,AM-H06 – Regen am Fenster,[11],True,data/harmony/catalog.json,8,6,"[0.26, 0.16, 0.1]"
+harmony,120007,AM-H07,AM-H07 – Verblasstes Foto,[11],True,data/harmony/catalog.json,8,5,"[0.3, 0.08, 0.1]"
+harmony,120008,AM-H08,AM-H08 – Hügel der Ahnen,[11],True,data/harmony/catalog.json,8,8,"[0.18, 0.18, 0.1]"
+harmony,120009,AM-H09,AM-H09 – Weite Prärie,[11],True,data/harmony/catalog.json,8,4,"[0.37, 0.03, 0.1]"
+harmony,120010,AM-H10,AM-H10 – Morgen auf der Prärie,[11],True,data/harmony/catalog.json,8,4,"[0.44, 0.07, 0.1]"
+harmony,120011,AM-H11,AM-H11 – Stimmen im Feld,[11],True,data/harmony/catalog.json,8,4,"[0.34, 0.14, 0.1]"
+harmony,120012,AM-H12,AM-H12 – Fernes Gewitter,[11],True,data/harmony/catalog.json,8,4,"[0.32, 0.03, 0.1]"
+harmony,120013,AM-H13,AM-H13 – Wind im Kornfeld,[11],True,data/harmony/catalog.json,8,4,"[0.42, 0.11, 0.1]"
+harmony,120014,AM-H14,AM-H14 – Stille Sehnsucht,[11],True,data/harmony/catalog.json,8,4,"[0.5, 0.12, 0.1]"
+harmony,120015,AM-H15,AM-H15 – Brief von zuhause,[11],True,data/harmony/catalog.json,8,8,"[0.56, 0.18, 0.1]"
+harmony,120016,AM-H16,AM-H16 – Nachdenkliche Erinnerung,[11],True,data/harmony/catalog.json,8,4,"[0.47, 0.19, 0.1]"
+harmony,120017,AM-H17,AM-H17 – Lagerfeuer,[11],True,data/harmony/catalog.json,8,4,"[0.46, 0.1, 0.1]"
+harmony,120018,AM-H18,AM-H18 – Abendlicht am Fluss,[11],True,data/harmony/catalog.json,8,4,"[0.64, 0.04, 0.1]"
+harmony,120019,AM-H19,AM-H19 – Morgen am See,[11],True,data/harmony/catalog.json,8,6,"[0.58, 0.06, 0.1]"
+harmony,120020,AM-H20,AM-H20 – Flussnebel am Morgen,[11],True,data/harmony/catalog.json,8,4,"[0.7, 0.09, 0.1]"
+harmony,120021,AM-H21,AM-H21 – Stiller Teich,[11],True,data/harmony/catalog.json,8,8,"[0.6, 0.08, 0.1]"
+harmony,120022,AM-H22,AM-H22 – Veranda am Abend,[11],True,data/harmony/catalog.json,8,5,"[0.8, 0.1, 0.1]"
+harmony,120023,AM-H23,AM-H23 – Schaukelstuhl,[11],True,data/harmony/catalog.json,8,9,"[0.86, 0.08, 0.1]"
+harmony,120024,AM-H24,AM-H24 – Großmutters Küche,[11],True,data/harmony/catalog.json,8,8,"[0.76, 0.17, 0.1]"
+harmony,120025,AM-H25,AM-H25 – Sommernachmittag,[11],True,data/harmony/catalog.json,8,5,"[0.93, 0.04, 0.1]"
+harmony,120026,AM-H26,AM-H26 – Barfuß im Gras,[11],True,data/harmony/catalog.json,8,6,"[0.88, 0.02, 0.1]"
+harmony,120027,AM-H27,AM-H27 – Kinderspiel im Hof,[11],True,data/harmony/catalog.json,8,8,"[0.97, 0.1, 0.1]"
+harmony,120028,AM-H28,AM-H28 – Leere Hauptstraße bei Nacht,[11],True,data/harmony/catalog.json,8,4,"[0.06, 0.36, 0.1]"
+harmony,120029,AM-H29,AM-H29 – Uhr im Flur,[11],True,data/harmony/catalog.json,8,8,"[0.12, 0.46, 0.1]"
+harmony,120030,AM-H30,AM-H30 – Geheimnis hinter der Scheune,[11],True,data/harmony/catalog.json,8,4,"[0.04, 0.3, 0.1]"
+harmony,120031,AM-H31,AM-H31 – Unheimliches Kinderlied,[11],True,data/harmony/catalog.json,8,4,"[0.14, 0.48, 0.1]"
+harmony,120032,AM-H32,AM-H32 – Innerer Konflikt,[11],True,data/harmony/catalog.json,8,8,"[0.24, 0.28, 0.1]"
+harmony,120033,AM-H33,AM-H33 – Zweifel,[11],True,data/harmony/catalog.json,8,8,"[0.3, 0.36, 0.1]"
+harmony,120034,AM-H34,AM-H34 – Schlaflose Nacht,[11],True,data/harmony/catalog.json,8,4,"[0.18, 0.24, 0.1]"
+harmony,120035,AM-H35,AM-H35 – Auf der Landstraße,[11],True,data/harmony/catalog.json,8,8,"[0.4, 0.36, 0.1]"
+harmony,120036,AM-H36,AM-H36 – Am Zugfenster,[11],True,data/harmony/catalog.json,8,8,"[0.46, 0.44, 0.1]"
+harmony,120037,AM-H37,AM-H37 – Flussabwärts,[11],True,data/harmony/catalog.json,8,8,"[0.36, 0.46, 0.1]"
+harmony,120038,AM-H38,AM-H38 – Bittersüße Nostalgie,[11],True,data/harmony/catalog.json,8,7,"[0.56, 0.26, 0.1]"
+harmony,120039,AM-H39,AM-H39 – Album der Großeltern,[11],True,data/harmony/catalog.json,8,8,"[0.52, 0.32, 0.1]"
+harmony,120040,AM-H40,AM-H40 – Goldene Erinnerung,[11],True,data/harmony/catalog.json,8,8,"[0.62, 0.36, 0.1]"
+harmony,120041,AM-H41,AM-H41 – Erinnerung an den Sommer,[11],True,data/harmony/catalog.json,8,4,"[0.62, 0.22, 0.1]"
+harmony,120042,AM-H42,AM-H42 – Würde,[11],True,data/harmony/catalog.json,8,9,"[0.6, 0.48, 0.1]"
+harmony,120043,AM-H43,AM-H43 – Der Veteran,[11],True,data/harmony/catalog.json,8,8,"[0.66, 0.56, 0.1]"
+harmony,120044,AM-H44,AM-H44 – Stolz,[11],True,data/harmony/catalog.json,8,8,"[0.56, 0.56, 0.1]"
+harmony,120045,AM-H45,AM-H45 – Kleinstadt am Morgen,[11],True,data/harmony/catalog.json,8,8,"[0.78, 0.32, 0.1]"
+harmony,120046,AM-H46,AM-H46 – Zwei Freunde,[11],True,data/harmony/catalog.json,8,8,"[0.74, 0.4, 0.1]"
+harmony,120047,AM-H47,AM-H47 – Kleinstadtkirche,[11],True,data/harmony/catalog.json,8,8,"[0.84, 0.28, 0.1]"
+harmony,120048,AM-H48,AM-H48 – Schulweg,[11],True,data/harmony/catalog.json,8,8,"[0.86, 0.38, 0.1]"
+harmony,120049,AM-H49,AM-H49 – Entdeckungsfreude,[11],True,data/harmony/catalog.json,8,8,"[0.92, 0.44, 0.1]"
+harmony,120050,AM-H50,AM-H50 – Baumhaus,[11],True,data/harmony/catalog.json,8,8,"[0.88, 0.52, 0.1]"
+harmony,120051,AM-H51,AM-H51 – Drachensteigen,[11],True,data/harmony/catalog.json,8,8,"[0.97, 0.36, 0.1]"
+harmony,120052,AM-H52,AM-H52 – Schicksalsschlag,[11],True,data/harmony/catalog.json,8,8,"[0.08, 0.8, 0.1]"
+harmony,120053,AM-H53,AM-H53 – Verlust,[11],True,data/harmony/catalog.json,8,8,"[0.12, 0.9, 0.1]"
+harmony,120054,AM-H54,AM-H54 – Tragödie,[11],True,data/harmony/catalog.json,8,8,"[0.04, 0.7, 0.1]"
+harmony,120055,AM-H55,AM-H55 – Gefahr,[11],True,data/harmony/catalog.json,8,8,"[0.24, 0.64, 0.1]"
+harmony,120056,AM-H56,AM-H56 – Sturm über den Feldern,[11],True,data/harmony/catalog.json,8,8,"[0.3, 0.72, 0.1]"
+harmony,120057,AM-H57,AM-H57 – Verfolgung,[11],True,data/harmony/catalog.json,4,4,"[0.18, 0.58, 0.1]"
+harmony,120058,AM-H58,AM-H58 – Abenteuer,[11],True,data/harmony/catalog.json,8,12,"[0.42, 0.76, 0.1]"
+harmony,120059,AM-H59,AM-H59 – Ritt über die Ebene,[11],True,data/harmony/catalog.json,8,11,"[0.36, 0.82, 0.1]"
+harmony,120060,AM-H60,AM-H60 – Entschlossenheit,[11],True,data/harmony/catalog.json,8,8,"[0.48, 0.7, 0.1]"
+harmony,120061,AM-H61,AM-H61 – Überwindung,[11],True,data/harmony/catalog.json,8,8,"[0.56, 0.9, 0.1]"
+harmony,120062,AM-H62,AM-H62 – Durchbruch,[11],True,data/harmony/catalog.json,8,8,"[0.62, 0.96, 0.1]"
+harmony,120063,AM-H63,AM-H63 – Kampf um die Farm,[11],True,data/harmony/catalog.json,8,8,"[0.48, 0.86, 0.1]"
+harmony,120064,AM-H64,AM-H64 – Heimkehr,[11],True,data/harmony/catalog.json,8,9,"[0.72, 0.7, 0.1]"
+harmony,120065,AM-H65,AM-H65 – Versöhnung,[11],True,data/harmony/catalog.json,8,7,"[0.66, 0.64, 0.1]"
+harmony,120066,AM-H66,AM-H66 – Licht im Fenster,[11],True,data/harmony/catalog.json,8,8,"[0.78, 0.62, 0.1]"
+harmony,120067,AM-H67,AM-H67 – Staunende Ankunft,[11],True,data/harmony/catalog.json,8,8,"[0.82, 0.58, 0.1]"
+harmony,120068,AM-H68,AM-H68 – Familienfest,[11],True,data/harmony/catalog.json,8,8,"[0.86, 0.7, 0.1]"
+harmony,120069,AM-H69,AM-H69 – Triumph,[11],True,data/harmony/catalog.json,8,8,"[0.9, 0.88, 0.1]"
+harmony,120070,AM-H70,AM-H70 – Hymne der Ebene,[11],True,data/harmony/catalog.json,8,9,"[0.84, 0.94, 0.1]"
+harmony,120071,AM-H71,AM-H71 – Erfüllung,[11],True,data/harmony/catalog.json,8,7,"[0.96, 0.8, 0.1]"
+harmony,100025,HS-H25,HS-H25 – Hobbit-Pastorale,[8],True,data/harmony/catalog.json,6,7,"[0.92, 0.2, 0.1]"
+harmony,100031,HS-H31,HS-H31 – Verminderte Schlinge,[8],True,data/harmony/catalog.json,4,5,"[0.22, 0.44, 0.1]"
+harmony,100032,HS-H32,HS-H32 – Edle Trauer,[8],True,data/harmony/catalog.json,4,5,"[0.37, 0.3, 0.1]"
+harmony,100037,HS-H37,HS-H37 – Sehnsuchtsweite,[8],True,data/harmony/catalog.json,6,5,"[0.55, 0.24, 0.1]"
+harmony,100041,HS-H41,HS-H41 – Hymnische Wärme,[8],True,data/harmony/catalog.json,8,8,"[0.82, 0.3, 0.1]"
+harmony,100044,HS-H44,HS-H44 – Aufbruchsfanfare,[8],True,data/harmony/catalog.json,4,6,"[0.84, 0.54, 0.1]"
+harmony,100045,HS-H45,HS-H45 – Abgrund-Abstieg,[8],True,data/harmony/catalog.json,4,5,"[0.18, 0.56, 0.1]"
+harmony,100046,HS-H46,HS-H46 – Phrygische Drohung,[8],True,data/harmony/catalog.json,4,5,"[0.12, 0.5, 0.1]"
+harmony,100047,HS-H47,HS-H47 – Wüstenzug,[8],True,data/harmony/catalog.json,4,5,"[0.3, 0.54, 0.1]"
+harmony,100051,HS-H51,HS-H51 – Hoffnung im Moll,[8],True,data/harmony/catalog.json,4,5,"[0.56, 0.45, 0.1]"
+harmony,100052,HS-H52,HS-H52 – Fall und Erlösung,[8],True,data/harmony/catalog.json,4,5,"[0.58, 0.57, 0.1]"
+harmony,100053,HS-H53,HS-H53 – Edles Opfer,[8],True,data/harmony/catalog.json,4,6,"[0.48, 0.72, 0.1]"
+harmony,100056,HS-H56,HS-H56 – Ganztonbund,[8],True,data/harmony/catalog.json,3,6,"[0.62, 0.7, 0.1]"
+harmony,100057,HS-H57,HS-H57 – Gefährten-Sammlung,[8],True,data/harmony/catalog.json,4,5,"[0.76, 0.64, 0.1]"
+harmony,100058,HS-H58,HS-H58 – Reiter im Morgenlicht,[8],True,data/harmony/catalog.json,2,4,"[0.66, 0.76, 0.1]"
+harmony,100059,HS-H59,HS-H59 – Aufsteigender Bass zum Licht,[8],True,data/harmony/catalog.json,4,7,"[0.8, 0.7, 0.1]"
+harmony,100060,HS-H60,HS-H60 – Hammer-Wechsel,[8],True,data/harmony/catalog.json,1,2,"[0.06, 0.78, 0.1]"
+harmony,100061,HS-H61,HS-H61 – Eisenschritt,[8],True,data/harmony/catalog.json,4,6,"[0.1, 0.7, 0.1]"
+harmony,100063,HS-H63,HS-H63 – Dunkler Marsch,[8],True,data/harmony/catalog.json,4,5,"[0.2, 0.76, 0.1]"
+harmony,100065,HS-H65,HS-H65 – Untergang,[8],True,data/harmony/catalog.json,2,4,"[0.12, 0.96, 0.1]"
+harmony,100067,HS-H67,HS-H67 – Belagerung,[8],True,data/harmony/catalog.json,2,4,"[0.32, 0.9, 0.1]"
+harmony,100068,HS-H68,HS-H68 – Verzweifelter Widerstand,[8],True,data/harmony/catalog.json,2,4,"[0.44, 0.84, 0.1]"
+harmony,100071,HS-H71,HS-H71 – Äolische Krönung,[8],True,data/harmony/catalog.json,4,5,"[0.9, 0.9, 0.1]"
+harmony,100072,HS-H72,HS-H72 – Lichtdurchbruch,[8],True,data/harmony/catalog.json,4,5,"[0.86, 0.8, 0.1]"
+harmony,100078,HS-H78,HS-H78 – Ahnung,[8],True,data/harmony/catalog.json,4,5,"[0.22, 0.26, 0.1]"
+harmony,100079,HS-H79,HS-H79 – Trotzige Wacht,[8],True,data/harmony/catalog.json,4,8,"[0.4, 0.58, 0.1]"
+harmony,100080,HS-H80,HS-H80 – Weite der Reiter,[8],True,data/harmony/catalog.json,4,5,"[0.6, 0.66, 0.1]"
+figures,121010,AM-R01,,"[""americana""]",True,data/americana/vocabulary.json,2,1,[]
+figures,121022,AM-R02,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121020,AM-R02,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121040,AM-R04,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121052,AM-R05,,"[""americana""]",True,data/americana/vocabulary.json,2,3,[]
+figures,121084,AM-R08,,"[""americana""]",True,data/americana/vocabulary.json,2,5,[]
+figures,121094,AM-R09,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121093,AM-R09,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121101,AM-R10,,"[""americana""]",True,data/americana/vocabulary.json,1,3,[]
+figures,121102,AM-R10,,"[""americana""]",True,data/americana/vocabulary.json,1,1,[]
+figures,121114,AM-R11,,"[""americana""]",True,data/americana/vocabulary.json,2,16,[]
+figures,121124,AM-R12,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121133,AM-R13,,"[""americana""]",True,data/americana/vocabulary.json,1,4,[]
+figures,121134,AM-R13,,"[""americana""]",True,data/americana/vocabulary.json,1,6,[]
+figures,121141,AM-R14,,"[""americana""]",True,data/americana/vocabulary.json,1,5,[]
+figures,121154,AM-R15,,"[""americana""]",True,data/americana/vocabulary.json,1,16,[]
+figures,121161,AM-R16,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121193,AM-R19,,"[""americana""]",True,data/americana/vocabulary.json,3/4,1,[]
+figures,121191,AM-R19,,"[""americana""]",True,data/americana/vocabulary.json,3/4,2,[]
+figures,121204,AM-R20,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121202,AM-R20,,"[""americana""]",True,data/americana/vocabulary.json,1,1,[]
+figures,121214,AM-R21,,"[""americana""]",True,data/americana/vocabulary.json,1,12,[]
+figures,121224,AM-R22,,"[""americana""]",True,data/americana/vocabulary.json,5/8,5,[]
+figures,121233,AM-R23,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121231,AM-R23,,"[""americana""]",True,data/americana/vocabulary.json,1,1,[]
+figures,121263,AM-R26,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121261,AM-R26,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121281,AM-R28,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121282,AM-R28,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121291,AM-R29,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121293,AM-R29,,"[""americana""]",True,data/americana/vocabulary.json,1,3,[]
+figures,121303,AM-R30,,"[""americana""]",True,data/americana/vocabulary.json,1,12,[]
+figures,121323,AM-R32,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121332,AM-R33,,"[""americana""]",True,data/americana/vocabulary.json,2,1,[]
+figures,121370,AM-R37,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121372,AM-R37,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121381,AM-R38,,"[""americana""]",True,data/americana/vocabulary.json,1,4,[]
+figures,121390,AM-R39,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121392,AM-R39,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121594,AM-R09,,"[""americana""]",True,data/americana/vocabulary.json,1,8,[]
+figures,121593,AM-R09,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121633,AM-R13,,"[""americana""]",True,data/americana/vocabulary.json,1,4,[]
+figures,121634,AM-R13,,"[""americana""]",True,data/americana/vocabulary.json,1,6,[]
+figures,121654,AM-R15,,"[""americana""]",True,data/americana/vocabulary.json,1,16,[]
+figures,121522,AM-R02,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121520,AM-R02,,"[""americana""]",True,data/americana/vocabulary.json,4,1,[]
+figures,121510,AM-R01,,"[""americana""]",True,data/americana/vocabulary.json,2,1,[]
+figures,121552,AM-R05,,"[""americana""]",True,data/americana/vocabulary.json,2,3,[]
+figures,121614,AM-R11,,"[""americana""]",True,data/americana/vocabulary.json,2,16,[]
+figures,121763,AM-R26,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,121761,AM-R26,,"[""americana""]",True,data/americana/vocabulary.json,1,2,[]
+figures,123014,AM-M14,,"[""americana""]",True,data/americana/vocabulary.json,1,6,[]
+figures,123017,AM-M17,,"[""americana""]",True,data/americana/vocabulary.json,1,6,[]
+motifs,122001,AM-M01,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.38, 0.05]"
+motifs,122002,AM-M02,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.32, 0.06]"
+motifs,122003,AM-M03,,"[""americana""]",True,data/americana/vocabulary.json,2,7,"[0.2, 0.1]"
+motifs,122004,AM-M04,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.6, 0.18]"
+motifs,122005,AM-M05,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.66, 0.05]"
+motifs,122006,AM-M06,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.8, 0.12]"
+motifs,122007,AM-M07,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.82, 0.14]"
+motifs,122009,AM-M09,,"[""americana""]",True,data/americana/vocabulary.json,1,3,"[0.56, 0.26]"
+motifs,122010,AM-M10,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.62, 0.2]"
+motifs,122011,AM-M11,,"[""americana""]",True,data/americana/vocabulary.json,1,3,"[0.56, 0.24]"
+motifs,122012,AM-M12,,"[""americana""]",True,data/americana/vocabulary.json,1,4,"[0.76, 0.17]"
+motifs,122013,AM-M13,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.26, 0.16]"
+motifs,122016,AM-M16,,"[""americana""]",True,data/americana/vocabulary.json,1,7,"[0.78, 0.32]"
+motifs,122018,AM-M18,,"[""americana""]",True,data/americana/vocabulary.json,2,7,"[0.92, 0.44]"
+motifs,122019,AM-M19,,"[""americana""]",True,data/americana/vocabulary.json,2,7,"[0.46, 0.1]"
+motifs,122020,AM-M20,,"[""americana""]",True,data/americana/vocabulary.json,2,8,"[0.6, 0.48]"
+motifs,122021,AM-M21,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.66, 0.56]"
+motifs,122022,AM-M22,,"[""americana""]",True,data/americana/vocabulary.json,2,7,"[0.6, 0.5]"
+motifs,122023,AM-M23,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.72, 0.7]"
+motifs,122024,AM-M24,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.94, 0.86]"
+motifs,122025,AM-M25,,"[""americana""]",True,data/americana/vocabulary.json,1,5,"[0.42, 0.76]"
+motifs,122026,AM-M26,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.9, 0.88]"
+motifs,122028,AM-M28,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.06, 0.36]"
+motifs,122029,AM-M29,,"[""americana""]",True,data/americana/vocabulary.json,1,6,"[0.3, 0.72]"
+motifs,122030,AM-M30,,"[""americana""]",True,data/americana/vocabulary.json,2,6,"[0.08, 0.8]"
+motifs,122031,AM-M31,,"[""americana""]",True,data/americana/vocabulary.json,1,6,"[0.24, 0.64]"
+drums,AM-R26,AM-R26,Kleinstadt-Schritt / besen,"[""americana""]",True,data/americana/vocabulary.json,1/240,2,[]
+drums,AM-R26,AM-R26,Kleinstadt-Schritt / rim,"[""americana""]",True,data/americana/vocabulary.json,1/240,2,[]
+drums,AM-R27,AM-R27,Besen-Puls / besen,"[""americana""]",True,data/americana/vocabulary.json,1/240,8,[]
+drums,AM-R31,AM-R31,Abenteuer-Trommel / snare,"[""americana""]",True,data/americana/vocabulary.json,1/240,10,[]
+drums,AM-R31,AM-R31,Abenteuer-Trommel / tief,"[""americana""]",True,data/americana/vocabulary.json,1/240,2,[]
+drums,AM-R33,AM-R33,Pauken-Drama / pauke,"[""americana""]",True,data/americana/vocabulary.json,1/120,9,[]
+drums,AM-R35,AM-R35,Tiefer Herzschlag / tief,"[""americana""]",True,data/americana/vocabulary.json,1/240,2,[]
+drums,AM-R36,AM-R36,Uhr im Flur / holz,"[""americana""]",True,data/americana/vocabulary.json,1/240,4,[]
+deferred_rhythm_lanes,AM-R03,AM-R03,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R04,AM-R04,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R06,AM-R06,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R06,AM-R06,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R07,AM-R07,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R17,AM-R17,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R18,AM-R18,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R24,AM-R24,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R25,AM-R25,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R34,AM-R34,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R36,AM-R36,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R38,AM-R38,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R39,AM-R39,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R39,AM-R39,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R40,AM-R40,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_rhythm_lanes,AM-R40,AM-R40,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_motifs,AM-M08,AM-M08,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_motifs,AM-M15,AM-M15,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+deferred_motifs,AM-M27,AM-M27,,"[""americana""]",False,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R09,R09,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R09,R09,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R13,R13,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R13,R13,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R15,R15,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R02,R02,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R02,R02,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R01,R01,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R05,R05,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R11,R11,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R26,R26,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythmic_twins,R26,R26,,"[""americana""]",True,data/americana/vocabulary.json,,0,[]
+rhythms,JB-R01,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Halbe-Note-Bass,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.45, 0.15, 0.1]"
+rhythms,JB-R02,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Viertel-Puls mit Akzent,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.4, 0.4, 0.3]"
+rhythms,JB-R03,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,"Achtel-Ostinato (Barry: Pendel-Ostinato, Herrmann: Staccato-Repetition)","[""barry""]",True,data/barry/vocabulary.json,,0,"[0.35, 0.55, 0.5]"
+rhythms,JB-R04,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,3/4-Schwung (Black Hole),"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.3, 0.55, 0.5]"
+rhythms,JB-R05,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Diminution der Oberfigur,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.3, 0.75, 0.7]"
+rhythms,JB-R06,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,A-A-B-Phrase,"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.45, 0.35, 0.3]"
+rhythms,JB-R07,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Stille vor Aktion,"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.4, 0.2, 0.35]"
+rhythms,JB-R08,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Zeitlupen-Aktion,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.3, 0.5, 0.55]"
+rhythms,JB-R09,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Pauken-Marsch,"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.5, 0.65, 0.4]"
+rhythms,JB-R10,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Bossa-Synkope,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.55, 0.3, 0.25]"
+rhythms,JB-R11,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Wiege 6/8,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.6, 0.15, 0.1]"
+rhythms,JB-R12,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Gehaltene Ganze (ruhend oder anschwellend),"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.5, 0.1, 0.1]"
+rhythms,JB-R13,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Achtel-Drive,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.4, 0.8, 0.7]"
+rhythms,JB-R14,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Bond-Synkope,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.35, 0.6, 0.5]"
+rhythms,JB-R15,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,"Sechzehntel-Teppich (Barry: Motor, Herrmann: Tremolo)","[""barry""]",False,data/barry/vocabulary.json,,0,"[0.3, 0.9, 0.8]"
+rhythms,JB-R17,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,3/4-Bass ruhig (1–2),"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.65, 0.2, 0.1]"
+rhythms,JB-R18,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Off-Beat-Ostinato,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.5, 0.55, 0.5]"
+rhythms,JB-R19,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Ausdünnung,"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.4, 0.4, 0.3]"
+rhythms,JB-R20,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Zweitakt-Stau mit Auftakt,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.45, 0.7, 0.6]"
+rhythms,JB-R21,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Flirren / Schimmer (gleichmäßiger Achtel-Teppich),"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.2, 0.2, 0.65]"
+rhythms,JB-R22,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Wucht-Viertel,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.2, 0.85, 0.3]"
+rhythms,JB-R24,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Triumph-Marsch,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.9, 0.85, 0.3]"
+rhythms,JB-R25,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Helle Hetzjagd,"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.85, 0.9, 0.8]"
+rhythms,JB-R26,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,3/4-Wirbel mit Diminution,"[""barry""]",True,data/barry/vocabulary.json,,0,"[0.3, 0.65, 0.55]"
+rhythms,JB-R27,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Unruhe-Tupfer,"[""barry""]",False,data/barry/vocabulary.json,,0,"[0.25, 0.2, 0.75]"
+motifs,JB-M01,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Spinnender Moll-Dur-Aufstieg,"[""barry""]",True,data/barry/vocabulary.json,1,6,"[0.2, 0.45, 0.4]"
+motifs,JB-M02,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Septimen-Wiegen,"[""barry""]",True,data/barry/vocabulary.json,1,4,"[0.25, 0.3, 0.25]"
+motifs,JB-M03,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Fallendes Moll-Dreiklangsmotiv,"[""barry""]",True,data/barry/vocabulary.json,2,6,"[0.25, 0.3, 0.2]"
+motifs,JB-M04,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Quartaufschlag mit Leitton,"[""barry""]",True,data/barry/vocabulary.json,2,4,"[0.35, 0.4, 0.3]"
+motifs,JB-M05,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Chromatik aufwärts über Pedal,"[""barry""]",False,data/barry/vocabulary.json,2,8,"[0.3, 0.6, 0.65]"
+motifs,JB-M06,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Chromatik abwärts über Pedal,"[""barry""]",False,data/barry/vocabulary.json,2,8,"[0.2, 0.6, 0.65]"
+motifs,JB-M07,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Diminuierte Oberzelle,"[""barry""]",True,data/barry/vocabulary.json,1,8,"[0.3, 0.65, 0.6]"
+motifs,JB-M08,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Terzaufstieg hell,"[""barry""]",True,data/barry/vocabulary.json,1,5,"[0.8, 0.35, 0.15]"
+motifs,JB-M09,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Lange Liebeslinie,"[""barry""]",False,data/barry/vocabulary.json,2,4,"[0.75, 0.25, 0.1]"
+motifs,JB-M10,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Seufzer,"[""barry""]",True,data/barry/vocabulary.json,1,3,"[0.65, 0.15, 0.1]"
+motifs,JB-M11,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Drei-Ton-Warnung,"[""barry""]",True,data/barry/vocabulary.json,1,3,"[0.15, 0.55, 0.5]"
+motifs,JB-M12,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Fanfarenruf,"[""barry""]",True,data/barry/vocabulary.json,1,4,"[0.8, 0.55, 0.2]"
+motifs,JB-M13,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Spy-Riff synkopiert,"[""barry""]",True,data/barry/vocabulary.json,1,5,"[0.25, 0.55, 0.45]"
+motifs,JB-M14,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Staccato-Repetition mit Mollsext,"[""barry""]",True,data/barry/vocabulary.json,1,6,"[0.25, 0.6, 0.5]"
+motifs,JB-M15,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Quint-Sprung-Echo,"[""barry""]",True,data/barry/vocabulary.json,2,5,"[0.4, 0.35, 0.25]"
+motifs,JB-M16,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Wehmuts-Linie,"[""barry""]",True,data/barry/vocabulary.json,1,4,"[0.3, 0.25, 0.2]"
+motifs,JB-M17,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,3/4-Schwungmelodie,"[""barry""]",True,data/barry/vocabulary.json,3/4,4,"[0.3, 0.5, 0.4]"
+motifs,JB-M18,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Verfolgungs-Sechzehntel,"[""barry""]",False,data/barry/vocabulary.json,1,10,"[0.25, 0.85, 0.75]"
+motifs,JB-M19,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Hornruf Dur,"[""barry""]",True,data/barry/vocabulary.json,2,6,"[0.85, 0.5, 0.2]"
+motifs,JB-M20,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Abgesang,"[""barry""]",True,data/barry/vocabulary.json,1,3,"[0.6, 0.15, 0.1]"
+motifs,JB-M21,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Flackernde Halbtöne,"[""barry""]",True,data/barry/vocabulary.json,1,5,"[0.15, 0.3, 0.6]"
+motifs,JB-M22,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Massiver Unisono-Schlag,"[""barry""]",True,data/barry/vocabulary.json,1,4,"[0.15, 0.85, 0.25]"
+motifs,JB-M23,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Flirrende Terzen,"[""barry""]",True,data/barry/vocabulary.json,1,7,"[0.85, 0.25, 0.6]"
+motifs,JB-M24,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Triumphruf,"[""barry""]",True,data/barry/vocabulary.json,1,4,"[0.9, 0.85, 0.2]"
+motifs,JB-M25,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Helle Hetzjagd,"[""barry""]",False,data/barry/vocabulary.json,1,10,"[0.85, 0.9, 0.85]"
+motifs,JB-M26,docs/research/shared/Musikalisches_Vokabular_Gesamtfassung_2026-11-24.txt,Dreitonzelle des Gegenspielers,"[""barry""]",False,data/barry/vocabulary.json,2,4,"[0.2, 0.5, 0.45]"
+sequences,JC-Q001,JC-Q001,Einzelton-Achtelstrom,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.5, 0.35]"
+sequences,JC-Q002,JC-Q002,Betonte Quint-Repetition,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.6, 0.3]"
+sequences,JC-Q004,JC-Q004,Oktav-Wiege,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.6, 0.4]"
+sequences,JC-Q005,JC-Q005,Quint-Wiege,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.55, 0.3]"
+sequences,JC-Q006,JC-Q006,Quartfall-Staccato,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.5, 0.4]"
+sequences,JC-Q007,JC-Q007,Halbton-Wiege,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.2, 0.65, 0.8]"
+sequences,JC-Q008,JC-Q008,Ganzton-Wiege,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.55, 0.4, 0.4]"
+sequences,JC-Q009,JC-Q009,Kleinterz im Tresillo,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,3,"[0.35, 0.6, 0.4]"
+sequences,JC-Q011,JC-Q011,Quint–Oktav–Quint,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.5, 0.65, 0.5]"
+sequences,JC-Q012,JC-Q012,Moll-Triolenaufstieg,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,12,"[0.4, 0.6, 0.4]"
+sequences,JC-Q013,JC-Q013,Quinte mit Halbtonschatten,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.25, 0.65, 0.6]"
+sequences,JC-Q015,JC-Q015,Uhrwerk-Quinte,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.5, 0.5, 0.7]"
+sequences,JC-Q016,JC-Q016,Fallendes Uhrwerk,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.3, 0.5, 0.7]"
+sequences,JC-Q017,JC-Q017,Melancholische Achtelkette,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.3, 0.2]"
+sequences,JC-Q018,JC-Q018,Dur-Wiege,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.8, 0.4, 0.2]"
+sequences,JC-Q019,JC-Q019,Paarweise Tonwechsel,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.6, 0.4]"
+sequences,JC-Q020,JC-Q020,Wandernde Betonung,"[""carpenter""]",True,data/carpenter/vocabulary.json,4,32,"[0.5, 0.6, 0.6]"
+sequences,JC-Q021,JC-Q021,Blockzelle Oktave–Quarte,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.35, 0.65, 0.55]"
+sequences,JC-Q022,JC-Q022,Zelle mit Einzeltonvariation,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.35, 0.6, 0.5]"
+sequences,JC-Q023,JC-Q023,Achsenpendel,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.5, 0.3]"
+sequences,JC-Q024,JC-Q024,Komplementär-Sequenz A,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.6, 0.4]"
+sequences,JC-Q025,JC-Q025,Komplementär-Sequenz B,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.6, 0.4]"
+sequences,JC-Q026,JC-Q026,Endlosband,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.5, 0.6, 0.4]"
+sequences,JC-Q029,JC-Q029,Chromatische Umspielung,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.2, 0.65, 0.8]"
+sequences,JC-Q031,JC-Q031,Tritonus-Wippe,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.15, 0.6, 0.85]"
+sequences,JC-Q032,JC-Q032,Quart-Quint-Leiter,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.5, 0.65, 0.4]"
+sequences,JC-Q033,JC-Q033,Hohe Glockenfigur,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,12,"[0.8, 0.3, 0.3]"
+sequences,JC-Q036,JC-Q036,Dorische Helle,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.7, 0.35, 0.3]"
+sequences,JC-Q038,JC-Q038,Kleinterz-Riff,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.3, 0.75, 0.4]"
+sequences,JC-Q039,JC-Q039,Herzschlag-Quinte,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,2,"[0.5, 0.45, 0.45]"
+sequences,JC-Q040,JC-Q040,Triolen gegen Viertel,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,6,"[0.35, 0.4, 0.5]"
+sequences,JC-Q041,JC-Q041,Sequenz mit Atemloch,"[""carpenter""]",True,data/carpenter/vocabulary.json,4,24,"[0.5, 0.6, 0.4]"
+sequences,JC-Q042,JC-Q042,Zelle mit wandernder Lücke,"[""carpenter""]",True,data/carpenter/vocabulary.json,4,28,"[0.4, 0.6, 0.6]"
+sequences,JC-Q054,JC-Q054,Langsame Halbe-Zelle,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,2,"[0.3, 0.3, 0.4]"
+sequences,JC-Q055,JC-Q055,Langsame Abstiegsglocke,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,1,"[0.55, 0.25, 0.2]"
+sequences,JC-Q063,JC-Q063,Zweitakt-Wanderung,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.45, 0.7, 0.5]"
+sequences,JC-B009,JC-B009,Pulsierender Achtelbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.65, 0.45]"
+sequences,JC-B010,JC-B010,Stoischer Achtelbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.65, 0.45]"
+sequences,JC-B011,JC-B011,Tiefer Viertelpuls,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.6, 0.25]"
+sequences,JC-B012,JC-B012,Sechzehntelbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.5, 0.75, 0.7]"
+sequences,JC-B013,JC-B013,Herzschlag-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,2,"[0.5, 0.45, 0.45]"
+sequences,JC-B014,JC-B014,Langsamer Herzschlag-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,2,2,"[0.5, 0.3, 0.5]"
+sequences,JC-B015,JC-B015,Offbeat-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.6, 0.5]"
+sequences,JC-B016,JC-B016,Tresillo-Grundton,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,3,"[0.5, 0.6, 0.4]"
+sequences,JC-B017,JC-B017,Galopp-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,12,"[0.5, 0.8, 0.75]"
+sequences,JC-B018,JC-B018,Stolper-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.6, 0.7]"
+sequences,JC-B019,JC-B019,Fünfer-Akzentbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,5/4,10,"[0.5, 0.7, 0.65]"
+sequences,JC-B021,JC-B021,Moll-Riff,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.35, 0.75, 0.4]"
+sequences,JC-B022,JC-B022,Quart-Riff,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.35, 0.75, 0.4]"
+sequences,JC-B023,JC-B023,Paarweise fallende Basssequenz,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.35, 0.7, 0.3]"
+sequences,JC-B024,JC-B024,Kreisender Triolenbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,12,"[0.4, 0.65, 0.4]"
+sequences,JC-B026,JC-B026,Oktav-Achtelbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.5, 0.7, 0.4]"
+sequences,JC-B027,JC-B027,Oktavsprung-Viertel,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.6, 0.3]"
+sequences,JC-B028,JC-B028,Oktav-Tresillo,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,3,"[0.5, 0.7, 0.4]"
+sequences,JC-B033,JC-B033,Schreitender Bass abwärts,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,2,"[0.45, 0.4, 0.2]"
+sequences,JC-B036,JC-B036,Bewegter Bass unter Fläche,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.45, 0.5, 0.3]"
+sequences,JC-B037,JC-B037,Quint-Quart-Wechsel,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.45, 0.55, 0.2]"
+sequences,JC-B038,JC-B038,Bass auf Schlag,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.6, 0.4]"
+sequences,JC-B039,JC-B039,Tresillo-Komplementbass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,5,"[0.5, 0.6, 0.5]"
+sequences,JC-B040,JC-B040,Kreuz-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,4,"[0.5, 0.7, 0.6]"
+sequences,JC-B042,JC-B042,Herzschlag mit Oktave,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,2,"[0.5, 0.6, 0.5]"
+sequences,JC-B043,JC-B043,Gedämpfter Einzelschlag-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,2,2,"[0.5, 0.2, 0.25]"
+sequences,JC-B044,JC-B044,Ein Bassschlag pro Takt,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,1,"[0.5, 0.3, 0.2]"
+sequences,JC-B046,JC-B046,Uhrwerk-Bass,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,16,"[0.5, 0.6, 0.7]"
+sequences,JC-B048,JC-B048,Achtelbass mit Atemloch,"[""carpenter""]",True,data/carpenter/vocabulary.json,8,56,"[0.5, 0.6, 0.3]"
+sequences,JC-B052,JC-B052,Zweitakt-Bassriff,"[""carpenter""]",True,data/carpenter/vocabulary.json,1,8,"[0.35, 0.75, 0.4]"
+events,JC-M004,JC-M004,Fernes Echo,"[""carpenter""]",True,data/carpenter/vocabulary.json,,3,"[0.7, 0.2, 0.35]"
+figures,91011,JG-R-001,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91013,JG-R-001,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91023,JG-R-002,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,8,[]
+figures,91031,JG-R-003,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91033,JG-R-003,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91041,JG-R-004,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91043,JG-R-004,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91063,JG-R-006,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,7/8,3,[]
+figures,91081,JG-R-008,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,5/8,2,[]
+figures,91083,JG-R-008,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,5/8,2,[]
+figures,91093,JG-R-009,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,11/8,4,[]
+figures,91120,JG-R-012,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,91121,JG-R-012,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,91122,JG-R-012,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,91130,JG-R-013,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/4,1,[]
+figures,91131,JG-R-013,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/4,1,[]
+figures,91132,JG-R-013,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/4,1,[]
+figures,91143,JG-R-014,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,8,[]
+figures,91180,JG-R-018,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91181,JG-R-018,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91190,JG-R-019,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,91191,JG-R-019,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,91192,JG-R-019,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,91201,JG-R-020,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,5,[]
+figures,91213,JG-R-021,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,5,[]
+figures,91220,JG-R-022,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,3,[]
+figures,91230,JG-R-023,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,4,[]
+figures,91240,JG-R-024,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,1,[]
+figures,91242,JG-R-024,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,1,[]
+figures,91261,JG-R-026,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/2,3,[]
+figures,91263,JG-R-026,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/2,3,[]
+figures,91271,JG-R-027,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/2,3,[]
+figures,91273,JG-R-027,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/2,3,[]
+figures,91291,JG-R-029,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,1,[]
+figures,91293,JG-R-029,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,1,[]
+figures,91303,JG-R-030,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,16,[]
+figures,91313,JG-R-031,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,4,[]
+figures,91321,JG-R-032,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,91333,JG-R-033,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,2,[]
+figures,91343,JG-R-034,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,8,[]
+figures,91360,JG-R-036,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,1,[]
+figures,91361,JG-R-036,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,1,[]
+figures,91362,JG-R-036,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,1,[]
+figures,92003,JG-B-003,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+figures,92007,JG-B-007,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,1,[]
+figures,92008,JG-B-008,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,2,[]
+figures,92009,JG-B-009,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,92010,JG-B-010,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+figures,92011,JG-B-011,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,7/8,4,[]
+figures,92012,JG-B-012,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,5/8,2,[]
+figures,92013,JG-B-013,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,11/8,4,[]
+figures,92015,JG-B-015,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,8,[]
+figures,92016,JG-B-016,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,2,[]
+figures,92020,JG-B-020,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,2,[]
+figures,92021,JG-B-021,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,4,[]
+figures,92022,JG-B-022,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,8,[]
+figures,92023,JG-B-023,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/4,1,[]
+figures,92024,JG-B-024,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,1,[]
+motifs,95004,JG-M-004,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,4,"[0.35, 0.25, 0.3]"
+motifs,95018,JG-M-018,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,5/4,3,"[0.35, 0.3, 0.5]"
+motifs,95027,JG-M-027,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,6,"[0.3, 0.6, 0.65]"
+sequences,93001,JG-Q-001,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,4,[]
+sequences,93002,JG-Q-002,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,4,[]
+sequences,93007,JG-Q-007,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,5/16,5,[]
+sequences,93008,JG-Q-008,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,7/8,5,[]
+sequences,93009,JG-Q-009,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+sequences,93010,JG-Q-010,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,8,[]
+sequences,93011,JG-Q-011,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,16,[]
+sequences,93013,JG-Q-013,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3/4,5,[]
+sequences,93014,JG-Q-014,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,12,[]
+sequences,93016,JG-Q-016,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,16,[]
+sequences,93020,JG-Q-020,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,12,[]
+sequences,93022,JG-Q-022,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,4,[]
+leads,95001,JG-M-001,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,19,[]
+leads,95003,JG-M-003,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,8,[]
+leads,95006,JG-M-006,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,14,[]
+leads,95008,JG-M-008,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,10,[]
+leads,95009,JG-M-009,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,17,[]
+leads,95011,JG-M-011,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,12,[]
+leads,95012,JG-M-012,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,17,[]
+leads,95014,JG-M-014,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,14,[]
+leads,95015,JG-M-015,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,14,[]
+leads,95017,JG-M-017,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,10,[]
+leads,95021,JG-M-021,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,10,[]
+leads,95024,JG-M-024,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,4,[]
+leads,95026,JG-M-026,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,8,11,[]
+leads,95028,JG-M-028,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,5,[]
+leads,95030,JG-M-030,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,6,12,[]
+leads,95032,JG-M-032,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,3,15,[]
+events,94001,JG-TU-001,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,1,[]
+events,94003,JG-TU-003,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,2,[]
+events,94004,JG-TU-004,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,2,[]
+events,94005,JG-TU-005,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,2,[]
+events,94006,JG-TU-006,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,5,[]
+events,94007,JG-TU-007,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,3,[]
+events,94008,JG-TU-008,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+events,94009,JG-TU-009,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+events,94013,JG-TU-013,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,3,[]
+events,94015,JG-TU-015,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,2,[]
+events,94017,JG-TU-017,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,2,[]
+events,94018,JG-TU-018,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,2,[]
+events,94019,JG-TU-019,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,1,5,[]
+events,94020,JG-TU-020,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,2,2,[]
+events,94021,JG-TU-021,,"[""goldsmith""]",True,data/goldsmith/vocabulary.json,4,1,[]
+figures,80010,HE-R01,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,16,[]
+figures,80020,HE-R02,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,80080,HE-R08,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,80090,HE-R09,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,9,[]
+figures,80110,HE-R11,,"[""herrmann""]",True,data/herrmann/vocabulary.json,3,16,[]
+figures,80111,HE-R11,,"[""herrmann""]",True,data/herrmann/vocabulary.json,3,12,[]
+figures,80140,HE-R14,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,5,[]
+figures,80150,HE-R15,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,80151,HE-R15,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,4,[]
+figures,80160,HE-R16,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,80170,HE-R17,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,5,[]
+figures,80180,HE-R18,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,4,[]
+figures,80200,HE-R20,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,22,[]
+figures,80270,HE-R27,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,32,[]
+figures,80280,HE-R28,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,16,[]
+figures,80290,HE-R29,,"[""herrmann""]",True,data/herrmann/vocabulary.json,3,12,[]
+figures,80291,HE-R29,,"[""herrmann""]",True,data/herrmann/vocabulary.json,3,8,[]
+figures,80300,HE-R30,,"[""herrmann""]",True,data/herrmann/vocabulary.json,5,32,[]
+figures,80330,HE-R33,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,16,[]
+figures,80331,HE-R33,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,7,[]
+figures,80350,HE-R35,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,80351,HE-R35,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,80360,HE-R36,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,80370,HE-R37,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,16,[]
+figures,80371,HE-R37,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,1,[]
+figures,80450,HE-R45,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,32,[]
+figures,80470,HE-R47,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,80471,HE-R47,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,16,[]
+figures,80540,HE-R54,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,2,[]
+figures,80550,HE-R55,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,80580,HE-R58,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,6,[]
+figures,80590,HE-R59,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,2,[]
+figures,80600,HE-R60,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,4,[]
+figures,80601,HE-R60,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,3,[]
+figures,80630,HE-R63,,"[""herrmann""]",True,data/herrmann/vocabulary.json,5,40,[]
+figures,80640,HE-R64,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,6,[]
+figures,81001,HE-B01,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,81002,HE-B02,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,81003,HE-B03,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,81005,HE-B05,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,2,[]
+figures,81010,HE-B10,,"[""herrmann""]",True,data/herrmann/vocabulary.json,8,16,[]
+figures,81011,HE-B11,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,4,[]
+figures,81014,HE-B14,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,2,[]
+figures,81015,HE-B15,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,2,[]
+figures,81016,HE-B16,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,81018,HE-B18,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,8,[]
+figures,81020,HE-B20,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,1,[]
+figures,81024,HE-B24,,"[""herrmann""]",True,data/herrmann/vocabulary.json,9,48,[]
+figures,81025,HE-B25,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,2,[]
+figures,81027,HE-B27,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,6,[]
+figures,81030,HE-B30,,"[""herrmann""]",True,data/herrmann/vocabulary.json,2,6,[]
+figures,81034,HE-B34,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,2,[]
+figures,81035,HE-B35,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,8,[]
+figures,81042,HE-B42,,"[""herrmann""]",True,data/herrmann/vocabulary.json,4,2,[]
+motifs,82001,HE-M01,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.2, 0.2, 0.45]"
+motifs,82002,HE-M02,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.25, 0.2, 0.35]"
+motifs,82003,HE-M03,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.25, 0.3, 0.4]"
+motifs,82004,HE-M04,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,6,"[0.25, 0.3, 0.55]"
+motifs,82005,HE-M05,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,3,"[0.2, 0.2, 0.45]"
+motifs,82007,HE-M07,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,3,"[0.35, 0.4, 0.5]"
+motifs,82009,HE-M09,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,5,"[0.25, 0.25, 0.5]"
+motifs,82011,HE-M11,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.2, 0.55, 0.65]"
+motifs,82013,HE-M13,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.25, 0.3, 0.45]"
+motifs,82014,HE-M14,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,3,"[0.2, 0.45, 0.65]"
+motifs,82015,HE-M15,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,7,"[0.25, 0.35, 0.55]"
+motifs,82016,HE-M16,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.2, 0.45, 0.55]"
+motifs,82019,HE-M19,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.3, 0.25, 0.4]"
+motifs,82027,HE-M27,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.2, 0.25, 0.4]"
+motifs,82031,HE-M31,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.2, 0.3, 0.55]"
+motifs,82034,HE-M34,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.15, 0.5, 0.5]"
+motifs,82036,HE-M36,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,2,"[0.5, 0.1, 0.4]"
+motifs,82038,HE-M38,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.2, 0.25, 0.55]"
+motifs,82043,HE-M43,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.2, 0.25, 0.5]"
+motifs,82048,HE-M48,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,4,"[0.55, 0.1, 0.45]"
+motifs,82056,HE-M56,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,3,"[0.6, 0.7, 0.3]"
+motifs,82057,HE-M57,,"[""herrmann""]",True,data/herrmann/vocabulary.json,,5,"[0.75, 0.2, 0.7]"
+figures,101010,HS-R01,,"[""shore""]",True,data/shore/vocabulary.json,2,1,[]
+figures,101020,HS-R02,,"[""shore""]",True,data/shore/vocabulary.json,2,1,[]
+figures,101022,HS-R02,,"[""shore""]",True,data/shore/vocabulary.json,2,1,[]
+figures,101032,HS-R03,,"[""shore""]",True,data/shore/vocabulary.json,2,1,[]
+figures,101065,HS-R06,,"[""shore""]",True,data/shore/vocabulary.json,2,2,[]
+figures,101083,HS-R08,,"[""shore""]",True,data/shore/vocabulary.json,1,2,[]
+figures,101081,HS-R08,,"[""shore""]",True,data/shore/vocabulary.json,1,2,[]
+figures,101093,HS-R09,,"[""shore""]",True,data/shore/vocabulary.json,1,2,[]
+figures,101111,HS-R11,,"[""shore""]",True,data/shore/vocabulary.json,1,4,[]
+figures,101135,HS-R13,,"[""shore""]",True,data/shore/vocabulary.json,4,1,[]
+figures,101144,HS-R14,,"[""shore""]",True,data/shore/vocabulary.json,1,8,[]
+figures,101154,HS-R15,,"[""shore""]",True,data/shore/vocabulary.json,1,12,[]
+figures,101165,HS-R16,,"[""shore""]",True,data/shore/vocabulary.json,2,3,[]
+figures,101174,HS-R17,,"[""shore""]",True,data/shore/vocabulary.json,4,30,[]
+figures,101193,HS-R19,,"[""shore""]",True,data/shore/vocabulary.json,1,2,[]
+figures,101203,HS-R20,,"[""shore""]",True,data/shore/vocabulary.json,1,6,[]
+figures,101211,HS-R21,,"[""shore""]",True,data/shore/vocabulary.json,1,2,[]
+figures,101223,HS-R22,,"[""shore""]",True,data/shore/vocabulary.json,1,6,[]
+figures,101244,HS-R24,,"[""shore""]",True,data/shore/vocabulary.json,1,16,[]
+figures,101261,HS-R26,,"[""shore""]",True,data/shore/vocabulary.json,1,4,[]
+figures,101273,HS-R27,,"[""shore""]",True,data/shore/vocabulary.json,1,2,[]
+figures,101283,HS-R28,,"[""shore""]",True,data/shore/vocabulary.json,4,15,[]
+figures,101293,HS-R29,,"[""shore""]",True,data/shore/vocabulary.json,5/4,2,[]
+figures,101313,HS-R31,,"[""shore""]",True,data/shore/vocabulary.json,7/8,3,[]
+figures,101344,HS-R34,,"[""shore""]",True,data/shore/vocabulary.json,5/8,5,[]
+figures,101355,HS-R35,,"[""shore""]",True,data/shore/vocabulary.json,3,3,[]
+figures,101362,HS-R36,,"[""shore""]",True,data/shore/vocabulary.json,2,2,[]
+figures,101374,HS-R37,,"[""shore""]",True,data/shore/vocabulary.json,1,7,[]
+motifs,102001,HS-M01,,"[""shore""]",True,data/shore/vocabulary.json,2,8,"[0.88, 0.15]"
+motifs,102002,HS-M02,,"[""shore""]",True,data/shore/vocabulary.json,2,7,"[0.88, 0.15]"
+motifs,102004,HS-M04,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.94, 0.05]"
+motifs,102005,HS-M05,,"[""shore""]",True,data/shore/vocabulary.json,2,7,"[0.76, 0.1]"
+motifs,102006,HS-M06,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.3, 0.22]"
+motifs,102007,HS-M07,,"[""shore""]",True,data/shore/vocabulary.json,2,7,"[0.35, 0.25]"
+motifs,102008,HS-M08,,"[""shore""]",True,data/shore/vocabulary.json,2,7,"[0.48, 0.22]"
+motifs,102009,HS-M09,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.25, 0.15]"
+motifs,102010,HS-M10,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.72, 0.14]"
+motifs,102011,HS-M11,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.4, 0.4]"
+motifs,102012,HS-M12,,"[""shore""]",True,data/shore/vocabulary.json,1,3,"[0.4, 0.4]"
+motifs,102013,HS-M13,,"[""shore""]",True,data/shore/vocabulary.json,2,8,"[0.45, 0.35]"
+motifs,102014,HS-M14,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.32, 0.46]"
+motifs,102015,HS-M15,,"[""shore""]",True,data/shore/vocabulary.json,2,8,"[0.8, 0.45]"
+motifs,102016,HS-M16,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.36, 0.1]"
+motifs,102017,HS-M17,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.32, 0.12]"
+motifs,102019,HS-M19,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.5, 0.06]"
+motifs,102020,HS-M20,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.16, 0.24]"
+motifs,102021,HS-M21,,"[""shore""]",True,data/shore/vocabulary.json,2,7,"[0.08, 0.5]"
+motifs,102023,HS-M23,,"[""shore""]",True,data/shore/vocabulary.json,1,3,"[0.18, 0.56]"
+motifs,102024,HS-M24,,"[""shore""]",True,data/shore/vocabulary.json,2,8,"[0.8, 0.58]"
+motifs,102025,HS-M25,,"[""shore""]",True,data/shore/vocabulary.json,2,8,"[0.82, 0.7]"
+motifs,102026,HS-M26,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.9, 0.9]"
+motifs,102027,HS-M27,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.64, 0.62]"
+motifs,102028,HS-M28,,"[""shore""]",True,data/shore/vocabulary.json,2,4,"[0.82, 0.3]"
+motifs,102029,HS-M29,,"[""shore""]",True,data/shore/vocabulary.json,2,6,"[0.36, 0.3]"
+motifs,102031,HS-M31,,"[""shore""]",True,data/shore/vocabulary.json,2,5,"[0.3, 0.3]"
+deferred_rhythm_lanes,HS-R04,HS-R04,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R05,HS-R05,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R06,HS-R06,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R07,HS-R07,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R09,HS-R09,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R10,HS-R10,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R12,HS-R12,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R13,HS-R13,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R18,HS-R18,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R18,HS-R18,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R19,HS-R19,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R20,HS-R20,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R21,HS-R21,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R23,HS-R23,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R25,HS-R25,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R25,HS-R25,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R26,HS-R26,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R27,HS-R27,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R27,HS-R27,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R28,HS-R28,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R29,HS-R29,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R30,HS-R30,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R30,HS-R30,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R31,HS-R31,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R32,HS-R32,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R33,HS-R33,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_rhythm_lanes,HS-R33,HS-R33,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_motifs,HS-M03,HS-M03,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_motifs,HS-M18,HS-M18,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_motifs,HS-M22,HS-M22,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+deferred_motifs,HS-M30,HS-M30,,"[""shore""]",False,data/shore/vocabulary.json,,0,[]
+motifs,50001,JW-M01,Quintaufschwung mit Doppelschlag,"[""williams""]",True,data/williams/motifs.json,,7,"[0.75, 0.45, 0.35]"
+motifs,50002,JW-M02,Kampfkontur,"[""williams""]",True,data/williams/motifs.json,,7,"[0.7, 0.7, 0.45]"
+motifs,50003,JW-M03,Zielton mit Obersekund-Vorhalt,"[""williams""]",True,data/williams/motifs.json,,6,"[0.7, 0.55, 0.3]"
+motifs,50004,JW-M04,Quartsignal,"[""williams""]",False,data/williams/motifs.json,,6,"[0.7, 0.75, 0.4]"
+motifs,50005,JW-M05,Repetition und kleine Terz,"[""williams""]",True,data/williams/motifs.json,,6,"[0.2, 0.45, 0.5]"
+motifs,50006,JW-M06,Sechsfache Repetition mit Halbtonfall,"[""williams""]",True,data/williams/motifs.json,,7,"[0.2, 0.4, 0.6]"
+motifs,50007,JW-M07,Verminderte Terz (Gegenspieler),"[""williams""]",True,data/williams/motifs.json,,4,"[0.15, 0.4, 0.55]"
+motifs,50008,JW-M08,Lydischer Doppelnachbar,"[""williams""]",True,data/williams/motifs.json,,4,"[0.85, 0.25, 0.3]"
+motifs,50009,JW-M09,♭6–5–♯4-Zelle,"[""williams""]",True,data/williams/motifs.json,,4,"[0.2, 0.45, 0.55]"
+motifs,50010,JW-M10,Pentatonischer Hüpfer,"[""williams""]",False,data/williams/motifs.json,,9,"[0.8, 0.45, 0.5]"
+motifs,50011,JW-M11,Oktatonische Synkope in Unterterzen,"[""williams""]",False,data/williams/motifs.json,,10,"[0.3, 0.65, 0.8]"
+motifs,50012,JW-M12,Nervöses vermindertes Arpeggio,"[""williams""]",False,data/williams/motifs.json,,13,"[0.3, 0.6, 0.8]"
+motifs,50013,JW-M13,Chromatische Glockenfigur,"[""williams""]",True,data/williams/motifs.json,,5,"[0.3, 0.35, 0.45]"
+motifs,50014,JW-M14,Zitternder chromatischer Doppelnachbar,"[""williams""]",True,data/williams/motifs.json,,4,"[0.3, 0.25, 0.65]"
+motifs,50015,JW-M15,Seufzerkette,"[""williams""]",True,data/williams/motifs.json,,6,"[0.25, 0.3, 0.35]"
+motifs,50016,JW-M16,"Triolensequenz (fallend, steigend gekettet)","[""williams""]",False,data/williams/motifs.json,,11,"[0.75, 0.5, 0.45]"
+motifs,50017,JW-M17,Heroische Tetrachorde,"[""williams""]",True,data/williams/motifs.json,,8,"[0.75, 0.75, 0.4]"
+motifs,50018,JW-M18,Steigende Quartenkette,"[""williams""]",False,data/williams/motifs.json,,5,"[0.65, 0.7, 0.55]"
+motifs,50019,JW-M19,Synkopierte Militärzelle,"[""williams""]",True,data/williams/motifs.json,,6,"[0.55, 0.7, 0.55]"
+motifs,50020,JW-M20,Romantischer Sextaufschwung,"[""williams""]",True,data/williams/motifs.json,,5,"[0.6, 0.4, 0.25]"
+motifs,50021,JW-M21,Wiegenterzen,"[""williams""]",True,data/williams/motifs.json,,6,"[0.7, 0.2, 0.2]"
+motifs,50022,JW-M22,Staunen: Nonensprung,"[""williams""]",True,data/williams/motifs.json,,5,"[0.8, 0.3, 0.4]"
+motifs,50023,JW-M23,Quarte–Tritonus-Rätsel,"[""williams""]",True,data/williams/motifs.json,,4,"[0.3, 0.25, 0.5]"
+motifs,50024,JW-M24,Tiefe Lauerzelle,"[""williams""]",False,data/williams/motifs.json,,3,"[0.15, 0.2, 0.45]"
+motifs,50025,JW-M25,Chromatischer Stolperer,"[""williams""]",True,data/williams/motifs.json,,7,"[0.75, 0.4, 0.6]"
+motifs,50026,JW-M26,Mechanischer Marschgruß,"[""williams""]",True,data/williams/motifs.json,,6,"[0.8, 0.45, 0.45]"
+motifs,50027,JW-M27,Abenteueraufruf,"[""williams""]",True,data/williams/motifs.json,,7,"[0.8, 0.7, 0.4]"
+motifs,50028,JW-M28,Moll-Klagezelle i–♭6–5,"[""williams""]",True,data/williams/motifs.json,,4,"[0.2, 0.4, 0.35]"
+motifs,50029,JW-M29,Phrygischer Abstieg,"[""williams""]",True,data/williams/motifs.json,,5,"[0.2, 0.55, 0.45]"
+motifs,50030,JW-M30,Hexatonische Linie,"[""williams""]",False,data/williams/motifs.json,,6,"[0.45, 0.35, 0.55]"
+motifs,50031,JW-M31,Ganztonschwebe,"[""williams""]",False,data/williams/motifs.json,,6,"[0.6, 0.2, 0.55]"
+motifs,50032,JW-M32,Oktatonischer Verbindungslauf,"[""williams""]",False,data/williams/motifs.json,,9,"[0.35, 0.75, 0.75]"
+motifs,50033,JW-M33,Kurze Antwortfigur,"[""williams""]",False,data/williams/motifs.json,,3,"[0.7, 0.3, 0.3]"
+motifs,50034,JW-M34,Schwere Quint-Oktav-Zelle,"[""williams""]",True,data/williams/motifs.json,,6,"[0.15, 0.8, 0.25]"
+motifs,50035,JW-M35,Synkopiertes Quintpendel (6/8),"[""williams""]",True,data/williams/motifs.json,,5,"[0.7, 0.4, 0.6]"
+motifs,50036,JW-M36,Isolierter Quinteinwurf,"[""williams""]",True,data/williams/motifs.json,,2,"[0.7, 0.15, 0.5]"
+motifs,50037,JW-M37,Lydisch-♯2-Hüpfer,"[""williams""]",True,data/williams/motifs.json,,7,"[0.7, 0.3, 0.65]"
+motifs,50038,JW-M38,Wrong-note-Punktierung,"[""williams""]",True,data/williams/motifs.json,,5,"[0.75, 0.35, 0.65]"
+motifs,50039,JW-M39,"Hexatonische Abwärtszelle, synkopiert","[""williams""]",False,data/williams/motifs.json,,5,"[0.7, 0.35, 0.6]"
+motifs,50040,JW-M40,Galoppzelle,"[""williams""]",True,data/williams/motifs.json,,8,"[0.75, 0.7, 0.6]"
+motifs,50041,JW-M41,Sechzehntel-Fanfarenkopf mit Staccato-Achtel,"[""williams""]",False,data/williams/motifs.json,,10,"[0.85, 0.8, 0.6]"
+motifs,50042,JW-M42,Leiser Kleinterz-Kreisel (oktatonisch),"[""williams""]",False,data/williams/motifs.json,,5,"[0.2, 0.2, 0.6]"
+motifs,50043,JW-M43,Choralabstieg 5→3 mit ♭6-Reibung,"[""williams""]",True,data/williams/motifs.json,,5,"[0.15, 0.65, 0.3]"
+motifs,50044,JW-M44,Dies-irae-Kopf (Typ 1),"[""williams""]",True,data/williams/motifs.json,,4,"[0.15, 0.55, 0.35]"
+motifs,50045,JW-M45,Dies-irae-Umkehrung (Typ 5),"[""williams""]",True,data/williams/motifs.json,,4,"[0.15, 0.7, 0.55]"
+motifs,50046,JW-M46,"Spannungszelle 1–3–2–x–1, synkopiert","[""williams""]",True,data/williams/motifs.json,,5,"[0.2, 0.4, 0.6]"
+motifs,50047,JW-M47,Arpeggio mit Fremdton (♭6),"[""williams""]",False,data/williams/motifs.json,,7,"[0.3, 0.2, 0.6]"
+motifs,50048,JW-M48,Halbton-Mollpaar in hoher Lage,"[""williams""]",False,data/williams/motifs.json,,5,"[0.15, 0.2, 0.65]"
+figures,111010,XM-R01,,"[""xmas""]",True,data/xmas/vocabulary.json,2,1,[]
+figures,111020,XM-R02,,"[""xmas""]",True,data/xmas/vocabulary.json,2,1,[]
+figures,111022,XM-R02,,"[""xmas""]",True,data/xmas/vocabulary.json,2,1,[]
+figures,111032,XM-R03,,"[""xmas""]",True,data/xmas/vocabulary.json,2,1,[]
+figures,111042,XM-R04,,"[""xmas""]",True,data/xmas/vocabulary.json,1,2,[]
+figures,111075,XM-R07,,"[""xmas""]",True,data/xmas/vocabulary.json,5/8,2,[]
+figures,111084,XM-R08,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111094,XM-R09,,"[""xmas""]",True,data/xmas/vocabulary.json,3/8,3,[]
+figures,111104,XM-R10,,"[""xmas""]",True,data/xmas/vocabulary.json,5/8,5,[]
+figures,111115,XM-R11,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111125,XM-R12,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111134,XM-R13,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111144,XM-R14,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111154,XM-R15,,"[""xmas""]",True,data/xmas/vocabulary.json,1,12,[]
+figures,111164,XM-R16,,"[""xmas""]",True,data/xmas/vocabulary.json,2,5,[]
+figures,111191,XM-R19,,"[""xmas""]",True,data/xmas/vocabulary.json,1,2,[]
+figures,111213,XM-R21,,"[""xmas""]",True,data/xmas/vocabulary.json,1,2,[]
+figures,111223,XM-R22,,"[""xmas""]",True,data/xmas/vocabulary.json,3/4,1,[]
+figures,111221,XM-R22,,"[""xmas""]",True,data/xmas/vocabulary.json,3/4,2,[]
+figures,111233,XM-R23,,"[""xmas""]",True,data/xmas/vocabulary.json,1,4,[]
+figures,111231,XM-R23,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111242,XM-R24,,"[""xmas""]",True,data/xmas/vocabulary.json,1,2,[]
+figures,111244,XM-R24,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+figures,111251,XM-R25,,"[""xmas""]",True,data/xmas/vocabulary.json,1,12,[]
+figures,111281,XM-R28,,"[""xmas""]",True,data/xmas/vocabulary.json,1,2,[]
+figures,111301,XM-R30,,"[""xmas""]",True,data/xmas/vocabulary.json,1,5,[]
+figures,111311,XM-R31,,"[""xmas""]",True,data/xmas/vocabulary.json,1,2,[]
+figures,111312,XM-R31,,"[""xmas""]",True,data/xmas/vocabulary.json,1,1,[]
+figures,111333,XM-R33,,"[""xmas""]",True,data/xmas/vocabulary.json,2,7,[]
+figures,111343,XM-R34,,"[""xmas""]",True,data/xmas/vocabulary.json,2,24,[]
+figures,111363,XM-R36,,"[""xmas""]",True,data/xmas/vocabulary.json,2,16,[]
+figures,113001,XM-M01,,"[""xmas""]",True,data/xmas/vocabulary.json,1,6,[]
+figures,113004,XM-M04,,"[""xmas""]",True,data/xmas/vocabulary.json,1,5,[]
+figures,113005,XM-M05,,"[""xmas""]",True,data/xmas/vocabulary.json,1,8,[]
+motifs,112007,XM-M07,,"[""xmas""]",True,data/xmas/vocabulary.json,2,7,"[0.82, 0.08]"
+motifs,112008,XM-M08,,"[""xmas""]",True,data/xmas/vocabulary.json,2,7,"[0.74, 0.2]"
+motifs,112009,XM-M09,,"[""xmas""]",True,data/xmas/vocabulary.json,3,7,"[0.7, 0.16]"
+motifs,112010,XM-M10,,"[""xmas""]",True,data/xmas/vocabulary.json,2,3,"[0.74, 0.08]"
+motifs,112011,XM-M11,,"[""xmas""]",True,data/xmas/vocabulary.json,2,6,"[0.34, 0.12]"
+motifs,112012,XM-M12,,"[""xmas""]",True,data/xmas/vocabulary.json,2,8,"[0.78, 0.66]"
+motifs,112013,XM-M13,,"[""xmas""]",True,data/xmas/vocabulary.json,2,7,"[0.82, 0.24]"
+motifs,112016,XM-M16,,"[""xmas""]",True,data/xmas/vocabulary.json,2,8,"[0.5, 0.12]"
+motifs,112017,XM-M17,,"[""xmas""]",True,data/xmas/vocabulary.json,2,8,"[0.5, 0.84]"
+motifs,112018,XM-M18,,"[""xmas""]",True,data/xmas/vocabulary.json,3/2,5,"[0.5, 0.36]"
+motifs,112019,XM-M19,,"[""xmas""]",True,data/xmas/vocabulary.json,1,4,"[0.12, 0.24]"
+motifs,112022,XM-M22,,"[""xmas""]",True,data/xmas/vocabulary.json,1,5,"[0.8, 0.5]"
+motifs,112025,XM-M25,,"[""xmas""]",True,data/xmas/vocabulary.json,1,7,"[0.1, 0.8]"
+motifs,112026,XM-M26,,"[""xmas""]",True,data/xmas/vocabulary.json,1,7,"[0.16, 0.86]"
+motifs,112027,XM-M27,,"[""xmas""]",True,data/xmas/vocabulary.json,2,6,"[0.1, 0.06]"
+motifs,112028,XM-M28,,"[""xmas""]",True,data/xmas/vocabulary.json,2,6,"[0.24, 0.16]"
+motifs,112029,XM-M29,,"[""xmas""]",True,data/xmas/vocabulary.json,2,7,"[0.6, 0.4]"
+motifs,112030,XM-M30,,"[""xmas""]",True,data/xmas/vocabulary.json,2,8,"[0.84, 0.46]"
+motifs,112031,XM-M31,,"[""xmas""]",True,data/xmas/vocabulary.json,2,7,"[0.66, 0.06]"
+motifs,112032,XM-M32,,"[""xmas""]",True,data/xmas/vocabulary.json,2,8,"[0.88, 0.2]"
+drums,XM-R21,XM-R21,Countdown-Tick / holz,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,4,[]
+drums,XM-R26,XM-R26,Schlittenschellen-Achtel / schelle,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,8,[]
+drums,XM-R27,XM-R27,Schlittengalopp / schelle,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,12,[]
+drums,XM-R28,XM-R28,Festliche Glocken / glocke,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,2,[]
+drums,XM-R28,XM-R28,Festliche Glocken / schelle,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,16,[]
+drums,XM-R34,XM-R34,Lokomotiv-Ostinato / schelle,"[""xmas""]",True,data/xmas/vocabulary.json,1/120,12,[]
+drums,XM-R35,XM-R35,Abenteuer-Trommeln / snare,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,7,[]
+drums,XM-R35,XM-R35,Abenteuer-Trommeln / tief,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,2,[]
+drums,XM-R36,XM-R36,Sturmwirbel / becken,"[""xmas""]",True,data/xmas/vocabulary.json,1/120,1,[]
+drums,XM-R36,XM-R36,Sturmwirbel / pauke,"[""xmas""]",True,data/xmas/vocabulary.json,1/120,32,[]
+drums,XM-R37,XM-R37,Metallischer Herzschlag / triangel,"[""xmas""]",True,data/xmas/vocabulary.json,1/240,4,[]
+deferred_rhythm_lanes,XM-R05,XM-R05,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R06,XM-R06,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R06,XM-R06,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R17,XM-R17,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R17,XM-R17,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R18,XM-R18,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R19,XM-R19,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R20,XM-R20,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R27,XM-R27,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R29,XM-R29,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R29,XM-R29,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R29,XM-R29,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R30,XM-R30,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R30,XM-R30,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_rhythm_lanes,XM-R32,XM-R32,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M02,XM-M02,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M03,XM-M03,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M06,XM-M06,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M14,XM-M14,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M15,XM-M15,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M20,XM-M20,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M21,XM-M21,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M23,XM-M23,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+deferred_motifs,XM-M24,XM-M24,,"[""xmas""]",False,data/xmas/vocabulary.json,,0,[]
+compiled_motif,1,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_motif,2,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,3,,,[1],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,4,,,[1],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,7,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_motif,8,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,10,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,11,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,12,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,13,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,14,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_motif,15,,,[1],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,16,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,17,,,[1],True,Source/CompositionPolicy.h + generated source tables,3/4,4,[]
+compiled_motif,19,,,[1],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,20,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,21,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,22,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,23,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_motif,24,,,[1],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,80010,HE-R01,HE-R01,[2],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,80020,HE-R02,HE-R02,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,80080,HE-R08,HE-R08,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,80090,HE-R09,HE-R09,[2],True,Source/CompositionPolicy.h + generated source tables,2,9,[]
+compiled_layer,80110,HE-R11,HE-R11,[2],True,Source/CompositionPolicy.h + generated source tables,3,16,[]
+compiled_layer,80111,HE-R11,HE-R11,[2],True,Source/CompositionPolicy.h + generated source tables,3,12,[]
+compiled_layer,80140,HE-R14,HE-R14,[2],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_layer,80150,HE-R15,HE-R15,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,80151,HE-R15,HE-R15,[2],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_layer,80160,HE-R16,HE-R16,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,80170,HE-R17,HE-R17,[2],True,Source/CompositionPolicy.h + generated source tables,4,5,[]
+compiled_layer,80180,HE-R18,HE-R18,[2],True,Source/CompositionPolicy.h + generated source tables,4,4,[]
+compiled_layer,80200,HE-R20,HE-R20,[2],True,Source/CompositionPolicy.h + generated source tables,4,22,[]
+compiled_layer,80270,HE-R27,HE-R27,[2],True,Source/CompositionPolicy.h + generated source tables,4,32,[]
+compiled_layer,80280,HE-R28,HE-R28,[2],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,80290,HE-R29,HE-R29,[2],True,Source/CompositionPolicy.h + generated source tables,3,12,[]
+compiled_layer,80291,HE-R29,HE-R29,[2],True,Source/CompositionPolicy.h + generated source tables,3,8,[]
+compiled_layer,80300,HE-R30,HE-R30,[2],True,Source/CompositionPolicy.h + generated source tables,5,32,[]
+compiled_layer,80330,HE-R33,HE-R33,[2],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,80331,HE-R33,HE-R33,[2],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_layer,80350,HE-R35,HE-R35,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,80351,HE-R35,HE-R35,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,80360,HE-R36,HE-R36,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,80370,HE-R37,HE-R37,[2],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,80371,HE-R37,HE-R37,[2],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,80450,HE-R45,HE-R45,[2],True,Source/CompositionPolicy.h + generated source tables,2,32,[]
+compiled_layer,80470,HE-R47,HE-R47,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,80471,HE-R47,HE-R47,[2],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,80540,HE-R54,HE-R54,[2],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_layer,80550,HE-R55,HE-R55,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,80580,HE-R58,HE-R58,[2],True,Source/CompositionPolicy.h + generated source tables,4,6,[]
+compiled_layer,80590,HE-R59,HE-R59,[2],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_layer,80600,HE-R60,HE-R60,[2],True,Source/CompositionPolicy.h + generated source tables,4,4,[]
+compiled_layer,80601,HE-R60,HE-R60,[2],True,Source/CompositionPolicy.h + generated source tables,4,3,[]
+compiled_layer,80630,HE-R63,HE-R63,[2],True,Source/CompositionPolicy.h + generated source tables,5,40,[]
+compiled_layer,80640,HE-R64,HE-R64,[2],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_layer,81001,HE-B01,HE-B01,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,81002,HE-B02,HE-B02,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,81003,HE-B03,HE-B03,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,81005,HE-B05,HE-B05,[2],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_layer,81010,HE-B10,HE-B10,[2],True,Source/CompositionPolicy.h + generated source tables,8,16,[]
+compiled_layer,81011,HE-B11,HE-B11,[2],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_layer,81014,HE-B14,HE-B14,[2],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_layer,81015,HE-B15,HE-B15,[2],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_layer,81016,HE-B16,HE-B16,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,81018,HE-B18,HE-B18,[2],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,81020,HE-B20,HE-B20,[2],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,81024,HE-B24,HE-B24,[2],True,Source/CompositionPolicy.h + generated source tables,9,48,[]
+compiled_layer,81025,HE-B25,HE-B25,[2],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_layer,81027,HE-B27,HE-B27,[2],True,Source/CompositionPolicy.h + generated source tables,4,6,[]
+compiled_layer,81030,HE-B30,HE-B30,[2],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_layer,81034,HE-B34,HE-B34,[2],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_layer,81035,HE-B35,HE-B35,[2],True,Source/CompositionPolicy.h + generated source tables,4,8,[]
+compiled_layer,81042,HE-B42,HE-B42,[2],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_motif,82001,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82002,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82003,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,82004,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_motif,82005,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,82007,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,82009,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,82011,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82013,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,82014,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,82015,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_motif,82016,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,82019,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82027,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82031,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,82034,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82036,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_motif,82038,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,82043,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,82048,,,[2],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,82056,,,[2],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_motif,82057,,,[2],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,50001,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,50002,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,50003,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,50005,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,50006,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,50007,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50008,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50009,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50013,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,50014,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50015,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,50017,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,50019,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,50020,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,50021,,,[3],True,Source/CompositionPolicy.h + generated source tables,3/2,6,[]
+compiled_motif,50022,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,50023,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50025,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,50026,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,50027,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,50028,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50029,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,50034,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,50035,,,[3],True,Source/CompositionPolicy.h + generated source tables,3/2,5,[]
+compiled_motif,50036,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_motif,50037,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,50038,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,50040,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,50043,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,50044,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50045,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,50046,,,[3],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_sequence,1001,JC-Q001,JC-Q001,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1002,JC-Q002,JC-Q002,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1004,JC-Q004,JC-Q004,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1005,JC-Q005,JC-Q005,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1006,JC-Q006,JC-Q006,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1007,JC-Q007,JC-Q007,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1008,JC-Q008,JC-Q008,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1009,JC-Q009,JC-Q009,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_sequence,1011,JC-Q011,JC-Q011,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1012,JC-Q012,JC-Q012,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,1013,JC-Q013,JC-Q013,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1015,JC-Q015,JC-Q015,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1016,JC-Q016,JC-Q016,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1017,JC-Q017,JC-Q017,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1018,JC-Q018,JC-Q018,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1019,JC-Q019,JC-Q019,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1020,JC-Q020,JC-Q020,[5],True,Source/CompositionPolicy.h + generated source tables,4,32,[]
+compiled_sequence,1021,JC-Q021,JC-Q021,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1022,JC-Q022,JC-Q022,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1023,JC-Q023,JC-Q023,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1024,JC-Q024,JC-Q024,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,1025,JC-Q025,JC-Q025,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,1026,JC-Q026,JC-Q026,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1029,JC-Q029,JC-Q029,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1031,JC-Q031,JC-Q031,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1032,JC-Q032,JC-Q032,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,1033,JC-Q033,JC-Q033,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,1036,JC-Q036,JC-Q036,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1038,JC-Q038,JC-Q038,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,1039,JC-Q039,JC-Q039,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,1040,JC-Q040,JC-Q040,[5],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_sequence,1041,JC-Q041,JC-Q041,[5],True,Source/CompositionPolicy.h + generated source tables,4,24,[]
+compiled_sequence,1042,JC-Q042,JC-Q042,[5],True,Source/CompositionPolicy.h + generated source tables,4,28,[]
+compiled_sequence,1054,JC-Q054,JC-Q054,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,1055,JC-Q055,JC-Q055,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_sequence,1063,JC-Q063,JC-Q063,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,2009,JC-B009,JC-B009,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2010,JC-B010,JC-B010,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2011,JC-B011,JC-B011,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2012,JC-B012,JC-B012,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,2013,JC-B013,JC-B013,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,2014,JC-B014,JC-B014,[5],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_sequence,2015,JC-B015,JC-B015,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2016,JC-B016,JC-B016,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_sequence,2017,JC-B017,JC-B017,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,2018,JC-B018,JC-B018,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2019,JC-B019,JC-B019,[5],True,Source/CompositionPolicy.h + generated source tables,5/4,10,[]
+compiled_sequence,2021,JC-B021,JC-B021,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2022,JC-B022,JC-B022,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2023,JC-B023,JC-B023,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2024,JC-B024,JC-B024,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,2026,JC-B026,JC-B026,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,2027,JC-B027,JC-B027,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2028,JC-B028,JC-B028,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_sequence,2033,JC-B033,JC-B033,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,2036,JC-B036,JC-B036,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2037,JC-B037,JC-B037,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2038,JC-B038,JC-B038,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2039,JC-B039,JC-B039,[5],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_sequence,2040,JC-B040,JC-B040,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,2042,JC-B042,JC-B042,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,2043,JC-B043,JC-B043,[5],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_sequence,2044,JC-B044,JC-B044,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_sequence,2046,JC-B046,JC-B046,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,2048,JC-B048,JC-B048,[5],True,Source/CompositionPolicy.h + generated source tables,8,56,[]
+compiled_sequence,2052,JC-B052,JC-B052,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4101,DS-B01,DS-B01,[5],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_sequence,4102,DS-B02,DS-B02,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,4103,DS-B03,DS-B03,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,4104,DS-B04,DS-B04,[5],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_sequence,4105,DS-B05,DS-B05,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_sequence,4106,DS-B06,DS-B06,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4107,DS-B07,DS-B07,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4108,DS-B08,DS-B08,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,4109,DS-B09,DS-B09,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,4110,DS-B10,DS-B10,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,4,[]
+compiled_sequence,4111,DS-B11,DS-B11,[5],True,Source/CompositionPolicy.h + generated source tables,13/16,5,[]
+compiled_sequence,4112,DS-B12,DS-B12,[5],True,Source/CompositionPolicy.h + generated source tables,5/8,4,[]
+compiled_sequence,4113,DS-B13,DS-B13,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_sequence,4114,DS-B14,DS-B14,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,4115,DS-B15,DS-B15,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,6,[]
+compiled_sequence,4116,DS-B16,DS-B16,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_sequence,4117,DS-B17,DS-B17,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4118,DS-B18,DS-B18,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,4119,DS-B19,DS-B19,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_sequence,4120,DS-B20,DS-B20,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4121,DS-B21,DS-B21,[5],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_sequence,4001,DS-Q01,DS-Q01,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,4002,DS-Q02,DS-Q02,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4003,DS-Q03,DS-Q03,[5],True,Source/CompositionPolicy.h + generated source tables,1,10,[]
+compiled_sequence,4004,DS-Q04,DS-Q04,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,5,[]
+compiled_sequence,4005,DS-Q05,DS-Q05,[5],True,Source/CompositionPolicy.h + generated source tables,13/16,5,[]
+compiled_sequence,4006,DS-Q06,DS-Q06,[5],True,Source/CompositionPolicy.h + generated source tables,5/8,4,[]
+compiled_sequence,4007,DS-Q07,DS-Q07,[5],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_sequence,4008,DS-Q08,DS-Q08,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4009,DS-Q09,DS-Q09,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,4010,DS-Q10,DS-Q10,[5],True,Source/CompositionPolicy.h + generated source tables,7/16,7,[]
+compiled_sequence,4011,DS-Q11,DS-Q11,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4012,DS-Q12,DS-Q12,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,4013,DS-Q13,DS-Q13,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,4014,DS-Q14,DS-Q14,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4015,DS-Q15,DS-Q15,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,4016,DS-Q16,DS-Q16,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,4017,DS-Q17,DS-Q17,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,4018,DS-Q18,DS-Q18,[5],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,4019,DS-Q19,DS-Q19,[5],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,4020,DS-Q20,DS-Q20,[5],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,4021,DS-Q21,DS-Q21,[5],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,4022,DS-Q22,DS-Q22,[5],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_event,4201,DS-TU01,DS-TU01,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_event,4202,DS-TU02,DS-TU02,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_event,4203,DS-TU03,DS-TU03,[5],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_event,4204,DS-TU04,DS-TU04,[5],True,Source/CompositionPolicy.h + generated source tables,3/2,1,[]
+compiled_event,4205,DS-TU05,DS-TU05,[5],True,Source/CompositionPolicy.h + generated source tables,3/2,2,[]
+compiled_event,4206,DS-TU06,DS-TU06,[5],True,Source/CompositionPolicy.h + generated source tables,1/2,3,[]
+compiled_event,4207,DS-TU07,DS-TU07,[5],True,Source/CompositionPolicy.h + generated source tables,1/2,3,[]
+compiled_event,4208,DS-TU08,DS-TU08,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,4,[]
+compiled_event,4209,DS-TU09,DS-TU09,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,4,[]
+compiled_event,4210,DS-TU10,DS-TU10,[5],True,Source/CompositionPolicy.h + generated source tables,5/8,3,[]
+compiled_event,4211,DS-TU11,DS-TU11,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,3,[]
+compiled_event,4212,DS-TU12,DS-TU12,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,3,[]
+compiled_event,4213,DS-TU13,DS-TU13,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,3,[]
+compiled_event,4214,DS-TU14,DS-TU14,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_event,4215,DS-TU15,DS-TU15,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,2,[]
+compiled_event,4216,DS-TU16,DS-TU16,[5],True,Source/CompositionPolicy.h + generated source tables,5/4,4,[]
+compiled_event,4217,DS-TU17,DS-TU17,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_event,4218,DS-TU18,DS-TU18,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_event,4219,DS-TU19,DS-TU19,[5],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_event,4220,DS-TU20,DS-TU20,[5],True,Source/CompositionPolicy.h + generated source tables,1/2,1,[]
+compiled_event,4221,DS-TU21,DS-TU21,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_event,4222,DS-TU22,DS-TU22,[5],True,Source/CompositionPolicy.h + generated source tables,3/4,2,[]
+compiled_event,4223,DS-TU23,DS-TU23,[5],True,Source/CompositionPolicy.h + generated source tables,1/2,2,[]
+compiled_event,4224,DS-TU24,DS-TU24,[5],True,Source/CompositionPolicy.h + generated source tables,1/2,2,[]
+compiled_event,4225,DS-TU25,DS-TU25,[5],True,Source/CompositionPolicy.h + generated source tables,1/2,2,[]
+compiled_event,4226,DS-TU26,DS-TU26,[5],True,Source/CompositionPolicy.h + generated source tables,1/4,3,[]
+compiled_event,4227,DS-TU27,DS-TU27,[5],True,Source/CompositionPolicy.h + generated source tables,1/4,2,[]
+compiled_event,4228,DS-TU28,DS-TU28,[5],True,Source/CompositionPolicy.h + generated source tables,1/4,1,[]
+compiled_event,3004,JC-M004,JC-M004,[5],True,Source/CompositionPolicy.h + generated source tables,7/8,3,[]
+compiled_lead,4401,DS-HM01,DS-HM01,[5],True,Source/CompositionPolicy.h + generated source tables,3,8,[]
+compiled_lead,4405,DS-HM05,DS-HM05,[5],True,Source/CompositionPolicy.h + generated source tables,4,5,[]
+compiled_lead,4410,DS-HM10,DS-HM10,[5],True,Source/CompositionPolicy.h + generated source tables,3,6,[]
+compiled_lead,4417,DS-HM17,DS-HM17,[5],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_sequence,93001,JG-Q-001,JG-Q-001,[6],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,93002,JG-Q-002,JG-Q-002,[6],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_sequence,93007,JG-Q-007,JG-Q-007,[6],True,Source/CompositionPolicy.h + generated source tables,5/16,5,[]
+compiled_sequence,93008,JG-Q-008,JG-Q-008,[6],True,Source/CompositionPolicy.h + generated source tables,7/8,5,[]
+compiled_sequence,93009,JG-Q-009,JG-Q-009,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_sequence,93010,JG-Q-010,JG-Q-010,[6],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_sequence,93011,JG-Q-011,JG-Q-011,[6],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,93013,JG-Q-013,JG-Q-013,[6],True,Source/CompositionPolicy.h + generated source tables,3/4,5,[]
+compiled_sequence,93014,JG-Q-014,JG-Q-014,[6],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_sequence,93016,JG-Q-016,JG-Q-016,[6],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_sequence,93020,JG-Q-020,JG-Q-020,[6],True,Source/CompositionPolicy.h + generated source tables,2,12,[]
+compiled_sequence,93022,JG-Q-022,JG-Q-022,[6],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_event,94001,JG-TU-001,JG-TU-001,[6],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_event,94003,JG-TU-003,JG-TU-003,[6],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_event,94004,JG-TU-004,JG-TU-004,[6],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_event,94005,JG-TU-005,JG-TU-005,[6],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_event,94006,JG-TU-006,JG-TU-006,[6],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_event,94007,JG-TU-007,JG-TU-007,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_event,94008,JG-TU-008,JG-TU-008,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_event,94009,JG-TU-009,JG-TU-009,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_event,94013,JG-TU-013,JG-TU-013,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_event,94015,JG-TU-015,JG-TU-015,[6],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_event,94017,JG-TU-017,JG-TU-017,[6],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_event,94018,JG-TU-018,JG-TU-018,[6],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_event,94019,JG-TU-019,JG-TU-019,[6],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_event,94020,JG-TU-020,JG-TU-020,[6],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_event,94021,JG-TU-021,JG-TU-021,[6],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_lead,95001,JG-M-001,JG-M-001,[6],True,Source/CompositionPolicy.h + generated source tables,8,19,[]
+compiled_lead,95003,JG-M-003,JG-M-003,[6],True,Source/CompositionPolicy.h + generated source tables,4,8,[]
+compiled_lead,95006,JG-M-006,JG-M-006,[6],True,Source/CompositionPolicy.h + generated source tables,6,14,[]
+compiled_lead,95008,JG-M-008,JG-M-008,[6],True,Source/CompositionPolicy.h + generated source tables,6,10,[]
+compiled_lead,95009,JG-M-009,JG-M-009,[6],True,Source/CompositionPolicy.h + generated source tables,6,17,[]
+compiled_lead,95011,JG-M-011,JG-M-011,[6],True,Source/CompositionPolicy.h + generated source tables,6,12,[]
+compiled_lead,95012,JG-M-012,JG-M-012,[6],True,Source/CompositionPolicy.h + generated source tables,8,17,[]
+compiled_lead,95014,JG-M-014,JG-M-014,[6],True,Source/CompositionPolicy.h + generated source tables,8,14,[]
+compiled_lead,95015,JG-M-015,JG-M-015,[6],True,Source/CompositionPolicy.h + generated source tables,8,14,[]
+compiled_lead,95017,JG-M-017,JG-M-017,[6],True,Source/CompositionPolicy.h + generated source tables,6,10,[]
+compiled_lead,95021,JG-M-021,JG-M-021,[6],True,Source/CompositionPolicy.h + generated source tables,6,10,[]
+compiled_lead,95024,JG-M-024,JG-M-024,[6],True,Source/CompositionPolicy.h + generated source tables,8,4,[]
+compiled_lead,95026,JG-M-026,JG-M-026,[6],True,Source/CompositionPolicy.h + generated source tables,8,11,[]
+compiled_lead,95028,JG-M-028,JG-M-028,[6],True,Source/CompositionPolicy.h + generated source tables,4,5,[]
+compiled_lead,95030,JG-M-030,JG-M-030,[6],True,Source/CompositionPolicy.h + generated source tables,6,12,[]
+compiled_lead,95032,JG-M-032,JG-M-032,[6],True,Source/CompositionPolicy.h + generated source tables,3,15,[]
+compiled_layer,91011,JG-R-001,JG-R-001,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91013,JG-R-001,JG-R-001,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91023,JG-R-002,JG-R-002,[6],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,91031,JG-R-003,JG-R-003,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91033,JG-R-003,JG-R-003,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91041,JG-R-004,JG-R-004,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91043,JG-R-004,JG-R-004,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91063,JG-R-006,JG-R-006,[6],True,Source/CompositionPolicy.h + generated source tables,7/8,3,[]
+compiled_layer,91081,JG-R-008,JG-R-008,[6],True,Source/CompositionPolicy.h + generated source tables,5/8,2,[]
+compiled_layer,91083,JG-R-008,JG-R-008,[6],True,Source/CompositionPolicy.h + generated source tables,5/8,2,[]
+compiled_layer,91093,JG-R-009,JG-R-009,[6],True,Source/CompositionPolicy.h + generated source tables,11/8,4,[]
+compiled_layer,91120,JG-R-012,JG-R-012,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,91121,JG-R-012,JG-R-012,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,91122,JG-R-012,JG-R-012,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,91130,JG-R-013,JG-R-013,[6],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_layer,91131,JG-R-013,JG-R-013,[6],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_layer,91132,JG-R-013,JG-R-013,[6],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_layer,91143,JG-R-014,JG-R-014,[6],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,91180,JG-R-018,JG-R-018,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91181,JG-R-018,JG-R-018,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91190,JG-R-019,JG-R-019,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,91191,JG-R-019,JG-R-019,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,91192,JG-R-019,JG-R-019,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,91201,JG-R-020,JG-R-020,[6],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_layer,91213,JG-R-021,JG-R-021,[6],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_layer,91220,JG-R-022,JG-R-022,[6],True,Source/CompositionPolicy.h + generated source tables,4,3,[]
+compiled_layer,91230,JG-R-023,JG-R-023,[6],True,Source/CompositionPolicy.h + generated source tables,8,4,[]
+compiled_layer,91240,JG-R-024,JG-R-024,[6],True,Source/CompositionPolicy.h + generated source tables,8,1,[]
+compiled_layer,91242,JG-R-024,JG-R-024,[6],True,Source/CompositionPolicy.h + generated source tables,8,1,[]
+compiled_layer,91261,JG-R-026,JG-R-026,[6],True,Source/CompositionPolicy.h + generated source tables,3/2,3,[]
+compiled_layer,91263,JG-R-026,JG-R-026,[6],True,Source/CompositionPolicy.h + generated source tables,3/2,3,[]
+compiled_layer,91271,JG-R-027,JG-R-027,[6],True,Source/CompositionPolicy.h + generated source tables,3/2,3,[]
+compiled_layer,91273,JG-R-027,JG-R-027,[6],True,Source/CompositionPolicy.h + generated source tables,3/2,3,[]
+compiled_layer,91291,JG-R-029,JG-R-029,[6],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,91293,JG-R-029,JG-R-029,[6],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,91303,JG-R-030,JG-R-030,[6],True,Source/CompositionPolicy.h + generated source tables,4,16,[]
+compiled_layer,91313,JG-R-031,JG-R-031,[6],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,91321,JG-R-032,JG-R-032,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,91333,JG-R-033,JG-R-033,[6],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,91343,JG-R-034,JG-R-034,[6],True,Source/CompositionPolicy.h + generated source tables,4,8,[]
+compiled_layer,91360,JG-R-036,JG-R-036,[6],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,91361,JG-R-036,JG-R-036,[6],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,91362,JG-R-036,JG-R-036,[6],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,92003,JG-B-003,JG-B-003,[6],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,92007,JG-B-007,JG-B-007,[6],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,92008,JG-B-008,JG-B-008,[6],True,Source/CompositionPolicy.h + generated source tables,4,2,[]
+compiled_layer,92009,JG-B-009,JG-B-009,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,92010,JG-B-010,JG-B-010,[6],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,92011,JG-B-011,JG-B-011,[6],True,Source/CompositionPolicy.h + generated source tables,7/8,4,[]
+compiled_layer,92012,JG-B-012,JG-B-012,[6],True,Source/CompositionPolicy.h + generated source tables,5/8,2,[]
+compiled_layer,92013,JG-B-013,JG-B-013,[6],True,Source/CompositionPolicy.h + generated source tables,11/8,4,[]
+compiled_layer,92015,JG-B-015,JG-B-015,[6],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,92016,JG-B-016,JG-B-016,[6],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_layer,92020,JG-B-020,JG-B-020,[6],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,92021,JG-B-021,JG-B-021,[6],True,Source/CompositionPolicy.h + generated source tables,4,4,[]
+compiled_layer,92022,JG-B-022,JG-B-022,[6],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,92023,JG-B-023,JG-B-023,[6],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_layer,92024,JG-B-024,JG-B-024,[6],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_motif,95004,,,[6],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,95018,,,[6],True,Source/CompositionPolicy.h + generated source tables,5/4,3,[]
+compiled_motif,95027,,,[6],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_layer,101010,HS-R01,HS-R01,[8],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,101020,HS-R02,HS-R02,[8],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,101022,HS-R02,HS-R02,[8],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,101032,HS-R03,HS-R03,[8],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,101065,HS-R06,HS-R06,[8],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_layer,101083,HS-R08,HS-R08,[8],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,101081,HS-R08,HS-R08,[8],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,101093,HS-R09,HS-R09,[8],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,101111,HS-R11,HS-R11,[8],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,101135,HS-R13,HS-R13,[8],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,101144,HS-R14,HS-R14,[8],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,101154,HS-R15,HS-R15,[8],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_layer,101165,HS-R16,HS-R16,[8],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,101174,HS-R17,HS-R17,[8],True,Source/CompositionPolicy.h + generated source tables,4,30,[]
+compiled_layer,101193,HS-R19,HS-R19,[8],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,101203,HS-R20,HS-R20,[8],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_layer,101211,HS-R21,HS-R21,[8],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,101223,HS-R22,HS-R22,[8],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_layer,101244,HS-R24,HS-R24,[8],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_layer,101261,HS-R26,HS-R26,[8],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,101273,HS-R27,HS-R27,[8],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,101283,HS-R28,HS-R28,[8],True,Source/CompositionPolicy.h + generated source tables,4,15,[]
+compiled_layer,101293,HS-R29,HS-R29,[8],True,Source/CompositionPolicy.h + generated source tables,5/4,2,[]
+compiled_layer,101313,HS-R31,HS-R31,[8],True,Source/CompositionPolicy.h + generated source tables,7/8,3,[]
+compiled_layer,101344,HS-R34,HS-R34,[8],True,Source/CompositionPolicy.h + generated source tables,5/8,5,[]
+compiled_layer,101355,HS-R35,HS-R35,[8],True,Source/CompositionPolicy.h + generated source tables,3,3,[]
+compiled_layer,101362,HS-R36,HS-R36,[8],True,Source/CompositionPolicy.h + generated source tables,2,2,[]
+compiled_layer,101374,HS-R37,HS-R37,[8],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_motif,102001,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,102002,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,102004,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,102005,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,102006,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102007,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,102008,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,102009,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,102010,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,102011,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102012,,,[8],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,102013,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,102014,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102015,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,102016,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102017,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,102019,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,102020,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_motif,102021,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,102023,,,[8],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,102024,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,102025,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,102026,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102027,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102028,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,4,[]
+compiled_motif,102029,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,102031,,,[8],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_layer,111010,XM-R01,XM-R01,[9],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,111020,XM-R02,XM-R02,[9],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,111022,XM-R02,XM-R02,[9],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,111032,XM-R03,XM-R03,[9],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,111042,XM-R04,XM-R04,[9],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,111075,XM-R07,XM-R07,[9],True,Source/CompositionPolicy.h + generated source tables,5/8,2,[]
+compiled_layer,111084,XM-R08,XM-R08,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111094,XM-R09,XM-R09,[9],True,Source/CompositionPolicy.h + generated source tables,3/8,3,[]
+compiled_layer,111104,XM-R10,XM-R10,[9],True,Source/CompositionPolicy.h + generated source tables,5/8,5,[]
+compiled_layer,111115,XM-R11,XM-R11,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111125,XM-R12,XM-R12,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111134,XM-R13,XM-R13,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111144,XM-R14,XM-R14,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111154,XM-R15,XM-R15,[9],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_layer,111164,XM-R16,XM-R16,[9],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_layer,111191,XM-R19,XM-R19,[9],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,111213,XM-R21,XM-R21,[9],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,111223,XM-R22,XM-R22,[9],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_layer,111221,XM-R22,XM-R22,[9],True,Source/CompositionPolicy.h + generated source tables,3/4,2,[]
+compiled_layer,111233,XM-R23,XM-R23,[9],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,111231,XM-R23,XM-R23,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111242,XM-R24,XM-R24,[9],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,111244,XM-R24,XM-R24,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,111251,XM-R25,XM-R25,[9],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_layer,111281,XM-R28,XM-R28,[9],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,111301,XM-R30,XM-R30,[9],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_layer,111311,XM-R31,XM-R31,[9],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,111312,XM-R31,XM-R31,[9],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,111333,XM-R33,XM-R33,[9],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_layer,111343,XM-R34,XM-R34,[9],True,Source/CompositionPolicy.h + generated source tables,2,24,[]
+compiled_layer,111363,XM-R36,XM-R36,[9],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,113001,XM-M01,XM-M01,[9],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_layer,113004,XM-M04,XM-M04,[9],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_layer,113005,XM-M05,XM-M05,[9],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_motif,112007,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,112008,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,112009,,,[9],True,Source/CompositionPolicy.h + generated source tables,3,7,[]
+compiled_motif,112010,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_motif,112011,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,112012,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,112013,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,112016,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,112017,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,112018,,,[9],True,Source/CompositionPolicy.h + generated source tables,3/2,5,[]
+compiled_motif,112019,,,[9],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,112022,,,[9],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,112025,,,[9],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_motif,112026,,,[9],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_motif,112027,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,112028,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,112029,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,112030,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,112031,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,112032,,,[9],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_layer,121010,AM-R01,AM-R01,[11],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,121022,AM-R02,AM-R02,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121020,AM-R02,AM-R02,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121040,AM-R04,AM-R04,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121052,AM-R05,AM-R05,[11],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,121084,AM-R08,AM-R08,[11],True,Source/CompositionPolicy.h + generated source tables,2,5,[]
+compiled_layer,121094,AM-R09,AM-R09,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121093,AM-R09,AM-R09,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121101,AM-R10,AM-R10,[11],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,121102,AM-R10,AM-R10,[11],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,121114,AM-R11,AM-R11,[11],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,121124,AM-R12,AM-R12,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121133,AM-R13,AM-R13,[11],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,121134,AM-R13,AM-R13,[11],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_layer,121141,AM-R14,AM-R14,[11],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_layer,121154,AM-R15,AM-R15,[11],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_layer,121161,AM-R16,AM-R16,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121193,AM-R19,AM-R19,[11],True,Source/CompositionPolicy.h + generated source tables,3/4,1,[]
+compiled_layer,121191,AM-R19,AM-R19,[11],True,Source/CompositionPolicy.h + generated source tables,3/4,2,[]
+compiled_layer,121204,AM-R20,AM-R20,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121202,AM-R20,AM-R20,[11],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,121214,AM-R21,AM-R21,[11],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_layer,121224,AM-R22,AM-R22,[11],True,Source/CompositionPolicy.h + generated source tables,5/8,5,[]
+compiled_layer,121233,AM-R23,AM-R23,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121231,AM-R23,AM-R23,[11],True,Source/CompositionPolicy.h + generated source tables,1,1,[]
+compiled_layer,121263,AM-R26,AM-R26,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121261,AM-R26,AM-R26,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121281,AM-R28,AM-R28,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121282,AM-R28,AM-R28,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121291,AM-R29,AM-R29,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121293,AM-R29,AM-R29,[11],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_layer,121303,AM-R30,AM-R30,[11],True,Source/CompositionPolicy.h + generated source tables,1,12,[]
+compiled_layer,121323,AM-R32,AM-R32,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121332,AM-R33,AM-R33,[11],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,121370,AM-R37,AM-R37,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121372,AM-R37,AM-R37,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121381,AM-R38,AM-R38,[11],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,121390,AM-R39,AM-R39,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121392,AM-R39,AM-R39,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121594,AM-R09,AM-R09,[11],True,Source/CompositionPolicy.h + generated source tables,1,8,[]
+compiled_layer,121593,AM-R09,AM-R09,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121633,AM-R13,AM-R13,[11],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_layer,121634,AM-R13,AM-R13,[11],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_layer,121654,AM-R15,AM-R15,[11],True,Source/CompositionPolicy.h + generated source tables,1,16,[]
+compiled_layer,121522,AM-R02,AM-R02,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121520,AM-R02,AM-R02,[11],True,Source/CompositionPolicy.h + generated source tables,4,1,[]
+compiled_layer,121510,AM-R01,AM-R01,[11],True,Source/CompositionPolicy.h + generated source tables,2,1,[]
+compiled_layer,121552,AM-R05,AM-R05,[11],True,Source/CompositionPolicy.h + generated source tables,2,3,[]
+compiled_layer,121614,AM-R11,AM-R11,[11],True,Source/CompositionPolicy.h + generated source tables,2,16,[]
+compiled_layer,121763,AM-R26,AM-R26,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,121761,AM-R26,AM-R26,[11],True,Source/CompositionPolicy.h + generated source tables,1,2,[]
+compiled_layer,123014,AM-M14,AM-M14,[11],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_layer,123017,AM-M17,AM-M17,[11],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_motif,122001,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122002,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122003,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,122004,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122005,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122006,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122007,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122009,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,122010,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122011,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,3,[]
+compiled_motif,122012,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,4,[]
+compiled_motif,122013,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122016,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,7,[]
+compiled_motif,122018,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,122019,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,122020,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,8,[]
+compiled_motif,122021,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122022,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,7,[]
+compiled_motif,122023,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122024,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122025,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,5,[]
+compiled_motif,122026,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122028,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122029,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+compiled_motif,122030,,,[11],True,Source/CompositionPolicy.h + generated source tables,2,6,[]
+compiled_motif,122031,,,[11],True,Source/CompositionPolicy.h + generated source tables,1,6,[]
+piano,1,OC-P01,OC-P01,[],True,Source/OrchestralColours.generated.h,2,5,[]
+piano,2,OC-P02a,OC-P02a,[],True,Source/OrchestralColours.generated.h,1,10,[]
+piano,3,OC-P02a,OC-P02a,[],True,Source/OrchestralColours.generated.h,1,10,[]
+piano,4,OC-P02b,OC-P02b,[],True,Source/OrchestralColours.generated.h,1,8,[]
+piano,5,OC-P03,OC-P03,[],True,Source/OrchestralColours.generated.h,1,4,[]
+piano,6,OC-P04,OC-P04,[],True,Source/OrchestralColours.generated.h,2,18,[]
+piano,7,OC-P04,OC-P04,[],True,Source/OrchestralColours.generated.h,2,18,[]
+piano,8,OC-P05,OC-P05,[],True,Source/OrchestralColours.generated.h,5/8,5,[]
+piano,9,OC-P06,OC-P06,[],True,Source/OrchestralColours.generated.h,1/2,3,[]
+piano,10,OC-P07,OC-P07,[],True,Source/OrchestralColours.generated.h,2,2,[]
+piano,11,OC-P08,OC-P08,[],True,Source/OrchestralColours.generated.h,1,3,[]
+brass,1,OC-B01,OC-B01,[1],True,Source/OrchestralColours.generated.h,8,2,[]
+brass,2,OC-B01,OC-B01,[1],True,Source/OrchestralColours.generated.h,8,2,[]
+brass,3,OC-B01,OC-B01,[8],True,Source/OrchestralColours.generated.h,8,13,[]
+brass,4,OC-B01,OC-B01,[11],True,Source/OrchestralColours.generated.h,8,23,[]
+brass,5,OC-B02,OC-B02,[11],True,Source/OrchestralColours.generated.h,8,5,[]
+brass,6,OC-B02,OC-B02,[11],True,Source/OrchestralColours.generated.h,8,5,[]
+brass,7,OC-B03,OC-B03,[8],True,Source/OrchestralColours.generated.h,4,67,[]
+brass,8,OC-B03,OC-B03,[9],True,Source/OrchestralColours.generated.h,4,68,[]
+brass,9,OC-B04,OC-B04,[11],True,Source/OrchestralColours.generated.h,8,72,[]
+brass,10,OC-B05,OC-B05,[3],True,Source/OrchestralColours.generated.h,8,64,[]
+brass,11,OC-B05,OC-B05,[8],True,Source/OrchestralColours.generated.h,8,64,[]
+brass,12,OC-B06,OC-B06,[2],True,Source/OrchestralColours.generated.h,8,18,[]
+brass,13,OC-B07,OC-B07,[11],True,Source/OrchestralColours.generated.h,8,176,[]
+brass,14,OC-B07,OC-B07,[9],True,Source/OrchestralColours.generated.h,4,88,[]
+brass,15,OC-B08,OC-B08,[6],True,Source/OrchestralColours.generated.h,6,20,[]
+brass,16,OC-B08,OC-B08,[6],True,Source/OrchestralColours.generated.h,6,13,[]
+brass,17,OC-B01,OC-B01,[0],True,Source/OrchestralColours.generated.h,1,4,[]

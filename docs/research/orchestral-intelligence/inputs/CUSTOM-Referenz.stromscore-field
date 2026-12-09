@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CUSTOM_LIBRARY version="1" ppq="960" active="0">
+  <FAVORITE name="Moll-Major7">
+    <MATERIAL version="1" id="1b43a65f6b0984c3" sourceSignature="459e9ad80bd399b9"
+              x="0.07999999821186066" y="0.02999999932944775" z="0.0" seed="23"
+              seedReference="23" heard="5" heardChords="1" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="1" genre="0" custom="0"
+                      harmony="30001" borrowed="30001" pad="1" bass="1" arp="0" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="1" source="30001" custom="0" customContent="0">
+        <CHORD root="0" type="5" bars="8" bass="0"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+      <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="2" kind="2" source="2" content="9a624500c542ef43" rhythm="0"/>
+      <ROLE output="3" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="4" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="5" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="6" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="7" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="8" kind="0" source="0" content="0" rhythm="0"/>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Moll6">
+    <MATERIAL version="1" id="e7bf1d1ceb08cc84" sourceSignature="203b048ba4f6b800"
+              x="0.239999994635582" y="0.1000000014901161" z="0.0" seed="23"
+              seedReference="23" heard="5" heardChords="1" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="1" genre="0" custom="0"
+                      harmony="30002" borrowed="30002" pad="1" bass="1" arp="0" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="1" source="30002" custom="0" customContent="0">
+        <CHORD root="0" type="14" bars="8" bass="0"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+      <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="2" kind="2" source="2" content="9a624500c542ef43" rhythm="1"/>
+      <ROLE output="3" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="4" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="5" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="6" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="7" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="8" kind="0" source="0" content="0" rhythm="0"/>
+    </MATERIAL>
+  </FAVORITE>
+  <FIELD name="M6.2 gespeicherte Farbstimmen">
+    <MORPH version="2" fingerprint="4c7caa1e58c5c6e6" harmonic="1">
+      <EDGE from="0" to="1" id="a2df8088ba490ec4">
+        <STOCK bass="0" pad="0"/>
+        <STOCK bass="0" pad="0"/>
+        <STOCK bass="0" pad="0"/>
+        <HARMONY root="0" type="5" bars="8" bass="0" family="0" first="0" last="2"/>
+      </EDGE>
+    </MORPH>
+    <POINT name="Moll-Major7" x="0.1000000014901161" y="0.1000000014901161"
+           manual="0">
+      <MATERIAL version="1" id="1b43a65f6b0984c3" sourceSignature="459e9ad80bd399b9"
+                x="0.07999999821186066" y="0.02999999932944775" z="0.0" seed="23"
+                seedReference="23" heard="5" heardChords="1" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="1" genre="0" custom="0"
+                        harmony="30001" borrowed="30001" pad="1" bass="1" arp="0" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="1" source="30001" custom="0" customContent="0">
+          <CHORD root="0" type="5" bars="8" bass="0"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+        <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="2" kind="2" source="2" content="9a624500c542ef43" rhythm="0"/>
+        <ROLE output="3" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="4" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="5" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="6" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="7" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="8" kind="0" source="0" content="0" rhythm="0"/>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Moll6" x="0.8999999761581421" y="0.1000000014901161" manual="0">
+      <MATERIAL version="1" id="e7bf1d1ceb08cc84" sourceSignature="203b048ba4f6b800"
+                x="0.239999994635582" y="0.1000000014901161" z="0.0" seed="23"
+                seedReference="23" heard="5" heardChords="1" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="1" genre="0" custom="0"
+                        harmony="30002" borrowed="30002" pad="1" bass="1" arp="0" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="1" source="30002" custom="0" customContent="0">
+          <CHORD root="0" type="14" bars="8" bass="0"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+        <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="2" kind="2" source="2" content="9a624500c542ef43" rhythm="1"/>
+        <ROLE output="3" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="4" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="5" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="6" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="7" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="8" kind="0" source="0" content="0" rhythm="0"/>
+      </MATERIAL>
+    </POINT>
+  </FIELD>
+</CUSTOM_LIBRARY>

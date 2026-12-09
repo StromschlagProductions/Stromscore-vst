@@ -1,0 +1,24 @@
+{
+  "runtime": "97f5f0fa5e8e28baf62a5bd980ec05e08fb87039",
+  "reference": "7cc193ab4adeb78dd85800859315c9c42b115061",
+  "source_tree": "1964d2fbf844a1b07169fcac34d530fa9ad01b40",
+  "data_tree": "837884a7314af85ad6f3326b69a38e8d8090241a",
+  "runtime_diff": "empty",
+  "probe": "Standalone analysis link of unchanged P2 library; no plugin build",
+  "hashes": {
+    "Source/OrchestralColoursAdapter.h": "e53cc820935f68cd716c8275be8242ea7c2ef5943942c8b60aa83ce87e0d6baf",
+    "Source/ScoreEngine.h": "e13cf5e1beb37c40eb814bb924f23494108bb0e90e2430e2862d5ee824f7594a",
+    "Source/CompositionPolicy.h": "4928768a41610baedb8d07108f7c3ba166c89e1d15b1caa856d079b7dab09736",
+    "Source/LiveProcessor.inc": "7c9e725d42c846eb72b7ea564dec0228c964a15e4e98d82e84de57719ee7442c",
+    "Source/Articulation.h": "746c718e381ea13d6253b3c0c9fc38a470437d4feb903d0c967348bf778550f7",
+    "Source/ArticulationState.h": "6348c6bc3330afacd67ab96e2a63c28f66b71ffc229eb0f13ee3e07284e2bb72",
+    "Source/ChordDisposition.h": "9c8150756f7fbbccd97090a021d9be2fa7596e31f2ea3b95f75fcacc7cd7b84d",
+    "Source/CustomIdentityAdapter.h": "5af5af483c1749246aead4703f87897e28134189d3bc418ad30b8babf1adfcfe",
+    "Source/MaterialDevelopment.h": "ddeedbad18752430ca41a2b090f2a9b8a11e2f7f7ff55b7537e8852dc845f967"
+  },
+  "executables": {
+    "/workspace/work/oi-diagnostics/ProductionProbe": "a888284645a9b06b1a87f024c5c31285d04cac82b9a7706bbd77ef9b099bc720",
+    "/workspace/work/build-oc/Stromscore_artefacts/Release/libStromscore_SharedCode.a": "222708cac32a25ccb4db4dd153f5b474c12146b5d4ee9b1a2956f8c62333e140"
+  },
+  "private_live_observation": "Public local observation API only; no client or remote commands; no descriptor/token stored in research data."
+}

@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CUSTOM_LIBRARY version="1" ppq="960" active="0">
+  <FAVORITE name="Punkt 1">
+    <MATERIAL version="1" id="ea090ee7254629fc" sourceSignature="8f68e3bfe6ba07c7"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="506" heardChords="8" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="0" genre="0" custom="0"
+                      harmony="1012" borrowed="1012" pad="3" bass="5" arp="1" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="0" source="1012" custom="0" customContent="0">
+        <CHORD root="0" type="2" bars="2" bass="-1"/>
+        <CHORD root="3" type="2" bars="2" bass="-1"/>
+        <CHORD root="6" type="2" bars="2" bass="-1"/>
+        <CHORD root="9" type="0" bars="2" bass="-1"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="1" kind="1" source="4" content="9a65a900c545cf06" rhythm="0"/>
+      <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="3" kind="2" source="6" content="9a624900c542f60f" rhythm="0"/>
+      <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+      <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+      <ROLE output="8" kind="11" source="0" content="c04a75f837267137" rhythm="0"/>
+      <MOTIF voice="1" identity="c04a75f837267137" source="0" origin="60"
+             legato="1" performed="0" cycle="0">
+        <NOTE at="0" duration="960" interval="0" velocity="89"/>
+        <NOTE at="960" duration="960" interval="-5" velocity="83"/>
+        <NOTE at="1920" duration="960" interval="4" velocity="83"/>
+        <NOTE at="2880" duration="960" interval="7" velocity="83"/>
+        <NOTE at="3840" duration="3840" interval="4" velocity="83"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 2">
+    <MATERIAL version="1" id="c434d902dfea493d" sourceSignature="65166966b910f548"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="506" heardChords="3" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="1" genre="0" custom="0"
+                      harmony="30013" borrowed="30013" pad="2" bass="3" arp="0" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="1" source="30013" custom="0" customContent="0">
+        <CHORD root="0" type="5" bars="4" bass="0"/>
+        <CHORD root="1" type="5" bars="4" bass="1"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="1" kind="1" source="3" content="9a65ac00c545d41f" rhythm="0"/>
+      <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="3" kind="2" source="4" content="9a624b00c542f975" rhythm="0"/>
+      <ROLE output="4" kind="7" source="13" content="9a6c6e00c54b8973" rhythm="13"/>
+      <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+      <ROLE output="8" kind="11" source="7" content="3aaa845815038149" rhythm="0"/>
+      <MOTIF voice="1" identity="3aaa845815038149" source="7" origin="67"
+             legato="1" performed="0" cycle="3840">
+        <NOTE at="0" duration="480" interval="0" velocity="89"/>
+        <NOTE at="480" duration="480" interval="5" velocity="83"/>
+        <NOTE at="960" duration="480" interval="4" velocity="83"/>
+        <NOTE at="1440" duration="480" interval="5" velocity="83"/>
+        <NOTE at="1920" duration="480" interval="0" velocity="83"/>
+        <NOTE at="2400" duration="480" interval="5" velocity="83"/>
+        <NOTE at="2880" duration="480" interval="4" velocity="83"/>
+        <NOTE at="3360" duration="480" interval="5" velocity="83"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 3">
+    <MATERIAL version="1" id="f80c9fd0d721d5f8" sourceSignature="c644783dc6f46c83"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="351" heardChords="254" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="2" genre="0" custom="0"
+                      harmony="70035" borrowed="70035" pad="0" bass="0" arp="0" group="14"
+                      layer0="0" layer1="80140" layer2="0" layer3="81011" layer4="80630"
+                      layer5="0" layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="2" source="70035" custom="0" customContent="0">
+        <CHORD root="0" type="1" bars="1" bass="0"/>
+        <CHORD root="1" type="1" bars="1" bass="1"/>
+        <CHORD root="2" type="1" bars="1" bass="2"/>
+        <CHORD root="3" type="1" bars="1" bass="3"/>
+        <CHORD root="4" type="1" bars="1" bass="4"/>
+        <CHORD root="5" type="1" bars="1" bass="5"/>
+        <CHORD root="6" type="1" bars="1" bass="6"/>
+        <CHORD root="7" type="1" bars="1" bass="7"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="13" source="70035" content="99a00400c3d351bb"
+            rhythm="0"/>
+      <ROLE output="1" kind="8" source="80140" content="d7aefd895b33387b"
+            rhythm="0"/>
+      <ROLE output="2" kind="13" source="70035" content="99a00400c3d351bb"
+            rhythm="0"/>
+      <ROLE output="3" kind="8" source="81011" content="3fa7221a92ecc66f"
+            rhythm="0"/>
+      <ROLE output="4" kind="8" source="80630" content="ff295382f421733"
+            rhythm="0"/>
+      <ROLE output="5" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="8" kind="11" source="82034" content="99ba6300c411741e"
+            rhythm="0"/>
+      <MOTIF voice="1" identity="78776d338a6aa6ea" source="82034" origin="73"
+             legato="1" performed="0" cycle="3840">
+        <NOTE at="0" duration="1920" interval="0" velocity="89"/>
+        <NOTE at="1920" duration="1920" interval="-13" velocity="83"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 4">
+    <MATERIAL version="1" id="19812d81cf705f8e" sourceSignature="c48db40b8791b564"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="506" heardChords="192" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="3" genre="0" custom="0"
+                      harmony="40019" borrowed="40019" pad="0" bass="4" arp="1" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="3" source="40019" custom="0" customContent="0">
+        <CHORD root="0" type="1" bars="1" bass="0"/>
+        <CHORD root="9" type="0" bars="1" bass="1"/>
+        <CHORD root="3" type="0" bars="1" bass="3"/>
+        <CHORD root="0" type="0" bars="1" bass="4"/>
+        <CHORD root="6" type="1" bars="1" bass="6"/>
+        <CHORD root="3" type="0" bars="1" bass="7"/>
+        <CHORD root="9" type="1" bars="1" bass="9"/>
+        <CHORD root="6" type="0" bars="1" bass="10"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="1" kind="7" source="4" content="645756f23d5465dc" rhythm="4"/>
+      <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="3" kind="2" source="5" content="9a624a00c542f7c2" rhythm="0"/>
+      <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+      <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+      <ROLE output="8" kind="11" source="0" content="dfccfbfe94404dda" rhythm="0"/>
+      <MOTIF voice="1" identity="dfccfbfe94404dda" source="0" origin="64"
+             legato="1" performed="0" cycle="0">
+        <NOTE at="0" duration="960" interval="0" velocity="89"/>
+        <NOTE at="960" duration="960" interval="-4" velocity="83"/>
+        <NOTE at="1920" duration="960" interval="3" velocity="83"/>
+        <NOTE at="2880" duration="960" interval="8" velocity="83"/>
+        <NOTE at="3840" duration="3840" interval="6" velocity="83"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 5">
+    <MATERIAL version="1" id="f1fe3fd3b6e322ec" sourceSignature="19ff3f3300984421"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="501" heardChords="15" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="4" genre="0" custom="0"
+                      harmony="50011" borrowed="50011" pad="1" bass="1" arp="1" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="4" source="50011" custom="0" customContent="0">
+        <CHORD root="0" type="19" bars="2" bass="0"/>
+        <CHORD root="2" type="8" bars="2" bass="2"/>
+        <CHORD root="7" type="22" bars="2" bass="7"/>
+        <CHORD root="7" type="4" bars="2" bass="7"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+      <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="2" kind="2" source="2" content="9a624500c542ef43" rhythm="0"/>
+      <ROLE output="3" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+      <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+      <ROLE output="8" kind="11" source="0" content="a5a08f655634634e" rhythm="0"/>
+      <MOTIF voice="1" identity="a5a08f655634634e" source="0" origin="60"
+             legato="1" performed="0" cycle="0">
+        <NOTE at="0" duration="720" interval="0" velocity="89"/>
+        <NOTE at="720" duration="240" interval="3" velocity="83"/>
+        <NOTE at="960" duration="960" interval="2" velocity="83"/>
+        <NOTE at="1920" duration="1920" interval="0" velocity="83"/>
+        <NOTE at="3840" duration="3840" interval="2" velocity="83"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 6">
+    <MATERIAL version="1" id="a03e82bf63c2538" sourceSignature="85a842113263079e"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="505" heardChords="8" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="4227" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="5" genre="0" custom="0"
+                      harmony="60024" borrowed="60024" pad="1" bass="0" arp="0" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="4117" sequence1="1021"
+                      sequence2="1021"/>
+      <HARMONY_LOCK profile="5" source="60024" custom="0" customContent="0">
+        <CHORD root="0" type="1" bars="2" bass="-1"/>
+        <CHORD root="8" type="0" bars="2" bass="-1"/>
+        <CHORD root="5" type="1" bars="2" bass="-1"/>
+        <CHORD root="2" type="23" bars="2" bass="-1"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+      <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="3" kind="9" source="4117" content="ed4a247f999783d3"
+            rhythm="0"/>
+      <ROLE output="4" kind="9" source="1021" content="4217eef194151f8" rhythm="0"/>
+      <ROLE output="5" kind="10" source="4227" content="55e53ad97d8f816d"
+            rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="9" source="1021" content="4217eef194151f8" rhythm="0"/>
+      <ROLE output="8" kind="11" source="0" content="ff0414a72d0f74f9" rhythm="0"/>
+      <MOTIF voice="1" identity="ff0414a72d0f74f9" source="0" origin="67"
+             legato="1" performed="0" cycle="0">
+        <NOTE at="0" duration="720" interval="0" velocity="89"/>
+        <NOTE at="720" duration="240" interval="-7" velocity="83"/>
+        <NOTE at="960" duration="960" interval="-12" velocity="83"/>
+        <NOTE at="1920" duration="1920" interval="0" velocity="83"/>
+        <NOTE at="3840" duration="3840" interval="5" velocity="83"/>
+      </MOTIF>
+      <MOTIF voice="2" identity="17b1eb9fb972317c" source="4227" origin="79"
+             legato="1" performed="0" cycle="960">
+        <NOTE at="0" duration="240" interval="0" velocity="100"/>
+        <NOTE at="240" duration="720" interval="5" velocity="100"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 7">
+    <MATERIAL version="1" id="bf55c6a5de3c6c60" sourceSignature="80d41a3852462fa7"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="255" heardChords="2" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="94005" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="6" genre="0" custom="0"
+                      harmony="90008" borrowed="90008" pad="0" bass="0" arp="1" group="0"
+                      layer0="91180" layer1="91321" layer2="0" layer3="92012" layer4="0"
+                      layer5="0" layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="6" source="90008" custom="0" customContent="0">
+        <CHORD root="0" type="4" bars="1" bass="0"/>
+        <CHORD root="6" type="4" bars="1" bass="6"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="8" source="91180" content="1f80e6dad89e0689"
+            rhythm="0"/>
+      <ROLE output="1" kind="8" source="91321" content="71bdedacf898acad"
+            rhythm="0"/>
+      <ROLE output="2" kind="13" source="90008" content="99d9fd00c435d3d6"
+            rhythm="0"/>
+      <ROLE output="3" kind="8" source="92012" content="92ee475f21a12fe1"
+            rhythm="0"/>
+      <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+      <ROLE output="5" kind="10" source="94005" content="99eaaa00c460999a"
+            rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+      <ROLE output="8" kind="0" source="0" content="0" rhythm="0"/>
+      <MOTIF voice="2" identity="5f4092b244b6ba27" source="94005" origin="48"
+             legato="1" performed="0" cycle="7680">
+        <NOTE at="960" duration="480" interval="0" velocity="76"/>
+        <NOTE at="1440" duration="1440" interval="6" velocity="66"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FAVORITE name="Punkt 8">
+    <MATERIAL version="1" id="9abdcf16beea9084" sourceSignature="7d4b6fd02908381"
+              x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+              seed="0" seedReference="0" heard="506" heardChords="16" explicitStyles="0"
+              explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+              event0="0" event1="0">
+      <INTERPRETATION customContent="0" version="1" profile="7" genre="1" custom="0"
+                      harmony="2011" borrowed="2011" pad="2" bass="14" arp="5" group="0"
+                      layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                      layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                      sequence2="0"/>
+      <HARMONY_LOCK profile="7" source="2011" custom="0" customContent="0">
+        <CHORD root="0" type="5" bars="2" bass="-1"/>
+        <CHORD root="7" type="4" bars="1" bass="-1"/>
+        <CHORD root="0" type="5" bars="1" bass="-1"/>
+        <CHORD root="8" type="2" bars="2" bass="-1"/>
+        <CHORD root="7" type="4" bars="2" bass="-1"/>
+      </HARMONY_LOCK>
+      <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="1" kind="1" source="3" content="9a65ac00c545d41f" rhythm="0"/>
+      <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+      <ROLE output="3" kind="2" source="15" content="9a625000c54301f4" rhythm="0"/>
+      <ROLE output="4" kind="3" source="6" content="9a5ee700c54019b2" rhythm="0"/>
+      <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+      <ROLE output="7" kind="6" source="1" content="9a6fde00c54e7d9a" rhythm="0"/>
+      <ROLE output="8" kind="11" source="0" content="133b69190885933" rhythm="0"/>
+      <MOTIF voice="0" identity="a16009755f317dbe" source="0" origin="72"
+             legato="1" performed="1" cycle="3840">
+        <NOTE at="0" duration="480" interval="0" velocity="91"/>
+        <NOTE at="480" duration="720" interval="0" velocity="85"/>
+        <NOTE at="960" duration="720" interval="-5" velocity="91"/>
+        <NOTE at="1440" duration="480" interval="0" velocity="85"/>
+        <NOTE at="1920" duration="480" interval="0" velocity="91"/>
+        <NOTE at="2400" duration="720" interval="0" velocity="85"/>
+        <NOTE at="2880" duration="720" interval="-5" velocity="91"/>
+        <NOTE at="3360" duration="720" interval="-1" velocity="85"/>
+      </MOTIF>
+      <MOTIF voice="1" identity="133b69190885933" source="0" origin="67" legato="1"
+             performed="0" cycle="0">
+        <NOTE at="0" duration="720" interval="0" velocity="89"/>
+        <NOTE at="720" duration="240" interval="5" velocity="83"/>
+        <NOTE at="960" duration="960" interval="8" velocity="83"/>
+        <NOTE at="1920" duration="1920" interval="5" velocity="83"/>
+        <NOTE at="3840" duration="3840" interval="0" velocity="83"/>
+      </MOTIF>
+    </MATERIAL>
+  </FAVORITE>
+  <FIELD name="Best of &#183; Test">
+    <POINT name="Punkt 1" x="0.1000000014901161" y="0.2000000029802322"
+           manual="0">
+      <MATERIAL version="1" id="ea090ee7254629fc" sourceSignature="8f68e3bfe6ba07c7"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="506" heardChords="8" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="0" genre="0" custom="0"
+                        harmony="1012" borrowed="1012" pad="3" bass="5" arp="1" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="0" source="1012" custom="0" customContent="0">
+          <CHORD root="0" type="2" bars="2" bass="-1"/>
+          <CHORD root="3" type="2" bars="2" bass="-1"/>
+          <CHORD root="6" type="2" bars="2" bass="-1"/>
+          <CHORD root="9" type="0" bars="2" bass="-1"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="1" kind="1" source="4" content="9a65a900c545cf06" rhythm="0"/>
+        <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="3" kind="2" source="6" content="9a624900c542f60f" rhythm="0"/>
+        <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+        <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+        <ROLE output="8" kind="11" source="0" content="c04a75f837267137" rhythm="0"/>
+        <MOTIF voice="1" identity="c04a75f837267137" source="0" origin="60"
+               legato="1" performed="0" cycle="0">
+          <NOTE at="0" duration="960" interval="0" velocity="89"/>
+          <NOTE at="960" duration="960" interval="-5" velocity="83"/>
+          <NOTE at="1920" duration="960" interval="4" velocity="83"/>
+          <NOTE at="2880" duration="960" interval="7" velocity="83"/>
+          <NOTE at="3840" duration="3840" interval="4" velocity="83"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 2" x="0.3666666746139526" y="0.2000000029802322"
+           manual="0">
+      <MATERIAL version="1" id="c434d902dfea493d" sourceSignature="65166966b910f548"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="506" heardChords="3" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="1" genre="0" custom="0"
+                        harmony="30013" borrowed="30013" pad="2" bass="3" arp="0" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="1" source="30013" custom="0" customContent="0">
+          <CHORD root="0" type="5" bars="4" bass="0"/>
+          <CHORD root="1" type="5" bars="4" bass="1"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="1" kind="1" source="3" content="9a65ac00c545d41f" rhythm="0"/>
+        <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="3" kind="2" source="4" content="9a624b00c542f975" rhythm="0"/>
+        <ROLE output="4" kind="7" source="13" content="9a6c6e00c54b8973" rhythm="13"/>
+        <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+        <ROLE output="8" kind="11" source="7" content="3aaa845815038149" rhythm="0"/>
+        <MOTIF voice="1" identity="3aaa845815038149" source="7" origin="67"
+               legato="1" performed="0" cycle="3840">
+          <NOTE at="0" duration="480" interval="0" velocity="89"/>
+          <NOTE at="480" duration="480" interval="5" velocity="83"/>
+          <NOTE at="960" duration="480" interval="4" velocity="83"/>
+          <NOTE at="1440" duration="480" interval="5" velocity="83"/>
+          <NOTE at="1920" duration="480" interval="0" velocity="83"/>
+          <NOTE at="2400" duration="480" interval="5" velocity="83"/>
+          <NOTE at="2880" duration="480" interval="4" velocity="83"/>
+          <NOTE at="3360" duration="480" interval="5" velocity="83"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 3" x="0.6333333849906921" y="0.2000000029802322"
+           manual="0">
+      <MATERIAL version="1" id="f80c9fd0d721d5f8" sourceSignature="c644783dc6f46c83"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="351" heardChords="254" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="2" genre="0" custom="0"
+                        harmony="70035" borrowed="70035" pad="0" bass="0" arp="0" group="14"
+                        layer0="0" layer1="80140" layer2="0" layer3="81011" layer4="80630"
+                        layer5="0" layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="2" source="70035" custom="0" customContent="0">
+          <CHORD root="0" type="1" bars="1" bass="0"/>
+          <CHORD root="1" type="1" bars="1" bass="1"/>
+          <CHORD root="2" type="1" bars="1" bass="2"/>
+          <CHORD root="3" type="1" bars="1" bass="3"/>
+          <CHORD root="4" type="1" bars="1" bass="4"/>
+          <CHORD root="5" type="1" bars="1" bass="5"/>
+          <CHORD root="6" type="1" bars="1" bass="6"/>
+          <CHORD root="7" type="1" bars="1" bass="7"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="13" source="70035" content="99a00400c3d351bb"
+              rhythm="0"/>
+        <ROLE output="1" kind="8" source="80140" content="d7aefd895b33387b"
+              rhythm="0"/>
+        <ROLE output="2" kind="13" source="70035" content="99a00400c3d351bb"
+              rhythm="0"/>
+        <ROLE output="3" kind="8" source="81011" content="3fa7221a92ecc66f"
+              rhythm="0"/>
+        <ROLE output="4" kind="8" source="80630" content="ff295382f421733"
+              rhythm="0"/>
+        <ROLE output="5" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="8" kind="11" source="82034" content="99ba6300c411741e"
+              rhythm="0"/>
+        <MOTIF voice="1" identity="78776d338a6aa6ea" source="82034" origin="73"
+               legato="1" performed="0" cycle="3840">
+          <NOTE at="0" duration="1920" interval="0" velocity="89"/>
+          <NOTE at="1920" duration="1920" interval="-13" velocity="83"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 4" x="0.9000000357627869" y="0.2000000029802322"
+           manual="0">
+      <MATERIAL version="1" id="19812d81cf705f8e" sourceSignature="c48db40b8791b564"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="506" heardChords="192" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="3" genre="0" custom="0"
+                        harmony="40019" borrowed="40019" pad="0" bass="4" arp="1" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="3" source="40019" custom="0" customContent="0">
+          <CHORD root="0" type="1" bars="1" bass="0"/>
+          <CHORD root="9" type="0" bars="1" bass="1"/>
+          <CHORD root="3" type="0" bars="1" bass="3"/>
+          <CHORD root="0" type="0" bars="1" bass="4"/>
+          <CHORD root="6" type="1" bars="1" bass="6"/>
+          <CHORD root="3" type="0" bars="1" bass="7"/>
+          <CHORD root="9" type="1" bars="1" bass="9"/>
+          <CHORD root="6" type="0" bars="1" bass="10"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="1" kind="7" source="4" content="645756f23d5465dc" rhythm="4"/>
+        <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="3" kind="2" source="5" content="9a624a00c542f7c2" rhythm="0"/>
+        <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+        <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+        <ROLE output="8" kind="11" source="0" content="dfccfbfe94404dda" rhythm="0"/>
+        <MOTIF voice="1" identity="dfccfbfe94404dda" source="0" origin="64"
+               legato="1" performed="0" cycle="0">
+          <NOTE at="0" duration="960" interval="0" velocity="89"/>
+          <NOTE at="960" duration="960" interval="-4" velocity="83"/>
+          <NOTE at="1920" duration="960" interval="3" velocity="83"/>
+          <NOTE at="2880" duration="960" interval="8" velocity="83"/>
+          <NOTE at="3840" duration="3840" interval="6" velocity="83"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 5" x="0.1000000014901161" y="0.800000011920929" manual="0">
+      <MATERIAL version="1" id="f1fe3fd3b6e322ec" sourceSignature="19ff3f3300984421"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="501" heardChords="15" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="4" genre="0" custom="0"
+                        harmony="50011" borrowed="50011" pad="1" bass="1" arp="1" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="4" source="50011" custom="0" customContent="0">
+          <CHORD root="0" type="19" bars="2" bass="0"/>
+          <CHORD root="2" type="8" bars="2" bass="2"/>
+          <CHORD root="7" type="22" bars="2" bass="7"/>
+          <CHORD root="7" type="4" bars="2" bass="7"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+        <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="2" kind="2" source="2" content="9a624500c542ef43" rhythm="0"/>
+        <ROLE output="3" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+        <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+        <ROLE output="8" kind="11" source="0" content="a5a08f655634634e" rhythm="0"/>
+        <MOTIF voice="1" identity="a5a08f655634634e" source="0" origin="60"
+               legato="1" performed="0" cycle="0">
+          <NOTE at="0" duration="720" interval="0" velocity="89"/>
+          <NOTE at="720" duration="240" interval="3" velocity="83"/>
+          <NOTE at="960" duration="960" interval="2" velocity="83"/>
+          <NOTE at="1920" duration="1920" interval="0" velocity="83"/>
+          <NOTE at="3840" duration="3840" interval="2" velocity="83"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 6" x="0.3666666746139526" y="0.800000011920929" manual="0">
+      <MATERIAL version="1" id="a03e82bf63c2538" sourceSignature="85a842113263079e"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="505" heardChords="8" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="4227" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="5" genre="0" custom="0"
+                        harmony="60024" borrowed="60024" pad="1" bass="0" arp="0" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="4117" sequence1="1021"
+                        sequence2="1021"/>
+        <HARMONY_LOCK profile="5" source="60024" custom="0" customContent="0">
+          <CHORD root="0" type="1" bars="2" bass="-1"/>
+          <CHORD root="8" type="0" bars="2" bass="-1"/>
+          <CHORD root="5" type="1" bars="2" bass="-1"/>
+          <CHORD root="2" type="23" bars="2" bass="-1"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="1" source="2" content="9a65ab00c545d26c" rhythm="0"/>
+        <ROLE output="1" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="3" kind="9" source="4117" content="ed4a247f999783d3"
+              rhythm="0"/>
+        <ROLE output="4" kind="9" source="1021" content="4217eef194151f8" rhythm="0"/>
+        <ROLE output="5" kind="10" source="4227" content="55e53ad97d8f816d"
+              rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="9" source="1021" content="4217eef194151f8" rhythm="0"/>
+        <ROLE output="8" kind="11" source="0" content="ff0414a72d0f74f9" rhythm="0"/>
+        <MOTIF voice="1" identity="ff0414a72d0f74f9" source="0" origin="67"
+               legato="1" performed="0" cycle="0">
+          <NOTE at="0" duration="720" interval="0" velocity="89"/>
+          <NOTE at="720" duration="240" interval="-7" velocity="83"/>
+          <NOTE at="960" duration="960" interval="-12" velocity="83"/>
+          <NOTE at="1920" duration="1920" interval="0" velocity="83"/>
+          <NOTE at="3840" duration="3840" interval="5" velocity="83"/>
+        </MOTIF>
+        <MOTIF voice="2" identity="17b1eb9fb972317c" source="4227" origin="79"
+               legato="1" performed="0" cycle="960">
+          <NOTE at="0" duration="240" interval="0" velocity="100"/>
+          <NOTE at="240" duration="720" interval="5" velocity="100"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 7" x="0.6333333849906921" y="0.800000011920929" manual="0">
+      <MATERIAL version="1" id="bf55c6a5de3c6c60" sourceSignature="80d41a3852462fa7"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="255" heardChords="2" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="94005" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="6" genre="0" custom="0"
+                        harmony="90008" borrowed="90008" pad="0" bass="0" arp="1" group="0"
+                        layer0="91180" layer1="91321" layer2="0" layer3="92012" layer4="0"
+                        layer5="0" layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="6" source="90008" custom="0" customContent="0">
+          <CHORD root="0" type="4" bars="1" bass="0"/>
+          <CHORD root="6" type="4" bars="1" bass="6"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="8" source="91180" content="1f80e6dad89e0689"
+              rhythm="0"/>
+        <ROLE output="1" kind="8" source="91321" content="71bdedacf898acad"
+              rhythm="0"/>
+        <ROLE output="2" kind="13" source="90008" content="99d9fd00c435d3d6"
+              rhythm="0"/>
+        <ROLE output="3" kind="8" source="92012" content="92ee475f21a12fe1"
+              rhythm="0"/>
+        <ROLE output="4" kind="3" source="2" content="9a5ee300c54012e6" rhythm="0"/>
+        <ROLE output="5" kind="10" source="94005" content="99eaaa00c460999a"
+              rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="5" source="0" content="9a734500c5516276" rhythm="0"/>
+        <ROLE output="8" kind="0" source="0" content="0" rhythm="0"/>
+        <MOTIF voice="2" identity="5f4092b244b6ba27" source="94005" origin="48"
+               legato="1" performed="0" cycle="7680">
+          <NOTE at="960" duration="480" interval="0" velocity="76"/>
+          <NOTE at="1440" duration="1440" interval="6" velocity="66"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+    <POINT name="Punkt 8" x="0.9000000357627869" y="0.800000011920929" manual="0">
+      <MATERIAL version="1" id="9abdcf16beea9084" sourceSignature="7d4b6fd02908381"
+                x="0.4000000059604645" y="0.7799999713897705" z="0.6499999761581421"
+                seed="0" seedReference="0" heard="506" heardChords="16" explicitStyles="0"
+                explicitArpPulse="0" motifSwing0="0.0" motifSwing1="0.0" motifSwing2="0.0"
+                event0="0" event1="0">
+        <INTERPRETATION customContent="0" version="1" profile="7" genre="1" custom="0"
+                        harmony="2011" borrowed="2011" pad="2" bass="14" arp="5" group="0"
+                        layer0="0" layer1="0" layer2="0" layer3="0" layer4="0" layer5="0"
+                        layer6="0" layer7="0" layer8="0" sequence0="0" sequence1="0"
+                        sequence2="0"/>
+        <HARMONY_LOCK profile="7" source="2011" custom="0" customContent="0">
+          <CHORD root="0" type="5" bars="2" bass="-1"/>
+          <CHORD root="7" type="4" bars="1" bass="-1"/>
+          <CHORD root="0" type="5" bars="1" bass="-1"/>
+          <CHORD root="8" type="2" bars="2" bass="-1"/>
+          <CHORD root="7" type="4" bars="2" bass="-1"/>
+        </HARMONY_LOCK>
+        <ROLE output="0" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="1" kind="1" source="3" content="9a65ac00c545d41f" rhythm="0"/>
+        <ROLE output="2" kind="0" source="0" content="0" rhythm="0"/>
+        <ROLE output="3" kind="2" source="15" content="9a625000c54301f4" rhythm="0"/>
+        <ROLE output="4" kind="3" source="6" content="9a5ee700c54019b2" rhythm="0"/>
+        <ROLE output="5" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="6" kind="4" source="0" content="9a76ab00c554459f" rhythm="0"/>
+        <ROLE output="7" kind="6" source="1" content="9a6fde00c54e7d9a" rhythm="0"/>
+        <ROLE output="8" kind="11" source="0" content="133b69190885933" rhythm="0"/>
+        <MOTIF voice="0" identity="a16009755f317dbe" source="0" origin="72"
+               legato="1" performed="1" cycle="3840">
+          <NOTE at="0" duration="480" interval="0" velocity="91"/>
+          <NOTE at="480" duration="720" interval="0" velocity="85"/>
+          <NOTE at="960" duration="720" interval="-5" velocity="91"/>
+          <NOTE at="1440" duration="480" interval="0" velocity="85"/>
+          <NOTE at="1920" duration="480" interval="0" velocity="91"/>
+          <NOTE at="2400" duration="720" interval="0" velocity="85"/>
+          <NOTE at="2880" duration="720" interval="-5" velocity="91"/>
+          <NOTE at="3360" duration="720" interval="-1" velocity="85"/>
+        </MOTIF>
+        <MOTIF voice="1" identity="133b69190885933" source="0" origin="67" legato="1"
+               performed="0" cycle="0">
+          <NOTE at="0" duration="720" interval="0" velocity="89"/>
+          <NOTE at="720" duration="240" interval="5" velocity="83"/>
+          <NOTE at="960" duration="960" interval="8" velocity="83"/>
+          <NOTE at="1920" duration="1920" interval="5" velocity="83"/>
+          <NOTE at="3840" duration="3840" interval="0" velocity="83"/>
+        </MOTIF>
+      </MATERIAL>
+    </POINT>
+  </FIELD>
+</CUSTOM_LIBRARY>

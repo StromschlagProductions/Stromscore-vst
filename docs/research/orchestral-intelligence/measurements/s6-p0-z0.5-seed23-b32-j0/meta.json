@@ -1,0 +1,29 @@
+{
+  "style": 6,
+  "path": 0,
+  "z": 0.5,
+  "seed": 23,
+  "bars": 32,
+  "jam": 0,
+  "case": "s6-p0-z0.5-seed23-b32-j0",
+  "unforced": true,
+  "command": [
+    "/workspace/work/oi-diagnostics/ProductionProbe",
+    "6",
+    "0",
+    "0.5",
+    "23",
+    "32",
+    "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/measurements/s6-p0-z0.5-seed23-b32-j0",
+    "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+    "0"
+  ],
+  "stdout": "natural processor observation completed 6 0 0.5 23\n",
+  "sr": 48000,
+  "block": 256,
+  "bpm": 100,
+  "key": 2,
+  "auto_articulations": true,
+  "density": 1,
+  "build_and_drive": false
+}

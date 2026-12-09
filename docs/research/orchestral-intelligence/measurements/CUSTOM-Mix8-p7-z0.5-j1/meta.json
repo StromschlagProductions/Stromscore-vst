@@ -1,0 +1,29 @@
+{
+  "case": "CUSTOM-Mix8-p7-z0.5-j1",
+  "style": 10,
+  "path": 7,
+  "z": 0.5,
+  "seed": 23,
+  "bars": 64,
+  "jam": 1,
+  "field": "CUSTOM-Mix8",
+  "command": [
+    "/workspace/work/oi-diagnostics/ProductionProbe",
+    "10",
+    "7",
+    "0.5",
+    "23",
+    "64",
+    "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/measurements/CUSTOM-Mix8-p7-z0.5-j1",
+    "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Mix8.stromscore-field",
+    "1"
+  ],
+  "stdout": "natural processor observation completed 10 7 0.5 23\n",
+  "sr": 48000,
+  "block": 256,
+  "bpm": 100,
+  "key": 2,
+  "auto_articulations": true,
+  "density": 1,
+  "unforced": true
+}

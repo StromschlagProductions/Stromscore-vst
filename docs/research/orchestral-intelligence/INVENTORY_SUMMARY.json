@@ -1,0 +1,42 @@
+{
+  "runtime": "97f5f0f",
+  "catalogue_templates": 602,
+  "chord_types": 95,
+  "effective_profile_pools": {
+    "Neutral": 48,
+    "John Barry": 46,
+    "Bernard Herrmann": 54,
+    "John Williams": 49,
+    "Ennio Morricone": 14,
+    "Dark Synth": 94,
+    "Jerry Goldsmith": 63,
+    "80s Pop-Rock": 39,
+    "Howard Shore": 78,
+    "X-MAS": 50,
+    "Cinematic Americana": 71
+  },
+  "counts_by_kind": {
+    "harmony": 602,
+    "figures": 227,
+    "motifs": 172,
+    "drums": 19,
+    "deferred_rhythm_lanes": 58,
+    "deferred_motifs": 16,
+    "rhythmic_twins": 12,
+    "rhythms": 25,
+    "sequences": 78,
+    "events": 16,
+    "leads": 16,
+    "compiled_motif": 150,
+    "compiled_layer": 227,
+    "compiled_sequence": 121,
+    "compiled_event": 44,
+    "compiled_lead": 20,
+    "piano": 11,
+    "brass": 17
+  },
+  "compiled_brass": 17,
+  "concrete_brass": 16,
+  "piano_variants": 11,
+  "note": "Counts mix distinct source granularities; compiled is not natural reachability. Shared template IDs counted once. Archived inventories remain historical."
+}
