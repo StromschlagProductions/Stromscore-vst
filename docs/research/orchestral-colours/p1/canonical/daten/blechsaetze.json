@@ -1,0 +1,1371 @@
+{
+ "saetze": [
+  {
+   "id": "OC-B01",
+   "traeger": "HORNS",
+   "name": "Warmer Hornchoral",
+   "quelle_rhythmus": "AM-R37",
+   "periode": 3840,
+   "formen": {
+    "voll": {
+     "beschreibung": "Vier Hörner tragen den Oberstimmensatz ohne Bass und übernehmen die Lange Fläche.",
+     "HORNS": {
+      "stimmen": 4,
+      "plan": [
+       [
+        "T",
+        "SUS"
+       ],
+       [
+        "S",
+        "N",
+        "SX",
+        "X",
+        "R"
+       ],
+       [
+        "Q",
+        "R"
+       ],
+       [
+        "R",
+        "Q",
+        "T"
+       ]
+      ],
+      "register": [
+       50,
+       72
+      ],
+      "zentrum": 61,
+      "gebunden": true,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 64,
+        "quelle": {
+         "id": "AM-R37",
+         "spur": "Lange Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 60,
+        "quelle": {
+         "id": "AM-R37",
+         "spur": "Lange Fläche",
+         "index": 1
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     }
+    },
+    "ergaenzung": {
+     "beschreibung": "Zwei Hörner nur mit Farbtönen (Terz/Sus und Septime/None/Sexte) neben einer weiterklingenden Fläche – keine Akkordverdopplung.",
+     "HORNS": {
+      "stimmen": 2,
+      "plan": [
+       [
+        "T",
+        "SUS"
+       ],
+       [
+        "S",
+        "N",
+        "SX",
+        "X",
+        "Q"
+       ]
+      ],
+      "register": [
+       52,
+       70
+      ],
+      "zentrum": 60,
+      "gebunden": true,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 64,
+        "quelle": {
+         "id": "AM-R37",
+         "spur": "Lange Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 60,
+        "quelle": {
+         "id": "AM-R37",
+         "spur": "Lange Fläche",
+         "index": 1
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     }
+    }
+   },
+   "schweigen": {
+    "TRUMPETS": "bewusst: warmer Satz ohne Glanzfarbe",
+    "LOW BRASS": "bewusst: der Streicherbass (R37 LB) bleibt; keine Celloverdopplung durch Posaunen"
+   },
+   "farbtraeger": "Terz/Sus und Septime/None/Sexte liegen immer in den Hörnern (beide Formen).",
+   "bindung": "Gleichbleibende Hornstimmen werden über Raster und Akkordwechsel physisch gehalten (keine Neuanschläge gemeinsamer Töne). Nicht über Phrasengrenzen.",
+   "atem": "Phrasen zu vier Takten: alle Hornstimmen enden 240 Ticks vor jeder Phrasengrenze (gemeinsamer Atem), danach Neuanschlag.",
+   "trompeten": "schweigen",
+   "low_brass": "schweigt; LB-Streicher bleibt Bassträger",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "LF für diesen Gedanken"
+     ],
+     "unabhaengig": [
+      "LB (R37)",
+      "HM/GS"
+     ]
+    },
+    "ergaenzung": {
+     "ersetzt": [],
+     "unabhaengig": [
+      "LF/KF bleibt Akkordträger",
+      "LB",
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "Grand-Brass-ähnlicher Hornträger mit eingebauter tieferer Tuba: dann entfällt zusätzliches LOW BRASS ohnehin; die eingebaute Unteroktave verdoppelt die Hornstimmen eine Oktave tiefer – in der Vollform nur verwenden, wenn der LB-Streicherbass ruht, sonst Thematic-/Foundations-Hörner.",
+   "xy": {
+    "x": [
+     0.45,
+     0.95
+    ],
+    "y": [
+     0.15,
+     0.65
+    ]
+   },
+   "unruhe": "0–0,4 bevorzugt; keine Schwelle.",
+   "empfohlene_harmonien": [
+    "AM-H42",
+    "AM-H40",
+    "AM-H43",
+    "AM-H08",
+    "HS-H41 (Ergänzung neben HS-R11-Puls)",
+    "JB-H04/JB-H03 (Ergänzung, Barry)",
+    "XM-H18"
+   ],
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel (R37)."
+  },
+  {
+   "id": "OC-B02",
+   "traeger": "HORNS",
+   "name": "Lyrischer Hornruf",
+   "quelle_rhythmus": "AM-R34",
+   "periode": 7680,
+   "formen": {
+    "voll": {
+     "beschreibung": "Ein Hornruf (zwei Hörner unisono, eine MIDI-Stimme) übernimmt den vollständigen Blechruf AM-R34.",
+     "HORNS": {
+      "stimmen": 1,
+      "linie": [
+       {
+        "basis": "A*",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "A*",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "A*",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "A3",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "A*",
+        "oktave": 0,
+        "diatonisch": 0
+       }
+      ],
+      "register": [
+       50,
+       74
+      ],
+      "ganzfigur_oktave": "kleinste Verschiebung, bei der alle Rufnoten in 50–74 liegen; einmal je Ruf festgelegt",
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 104,
+        "quelle": {
+         "id": "AM-R34",
+         "spur": "Stich",
+         "index": 0
+        },
+        "tonfunktion_quelle": "A*"
+       },
+       {
+        "at": 720,
+        "dauer": 240,
+        "quell_dauer": 240,
+        "vel": 90,
+        "quelle": {
+         "id": "AM-R34",
+         "spur": "Stich",
+         "index": 1
+        },
+        "tonfunktion_quelle": "A*"
+       },
+       {
+        "at": 960,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 100,
+        "quelle": {
+         "id": "AM-R34",
+         "spur": "Stich",
+         "index": 2
+        },
+        "tonfunktion_quelle": "A*"
+       },
+       {
+        "at": 3840,
+        "dauer": 1440,
+        "quell_dauer": 1440,
+        "vel": 96,
+        "quelle": {
+         "id": "AM-R34",
+         "spur": "Stich",
+         "index": 3
+        },
+        "tonfunktion_quelle": "A3"
+       },
+       {
+        "at": 5760,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 88,
+        "quelle": {
+         "id": "AM-R34",
+         "spur": "Stich",
+         "index": 4
+        },
+        "tonfunktion_quelle": "A*"
+       }
+      ]
+     }
+    }
+   },
+   "schweigen": {
+    "TRUMPETS": "in P1 nicht als Träger: feste Short-Marcato-Artikulation kann die Dauern 4–6 Sechzehntel nicht halten (Trompetenträger → P2 mit Long/Legato)",
+    "LOW BRASS": "bewusst"
+   },
+   "farbtraeger": "einstimmig: A* und A3 des aktuellen Quellvoicings; Farbtöne bleiben im Streichersatz.",
+   "bindung": "keine (getrennte Rufe); Tonwiederholung A* wird neu angestoßen (Quelle kurz–kurz–lang).",
+   "atem": "zwischen den Rufen (Schritt 8–16 und 22–24) natürlich vorhanden.",
+   "platzierung": "Ein Ruf (zwei Takte) je harmonischem Gedanken, höchstens einmal je vier Takte. Mit HM nur in einer HM-Pause von mindestens zwei Takten.",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "zurückgestellte ST-Spur AM-R34 (wird nicht in den festen ST-Trigger gequetscht)"
+     ],
+     "unabhaengig": [
+      "KF/LB (z. B. AM-R28)",
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "Thematic Horns Long oder Grand Brass als Hornträger möglich; Legato-Patches sind monophon und erst mit P2-Artikulationsvertrag zulässig.",
+   "xy": {
+    "x": [
+     0.35,
+     0.95
+    ],
+    "y": [
+     0.45,
+     0.95
+    ]
+   },
+   "unruhe": "unabhängig.",
+   "empfohlene_harmonien": [
+    "AM-H60",
+    "AM-H61",
+    "AM-H69"
+   ],
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel; Ton beim Einsatz gegen das Quellvoicing aufgelöst."
+  },
+  {
+   "id": "OC-B03",
+   "traeger": "TRUMPETS",
+   "name": "Punktierte Trompetengeste",
+   "quelle_rhythmus": "HS-R26",
+   "periode": 3840,
+   "formen": {
+    "voll": {
+     "beschreibung": "Trompeten spielen die ganze punktierte Figur als Dreiklang; Hörner übernehmen den Haltewert, Low Brass stützt 1 und 3.",
+     "TRUMPETS": {
+      "stimmen": 3,
+      "plan": [
+       [
+        "R"
+       ],
+       [
+        "T",
+        "SUS",
+        "N"
+       ],
+       [
+        "Q",
+        "R"
+       ]
+      ],
+      "register": [
+       60,
+       81
+      ],
+      "zentrum": 71,
+      "gebunden": false,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "quell_dauer": 720,
+        "vel": 100,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 720,
+        "dauer": 240,
+        "quell_dauer": 240,
+        "vel": 76,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 1
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 960,
+        "dauer": 480,
+        "quell_dauer": 960,
+        "vel": 92,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 2
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 480,
+        "quell_dauer": 1920,
+        "vel": 86,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 3
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     },
+     "HORNS": {
+      "stimmen": 2,
+      "plan": [
+       [
+        "T",
+        "SUS"
+       ],
+       [
+        "S",
+        "N",
+        "SX",
+        "X",
+        "Q"
+       ]
+      ],
+      "register": [
+       52,
+       70
+      ],
+      "zentrum": 60,
+      "gebunden": true,
+      "angriffe": [
+       {
+        "at": 960,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 92,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 2
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 86,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 3
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     },
+     "LOW BRASS": {
+      "stimmen": 1,
+      "bass": true,
+      "register": [
+       28,
+       48
+      ],
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 720,
+        "quell_dauer": 720,
+        "vel": 100,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 86,
+        "quelle": {
+         "id": "HS-R26",
+         "spur": "Kurze Fläche",
+         "index": 3
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     }
+    }
+   },
+   "schweigen": {},
+   "farbtraeger": "Terz in Trompeten und Hörnern; Septime/None (falls vorhanden) nur in den Hörnern. Drumspur von HS-R26 bleibt zurückgestellt und wird nicht aktiviert.",
+   "bindung": "Hörner binden gleichbleibende Töne von Schritt 4 zu Schritt 8.",
+   "atem": "Trompeten kurz; Hörner atmen in den 4 Sechzehnteln vor jeder Takteins nicht → Hornnoten enden an der Taktgrenze, neue Figur setzt neu an.",
+   "haltewert": "Feste Short-Marcato-Trompeten: Haltewerte (Schritt 0: 720, Schritt 8: 1920 Ticks) werden auf 480 Ticks gekürzt; den Haltewert ab Schritt 4/8 tragen die Hörner (Long). Einsatzrhythmus vollständig erhalten.",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "KF (101261) für diesen Gedanken"
+     ],
+     "unabhaengig": [
+      "LB-Streicher (Low Brass verstärkt nur 1 und 3 im Einklang)",
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "Bei Grand-Brass-Hörnern (mit Tuba-Unteroktave) entfällt die Low-Brass-Stütze.",
+   "xy": {
+    "x": [
+     0.5,
+     1.0
+    ],
+    "y": [
+     0.5,
+     1.0
+    ]
+   },
+   "unruhe": "unabhängig.",
+   "empfohlene_harmonien": [
+    "HS-H44",
+    "HS-H57",
+    "HS-H59",
+    "HS-H71",
+    "XM-H49",
+    "AM-H61"
+   ],
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel (HS-R26)."
+  },
+  {
+   "id": "OC-B04",
+   "traeger": "LOW BRASS",
+   "name": "Rhythmischer Teilakkord",
+   "quelle_rhythmus": "AM-R29",
+   "periode": 3840,
+   "formen": {
+    "voll": {
+     "beschreibung": "Trompeten setzen nur die drei Akzente der 3+3+2-Gruppen als Zweiklang; Low Brass übernimmt den Kurzen Bass; Streicher-KF spielt weiter alle Achtel.",
+     "TRUMPETS": {
+      "stimmen": 2,
+      "plan": [
+       [
+        "T",
+        "SUS"
+       ],
+       [
+        "Q",
+        "R"
+       ]
+      ],
+      "register": [
+       62,
+       81
+      ],
+      "zentrum": 71,
+      "gebunden": false,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 96,
+        "quelle": {
+         "id": "AM-R29",
+         "spur": "Kurze Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1440,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 92,
+        "quelle": {
+         "id": "AM-R29",
+         "spur": "Kurze Fläche",
+         "index": 3
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 2880,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 90,
+        "quelle": {
+         "id": "AM-R29",
+         "spur": "Kurze Fläche",
+         "index": 6
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     },
+     "LOW BRASS": {
+      "stimmen": 1,
+      "bass_linie": [
+       {
+        "basis": "B",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "B",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "Q",
+        "oktave": 0,
+        "diatonisch": 0
+       }
+      ],
+      "register": [
+       28,
+       52
+      ],
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 96,
+        "quelle": {
+         "id": "AM-R29",
+         "spur": "Kurzer Bass",
+         "index": 0
+        },
+        "tonfunktion_quelle": "B"
+       },
+       {
+        "at": 1440,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 90,
+        "quelle": {
+         "id": "AM-R29",
+         "spur": "Kurzer Bass",
+         "index": 1
+        },
+        "tonfunktion_quelle": "B"
+       },
+       {
+        "at": 2880,
+        "dauer": 480,
+        "quell_dauer": 480,
+        "vel": 88,
+        "quelle": {
+         "id": "AM-R29",
+         "spur": "Kurzer Bass",
+         "index": 2
+        },
+        "tonfunktion_quelle": "Q"
+       }
+      ]
+     }
+    }
+   },
+   "schweigen": {
+    "HORNS": "bewusst: Atem für folgende Choral-/Kulminationsgedanken; keine Mittelstimmen-Verdopplung der KF-Achtel"
+   },
+   "farbtraeger": "Vollständiger Akkord bleibt in der Streicher-KF; Trompeten tragen Terz (bzw. Sus) und Quinte als Glanz.",
+   "bindung": "keine.",
+   "atem": "Trompeten kurz, Pausen von 4 bzw. 2 Sechzehnteln.",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "KB (Kurzer Bass aus AM-R29)"
+     ],
+     "unabhaengig": [
+      "KF (AM-R29 vollständig)",
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "nicht verwenden (kurze Akzente, Low Brass ist eigener Bassträger).",
+   "xy": {
+    "x": [
+     0.25,
+     0.6
+    ],
+    "y": [
+     0.65,
+     1.0
+    ]
+   },
+   "unruhe": "unabhängig.",
+   "empfohlene_harmonien": [
+    "AM-H58",
+    "AM-H56",
+    "AM-H59",
+    "AM-H63"
+   ],
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel (AM-R29). Low-Brass-Ton Q: nächstgelegene Quinte über dem Bass."
+  },
+  {
+   "id": "OC-B05",
+   "traeger": "LOW BRASS",
+   "name": "Tiefer Bläserblock",
+   "quelle_rhythmus": "JW-R46",
+   "periode": 7680,
+   "formen": {
+    "voll": {
+     "beschreibung": "Low Brass trägt allein einen vierstimmigen tiefen Block in Halben (Forschungsraster „KF (Blech)“).",
+     "LOW BRASS": {
+      "stimmen": 4,
+      "bass": true,
+      "plan": [
+       [
+        "Q",
+        "R"
+       ],
+       [
+        "R",
+        "Q"
+       ],
+       [
+        "T",
+        "SUS"
+       ]
+      ],
+      "register": [
+       43,
+       62
+      ],
+      "zentrum": 52,
+      "gebunden": false,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 80,
+        "quelle": {
+         "id": "JW-R46",
+         "spur": "KF",
+         "index": 0
+        },
+        "tonfunktion_quelle": "X"
+       },
+       {
+        "at": 1920,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 80,
+        "quelle": {
+         "id": "JW-R46",
+         "spur": "KF",
+         "index": 1
+        },
+        "tonfunktion_quelle": "X"
+       },
+       {
+        "at": 3840,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 80,
+        "quelle": {
+         "id": "JW-R46",
+         "spur": "KF",
+         "index": 2
+        },
+        "tonfunktion_quelle": "X"
+       },
+       {
+        "at": 5760,
+        "dauer": 1920,
+        "quell_dauer": 1920,
+        "vel": 80,
+        "quelle": {
+         "id": "JW-R46",
+         "spur": "KF",
+         "index": 3
+        },
+        "tonfunktion_quelle": "X"
+       }
+      ]
+     }
+    }
+   },
+   "schweigen": {
+    "HORNS": "bewusst: Schwere ohne Glanz; Hörner nur bei ausdrücklichem Steigerungsgedanken (nicht Teil dieses Satzes)",
+    "TRUMPETS": "bewusst"
+   },
+   "farbtraeger": "Terz im obersten Low-Brass-Ton; Grundton und Quinte darunter, Bass unten.",
+   "bindung": "keine: Halbe Noten werden als Schwerpunkte neu angesetzt (Quellraster X-------X-------).",
+   "atem": "Note-off und Note-on am selben Tick; Atem nach jedem zweiten Takt (letzte Halbe −240 Ticks).",
+   "stich": "Die ST-Spur von JW-R46 bleibt fester, nicht transponierter Stich-Trigger und gehört nicht zum Blechsatz.",
+   "velocity": "Forschungsraster ohne Velocity; Akzent X → 80 (eigene Festlegung E).",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "KF",
+      "LB für diesen Gedanken (Low Brass trägt Bass und Akkord)"
+     ],
+     "unabhaengig": [
+      "ST",
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "Grand Brass ist kein Ersatz: es ist eine Hornfarbe mit Tuba-Unteroktave, kein vierstimmiges Posaunenfundament.",
+   "xy": {
+    "x": [
+     0.0,
+     0.4
+    ],
+    "y": [
+     0.55,
+     1.0
+    ]
+   },
+   "unruhe": "0–0,4 bevorzugt.",
+   "empfohlene_harmonien": [
+    "JW-H56",
+    "HS-H06",
+    "AM-H54"
+   ],
+   "harmonische_voraussetzung": "langsamer harmonischer Rhythmus (Quelle)."
+  },
+  {
+   "id": "OC-B06",
+   "traeger": "TRUMPETS",
+   "name": "Bedrohlicher geschichteter Klang",
+   "quelle_rhythmus": "HE-R18",
+   "periode": 15360,
+   "formen": {
+    "voll": {
+     "beschreibung": "Low Brass hält die untere Komponente (Cm) samt Bass mit versetzter Atmung; Trompeten setzen die obere Komponente (F♯m) vereinzelt im Raster HE-R18.",
+     "LOW BRASS": {
+      "stimmen": 4,
+      "komponente": "unten",
+      "halte_plan": {
+       "B": [
+        4
+       ],
+       "K-unten-1": [
+        2,
+        6
+       ],
+       "K-unten-2": [
+        3,
+        7
+       ],
+       "K-unten-3": [
+        5
+       ]
+      },
+      "velocity": 46,
+      "register": [
+       24,
+       60
+      ]
+     },
+     "TRUMPETS": {
+      "stimmen": 1,
+      "komponente": "oben",
+      "linie": [
+       {
+        "basis": "K-oben-3",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "K-oben-2",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "K-oben-1",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "K-oben-2",
+        "oktave": 0,
+        "diatonisch": 0
+       }
+      ],
+      "angriffe": [
+       {
+        "at": 1440,
+        "dauer": 240,
+        "quell_dauer": 240,
+        "vel": 66,
+        "quelle": {
+         "id": "HE-R18",
+         "spur": "TU",
+         "index": 0
+        },
+        "tonfunktion_quelle": "x"
+       },
+       {
+        "at": 6240,
+        "dauer": 240,
+        "quell_dauer": 240,
+        "vel": 66,
+        "quelle": {
+         "id": "HE-R18",
+         "spur": "TU",
+         "index": 1
+        },
+        "tonfunktion_quelle": "x"
+       },
+       {
+        "at": 8400,
+        "dauer": 240,
+        "quell_dauer": 240,
+        "vel": 66,
+        "quelle": {
+         "id": "HE-R18",
+         "spur": "TU",
+         "index": 2
+        },
+        "tonfunktion_quelle": "x"
+       },
+       {
+        "at": 14640,
+        "dauer": 240,
+        "quell_dauer": 240,
+        "vel": 66,
+        "quelle": {
+         "id": "HE-R18",
+         "spur": "TU",
+         "index": 3
+        },
+        "tonfunktion_quelle": "x"
+       }
+      ]
+     }
+    }
+   },
+   "schweigen": {
+    "HORNS": "bewusst: zwei klar getrennte Schichten (Quelle: Abstand > 1 Oktave)"
+   },
+   "farbtraeger": "Polychord: untere Komponente C–E♭–G vollständig in Low Brass, obere Komponente F♯–A–C♯ vollständig in den Trompeten (über die vier Einsätze verteilt).",
+   "bindung": "Low-Brass-Stimmen halten bis zu ihrem Atem; versetzt, damit die untere Komponente nie vollständig verschwindet.",
+   "atem": "je Stimme 240 Ticks vor den Takten 2/3/4/5/6/7 (versetzt, siehe halte_plan); längste Haltekette 4 Takte.",
+   "register_hinweis": "Obere Komponente in Quelllage MIDI 78–85 (F♯5–C♯6 wissenschaftlich; STROMSCORE-Anzeige F♯4–C♯5). Am tatsächlichen Trompetenpatch zu prüfen (P); keine Oktavfaltung als Reparatur.",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "LF (untere Komponente)",
+      "LB (Bass C2)",
+      "TU (obere Komponente vereinzelt)"
+     ],
+     "unabhaengig": [
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "nicht verwenden.",
+   "xy": {
+    "x": [
+     0.0,
+     0.35
+    ],
+    "y": [
+     0.1,
+     0.5
+    ]
+   },
+   "unruhe": "Quelle Z 0,65; Eignung 0,4–1,0; keine Schwelle.",
+   "empfohlene_harmonien": [
+    "HE-H51"
+   ],
+   "harmonische_voraussetzung": "getrennte Komponenten (HarmonicLayerBinding upper_root/upper_notes); obere Schicht setzt nie mit der unteren ein."
+  },
+  {
+   "id": "OC-B07",
+   "traeger": "HORNS",
+   "name": "Hymnische Kulmination",
+   "quelle_rhythmus": "AM-R38",
+   "periode": 3840,
+   "formen": {
+    "voll": {
+     "beschreibung": "Hörner tragen den Viertelchoral, Trompeten markieren 1 und 3 als Zweiklang, Low Brass führt den Choralbass mit Posaunen-Halben.",
+     "HORNS": {
+      "stimmen": 3,
+      "plan": [
+       [
+        "T",
+        "SUS"
+       ],
+       [
+        "Q",
+        "R"
+       ],
+       [
+        "S",
+        "N",
+        "SX",
+        "X",
+        "R"
+       ]
+      ],
+      "register": [
+       52,
+       72
+      ],
+      "zentrum": 62,
+      "gebunden": false,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 72,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurze Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 960,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 62,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurze Fläche",
+         "index": 1
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 68,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurze Fläche",
+         "index": 2
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 2880,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 62,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurze Fläche",
+         "index": 3
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     },
+     "TRUMPETS": {
+      "stimmen": 2,
+      "plan": [
+       [
+        "R",
+        "Q"
+       ],
+       [
+        "T",
+        "SUS"
+       ]
+      ],
+      "register": [
+       64,
+       82
+      ],
+      "zentrum": 73,
+      "gebunden": false,
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "quell_dauer": 960,
+        "vel": 72,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurze Fläche",
+         "index": 0
+        },
+        "tonfunktion_quelle": "V"
+       },
+       {
+        "at": 1920,
+        "dauer": 480,
+        "quell_dauer": 960,
+        "vel": 68,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurze Fläche",
+         "index": 2
+        },
+        "tonfunktion_quelle": "V"
+       }
+      ]
+     },
+     "LOW BRASS": {
+      "stimmen": 2,
+      "bass_linie": [
+       {
+        "basis": "B",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "B",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "B",
+        "oktave": 0,
+        "diatonisch": 0
+       },
+       {
+        "basis": "NX",
+        "oktave": 0,
+        "diatonisch": 0
+       }
+      ],
+      "register": [
+       28,
+       48
+      ],
+      "angriffe": [
+       {
+        "at": 0,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 72,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurzer Bass",
+         "index": 0
+        },
+        "tonfunktion_quelle": "B"
+       },
+       {
+        "at": 960,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 62,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurzer Bass",
+         "index": 1
+        },
+        "tonfunktion_quelle": "B"
+       },
+       {
+        "at": 1920,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 68,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurzer Bass",
+         "index": 2
+        },
+        "tonfunktion_quelle": "B"
+       },
+       {
+        "at": 2880,
+        "dauer": 960,
+        "quell_dauer": 960,
+        "vel": 62,
+        "quelle": {
+         "id": "AM-R38",
+         "spur": "Kurzer Bass",
+         "index": 3
+        },
+        "tonfunktion_quelle": "NX"
+       }
+      ],
+      "posaune": {
+       "plan": [
+        [
+         "R",
+         "Q"
+        ]
+       ],
+       "register": [
+        45,
+        58
+       ],
+       "zentrum": 52,
+       "angriffe": [
+        {
+         "at": 0,
+         "dauer": 1920,
+         "vel": 68,
+         "quelle": {
+          "id": "AM-R38",
+          "spur": "Kurzer Bass",
+          "index": 0
+         }
+        },
+        {
+         "at": 1920,
+         "dauer": 1920,
+         "vel": 64,
+         "quelle": {
+          "id": "AM-R38",
+          "spur": "Kurzer Bass",
+          "index": 2
+         }
+        }
+       ]
+      }
+     }
+    }
+   },
+   "schweigen": {},
+   "farbtraeger": "Terz und Septime/None/Sus in den Hörnern; Trompeten Grundton/Quinte + Terz; Low Brass Bass und Grundton/Quinte.",
+   "bindung": "keine im Viertelchoral; Posaunen-Halbe binden nicht.",
+   "atem": "Atem am Ende jedes vierten Taktes (−240 Ticks) für Hörner und Low Brass.",
+   "haltewert": "Trompeten (Short Marcato) nur auf 1 und 3, Dauer 480.",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "KF (121381)",
+      "KB",
+      "LF ruht in der Kulmination (sonst doppelter vollständiger Akkord)"
+     ],
+     "unabhaengig": [
+      "HM/GS"
+     ]
+    }
+   },
+   "grand_brass": "Grand Brass als Hornträger ersetzt dann die Posaunen-Halben von Low Brass (eingebaute Tuba-Unteroktave); der Choralbass bleibt.",
+   "xy": {
+    "x": [
+     0.55,
+     1.0
+    ],
+    "y": [
+     0.75,
+     1.0
+    ]
+   },
+   "unruhe": "0–0,4 bevorzugt.",
+   "empfohlene_harmonien": [
+    "AM-H70",
+    "AM-H62",
+    "AM-H44",
+    "XM-H49",
+    "XM-H50"
+   ],
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel. NX: diatonischer Schritt (Modelltonvorrat) zum nächsten Basston; Tonabsicht V mit Ziel, falls nicht Akkordton."
+  },
+  {
+   "id": "OC-B08",
+   "traeger": null,
+   "name": "Ruhiger archaischer Satz",
+   "quelle_rhythmus": "JG-H-065 (Akkorddauern)",
+   "periode": 23040,
+   "formen": {
+    "voll": {
+     "beschreibung": "Exakter vierstimmiger Quellsatz JG-H-065: Bassstimme in Low Brass, drei Oberstimmen in den Hörnern; gestaffelter Eintritt tief zuerst.",
+     "LOW BRASS": {
+      "stimmen": 1,
+      "quellstimmen": [
+       "B"
+      ],
+      "staffel": [
+       0
+      ]
+     },
+     "HORNS": {
+      "stimmen": 3,
+      "quellstimmen": [
+       "A1",
+       "A2",
+       "A3"
+      ],
+      "staffel": [
+       160,
+       320,
+       480
+      ]
+     }
+    },
+    "ausgeduennt": {
+     "beschreibung": "Mit Lead JG-M-017: Mittelstimmen entfallen (Quelle: „Mittelstimmen dürfen ausgedünnt werden, Bass und Spitzenton bleiben“). Eine Mittelstimme bleibt nur, wenn sie die Terz trägt – sonst verlöre der Gesamtsatz seine Farbe (Dm ohne F).",
+     "LOW BRASS": {
+      "stimmen": 1,
+      "quellstimmen": [
+       "B"
+      ],
+      "staffel": [
+       0
+      ]
+     },
+     "HORNS": {
+      "stimmen": 2,
+      "quellstimmen": [
+       "A1",
+       "A2",
+       "A3"
+      ],
+      "auswahl": "spitze+terz",
+      "staffel": [
+       160,
+       320,
+       480
+      ]
+     }
+    }
+   },
+   "schweigen": {
+    "TRUMPETS": "bewusst: ruhiger Satz ohne Glanz"
+   },
+   "farbtraeger": "Terz jedes Dreiklangs liegt in den Hörnern (Quellvoicing).",
+   "bindung": "Am Periodenwechsel Dm → Dm halten alle Stimmen (Quelle: physisch gehalten D3, F3, A3, D4).",
+   "atem": "Gemeinsamer Atem 240 Ticks vor Takt 3 und Takt 5 jeder Periode; längste Haltekette 4 Takte.",
+   "velocity": "ruhig 58 (eigene Festlegung E; Katalog ohne Velocity).",
+   "uebernahme": {
+    "voll": {
+     "ersetzt": [
+      "LF (Choral)",
+      "LB"
+     ],
+     "unabhaengig": [
+      "HM (Lead JG-M-017, dann Ausdünnung)"
+     ]
+    }
+   },
+   "grand_brass": "Grand Brass als Hornträger: die eingebaute Tuba-Unteroktave verdoppelt die Oberstimmen eine Oktave tiefer und läge im Bereich des Basses – nur verwenden, wenn Low Brass dann schweigt.",
+   "xy": {
+    "x": [
+     0.0,
+     0.5
+    ],
+    "y": [
+     0.4,
+     1.0
+    ]
+   },
+   "unruhe": "Quelle Z 0,0–0,3.",
+   "empfohlene_harmonien": [
+    "JG-H-065",
+    "HS-H06 (gleiche Satzlogik, nur bei vorhandenem 4-stimmigem Quellvoicing)"
+   ],
+   "harmonische_voraussetzung": "vollständiges vierstimmiges Quellvoicing."
+  }
+ ],
+ "artikulation_p1": {
+  "HORNS": "Long (gehalten)",
+  "TRUMPETS": "Short Marcato (kurz/akzentuiert, Notendauer ≤ 480 Ticks)",
+  "LOW BRASS": "Long (gehalten)"
+ },
+ "register_weich": {
+  "HORNS": [
+   48,
+   74
+  ],
+  "TRUMPETS": [
+   55,
+   86
+  ],
+  "LOW BRASS": [
+   24,
+   60
+  ]
+ },
+ "uebergang_standard": {
+  "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+  "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+  "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+  "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+  "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+  "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+  "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+ }
+}

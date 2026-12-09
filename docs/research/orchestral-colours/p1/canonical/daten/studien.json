@@ -1,0 +1,9487 @@
+{
+ "ppq": 960,
+ "kanaele": {
+  "LF": 1,
+  "KF": 2,
+  "LB": 3,
+  "KB": 4,
+  "AR": 5,
+  "TU": 6,
+  "ST": 7,
+  "GS": 8,
+  "HM": 9,
+  "PIANO": 11,
+  "HORNS": 12,
+  "TRUMPETS": 13,
+  "LOW BRASS": 14
+ },
+ "studien": [
+  {
+   "id": "P01_AM-H03_minimal",
+   "objekt": "OC-P01",
+   "zelle": "OC-P01",
+   "variante": "minimal",
+   "harmonie": "AM-H03",
+   "takte": 6,
+   "tempo": 64,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "tragend": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P01_AM-H03_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H03",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Cm7/B♭",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       51,
+       58,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Aø7",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       51,
+       57,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "A♭maj7",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       8
+      ],
+      "bass": 32,
+      "ober": [
+       51,
+       56,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 21120,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 29
+  },
+  {
+   "id": "P01_AM-H03_koordiniert",
+   "objekt": "OC-P01",
+   "zelle": "OC-P01",
+   "variante": "koordiniert",
+   "harmonie": "AM-H03",
+   "takte": 6,
+   "tempo": 64,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "AM-M01",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "trans": 0,
+   "datei": "midi/piano/P01_AM-H03_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H03",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Cm7/B♭",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       51,
+       58,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Aø7",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       51,
+       57,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "A♭maj7",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       8
+      ],
+      "bass": 32,
+      "ober": [
+       51,
+       56,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 21120,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 41
+  },
+  {
+   "id": "P01_AM-H05_minimal",
+   "objekt": "OC-P01",
+   "zelle": "OC-P01",
+   "variante": "kontext",
+   "harmonie": "AM-H05",
+   "takte": 8,
+   "tempo": 64,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P01_AM-H05_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H05",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm(add9)",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "E♭maj7/C",
+      "grundton": 3,
+      "tonklassen": [
+       2,
+       3,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Fm6/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       8
+      ],
+      "bass": 36,
+      "ober": [
+       53,
+       56,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       63
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 31
+  },
+  {
+   "id": "P02a_AM-H19_minimal",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02a",
+   "variante": "minimal",
+   "harmonie": "AM-H19",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "tragend": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P02a_AM-H19_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H19",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fmaj7(♯11)",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       9,
+       11
+      ],
+      "bass": 41,
+      "ober": [
+       48,
+       52,
+       53,
+       57,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Em7",
+      "grundton": 4,
+      "tonklassen": [
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       47,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am9",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9,
+       11
+      ],
+      "bass": 33,
+      "ober": [
+       45,
+       48,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm9",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       45,
+       50,
+       52,
+       53,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G9sus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       7,
+       9
+      ],
+      "bass": 31,
+      "ober": [
+       45,
+       50,
+       53,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 92
+  },
+  {
+   "id": "P02a_AM-H19_koordiniert",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02a",
+   "variante": "koordiniert",
+   "harmonie": "AM-H19",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "AM-M01",
+    [
+     0
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "trans": 0,
+   "datei": "midi/piano/P02a_AM-H19_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H19",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fmaj7(♯11)",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       9,
+       11
+      ],
+      "bass": 41,
+      "ober": [
+       48,
+       52,
+       53,
+       57,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Em7",
+      "grundton": 4,
+      "tonklassen": [
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       47,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am9",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9,
+       11
+      ],
+      "bass": 33,
+      "ober": [
+       45,
+       48,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm9",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       45,
+       50,
+       52,
+       53,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G9sus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       7,
+       9
+      ],
+      "bass": 31,
+      "ober": [
+       45,
+       50,
+       53,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 98
+  },
+  {
+   "id": "P02a_AM-H19_AB_A_Original",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02a",
+   "variante": "ab_original",
+   "harmonie": "AM-H19",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "ab": "P02a",
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P02a_AM-H19_AB_A_Original.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H19",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fmaj7(♯11)",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       9,
+       11
+      ],
+      "bass": 41,
+      "ober": [
+       48,
+       52,
+       53,
+       57,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Em7",
+      "grundton": 4,
+      "tonklassen": [
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       47,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am9",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9,
+       11
+      ],
+      "bass": 33,
+      "ober": [
+       45,
+       48,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm9",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       45,
+       50,
+       52,
+       53,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G9sus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       7,
+       9
+      ],
+      "bass": 31,
+      "ober": [
+       45,
+       50,
+       53,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 92
+  },
+  {
+   "id": "P02a_AM-H19_AB_B_Zwilling",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02a",
+   "variante": "ab_zwilling",
+   "harmonie": "AM-H19",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "ab": "P02a",
+   "zwilling": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P02a_AM-H19_AB_B_Zwilling.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H19",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fmaj7(♯11)",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       9,
+       11
+      ],
+      "bass": 41,
+      "ober": [
+       48,
+       52,
+       53,
+       57,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Em7",
+      "grundton": 4,
+      "tonklassen": [
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       47,
+       50,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am9",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9,
+       11
+      ],
+      "bass": 33,
+      "ober": [
+       45,
+       48,
+       52,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm9",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       45,
+       50,
+       52,
+       53,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G9sus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       7,
+       9
+      ],
+      "bass": 31,
+      "ober": [
+       45,
+       50,
+       53,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 92
+  },
+  {
+   "id": "P02a_AM-H19_transponiert_Es",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02a",
+   "variante": "transponiert",
+   "harmonie": "AM-H19",
+   "takte": 8,
+   "tempo": 70,
+   "trans": 3,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "transponiert_von": "P02a_AM-H19_minimal",
+   "hm": null,
+   "datei": "midi/piano/P02a_AM-H19_transponiert_Es.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H19",
+    "transposition": 3,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj9",
+      "grundton": 3,
+      "tonklassen": [
+       2,
+       3,
+       5,
+       7,
+       10
+      ],
+      "bass": 39,
+      "ober": [
+       51,
+       53,
+       55,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fmaj7(♯11)",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       2,
+       3,
+       7,
+       8
+      ],
+      "bass": 44,
+      "ober": [
+       51,
+       55,
+       56,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Em7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       10
+      ],
+      "bass": 43,
+      "ober": [
+       50,
+       53,
+       55,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       3,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       51,
+       55,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       3,
+       5,
+       7,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       48,
+       53,
+       55,
+       56,
+       63
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G9sus4",
+      "grundton": 10,
+      "tonklassen": [
+       0,
+       3,
+       5,
+       8,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       48,
+       53,
+       56,
+       58,
+       63
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 92
+  },
+  {
+   "id": "P02a_AM-H24_minimal",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02a",
+   "variante": "kontext",
+   "harmonie": "AM-H24",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P02a_AM-H24_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H24",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "C+",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       56,
+       60,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "C7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       70
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       57,
+       60,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       56,
+       60,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "C/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       52,
+       55,
+       60,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       53,
+       55,
+       62,
+       71
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 98
+  },
+  {
+   "id": "P02b_XM-H14_minimal",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02b",
+   "variante": "minimal",
+   "harmonie": "XM-H14",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "tragend": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P02b_XM-H14_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "XM-H14",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       57,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Cadd9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       50,
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Fmaj9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       57,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 75
+  },
+  {
+   "id": "P02b_XM-H14_koordiniert",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02b",
+   "variante": "koordiniert",
+   "harmonie": "XM-H14",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "XM-M01",
+    [
+     0,
+     2,
+     4,
+     6
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "trans": 0,
+   "datei": "midi/piano/P02b_XM-H14_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "XM-H14",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       57,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Cadd9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       50,
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Fmaj9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       57,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 99
+  },
+  {
+   "id": "P02b_XM-H19_minimal",
+   "objekt": "OC-P02",
+   "zelle": "OC-P02b",
+   "variante": "kontext",
+   "harmonie": "XM-H19",
+   "takte": 8,
+   "tempo": 76,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "KB",
+    "LB"
+   ],
+   "wiederholungen": 2,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P02b_XM-H19_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "XM-H19",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       59,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "A7",
+      "grundton": 9,
+      "tonklassen": [
+       1,
+       4,
+       7,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       49,
+       57,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       48,
+       57,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "G7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       47,
+       55,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       59,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A7",
+      "grundton": 9,
+      "tonklassen": [
+       1,
+       4,
+       7,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       49,
+       57,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       48,
+       57,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       47,
+       55,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 86
+  },
+  {
+   "id": "P03_AM-H06_minimal",
+   "objekt": "OC-P03",
+   "zelle": "OC-P03",
+   "variante": "minimal",
+   "harmonie": "AM-H06",
+   "takte": 8,
+   "tempo": 62,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "LB",
+    "LF"
+   ],
+   "tragend": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P03_AM-H06_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H06",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       3,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       58,
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Cm7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       58,
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Cm6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       57,
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Fm9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       3,
+       5,
+       7,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       51,
+       56,
+       60,
+       65,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "G7sus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       65,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G7(♭9)",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       8,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       65,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "PIANO"
+   ],
+   "notenzahl": 112
+  },
+  {
+   "id": "P03_AM-H06_koordiniert",
+   "objekt": "OC-P03",
+   "zelle": "OC-P03",
+   "variante": "koordiniert",
+   "harmonie": "AM-H06",
+   "takte": 8,
+   "tempo": 62,
+   "kontext": [],
+   "hm": [
+    "AM-M01",
+    [
+     0,
+     6
+    ]
+   ],
+   "ersetzt": [
+    "KF",
+    "LB",
+    "LF"
+   ],
+   "trans": 0,
+   "datei": "midi/piano/P03_AM-H06_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H06",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm9",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       3,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       58,
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Cm7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       58,
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Cm6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       57,
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Fm9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       3,
+       5,
+       7,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       51,
+       56,
+       60,
+       65,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "G7sus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       65,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G7(♭9)",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       8,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       65,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "PIANO"
+   ],
+   "notenzahl": 124
+  },
+  {
+   "id": "P03_EM-H051_Morricone_Bindung",
+   "objekt": "OC-P03",
+   "zelle": "OC-P03",
+   "variante": "bindungsform",
+   "harmonie": "EM-H051",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "LB",
+    "LF"
+   ],
+   "morricone": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P03_EM-H051_Morricone_Bindung.mid",
+   "harmonie_zeitachse": {
+    "id": "EM-H051",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (Katalogvoicing relativ zu MIDI 60)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm(add9)",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       3,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       62,
+       72,
+       75
+      ],
+      "gehalten_aus_vorgaenger": [
+       55,
+       75
+      ],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "B♭add9",
+      "grundton": 10,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       53,
+       62,
+       72,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [
+       62,
+       72
+      ],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "E♭maj7",
+      "grundton": 3,
+      "tonklassen": [
+       2,
+       3,
+       7,
+       10
+      ],
+      "bass": 51,
+      "ober": [
+       55,
+       62,
+       70,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [
+       62,
+       74
+      ],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "A♭maj7",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       7,
+       8
+      ],
+      "bass": 44,
+      "ober": [
+       55,
+       60,
+       68,
+       75
+      ],
+      "gehalten_aus_vorgaenger": [
+       55
+      ],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "PIANO"
+   ],
+   "notenzahl": 84
+  },
+  {
+   "id": "P04_AM-H18_minimal_LH_Uebernahme",
+   "objekt": "OC-P04",
+   "zelle": "OC-P04",
+   "variante": "minimal",
+   "harmonie": "AM-H18",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR",
+    "LB"
+   ],
+   "lh": true,
+   "tragend": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P04_AM-H18_minimal_LH_Uebernahme.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H18",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fadd9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       59,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Dm7/C",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       53,
+       57,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 82
+  },
+  {
+   "id": "P04_AM-H18_koordiniert",
+   "objekt": "OC-P04",
+   "zelle": "OC-P04",
+   "variante": "koordiniert",
+   "harmonie": "AM-H18",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "AM-M09",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "lh": false,
+   "trans": 0,
+   "datei": "midi/piano/P04_AM-H18_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H18",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fadd9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       59,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Dm7/C",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       53,
+       57,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 81
+  },
+  {
+   "id": "P04_AM-H18_AB_A_Original",
+   "objekt": "OC-P04",
+   "zelle": "OC-P04",
+   "variante": "ab_original",
+   "harmonie": "AM-H18",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "lh": false,
+   "ab": "P04",
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P04_AM-H18_AB_A_Original.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H18",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fadd9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       59,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Dm7/C",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       53,
+       57,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 75
+  },
+  {
+   "id": "P04_AM-H18_AB_B_Zwilling",
+   "objekt": "OC-P04",
+   "zelle": "OC-P04",
+   "variante": "ab_zwilling",
+   "harmonie": "AM-H18",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "lh": false,
+   "ab": "P04",
+   "zwilling": true,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P04_AM-H18_AB_B_Zwilling.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H18",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "C6",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fadd9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       59,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Dm7/C",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       53,
+       57,
+       60,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 75
+  },
+  {
+   "id": "P05_AM-H13_minimal_10Takte",
+   "objekt": "OC-P05",
+   "zelle": "OC-P05",
+   "variante": "minimal",
+   "harmonie": "AM-H13",
+   "takte": 10,
+   "tempo": 72,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "wiederholungen": 2,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P05_AM-H13_minimal_10Takte.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H13",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     5,
+     7,
+     9
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Csus2/A",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 33,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Csus2/F",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 29,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Csus2/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 30720,
+      "dauer": 7680,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     }
+    ]
+   },
+   "spuren": [
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 89
+  },
+  {
+   "id": "P05_AM-H13_koordiniert_10Takte",
+   "objekt": "OC-P05",
+   "zelle": "OC-P05",
+   "variante": "koordiniert",
+   "harmonie": "AM-H13",
+   "takte": 10,
+   "tempo": 72,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "AM-M01",
+    [
+     0,
+     4,
+     8
+    ]
+   ],
+   "ersetzt": [
+    "AR"
+   ],
+   "wiederholungen": 2,
+   "trans": 0,
+   "datei": "midi/piano/P05_AM-H13_koordiniert_10Takte.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H13",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     5,
+     7,
+     9
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Csus2/A",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 33,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Csus2/F",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 29,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "Csus2/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 30720,
+      "dauer": 7680,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 107
+  },
+  {
+   "id": "P06_AM-H15_minimal",
+   "objekt": "OC-P06",
+   "zelle": "OC-P06",
+   "variante": "minimal",
+   "harmonie": "AM-H15",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [],
+   "antwort": "ohne_hm",
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P06_AM-H15_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H15",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "G/D",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 38,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "C/E",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Fadd9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       55,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am7",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       52,
+       55,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Fmaj7",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       52,
+       53,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 31
+  },
+  {
+   "id": "P06_AM-H15_koordiniert",
+   "objekt": "OC-P06",
+   "zelle": "OC-P06",
+   "variante": "koordiniert",
+   "harmonie": "AM-H15",
+   "takte": 8,
+   "tempo": 70,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "AM-M09",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [],
+   "antwort": "mit_hm",
+   "trans": 0,
+   "datei": "midi/piano/P06_AM-H15_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H15",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "G/D",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 38,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "C/E",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Fadd9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       55,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Am7",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       52,
+       55,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Fmaj7",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       4,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       52,
+       53,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 37
+  },
+  {
+   "id": "P07_JW-H61_minimal",
+   "objekt": "OC-P07",
+   "zelle": "OC-P07",
+   "variante": "minimal",
+   "harmonie": "JW-H61",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "TU"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P07_JW-H61_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "JW-H61",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "Dsus2/C",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       4,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       62,
+       64,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Fsus2/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       65,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "E♭sus2/C",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       5,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       58,
+       63,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭sus2/C",
+      "grundton": 8,
+      "tonklassen": [
+       3,
+       8,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       58,
+       63,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "B♭sus2/C",
+      "grundton": 10,
+      "tonklassen": [
+       0,
+       5,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       58,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 28
+  },
+  {
+   "id": "P07_JW-H61_koordiniert",
+   "objekt": "OC-P07",
+   "zelle": "OC-P07",
+   "variante": "koordiniert",
+   "harmonie": "JW-H61",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "JW-M36",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [
+    "TU"
+   ],
+   "trans": 0,
+   "datei": "midi/piano/P07_JW-H61_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "JW-H61",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "Dsus2/C",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       4,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       62,
+       64,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Fsus2/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       65,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "E♭sus2/C",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       5,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       58,
+       63,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭sus2/C",
+      "grundton": 8,
+      "tonklassen": [
+       3,
+       8,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       58,
+       63,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "B♭sus2/C",
+      "grundton": 10,
+      "tonklassen": [
+       0,
+       5,
+       10
+      ],
+      "bass": 36,
+      "ober": [
+       58,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Csus2",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 32
+  },
+  {
+   "id": "P07_HE-H18_dissonant",
+   "objekt": "OC-P07",
+   "zelle": "OC-P07",
+   "variante": "kontext",
+   "harmonie": "HE-H18",
+   "takte": 8,
+   "tempo": 56,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "TU"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P07_HE-H18_dissonant.mid",
+   "harmonie_zeitachse": {
+    "id": "HE-H18",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     1,
+     4,
+     8
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (Katalogvoicing + Laufzeitbindung bass_notes)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 30720,
+      "symbol": "C+/C♯",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       8
+      ],
+      "bass": 25,
+      "ober": [
+       60,
+       64,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     }
+    ]
+   },
+   "spuren": [
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 11
+  },
+  {
+   "id": "P08_AM-H53_minimal",
+   "objekt": "OC-P08",
+   "zelle": "OC-P08",
+   "variante": "minimal",
+   "harmonie": "AM-H53",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [],
+   "akzente": [
+    0
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P08_AM-H53_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H53",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "A♭m",
+      "grundton": 8,
+      "tonklassen": [
+       3,
+       8,
+       11
+      ],
+      "bass": 32,
+      "ober": [
+       51,
+       56,
+       59,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "E",
+      "grundton": 4,
+      "tonklassen": [
+       4,
+       8,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       56,
+       59,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       52,
+       57,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 29,
+      "ober": [
+       53,
+       56,
+       60,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 37
+  },
+  {
+   "id": "P08_AM-H53_koordiniert",
+   "objekt": "OC-P08",
+   "zelle": "OC-P08",
+   "variante": "koordiniert",
+   "harmonie": "AM-H53",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "AM-M03",
+    [
+     0
+    ]
+   ],
+   "ersetzt": [],
+   "akzente": [
+    0
+   ],
+   "trans": 0,
+   "datei": "midi/piano/P08_AM-H53_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H53",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "A♭m",
+      "grundton": 8,
+      "tonklassen": [
+       3,
+       8,
+       11
+      ],
+      "bass": 32,
+      "ober": [
+       51,
+       56,
+       59,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       51,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "E",
+      "grundton": 4,
+      "tonklassen": [
+       4,
+       8,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       56,
+       59,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       52,
+       57,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 29,
+      "ober": [
+       53,
+       56,
+       60,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 44
+  },
+  {
+   "id": "P08_JW-H56_minimal",
+   "objekt": "OC-P08",
+   "zelle": "OC-P08",
+   "variante": "kontext",
+   "harmonie": "JW-H56",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [],
+   "akzente": [
+    0
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/piano/P08_JW-H56_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "JW-H56",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       60,
+       65,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       8
+      ],
+      "bass": 44,
+      "ober": [
+       60,
+       63,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gm",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       10
+      ],
+      "bass": 43,
+      "ober": [
+       58,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "LB",
+    "LF",
+    "PIANO"
+   ],
+   "notenzahl": 29
+  },
+  {
+   "id": "B01_AM-H42_voll_minimal",
+   "objekt": "OC-B01",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "AM-H42",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LB",
+     "AM-R37",
+     "Langer Bass"
+    ]
+   ],
+   "ersetzt": [
+    "LF"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B01_AM-H42_voll_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H42",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       48,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       48,
+       57,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       48,
+       55,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 13440,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       47,
+       55,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       48,
+       57,
+       64,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Em/G",
+      "grundton": 4,
+      "tonklassen": [
+       4,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       47,
+       55,
+       64,
+       71
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Fadd9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       48,
+       55,
+       65,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       48,
+       55,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LB"
+   ],
+   "notenzahl": 40
+  },
+  {
+   "id": "B01_AM-H42_voll_koordiniert",
+   "objekt": "OC-B01",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "AM-H42",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "LB",
+     "AM-R37",
+     "Langer Bass"
+    ]
+   ],
+   "hm": [
+    "AM-M09",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [
+    "LF"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B01_AM-H42_voll_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H42",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       48,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       48,
+       57,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       48,
+       55,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 13440,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       47,
+       55,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       48,
+       57,
+       64,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Em/G",
+      "grundton": 4,
+      "tonklassen": [
+       4,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       47,
+       55,
+       64,
+       71
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Fadd9",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       48,
+       55,
+       65,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       48,
+       55,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "HORNS",
+    "LB"
+   ],
+   "notenzahl": 46
+  },
+  {
+   "id": "B01_HS-H41_ergaenzung_Shore",
+   "objekt": "OC-B01",
+   "form": "ergaenzung",
+   "variante": "kontext",
+   "harmonie": "HS-H41",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [
+    [
+     "KF",
+     "HS-R11",
+     "Kurze Fläche"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B01_HS-H41_ergaenzung_Shore.mid",
+   "harmonie_zeitachse": {
+    "id": "HS-H41",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "Em",
+      "grundton": 4,
+      "tonklassen": [
+       4,
+       7,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "C/E",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       50,
+       53,
+       60,
+       69
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 21120,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "KF",
+    "LB"
+   ],
+   "notenzahl": 149
+  },
+  {
+   "id": "B01_JB-H04_ergaenzung_Barry",
+   "objekt": "OC-B01",
+   "form": "ergaenzung",
+   "variante": "kontext",
+   "harmonie": "JB-H04",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B01_JB-H04_ergaenzung_Barry.mid",
+   "harmonie_zeitachse": {
+    "id": "JB-H04",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     4,
+     7,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 30720,
+      "symbol": "Cmaj7",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7,
+       11
+      ],
+      "bass": 36,
+      "ober": [
+       59,
+       60,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LB",
+    "LF"
+   ],
+   "notenzahl": 9
+  },
+  {
+   "id": "B02_AM-H60_minimal",
+   "objekt": "OC-B02",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "AM-H60",
+   "takte": 8,
+   "tempo": 88,
+   "kontext": [
+    [
+     "KF",
+     "AM-R28",
+     "Kurze Fläche"
+    ],
+    [
+     "LB",
+     "AM-R28",
+     "Langer Bass"
+    ]
+   ],
+   "ersetzt": [],
+   "rufe": [
+    0,
+    4
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B02_AM-H60_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H60",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "E♭",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       7,
+       10
+      ],
+      "bass": 39,
+      "ober": [
+       46,
+       55,
+       58,
+       63
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       46,
+       53,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       48,
+       53,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       8
+      ],
+      "bass": 32,
+      "ober": [
+       48,
+       51,
+       56,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       46,
+       53,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "C/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       48,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "KF",
+    "LB"
+   ],
+   "notenzahl": 234
+  },
+  {
+   "id": "B02_AM-H60_koordiniert",
+   "objekt": "OC-B02",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "AM-H60",
+   "takte": 8,
+   "tempo": 88,
+   "kontext": [
+    [
+     "KF",
+     "AM-R28",
+     "Kurze Fläche"
+    ],
+    [
+     "LB",
+     "AM-R28",
+     "Langer Bass"
+    ]
+   ],
+   "hm": [
+    "AM-M09",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [],
+   "rufe": [
+    2,
+    6
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B02_AM-H60_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H60",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "E♭",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       7,
+       10
+      ],
+      "bass": 39,
+      "ober": [
+       46,
+       55,
+       58,
+       63
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       46,
+       53,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       48,
+       53,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       8
+      ],
+      "bass": 32,
+      "ober": [
+       48,
+       51,
+       56,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       46,
+       53,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "C/G",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       48,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "HORNS",
+    "KF",
+    "LB"
+   ],
+   "notenzahl": 240
+  },
+  {
+   "id": "B02_AM-H61_minimal",
+   "objekt": "OC-B02",
+   "form": "voll",
+   "variante": "kontext",
+   "harmonie": "AM-H61",
+   "takte": 8,
+   "tempo": 88,
+   "kontext": [
+    [
+     "LF",
+     "gehalten"
+    ],
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [],
+   "rufe": [
+    0,
+    4
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B02_AM-H61_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H61",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "E",
+      "grundton": 4,
+      "tonklassen": [
+       4,
+       8,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       52,
+       56,
+       59,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "A♭",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       8
+      ],
+      "bass": 32,
+      "ober": [
+       51,
+       56,
+       60,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       53,
+       56,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LB",
+    "LF"
+   ],
+   "notenzahl": 36
+  },
+  {
+   "id": "B03_HS-H44_minimal",
+   "objekt": "OC-B03",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "HS-H44",
+   "takte": 4,
+   "tempo": 96,
+   "kontext": [
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "KF"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B03_HS-H44_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "HS-H44",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       60,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 1920,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       53,
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 5760,
+      "dauer": 1920,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       53,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 11520,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 13440,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LB",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 72
+  },
+  {
+   "id": "B03_HS-H44_koordiniert",
+   "objekt": "OC-B03",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "HS-H44",
+   "takte": 4,
+   "tempo": 96,
+   "kontext": [
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "hm": [
+    "HS-M01",
+    [
+     0
+    ]
+   ],
+   "ersetzt": [
+    "KF"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B03_HS-H44_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "HS-H44",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       55,
+       60,
+       64,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 1920,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       53,
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 5760,
+      "dauer": 1920,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       53,
+       57,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       52,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 11520,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       60,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 13440,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       50,
+       55,
+       59,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "HORNS",
+    "LB",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 80
+  },
+  {
+   "id": "B03_XM-H49_festlich",
+   "objekt": "OC-B03",
+   "form": "voll",
+   "variante": "kontext",
+   "harmonie": "XM-H49",
+   "takte": 4,
+   "tempo": 96,
+   "kontext": [
+    [
+     "LB",
+     "gehalten"
+    ]
+   ],
+   "ersetzt": [
+    "KF"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B03_XM-H49_festlich.mid",
+   "harmonie_zeitachse": {
+    "id": "XM-H49",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       64,
+       67,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 1920,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       60,
+       65,
+       69,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 5760,
+      "dauer": 1920,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       62,
+       67,
+       71,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 7680,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       64,
+       67,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 9600,
+      "dauer": 1920,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       60,
+       64,
+       69,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 11520,
+      "dauer": 1920,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       60,
+       65,
+       69,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 13440,
+      "dauer": 1920,
+      "symbol": "G7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       59,
+       65,
+       67,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LB",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 75
+  },
+  {
+   "id": "B04_AM-H58_minimal",
+   "objekt": "OC-B04",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "AM-H58",
+   "takte": 8,
+   "tempo": 116,
+   "kontext": [
+    [
+     "KF",
+     "AM-R29",
+     "Kurze Fläche"
+    ]
+   ],
+   "ersetzt": [
+    "KB"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B04_AM-H58_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H58",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       43,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 1920,
+      "dauer": 1920,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       41,
+       50,
+       53,
+       58
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       40,
+       48,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 7680,
+      "dauer": 1920,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       41,
+       48,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 9600,
+      "dauer": 1920,
+      "symbol": "E♭",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       7,
+       10
+      ],
+      "bass": 27,
+      "ober": [
+       39,
+       46,
+       55,
+       58
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       38,
+       46,
+       53,
+       58
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 15360,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       40,
+       48,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 17280,
+      "dauer": 1920,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       38,
+       47,
+       55,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 19200,
+      "dauer": 1920,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       40,
+       48,
+       57,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     },
+     {
+      "start": 21120,
+      "dauer": 1920,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       41,
+       48,
+       57,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 9
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       48,
+       55,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 10
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       47,
+       55,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 11
+     }
+    ]
+   },
+   "spuren": [
+    "KF",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 288
+  },
+  {
+   "id": "B04_AM-H58_koordiniert",
+   "objekt": "OC-B04",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "AM-H58",
+   "takte": 8,
+   "tempo": 116,
+   "kontext": [
+    [
+     "KF",
+     "AM-R29",
+     "Kurze Fläche"
+    ]
+   ],
+   "hm": [
+    "AM-M04",
+    [
+     0
+    ]
+   ],
+   "ersetzt": [
+    "KB"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B04_AM-H58_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H58",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       43,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 1920,
+      "dauer": 1920,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       41,
+       50,
+       53,
+       58
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       40,
+       48,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 7680,
+      "dauer": 1920,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       41,
+       48,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 9600,
+      "dauer": 1920,
+      "symbol": "E♭",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       7,
+       10
+      ],
+      "bass": 27,
+      "ober": [
+       39,
+       46,
+       55,
+       58
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       38,
+       46,
+       53,
+       58
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 15360,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       40,
+       48,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 17280,
+      "dauer": 1920,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       38,
+       47,
+       55,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 19200,
+      "dauer": 1920,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       40,
+       48,
+       57,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     },
+     {
+      "start": 21120,
+      "dauer": 1920,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       41,
+       48,
+       57,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 9
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       48,
+       55,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 10
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       47,
+       55,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 11
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "KF",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 294
+  },
+  {
+   "id": "B05_JW-H56_minimal",
+   "objekt": "OC-B05",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "JW-H56",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "LB"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B05_JW-H56_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "JW-H56",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       60,
+       65,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       8
+      ],
+      "bass": 44,
+      "ober": [
+       60,
+       63,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gm",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       10
+      ],
+      "bass": 43,
+      "ober": [
+       58,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "LOW BRASS"
+   ],
+   "notenzahl": 64
+  },
+  {
+   "id": "B05_JW-H56_koordiniert",
+   "objekt": "OC-B05",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "JW-H56",
+   "takte": 8,
+   "tempo": 66,
+   "kontext": [],
+   "hm": [
+    "JW-M43",
+    [
+     3
+    ]
+   ],
+   "ersetzt": [
+    "KF",
+    "LB"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B05_JW-H56_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "JW-H56",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       60,
+       65,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "A♭",
+      "grundton": 8,
+      "tonklassen": [
+       0,
+       3,
+       8
+      ],
+      "bass": 44,
+      "ober": [
+       60,
+       63,
+       68
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Gm",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       10
+      ],
+      "bass": 43,
+      "ober": [
+       58,
+       62,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LOW BRASS"
+   ],
+   "notenzahl": 69
+  },
+  {
+   "id": "B05_HS-H06_archaisch",
+   "objekt": "OC-B05",
+   "form": "voll",
+   "variante": "kontext",
+   "harmonie": "HS-H06",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "LB"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B05_HS-H06_archaisch.mid",
+   "harmonie_zeitachse": {
+    "id": "HS-H06",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     3,
+     5,
+     7,
+     8,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 7680,
+      "symbol": "Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       55,
+       60,
+       63
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 7680,
+      "dauer": 7680,
+      "symbol": "Fm",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       8
+      ],
+      "bass": 41,
+      "ober": [
+       48,
+       56,
+       60,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       46,
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 7680,
+      "symbol": "E♭",
+      "grundton": 3,
+      "tonklassen": [
+       3,
+       7,
+       10
+      ],
+      "bass": 39,
+      "ober": [
+       46,
+       58,
+       63,
+       67
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     }
+    ]
+   },
+   "spuren": [
+    "LOW BRASS"
+   ],
+   "notenzahl": 64
+  },
+  {
+   "id": "B06_HE-H51_minimal",
+   "objekt": "OC-B06",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "HE-H51",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [],
+   "ersetzt": [
+    "LF",
+    "LB",
+    "TU"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B06_HE-H51_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "HE-H51",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     1,
+     3,
+     6,
+     7,
+     9
+    ],
+    "komponenten": {
+     "unten": {
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "toene": [
+       48,
+       51,
+       55
+      ],
+      "symbol": "Cm"
+     },
+     "oben": {
+      "tonklassen": [
+       1,
+       6,
+       9
+      ],
+      "toene": [
+       78,
+       81,
+       85
+      ],
+      "symbol": "F♯m"
+     }
+    },
+    "voicing_herkunft": "Quelle (Katalogvoicing + Laufzeitbindung bass_notes/upper_notes)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 30720,
+      "symbol": "F♯m|Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       51,
+       55
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     }
+    ]
+   },
+   "spuren": [
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 18
+  },
+  {
+   "id": "B06_HE-H51_koordiniert",
+   "objekt": "OC-B06",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "HE-H51",
+   "takte": 8,
+   "tempo": 60,
+   "kontext": [],
+   "hm": [
+    "HE-M13",
+    [
+     2,
+     6
+    ]
+   ],
+   "ersetzt": [
+    "LF",
+    "LB",
+    "TU"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B06_HE-H51_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "HE-H51",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     1,
+     3,
+     6,
+     7,
+     9
+    ],
+    "komponenten": {
+     "unten": {
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "toene": [
+       48,
+       51,
+       55
+      ],
+      "symbol": "Cm"
+     },
+     "oben": {
+      "tonklassen": [
+       1,
+       6,
+       9
+      ],
+      "toene": [
+       78,
+       81,
+       85
+      ],
+      "symbol": "F♯m"
+     }
+    },
+    "voicing_herkunft": "Quelle (Katalogvoicing + Laufzeitbindung bass_notes/upper_notes)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 30720,
+      "symbol": "F♯m|Cm",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       3,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       48,
+       51,
+       55
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 26
+  },
+  {
+   "id": "B07_AM-H70_minimal",
+   "objekt": "OC-B07",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "AM-H70",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "KB",
+    "LF"
+   ],
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B07_AM-H70_minimal.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H70",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       43,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       41,
+       53,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       41,
+       53,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       41,
+       53,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C/E",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 40,
+      "ober": [
+       43,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       41,
+       50,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       50,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 24960,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       50,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Fadd9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       45,
+       53,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 176
+  },
+  {
+   "id": "B07_AM-H70_koordiniert",
+   "objekt": "OC-B07",
+   "form": "voll",
+   "variante": "koordiniert",
+   "harmonie": "AM-H70",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [],
+   "hm": [
+    "AM-M09",
+    [
+     0,
+     4
+    ]
+   ],
+   "ersetzt": [
+    "KF",
+    "KB",
+    "LF"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B07_AM-H70_koordiniert.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H70",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       43,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       41,
+       53,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 34,
+      "ober": [
+       41,
+       53,
+       58,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 29,
+      "ober": [
+       41,
+       53,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C/E",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 40,
+      "ober": [
+       43,
+       52,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       41,
+       50,
+       57,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 7,
+      "tonklassen": [
+       0,
+       2,
+       7
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       50,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 24960,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       50,
+       55,
+       59
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Fadd9/C",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       7,
+       9
+      ],
+      "bass": 36,
+      "ober": [
+       45,
+       53,
+       55,
+       60
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "HORNS",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 182
+  },
+  {
+   "id": "B07_AM-H70_transponiert_D",
+   "objekt": "OC-B07",
+   "form": "voll",
+   "variante": "transponiert",
+   "harmonie": "AM-H70",
+   "takte": 8,
+   "tempo": 72,
+   "trans": 2,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "KB",
+    "LF"
+   ],
+   "transponiert_von": "B07_AM-H70_minimal",
+   "hm": null,
+   "datei": "midi/blech/B07_AM-H70_transponiert_D.mid",
+   "harmonie_zeitachse": {
+    "id": "AM-H70",
+    "transposition": 2,
+    "tonvorrat": [
+     0,
+     1,
+     2,
+     4,
+     6,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       6,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       45,
+       54,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "F/A",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       43,
+       55,
+       59,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       43,
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "F",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       43,
+       55,
+       59,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C/E",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       6,
+       9
+      ],
+      "bass": 42,
+      "ober": [
+       45,
+       54,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 19200,
+      "dauer": 3840,
+      "symbol": "Dm7",
+      "grundton": 4,
+      "tonklassen": [
+       2,
+       4,
+       7,
+       11
+      ],
+      "bass": 40,
+      "ober": [
+       43,
+       52,
+       59,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 23040,
+      "dauer": 1920,
+      "symbol": "Gsus4",
+      "grundton": 9,
+      "tonklassen": [
+       2,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       45,
+       52,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 24960,
+      "dauer": 1920,
+      "symbol": "G",
+      "grundton": 9,
+      "tonklassen": [
+       1,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       45,
+       52,
+       57,
+       61
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 7
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "Fadd9/C",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       9,
+       11
+      ],
+      "bass": 38,
+      "ober": [
+       47,
+       55,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 8
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 176
+  },
+  {
+   "id": "B07_XM-H49_carol",
+   "objekt": "OC-B07",
+   "form": "voll",
+   "variante": "kontext",
+   "harmonie": "XM-H49",
+   "takte": 8,
+   "tempo": 72,
+   "kontext": [],
+   "ersetzt": [
+    "KF",
+    "KB",
+    "LF"
+   ],
+   "wiederholungen": 2,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B07_XM-H49_carol.mid",
+   "harmonie_zeitachse": {
+    "id": "XM-H49",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     11
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       64,
+       67,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 1920,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       60,
+       65,
+       69,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 5760,
+      "dauer": 1920,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       62,
+       67,
+       71,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 7680,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       64,
+       67,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 9600,
+      "dauer": 1920,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       60,
+       64,
+       69,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 11520,
+      "dauer": 1920,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       60,
+       65,
+       69,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 13440,
+      "dauer": 1920,
+      "symbol": "G7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       59,
+       65,
+       67,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     },
+     {
+      "start": 15360,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       64,
+       67,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 19200,
+      "dauer": 1920,
+      "symbol": "F/A",
+      "grundton": 5,
+      "tonklassen": [
+       0,
+       5,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       60,
+       65,
+       69,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 21120,
+      "dauer": 1920,
+      "symbol": "G/B",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       7,
+       11
+      ],
+      "bass": 35,
+      "ober": [
+       62,
+       67,
+       71,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 23040,
+      "dauer": 1920,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 36,
+      "ober": [
+       60,
+       64,
+       67,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 24960,
+      "dauer": 1920,
+      "symbol": "Am",
+      "grundton": 9,
+      "tonklassen": [
+       0,
+       4,
+       9
+      ],
+      "bass": 33,
+      "ober": [
+       60,
+       64,
+       69,
+       72
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 26880,
+      "dauer": 1920,
+      "symbol": "Dm7",
+      "grundton": 2,
+      "tonklassen": [
+       0,
+       2,
+       5,
+       9
+      ],
+      "bass": 38,
+      "ober": [
+       60,
+       65,
+       69,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 5
+     },
+     {
+      "start": 28800,
+      "dauer": 1920,
+      "symbol": "G7",
+      "grundton": 7,
+      "tonklassen": [
+       2,
+       5,
+       7,
+       11
+      ],
+      "bass": 31,
+      "ober": [
+       59,
+       65,
+       67,
+       74
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 6
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LOW BRASS",
+    "TRUMPETS"
+   ],
+   "notenzahl": 176
+  },
+  {
+   "id": "B08_JG-H-065_minimal_12Takte",
+   "objekt": "OC-B08",
+   "form": "voll",
+   "variante": "minimal",
+   "harmonie": "JG-H-065",
+   "takte": 12,
+   "tempo": 60,
+   "kontext": [],
+   "ersetzt": [
+    "LF",
+    "LB"
+   ],
+   "wiederholungen": 2,
+   "trans": 0,
+   "hm": null,
+   "datei": "midi/blech/B08_JG-H-065_minimal_12Takte.mid",
+   "harmonie_zeitachse": {
+    "id": "JG-H-065",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (Katalogvoicing relativ zu MIDI 60)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Dm",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bass": 50,
+      "ober": [
+       53,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Dm",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bass": 50,
+      "ober": [
+       53,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     },
+     {
+      "start": 23040,
+      "dauer": 3840,
+      "symbol": "Dm",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bass": 50,
+      "ober": [
+       53,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 26880,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 30720,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 34560,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 38400,
+      "dauer": 7680,
+      "symbol": "Dm",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bass": 50,
+      "ober": [
+       53,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     }
+    ]
+   },
+   "spuren": [
+    "HORNS",
+    "LOW BRASS"
+   ],
+   "notenzahl": 36
+  },
+  {
+   "id": "B08_JG-H-065_koordiniert_ausgeduennt",
+   "objekt": "OC-B08",
+   "form": "ausgeduennt",
+   "variante": "koordiniert",
+   "harmonie": "JG-H-065",
+   "takte": 6,
+   "tempo": 60,
+   "kontext": [],
+   "hm": [
+    "JG-M-017",
+    [
+     0
+    ]
+   ],
+   "ersetzt": [
+    "LF",
+    "LB"
+   ],
+   "trans": 0,
+   "datei": "midi/blech/B08_JG-H-065_koordiniert_ausgeduennt.mid",
+   "harmonie_zeitachse": {
+    "id": "JG-H-065",
+    "transposition": 0,
+    "tonvorrat": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     9,
+     10
+    ],
+    "komponenten": null,
+    "voicing_herkunft": "Quelle (Katalogvoicing relativ zu MIDI 60)",
+    "akkorde": [
+     {
+      "start": 0,
+      "dauer": 3840,
+      "symbol": "Dm",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bass": 50,
+      "ober": [
+       53,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 0
+     },
+     {
+      "start": 3840,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 1
+     },
+     {
+      "start": 7680,
+      "dauer": 3840,
+      "symbol": "B♭",
+      "grundton": 10,
+      "tonklassen": [
+       2,
+       5,
+       10
+      ],
+      "bass": 46,
+      "ober": [
+       58,
+       62,
+       65
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 2
+     },
+     {
+      "start": 11520,
+      "dauer": 3840,
+      "symbol": "C",
+      "grundton": 0,
+      "tonklassen": [
+       0,
+       4,
+       7
+      ],
+      "bass": 48,
+      "ober": [
+       55,
+       60,
+       64
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 3
+     },
+     {
+      "start": 15360,
+      "dauer": 7680,
+      "symbol": "Dm",
+      "grundton": 2,
+      "tonklassen": [
+       2,
+       5,
+       9
+      ],
+      "bass": 50,
+      "ober": [
+       53,
+       57,
+       62
+      ],
+      "gehalten_aus_vorgaenger": [],
+      "quelle_index": 4
+     }
+    ]
+   },
+   "spuren": [
+    "HM",
+    "HORNS",
+    "LOW BRASS"
+   ],
+   "notenzahl": 23
+  }
+ ]
+}

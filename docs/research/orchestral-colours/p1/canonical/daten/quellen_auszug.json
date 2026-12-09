@@ -1,0 +1,8856 @@
+{
+ "repository_commit": "a3b7b2e8dc677dee254f52b893ea66a5d29e2fa1",
+ "zeitbasis": {
+  "ppq": 960,
+  "sechzehntel": 240,
+  "takt_4_4": 3840
+ },
+ "dateien": {
+  "AM_RHY": {
+   "pfad": "docs/research/americana/canonical/daten/rhythmische_modelle.json",
+   "sha256": "267711890b135c6c858ef176fbadc2754ca60e4530b2529d3ae94103ea0de882"
+  },
+  "AM_HARM": {
+   "pfad": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "sha256": "a20651b2d4e5652659cfb460fe7b975561ae06aa248c3c6121220f8d26736bdd"
+  },
+  "AM_MOT": {
+   "pfad": "docs/research/americana/canonical/daten/motiv_noten.csv",
+   "sha256": "75fca3c6b91bf80f5c623bcbb5b4e46d938aa1c0ab5b4e4eff4b99494f8181e5"
+  },
+  "AM_ERRATA": {
+   "pfad": "docs/research/americana/ERRATA.md",
+   "sha256": "d164d8729c63b73b7915401407b6d0dfeba96e7af05f4d07a4b23540cf0c21ef"
+  },
+  "XM_RHY": {
+   "pfad": "docs/research/xmas/canonical/daten/rhythmische_modelle.json",
+   "sha256": "b0643fc5175a054564f6d4801132a3385d67e9daf8becfb45b8ec21ada274642"
+  },
+  "XM_HARM": {
+   "pfad": "docs/research/xmas/canonical/daten/harmonische_modelle.json",
+   "sha256": "7608e06e6bee61785c178ca0e1d8d581f8b8019a307b79a594ce96461b55f96d"
+  },
+  "XM_MOT": {
+   "pfad": "docs/research/xmas/canonical/daten/motiv_noten.csv",
+   "sha256": "f776b8a232f2b4e7deb1de6e1161a73dbf4fe3ddc1d98241fa40d0f23b738bf1"
+  },
+  "HS_RHY": {
+   "pfad": "docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+   "sha256": "6d84aa1f25fd9139478e692c4a90dcf06dcebcb130306186bff724726863f5fe"
+  },
+  "HS_HARM": {
+   "pfad": "docs/research/howard-shore/canonical-phase2/daten/harmonische_modelle.json",
+   "sha256": "ba8d0df1d4c0d6f0b86a1e9ae1f5faf5b8998fcc2e7d342f692a9503a3198c70"
+  },
+  "HS_MOT": {
+   "pfad": "docs/research/howard-shore/canonical-phase2/daten/motiv_noten.csv",
+   "sha256": "a30ad108a9f7e61bde736d9971918fcecc4f19d2de9f8eadfe50f96025c31f55"
+  },
+  "KATALOG": {
+   "pfad": "data/harmony/catalog.json",
+   "sha256": "52f1b22657c771b07244e325a84555fc28a2d4d8603055c23dcbcdf402b1aebf"
+  },
+  "TYPEN": {
+   "pfad": "data/harmony/chord_types.json",
+   "sha256": "e660ba944fd4cc034d8323d9f044cbbf0b5e80e52301cf4e5cd17d7985a6958b"
+  },
+  "RT_AM": {
+   "pfad": "data/americana/vocabulary.json",
+   "sha256": "d7990de242c5b05498543edcfa656bb3821c8d02b9b9ff758231f83fb6fe7440"
+  },
+  "RT_XM": {
+   "pfad": "data/xmas/vocabulary.json",
+   "sha256": "bf877531629905c1b190d93cb260a097bb52d1954731b9f72927c63d59c83399"
+  },
+  "RT_HS": {
+   "pfad": "data/shore/vocabulary.json",
+   "sha256": "dba5168758e4030d5f2eb7b1a36a7339fb4d5928e5b47813b64a9a89e7c86845"
+  },
+  "RT_HE": {
+   "pfad": "data/herrmann/vocabulary.json",
+   "sha256": "75fe5353f231b84fa5aa71113fab0ba6b3b7ad150149ec2e17b38bc485fb309b"
+  },
+  "RT_JG": {
+   "pfad": "data/goldsmith/vocabulary.json",
+   "sha256": "990df1975eda4560d7520aa5864433977ab90e007e8b1a187e4860d8d002e384"
+  },
+  "RT_JW": {
+   "pfad": "data/williams/motifs.json",
+   "sha256": "3ff085e384c00c6b3dfcf809e4de6b47d236967d85aa50e674b3b38c9bd6b45f"
+  },
+  "RT_JB": {
+   "pfad": "data/barry/vocabulary.json",
+   "sha256": "cd48e14776c2060126008e114a05ead2d0978daa076ce438c4c7424ebaf8614a"
+  },
+  "JW_KAN": {
+   "pfad": "docs/research/john-williams/STROMSCORE_John_Williams_Profil_Kanonisch.md",
+   "sha256": "582cb86ac4ac83dd600e7e5512c3c7d5d1d61d1e6f074296d3654e0c007e06d3"
+  },
+  "HE_KAN": {
+   "pfad": "docs/research/bernard-herrmann/STROMSCORE_Bernard_Herrmann_Vokabular_Kanonisch.md",
+   "sha256": "e44362747523c5f81a540dbf541e1e60bd37e98634e20857fbeb61f657cfeb4a"
+  },
+  "JG_KAN": {
+   "pfad": "docs/research/jerry-goldsmith/STROMSCORE_Jerry_Goldsmith_Vokabular.md",
+   "sha256": "0bae5716252a09b5b7f8307e80f3bd0b5de525b94944ff7eae57501f435bdb46"
+  },
+  "OC_MATERIAL": {
+   "pfad": "docs/research/orchestral-colours/MATERIALBESTAND.md",
+   "sha256": "05b3139b328723ecfa20c684a53a37239fedaf3f2f36bed5728ae0e467f86a32"
+  },
+  "OC_AUFTRAG": {
+   "pfad": "docs/research/orchestral-colours/CLAUDE_FOLGEAUFTRAEGE.md",
+   "sha256": "4df428206afd1dfb40cc5c64150543bf46e9b347d7d189522d8024abfd98367c"
+  },
+  "OC_ARCH": {
+   "pfad": "docs/research/orchestral-colours/ARCHITEKTUR.md",
+   "sha256": "23e7dab1f37fdf1eb70b7957691a584af1616aaf84d72f30af806ae37c52a667"
+  },
+  "OC_INSTR": {
+   "pfad": "docs/research/orchestral-colours/INSTRUMENTE.md",
+   "sha256": "b9eefc3d0a70bb4749c203dfd3b0deba6e94ac81170220afab6090877485d5d6"
+  },
+  "OC_PLAN": {
+   "pfad": "docs/research/orchestral-colours/ENTWICKLUNGSPLAN.md",
+   "sha256": "07bb84840e607ea04177c062a449e174194eb07f75142fa9a07e3552b2b05140"
+  },
+  "QR_REPORT": {
+   "pfad": "docs/development/4.0/quality-revision/REPORT.md",
+   "sha256": "a76b55161cd233bcbb2eba01bc999edc3186aa80431bb410f213b06d6ececc48"
+  },
+  "LAYERPLAN": {
+   "pfad": "Source/LayerPlan.h",
+   "sha256": "77f4f32b4d030440dd368a2844397c2bd2a62a821958a8b341a42e174eaebbf7"
+  }
+ },
+ "rhythmen": {
+  "AM-R08": {
+   "id": "AM-R08",
+   "schluessel": "klavier_einzeln",
+   "name": "Einzelne Klaviertöne",
+   "raster_pro_takt": 16,
+   "periode_schritte": 32,
+   "zeitart": "4/4",
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 52,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 4,
+      "velocity": 46,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 48,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 20,
+      "dauer": 6,
+      "velocity": 44,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 28,
+      "dauer": 4,
+      "velocity": 42,
+      "tonfunktion": "A2"
+     }
+    ]
+   },
+   "funktion": "Fünf einzelne Klaviertöne in zwei Takten, unregelmäßig verteilt – „ein Ton nach dem anderen“.",
+   "ausdruck": "Kinderperspektive, Einsamkeit",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA12 (Bernstein: Klavier Ton für Ton als Kinderperspektive)",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R09": {
+   "id": "AM-R09",
+   "schluessel": "klavier_wiege",
+   "name": "Klavier-Wiege",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 56,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A2"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 58,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 52,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "funktion": "Gebrochene Achtel aufwärts und zurück, darunter halbe Noten im Bass.",
+   "ausdruck": "Geborgenheit, intime Klavierlage",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA16, eigene Ableitung",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R10": {
+   "id": "AM-R10",
+   "schluessel": "grusin_klavier",
+   "name": "Klavier-Ballade (synkopiert)",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 6,
+      "velocity": 58,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 6,
+      "velocity": 54,
+      "tonfunktion": "V"
+     }
+    ],
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 16,
+      "velocity": 58,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "funktion": "Akkordanschlag auf 1, Antizipation auf 2-und, Nachschlag auf 3-und; Bass liegt. Jazznahe Ballade.",
+   "ausdruck": "Intimität, Nachdenklichkeit",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA16 (Grusin: jazzbeeinflusste Klavierharmonik)",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R11": {
+   "id": "AM-R11",
+   "schluessel": "klavier_teppich",
+   "name": "Klavierteppich",
+   "raster_pro_takt": 16,
+   "periode_schritte": 32,
+   "zeitart": "4/4",
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 44,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 18,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 20,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 22,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 24,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 26,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 28,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 30,
+      "dauer": 2,
+      "velocity": 44,
+      "tonfunktion": "A2"
+     }
+    ]
+   },
+   "funktion": "Ununterbrochene, leise Achtelbewegung, deren Tonfolge sich im zweiten Takt verschiebt – ein „mäanderndes Klavierbett“.",
+   "ausdruck": "Natur, Fluss, Zeit",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA19 (Isham: mäanderndes Klavierbett), QA14",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R22": {
+   "id": "AM-R22",
+   "schluessel": "zyklus_5_klavier",
+   "name": "Klavier gegen den Takt (5/8-Zyklus)",
+   "raster_pro_takt": 16,
+   "periode_schritte": 10,
+   "zeitart": "Zyklus 5/8",
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 56,
+      "tonfunktion": "A1"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 46,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 44,
+      "tonfunktion": "A3"
+     }
+    ]
+   },
+   "funktion": "Fünf Achtel als eigener Zyklus; die Figur verschiebt sich gegen den Takt und trifft nach 5 Takten wieder die Eins.",
+   "ausdruck": "Zeitlosigkeit, Erinnerungsschleife",
+   "harmonische_voraussetzung": "Akkordwechsel ≥ 1 Takt",
+   "quellenbezug": "eigene Ableitung",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R28": {
+   "id": "AM-R28",
+   "schluessel": "aufbruch_achtel",
+   "name": "Aufbruch-Achtel",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 84,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 66,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 78,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 66,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "V-"
+     }
+    ],
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 76,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 70,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "funktion": "Gleichmäßige Streicherachtel mit Betonung auf 1 und 3, halbe Noten im Bass.",
+   "ausdruck": "optimistischer Aufbruch",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "eigene Ableitung",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R29": {
+   "id": "AM-R29",
+   "schluessel": "copland_332",
+   "name": "Copland-Akzentgruppen",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 96,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 92,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 60,
+      "tonfunktion": "V-"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 90,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "V-"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 96,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 90,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 88,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "funktion": "Achtel in 3+3+2 mit starken Akzenten auf 1, 2-und und 4: energische Americana-Rhythmik.",
+   "ausdruck": "Abenteuer, Weite in Bewegung",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA35 (rhythmisch bewegte Westernpartituren), QA3, QA33",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R34": {
+   "id": "AM-R34",
+   "schluessel": "blech_ruf",
+   "name": "Blechruf",
+   "raster_pro_takt": 16,
+   "periode_schritte": 32,
+   "zeitart": "4/4",
+   "spuren": {
+    "Stich": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 104,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 90,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 100,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 16,
+      "dauer": 6,
+      "velocity": 96,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 24,
+      "dauer": 4,
+      "velocity": 88,
+      "tonfunktion": "A*"
+     }
+    ]
+   },
+   "funktion": "Kurz–kurz–lang auf dem Spitzenton, ein zweiter Ruf eine Stimme tiefer.",
+   "ausdruck": "heroischer, aber menschlicher Ruf",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA23 (The Natural: aufsteigende Blechfanfare), QA35",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R37": {
+   "id": "AM-R37",
+   "schluessel": "hymnus_halbe",
+   "name": "Choral in Halben",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Lange Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 64,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 60,
+      "tonfunktion": "V"
+     }
+    ],
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 66,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 62,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "funktion": "Akkordischer Choralsatz in halben Noten – Gemeindegesang, Hymnus.",
+   "ausdruck": "Würde, Gemeinschaft",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA4, QA7",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "AM-R38": {
+   "id": "AM-R38",
+   "schluessel": "hymnus_viertel",
+   "name": "Choral in Vierteln",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 72,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 62,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 68,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 62,
+      "tonfunktion": "V"
+     }
+    ],
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 72,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 62,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 68,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 62,
+      "tonfunktion": "NX"
+     }
+    ]
+   },
+   "funktion": "Viertelchoral, Bass führt zum nächsten Akkord hin.",
+   "ausdruck": "Feierlichkeit, Aufrichtung",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "QA4, QA7",
+   "quelle_datei": "docs/research/americana/canonical/daten/rhythmische_modelle.json"
+  },
+  "XM-R14": {
+   "id": "XM-R14",
+   "schluessel": "klavier_arpeggio",
+   "name": "Klavier-Arpeggio",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Arpeggio": [
+     {
+      "einsatz": 0,
+      "dauer": 2,
+      "velocity": 62,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 2,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "B+12"
+     },
+     {
+      "einsatz": 6,
+      "dauer": 2,
+      "velocity": 50,
+      "tonfunktion": "A2"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 2,
+      "velocity": 58,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 10,
+      "dauer": 2,
+      "velocity": 52,
+      "tonfunktion": "A*"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 2,
+      "velocity": 54,
+      "tonfunktion": "A3"
+     },
+     {
+      "einsatz": 14,
+      "dauer": 2,
+      "velocity": 48,
+      "tonfunktion": "A2"
+     }
+    ]
+   },
+   "funktion": "Vom Bass über zwei Oktaven aufwärts und zurück; Rubato über Velocity, nicht über Timing.",
+   "ausdruck": "Kaminzimmer, Erinnerung",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "R14 (Klavierfokus Grusin/Horner, Q20/Q21)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/rhythmische_modelle.json"
+  },
+  "XM-R18": {
+   "id": "XM-R18",
+   "schluessel": "tuba_tapsen",
+   "name": "Tuba-Tapsen",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurzer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 3,
+      "velocity": 84,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "B-1"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 3,
+      "velocity": 70,
+      "tonfunktion": "Q"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 3,
+      "velocity": 80,
+      "tonfunktion": "B"
+     },
+     {
+      "einsatz": 11,
+      "dauer": 1,
+      "velocity": 50,
+      "tonfunktion": "NX"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 3,
+      "velocity": 70,
+      "tonfunktion": "Q"
+     }
+    ]
+   },
+   "funktion": "Staccato-Viertel mit Vorschlag-Sechzehnteln vor 2 und 4 (Tuba/Fagott-Gestus).",
+   "ausdruck": "Tapsigkeit, Kinderabenteuer",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "R9; Q8 (Abenteuerthema in der Tuba)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/rhythmische_modelle.json"
+  },
+  "XM-R31": {
+   "id": "XM-R31",
+   "schluessel": "kirchen_puls",
+   "name": "Choral-Puls",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 8,
+      "velocity": 66,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 60,
+      "tonfunktion": "V"
+     }
+    ],
+    "Langer Bass": [
+     {
+      "einsatz": 0,
+      "dauer": 16,
+      "velocity": 62,
+      "tonfunktion": "B"
+     }
+    ]
+   },
+   "funktion": "Halbe Noten im Choralsatz, Bass liegt.",
+   "ausdruck": "Kirche, Carol",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "K42 (Q8: Carol-Stil)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/rhythmische_modelle.json"
+  },
+  "HS-R11": {
+   "id": "HS-R11",
+   "schluessel": "hymnenpuls",
+   "name": "Hymnenpuls",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 4,
+      "velocity": 62,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 50,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 4,
+      "velocity": 56,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 12,
+      "dauer": 4,
+      "velocity": 50,
+      "tonfunktion": "V"
+     }
+    ]
+   },
+   "funktion": "Choralartige Viertel ohne Pause (legato).",
+   "ausdruck": "Feierlichkeit",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "Q2 (Hymn-Setting)",
+   "quelle_datei": "docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json"
+  },
+  "HS-R26": {
+   "id": "HS-R26",
+   "schluessel": "heldengeste",
+   "name": "Heldengeste",
+   "raster_pro_takt": 16,
+   "periode_schritte": 16,
+   "zeitart": "4/4",
+   "spuren": {
+    "Kurze Fläche": [
+     {
+      "einsatz": 0,
+      "dauer": 3,
+      "velocity": 100,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 3,
+      "dauer": 1,
+      "velocity": 76,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 4,
+      "velocity": 92,
+      "tonfunktion": "V"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 8,
+      "velocity": 86,
+      "tonfunktion": "V"
+     }
+    ],
+    "Drums": [
+     {
+      "einsatz": 0,
+      "dauer": 1,
+      "velocity": 100,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 4,
+      "dauer": 1,
+      "velocity": 84,
+      "tonfunktion": "DR:tief"
+     },
+     {
+      "einsatz": 8,
+      "dauer": 1,
+      "velocity": 92,
+      "tonfunktion": "DR:metall"
+     }
+    ]
+   },
+   "funktion": "Punktierte Fanfarenfigur, dann Halteklang.",
+   "ausdruck": "Heroik",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+   "quellenbezug": "freie Ableitung (Q2: heroische Blechgesten)",
+   "quelle_datei": "docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json"
+  }
+ },
+ "harmonien": {
+  "AM-H03": {
+   "id": "AM-H03",
+   "stil": "AM",
+   "name": "Leeres Klassenzimmer",
+   "schluessel": "leeres_klassenzimmer",
+   "xy": [
+    0.15,
+    0.07
+   ],
+   "takte": 6.0,
+   "modus": "Moll mit Lamento-Bass (stufig abwärts)",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "G/B",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 35,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "Cm7/B♭",
+     "grundton": 0,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      51,
+      58,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "Aø7",
+     "grundton": 9,
+     "qualitaet": "ø7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      51,
+      57,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "A♭maj7",
+     "grundton": 8,
+     "qualitaet": "maj7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "bass": 32,
+     "ober": [
+      51,
+      56,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 1920,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 21120,
+     "dauer": 1920,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R08",
+    "R01"
+   ],
+   "texturprofil": "T_erinnerung",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M03",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "motiv": "M11",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M12",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      1,
+      3,
+      5
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H05": {
+   "id": "AM-H05",
+   "stil": "AM",
+   "name": "Einsame Landstraße",
+   "schluessel": "einsame_landstrasse",
+   "xy": [
+    0.2,
+    0.1
+   ],
+   "takte": 8.0,
+   "modus": "äolisch über Pedal, Septnonfarben",
+   "pedal_tonklassen": [
+    0
+   ],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cm(add9)",
+     "grundton": 0,
+     "qualitaet": "madd9",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      55,
+      60,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "E♭maj7/C",
+     "grundton": 3,
+     "qualitaet": "maj7",
+     "tonklassen": [
+      2,
+      3,
+      7,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      55,
+      58,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "Fm6/C",
+     "grundton": 5,
+     "qualitaet": "m6",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "bass": 36,
+     "ober": [
+      53,
+      56,
+      60,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      55,
+      60,
+      63
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "empfohlene_rhythmen": [
+    "R01",
+    "R08"
+   ],
+   "texturprofil": "T_synth",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M13",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H06": {
+   "id": "AM-H06",
+   "stil": "AM",
+   "name": "Regen am Fenster",
+   "schluessel": "regen_am_fenster",
+   "xy": [
+    0.26,
+    0.16
+   ],
+   "takte": 8.0,
+   "modus": "Moll mit Klischee-Innenstimme, jazzbeeinflusst",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cm9",
+     "grundton": 0,
+     "qualitaet": "m9",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      58,
+      60,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "Cm7",
+     "grundton": 0,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      58,
+      60,
+      63,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "Cm6",
+     "grundton": 0,
+     "qualitaet": "m6",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      57,
+      60,
+      63,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "Fm9",
+     "grundton": 5,
+     "qualitaet": "m9",
+     "tonklassen": [
+      0,
+      3,
+      5,
+      7,
+      8
+     ],
+     "bass": 41,
+     "ober": [
+      51,
+      56,
+      60,
+      65,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "G7sus4",
+     "grundton": 7,
+     "qualitaet": "7sus4",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      65,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "G7(♭9)",
+     "grundton": 7,
+     "qualitaet": "7b9",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      8,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      59,
+      65,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R10",
+    "R06"
+   ],
+   "texturprofil": "T_erinnerung",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      6
+     ]
+    },
+    {
+     "motiv": "M02",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "motiv": "M03",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      4,
+      5
+     ]
+    },
+    {
+     "motiv": "M30",
+     "takt_offsets": [
+      5
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H13": {
+   "id": "AM-H13",
+   "stil": "AM",
+   "name": "Wind im Kornfeld",
+   "schluessel": "kornfeld_wind",
+   "xy": [
+    0.42,
+    0.11
+   ],
+   "takte": 8.0,
+   "modus": "Sekundklang über wanderndem Bass (elektronische Fläche)",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Csus2",
+     "grundton": 0,
+     "qualitaet": "sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "Csus2/A",
+     "grundton": 0,
+     "qualitaet": "sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 33,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "Csus2/F",
+     "grundton": 0,
+     "qualitaet": "sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 29,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "Csus2/G",
+     "grundton": 0,
+     "qualitaet": "sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    5,
+    7,
+    9
+   ],
+   "empfohlene_rhythmen": [
+    "R16",
+    "R11"
+   ],
+   "texturprofil": "T_synth",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H15": {
+   "id": "AM-H15",
+   "stil": "AM",
+   "name": "Brief von zuhause",
+   "schluessel": "brief_von_zuhause",
+   "xy": [
+    0.56,
+    0.18
+   ],
+   "takte": 8.0,
+   "modus": "stufig steigender Bass, Dezimen zur Oberstimme",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "G/D",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 38,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "C/E",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 40,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "Fadd9",
+     "grundton": 5,
+     "qualitaet": "add9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ],
+     "bass": 41,
+     "ober": [
+      53,
+      55,
+      60,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "C/G",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Am7",
+     "grundton": 9,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      52,
+      55,
+      60,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Fmaj7",
+     "grundton": 5,
+     "qualitaet": "maj7",
+     "tonklassen": [
+      0,
+      4,
+      5,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      52,
+      53,
+      60,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R06",
+    "R09"
+   ],
+   "texturprofil": "T_veranda",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      1,
+      7
+     ]
+    },
+    {
+     "motiv": "M05",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M10",
+     "takt_offsets": [
+      2,
+      4
+     ]
+    },
+    {
+     "motiv": "M12",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      2,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      3,
+      5,
+      6
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H18": {
+   "id": "AM-H18",
+   "stil": "AM",
+   "name": "Abendlicht am Fluss",
+   "schluessel": "abendlicht_fluss",
+   "xy": [
+    0.64,
+    0.04
+   ],
+   "takte": 8.0,
+   "modus": "Dur über Pedal, wandernde Sexte und Septime",
+   "pedal_tonklassen": [
+    0
+   ],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "C6",
+     "grundton": 0,
+     "qualitaet": "M6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      55,
+      57,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "Fadd9/C",
+     "grundton": 5,
+     "qualitaet": "add9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      55,
+      57,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "Cmaj7",
+     "grundton": 0,
+     "qualitaet": "maj7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      11
+     ],
+     "bass": 36,
+     "ober": [
+      55,
+      59,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "Dm7/C",
+     "grundton": 2,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      53,
+      57,
+      60,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R11",
+    "R02"
+   ],
+   "texturprofil": "T_synth",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M05",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "motiv": "M10",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "motiv": "M14",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      0,
+      1
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      5
+     ]
+    },
+    {
+     "motiv": "M20",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      3,
+      4
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    },
+    {
+     "motiv": "M26",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      2,
+      3
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H19": {
+   "id": "AM-H19",
+   "stil": "AM",
+   "name": "Morgen am See",
+   "schluessel": "morgen_am_see",
+   "xy": [
+    0.58,
+    0.06
+   ],
+   "takte": 8.0,
+   "modus": "jazzgefärbte Klavierharmonik (Grusin-Grundprinzip)",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cmaj9",
+     "grundton": 0,
+     "qualitaet": "maj9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7,
+      11
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      50,
+      52,
+      55,
+      59
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "Fmaj7(♯11)",
+     "grundton": 5,
+     "qualitaet": "maj7#11",
+     "tonklassen": [
+      0,
+      4,
+      5,
+      9,
+      11
+     ],
+     "bass": 41,
+     "ober": [
+      48,
+      52,
+      53,
+      57,
+      59
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "Em7",
+     "grundton": 4,
+     "qualitaet": "m7",
+     "tonklassen": [
+      2,
+      4,
+      7,
+      11
+     ],
+     "bass": 40,
+     "ober": [
+      47,
+      50,
+      52,
+      55,
+      59
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Am9",
+     "grundton": 9,
+     "qualitaet": "m9",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9,
+      11
+     ],
+     "bass": 33,
+     "ober": [
+      45,
+      48,
+      52,
+      55,
+      59
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Dm9",
+     "grundton": 2,
+     "qualitaet": "m9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      5,
+      9
+     ],
+     "bass": 38,
+     "ober": [
+      45,
+      50,
+      52,
+      53,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "G9sus4",
+     "grundton": 7,
+     "qualitaet": "9sus4",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      7,
+      9
+     ],
+     "bass": 31,
+     "ober": [
+      45,
+      50,
+      53,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R10",
+    "R09"
+   ],
+   "texturprofil": "T_veranda",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "motiv": "M05",
+     "takt_offsets": [
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M06",
+     "takt_offsets": [
+      0,
+      4,
+      6
+     ]
+    },
+    {
+     "motiv": "M07",
+     "takt_offsets": [
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M10",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M12",
+     "takt_offsets": [
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M14",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M15",
+     "takt_offsets": [
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      2,
+      3,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "motiv": "M20",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M22",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      1,
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      1,
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M26",
+     "takt_offsets": [
+      1,
+      6
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      1,
+      4,
+      5,
+      7
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      2,
+      3,
+      5,
+      7
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H24": {
+   "id": "AM-H24",
+   "stil": "AM",
+   "name": "Großmutters Küche",
+   "schluessel": "grossmutters_kueche",
+   "xy": [
+    0.76,
+    0.17
+   ],
+   "takte": 8.0,
+   "modus": "Klischee-Linie aufwärts (5–♯5–6–♭7)",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "C+",
+     "grundton": 0,
+     "qualitaet": "aug",
+     "tonklassen": [
+      0,
+      4,
+      8
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      56,
+      60,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "C6",
+     "grundton": 0,
+     "qualitaet": "M6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "C7",
+     "grundton": 0,
+     "qualitaet": "7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      70
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 41,
+     "ober": [
+      53,
+      57,
+      60,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Fm",
+     "grundton": 5,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "bass": 41,
+     "ober": [
+      53,
+      56,
+      60,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "C/G",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      52,
+      55,
+      60,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "G7",
+     "grundton": 7,
+     "qualitaet": "7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      53,
+      55,
+      62,
+      71
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R09",
+    "R06"
+   ],
+   "texturprofil": "T_veranda",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M02",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "motiv": "M11",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      6
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M20",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H42": {
+   "id": "AM-H42",
+   "stil": "AM",
+   "name": "Würde",
+   "schluessel": "wuerde",
+   "xy": [
+    0.6,
+    0.48
+   ],
+   "takte": 8.0,
+   "modus": "Choral mit Vorhalt, hymnische Stimmführung",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "F/A",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      48,
+      57,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "Dm7",
+     "grundton": 2,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "bass": 38,
+     "ober": [
+      48,
+      57,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 1920,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      48,
+      55,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 13440,
+     "dauer": 1920,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      47,
+      55,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "Am",
+     "grundton": 9,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      48,
+      57,
+      64,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Em/G",
+     "grundton": 4,
+     "qualitaet": "m",
+     "tonklassen": [
+      4,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      47,
+      55,
+      64,
+      71
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Fadd9",
+     "grundton": 5,
+     "qualitaet": "add9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      48,
+      55,
+      65,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 8,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      48,
+      55,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R37",
+    "R38"
+   ],
+   "texturprofil": "T_hymnus",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M07",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M10",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M14",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      0,
+      5
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M26",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      1,
+      4,
+      6
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H53": {
+   "id": "AM-H53",
+   "stil": "AM",
+   "name": "Verlust",
+   "schluessel": "verlust",
+   "xy": [
+    0.12,
+    0.9
+   ],
+   "takte": 8.0,
+   "modus": "Moll-Medianten, Tutti",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "A♭m",
+     "grundton": 8,
+     "qualitaet": "m",
+     "tonklassen": [
+      3,
+      8,
+      11
+     ],
+     "bass": 32,
+     "ober": [
+      51,
+      56,
+      59,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      51,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "E",
+     "grundton": 4,
+     "qualitaet": "M",
+     "tonklassen": [
+      4,
+      8,
+      11
+     ],
+     "bass": 40,
+     "ober": [
+      52,
+      56,
+      59,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "Am",
+     "grundton": 9,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      52,
+      57,
+      60,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Fm",
+     "grundton": 5,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "bass": 29,
+     "ober": [
+      53,
+      56,
+      60,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R33",
+    "R37"
+   ],
+   "texturprofil": "T_drama",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M03",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M28",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H58": {
+   "id": "AM-H58",
+   "stil": "AM",
+   "name": "Abenteuer",
+   "schluessel": "abenteuer",
+   "xy": [
+    0.42,
+    0.76
+   ],
+   "takte": 8.0,
+   "modus": "mixolydisch-dorisch, Copland-Rhythmus",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 1920,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      43,
+      52,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 1920,
+     "dauer": 1920,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      41,
+      50,
+      53,
+      58
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      40,
+      48,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 7680,
+     "dauer": 1920,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      41,
+      48,
+      57,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 9600,
+     "dauer": 1920,
+     "symbol": "E♭",
+     "grundton": 3,
+     "qualitaet": "M",
+     "tonklassen": [
+      3,
+      7,
+      10
+     ],
+     "bass": 27,
+     "ober": [
+      39,
+      46,
+      55,
+      58
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      38,
+      46,
+      53,
+      58
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 15360,
+     "dauer": 1920,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      40,
+      48,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 17280,
+     "dauer": 1920,
+     "symbol": "G/B",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 35,
+     "ober": [
+      38,
+      47,
+      55,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 8,
+     "start": 19200,
+     "dauer": 1920,
+     "symbol": "Am",
+     "grundton": 9,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      40,
+      48,
+      57,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 9,
+     "start": 21120,
+     "dauer": 1920,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      41,
+      48,
+      57,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 10,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      43,
+      48,
+      55,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 11,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      43,
+      47,
+      55,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R29",
+    "R31"
+   ],
+   "texturprofil": "T_aufbruch",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M02",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M06",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M08",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      1,
+      5
+     ]
+    },
+    {
+     "motiv": "M10",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M26",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      1,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      5
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H60": {
+   "id": "AM-H60",
+   "stil": "AM",
+   "name": "Entschlossenheit",
+   "schluessel": "entschlossenheit",
+   "xy": [
+    0.48,
+    0.7
+   ],
+   "takte": 8.0,
+   "modus": "mixolydische und äolische Leihstufen",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "E♭",
+     "grundton": 3,
+     "qualitaet": "M",
+     "tonklassen": [
+      3,
+      7,
+      10
+     ],
+     "bass": 39,
+     "ober": [
+      46,
+      55,
+      58,
+      63
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      46,
+      53,
+      58,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      48,
+      53,
+      57,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      52,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "A♭",
+     "grundton": 8,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "bass": 32,
+     "ober": [
+      48,
+      51,
+      56,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      46,
+      53,
+      58,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "C/G",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      48,
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "empfohlene_rhythmen": [
+    "R28",
+    "R34"
+   ],
+   "texturprofil": "T_aufbruch",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "motiv": "M11",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      4,
+      7
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M30",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H61": {
+   "id": "AM-H61",
+   "stil": "AM",
+   "name": "Überwindung",
+   "schluessel": "ueberwindung",
+   "xy": [
+    0.56,
+    0.9
+   ],
+   "takte": 8.0,
+   "modus": "Dur-Medianten aufwärts, Durchbruch",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "E",
+     "grundton": 4,
+     "qualitaet": "M",
+     "tonklassen": [
+      4,
+      8,
+      11
+     ],
+     "bass": 40,
+     "ober": [
+      52,
+      56,
+      59,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "A♭",
+     "grundton": 8,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "bass": 32,
+     "ober": [
+      51,
+      56,
+      60,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 41,
+     "ober": [
+      53,
+      57,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Fm",
+     "grundton": 5,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "bass": 41,
+     "ober": [
+      53,
+      56,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R39",
+    "R34"
+   ],
+   "texturprofil": "T_hymnus",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "motiv": "M11",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      3
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      2,
+      5
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      4
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "AM-H70": {
+   "id": "AM-H70",
+   "stil": "AM",
+   "name": "Hymne der Ebene",
+   "schluessel": "hymne_der_ebene",
+   "xy": [
+    0.84,
+    0.94
+   ],
+   "takte": 8.0,
+   "modus": "Choral-Tutti, Plagal-Amen",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      43,
+      52,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "F/A",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      41,
+      53,
+      57,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      41,
+      53,
+      58,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      41,
+      53,
+      57,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "C/E",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 40,
+     "ober": [
+      43,
+      52,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "Dm7",
+     "grundton": 2,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "bass": 38,
+     "ober": [
+      41,
+      50,
+      57,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 1920,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      43,
+      50,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 24960,
+     "dauer": 1920,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      43,
+      50,
+      55,
+      59
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 8,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "Fadd9/C",
+     "grundton": 5,
+     "qualitaet": "add9",
+     "tonklassen": [
+      0,
+      5,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      45,
+      53,
+      55,
+      60
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R38",
+    "R39"
+   ],
+   "texturprofil": "T_hymnus",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M09",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M14",
+     "takt_offsets": [
+      5
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      4
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M24",
+     "takt_offsets": [
+      0,
+      4
+     ]
+    },
+    {
+     "motiv": "M25",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M26",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M27",
+     "takt_offsets": [
+      0,
+      4,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      1,
+      3,
+      7
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/americana/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "XM-H14": {
+   "id": "XM-H14",
+   "stil": "XM",
+   "name": "Kerzenlicht",
+   "schluessel": "kerzenlicht",
+   "xy": [
+    0.84,
+    0.04
+   ],
+   "takte": 8.0,
+   "modus": "Dur-Tonika mit Farbstimme 7–6–9 über Pedal",
+   "pedal_tonklassen": [
+    0
+   ],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cmaj7",
+     "grundton": 0,
+     "qualitaet": "maj7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      11
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      52,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "C6",
+     "grundton": 0,
+     "qualitaet": "M6",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      52,
+      55,
+      57,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "Cadd9",
+     "grundton": 0,
+     "qualitaet": "add9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      50,
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "Fmaj9/C",
+     "grundton": 5,
+     "qualitaet": "maj9",
+     "tonklassen": [
+      0,
+      4,
+      5,
+      7,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      52,
+      55,
+      57,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R01",
+    "R14"
+   ],
+   "texturprofil": "T_kerzenlicht",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M02",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M03",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M05",
+     "takt_offsets": [
+      2,
+      3,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M06",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M07",
+     "takt_offsets": [
+      1,
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M12",
+     "takt_offsets": [
+      6
+     ]
+    },
+    {
+     "motiv": "M13",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M14",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "motiv": "M15",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      0,
+      7
+     ]
+    },
+    {
+     "motiv": "M18",
+     "takt_offsets": [
+      5,
+      6
+     ]
+    },
+    {
+     "motiv": "M22",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      7
+     ]
+    },
+    {
+     "motiv": "M30",
+     "takt_offsets": [
+      3,
+      4
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M32",
+     "takt_offsets": [
+      3
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "XM-H18": {
+   "id": "XM-H18",
+   "stil": "XM",
+   "name": "Kirchenlicht",
+   "schluessel": "kirchenlicht",
+   "xy": [
+    0.8,
+    0.2
+   ],
+   "takte": 4.0,
+   "modus": "Choralkadenz mit iv⁶",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "Fm/A♭",
+     "grundton": 5,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "bass": 32,
+     "ober": [
+      48,
+      56,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "C/G",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      48,
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "G7",
+     "grundton": 7,
+     "qualitaet": "7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      47,
+      55,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    8,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R31",
+    "R01"
+   ],
+   "texturprofil": "T_hymnus",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M08",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M11",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M16",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M22",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "XM-H19": {
+   "id": "XM-H19",
+   "stil": "XM",
+   "name": "Kaminzimmer-Kreis",
+   "schluessel": "kaminzimmer_kreis",
+   "xy": [
+    0.9,
+    0.25
+   ],
+   "takte": 4.0,
+   "modus": "Tin-Pan-Alley-Turnaround I–VI⁷–ii⁷–V⁷",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "Cmaj7",
+     "grundton": 0,
+     "qualitaet": "maj7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      11
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      59,
+      64,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "A7",
+     "grundton": 9,
+     "qualitaet": "7",
+     "tonklassen": [
+      1,
+      4,
+      7,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      49,
+      57,
+      64,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "Dm7",
+     "grundton": 2,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "bass": 38,
+     "ober": [
+      48,
+      57,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "G7",
+     "grundton": 7,
+     "qualitaet": "7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      47,
+      55,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R14",
+    "R04"
+   ],
+   "texturprofil": "T_kerzenlicht",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M02",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M05",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M07",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M08",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M12",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M19",
+     "takt_offsets": [
+      1
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M22",
+     "takt_offsets": [
+      0
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M31",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M32",
+     "takt_offsets": [
+      2
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "XM-H49": {
+   "id": "XM-H49",
+   "stil": "XM",
+   "name": "Carol-Tutti",
+   "schluessel": "carol_tutti",
+   "xy": [
+    0.92,
+    0.76
+   ],
+   "takte": 4.0,
+   "modus": "Choral-Ganzschluss",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      64,
+      67,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 1920,
+     "symbol": "F/A",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      60,
+      65,
+      69,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 5760,
+     "dauer": 1920,
+     "symbol": "G/B",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 35,
+     "ober": [
+      62,
+      67,
+      71,
+      74
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 7680,
+     "dauer": 1920,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      64,
+      67,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 9600,
+     "dauer": 1920,
+     "symbol": "Am",
+     "grundton": 9,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      4,
+      9
+     ],
+     "bass": 33,
+     "ober": [
+      60,
+      64,
+      69,
+      72
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 11520,
+     "dauer": 1920,
+     "symbol": "Dm7",
+     "grundton": 2,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "bass": 38,
+     "ober": [
+      60,
+      65,
+      69,
+      74
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 13440,
+     "dauer": 1920,
+     "symbol": "G7",
+     "grundton": 7,
+     "qualitaet": "7",
+     "tonklassen": [
+      2,
+      5,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      59,
+      65,
+      67,
+      74
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R31",
+    "R26"
+   ],
+   "texturprofil": "T_hymnus",
+   "motive_zeitlich_kompatibel": [
+    {
+     "motiv": "M01",
+     "takt_offsets": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "motiv": "M04",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M05",
+     "takt_offsets": [
+      2
+     ]
+    },
+    {
+     "motiv": "M07",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M08",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M17",
+     "takt_offsets": [
+      3
+     ]
+    },
+    {
+     "motiv": "M21",
+     "takt_offsets": [
+      1,
+      3
+     ]
+    },
+    {
+     "motiv": "M22",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M23",
+     "takt_offsets": [
+      0,
+      2
+     ]
+    },
+    {
+     "motiv": "M29",
+     "takt_offsets": [
+      2
+     ]
+    }
+   ],
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/xmas/canonical/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "HS-H06": {
+   "id": "HS-H06",
+   "stil": "HS",
+   "name": "Verlassene Kapelle",
+   "schluessel": "verlassene_kapelle",
+   "xy": [
+    0.27,
+    0.05
+   ],
+   "takte": 8.0,
+   "modus": "natürliches Moll",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      55,
+      60,
+      63
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "Fm",
+     "grundton": 5,
+     "qualitaet": "m",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "bass": 41,
+     "ober": [
+      48,
+      56,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      46,
+      58,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "E♭",
+     "grundton": 3,
+     "qualitaet": "M",
+     "tonklassen": [
+      3,
+      7,
+      10
+     ],
+     "bass": 39,
+     "ober": [
+      46,
+      58,
+      63,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "empfohlene_rhythmen": [
+    "R01",
+    "R11"
+   ],
+   "texturprofil": "T_lyrisch",
+   "motive_zeitlich_kompatibel": null,
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/howard-shore/canonical-phase2/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "HS-H41": {
+   "id": "HS-H41",
+   "stil": "HS",
+   "name": "Hymnische Wärme",
+   "schluessel": "hymnische_waerme",
+   "xy": [
+    0.82,
+    0.3
+   ],
+   "takte": 8.0,
+   "modus": "ionisch",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "Em",
+     "grundton": 4,
+     "qualitaet": "m",
+     "tonklassen": [
+      4,
+      7,
+      11
+     ],
+     "bass": 40,
+     "ober": [
+      52,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 41,
+     "ober": [
+      53,
+      57,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "C/E",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 40,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "Dm7",
+     "grundton": 2,
+     "qualitaet": "m7",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      9
+     ],
+     "bass": 38,
+     "ober": [
+      50,
+      53,
+      60,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 1920,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 21120,
+     "dauer": 1920,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R11",
+    "R12"
+   ],
+   "texturprofil": "T_pastoral",
+   "motive_zeitlich_kompatibel": null,
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/howard-shore/canonical-phase2/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "HS-H44": {
+   "id": "HS-H44",
+   "stil": "HS",
+   "name": "Aufbruchsfanfare",
+   "schluessel": "aufbruchsfanfare",
+   "xy": [
+    0.84,
+    0.54
+   ],
+   "takte": 4.0,
+   "modus": "mixolydisch",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      55,
+      60,
+      64,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 1920,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 34,
+     "ober": [
+      53,
+      58,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 5760,
+     "dauer": 1920,
+     "symbol": "F",
+     "grundton": 5,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      5,
+      9
+     ],
+     "bass": 29,
+     "ober": [
+      53,
+      57,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "M",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      52,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 11520,
+     "dauer": 1920,
+     "symbol": "Gsus4",
+     "grundton": 7,
+     "qualitaet": "sus4",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      60,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 13440,
+     "dauer": 1920,
+     "symbol": "G",
+     "grundton": 7,
+     "qualitaet": "M",
+     "tonklassen": [
+      2,
+      7,
+      11
+     ],
+     "bass": 31,
+     "ober": [
+      50,
+      55,
+      59,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10,
+    11
+   ],
+   "empfohlene_rhythmen": [
+    "R26",
+    "R25"
+   ],
+   "texturprofil": "T_heroisch",
+   "motive_zeitlich_kompatibel": null,
+   "voicing_herkunft": "Quelle (midi_beispiel_c, Bass = erster Ton)",
+   "quelle_datei": "docs/research/howard-shore/canonical-phase2/daten/harmonische_modelle.json",
+   "komponenten": null
+  },
+  "JG-H-065": {
+   "id": "JG-H-065",
+   "katalog_id": 90065,
+   "stil": "JG",
+   "name": "JG-H-065 – Modaler Moll-Choral ohne Leitton",
+   "xy": [
+    0.25,
+    0.7
+   ],
+   "z": 0.15,
+   "takte": 6,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "Dm",
+     "grundton": 2,
+     "qualitaet": "Min",
+     "tonklassen": [
+      2,
+      5,
+      9
+     ],
+     "bass": 50,
+     "ober": [
+      53,
+      57,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "Maj",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 48,
+     "ober": [
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "Maj",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 46,
+     "ober": [
+      58,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "C",
+     "grundton": 0,
+     "qualitaet": "Maj",
+     "tonklassen": [
+      0,
+      4,
+      7
+     ],
+     "bass": 48,
+     "ober": [
+      55,
+      60,
+      64
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "Dm",
+     "grundton": 2,
+     "qualitaet": "Min",
+     "tonklassen": [
+      2,
+      5,
+      9
+     ],
+     "bass": 50,
+     "ober": [
+      53,
+      57,
+      62
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    5,
+    7,
+    9,
+    10
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Quelle (Katalogvoicing relativ zu MIDI 60)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  },
+  "JW-H56": {
+   "id": "JW-H56",
+   "katalog_id": 40056,
+   "stil": "JW",
+   "name": "JW-H56 – Archaische Mollkadenz",
+   "xy": [
+    0.2,
+    0.75
+   ],
+   "z": 0.25,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "Min",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      63,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "B♭",
+     "grundton": 10,
+     "qualitaet": "Maj",
+     "tonklassen": [
+      2,
+      5,
+      10
+     ],
+     "bass": 46,
+     "ober": [
+      58,
+      62,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "Min",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      63,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "Fm",
+     "grundton": 5,
+     "qualitaet": "Min",
+     "tonklassen": [
+      0,
+      5,
+      8
+     ],
+     "bass": 41,
+     "ober": [
+      60,
+      65,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "A♭",
+     "grundton": 8,
+     "qualitaet": "Maj",
+     "tonklassen": [
+      0,
+      3,
+      8
+     ],
+     "bass": 44,
+     "ober": [
+      60,
+      63,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "Gm",
+     "grundton": 7,
+     "qualitaet": "Min",
+     "tonklassen": [
+      2,
+      7,
+      10
+     ],
+     "bass": 43,
+     "ober": [
+      58,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "Cm",
+     "grundton": 0,
+     "qualitaet": "Min",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      63,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  },
+  "JW-H61": {
+   "id": "JW-H61",
+   "katalog_id": 40061,
+   "stil": "JW",
+   "name": "JW-H61 – Sus-Farbwechsel über Pedal",
+   "xy": [
+    0.7,
+    0.2
+   ],
+   "z": 0.6,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 3840,
+     "symbol": "Csus2",
+     "grundton": 0,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 1,
+     "start": 3840,
+     "dauer": 3840,
+     "symbol": "Dsus2/C",
+     "grundton": 2,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      2,
+      4,
+      9
+     ],
+     "bass": 36,
+     "ober": [
+      62,
+      64,
+      69
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 2,
+     "start": 7680,
+     "dauer": 3840,
+     "symbol": "Fsus2/C",
+     "grundton": 5,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      0,
+      5,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      65,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 3,
+     "start": 11520,
+     "dauer": 3840,
+     "symbol": "E♭sus2/C",
+     "grundton": 3,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      3,
+      5,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      58,
+      63,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 4,
+     "start": 15360,
+     "dauer": 3840,
+     "symbol": "Csus2",
+     "grundton": 0,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 5,
+     "start": 19200,
+     "dauer": 3840,
+     "symbol": "A♭sus2/C",
+     "grundton": 8,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      3,
+      8,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      58,
+      63,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 6,
+     "start": 23040,
+     "dauer": 3840,
+     "symbol": "B♭sus2/C",
+     "grundton": 10,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      0,
+      5,
+      10
+     ],
+     "bass": 36,
+     "ober": [
+      58,
+      60,
+      65
+     ],
+     "gehalten_aus_vorgaenger": []
+    },
+    {
+     "index": 7,
+     "start": 26880,
+     "dauer": 3840,
+     "symbol": "Csus2",
+     "grundton": 0,
+     "qualitaet": "Sus2",
+     "tonklassen": [
+      0,
+      2,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      62,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  },
+  "HE-H51": {
+   "id": "HE-H51",
+   "katalog_id": 70051,
+   "stil": "HE",
+   "name": "HE-H51 – Moll über Moll im Tritonus, getrennt",
+   "xy": [
+    0.15,
+    0.25
+   ],
+   "z": 0.65,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 30720,
+     "symbol": "F♯m|Cm",
+     "grundton": 0,
+     "qualitaet": "Min",
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      48,
+      51,
+      55
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    9
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Quelle (Katalogvoicing + Laufzeitbindung bass_notes/upper_notes)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": {
+    "unten": {
+     "tonklassen": [
+      0,
+      3,
+      7
+     ],
+     "toene": [
+      48,
+      51,
+      55
+     ],
+     "symbol": "Cm",
+     "rolle_quelle": "LF (gehalten)"
+    },
+    "oben": {
+     "tonklassen": [
+      1,
+      6,
+      9
+     ],
+     "toene": [
+      78,
+      81,
+      85
+     ],
+     "symbol": "F♯m",
+     "rolle_quelle": "TU oder AR (vereinzelt)",
+     "regel_quelle": "obere Schicht setzt nie mit der unteren ein; Abstand > 1 Oktave"
+    }
+   },
+   "motive_zeitlich_kompatibel": null
+  },
+  "HE-H18": {
+   "id": "HE-H18",
+   "katalog_id": 70018,
+   "stil": "HE",
+   "name": "HE-H18 – Übermäßiger Dreiklang über Halbtonpedal",
+   "xy": [
+    0.2,
+    0.35
+   ],
+   "z": 0.7,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 30720,
+     "symbol": "C+/C♯",
+     "grundton": 0,
+     "qualitaet": "Aug",
+     "tonklassen": [
+      0,
+      4,
+      8
+     ],
+     "bass": 25,
+     "ober": [
+      60,
+      64,
+      68
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    1,
+    4,
+    8
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Quelle (Katalogvoicing + Laufzeitbindung bass_notes)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  },
+  "EM-H051": {
+   "id": "EM-H051",
+   "katalog_id": 50051,
+   "stil": "EM",
+   "name": "EM-H051 – Selbsttragende Gemeinsamton-Kette (None-Bindung)",
+   "xy": [
+    0.45,
+    0.3
+   ],
+   "z": 0.2,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 7680,
+     "symbol": "Cm(add9)",
+     "grundton": 0,
+     "qualitaet": "MinorAdd9",
+     "tonklassen": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "bass": 48,
+     "ober": [
+      55,
+      62,
+      72,
+      75
+     ],
+     "gehalten_aus_vorgaenger": [
+      55,
+      75
+     ]
+    },
+    {
+     "index": 1,
+     "start": 7680,
+     "dauer": 7680,
+     "symbol": "B♭add9",
+     "grundton": 10,
+     "qualitaet": "Add9",
+     "tonklassen": [
+      0,
+      2,
+      5,
+      10
+     ],
+     "bass": 46,
+     "ober": [
+      53,
+      62,
+      72,
+      74
+     ],
+     "gehalten_aus_vorgaenger": [
+      62,
+      72
+     ]
+    },
+    {
+     "index": 2,
+     "start": 15360,
+     "dauer": 7680,
+     "symbol": "E♭maj7",
+     "grundton": 3,
+     "qualitaet": "Maj7",
+     "tonklassen": [
+      2,
+      3,
+      7,
+      10
+     ],
+     "bass": 51,
+     "ober": [
+      55,
+      62,
+      70,
+      74
+     ],
+     "gehalten_aus_vorgaenger": [
+      62,
+      74
+     ]
+    },
+    {
+     "index": 3,
+     "start": 23040,
+     "dauer": 7680,
+     "symbol": "A♭maj7",
+     "grundton": 8,
+     "qualitaet": "Maj7",
+     "tonklassen": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "bass": 44,
+     "ober": [
+      55,
+      60,
+      68,
+      75
+     ],
+     "gehalten_aus_vorgaenger": [
+      55
+     ]
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Quelle (Katalogvoicing relativ zu MIDI 60)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  },
+  "JB-H04": {
+   "id": "JB-H04",
+   "katalog_id": 30004,
+   "stil": "JB",
+   "name": "JB-H04 – Ein-Akkord: Dur-Septime weit",
+   "xy": [
+    0.75,
+    0.15
+   ],
+   "z": 0.05,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 30720,
+     "symbol": "Cmaj7",
+     "grundton": 0,
+     "qualitaet": "Maj7",
+     "tonklassen": [
+      0,
+      4,
+      7,
+      11
+     ],
+     "bass": 36,
+     "ober": [
+      59,
+      60,
+      64,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    4,
+    7,
+    11
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  },
+  "JB-H03": {
+   "id": "JB-H03",
+   "katalog_id": 30003,
+   "stil": "JB",
+   "name": "JB-H03 – Ein-Akkord: Dur mit None (add9)",
+   "xy": [
+    0.8,
+    0.2
+   ],
+   "z": 0.1,
+   "takte": 8,
+   "modus": "",
+   "pedal_tonklassen": [],
+   "akkorde": [
+    {
+     "index": 0,
+     "start": 0,
+     "dauer": 30720,
+     "symbol": "Cadd9",
+     "grundton": 0,
+     "qualitaet": "Add9",
+     "tonklassen": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "bass": 36,
+     "ober": [
+      60,
+      62,
+      64,
+      67
+     ],
+     "gehalten_aus_vorgaenger": []
+    }
+   ],
+   "tonvorrat": [
+    0,
+    2,
+    4,
+    7
+   ],
+   "empfohlene_rhythmen": [],
+   "voicing_herkunft": "Kontextvoicing (eigene Realisierung; Katalog liefert nur Tonklassen und Bass)",
+   "quelle_datei": "data/harmony/catalog.json",
+   "komponenten": null,
+   "motive_zeitlich_kompatibel": null
+  }
+ },
+ "figuren": {
+  "121084": {
+   "id": 121084,
+   "quelle": "AM-R08",
+   "part": "movement",
+   "periode": 7680,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 960,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 960,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 960,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 4800,
+     "dauer": 1440,
+     "velocity": 44,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 6720,
+     "dauer": 960,
+     "velocity": 42,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 8,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121094": {
+   "id": 121094,
+   "quelle": "AM-R09",
+   "part": "movement",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 480,
+     "velocity": 60,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 480,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 480,
+     "velocity": 56,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2400,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 480,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 3360,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": 0.425,
+   "unrest_base": null,
+   "bundle": 9,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121093": {
+   "id": 121093,
+   "quelle": "AM-R09",
+   "part": "bassShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 1920,
+     "velocity": 58,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 1920,
+     "velocity": 52,
+     "referenz": "nearestBassFifth",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": 0.425,
+   "unrest_base": null,
+   "bundle": 9,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121101": {
+   "id": 121101,
+   "quelle": "AM-R10",
+   "part": "harmonyShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 1440,
+     "velocity": 58,
+     "referenz": "chordWithoutTop",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "chordWithoutTop",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2400,
+     "dauer": 1440,
+     "velocity": 54,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 10,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121102": {
+   "id": 121102,
+   "quelle": "AM-R10",
+   "part": "bassLong",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 3840,
+     "velocity": 58,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 10,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121114": {
+   "id": 121114,
+   "quelle": "AM-R11",
+   "part": "movement",
+   "periode": 7680,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 480,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 480,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2400,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 3360,
+     "dauer": 480,
+     "velocity": 44,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 3840,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 4320,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 4800,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 5280,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 5760,
+     "dauer": 480,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 6240,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 6720,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 7200,
+     "dauer": 480,
+     "velocity": 44,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": 0.425,
+   "unrest_base": null,
+   "bundle": 11,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121224": {
+   "id": 121224,
+   "quelle": "AM-R22",
+   "part": "movement",
+   "periode": 2400,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 480,
+     "velocity": 56,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 480,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 480,
+     "velocity": 44,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 22,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121370": {
+   "id": 121370,
+   "quelle": "AM-R37",
+   "part": "harmonyLong",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 1920,
+     "velocity": 64,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 1920,
+     "velocity": 60,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 37,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121372": {
+   "id": 121372,
+   "quelle": "AM-R37",
+   "part": "bassLong",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 1920,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 1920,
+     "velocity": 62,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 37,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121381": {
+   "id": 121381,
+   "quelle": "AM-R38",
+   "part": "harmonyShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 960,
+     "velocity": 72,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 960,
+     "velocity": 62,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 960,
+     "velocity": 68,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 960,
+     "velocity": 62,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 38,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121594": {
+   "id": 121594,
+   "quelle": "AM-R09",
+   "part": "movement",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 480,
+     "velocity": 60,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 480,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 2160,
+     "dauer": 240,
+     "velocity": 56,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2400,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 480,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 3360,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": 0.425,
+   "unrest_high": null,
+   "unrest_base": 121094,
+   "bundle": 9,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121593": {
+   "id": 121593,
+   "quelle": "AM-R09",
+   "part": "bassShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 1920,
+     "velocity": 58,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2160,
+     "dauer": 1680,
+     "velocity": 52,
+     "referenz": "nearestBassFifth",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": 0.425,
+   "unrest_high": null,
+   "unrest_base": 121093,
+   "bundle": 9,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "121614": {
+   "id": 121614,
+   "quelle": "AM-R11",
+   "part": "movement",
+   "periode": 7680,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 480,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 2160,
+     "dauer": 240,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2400,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 3360,
+     "dauer": 480,
+     "velocity": 44,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 4080,
+     "dauer": 240,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 4320,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 4800,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 5280,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 6000,
+     "dauer": 240,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 6240,
+     "dauer": 480,
+     "velocity": 46,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 6720,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 7200,
+     "dauer": 480,
+     "velocity": 44,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": 0.425,
+   "unrest_high": null,
+   "unrest_base": 121114,
+   "bundle": 11,
+   "quelle_datei": "data/americana/vocabulary.json"
+  },
+  "111144": {
+   "id": 111144,
+   "quelle": "XM-R14",
+   "part": "movement",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 480,
+     "velocity": 62,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 480,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "nearestBassFifth",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "bass",
+     "index": 12,
+     "funktion": "A"
+    },
+    {
+     "at": 1440,
+     "dauer": 480,
+     "velocity": 50,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 480,
+     "velocity": 58,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 2400,
+     "dauer": 480,
+     "velocity": 52,
+     "referenz": "voicingTone",
+     "index": -1,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 480,
+     "velocity": 54,
+     "referenz": "voicingTone",
+     "index": 2,
+     "funktion": "A"
+    },
+    {
+     "at": 3360,
+     "dauer": 480,
+     "velocity": 48,
+     "referenz": "voicingTone",
+     "index": 1,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 14,
+   "quelle_datei": "data/xmas/vocabulary.json"
+  },
+  "111311": {
+   "id": 111311,
+   "quelle": "XM-R31",
+   "part": "harmonyShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 1920,
+     "velocity": 66,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 1920,
+     "velocity": 60,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 31,
+   "quelle_datei": "data/xmas/vocabulary.json"
+  },
+  "111312": {
+   "id": 111312,
+   "quelle": "XM-R31",
+   "part": "bassLong",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 3840,
+     "velocity": 62,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 31,
+   "quelle_datei": "data/xmas/vocabulary.json"
+  },
+  "101111": {
+   "id": 101111,
+   "quelle": "HS-R11",
+   "part": "harmonyShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 960,
+     "velocity": 62,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 960,
+     "velocity": 50,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 960,
+     "velocity": 56,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 960,
+     "velocity": 50,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 11,
+   "quelle_datei": "data/shore/vocabulary.json"
+  },
+  "101261": {
+   "id": 101261,
+   "quelle": "HS-R26",
+   "part": "harmonyShort",
+   "periode": 3840,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 720,
+     "velocity": 100,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 720,
+     "dauer": 240,
+     "velocity": 76,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 960,
+     "velocity": 92,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 1920,
+     "velocity": 86,
+     "referenz": "chord",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": 26,
+   "quelle_datei": "data/shore/vocabulary.json"
+  },
+  "80090": {
+   "id": 80090,
+   "quelle": "HE-R09",
+   "part": "bassShort",
+   "periode": 7680,
+   "ereignisse": [
+    {
+     "at": 0,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 960,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 1920,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 2880,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 3840,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 4800,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 5760,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 6240,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 6720,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "bass",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": null,
+   "quelle_datei": "data/herrmann/vocabulary.json"
+  },
+  "80180": {
+   "id": 80180,
+   "quelle": "HE-R18",
+   "part": "impulse",
+   "periode": 15360,
+   "ereignisse": [
+    {
+     "at": 1440,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "root",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 6240,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "root",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 8400,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "root",
+     "index": 0,
+     "funktion": "A"
+    },
+    {
+     "at": 14640,
+     "dauer": 240,
+     "velocity": 66,
+     "referenz": "root",
+     "index": 0,
+     "funktion": "A"
+    }
+   ],
+   "unrest_low": null,
+   "unrest_high": null,
+   "unrest_base": null,
+   "bundle": null,
+   "quelle_datei": "data/herrmann/vocabulary.json"
+  }
+ },
+ "motive": {
+  "AM-M01": {
+   "id": "AM-M01",
+   "noten": [
+    {
+     "offset": 0,
+     "at": 0,
+     "dauer": 960
+    },
+    {
+     "offset": 7,
+     "at": 960,
+     "dauer": 1920
+    },
+    {
+     "offset": 9,
+     "at": 2880,
+     "dauer": 960
+    },
+    {
+     "offset": 7,
+     "at": 3840,
+     "dauer": 1920
+    },
+    {
+     "offset": 2,
+     "at": 5760,
+     "dauer": 960
+    },
+    {
+     "offset": 0,
+     "at": 6720,
+     "dauer": 960
+    }
+   ],
+   "quelle_datei": "docs/research/americana/canonical/daten/motiv_noten.csv",
+   "lage_regel": "Kontext-Hauptmelodie: MIDI 72 + Offset (Referenz C wie in den kanonischen Szenen)"
+  },
+  "AM-M03": {
+   "id": "AM-M03",
+   "noten": [
+    {
+     "offset": 3,
+     "at": 0,
+     "dauer": 960
+    },
+    {
+     "offset": 2,
+     "at": 960,
+     "dauer": 480
+    },
+    {
+     "offset": 0,
+     "at": 1440,
+     "dauer": 480
+    },
+    {
+     "offset": 7,
+     "at": 1920,
+     "dauer": 1920
+    },
+    {
+     "offset": 8,
+     "at": 3840,
+     "dauer": 1440
+    },
+    {
+     "offset": 7,
+     "at": 5280,
+     "dauer": 480
+    },
+    {
+     "offset": 3,
+     "at": 5760,
+     "dauer": 1920
+    }
+   ],
+   "quelle_datei": "docs/research/americana/canonical/daten/motiv_noten.csv",
+   "lage_regel": "Kontext-Hauptmelodie: MIDI 72 + Offset (Referenz C wie in den kanonischen Szenen)"
+  },
+  "AM-M04": {
+   "id": "AM-M04",
+   "noten": [
+    {
+     "offset": 7,
+     "at": 0,
+     "dauer": 960
+    },
+    {
+     "offset": 12,
+     "at": 960,
+     "dauer": 960
+    },
+    {
+     "offset": 14,
+     "at": 1920,
+     "dauer": 1920
+    },
+    {
+     "offset": 12,
+     "at": 3840,
+     "dauer": 960
+    },
+    {
+     "offset": 9,
+     "at": 4800,
+     "dauer": 960
+    },
+    {
+     "offset": 7,
+     "at": 5760,
+     "dauer": 1920
+    }
+   ],
+   "quelle_datei": "docs/research/americana/canonical/daten/motiv_noten.csv",
+   "lage_regel": "Kontext-Hauptmelodie: MIDI 72 + Offset (Referenz C wie in den kanonischen Szenen)"
+  },
+  "AM-M09": {
+   "id": "AM-M09",
+   "noten": [
+    {
+     "offset": 4,
+     "at": 0,
+     "dauer": 960
+    },
+    {
+     "offset": 12,
+     "at": 960,
+     "dauer": 1920
+    },
+    {
+     "offset": 9,
+     "at": 2880,
+     "dauer": 960
+    }
+   ],
+   "quelle_datei": "docs/research/americana/canonical/daten/motiv_noten.csv",
+   "lage_regel": "Kontext-Hauptmelodie: MIDI 72 + Offset (Referenz C wie in den kanonischen Szenen)"
+  },
+  "XM-M01": {
+   "id": "XM-M01",
+   "noten": [
+    {
+     "offset": 12,
+     "at": 0,
+     "dauer": 480
+    },
+    {
+     "offset": 16,
+     "at": 480,
+     "dauer": 480
+    },
+    {
+     "offset": 14,
+     "at": 960,
+     "dauer": 960
+    },
+    {
+     "offset": 19,
+     "at": 1920,
+     "dauer": 480
+    },
+    {
+     "offset": 16,
+     "at": 2400,
+     "dauer": 480
+    },
+    {
+     "offset": 14,
+     "at": 2880,
+     "dauer": 960
+    }
+   ],
+   "quelle_datei": "docs/research/xmas/canonical/daten/motiv_noten.csv",
+   "lage_regel": "Kontext-Hauptmelodie: MIDI 72 + Offset (Referenz C wie in den kanonischen Szenen)"
+  },
+  "HS-M01": {
+   "id": "HS-M01",
+   "noten": [
+    {
+     "offset": 7,
+     "at": 0,
+     "dauer": 960
+    },
+    {
+     "offset": 9,
+     "at": 960,
+     "dauer": 480
+    },
+    {
+     "offset": 7,
+     "at": 1440,
+     "dauer": 480
+    },
+    {
+     "offset": 4,
+     "at": 1920,
+     "dauer": 1440
+    },
+    {
+     "offset": 2,
+     "at": 3360,
+     "dauer": 480
+    },
+    {
+     "offset": 4,
+     "at": 3840,
+     "dauer": 960
+    },
+    {
+     "offset": 7,
+     "at": 4800,
+     "dauer": 960
+    },
+    {
+     "offset": 2,
+     "at": 5760,
+     "dauer": 1920
+    }
+   ],
+   "quelle_datei": "docs/research/howard-shore/canonical-phase2/daten/motiv_noten.csv",
+   "lage_regel": "Kontext-Hauptmelodie: MIDI 72 + Offset (Referenz C wie in den kanonischen Szenen)"
+  },
+  "JW-M36": {
+   "id": "JW-M36",
+   "runtime_id": 50036,
+   "kontext": [
+    "C",
+    "C"
+   ],
+   "noten": [
+    {
+     "pitch": 67,
+     "at": 1920,
+     "dauer": 480
+    },
+    {
+     "pitch": 74,
+     "at": 2400,
+     "dauer": 1440
+    }
+   ],
+   "quelle_datei": "data/williams/motifs.json"
+  },
+  "JW-M43": {
+   "id": "JW-M43",
+   "runtime_id": 50043,
+   "kontext": [
+    "Cm",
+    "Fm"
+   ],
+   "noten": [
+    {
+     "pitch": 67,
+     "at": 0,
+     "dauer": 1920
+    },
+    {
+     "pitch": 68,
+     "at": 1920,
+     "dauer": 960
+    },
+    {
+     "pitch": 67,
+     "at": 2880,
+     "dauer": 960
+    },
+    {
+     "pitch": 65,
+     "at": 3840,
+     "dauer": 1920
+    },
+    {
+     "pitch": 63,
+     "at": 5760,
+     "dauer": 1920
+    }
+   ],
+   "quelle_datei": "data/williams/motifs.json"
+  },
+  "HE-M13": {
+   "id": "HE-M13",
+   "runtime_id": 82013,
+   "noten": [
+    {
+     "pitch": 60,
+     "at": 0,
+     "dauer": 960
+    },
+    {
+     "pitch": 63,
+     "at": 960,
+     "dauer": 960
+    },
+    {
+     "pitch": 60,
+     "at": 1920,
+     "dauer": 960
+    },
+    {
+     "pitch": 63,
+     "at": 2880,
+     "dauer": 960
+    }
+   ],
+   "funktionen": [
+    [
+     60,
+     "A",
+     -1
+    ],
+    [
+     63,
+     "A",
+     -1
+    ],
+    [
+     60,
+     "A",
+     -1
+    ],
+    [
+     63,
+     "A",
+     -1
+    ]
+   ],
+   "quelle_datei": "data/herrmann/vocabulary.json"
+  },
+  "JG-M-017": {
+   "id": "JG-M-017",
+   "runtime_id": 95017,
+   "noten": [
+    {
+     "pitch": 50,
+     "at": 0,
+     "dauer": 1920,
+     "velocity": 96,
+     "absicht": "A",
+     "kontext": "Dm"
+    },
+    {
+     "pitch": 57,
+     "at": 1920,
+     "dauer": 1920,
+     "velocity": 92,
+     "absicht": "A",
+     "kontext": "Dm"
+    },
+    {
+     "pitch": 55,
+     "at": 3840,
+     "dauer": 2880,
+     "velocity": 94,
+     "absicht": "A",
+     "kontext": "C"
+    },
+    {
+     "pitch": 52,
+     "at": 6720,
+     "dauer": 960,
+     "velocity": 86,
+     "absicht": "A",
+     "kontext": "C"
+    },
+    {
+     "pitch": 53,
+     "at": 7680,
+     "dauer": 1920,
+     "velocity": 94,
+     "absicht": "A",
+     "kontext": "B♭"
+    },
+    {
+     "pitch": 50,
+     "at": 9600,
+     "dauer": 1920,
+     "velocity": 90,
+     "absicht": "A",
+     "kontext": "B♭"
+    },
+    {
+     "pitch": 52,
+     "at": 11520,
+     "dauer": 1920,
+     "velocity": 92,
+     "absicht": "A",
+     "kontext": "C"
+    },
+    {
+     "pitch": 55,
+     "at": 13440,
+     "dauer": 1920,
+     "velocity": 90,
+     "absicht": "A",
+     "kontext": "C"
+    },
+    {
+     "pitch": 57,
+     "at": 15360,
+     "dauer": 3840,
+     "velocity": 98,
+     "absicht": "A",
+     "kontext": "Dm"
+    },
+    {
+     "pitch": 62,
+     "at": 19200,
+     "dauer": 3840,
+     "velocity": 100,
+     "absicht": "A",
+     "kontext": "Dm"
+    }
+   ],
+   "quelle_datei": "data/goldsmith/vocabulary.json"
+  }
+ },
+ "forschungsraster": {
+  "JW-R10": {
+   "id": "JW-R10",
+   "name": "Fanfaren-Auftakt",
+   "spuren": {
+    "HM": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 0,
+       "dauer": 12,
+       "akzent": true
+      },
+      {
+       "einsatz": 13,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 14,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 15,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 16,
+       "dauer": 16,
+       "akzent": true
+      }
+     ],
+     "raster_text": "X-----------.xxx|X---------------"
+    },
+    "ST": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 16,
+       "dauer": 1,
+       "akzent": true
+      }
+     ],
+     "raster_text": "................|X..............."
+    }
+   },
+   "rollen": "HM, KF, ST",
+   "harmonische_voraussetzung": "Zielklang auf Takt 2",
+   "wirkung": "Aufbruch, Signal; der Auftakt zielt auf den Klang.",
+   "quelle_datei": "docs/research/john-williams/STROMSCORE_John_Williams_Profil_Kanonisch.md"
+  },
+  "JW-R46": {
+   "id": "JW-R46",
+   "name": "Choral in Halben mit sparsamem Akzent",
+   "spuren": {
+    "KF": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 0,
+       "dauer": 8,
+       "akzent": true
+      },
+      {
+       "einsatz": 8,
+       "dauer": 8,
+       "akzent": true
+      },
+      {
+       "einsatz": 16,
+       "dauer": 8,
+       "akzent": true
+      },
+      {
+       "einsatz": 24,
+       "dauer": 8,
+       "akzent": true
+      }
+     ],
+     "raster_text": "X-------X-------|X-------X-------"
+    },
+    "ST": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 0,
+       "dauer": 1,
+       "akzent": true
+      }
+     ],
+     "raster_text": "X...............|................"
+    }
+   },
+   "rollen": "KF (Blech), ST",
+   "harmonische_voraussetzung": "langsamer harmonischer Rhythmus",
+   "wirkung": "Schwere ohne Hektik (Choral- und Chant-Satz mit langsamem harmonischem Rhythmus).",
+   "quelle_datei": "docs/research/john-williams/STROMSCORE_John_Williams_Profil_Kanonisch.md"
+  },
+  "JW-R47": {
+   "id": "JW-R47",
+   "name": "Hohes Pedal, tiefe Einzeltöne",
+   "spuren": {
+    "LF": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 0,
+       "dauer": 32,
+       "akzent": true
+      }
+     ],
+     "raster_text": "X---------------|----------------"
+    },
+    "TU": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 10,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 19,
+       "dauer": 1,
+       "akzent": false
+      }
+     ],
+     "raster_text": "..........x.....|...x............"
+    }
+   },
+   "rollen": "LF hoch, TU tief (Klavier)",
+   "harmonische_voraussetzung": "Pedal, leise Reibung",
+   "wirkung": "Lauschen (E.T., „The Closet“: hohe Streicherpedale, selten leise Klaviereinzeltöne).",
+   "quelle_datei": "docs/research/john-williams/STROMSCORE_John_Williams_Profil_Kanonisch.md"
+  },
+  "HE-R18": {
+   "id": "HE-R18",
+   "name": "Unregelmäßige Tupfer",
+   "spuren": {
+    "TU": {
+     "schritte": 64,
+     "ereignisse": [
+      {
+       "einsatz": 6,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 26,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 35,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 61,
+       "dauer": 1,
+       "akzent": false
+      }
+     ],
+     "raster_text": "......x.........|..........x.....|...x............|.............x.."
+    }
+   },
+   "rollen": "",
+   "harmonische_voraussetzung": "beliebig, bevorzugt Seufzer oder Halbton",
+   "wirkung": "Kein Raster erkennbar; jeder Tupfer kommt überraschend, obwohl er leise ist.",
+   "quelle_datei": "docs/research/bernard-herrmann/STROMSCORE_Bernard_Herrmann_Vokabular_Kanonisch.md"
+  },
+  "HE-R09": {
+   "id": "HE-R09",
+   "name": "Marschierendes Tubaostinato",
+   "spuren": {
+    "KB": {
+     "schritte": 32,
+     "ereignisse": [
+      {
+       "einsatz": 0,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 4,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 8,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 12,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 16,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 20,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 24,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 26,
+       "dauer": 1,
+       "akzent": false
+      },
+      {
+       "einsatz": 28,
+       "dauer": 1,
+       "akzent": false
+      }
+     ],
+     "raster_text": "x...x...x...x...|x...x...x.x.x..."
+    }
+   },
+   "rollen": "",
+   "harmonische_voraussetzung": "dunkle Pedalharmonik",
+   "wirkung": "Unbeirrbarer Schritt; das Unheil geht ruhig weiter.",
+   "quelle_datei": "docs/research/bernard-herrmann/STROMSCORE_Bernard_Herrmann_Vokabular_Kanonisch.md"
+  }
+ },
+ "zurueckgestellt_in_quelle": {
+  "XM-R18": "Tuba-Tapsen: B-1 (Schritt 3) und NX (Schritt 11) benötigen eine künftige Bass-/chromatische Zielauflösung; kanonisch archiviert, als KB-Spur zurückgestellt (MATERIALBESTAND)."
+ }
+}

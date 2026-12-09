@@ -1,0 +1,294 @@
+{
+ "profile": [
+  {
+   "id": 0,
+   "name": "Neutral (SCORE)",
+   "vertiefung": false,
+   "piano": [
+    {
+     "modul": "OC-P01",
+     "regel": "nur als neutrale Einzeltonfarbe über generativen offenen Voicings; Ganzfigur-Oktavlage frei"
+    },
+    {
+     "modul": "OC-P08",
+     "regel": "einzelner Akzent bei Y ≥ Gedankenbeginn einer Steigerung; kein Dauereinsatz"
+    }
+   ],
+   "blech": [
+    {
+     "satz": "OC-B01",
+     "form": "ergaenzung",
+     "regel": "zwei Hornfarbtöne neben der bestehenden Fläche"
+    }
+   ],
+   "nicht": "keine Americana-/X-MAS-Zellen (P02/P04/P05) – sie tragen eine Stilhandschrift, die Neutral nicht besitzt; keine Trompeten.",
+   "niedrige_intensitaet": "Farben bleiben aus, solange der Anwender PIANO/BRASS nicht aktiviert; dann höchstens P01.",
+   "grund": "MATERIALBESTAND: keine eigene kanonische Piano-/Brass-Bibliothek; einfache Übernahme ohne erfundene Künstlerhandschrift."
+  },
+  {
+   "id": 1,
+   "name": "John Barry",
+   "vertiefung": true,
+   "piano": [
+    {
+     "modul": "OC-P03",
+     "regel": "auf JB-H03/JB-H04 (Ein-Akkord-Felder) als ruhige Akkordanschläge; RH-Akkord ohne Wiederholung des Melodietons der HM"
+    },
+    {
+     "modul": "OC-P01",
+     "regel": "Einzeltöne über Moll-Dur7/add9-Feldern; einziger Klaviereinsatz pro Gedanke"
+    }
+   ],
+   "blech": [
+    {
+     "satz": "OC-B01",
+     "form": "ergaenzung",
+     "regel": "zwei warme Hornmittelstimmen (Terz + Septime/None) über langen Flächen und Pedalen; Studie B01_JB-H04_ergaenzung_Barry"
+    }
+   ],
+   "nicht": "keine Trompeten in P1 (JB-M12 Fanfarenruf ist ein HM-Motiv und bleibt HM); kein Low-Brass-Fundament unter den langen Flächen.",
+   "niedrige_intensitaet": "Piano P01 trägt bereits bei Y nahe null; Hörner erst, wenn eine Fläche liegt.",
+   "grund": "Barry-Material: warme Hörner, Klavier, lange Flächen/Pedale als Präferenz (MATERIALBESTAND); ein mM7/add9 ist noch kein Hornsatz → nur Farbtöne verteilen."
+  },
+  {
+   "id": 2,
+   "name": "Bernard Herrmann",
+   "vertiefung": true,
+   "piano": [
+    {
+     "modul": "OC-P07",
+     "regel": "tiefe Einzeltöne über autorisierten Fremdbässen (HE-H18, HE-H67, HE-H05); Studie P07_HE-H18_dissonant"
+    }
+   ],
+   "blech": [
+    {
+     "satz": "OC-B06",
+     "form": "voll",
+     "regel": "Polychord HE-H51: untere Komponente Low Brass, obere Komponente vereinzelt Trompeten; nie gemeinsamer Einsatz"
+    }
+   ],
+   "nicht": "keine harmonisierende Glättung autorisierter Dissonanzen; HE-R09 (Tubaostinato, KB 80090) wird in P1 NICHT auf Low Brass umgelegt – die Quelle ordnet es HE-H37 (Moll in Ganztönen abwärts) und HE-H79 zu, für die kein Blechsatz beauftragt ist; KB bleibt Träger (mögliche spätere Übernahme durch Low Brass, siehe Übergabe).",
+   "niedrige_intensitaet": "P07 schon bei Y 0–0,3; B06 bei Y 0,1–0,5.",
+   "grund": "Herrmann: mehrere komponierte harmonische Komponenten auf getrennte Blechgruppen, seltene tiefe Gesten (MATERIALBESTAND)."
+  },
+  {
+   "id": 3,
+   "name": "John Williams",
+   "vertiefung": true,
+   "piano": [
+    {
+     "modul": "OC-P07",
+     "regel": "Forschungsraster JW-R47 („TU tief (Klavier)“) über Pedalharmonik JW-H61/JW-H03; Studie P07_JW-H61"
+    },
+    {
+     "modul": "OC-P08",
+     "regel": "Tieflagen-Akzent bei JW-H56/JW-H57 zum Gedankenbeginn"
+    }
+   ],
+   "blech": [
+    {
+     "satz": "OC-B05",
+     "form": "voll",
+     "regel": "JW-R46 „KF (Blech)“ auf JW-H56: tiefer Block; ST bleibt fester Trigger"
+    },
+    {
+     "satz": "OC-B03",
+     "form": "voll",
+     "regel": "punktierte Geste auf heroischen Feldern (JW-H01/H49) zulässig, Trompeten nur kurz"
+    }
+   ],
+   "nicht": "JW-M04 (deaktiviert) und JW-M41 (zehn Noten) zählen nicht als Fanfarenvorlagen; JW-R10 (Fanfaren-Auftakt) ist eine HM-Rhythmusvorlage ohne Tonhöhen und wird in P1 nicht als Blechsatz ausgegeben (offen, siehe Übergabe).",
+   "niedrige_intensitaet": "P07 bei Y 0–0,3; Blech erst ab Y ≈ 0,5 als Präferenz, keine Schwelle.",
+   "grund": "Hoth-Tiefklavier und Horn-/Trompeten-Aufgabenteilung sind belegte Funktionsbezüge (MATERIALBESTAND)."
+  },
+  {
+   "id": 4,
+   "name": "Ennio Morricone",
+   "vertiefung": true,
+   "piano": [
+    {
+     "modul": "OC-P03",
+     "regel": "Bindungsform: gehaltene Oberstimmen aus „gehalten aus Vorgänger“ (EM-H051 u. a.); Studie P03_EM-H051_Morricone_Bindung"
+    },
+    {
+     "modul": "OC-P01",
+     "regel": "Einzeltöne über add9-Verläufen"
+    }
+   ],
+   "blech": [],
+   "nicht": "kein Blechsatz in P1: die Forschung nennt isolierte Bläser/Mischfarben, aber keinen Satz; keine Lolita-Nachbildung; EM-M048 bleibt Forschungsphrase.",
+   "niedrige_intensitaet": "Piano trägt ab Y nahe null.",
+   "grund": "vollständige add9-/Dur-Moll-Verläufe mit verbindlich gehaltenen Oberstimmen (MATERIALBESTAND)."
+  },
+  {
+   "id": 5,
+   "name": "Dark Synth (intern johnCarpenter)",
+   "vertiefung": false,
+   "piano": [
+    {
+     "modul": "OC-P07",
+     "regel": "optional als akustischer Träger tiefer Einzeltöne mit unveränderter Phasenidentität"
+    }
+   ],
+   "blech": [],
+   "nicht": "keine erzwungene Orchestralisierung; JC-M023 bleibt Forschungszelle; kein zwölftes Profil.",
+   "niedrige_intensitaet": "unverändert gegenüber 600748d, solange keine Farbe aktiviert ist.",
+   "grund": "Dieselben abstrakten Verfahren können auf Piano gespielt werden; Blech ist stilfremd (MATERIALBESTAND)."
+  },
+  {
+   "id": 6,
+   "name": "Jerry Goldsmith",
+   "vertiefung": true,
+   "piano": [],
+   "blech": [
+    {
+     "satz": "OC-B08",
+     "form": "voll",
+     "regel": "exakter vierstimmiger Satz JG-H-065"
+    },
+    {
+     "satz": "OC-B08",
+     "form": "ausgeduennt",
+     "regel": "mit Lead JG-M-017 (95017): nur Bass und Spitzenton"
+    }
+   ],
+   "nicht": "Reihenklavier JG-Q-003 nicht in P1 (nicht importiert, kein lokaler Perioden-/Tonfunktionsvertrag); Patton-Echo ist kein Trompetenvertrag.",
+   "niedrige_intensitaet": "B08 erst ab Y ≈ 0,4 (Quelle Y 0,4–1,0) als Präferenz.",
+   "grund": "JG-H-065 ist vollständiger vierstimmiger modaler Choral (MATERIALBESTAND)."
+  },
+  {
+   "id": 7,
+   "name": "80s Pop-Rock",
+   "vertiefung": false,
+   "piano": [
+    {
+     "modul": "(keins)",
+     "regel": "Piano spielt ausschließlich die vorhandenen Pop-Akkordimpulse als alternativer Träger bestehender Rollen; kein P1-Modul"
+    }
+   ],
+   "blech": [],
+   "nicht": "keine Americana-/Score-Zellen; Horn-/Trumpet-Antworten auf Hooks bleiben offen (keine Satzdaten).",
+   "niedrige_intensitaet": "unverändert.",
+   "grund": "Vollständige Hookrhythmik erhalten; kein zusätzliches permanentes Lead (MATERIALBESTAND)."
+  },
+  {
+   "id": 8,
+   "name": "Howard Shore",
+   "vertiefung": true,
+   "piano": [],
+   "blech": [
+    {
+     "satz": "OC-B01",
+     "form": "ergaenzung",
+     "regel": "Hörner binden Farbtöne, während HS-R11 (Hymnenpuls) auf der Streicher-KF weiterläuft; Studie B01_HS-H41"
+    },
+    {
+     "satz": "OC-B03",
+     "form": "voll",
+     "regel": "HS-R26 Heldengeste: Trompeten ganze Figur, Hörner Haltewert; Drumspur bleibt zurückgestellt"
+    },
+    {
+     "satz": "OC-B05",
+     "form": "voll",
+     "regel": "archaischer tiefer Block auf HS-H06 (Studie B05_HS-H06)"
+    }
+   ],
+   "nicht": "kein Piano (Shore-Palette ohne Klavierfokus); H64/H66 nicht unter „Grand Brass“ vereinfachen; Tremolo nicht als 32tel-Repetition.",
+   "niedrige_intensitaet": "Hornfarbtöne ab Y ≈ 0,3, Trompeten erst ab heroischen Feldern (Präferenz).",
+   "grund": "Hornchoral/Summchor als C-Empfehlungen, HS-R11/R26 als A-Daten (MATERIALBESTAND)."
+  },
+  {
+   "id": 9,
+   "name": "X-MAS",
+   "vertiefung": true,
+   "piano": [
+    {
+     "modul": "OC-P02",
+     "zelle": "OC-P02b",
+     "regel": "Kerzenlicht-Klavier XM-R14 trägt bereits bei Y 0,04 (XM-H14) – eigene Klavierfarbe ohne Mindestintensität"
+    }
+   ],
+   "blech": [
+    {
+     "satz": "OC-B03",
+     "form": "voll",
+     "regel": "festliche punktierte Geste auf XM-H49 (Studie B03_XM-H49)"
+    },
+    {
+     "satz": "OC-B07",
+     "form": "voll",
+     "regel": "Carol-Kulmination XM-H49/H50"
+    }
+   ],
+   "nicht": "XM-R18 Tuba-Tapsen bleibt zurückgestellt (künftige Bass-/chromatische Zielauflösung ungeklärt); keine Grundtonvereinfachung; Celesta bleibt TU/AR.",
+   "niedrige_intensitaet": "P02b schon im ruhigsten Bereich; Blech erst bei festlichen Feldern.",
+   "grund": "konkrete Klavierrezepte und Kerzenlicht-Texturen (MATERIALBESTAND)."
+  },
+  {
+   "id": 11,
+   "name": "Cinematic Americana",
+   "vertiefung": true,
+   "piano": [
+    {
+     "modul": "OC-P01",
+     "regel": "R08 auf H03/H05/H07/H32 – trägt bei Y nahe null"
+    },
+    {
+     "modul": "OC-P02",
+     "zelle": "OC-P02a",
+     "regel": "Wiege R09 mit LH-Bassübernahme, Zwilling ab 0,425"
+    },
+    {
+     "modul": "OC-P03",
+     "regel": "Ballade R10 auf H06/H16/H19/H21/H39"
+    },
+    {
+     "modul": "OC-P04",
+     "regel": "Teppich R11; LH nur in der Übernahmeform"
+    },
+    {
+     "modul": "OC-P05",
+     "regel": "5/8-Zyklus R22, Phase nie zurückgesetzt"
+    },
+    {
+     "modul": "OC-P06",
+     "regel": "Antwort im HM-Fenster"
+    },
+    {
+     "modul": "OC-P08",
+     "regel": "Drama-Akzent auf H53/H54"
+    }
+   ],
+   "blech": [
+    {
+     "satz": "OC-B01",
+     "form": "voll",
+     "regel": "Hymnus R37 auf H42/H40/H43"
+    },
+    {
+     "satz": "OC-B02",
+     "form": "voll",
+     "regel": "Blechruf R34 als Hornruf"
+    },
+    {
+     "satz": "OC-B04",
+     "form": "voll",
+     "regel": "Copland-Akzente R29"
+    },
+    {
+     "satz": "OC-B07",
+     "form": "voll",
+     "regel": "Kulmination R38 auf H70/H62"
+    }
+   ],
+   "nicht": "AM-R06 ist kein LH/RH-Modell (AM-ERRATA); keine vier parallelen Akkordkopien; Blechfarben einzeln einführen.",
+   "niedrige_intensitaet": "Piano trägt ab Y nahe null (P01/P02a/P04-Übernahme).",
+   "grund": "vollständige Piano-Module und Zwillinge vorhanden (MATERIALBESTAND)."
+  }
+ ],
+ "custom": {
+  "id": 10,
+  "name": "CUSTOM / M6.2",
+  "regel": "Kein eigenes Profil. Eine gemerkte Szene behält die Farbregeln ihres Herkunftsprofils; Farbzuordnung erzeugt keinen neuen Katalog-ID-Rückgriff. Routing-/Patchänderungen sind keine neue Komposition."
+ }
+}

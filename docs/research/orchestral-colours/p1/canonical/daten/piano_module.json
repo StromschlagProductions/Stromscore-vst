@@ -1,0 +1,2193 @@
+{
+ "module": [
+  {
+   "id": "OC-P01",
+   "name": "Einzelne Klaviertöne",
+   "kategorie": "sparsame Einzeltöne",
+   "zellen": [
+    {
+     "zelle": "OC-P01",
+     "quelle": "AM-R08",
+     "laufzeit_projektion": [
+      "121084 (AR)"
+     ],
+     "periode": 7680,
+     "zyklisch": true,
+     "haende": {
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 960,
+        "vel": 52,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R08",
+         "spur": "Arpeggio",
+         "index": 0
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1440,
+        "dauer": 960,
+        "vel": 46,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R08",
+         "spur": "Arpeggio",
+         "index": 1
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2880,
+        "dauer": 960,
+        "vel": 48,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R08",
+         "spur": "Arpeggio",
+         "index": 2
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 4800,
+        "dauer": 1440,
+        "vel": 44,
+        "ref": {
+         "basis": "A*",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R08",
+         "spur": "Arpeggio",
+         "index": 3
+        },
+        "quelle_ref": "A*",
+        "herkunft": "QP"
+       },
+       {
+        "at": 6720,
+        "dauer": 960,
+        "vel": 42,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R08",
+         "spur": "Arpeggio",
+         "index": 4
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       }
+      ],
+      "LH": []
+     },
+     "lh_rolle": "keine linke Hand: der Bass bleibt beim bestehenden Langen Bass bzw. fehlt, wenn das Bündel (z. B. AM-H03: R08+R01) keinen Bass vorsieht."
+    }
+   ],
+   "herkunft": "QP: Töne, Einsätze, Dauern und Velocitys unverändert aus AM-R08; nur der Träger wechselt von AR zu PIANO.",
+   "zweck": "Ein Ton nach dem anderen; Kinderperspektive, Einsamkeit. Trägt bereits bei Y nahe null.",
+   "xy": {
+    "x": [
+     0.0,
+     0.45
+    ],
+    "y": [
+     0.0,
+     0.35
+    ]
+   },
+   "unruhe": "Eignung 0–0,5 (Quelle Z-Anker 0,1); keine Schwelle.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel (Quelle); Töne werden beim Einsatz gegen das aktuelle Quellvoicing aufgelöst.",
+   "empfohlene_harmonien": [
+    "AM-H03",
+    "AM-H05",
+    "AM-H07",
+    "AM-H32"
+   ],
+   "uebernahme": {
+    "ersetzt": [
+     "AR (Figur 121084) für diesen Gedanken – keine AR-Kopie daneben"
+    ],
+    "unabhaengig": [
+     "LF (z. B. R01 Prärie-Atem)",
+     "LB, falls das Bündel ihn enthält",
+     "HM/GS"
+    ],
+    "bei_deaktivierter_farbe": "AR spielt wie bisher 121084 (Ausgabe identisch zu 600748d)."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 1,
+    "hinweis": "einstimmig; Töne überlappen nicht."
+   },
+   "pedal": "nicht nötig; Nachklang ausschließlich über die notierten Dauern (4–6 Sechzehntel).",
+   "lagen": "Quelllage des Voicings (Oberstimmen). Ganzfigur-Oktavlage +1 als Benutzerregister zulässig, keine Einzeltonfaltung.",
+   "uebergaenge": {
+    "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+    "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P02",
+   "name": "LH/RH-Wiege",
+   "kategorie": "gemeinsame LH/RH-Wiege (gebrochene Akkorde)",
+   "zellen": [
+    {
+     "zelle": "OC-P02a",
+     "quelle": "AM-R09",
+     "laufzeit_projektion": [
+      "121094 (AR)",
+      "121093 (KB)"
+     ],
+     "periode": 3840,
+     "zyklisch": true,
+     "haende": {
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "vel": 60,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 0
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 480,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 1
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 960,
+        "dauer": 480,
+        "vel": 54,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 2
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1440,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "A*",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 3
+        },
+        "quelle_ref": "A*",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1920,
+        "dauer": 480,
+        "vel": 56,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 4
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2400,
+        "dauer": 480,
+        "vel": 48,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 5
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2880,
+        "dauer": 480,
+        "vel": 52,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 6
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 3360,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Arpeggio",
+         "index": 7
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       }
+      ],
+      "LH": [
+       {
+        "at": 0,
+        "dauer": 1920,
+        "vel": 58,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Kurzer Bass",
+         "index": 0
+        },
+        "quelle_ref": "B",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1920,
+        "dauer": 1920,
+        "vel": 52,
+        "ref": {
+         "basis": "Q",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R09",
+         "spur": "Kurzer Bass",
+         "index": 1
+        },
+        "quelle_ref": "Q",
+        "herkunft": "QP"
+       }
+      ]
+     },
+     "lh_rolle": "LH übernimmt die Bassfunktion (B in Halben, dann Q). Bestehender KB und LB ruhen für diesen Gedanken; keine doppelten Basswürfe.",
+     "unruhe_zwilling": {
+      "quelle": [
+       "121594 (AR-Zwilling)",
+       "121593 (KB-Zwilling)"
+      ],
+      "unrest_low": 0.425,
+      "haende": {
+       "RH": [
+        {
+         "at": 0,
+         "dauer": 480,
+         "vel": 60,
+         "ref": {
+          "basis": "A1",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 0
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 480,
+         "dauer": 480,
+         "vel": 50,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 1
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 960,
+         "dauer": 480,
+         "vel": 54,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 2
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 1440,
+         "dauer": 480,
+         "vel": 50,
+         "ref": {
+          "basis": "A*",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 3
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2160,
+         "dauer": 240,
+         "vel": 56,
+         "ref": {
+          "basis": "A1",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 4
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2400,
+         "dauer": 480,
+         "vel": 48,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 5
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2880,
+         "dauer": 480,
+         "vel": 52,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 6
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 3360,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121594",
+          "index": 7
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        }
+       ],
+       "LH": [
+        {
+         "at": 0,
+         "dauer": 1920,
+         "vel": 58,
+         "ref": {
+          "basis": "B",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121593",
+          "index": 0
+         },
+         "quelle_ref": "bass",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2160,
+         "dauer": 1680,
+         "vel": 52,
+         "ref": {
+          "basis": "Q",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121593",
+          "index": 1
+         },
+         "quelle_ref": "nearestBassFifth",
+         "herkunft": "Q"
+        }
+       ]
+      },
+      "regel": "Beide Hände wechseln gemeinsam in die vorbereitete Zwillingszelle (Quelle 600748d); keine Einzelhand-Zwillinge."
+     }
+    },
+    {
+     "zelle": "OC-P02b",
+     "quelle": "XM-R14",
+     "laufzeit_projektion": [
+      "111144 (AR)"
+     ],
+     "periode": 3840,
+     "zyklisch": true,
+     "haende": {
+      "LH": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "vel": 62,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 0
+        },
+        "quelle_ref": "B",
+        "herkunft": "QP"
+       },
+       {
+        "at": 480,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "Q",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 1
+        },
+        "quelle_ref": "Q",
+        "herkunft": "QP"
+       },
+       {
+        "at": 960,
+        "dauer": 480,
+        "vel": 54,
+        "ref": {
+         "basis": "B",
+         "oktave": 1,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 2
+        },
+        "quelle_ref": "B+12",
+        "herkunft": "QP"
+       }
+      ],
+      "RH": [
+       {
+        "at": 1440,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 3
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1920,
+        "dauer": 480,
+        "vel": 58,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 4
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2400,
+        "dauer": 480,
+        "vel": 52,
+        "ref": {
+         "basis": "A*",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 5
+        },
+        "quelle_ref": "A*",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2880,
+        "dauer": 480,
+        "vel": 54,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 6
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 3360,
+        "dauer": 480,
+        "vel": 48,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "XM-R14",
+         "spur": "Arpeggio",
+         "index": 7
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       }
+      ]
+     },
+     "lh_rolle": "LH spielt den Aufgang B–Q–B+12 und übernimmt damit die Bassfunktion; LB/KB ruhen. RH setzt den Bogen A2–A3–A*–A3–A2 fort."
+    }
+   ],
+   "herkunft": "QP: beide Zellen unverändert (AM-R09 bzw. XM-R14). Neu ist nur die Handzuordnung (E) – die Quelle selbst kennt keine Hände.",
+   "zweck": "Geborgenheit/Kaminzimmer: das Klavier trägt allein Bewegung und Bass. Americana (P02a) und X-MAS (P02b) besitzen damit schon bei Y nahe null eine eigene Klavierfarbe.",
+   "xy": {
+    "x": [
+     0.45,
+     1.0
+    ],
+    "y": [
+     0.0,
+     0.7
+    ]
+   },
+   "unruhe": "P02a: Zwilling ab der Quellgrenze 0,425 (vorhanden); P02b: kein Zwilling vorhanden, Zelle bleibt.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel (beide Quellen).",
+   "empfohlene_harmonien": [
+    "AM-H15",
+    "AM-H19",
+    "AM-H21",
+    "AM-H23",
+    "AM-H24",
+    "AM-H40",
+    "AM-H41",
+    "XM-H14",
+    "XM-H17",
+    "XM-H19",
+    "XM-H31",
+    "XM-H32",
+    "XM-H33",
+    "XM-H35"
+   ],
+   "uebernahme": {
+    "ersetzt": [
+     "AR (121094 bzw. 111144)",
+     "KB (121093)",
+     "LB für diesen Gedanken"
+    ],
+    "unabhaengig": [
+     "LF",
+     "TU",
+     "HM/GS"
+    ],
+    "bei_deaktivierter_farbe": "AR/KB spielen wie bisher dieselben Zellen."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 2,
+    "hinweis": "je Hand einstimmig; LH-Halbe und RH-Achtel klingen gleichzeitig. Gleiche Taste beider Hände wird geprüft (Befund, falls vorhanden)."
+   },
+   "pedal": "nicht nötig; Halbe in der LH ersetzen den Pedalnachklang.",
+   "lagen": "Quelllage. LH: Bass/Quinte (P02a) bzw. B, Q, B+12 (P02b); RH: Oberstimmen des Quellvoicings. Registerkreuzung LH/RH kann bei P02b am Ton B+12 vs. A2 auftreten und wird je Studie dokumentiert.",
+   "uebergaenge": {
+    "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+    "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P03",
+   "name": "Synkopierte warme Akkorde",
+   "kategorie": "synkopierte warme Akkorde (jazzgefärbte Ballade)",
+   "zellen": [
+    {
+     "zelle": "OC-P03",
+     "quelle": "AM-R10",
+     "laufzeit_projektion": [
+      "121101 (KF)",
+      "121102 (LB)"
+     ],
+     "periode": 3840,
+     "zyklisch": true,
+     "haende": {
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 1440,
+        "vel": 58,
+        "ref": {
+         "basis": "V-",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R10",
+         "spur": "Kurze Fläche",
+         "index": 0
+        },
+        "quelle_ref": "V-",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1440,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "V-",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R10",
+         "spur": "Kurze Fläche",
+         "index": 1
+        },
+        "quelle_ref": "V-",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2400,
+        "dauer": 1440,
+        "vel": 54,
+        "ref": {
+         "basis": "V",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R10",
+         "spur": "Kurze Fläche",
+         "index": 2
+        },
+        "quelle_ref": "V",
+        "herkunft": "QP"
+       }
+      ],
+      "LH": [
+       {
+        "at": 0,
+        "dauer": 3840,
+        "vel": 58,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R10",
+         "spur": "Langer Bass",
+         "index": 0
+        },
+        "quelle_ref": "B",
+        "herkunft": "QP"
+       }
+      ]
+     },
+     "lh_rolle": "LH hält den Bass (B, ganze Note je Takt) und übernimmt damit LB; der bestehende LB ruht.",
+     "bindungsform_morricone": {
+      "herkunft": "E (neue Satzkonstruktion, keine Transkription)",
+      "regel": "Liefert die Harmonie eine Angabe „gehalten aus Vorgänger“ (z. B. EM-H051), wird ein RH-Ton, der am Ende der vorigen Periode klingt und im ersten Anschlag der neuen Harmonie wiederkehrt, nicht neu angeschlagen, sondern gebunden. Nur an Akkordwechseln."
+     }
+    }
+   ],
+   "herkunft": "QP: Anschläge 0/6/10 (V-/V-/V) und Bass B unverändert aus AM-R10; Morricone-Bindungsform E.",
+   "zweck": "Intime, nachdenkliche Klavierballade: Akkord auf 1, Antizipation auf 2-und, Nachschlag auf 3-und, liegender Bass.",
+   "xy": {
+    "x": [
+     0.2,
+     0.7
+    ],
+    "y": [
+     0.0,
+     0.45
+    ]
+   },
+   "unruhe": "Eignung 0–0,4; kein Zwilling in der Quelle.",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel; volle Septim-/Nonenfarben bleiben im RH-Akkord erhalten (V enthält alle Oberstimmen).",
+   "empfohlene_harmonien": [
+    "AM-H06",
+    "AM-H16",
+    "AM-H19",
+    "AM-H21",
+    "AM-H39",
+    "EM-H051 (Bindungsform)",
+    "JB-H03"
+   ],
+   "uebernahme": {
+    "ersetzt": [
+     "KF (121101)",
+     "LB (121102)"
+    ],
+    "unabhaengig": [
+     "LF darf leise weiterklingen, wenn sie nicht denselben vollständigen Akkord verdoppelt; im Standard ruht LF",
+     "HM/GS"
+    ],
+    "bei_deaktivierter_farbe": "KF/LB spielen wie bisher 121101/121102."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 7,
+    "hinweis": "RH bis 5 Töne, LH 1 Ton. Gleiche Tasten bei Schritt 6 werden mit Note-off vor Note-on am selben Tick neu angeschlagen (keine Überlappung)."
+   },
+   "pedal": "Wirkung über Dauern: Akkord 1 klingt 6 Sechzehntel, Bass liegt den ganzen Takt. CC64 nicht erforderlich.",
+   "lagen": "Quelllage; RH-Spannweite bis zur Dezime (16 Halbtöne) zulässig und im Prüfbericht ausgewiesen.",
+   "uebergaenge": {
+    "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+    "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P04",
+   "name": "Mäandernder Klavierteppich",
+   "kategorie": "zwei Takte mäandernde (nostalgische) Begleitung",
+   "zellen": [
+    {
+     "zelle": "OC-P04",
+     "quelle": "AM-R11",
+     "laufzeit_projektion": [
+      "121114 (AR)"
+     ],
+     "periode": 7680,
+     "zyklisch": true,
+     "haende": {
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "vel": 54,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 0
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 480,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 1
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 960,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 2
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1440,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A*",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 3
+        },
+        "quelle_ref": "A*",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1920,
+        "dauer": 480,
+        "vel": 52,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 4
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2400,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 5
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 2880,
+        "dauer": 480,
+        "vel": 48,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 6
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 3360,
+        "dauer": 480,
+        "vel": 44,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 7
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 3840,
+        "dauer": 480,
+        "vel": 54,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 8
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 4320,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 9
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 4800,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 10
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 5280,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A*",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 11
+        },
+        "quelle_ref": "A*",
+        "herkunft": "QP"
+       },
+       {
+        "at": 5760,
+        "dauer": 480,
+        "vel": 52,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 12
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 6240,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 13
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 6720,
+        "dauer": 480,
+        "vel": 48,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 14
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 7200,
+        "dauer": 480,
+        "vel": 44,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R11",
+         "spur": "Arpeggio",
+         "index": 15
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       }
+      ],
+      "LH": [
+       {
+        "at": 0,
+        "dauer": 3840,
+        "vel": 50,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "LH-Übernahme",
+        "herkunft": "E"
+       },
+       {
+        "at": 3840,
+        "dauer": 3840,
+        "vel": 46,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "LH-Übernahme",
+        "herkunft": "E"
+       }
+      ]
+     },
+     "lh_nur_bei_uebernahme": true,
+     "lh_rolle": "LH (E) nur, wenn das Klavier den Bass übernimmt (Minimalbesetzung, Y nahe null): ganze Noten auf B je Takt. Bei klingendem LB entfällt die LH vollständig – keine Konkurrenz zum Bass.",
+     "unruhe_zwilling": {
+      "quelle": [
+       "121614 (AR-Zwilling)"
+      ],
+      "unrest_low": 0.425,
+      "haende": {
+       "RH": [
+        {
+         "at": 0,
+         "dauer": 480,
+         "vel": 54,
+         "ref": {
+          "basis": "A1",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 0
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 480,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 1
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 960,
+         "dauer": 480,
+         "vel": 50,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 2
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 1440,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A*",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 3
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2160,
+         "dauer": 240,
+         "vel": 52,
+         "ref": {
+          "basis": "A1",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 4
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2400,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 5
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 2880,
+         "dauer": 480,
+         "vel": 48,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 6
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 3360,
+         "dauer": 480,
+         "vel": 44,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 7
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 4080,
+         "dauer": 240,
+         "vel": 54,
+         "ref": {
+          "basis": "A1",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 8
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 4320,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 9
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 4800,
+         "dauer": 480,
+         "vel": 50,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 10
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 5280,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A*",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 11
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 6000,
+         "dauer": 240,
+         "vel": 52,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 12
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 6240,
+         "dauer": 480,
+         "vel": 46,
+         "ref": {
+          "basis": "A3",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 13
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 6720,
+         "dauer": 480,
+         "vel": 48,
+         "ref": {
+          "basis": "A1",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 14
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        },
+        {
+         "at": 7200,
+         "dauer": 480,
+         "vel": 44,
+         "ref": {
+          "basis": "A2",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": {
+          "id": "121614",
+          "index": 15
+         },
+         "quelle_ref": "voicingTone",
+         "herkunft": "Q"
+        }
+       ],
+       "LH": [
+        {
+         "at": 0,
+         "dauer": 3840,
+         "vel": 50,
+         "ref": {
+          "basis": "B",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": null,
+         "quelle_ref": "LH-Übernahme",
+         "herkunft": "E"
+        },
+        {
+         "at": 3840,
+         "dauer": 3840,
+         "vel": 46,
+         "ref": {
+          "basis": "B",
+          "oktave": 0,
+          "diatonisch": 0
+         },
+         "absicht": "A",
+         "ziel": null,
+         "quelle": null,
+         "quelle_ref": "LH-Übernahme",
+         "herkunft": "E"
+        }
+       ]
+      },
+      "regel": "RH wechselt in den vorbereiteten Zwilling; die LH-Übernahme bleibt unverändert."
+     }
+    }
+   ],
+   "herkunft": "QP: 16 Achtel mit veränderter Tonordnung im zweiten Takt unverändert aus AM-R11; LH-Übernahme E.",
+   "zweck": "Mäanderndes Klavierbett (Natur, Fluss, Zeit). Gelegentlich tragend statt generell zusätzlicher Motor.",
+   "xy": {
+    "x": [
+     0.15,
+     0.7
+    ],
+    "y": [
+     0.0,
+     0.45
+    ]
+   },
+   "unruhe": "Zwilling ab 0,425 (Quelle).",
+   "harmonische_voraussetzung": "beliebiger Akkordwechsel.",
+   "empfohlene_harmonien": [
+    "AM-H13",
+    "AM-H14",
+    "AM-H18",
+    "AM-H34",
+    "AM-H36",
+    "AM-H38"
+   ],
+   "uebernahme": {
+    "ersetzt": [
+     "AR (121114)",
+     "LB nur in der Übernahmeform"
+    ],
+    "unabhaengig": [
+     "LF",
+     "LB (Standard)",
+     "HM/GS"
+    ],
+    "bei_deaktivierter_farbe": "AR spielt 121114."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 2,
+    "hinweis": "RH einstimmig in Achteln; LH ein Ton."
+   },
+   "pedal": "nicht nötig.",
+   "lagen": "Quelllage; Übernahme-LH in Basslage des Voicings.",
+   "uebergaenge": {
+    "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+    "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel. Bevorzugter Austritt am Hauptakzent 0 oder 16 der Zweitaktzelle, sofern das Wechselraster es zulässt.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P05",
+   "name": "Klavier gegen den Takt (5/8-Zyklus)",
+   "kategorie": "unveränderter 5/8-Zyklus",
+   "zellen": [
+    {
+     "zelle": "OC-P05",
+     "quelle": "AM-R22",
+     "laufzeit_projektion": [
+      "121224 (AR)"
+     ],
+     "periode": 2400,
+     "zyklisch": true,
+     "haende": {
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 480,
+        "vel": 56,
+        "ref": {
+         "basis": "A1",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R22",
+         "spur": "Arpeggio",
+         "index": 0
+        },
+        "quelle_ref": "A1",
+        "herkunft": "QP"
+       },
+       {
+        "at": 480,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R22",
+         "spur": "Arpeggio",
+         "index": 1
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       },
+       {
+        "at": 960,
+        "dauer": 480,
+        "vel": 50,
+        "ref": {
+         "basis": "A2",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R22",
+         "spur": "Arpeggio",
+         "index": 2
+        },
+        "quelle_ref": "A2",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1440,
+        "dauer": 480,
+        "vel": 46,
+        "ref": {
+         "basis": "A*",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R22",
+         "spur": "Arpeggio",
+         "index": 3
+        },
+        "quelle_ref": "A*",
+        "herkunft": "QP"
+       },
+       {
+        "at": 1920,
+        "dauer": 480,
+        "vel": 44,
+        "ref": {
+         "basis": "A3",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "AM-R22",
+         "spur": "Arpeggio",
+         "index": 4
+        },
+        "quelle_ref": "A3",
+        "herkunft": "QP"
+       }
+      ],
+      "LH": []
+     },
+     "lh_rolle": "keine LH; Bass bleibt beim bestehenden LB."
+    }
+   ],
+   "herkunft": "QP: fünf Achtel, Periode 2400 Ticks, unverändert. Die Phase läuft über Takte und Akkordwechsel weiter und trifft nach fünf Takten (19200 Ticks) wieder die Eins.",
+   "zweck": "Zeitlosigkeit, Erinnerungsschleife; das Klavier verschiebt sich gegen den Takt.",
+   "xy": {
+    "x": [
+     0.3,
+     0.75
+    ],
+    "y": [
+     0.1,
+     0.5
+    ]
+   },
+   "unruhe": "Eignung 0–0,5; kein Zwilling.",
+   "harmonische_voraussetzung": "Akkordwechsel ≥ 1 Takt (Quelle). Ton wird beim jeweiligen Einsatz aufgelöst; da Einsätze auf dem Achtelraster liegen und Akkorde auf Taktgrenzen wechseln, überschreitet keine Note eine Harmoniegrenze.",
+   "empfohlene_harmonien": [
+    "AM-H13",
+    "AM-H18 (eigene Zuordnung, Quelle nennt kein Modell)"
+   ],
+   "uebernahme": {
+    "ersetzt": [
+     "AR (121224)"
+    ],
+    "unabhaengig": [
+     "LF",
+     "LB",
+     "HM/GS"
+    ],
+    "bei_deaktivierter_farbe": "AR spielt 121224."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 1,
+    "hinweis": "einstimmig."
+   },
+   "pedal": "nicht nötig.",
+   "lagen": "Quelllage.",
+   "uebergaenge": {
+    "hinein": "Phase wird vom Szenenursprung weitergezählt, niemals beim Eintritt oder an Taktgrenzen zurückgesetzt (Periode 2400).",
+    "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P06",
+   "name": "Kurze melodische Antwort",
+   "kategorie": "kurze Antwort auf die Hauptmelodie",
+   "zellen": [
+    {
+     "zelle": "OC-P06",
+     "quelle": null,
+     "laufzeit_projektion": [],
+     "periode": null,
+     "zyklisch": false,
+     "haende": {
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 240,
+        "vel": 50,
+        "ref": {
+         "basis": "A*",
+         "oktave": 1,
+         "diatonisch": 1
+        },
+        "absicht": "V",
+        "ziel": 1,
+        "quelle": null,
+        "quelle_ref": "A*+1 (diatonischer Nachbar, AM-Konvention)",
+        "herkunft": "E"
+       },
+       {
+        "at": 240,
+        "dauer": 720,
+        "vel": 56,
+        "ref": {
+         "basis": "A*",
+         "oktave": 1,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "A*",
+        "herkunft": "E"
+       },
+       {
+        "at": 960,
+        "dauer": 960,
+        "vel": 44,
+        "ref": {
+         "basis": "A3",
+         "oktave": 1,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "A3",
+        "herkunft": "E"
+       }
+      ],
+      "LH": []
+     },
+     "lh_rolle": "keine LH."
+    }
+   ],
+   "herkunft": "E: eigene Konstruktion aus vorhandenen Tonreferenzen (AM-Konvention A*+1 = diatonischer Nachbar im Modelltonvorrat). Keine Filmthemen-Nachbildung.",
+   "zweck": "Seufzer und Nachklang als Antwort in einer Pause der Hauptmelodie; keine zweite Melodie.",
+   "platzierung": {
+    "mit_hm": "Start auf dem ersten Viertelschlag ≥ eine Achtel nach dem Ende einer HM-Note, wenn bis zur nächsten HM-Note mindestens 1920 Ticks frei sind. Höchstens eine Antwort je HM-Phrase. Nie gleichzeitig mit klingenden HM-Tönen.",
+    "ohne_hm": "Höchstens einmal je vier Takte auf Schlag 3 des zweiten Taktes der Phrase (Ticks 5760 + n·15360) als kleine Erinnerung."
+   },
+   "xy": {
+    "x": [
+     0.4,
+     0.9
+    ],
+    "y": [
+     0.05,
+     0.6
+    ]
+   },
+   "unruhe": "Eignung 0–0,45.",
+   "harmonische_voraussetzung": "Akkord am Antwortstart bleibt mindestens 1920 Ticks bestehen; sonst entfällt die Antwort (keine Umdeutung).",
+   "empfohlene_harmonien": [
+    "AM-H15",
+    "AM-H16",
+    "AM-H24",
+    "AM-H41"
+   ],
+   "uebernahme": {
+    "ersetzt": [],
+    "unabhaengig": [
+     "alle bestehenden Rollen"
+    ],
+    "bei_deaktivierter_farbe": "keine Antwort (kein Ersatzträger)."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 1,
+    "hinweis": "einstimmig."
+   },
+   "pedal": "nicht nötig.",
+   "lagen": "Ganzfigur-Oktavlage +1 gegenüber dem Quellvoicing (über der Fläche, im Antwortfenster der HM).",
+   "uebergaenge": {
+    "hinein": "Nur im Antwortfenster; kein Phaseneintritt.",
+    "heraus": "Endet mit ihrer letzten Note; bei Feldwechsel im Fenster entfällt die Antwort vollständig.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P07",
+   "name": "Tiefe Einzeltöne unter hoher Fläche",
+   "kategorie": "geheimnisvolle/dissonante Geste mit konkretem Kontext",
+   "zellen": [
+    {
+     "zelle": "OC-P07",
+     "quelle": "JW-R47",
+     "laufzeit_projektion": [],
+     "periode": 7680,
+     "zyklisch": true,
+     "haende": {
+      "LH": [
+       {
+        "at": 2400,
+        "dauer": 2160,
+        "vel": 40,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "JW-R47",
+         "spur": "TU",
+         "index": 0
+        },
+        "quelle_ref": "TU x (Schritt 10)",
+        "herkunft": "E"
+       },
+       {
+        "at": 4560,
+        "dauer": 3120,
+        "vel": 36,
+        "ref": {
+         "basis": "A1",
+         "oktave": -1,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": {
+         "id": "JW-R47",
+         "spur": "TU",
+         "index": 1
+        },
+        "quelle_ref": "TU x (Schritt 19)",
+        "herkunft": "E"
+       }
+      ],
+      "RH": []
+     },
+     "lh_rolle": "LH allein; LF bleibt als hohe Fläche (Quelle: „LF hoch, TU tief (Klavier)“)."
+    }
+   ],
+   "herkunft": "Rhythmus: Forschungsraster JW-R47 (Einsätze Schritt 10 und 19, Verfahren N). Tonbezug und Dauern E: Basston, dann tiefster Oberstimmenton eine Oktave tiefer. Die Dissonanz entsteht ausschließlich aus der autorisierten Harmonie (Pedal/Fremdbass), keine freie Fremdtonfreigabe.",
+   "zweck": "Lauschen, Geheimnis; mit Herrmann-Fremdbass (HE-H18) als dissonante Reibung.",
+   "kontexte": {
+    "JW-H61": "leise Reibung Pedal C gegen Sus-Farbwechsel",
+    "HE-H18": "C♯-Fremdbass unter C+: kleine None aus autorisierter Harmonie",
+    "HE-H67": "Moll über Halbtonpedal (gleiches Prinzip)"
+   },
+   "xy": {
+    "x": [
+     0.1,
+     0.75
+    ],
+    "y": [
+     0.0,
+     0.3
+    ]
+   },
+   "unruhe": "Eignung 0,3–0,8 (Quelle JW-R47 Z 0,55); keine Schwelle.",
+   "harmonische_voraussetzung": "Pedal oder autorisierter Fremdbass (Quelle: „Pedal, leise Reibung“). Liegt ein Ton über eine Harmoniegrenze, muss er im Folgeakkord enthalten sein (Pedal), sonst endet er an der Grenze.",
+   "empfohlene_harmonien": [
+    "JW-H61",
+    "JW-H03",
+    "HE-H18",
+    "HE-H67",
+    "HE-H05"
+   ],
+   "uebernahme": {
+    "ersetzt": [
+     "TU (die Quelle sieht TU als Klavier vor)"
+    ],
+    "unabhaengig": [
+     "LF hoch",
+     "LB"
+    ],
+    "bei_deaktivierter_farbe": "TU-Träger spielt wie bisher."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 2,
+    "hinweis": "zwei Einzeltöne, deren Nachklang sich kurz überschneiden darf."
+   },
+   "pedal": "Nachklang über Dauern (9 bzw. 13 Sechzehntel).",
+   "lagen": "tiefe LH-Lage; HE-H18 erreicht MIDI 25 (C♯1) aus der Laufzeitbindung.",
+   "uebergaenge": {
+    "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+    "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  },
+  {
+   "id": "OC-P08",
+   "name": "Dramatischer Akkordakzent",
+   "kategorie": "dramatischer, aber nicht permanenter Akkordakzent",
+   "zellen": [
+    {
+     "zelle": "OC-P08",
+     "quelle": null,
+     "laufzeit_projektion": [],
+     "periode": null,
+     "zyklisch": false,
+     "haende": {
+      "LH": [
+       {
+        "at": 0,
+        "dauer": 3840,
+        "vel": 100,
+        "ref": {
+         "basis": "B",
+         "oktave": -1,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "B −1 Okt.",
+        "herkunft": "E"
+       },
+       {
+        "at": 0,
+        "dauer": 3840,
+        "vel": 96,
+        "ref": {
+         "basis": "B",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "B",
+        "herkunft": "E"
+       }
+      ],
+      "RH": [
+       {
+        "at": 0,
+        "dauer": 1920,
+        "vel": 96,
+        "ref": {
+         "basis": "V",
+         "oktave": 0,
+         "diatonisch": 0
+        },
+        "absicht": "A",
+        "ziel": null,
+        "quelle": null,
+        "quelle_ref": "V (alle Oberstimmen)",
+        "herkunft": "E"
+       }
+      ]
+     },
+     "lh_rolle": "LH Bass-Oktave als Gewicht; ergänzt LB/LF, ersetzt nichts."
+    }
+   ],
+   "herkunft": "E: einzelner Anschlag aus dem vorhandenen Voicing und Bass; kein neues Harmoniematerial.",
+   "zweck": "Ein einziger schwerer Akzent beim Eintritt eines dramatischen Gedankens.",
+   "platzierung": {
+    "regel": "Einmal beim Eintritt eines harmonischen Gedankens (erster Akkord); frühestens beim nächsten Gedanken erneut. Mit HM nur auf deren Phrasenbeginn oder in einer HM-Pause, nie mitten in einen HM-Ton."
+   },
+   "xy": {
+    "x": [
+     0.0,
+     0.6
+    ],
+    "y": [
+     0.6,
+     1.0
+    ]
+   },
+   "unruhe": "unabhängig; keine Schwelle.",
+   "harmonische_voraussetzung": "erster Akkord des Gedankens dauert mindestens einen Takt; sonst LH-Dauer bis zur Akkordgrenze.",
+   "empfohlene_harmonien": [
+    "AM-H53",
+    "AM-H54",
+    "JW-H56",
+    "HS-H70"
+   ],
+   "uebernahme": {
+    "ersetzt": [],
+    "unabhaengig": [
+     "alle bestehenden Rollen"
+    ],
+    "bei_deaktivierter_farbe": "kein Akzent."
+   },
+   "polyphonie": {
+    "max_gleichzeitig": 7,
+    "hinweis": "LH Oktave + RH bis 5 Töne."
+   },
+   "pedal": "Nachklang über LH-Dauer eines Taktes.",
+   "lagen": "RH Quelllage, LH Bass und Unteroktave.",
+   "uebergaenge": {
+    "hinein": "nur am Gedankenbeginn",
+    "heraus": "einmaliger Anschlag, keine Fortsetzung",
+    "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+    "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+    "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+    "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+    "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+   }
+  }
+ ],
+ "uebergang_standard": {
+  "hinein": "Eintritt am nächsten Phasenpunkt der laufenden Quellperiode (Phase läuft ab Szenenursprung weiter, keine Rücksetzung auf die Takteins). Bei einem neuen harmonischen Gedanken am Wechselraster; kein Einblenden über mehrere Takte.",
+  "heraus": "Ab dem eingestellten Wechselraster keine neuen Anschläge; bereits klingende Töne enden mit ihrer notierten Dauer (bzw. an der Harmoniegrenze, falls ihr Ton im Folgeakkord fehlt). Kein Abschneiden, keine Abschlussfloskel.",
+  "richtungsumkehr": "Kein eigener Vorgang: Umkehr der XY-Bewegung wird wie jeder andere Feldwechsel behandelt; das Modul bleibt bis zum Wechselraster derselbe Gedanke.",
+  "positionssprung": "Deutlicher Sprung wirkt am eingestellten Wechselraster: Modul wird verlassen (Regel „heraus“) oder in der neuen Harmonie mit laufender Phase fortgesetzt, wenn das Zielbündel es enthält. Keine obligatorische mehrtaktige Zwischenkette.",
+  "statisches_xyz": "Vollständige Zellen wiederholen sich bis zur vorhandenen Phrasenfälligkeit an einem abgeschlossenen Umlauf (Qualitätsrevision 600748d); kein neuer Materialwurf je Umlauf, keine Mindestverweildauer.",
+  "morphing": "Das Modul ist harmonierelativ: bei Musical Morphing folgt es der gemeinsamen Harmoniezeitachse ohne eigene Akkordwahl; Zellidentität und Phase bleiben erhalten.",
+  "unruhe": "UNRUHE ist unabhängig: keine Pflichtschwelle für Ein-/Ausschalten. Vorbereitete Zwillingszellen werden nur dort verwendet, wo sie als Quelle existieren; beide Hände wechseln gemeinsam."
+ }
+}
