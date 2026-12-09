@@ -1,0 +1,31 @@
+{
+  "style": 3,
+  "path": 3,
+  "z": 0,
+  "seed": 23,
+  "bars": 32,
+  "jam": 0,
+  "case": "s3-p3-z0-seed23-b32-j0",
+  "unforced": true,
+  "command": [
+    "/workspace/work/refinement-diagnostics/ProductionProbe",
+    "3",
+    "3",
+    "0",
+    "23",
+    "32",
+    "/workspace/work/stromscore-final/docs/development/5.0/refinement-i/validation/production-final/s3-p3-z0-seed23-b32-j0",
+    "/workspace/work/stromscore-final/docs/research/orchestral-intelligence/inputs/CUSTOM-Referenz.stromscore-field",
+    "0"
+  ],
+  "stdout": "natural processor observation completed 3 3 0 23\n",
+  "sr": 48000,
+  "block": 256,
+  "bpm": 100,
+  "key": 2,
+  "auto_articulations": true,
+  "density": 1,
+  "build_and_drive": false,
+  "reference": "525a8d2 / runtime97f5f0f",
+  "source_tree": "4621ab40599cbc034cf37eea2d5b9aff21c7fdfd"
+}

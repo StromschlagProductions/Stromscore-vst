@@ -1,0 +1,29 @@
+Test project /workspace/work/build-oc
+      Start   6: MusicalRefinement
+ 1/12 Test   #6: MusicalRefinement ................   Passed    1.99 sec
+      Start 127: ProcessorArticulations
+ 2/12 Test #127: ProcessorArticulations ...........   Passed    1.74 sec
+      Start 128: ProcessorColours
+ 3/12 Test #128: ProcessorColours .................   Passed    0.51 sec
+      Start 129: ProcessorColoursExport
+ 4/12 Test #129: ProcessorColoursExport ...........   Passed    1.54 sec
+      Start 130: ProcessorColoursGui
+ 5/12 Test #130: ProcessorColoursGui ..............   Passed    1.32 sec
+      Start 131: ProcessorOwnership
+ 6/12 Test #131: ProcessorOwnership ...............   Passed    0.37 sec
+      Start 147: ProcessorBassTransitions
+ 7/12 Test #147: ProcessorBassTransitions .........   Passed    0.92 sec
+      Start 148: ProcessorRoleReentry
+ 8/12 Test #148: ProcessorRoleReentry .............   Passed    0.19 sec
+      Start 149: ProcessorTransport
+ 9/12 Test #149: ProcessorTransport ...............   Passed    0.26 sec
+      Start 166: ProcessorLive
+10/12 Test #166: ProcessorLive ....................   Passed    1.02 sec
+      Start 167: ProcessorExpression
+11/12 Test #167: ProcessorExpression ..............   Passed    0.56 sec
+      Start 168: ProcessorCcOutput
+12/12 Test #168: ProcessorCcOutput ................   Passed    2.50 sec
+
+100% tests passed out of 12
+
+Total Test time (real) =  12.92 sec

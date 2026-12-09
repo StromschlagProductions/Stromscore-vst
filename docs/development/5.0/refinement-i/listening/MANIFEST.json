@@ -1,0 +1,114 @@
+[
+  {
+    "file": "01_Barry_RISS_A_97f5f0f.mid",
+    "case": "s1-p1-z1-seed23-b32-j0",
+    "events": 1548,
+    "sha256": "aa55930ebbffc602765c49365d6d964666094a8fe5ff2197cdc60bf463089be6",
+    "source_csv_sha256": "9bae45d10f2631d0e664d3765bd8578aa1e1c28d8e14642b00454bda8b668566",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "01_Barry_RISS_B_58791c6.mid",
+    "case": "s1-p1-z1-seed23-b32-j0",
+    "events": 1901,
+    "sha256": "ec6ffe0e74f933b7c0fb21d2c330ce5f223a442941b42fdf2a79c7c92bb7645a",
+    "source_csv_sha256": "d3ead83ec230616a95dffc1df2eb69a89d50d4aeb4772908e45c7aa772963a72",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "02_Neutral_RISS_A_97f5f0f.mid",
+    "case": "s0-p3-z1-seed23-b32-j0",
+    "events": 3387,
+    "sha256": "ebeb891eb1db5d3c0d02c3dad8bf13b867aa7dc35ed20f871c0ae3d712056dfd",
+    "source_csv_sha256": "d3cb7fb0f39439c6e280108e7248e491c012663c6386c5106b626eeb81a0303a",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "02_Neutral_RISS_B_58791c6.mid",
+    "case": "s0-p3-z1-seed23-b32-j0",
+    "events": 3673,
+    "sha256": "ec8048c3c76f9c1f74de525656970db64bf5baac46bd38ea6be40c967ae429a5",
+    "source_csv_sha256": "3269b318dc11d062db200ec179e78da66ade1cf4e9d982688f81201508edc01b",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "03_Neutral_Long_CC_Piano_A_97f5f0f.mid",
+    "case": "s0-p2-z0.5-seed23-b256-j0",
+    "events": 17716,
+    "sha256": "e880cbcb5cf83cd883002aa9c0979187ae5532102c138e6bf7520d809000abc5",
+    "source_csv_sha256": "20d4f9f8eace5755dd5a19b577e5e980255532d6d28ffd20987a5d0e7f834925",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "03_Neutral_Long_CC_Piano_B_58791c6.mid",
+    "case": "s0-p2-z0.5-seed23-b256-j0",
+    "events": 19790,
+    "sha256": "37aa791ecc0c6e807d7a666180e789e9bf61c086c7bafe7f71c9e586e8a5b5ab",
+    "source_csv_sha256": "7cca1c2e4cc30b5984fe75bd142720f1cdeb0e91d5b362de0481398a38ec1390",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "04_Herrmann_LowBrass_A_97f5f0f.mid",
+    "case": "s3-p6-z0-seed23-b64-j0",
+    "events": 4963,
+    "sha256": "b19fe2c935a402eab11ce4224cd517194031183b66c2e3f42a43203a085bca67",
+    "source_csv_sha256": "2ad0c27ad6c2d5f330d2694189b55d4b24f065734c2cafdff53e30e982ad4469",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "04_Herrmann_LowBrass_B_58791c6.mid",
+    "case": "s3-p6-z0-seed23-b64-j0",
+    "events": 5088,
+    "sha256": "2e7b12f04c7eced58911b41e7cdfbdb1484f044228f1dbac37a0d9c66a8338ba",
+    "source_csv_sha256": "26127244d46d9c7a023267eecd94c6ae5b63adaf2d2abd515295ea5fb2ee3ee9",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "05_Neutral_Gegenstimme_A_97f5f0f.mid",
+    "case": "s0-p8-z0.5-seed23-b64-j0",
+    "events": 5108,
+    "sha256": "70813577d7b44aa62105906d9c78c4799854228e3da121cf6cbd6f48bc1353e1",
+    "source_csv_sha256": "7589177fd3c0903e76c1a9f55370284b907db6b024dfac9bfcf6f83ce2cf73b7",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "05_Neutral_Gegenstimme_B_58791c6.mid",
+    "case": "s0-p8-z0.5-seed23-b64-j0",
+    "events": 5590,
+    "sha256": "818463831ebb07d083f133fc2b0c56245a09bb30c7a98425f7cbf74467fe1ccd",
+    "source_csv_sha256": "cd96b69cb8957e7bbdd34e8d654e0ab22c74f158d9932972ef6de8dfe809e55c",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "06_DarkSynth_Quellgate_A_97f5f0f.mid",
+    "case": "s5-p6-z0-seed23-b64-j0",
+    "events": 3296,
+    "sha256": "212d14121c688995daace80d8f5c3e6f9fb56ba8812f1b3c936b9a4af5fc8a76",
+    "source_csv_sha256": "b8b251db3d7dd22432315ee005a7834bf342fd793ceae58a4cbc31d24de8e123",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "06_DarkSynth_Quellgate_B_58791c6.mid",
+    "case": "s5-p6-z0-seed23-b64-j0",
+    "events": 3298,
+    "sha256": "02412da7ab126ee40a211987fb543b74f085ac5e10e2ac30be077693c02bdada",
+    "source_csv_sha256": "5ee04bc6fd689eddace3e4fa18d6d2a47fccafc3dac38be5629a1714ab5a6a7a",
+    "quantization_max_samples": 0
+  },
+  {
+    "file": "07_Americana_Uebergabe_A_97f5f0f.mid",
+    "case": "s11-p6-z0.5-seed23-b64-j0",
+    "events": 7182,
+    "sha256": "ce1ef3f23b7266e10f9f171d05e090159c17af3eac42016e0615c1f50efc2d06",
+    "source_csv_sha256": "a7aa8767b4edd232f96949cbb3edba5d6baeb1d93dd497734b61bc6079e75297",
+    "quantization_max_samples": 14
+  },
+  {
+    "file": "07_Americana_Uebergabe_B_58791c6.mid",
+    "case": "s11-p6-z0.5-seed23-b64-j0",
+    "events": 7224,
+    "sha256": "08ad37e2bbb649744ddd90249bc675c0e95cdc2fec95f856306c9db5d46fe882",
+    "source_csv_sha256": "745086c37898d4a8eb6601a8f1d257830f4944595cb17980f58dbc4776a90aca",
+    "quantization_max_samples": 14
+  }
+]

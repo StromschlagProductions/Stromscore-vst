@@ -1,7 +1,7 @@
 """Replay the frozen 393 actual-processor inputs; preserve every actual MIDI/CC byte."""
 from pathlib import Path
 import subprocess,json,gzip,csv,collections,argparse,hashlib,time
-ROOT=next(p for p in Path(__file__).resolve().parents if (p/'Source').is_dir());OLD=ROOT/'docs/research/orchestral-intelligence';OUT=ROOT/'docs/development/5.0/refinement-i/validation/production'
+ROOT=next(p for p in Path(__file__).resolve().parents if (p/'Source').is_dir());OLD=ROOT/'docs/research/orchestral-intelligence';OUT=ROOT/'docs/development/5.0/refinement-i/validation/production-final'
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('probe',type=Path);p.add_argument('--limit',type=int);a=p.parse_args();OUT.mkdir(parents=True,exist_ok=True);results=[];start=time.time();names=json.loads((OLD/'measurements/cases.json').read_text())
 def load(b):return [tuple(map(int,[r['sample'],r['status'],r['note'],r['value']]))for r in csv.DictReader(b.decode().splitlines())]
 def summary(rows):

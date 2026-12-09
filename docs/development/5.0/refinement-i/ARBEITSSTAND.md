@@ -1,19 +1,18 @@
-# Musical Refinement I – gesicherter Arbeitsstand
+# Musical Refinement I – gesicherter Abschlussstand
 
-9. Dezember2026. Branch `develop/musical-refinement-5.0`; Runtime-Implementierung28e31e3 auf Basis97f5f0f/Audit525a8d2. Research-Referenz und unabhängige4.x-Linie unverändert.
+9. Dezember 2026. Branch `develop/musical-refinement-5.0`. Runtime und integrierter Windows-Build: **58791c68c5ddad4661fc274915a7a9c880f9697b**. Grundlage: Runtime 97f5f0f, Audit 525a8d2. Nachfolgende Sicherungscommits enthalten Dokumentation und Nachweise, keine weitere Runtime.
 
-## Implementiert und gezielt geprüft
+A01/A02 und alle 44 A03-Ursachenfälle korrigiert; B02 an die bestehende Ausdrucksplanung angebunden; B01 um tatsächliche Handbewertung ergänzt; D01 einschließlich offener Ensemble-/Einzelspielerentscheidung dokumentiert; F02 korrigiert. Keine neuen Vokabeln, Profile, Instrumentengruppen oder GUI-Funktionen.
 
-- A01: unabhängiger RISS löst gültige Barry-Langfläche nicht ab.
-- A02: eigene RISS-Halteansprüche auf dem vorhandenen KF-Ausgang; keine nachträgliche Löschung durch normale Akkordbereinigung. Gemeinsame physische Tasten behalten die richtigen individuellen Pflichten. Keine neue Ausgabe/kein neuer Scheduler.
-- A03: alle44 dokumentierten Null-Gates aus34 nativen Fehlerfällen durch private Callstacks nachvollzogen. Ursache: vorzeitige Morphing-Ersatzanschläge vor Aktualisierung von Rollen/Sequenzen; voreiliger langer Bassfallback vor tatsächlich fälligem kurzem Bass oder Pianobass; alte AR-Quelle unmittelbar vor tatsächlicher Pianoübernahme. Nach kausalen Reihenfolgen-/Zuständigkeitskorrekturen keine A03-Null-Gates in diesen34 Kernreproduktionen. Keine Mindestnotendauer, keine neue Haltesperre.
-- B02: vorhandene Ausdrucksmodelle für tatsächlich lange Horn-/Low-Brass-Ansprüche; kurze Einwürfe/Piano nicht pauschal mitschwingen. Hörner im gezielten tatsächlichen Kernfall erhalten55/64 verschiedene CC1/CC11-Werte statt des vorher konstanten87/127.
-- B01: konkrete Handweitenprüfung nach harmonischer Auflösung, reine Handumverteilung ohne MIDI-Änderung, klar ausgewiesene weiterhin weite virtuelle/ungeklärte Sätze. Quell-Bassaufgabe unverändert.
-- D01: Gruppen-/Solofunktion, reale notierte Pausen und die offene generische Sechstaktbindung eingegrenzt; keine pauschale Atemregel. Konkrete musikalische Alternativen unter `HAND_UND_ATEM.md`.
-- F02: LIVE-Produktlabel aus vorhandener Buildversionsquelle; Protokoll unverändert.
+Abgeschlossen: Replay sämtlicher 393 Prozessorverläufe, vollständiger MIDI-/CC-Vergleich, 408 gepaarte Performance-Läufe, gezielte lokale Prozessorprüfungen, Kernprüfung mit ASan/UBSan, Windows 92/92 Funktionstestgruppen, neun echte LIVE-Prüfgruppen, pluginval Strictness 8, Paketprüfung. Ein gemeinsames endgültiges Windows-Paket; keine ausgelieferten Zwischenbuilds.
 
-Gesichert: Auftragswortlaut, getrennte RISS-Vorher-/Zwischenprüfungen, native A03-Ereignisse und Callstacks, exakte Note/Zeit/Velocity-Kontrolle aller34 Ursachenfixtures, gezielter neuer Kernregressionstest. Früh verworfene reine Umordnung von RISS wird in den folgenden Commits durch eindeutigen Anspruchsbesitz ersetzt; sie war kein ausgelieferter Zwischenbuild.
+Ergebnisse und Grenzen: [IMPLEMENTATION.md](IMPLEMENTATION.md). Installation, Hörwege und A/B-Dateien: [HOERTEST.md](HOERTEST.md). Die akustische Abnahme erfolgt anschließend mit den tatsächlichen Instrumenten in Studio One.
 
-## Laufende Abschlussprüfung
+## Historische Zwischenstände ausdrücklich unterscheiden
 
-Aktueller tatsächlicher Prozessor, Export-/Transport-/Artikulationsregression und Diagnoseprobe werden lokal gebaut. Danach Replay der393 gesicherten Eingaben mit vollständigem MIDI/CC-Vergleich, begründete Zuordnung der Änderungen, 64/128-Sample-Leistungsvergleich und gezielte Speicherprüfung. Integrierter Windows-DEV-Workflow48349405634 läuft auf Runtime28e31e3 mit92 vorgesehenen Funktionstestgruppen, LIVE und pluginval8. Noch kein neues Paket ausgeliefert und keine fertige technische/akustische Abnahme behauptet.
+- `validation/production/`, `INTEGRITY.json` und `local-targeted.*`: Messungen des Zwischenstands 28e31e3, keine Endabnahme.
+- Der erste interne Windows-Lauf 48349405634 wurde abgebrochen, nachdem der vollständige Vergleich drei zu weit reichende Umordnungen sichtbar gemacht hatte. Sie wurden vor Auslieferung in 58791c6 eingegrenzt. Der Abbruch bleibt dokumentiert.
+- `validation/production-final/`, `INTEGRITY_FINAL.json`, `local-final.*`, `SANITIZER_FINAL.log`, `performance/` und Windows-Lauf **48352476777** betreffen den Endstand 58791c6.
+- Die frühe reine RISS-Umordnung wurde verworfen und durch eindeutigen Anspruchsbesitz ersetzt. Ihre fehlgeschlagene Kontrolle bleibt als Entwicklungshistorie erhalten.
+
+Entwicklungsstopp nach Sicherung dieses Pakets. C01–C03, automatische Sample-Swells, neue Satzbindungen und weitere Erweiterungen sind nicht begonnen. Research-Referenz, unabhängige 4.x-Linie und offizielles Release unverändert.
