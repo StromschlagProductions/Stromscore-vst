@@ -11,7 +11,7 @@ struct Observation {
  float x=0,y=0,z=0,density=1;
  musicaltime::Tick at{},customAt{},alternativeAt{};
  composition::Interpretation adopted,requested;
- std::array<Role,9> roles{};
+ std::array<Role,kNumOutputs> roles{};
 };
 static_assert(std::is_trivially_copyable<Observation>::value,"RT value handoff");
 }

@@ -120,7 +120,7 @@ private:
     }
     static uint64_t fingerprint(const composition::MusicalIdentity& id,const Idea& idea){
         composition::MaterialHash h;h.add(id.harmonicContent);h.add(idea.pad);h.add(idea.bass);h.add(idea.arp);
-        for(const auto& role:id.roles){h.add(static_cast<int>(role.foundation.kind));h.add(role.foundation.kind==composition::MaterialKind::harmonicAnchor?id.harmonicContent:role.foundation.content?role.foundation.content:role.foundation.id);h.add(role.rhythm.content);h.add(role.companions);}
+        for(int output=0;output<kNumBaseOutputs;++output){const auto& role=id.roles[output];h.add(static_cast<int>(role.foundation.kind));h.add(role.foundation.kind==composition::MaterialKind::harmonicAnchor?id.harmonicContent:role.foundation.content?role.foundation.content:role.foundation.id);h.add(role.rhythm.content);h.add(role.companions);}
         return h.value;
     }
     void remember(uint64_t f){if(recentSize==static_cast<int>(recent.size())){std::move(recent.begin()+1,recent.end(),recent.begin());--recentSize;}recent[recentSize++]=f;}

@@ -1,3 +1,5 @@
+#include "OrchestralColours.generated.h"
+#include <string_view>
 #include "OutputLayout.h"
 #pragma once
 // Stromscore: regelbasierter Noten-Generator (kein JUCE, echtzeitfest, ohne Speicheranforderung im Audiopfad).
@@ -306,7 +308,7 @@ struct Meter
 class Generator
 {
 public:
-    void reset() { musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+    void reset() { pianoColour={};brassColour={};colourPreparedKey=0;colourReplacement=0;colourBassOwned=false;colourEmission=false;musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
 
     // Engine-thread-only value snapshot. No planner calls and no GUI-thread reads.
@@ -317,7 +319,7 @@ public:
         r.at=musicaltime::fromQuarters(lastPpqEnd);r.x=curX;r.y=curY;r.customIdentity=activeFavorite.id;r.locked=locked.valid;
         r.customPending=favoriteSwitchAt.has_value();if(favoriteSwitchAt)r.customAt=*favoriteSwitchAt;
         r.alternativePending=pendingInterpretation.valid;r.alternativeAt=interpretationAt;r.adopted=interpretation;r.requested=pendingInterpretation;
-        for(int o=0;o<9;++o){const auto& source=realization[o];r.roles[o].attacks=source.physicalAttacks;r.roles[o].planned=source.plan.selected.material;r.roles[o].heard=source.lastAttack.use.material;r.roles[o].lastAttack=source.lastAttack.at;}
+        for(int o=0;o<kNumOutputs;++o){const auto& source=realization[o];r.roles[o].attacks=source.physicalAttacks;r.roles[o].planned=source.plan.selected.material;r.roles[o].heard=source.lastAttack.use.material;r.roles[o].lastAttack=source.lastAttack.at;}
         for(int i=0;i<numActive;++i){auto& role=r.roles[active[i].out];++role.claims;role.channels|=1u<<(active[i].channel-1);}
         return r;
     }
@@ -552,6 +554,7 @@ public:
     {
         while (numActive > 0) removeActive (numActive - 1, offset, out);
         independentPedal={};
+        pianoColour={};brassColour={};colourReplacement=0;colourBassOwned=false;colourPreparedKey=0;
         bassHandover={};
         favoriteReconciling=false;favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};
     }
@@ -2792,7 +2795,7 @@ private:
         for(int i=0;i<numActive;)
         {
             const auto& claim=active[static_cast<size_t>(i)];const double due=performed(claim.endTime,claim.timing);
-            const bool reconcile=claim.transitionCarry||claim.out==OutPadLong||(claim.out==OutBassLong&&bassHandover.boundLong);
+            const bool reconcile=claim.out>=OutPiano||claim.transitionCarry||claim.out==OutPadLong||(claim.out==OutBassLong&&bassHandover.boundLong);
             // A rounded host sample can be just after the nominal adoption tick.
             // A transition candidate belongs to this first planning event even
             // then; only the destination reconciliation may retire it.
@@ -2903,6 +2906,7 @@ private:
     // behaelt seinen eigenen Anspruch; erst das Ende des letzten Anspruchs beendet die physische MIDI-Note.
     void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
     {
+        if(cur&&cur->colours&&colourSuppresses(o))return;
         if(favoriteSwitchAt&&favoriteHandover.roles[o].retireAt&&nowTime>=*favoriteHandover.roles[o].retireAt)return;
         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
         if(cur&&densityEmissionOutput!=o&&!(sceneEnded&&cur->ending==EndHard)&&!densityAdmits(o,nowTime,*cur,receipt.use,pedalOwner,layerAnchor))return;
@@ -2990,7 +2994,7 @@ private:
         if (own >= 0)
         {
             auto& a = active[(size_t) own];
-            if((!(sameStep||extendOnly)&&!a.layerAnchor)||performed(endTime,currentTiming)>performed(a.endTime,a.timing))
+            if((o!=OutPiano&&!(sameStep||extendOnly)&&!a.layerAnchor)||performed(endTime,currentTiming)>performed(a.endTime,a.timing))
                 {a.endTime=endTime;a.timing=currentTiming;}
             a.attack = dispatchIdentity;a.layerOwner=layerEmission;a.layerAnchor|=layerAnchor;a.pedalOwner=pedalOwner;a.pedalOctave=static_cast<int8_t>(octaveOf(o));
             a.transitionCarry=false;
@@ -3039,6 +3043,7 @@ private:
     }
 
     #include "DensityAdapter.h"
+    #include "OrchestralColoursAdapter.h"
 
     void updateMask (const Settings& s)
     {
@@ -3692,6 +3697,7 @@ private:
         PlanningQueryScope lookup(*this,s);
         const auto p=locate(at);auto best=p.phraseEndTime;
         auto consider=[&](musicaltime::Tick time){if(time>=at&&time<best)best=time;};
+        if(s.colours)consider(nextColourOnset(at));
         if(morphBassOwns(s)){const auto period=morphBassCell().period;consider(sceneTime+execution::atOrAfter(at-sceneTime,period));consider(musicalMorph.bassEnteredAt);}
         if(layerStrategy(s)){
             for(const auto& use:layerUses)consider(use.next(at));
@@ -3841,6 +3847,7 @@ private:
         preparePedal(actual,structural,s,0,out);
         prepareSequences(actual,s,0,out);prepareFigureEvent(actual,s,0,out);prepareLeadEvent(actual,s,0,out);
         prepareBassPhrase(p,s);
+        if(s.colours){if(layerStrategy(s))prepareLayers(actual,s,0,out);prepareColours(actual,s,0,out);const auto saved=currentTiming;currentTiming=execution::Timing::groove;renderColours(source,s,0,out,true);currentTiming=saved;}
         if (ppq > musicaltime::toQuarters(structural.chordStartTime) + 1e-9)
             sustained (structural, s, 0, out, true);
         else
@@ -4307,7 +4314,9 @@ private:
         const float z = s.z;
         const float yPad = layerY (s, kFlaeche), yBass = layerY (s, kBass);
 
+        if(structural&&!layerStrategy(s))prepareColours(time,s,offset,out);
         if(layerStrategy(s))renderLayers(time,p,s,offset,out,structural);
+        if(!structural&&s.colours)renderColours(time,s,offset,out);
         if(!structural&&sequenceStrategy(s))renderSequences(time,s,offset,out);
         if (structural&&(chordStart||restart))
         {

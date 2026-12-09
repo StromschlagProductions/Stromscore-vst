@@ -81,7 +81,15 @@ execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/script
 if(NOT AMERICANA_DATA_RESULT EQUAL 0)
     message(FATAL_ERROR "Americana data/header drift")
 endif()
+# Source validation and static performer tables; never executed by the audio callback.
+set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
+    scripts/orchestral_colours/build.py data/orchestral_colours/performers.json)
+execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/orchestral_colours/build.py --check RESULT_VARIABLE COLOURS_DATA_RESULT)
+if(NOT COLOURS_DATA_RESULT EQUAL 0)
+    message(FATAL_ERROR "Orchestral Colours data/header drift")
+endif()
 add_custom_target(ValidateHarmonyData ALL
+    COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/orchestral_colours/build.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/americana/build.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/xmas/build.py --check
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/shore/build.py --check
@@ -133,6 +141,14 @@ if(BUILD_TESTING)
     if(NOT EXECUTION_FIXTURE_RESULT EQUAL 0)
         message(FATAL_ERROR "Could not prepare execution test headers")
     endif()
+    add_executable(OrchestralColoursTests Tests/OrchestralColoursTests.cpp)
+    target_include_directories(OrchestralColoursTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture Tests)
+    if(MSVC)
+        target_compile_options(OrchestralColoursTests PRIVATE /utf-8)
+        target_link_options(OrchestralColoursTests PRIVATE /STACK:8388608)
+    endif()
+    add_test(NAME OrchestralColours COMMAND OrchestralColoursTests)
+    add_test(NAME OrchestralColoursData COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/orchestral_colours/build.py --check)
     add_executable(MorriconeTests Tests/MorriconeTests.cpp)
     target_include_directories(MorriconeTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
     if(MSVC)

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "piano_routes": [
+    {"profile":0,"family":1,"context":"openVoicing","thought":"source"},
+    {"profile":0,"family":8,"context":"dramatic","thought":"onset"},
+    {"profile":1,"family":3,"harmonies":["JB-H03","JB-H04"]},
+    {"profile":1,"family":1,"context":"colour"},
+    {"profile":2,"family":7,"harmonies":["HE-H18","HE-H67","HE-H05"]},
+    {"profile":3,"family":7,"harmonies":["JW-H61","JW-H03"]},
+    {"profile":3,"family":8,"harmonies":["JW-H56","JW-H57"]},
+    {"profile":4,"family":3,"harmonies":["EM-H051"],"context":"binding"},
+    {"profile":4,"family":1,"context":"add9"},
+    {"profile":5,"family":7,"context":"bassGesture"},
+    {"profile":9,"cell":"OC-P02b","source":111144},
+    {"profile":11,"cell":"OC-P01","source":121084},
+    {"profile":11,"cell":"OC-P02a","source":121094},
+    {"profile":11,"cell":"OC-P03","source":121101},
+    {"profile":11,"cell":"OC-P04","source":121114},
+    {"profile":11,"cell":"OC-P05","source":121224},
+    {"profile":11,"cell":"OC-P06","context":"answer"},
+    {"profile":11,"cell":"OC-P08","harmonies":["AM-H53","AM-H54"]}
+  ],
+  "limits": {
+    "brass": "Only the 16 prepared source-harmony/form contexts are activated in P1. Other permitted research contexts remain archived; none is silently approximated.",
+    "piano": "Source-based cells replace their actual selected complete source; generic colours remain optional orchestrations of an existing harmonic thought."
+  }
+}

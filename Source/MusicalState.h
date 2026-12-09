@@ -14,7 +14,7 @@
 namespace stromscore::composition {
 // Description, not another plan, clock, note owner or persistent favorite format.
 enum class MaterialKind : uint8_t { none,stockPad,stockBass,stockArp,accent,freeLine,hook,
-    rhythm,layer,sequence,event,motif,pedal,harmonicAnchor,answer };
+    rhythm,layer,sequence,event,motif,pedal,harmonicAnchor,answer,colour };
 struct MaterialReference {
     MaterialKind kind=MaterialKind::none;
     uint32_t id=0;

@@ -448,6 +448,7 @@ void renderLayers(musicaltime::Tick time,const Pos& p,const Settings& s,int offs
   const bool entering=layerHarmony!=b->harmonyId,changing=layerStage(*b)!=lastLayerStage;
   if((entering||changing)&&layerFused(*b,s))for(int i=0;i<numActive;)if(active[i].layerOwner&&active[i].out==OutPadLong&&active[i].note!=layerAdditionalPedal(*b,s)+12*octaveOf(OutPadLong))removeActive(i,offset,out);else ++i;
   lastLayerStage=layerStage(*b);const auto entered=prepareLayers(time,s,offset,out);
+  if(s.colours||pianoColour.cell||brassColour.score)prepareColours(time,s,offset,out);
   // Admit the newly entered preferred bass BEFORE inventing its held fallback.
   // Only an actually due, unswung attack (or an already sounding authored gate)
   // is performed here. The regular onset pass shares the same dispatch identity.
