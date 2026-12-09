@@ -2897,7 +2897,7 @@ private:
     // Note anschlagen. Mehrere Ausgaenge duerfen auf demselben Kanal liegen: Trifft ein Ton auf einen schon klingenden
     // gleichen Ton desselben Kanals, wird er im selben Schritt nur verlaengert, sonst neu angeschlagen. Jeder Ausgang
     // behaelt seinen eigenen Anspruch; erst das Ende des letzten Anspruchs beendet die physische MIDI-Note.
-    void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
+    void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false,bool independentGesture=false)
     {
         if(favoriteSwitchAt&&favoriteHandover.roles[o].retireAt&&nowTime>=*favoriteHandover.roles[o].retireAt)return;
         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
@@ -2937,7 +2937,7 @@ private:
         // A newly playable Auto articulation replaces the old long patch of the
         // same Barry part. Otherwise a held chord/bass can mask the new rhythm
         // for the rest of an eight-bar field. Manual and other profiles are untouched.
-        if(cur&&fieldAccompaniment(*cur)&&((o==OutPadShort&&cur->padPattern==PadAuto)
+        if(!independentGesture&&cur&&fieldAccompaniment(*cur)&&((o==OutPadShort&&cur->padPattern==PadAuto)
             ||(o==OutBassShort&&cur->bassPattern==BassAuto)))
         {
             for(int i=0;i<numActive;)
@@ -3451,9 +3451,9 @@ private:
             if(best<0)return;t=best;
         }
         const int v = (int) (67 + 38 * r) - (second ? 10 : 0);
-        noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
-        noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
-        if (r >= 0.75f && (!rissRestricted()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
+        noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out,false,false,true);
+        noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out,false,false,true);
+        if (r >= 0.75f && (!rissRestricted()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out,false,false,true);
     }
 
     // Preserve the existing accent vocabulary's quantised middle symbol.
