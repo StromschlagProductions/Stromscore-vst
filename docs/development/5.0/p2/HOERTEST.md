@@ -47,3 +47,5 @@ STOP/PLAY, Projektanfang, Seek, Loop, Mute/Solo und Kanalwechsel praktisch erpro
 Taste aus der Notenliste auswählen oder **Lernen** drücken und die gewünschte Taste spielen. Note C-2/MIDI 0 ist auch beim Lernen gültig. Die Lerntaste wird dabei nicht als Musik durchgeschleift. Namen und Zuordnungen lassen sich als `.strominstrument` speichern und wieder laden. **Vorlage** stellt die zugehörige Foundations-Vorlage wieder her, mit Auto AUS und ungeprüften Umschalteigenschaften. Projektzustände enthalten den tatsächlich verwendeten Snapshot; eigene Profiländerungen überschreiben andere Instanzen nicht.
 
 Die akustische Abnahme erfolgt mit den installierten Instrumenten des Anwenders. Technische MIDI-, Export- und Sicherheitsprüfungen sind kein Ersatz für diesen Hörtest.
+
+Die im MIDI-Export enthaltenen Keyswitches sind gewöhnliche MIDI-Noten. Beim nachträglichen Transponieren eines ganzen importierten Parts in der DAW diese technischen Tasten aussparen; STROMSCORE selbst transponiert sie nicht.

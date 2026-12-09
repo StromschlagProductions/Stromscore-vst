@@ -1,6 +1,6 @@
 # Mitgelieferte und eigene Instrumentenprofile – verbindlicher P2-Nachtrag
 
-9. Dezember 2026. Ergänzung des Anwenders zur P2-Vorbereitung. Historischer Plan mit aktuellem Nachtrag: Die ersten drei Foundations-Vorlagen werden inzwischen im [P2-Runtime-Auftrag](RUNTIME.md) implementiert. Die akustische Abnahme steht aus.
+9. Dezember 2026. Ergänzung des Anwenders zur P2-Vorbereitung. Historischer Plan mit aktuellem Nachtrag: Die ersten drei Foundations-Vorlagen werden inzwischen im [P2-Runtime-Auftrag](RUNTIME.md) implementiert und technisch geprüft. Die akustische Abnahme steht aus.
 
 ## Priorisierte geprüfte Profile
 
@@ -8,9 +8,9 @@ Neben vollständig manuellen und per MIDI erlernbaren Zuordnungen sollen später
 
 | Priorität | Instrument / Patch | Aktueller Stand |
 |---|---|---|
-| 1 | Abbey Road One Foundations Horns | Belegung 0–6 vom Anwender bestätigt; Vorlage implementiert; Umschaltverhalten/Vorlauf praktisch offen |
-| 2 | Abbey Road One Foundations Trumpets | Belegung 0–6 bestätigt; Vorlage implementiert; Umschalteigenschaften praktisch offen |
-| 3 | Abbey Road One Foundations Low Brass | Belegung 0–6 bestätigt; Vorlage implementiert; Umschalteigenschaften praktisch offen |
+| 1 | Abbey Road One Foundations Horns | Belegung C-2–F♯-2 (MIDI 0–6) vom Anwender bestätigt; Vorlage implementiert; Umschaltverhalten/Vorlauf praktisch offen |
+| 2 | Abbey Road One Foundations Trumpets | Belegung C-2–F♯-2 (MIDI 0–6) bestätigt; Vorlage implementiert; Umschalteigenschaften praktisch offen |
+| 3 | Abbey Road One Foundations Low Brass | Belegung C-2–F♯-2 (MIDI 0–6) bestätigt; Vorlage implementiert; Umschalteigenschaften praktisch offen |
 | 4 | Thematic Horns | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
 | 5 | Thematic Trumpets | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |
 | 6 | Grand Brass | Tatsächliche Zuordnungen und praktische Prüfergebnisse ausstehend |

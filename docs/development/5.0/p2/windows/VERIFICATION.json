@@ -1,0 +1,47 @@
+{
+  "runtime_commit": "97f5f0fa5e8e28baf62a5bd980ec05e08fb87039",
+  "source_tree": "1964d2fbf844a1b07169fcac34d530fa9ad01b40",
+  "data_tree": "837884a7314af85ad6f3326b69a38e8d8090241a",
+  "baseline_commit": "852703cc13b28e931b0f272ee837365a407ba6b4",
+  "branch": "develop/orchestral-colours-p2",
+  "version": "5.0 DEV",
+  "run": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48309526461",
+  "conclusion": "success",
+  "windows_tests": {
+    "passed": 91,
+    "failed": 0
+  },
+  "live_groups_passed": 9,
+  "pluginval_strictness": 8,
+  "pluginval": "SUCCESS",
+  "exact_P1_MIDI_CC_controls": 192,
+  "performance_cases": 192,
+  "package": "Stromscore-v5.0-DEV-97f5f0f-Windows-VST3.zip",
+  "package_bytes": 3676676,
+  "package_sha256": "046af52cbcdd92d811cd1cc5ed0fe0d80d6d4a9a1b7e66c51ac0aaf1b05bf6ef",
+  "binary_sha256": "9f1fb63b480dfd667fa9f62384373aa69a6667ef84adb600532aa36e1f5fc926",
+  "package_validation": "CI and local validate_release.py: ZIP CRC, AMD64, VST3 structure/version; seven validator unit tests passed",
+  "artifact_ids": {
+    "package": 16292365178,
+    "pluginval": 16292070342,
+    "performance": 16291855376,
+    "checks": 16290438872
+  },
+  "superseded_runs": [
+    {
+      "id": 48304897177,
+      "reason": "Cancelled before delivery; bounded rejected-forecast correction included in subsequent runtime."
+    },
+    {
+      "id": 48307939968,
+      "reason": "Cancelled before delivery; CTest expected inventory needed both new tests (91/25)."
+    },
+    {
+      "id": 48308649403,
+      "reason": "Cancelled before delivery; isolated GUI auto-off state preservation fix included in final runtime."
+    }
+  ],
+  "release_created": false,
+  "tag_created": false,
+  "acoustic_validation": "Pending Studio One user hearing: switching hypothesis, lead and sample durations."
+}

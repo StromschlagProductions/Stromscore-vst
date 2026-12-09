@@ -1,0 +1,30 @@
+{
+  "1": {
+    "runs": 96,
+    "lead_ms": 0,
+    "wall_us_medians_of_case_statistics": {
+      "mean": 7.704686321,
+      "median": 6.4499999285000005,
+      "p95": 11.25,
+      "p99": 34.75,
+      "p999": 71.04999995
+    },
+    "maximum_wall_us": 2111.6,
+    "wall_over_budget": 13,
+    "non_start_wall_over_budget": 0
+  },
+  "2": {
+    "runs": 96,
+    "lead_ms": 20,
+    "wall_us_medians_of_case_statistics": {
+      "mean": 7.7122111195,
+      "median": 6.4499999285000005,
+      "p95": 10.3500001425,
+      "p99": 33.700000165,
+      "p999": 73.649999975
+    },
+    "maximum_wall_us": 1825.1,
+    "wall_over_budget": 13,
+    "non_start_wall_over_budget": 0
+  }
+}

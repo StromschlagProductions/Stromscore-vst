@@ -1,10 +1,10 @@
 # STROMSCORE 5.0 DEV – Automatic Articulations P2
 
-Implementierungsstand auf P1-Runtime 852703c, separater Branch `develop/orchestral-colours-p2`. 9. Dezember 2026. **Lokale Kern-, Prozessor-, GUI-, P1-Vergleichs- und Sanitizer-Prüfungen bestanden; abschließende Windows-Abnahme läuft noch.**
+Implementierungsstand auf P1-Runtime 852703c, separater Branch `develop/orchestral-colours-p2`. 9. Dezember 2026. Runtime **97f5f0f**. **Technische Abnahme abgeschlossen; der integrierte Windows-Hörbuild ist bereit.** [Download und Herkunft](WINDOWS.md), [Studio-One-Anleitung](HOERTEST.md), [Leistungsdaten](PERFORMANCE.md).
 
 ## Bestätigte Belegung und offene Eigenschaften
 
-Der Anwender hat für Abbey Road One Orchestral Foundations Horns, Trumpets und Low Brass dieselbe Belegung mitgeteilt: Long MIDI 0, Short Staccatissimo 1, Short Marcato 2, Short Tenuto 3, Swells Short 4, Medium 5, Long 6. Diese drei mitgelieferten Vorlagen sind umgesetzt. MIDI 0 ist eine gültige Taste, leer/-1 bedeutet nicht zugeordnet.
+Der Anwender hat für Abbey Road One Orchestral Foundations Horns, Trumpets und Low Brass dieselbe Belegung mitgeteilt: Long C-2, Short Staccatissimo C♯-2, Short Marcato D-2, Short Tenuto D♯-2, Swells Short E-2, Medium F-2 und Long F♯-2 (absolute MIDI-Noten 0–6). Diese drei mitgelieferten Vorlagen sind umgesetzt. MIDI 0 ist eine gültige Taste, leer/-1 bedeutet nicht zugeordnet.
 
 Unmittelbare Umschaltung und Erhalt bereits klingender Noten gelten **als Arbeitshypothesen**, nicht als vollständiger akustischer Prüfnachweis. Die Vorlagen kennzeichnen das Umschaltverhalten als ungeprüft. Tatsächlicher Vorlauf und Sampleverhalten werden in Studio One abgenommen. Thematic Horns, Thematic Trumpets und Grand Brass erhalten weiterhin keine erfundenen Vorbelegungen.
 
@@ -40,8 +40,22 @@ Die vorhandene CC-Dynamik/Expression und deren AUS-Reset bleiben zuständig auss
 
 ## Prüfstand
 
-Die Kernprüfung besteht für die vorbereiteten Blechkontexte in zwölf Tonarten, 0/10/50 ms Vorlauf, Swing, Blockgrößen 64/511, tatsächliche Note-Ownership und Positionswechsel. Der musikalische Strom ohne technische Events stimmt im geprüften 0-ms-Kernvergleich mit der festen P1-Ausführung überein; ungenutzte geänderte Zuordnungen bei Auto AUS verändern die Ausgabe nicht.
+- Windows: **91/91 Funktionstests**, **9/9 tatsächliche LIVE-Gruppen**, **pluginval Strictness 8 SUCCESS**, sieben Paketprüfer-Tests sowie ZIP-/CRC-/AMD64-/Versionsprüfung bestanden. [Finaler Workflow](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48309526461); vollständige Herkunft unter `windows/VERIFICATION.json`.
+- Je **192 bytegleiche P1-MIDI/CC-Kontrollen** auf Windows und Linux bei Auto AUS, mit und ohne Palette, elf Stile und CUSTOM. Der eingefrorene Vergleichsstand ist P1 `852703c`.
+- Neue Kernprüfung: zwölf Transpositionen, 0/10/50 ms Vorlauf, Swing, 64/511 Samples, 44,1/48 kHz, Register-/Oktav-/Kanal-/Mutewechsel und Seek; 328 technische Anschläge mit geschlossener Besitzbilanz. Ohne technische Events stimmt die geprüfte Kernmusik mit P1 überein.
+- Tatsächlicher Prozessor: acht vollständige Live-/Exportpaare einschließlich Drums, Swing, CC und Keyswitches; Lernen von MIDI 0 im Stillstand, Projekt-/Profil-Roundtrip, Instanztrennung und GUI-Zustandswechsel. 18 lokale Release-Prozessorgruppen bestanden; nach dem isolierten GUI-Fix der neue Prozessor-/GUI-Test erneut bestanden. Beide Themes tatsächlich gerendert, Notennamen und Umlaute geprüft.
+- **ASan/UBSan mit Leakerkennung**: neuer Artikulationskern und tatsächlicher neuer Prozessor-/Export-/Lern-/GUI-Test fehlerfrei. Keine vollständige Wiederholung aller historischen Tests unter Sanitizern behauptet. C++- und C-Heap-Wächter prüfen die tatsächlichen Callback-Aufrufe.
+- Je 192 Performancefälle auf Windows und Linux bei 64/128 Samples und 44,1/48 kHz, zusätzlich 63 lokale gezielte Spitzenwiederholungen. Auf Windows überschreiten pro Auto-Modus 13 Startblöcke das 64-Sample-Budget; dieselbe Anzahl bereits bei P1. Keine nachfolgenden Budgetüberschreitungen in dieser Windows-Messreihe. Seltene Linux-Spitzen bleiben offen; keine harte Echtzeitgarantie. Alle Rohdaten und Grenzen stehen im [Performance-Bericht](PERFORMANCE.md).
+- [Acht tatsächliche 32-Takt-A/B-MIDI-Dateien](P2_MIDI_AB.zip): gleiche musikalische/CC-Ereignisse einschließlich Zeitstempeln, zusätzliche technische Anwahlen. Die notwendige Reihenfolge gleichzeitig fälliger Off/KS/On-Ereignisse wird gesondert erläutert.
 
-In einem negativen Entwicklungsfall mit verworfener Vorwahl unter gehaltenen Stimmen wurde eine wiederholte Deadline erkannt. Abgewiesene Vorwahlzeitpunkte werden jetzt einmalig konsumiert, während Rundung am Blockrand separat berücksichtigt bleibt; der zusätzliche Negativtest läuft durch.
+## Während der Entwicklung behobene Fehler
 
-Lokal sind 18 Prozessorprüfungen, die ergänzende GUI-Zustandsregression, acht Live-/Exportpaare einschließlich Drums/Swing/Keyswitches, 192 bytegleiche direkte P1-MIDI/CC-Kontrollen bei Auto AUS, 192 Performancefälle und 63 Spitzenwiederholungen bestanden bzw. erfasst. ASan/UBSan des migrierten Artikulationskerns und des tatsächlichen neuen Prozessor-/Export-/Lern-/GUI-Tests blieb einschließlich Leakerkennung fehlerfrei. Die Performancezahlen enthalten weiterhin einzelne Budgetüberschreitungen; sie sind keine harte Echtzeitgarantie. Die ursprüngliche Kontrollreihe war eine Ereignisprüfung; ein Teil ihrer Laufzeitmessungen fiel in eine lokale Linkphase. Die separate Performance-Reihe und die Wiederholungen liefen ohne parallelen lokalen Build. Die letzte Änderung betrifft allein den GUI-Auto-Schalter: Er bewahrt inzwischen extern geladene Einstellungen anderer Instrumente. Kern, Prozessor-Audiopfad und Vergleichsprobe sind gegenüber dem dokumentierten Quellstand unverändert. Offen ist der integrierte Windows-Build einschließlich pluginval Strictness 8. Akustische Studio-One-Abnahme bleibt anschließend Aufgabe des Anwenders. Die unabhängige 4.x-Linie und das offizielle Release werden nicht verändert.
+Eine abgewiesene Vorwahl unter gehaltenen Stimmen konnte erneut dieselbe Deadline liefern. Abgewiesene Zeitpunkte werden nun einmalig konsumiert; die Rundung am Blockrand bleibt separat berücksichtigt. Der zusätzliche Negativtest läuft durch. Unveränderte vollständige Platzierungsprüfungen werden mit vollständig abgeglichenen Eingaben wiederverwendet; kein wiederholter Quellenvollscan im Onset-Query. Technische Einstellungen starten keine Pianozelle neu.
+
+Der Auto-AUS-Schalter im neuen Dialog konnte mit einem älteren lokalen Snapshot zwischenzeitlich geladene Einstellungen anderer Instrumente überschreiben. Er aktualisiert jetzt ausschließlich die gewählte Gruppe auf Basis des aktuellen Dokuments. Dafür besteht ein reproduzierbarer GUI-Regressionstest. Die vorläufigen CI-Läufe wurden vor Auslieferung ersetzt; sie gelten nicht als bestandene finale Abnahme.
+
+## Verbleibende Grenzen und nächster Schritt
+
+Die akustische Studio-One-Abnahme bleibt Aufgabe des Anwenders. Die Tasten sind bestätigt; unmittelbare Umschaltung, nötiger Vorlauf und unveränderte gehaltene Sample-Stimmen bleiben praktisch zu prüfende Eigenschaften. Swells werden noch nicht automatisch gewählt. Es gibt keine automatische Patch-Erkennung und keine erfundenen Thematic-/Grand-Brass-Zuordnungen. P1-Grenzen, insbesondere die 4/4-Blechquellen und die zurückgestellte P06-Antwortzelle, bleiben bestehen. Die feste P1-Ausführung bleibt verfügbar.
+
+Nach Bereitstellung Entwicklungsstopp zur Hörabnahme. Die unabhängige 4.x-Linie und das offizielle Release bleiben unverändert; kein Release und kein Tag.

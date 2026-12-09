@@ -47,4 +47,19 @@ Die zusätzlichen technischen Abfragen haben einen messbaren, begrenzten Aufwand
 
 Die virtuelle Linux-Maschine ersetzt keinen späteren Laptop-/Studio-One-Praxistest. Positiver Vorlauf kann bei kaltem Einstieg physikalisch fehlen; der dokumentierte feste Fallback verhindert eine künstliche Musikpause, beweist aber keine korrekte erste Sample-Artikulation. Akustische Umschalteigenschaften, Sampleausklänge und Swell-Dauern sind nicht allein aus MIDI ableitbar.
 
-Der integrierte Windows-Nachweis einschließlich pluginval Strictness 8, nativer P1-Vergleiche, Leistungsdaten, LIVE und Paketprüfung wird nach Abschluss des laufenden CI-Prüflaufs separat unter `windows/` archiviert.
+## Finaler Windows-Nachweis
+
+[Workflow 48309526461](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48309526461), Runtime `97f5f0f`: **91/91 CTest-Gruppen**, **9/9 echte LIVE-Gruppen**, **pluginval Strictness 8 SUCCESS**, sieben Paketprüfer-Tests, AMD64-/VST3-/Versions-/CRC-Prüfung bestanden. Die abschließende Paketprüfung wurde lokal am unveränderten heruntergeladenen ZIP wiederholt.
+
+Die 192 direkten P1/AUS-Kontrollen sind auch auf Windows ungefiltert bytegleich. Weitere 192 Läufe erfassen Auto 0/20 ms. Nachfolgend wiederum Median der Fallkennzahlen über je 96 Läufe, Einheiten µs; Rohdaten vollständig im archivierten Performance-Artefakt.
+
+| Auto | Wandzeit-Mittel | Median | p95 | p99 | p99,9 | Höchster Block | Budgetüberschreitungen |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 0 ms | 7,705 | 6,450 | 11,250 | 34,750 | 71,050 | 2.111,6 | 13 |
+| 20 ms | 7,712 | 6,450 | 10,350 | 33,700 | 73,650 | 1.825,1 | 13 |
+
+Alle 26 Überschreitungen liegen ausschließlich im ersten Block bei q=0 und 64 Samples. Bei 128 Samples und nach dem Startblock gab es in dieser Messreihe keine Überschreitung. Die P1-Referenz und P2 AUS haben jeweils ebenfalls 13 Startüberschreitungen. Die Mediane der Fallmittel mit kompletter Palette betragen dort 7,839 bzw. 8,024 µs. Daraus wird keine allgemeine Leistungsverbesserung behauptet.
+
+`GetThreadTimes` liefert hier quantisierte CPU-Werte bis 15.625 µs und eignet sich nicht als hochauflösender Einzelblockmesser. Deshalb sind die tatsächlich hochauflösende Wandzeit und die zusätzlich gespeicherten `QueryThreadCycleTime`-Zyklen maßgeblich; Scheduling-Anteile werden nicht pauschal als kompositorischer CPU-Aufwand bezeichnet. Der Start bleibt ein späterer Performance-Prüfpunkt.
+
+Kuratiert: `windows/results.xml`, `windows/LastTest.log`, `windows/live-results.json`, `windows/pluginval/`, `windows/VERIFICATION.json`, `windows/performance-summary.json`. Die vollständigen originalen CI-Artefakte stehen unter `validation/runtime/windows-checks-artifact.zip` und `windows-performance-artifact.zip`. Das Prüfartefakt enthält außerdem ausdrücklich historisch abgelegte P1-Unterverzeichnisse; deren damalige Ergebnisse sind keine heutigen P2-Fehler. Für die aktuelle Abnahme gilt die oberste `dev-validation/results.xml` mit 91 bestandenen Gruppen. Frühere P2-CI-Versuche wurden vor Auslieferung abgebrochen und durch diesen vollständig grünen Lauf ersetzt.

@@ -1,6 +1,19 @@
-# STROMSCORE 5.0 P2 – Artikulationssteuerung
+# STROMSCORE 5.0 DEV P2 – Automatic Articulations
 
-**Aktueller Entwicklungsauftrag: [Automatic Articulations – Implementierungsbericht](RUNTIME.md).** Die folgenden Abschnitte dokumentieren die zuvor gesicherte Vorbereitung; deren damalige Implementierungssperre wurde durch den neuen Anwenderauftrag aufgehoben. Die Runtime-Prüfung ist noch nicht abgeschlossen.
+Runtime **97f5f0f** auf P1 `852703c`, Branch `develop/orchestral-colours-p2`. Technisch geprüft; akustische Studio-One-Abnahme ausstehend.
+
+- [Geprüfter Windows-x64-VST3-Download, Installation und Prüfnachweise](WINDOWS.md).
+- [Kurze Studio-One-Hörtestanleitung](HOERTEST.md), einschließlich C-2-bis-F♯-2-Belegung und offener Patch-Eigenschaften.
+- [Implementierungsbericht](RUNTIME.md): technische Identität, Besitz, Vorlauf, sieben editierbare Funktionen, drei Foundations-Vorlagen.
+- [Performance und exakte P1-Regressionsnachweise](PERFORMANCE.md).
+- [MIDI-A/B als ZIP](P2_MIDI_AB.zip) und [Erläuterung](listening/README.md).
+- [Tatsächlich gerenderte Oberfläche dunkel](screenshots/articulations-dark.png) / [hell](screenshots/articulations-light.png).
+
+Auto ist standardmäßig AUS. Die mitgeteilten Foundations-Tasten sind bestätigt; Sample-Umschaltverhalten und erforderlicher Vorlauf werden weiterhin als Arbeitshypothesen behandelt. Das offizielle Release und die unabhängige 4.x-Linie wurden nicht verändert.
+
+## Archivierte Vorbereitung
+
+Die folgenden Abschnitte und die damaligen Planungsdokumente beziehen sich auf den früheren Vorbereitungsauftrag. Seine damalige Implementierungssperre wurde durch den nachfolgenden Anwenderauftrag aufgehoben; der aktuelle Stand wird oben und in RUNTIME.md beschrieben. Das alte Patchprüfpaket bleibt unverändert als manuell konfigurierbares Werkzeug erhalten.
 
 9. Dezember 2026. Runtime-Referenz **852703cc13b28e931b0f272ee837365a407ba6b4**, Dokumentationsstand P1 **252226f**. Die praktische P1-Orchester-Hörabnahme wird hier nicht als abgeschlossen vorausgesetzt.
 
