@@ -4365,7 +4365,6 @@ private:
         const bool optional=densityAllows(p);
         // Structural cues and complete thematic/answer figures bypass the density mask.
         if((templateSlot||time==p.chordStartTime||time==accentMiddle(p)||(entryTime[kAkzent]&&time==*entryTime[kAkzent]))&&(optional||prepStich||akzentForced))accents(time,p,s,offset,out);
-        if(templateSlot&&optional)riss(time,p,s,offset,out);
 
         // --- Flaeche: Schlaege, Puls oder Staccato
         const int pad = sequenceOwns(OutPadShort,s)?-1:choosePad (s);
@@ -4389,6 +4388,10 @@ private:
             padChord (p, s, OutPadShort, offset, time + musicaltime::sixteenth*1, (int) (48 + 40 * yPad) + (group ? 6 : 0), out);
         else if (!coordinated.harmony.active && templateSlot && optional && pad == PadGated && p.pos % 2 == 0)                 // gehackte Achtel wie ein Gate
             padChord (p, s, OutPadShort, offset, time + musicaltime::sixteenth*1, (int) (46 + 40 * yPad) + (group ? 10 : 0), out);
+
+        // Reconcile the ordinary harmonic carrier BEFORE emitting the separate
+        // dissonant accent. A fresh RISS is not an obsolete chord member.
+        if(templateSlot&&optional)riss(time,p,s,offset,out);
 
         // --- Bass
         if(!sequenceBassless(s)&&!sequenceOwns(OutBassShort,s)&&independentPedal.relation==composition::BassRelation::chordBound)
