@@ -13,6 +13,7 @@ Runtime **58791c6**, eigener Entwicklungsbranch `develop/musical-refinement-5.0`
 - [408 Performance-Messungen](validation/performance/SUMMARY.json)
 - [Windows-Prüfnachweise](validation/windows/)
 - [Gesicherter Arbeitsstand einschließlich historischer Zwischenstände](ARBEITSSTAND.md)
+- [GUI-Nachtrag: Profilauswahl, lokale Bibliothek und neuer Windows-DEV-Build](gui-followup/README.md)
 - [Originalauftrag](AUFTRAG.md)
 
 RISS- und Übergabefehler korrigiert, vorhandene Ausdrucksplanung für lange Horns/Low Brass angebunden. Keine neue musikalische Bibliothek. Kein Release, kein Tag; unabhängige 4.x-Linie unverändert. Praktische akustische Abnahme steht aus.

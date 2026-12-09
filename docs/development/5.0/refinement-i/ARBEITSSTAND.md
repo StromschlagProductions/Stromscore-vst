@@ -16,3 +16,7 @@ Ergebnisse und Grenzen: [IMPLEMENTATION.md](IMPLEMENTATION.md). Installation, H�
 - Die frühe reine RISS-Umordnung wurde verworfen und durch eindeutigen Anspruchsbesitz ersetzt. Ihre fehlgeschlagene Kontrolle bleibt als Entwicklungshistorie erhalten.
 
 Entwicklungsstopp nach Sicherung dieses Pakets. C01–C03, automatische Sample-Swells, neue Satzbindungen und weitere Erweiterungen sind nicht begonnen. Research-Referenz, unabhängige 4.x-Linie und offizielles Release unverändert.
+
+## Gesicherter GUI-Nachtrag
+
+Auf ausdrücklichen Folgeauftrag: GUI-Source **21b7f82**, ohne Änderung der musikalischen Runtime von 58791c6. AUTO-Kopftexte entfernt, VERFÜGBAR, echte Artikulationsprofilauswahl und persönliche lokale Profilbibliothek. Sechs lokale Prüfgruppen und die visuelle Kontrolle beider Themes bestanden. Windows-Lauf48370129512:26/26, LIVE9/9, pluginval8 und Paketprüfung erfolgreich. [Bericht und neuer Download](gui-followup/README.md). Der ursprüngliche Refinement-I-Build58791c6 bleibt separat und unverändert erhalten.

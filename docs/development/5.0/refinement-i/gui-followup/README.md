@@ -54,4 +54,20 @@ GUI-Source: **21b7f82**. Sechs gezielte lokale Prozessor-Testgruppen bestanden: 
 
 Tatsächliche Dialoge beider Themes wurden visuell geprüft: [Protokoll](validation/VISUAL_REVIEW.md), [Screenshots](screenshots/). [Runtime-/Datenintegrität](validation/UNCHANGED_RUNTIME.json): elf unmittelbar relevante Runtime-Dateien und der gesamte Datenbaum sind bytegleich zu 58791c6. Keine erneute allgemeine musikalische Grundlagenuntersuchung oder vollständiger Linux-/Sanitizer-Zyklus.
 
-Der integrierte Windows-GUI-DEV-Lauf [48370129512](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48370129512) läuft auf genau diesem Source-Commit. Endergebnis und geprüfter dauerhafter Download werden nach Abschluss ergänzt. Der zuvor für die Namenskontrastkorrektur abgebrochene interne Lauf 48369689957 ist kein Endnachweis; kein Zwischenpaket wurde ausgeliefert. Die bisherigen Refinement-I-Nachweise bleiben unverändert gesichert.
+Der integrierte Windows-GUI-DEV-Lauf [48370129512](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48370129512) ist auf genau diesem Source-Commit erfolgreich abgeschlossen: **26/26 Funktionstestgruppen**, **9/9 echte LIVE-Gruppen**, **pluginval Strictness 8 SUCCESS**, sieben Tests des Paketprüfers sowie Windows-x64-/Versions-/ZIP-/CRC-Prüfung. Rohprotokolle und komplette CI-Prüfarbeitsdateien sind dauerhaft unter [validation/windows](validation/windows/) gesichert. Der historische Artefaktname „Stromscore-4.0-DEV-Targeted-Checks“ bezeichnet hier die tatsächlich geprüfte Version 5.0 DEV.
+
+Der zuvor für die Namenskontrastkorrektur abgebrochene interne Lauf 48369689957 ist kein Endnachweis; kein Zwischenpaket wurde ausgeliefert. Die bisherigen 393 musikalischen Referenzverläufe und die umfassende Refinement-I-Abnahme bleiben unverändert gesichert. Eine erneute allgemeine Linux-/Sanitizer-Abnahme war für diesen eingegrenzten GUI-Nachtrag nicht erforderlich.
+
+## Windows installieren
+
+**[Geprüftes Windows-x64-VST3-DEV-ZIP herunterladen](windows/Stromscore-v5.0-DEV-21b7f82-Windows-VST3.zip)**
+
+ZIP entpacken und den vollständigen Ordner `Stromscore.vst3` bei geschlossener DAW in das verwendete VST3-Verzeichnis kopieren, beispielsweise `C:\Program Files\Common Files\VST3\`. Studio One neu starten beziehungsweise Plugins neu einlesen. Nur die gewünschte Testkopie im Suchpfad verwenden. Version weiterhin **5.0 DEV**, Build **21b7f82**. Die ZIP-Datei ist unverändert aus dem geprüften CI-Lauf übernommen und dauerhaft im Repository gespeichert.
+
+SHA-256:
+
+`fb8f9df7451772fb873b0a12d127aa86d8a57b49a2810338e8bbe01f48c73dc7`
+
+Für die praktische Kontrolle: Orchestral Colours öffnen, VERFÜGBAR und PALETTE AKTIV wie bisher verwenden. Bei einer Blechgruppe ARTIKULATIONEN öffnen, ein bestätigtes Foundations-Profil auswählen und die gewünschte Automatik bewusst aktivieren. Eine Zuordnung bearbeiten oder lernen, als eigenes Profil speichern und die Auswahl anschließend in einer anderen Instanz aufklappen. Projekt speichern und erneut laden; seine Zuordnung bleibt auch ohne externe Profildatei erhalten. Thematic/Grand Brass sind weiterhin keine einsatzbereiten Herstellerdefaults.
+
+Keine musikalische Erweiterung, kein offizielles Release und kein Tag. Nach Auslieferung dieses integrierten Pakets keine weitere Entwicklungsphase begonnen.

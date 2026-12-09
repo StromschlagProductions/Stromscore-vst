@@ -1,0 +1,32 @@
+{
+  "source_commit": "21b7f82d8630cf2d334399f0ec9bb77072659b36",
+  "musical_reference": "58791c6",
+  "windows_run": 48370129512,
+  "windows_ctest": {
+    "passed": 26,
+    "failed": 0
+  },
+  "live_groups_passed": 9,
+  "pluginval_strictness": 8,
+  "package_validated": true,
+  "hashes": {
+    "Source/ArticulationProfiles.h": "2966aede655b2df3736ba52f5b1ce90221eb5a56588800bfe40d79cab8b25e0d",
+    "Source/Articulation.h": "746c718e381ea13d6253b3c0c9fc38a470437d4feb903d0c967348bf778550f7",
+    "Source/ArticulationState.h": "6348c6bc3330afacd67ab96e2a63c28f66b71ffc229eb0f13ee3e07284e2bb72",
+    "Source/ArticulationPanel.h": "23abb148865211564ba21a2fd94ff4618479db875b98bd0b3b20c5d6bac8c917",
+    "Source/PluginEditor.cpp": "5ea2b0909413442113ec79aeb187ca69ab6c1bc4e78cf3a3c89d72d33cb85084",
+    "Source/PluginEditor.h": "faa96b298fee049aa8e714bf2d1abcc479423153dbed12e3eaab9c8e88962981",
+    "Tests/ArticulationProcessorTests.h": "5f73b5c349bd780892ccf2f6b8b4caa5e7cbdb357c7132cc854f5c3682010727",
+    "Tests/OrchestralColoursProcessorTests.h": "76b6c34d4ab9194cdc9b8a04581e40b7089c1b0570300bc7c83ffc4f6d2f7d49",
+    "docs/development/5.0/refinement-i/gui-followup/windows/Stromscore-v5.0-DEV-21b7f82-Windows-VST3.zip.sha256": "8612f98a0c01b82f14c77afffbd61527a6b6486aaf5f69aa4b52490138d9071d",
+    "docs/development/5.0/refinement-i/gui-followup/windows/Stromscore-v5.0-DEV-21b7f82-Windows-VST3.zip": "fb8f9df7451772fb873b0a12d127aa86d8a57b49a2810338e8bbe01f48c73dc7",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/articulations-dark.png": "413affb43e5ce86091352232b80d37d6b6d5f7c701368a4d750aedec40932ef0",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/profile-menu-light.png": "57078ecd160eb6b679ad47357b0a1609062d99b1b038b920c34731b7ca9bd07b",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/articulations-light.png": "8405cb5e2d99bd14ee4218a6767a313877fee422cacc2e74f60e11110cb55505",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/profile-save-dark.png": "ac458d39a2a189893c2dc0af4f7b66eca488d7550b1aa1b0515395fda9158c37",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/dark-colours-collapsed-1200.png": "57f9bb783d4a469ba08d2356eded020bc7271e26559599134ca0b9df537a5027",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/profile-save-light.png": "2f0c0010d340f58b275b3789cb48d369eb7c764a6d31c2a95b7ccf428d302d0f",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/light-colours-collapsed-1200.png": "11b28496f957419ff1534e998b691f0be82f3313b31ccefddfa9e5b9967cd4fa",
+    "docs/development/5.0/refinement-i/gui-followup/screenshots/profile-menu-dark.png": "3fede86e3911887f4cd802641e32be9a23ebcdd81deee570019a37973147f9ed"
+  }
+}
