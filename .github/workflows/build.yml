@@ -23,14 +23,14 @@ on:
         type: boolean
         default: false
       test_scope:
-        description: "Pruefumfang (dev_targeted nur fuer DEV-Testbuilds)"
+        description: "Pruefumfang (dev_targeted/dev_gui nur fuer DEV-Testbuilds)"
         type: choice
-        options: [full, dev_targeted]
+        options: [full, dev_targeted, dev_gui]
         default: full
 
 concurrency:
   group: >-
-    windows-vst3-${{ github.ref }}-${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || startsWith(github.event.head_commit.message, 'release: Stromscore ') }}
+    windows-vst3-${{ github.ref }}-${{ github.event_name == 'workflow_dispatch' && inputs.test_scope || 'full' }}-${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || startsWith(github.event.head_commit.message, 'release: Stromscore ') }}
   cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
 
 permissions:
@@ -43,7 +43,7 @@ jobs:
     timeout-minutes: 90
     env:
       RELEASE_COMMIT: ${{ github.event.head_commit.message }}
-      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && inputs.test_scope == 'dev_targeted' && !inputs.publish && github.ref != 'refs/heads/main' }}
+      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && inputs.test_scope != 'full' && !inputs.publish && github.ref != 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -115,12 +115,18 @@ jobs:
         run: cmake --build build --config Release --parallel
 
       - name: DEV-Plugin und gezielte Funktionstests bauen
-        if: env.TARGETED_DEV == 'true'
+        if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'dev_gui'
         run: >-
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests OrchestralColoursTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
           MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests AmericanaTests QualityRevisionTests HarmonicSpanTests DrumTests
+
+      # GUI-only follow-up: reuse the separately archived engine/RT milestone;
+      # still compile the real plugin and run processor, export, state and GUI gates.
+      - name: GUI-DEV-Plugin und zugehoerige Prozessorpruefungen bauen
+        if: env.TARGETED_DEV == 'true' && inputs.test_scope == 'dev_gui'
+        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests OrchestralColoursTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -151,11 +157,16 @@ jobs:
         shell: pwsh
         run: |
           $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|OrchestralColours|OrchestralColoursData|Processor(Colours|ColoursGui|ColoursExport|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui))$'
+          $expected = 89
+          if ("${{ inputs.test_scope }}" -eq "dev_gui") {
+            $filter = '^(OrchestralColours|OrchestralColoursData|Processor(Colours|ColoursGui|ColoursExport|Drums|DrumGui|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|CcOutput|Live|Expression|Revision11Gui))$'
+            $expected = 23
+          }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 89) { throw "Erwartet: genau 89 gezielte Funktionstests" }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne $expected) { throw "Erwartet: genau $expected gezielte Funktionstests" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }

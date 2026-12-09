@@ -1332,7 +1332,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     finishButton.setComponentID("scene-finish");
     // Reparent the existing body without changing any control's coordinates.
     std::vector<juce::Component*> body;
-    for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
+    for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton&&c!=&helpScroll)body.push_back(c);}
     content.addAndMakeVisible(musicBody);musicBody.setComponentID("music-body");musicBody.toBack();
     for(auto* c:body){const bool visible=c->isVisible();musicBody.addChildComponent(c);c->setVisible(visible);}
     content.addChildComponent(drumsView);content.addAndMakeVisible(drumButton);drumButton.setComponentID("drum-view-button");
@@ -1344,7 +1344,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     rememberButton.setTooltip(u8("Die zuletzt tatsächlich gehörte Spielart sichern. Frühere Spielarten können im Custom Builder gewählt werden."));
     rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setToggleState(ok,juce::dontSendNotification);rememberFeedback=45;rememberButton.setTooltip(ok?u8("Spielart gemerkt. Im Custom Builder platzieren."):u8("Noch keine gehörte Spielart verfügbar. Wiedergabe oder Vorhören starten."));};
     content.addChildComponent(customView);customView.onClose=[this]{customView.setVisible(false);setDrumView(false);};
-    builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);resizeForLayout();};
+    builderButton.onClick=[this]{helpScroll.setVisible(false);drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);resizeForLayout();};
     const char* overviewNames[]={"FLÄCHE","BASS","ARP","AKZENTE","GEGENSTIMME","MELODIE","PIANO","HORNS","TRUMPETS","LOW BRASS","DRUMS"};
     for(int i=0;i<11;++i){auto& tile=overview[i];tile.title=u8(overviewNames[i]);tile.setComponentID("role-overview-"+juce::String(i));content.addAndMakeVisible(tile);
         tile.lamps=(i==0||i==1||i==3)?2:1;
@@ -1357,6 +1357,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     setDrumView(false);
     updateInterpretationStatus();
     updateSceneStatus();
+    updateRangeButtons();
     applyTheme();
     const int savedW = processor.uiWidth.load();
     const int restoredW = juce::jlimit (kBaseW / 2, kBaseW * 3, savedW);
@@ -1389,6 +1390,7 @@ void StromscoreEditor::setSceneExpanded(bool expanded,bool persist)
 
 void StromscoreEditor::setDrumView(bool visible)
 {
+    if(visible)helpScroll.setVisible(false);
     customView.setVisible(false);musicBody.setVisible(!visible);drumsView.setVisible(visible);
     drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);

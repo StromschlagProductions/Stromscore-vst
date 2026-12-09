@@ -200,7 +200,7 @@ public:
     void paint (juce::Graphics& g) override;
     juce::Component* extraControl=nullptr;
     int rowY[4]={-1,-1,-1,-1};
-    int detailHeight()const{return index==stromscore::kGegenstimme?148:index==stromscore::kMelodie||index>=stromscore::kPiano?176:204;}
+    int detailHeight()const{return index>=stromscore::kPiano?176:204;}
     void resized() override
     {
         const int w=getWidth(),cx=kLabelW+14,cw=w-cx-12;int y=30;

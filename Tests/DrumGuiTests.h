@@ -64,7 +64,7 @@ private:
    case 43:processor.setStateInformation(saved.getData(),static_cast<int>(saved.getSize()));break;
    case 45:CHECK(processor.drums.outputEnabled()&&button("drum-view-button").getToggleState());CHECK(find("drum-editor").isShowing());click("drum-enable");break;
    case 48:processor.uiTheme=0;setParam(processor,"szenenLaenge",64);processor.drums.edit([](auto& d){d.settings.enabled=true;});viewRevision=processor.drums.revision();click("drum-view-button");break;
-   case 50:CHECK(find("music-body").isShowing());click("drum-global-mute");break;
+   case 50:CHECK(find("music-body").isShowing());button("scene-fold").onClick();button("scene-fold").onClick();click("drum-global-mute");break;
    case 52:CHECK(dynamic_cast<juce::Label&>(find("scene-status")).getText().contains("64 T, Rest"));CHECK(button("drum-global-mute").getToggleState()&&!processor.drumOutputAudible());CHECK(button("drum-view-button").getToggleState());shot("drum-monitor-dark-muted.png");click("drum-global-solo");break;
    case 54:CHECK(button("drum-global-solo").getToggleState()&&processor.drumOutputAudible());shot("drum-monitor-dark-solo.png");processor.uiTheme=1;processor.getStateInformation(saved);break;
    case 56:click("drum-view-button");break;

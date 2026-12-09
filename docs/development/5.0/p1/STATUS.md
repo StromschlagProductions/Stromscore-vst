@@ -59,3 +59,10 @@ Noch offen: Abschluss-Regression/aktuelle Sanitizer-Prüfung, aktuelle exakte Re
 Verbindliche Vorgabe unverändert unter GUI_AUFTRAG.md archiviert. Umsetzung: globale Instrumentenleiste direkt unter Seitenwahl, keine M/S-/Aktivitätsduplikate in Detailkästen und nur eine Parameterbindung pro M/S. Inhaltshöhen 148/176/204 Pixel, gleiche 24-Pixel-Bedienelemente mit vier Pixeln Abstand. Persönliches SZENE/FAHRT-Aufklappen außerhalb APVTS, neue Installation eingeklappt. Status und ein einziges „Szene beenden“ bleiben in der Kopfzeile erreichbar. Logisches Normalfenster 1200×664 eingeklappt / 1200×724 aufgeklappt; Seitenwechsel stabil, gespeicherte Breite/Skalierung bleiben maßgeblich. Größere Drum-/CUSTOM-Editoren bekommen bei Bedarf mindestens 712 Pixel Höhe und die globale Leiste oberhalb ihrer Bedienfläche.
 
 Die musikalischen Generatorquellen sind seit e74a835 unverändert. Ein früherer Windows-Lauf prüft diesen musikalischen Stand; er ist noch kein Abschlussbuild der nachgereichten GUI. Die neue Oberfläche wird gerade gebaut; 16 tatsächliche Ansichten (Seiten × Faltung × Themes × 1200/960 Pixel Breite) und Neutralität aller APVTS-Werte werden gezielt geprüft. Noch keine visuelle Abnahme dieses kompakten Entwurfs behauptet.
+
+
+## Kompakte GUI und letzter Anwenderwunsch
+
+Alle sechs Basisinstrumente haben jetzt dieselbe Kastenhöhe von 204 Pixeln, einschließlich Gegenstimme und Melodie. Ihre Bedienelemente bleiben kompakt oben angeordnet. Unveränderte Fensterhöhen 664/724; keine musikalische Änderung. 16 aktuelle tatsächliche Renderings vollständig unter screenshots/compact/. Seiten/Faltung/Themes/1200-960 Pixel, Persistenz, keine APVTS-Änderung und Projekt-Roundtrip bestanden.
+
+72 aktuelle Palette-AUS-MIDI-/CC-Paare sind erneut exakt zur Runtime 600748d (validation/off-final). 56 natürliche Prozessor-MIDI-Dateien mit/ohne Farben erzeugt (listening/). Die zusätzliche Prüfung mit Piano auf Drum-Kanal 10 und Mute/Rückkehr besteht ohne hängende/doppelte physische Noten oder Callback-Allokation. Die musikalischen Generatorquellen sind seit e74a835 unverändert. Abschluss-CTests, getrennte Performance und finales Windows-Paket noch offen.

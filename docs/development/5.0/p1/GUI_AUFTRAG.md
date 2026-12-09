@@ -193,3 +193,8 @@ Die unabhängige 4.x-Entwicklungslinie bleibt unverändert.
 Der entscheidende Maßstab:
 
 **Weniger Platzverbrauch durch bessere Anordnung – nicht durch kleinere Bedienelemente, schlechtere Lesbarkeit oder eingeschränkte Funktionalität.**
+
+
+## Verbindliche Ergänzung des Anwenders
+
+Gegenstimme und Melodie sollen dieselbe Kastenhöhe und Ausrichtung wie die übrigen Basisinstrumente besitzen. Keine künstliche Spreizung der Bedienelemente; einheitliche Kastenaußenkanten bei weiterhin kompaktem Inhalt.

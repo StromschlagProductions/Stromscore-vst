@@ -15,6 +15,7 @@ static int testOrchestralColoursGui(const char* directory){
    CHECK(find("fahrtStart")->isVisible()==expanded);CHECK(find("scene-finish")->isVisible());
    for(bool colour:{false,true}){click(colour?*page:*base);CHECK(page->getToggleState()==colour);const int height=editor->getHeight();click(colour?*page:*base);CHECK(editor->getHeight()==height);
     auto* detail=find(colour?"colour-field-1":"instrument-detail-1");CHECK(detail&&detail->isVisible());
+    for(int i=0;i<6;++i){auto* field=find("instrument-detail-"+juce::String(i+1));CHECK(field&&field->getY()==find("instrument-detail-1")->getY()&&field->getHeight()==204);}
     for(int i=0;i<11;++i){auto* tile=find("role-overview-"+juce::String(i));CHECK(tile&&tile->isVisible());CHECK(tile->getHeight()==36&&tile->getY()>page->getBottom()&&tile->getBottom()<detail->getY());}
     for(int i=0;i<10;++i){auto* field=find("instrument-detail-"+juce::String(i+1));if(!field&&i>=6)field=find("colour-field-"+juce::String(i-5));CHECK(field);
      for(auto* child:field->getChildren())if(auto* b=dynamic_cast<juce::Button*>(child))CHECK(b->getButtonText()!="M"&&b->getButtonText()!="S");
@@ -40,7 +41,9 @@ static int testOrchestralColoursProcessor(){
   setParam(*p,"komponist",11);setParam(*p,"aufbau",0);setParam(*p,"fahrt",0);setParam(*p,"szenenLaenge",0);setParam(*p,"wurf",23);setParam(*p,"faerbung",.35f);setParam(*p,"intensitaet",.5f);setParam(*p,"orchestralColours",mode?1:0);
   for(int i=0;i<4;++i)setParam(*p,("colourEnabled"+std::to_string(i+1)).c_str(),mode==3||(mode==1&&i==0)||(mode==2&&i>0)?1:0);
   juce::AudioBuffer<float> audio(2,128);juce::MidiBuffer midi;midi.ensureSize(65536);Counts counts;int colourOns=0;int64_t sample=0;
-  for(int q=0;q<128;++q){const int phase=q%48;const float t=phase<24?phase/23.f:(47-phase)/23.f;setParam(*p,"faerbung",.03f+.92f*t);setParam(*p,"intensitaet",.03f+.92f*t);if(q==32)setParam(*p,"unruhe",.8f);if(q==64)setParam(*p,"unruhe",0);if(q==96)setParam(*p,"orchestralColours",0);
+  for(int q=0;q<128;++q){const int phase=q%48;const float t=phase<24?phase/23.f:(47-phase)/23.f;setParam(*p,"faerbung",.03f+.92f*t);setParam(*p,"intensitaet",.03f+.92f*t);if(q==32)setParam(*p,"unruhe",.8f);if(q==64)setParam(*p,"unruhe",0);if(mode==3&&q==72){setParam(*p,"kanal10",9);p->drums.edit([](auto& d){d.settings.enabled=true;d.settings.lanes[0].note=60;d.settings.lanes[0].steps=0x5555u;});}
+   if(mode==3&&q==80)setParam(*p,"mute7",1);if(mode==3&&q==88)setParam(*p,"mute7",0);
+   if(q==96)setParam(*p,"orchestralColours",0);
    for(int at=0;at<28800;at+=128){const int n=std::min(128,28800-at);audio.setSize(2,n,false,false,true);host.ppq=double(sample)/28800.;midi.clear();{NoAllocations guard;NoCHeap c;p->processBlock(audio,midi);}collect(midi,counts);for(auto e:midi)if(e.getMessage().isNoteOn()&&e.getMessage().getChannel()>=11)++colourOns;sample+=n;}}
   host.playing=false;host.ppq=double(sample)/28800.;midi.clear();p->processBlock(audio,midi);collect(midi,counts);CHECK(!counts.broken);for(const auto& held:counts.open)CHECK(held.second==0);if(mode==0)CHECK(colourOns==0);if(mode==1||mode==3)CHECK(colourOns>0);p->setPlayHead(nullptr);
   const auto recent=p->recentIdeas();for(int i=0;i<recent.count;++i){const auto& idea=recent.ideas[i];CHECK(customstyle::validate(idea).isEmpty());auto tree=customstyle::materialState(idea);composition::CustomIdentity decoded;juce::String error;CHECK(customstyle::materialFromState(tree,decoded,error));CHECK(decoded.id==idea.id);}

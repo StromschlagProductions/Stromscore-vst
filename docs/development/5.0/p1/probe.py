@@ -78,5 +78,11 @@ else:
        data,source=run(a.probe,style,path,128,48000,32,0,mode,name,True)
        stats=midi(source,a.output/(name+'.mid'),48000)
        results.append(dict(name=name,digest=data['digest'],channels=stats));source.unlink()
+    for style,z in ((2,.65),(3,.3),(6,.15),(11,.5)):
+      for mode in (0,3):
+       name=f'style-{style}-path-5-unrest-{z}-palette-{mode}'
+       data,source=run(a.probe,style,5,128,48000,32,z,mode,name,True)
+       stats=midi(source,a.output/(name+'.mid'),48000)
+       results.append(dict(name=name,digest=data['digest'],channels=stats));source.unlink()
 (a.output/'results.json').write_text(json.dumps(results,indent=2)+'\n')
 print(f'PASS {a.suite}: {len(results)} actual processor runs/pairs')
