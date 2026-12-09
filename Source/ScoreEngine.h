@@ -1,3 +1,4 @@
+#include "OutputLayout.h"
 #pragma once
 // Stromscore: regelbasierter Noten-Generator (kein JUCE, echtzeitfest, ohne Speicheranforderung im Audiopfad).
 // Deterministisch bei gleichem Szenenstart, Wurf, Einstellungen und Steuerungsverlauf; erzeugtes MIDI kann festgehalten werden.
@@ -43,16 +44,6 @@
 
 namespace stromscore
 {
-constexpr int kNumLayers = 6;
-enum Layer { kFlaeche = 0, kBass = 1, kArp = 2, kAkzent = 3, kGegenstimme = 4, kMelodie = 5 };
-// Ausgaenge: jede Ebene schickt auf einen oder zwei frei waehlbare MIDI-Kanaele
-// (Flaeche und Bass: lang und kurz, Akzent: Tupfer und Stich)
-constexpr int kNumOutputs = 9;
-enum Output { OutPadLong = 0, OutPadShort, OutBassLong, OutBassShort, OutArp, OutTupfer, OutStich, OutCounter, OutMelody };
-constexpr int kOutputLayer[kNumOutputs] = { kFlaeche, kFlaeche, kBass, kBass, kArp, kAkzent, kAkzent, kGegenstimme, kMelodie };
-// Tonumfang: je Ebene, der Akzent hat zwei (Tupfer und Stich spielen oft auf verschiedenen Instrumenten)
-constexpr int kNumRanges = 7;
-constexpr int kOutputRange[kNumOutputs] = { 0, 0, 1, 1, 2, 3, 5, 4, 6 };
 constexpr int kNumKeys = 12;
 constexpr double kStep = musicaltime::quartersPerGridStep;          // Raster: Sechzehntel (in Viertelnoten)
 constexpr int kPhraseBars = 8;          // melodische Phrasenreferenz; autorisierte Harmonieperioden sind eigenstaendig
@@ -60,7 +51,7 @@ constexpr int kPhraseBars = 8;          // melodische Phrasenreferenz; autorisie
 // Ab welcher Intensitaet eine Ebene im Modus Auto einsetzt (Akzent zusaetzlich bei Unruhe ab 0,35)
 // Neutral UI threshold projections; all engine decisions read Settings::policy.
 inline constexpr auto& kLayerStart = composition::neutralFreePolicy.texture.activityStart;
-static_assert(kNumLayers==static_cast<int>(composition::TexturePart::count));
+static_assert(kNumBaseLayers==static_cast<int>(composition::TexturePart::count));
 constexpr float kStichStart = composition::neutralFreePolicy.texture.stichStart;     // der zweite Akzent (Stich) kommt erst bei mehr Intensitaet dazu
 
 constexpr float kRissStart = 0.8f;     // ab hier reisst die Unruhe: kurze Halbton-Stoesse hoch ueber dem Satz (ab 1.4)
@@ -75,7 +66,7 @@ enum Entry { EntryAuto = 0, EntryPad, EntryBass, EntryPulse, EntryArp, EntryAkze
 enum Ending { EndHard = 0, EndFade, EndOpen, kNumEndings };
 enum Curve { CurveEven = 0, CurveSlow, CurveSteps, CurveWave, kNumCurves };
 // Reihenfolge der Ebenen nach dem Einstieg: verwandte Ebenen folgen zuerst (Bass -> Puls/Arp -> Flaeche ...)
-constexpr int kEntryOrder[kNumEntries][kNumLayers] = {
+constexpr int kEntryOrder[kNumEntries][kNumBaseLayers] = {
     { kFlaeche, kBass, kArp, kGegenstimme, kAkzent , kMelodie },   // Auto (wird vorher aufgeloest)
     { kFlaeche, kBass, kArp, kGegenstimme, kAkzent , kMelodie },   // Flaeche, schuechtern
     { kBass, kArp, kFlaeche, kAkzent, kGegenstimme , kMelodie },   // Bass-Schlag
@@ -91,6 +82,7 @@ struct CustomChord { int rootAbs = 0; int type = Maj; int bars = 0; };   // bars
 
 struct Settings
 {
+    bool colours=false; bool colourEnabled[4]={}; // Central and individual opt-in, disabled by default.
     bool musicalMorphing=true; // Internal test seam; no host parameter/preset control.
     bool customField=false,customSelectionAvailable=true,customMorphHold=false;float customAddressX=.5f,customAddressY=.5f;composition::CustomIdentity favorite;composition::CustomMorphRequest customMorph;
     composition::ProfileId profile=composition::ProfileId::neutral; // Stable style identity, independent of presentation order.
@@ -122,8 +114,8 @@ struct Settings
     int octave[kNumLayers] = { 0, 0, 0, 0, 0 };               // -2 ... +2
     bool rangeOn[kNumRanges] = {false,false,false,false,false,false,true};                            // Tonumfang begrenzen (fuer Orchesterinstrumente); [3] Tupfer, [5] Stich
     int rangeLo[kNumRanges] = { 0, 0, 0, 0, 0, 0, 60 };           // tiefster spielbarer Ton (MIDI-Nummer)
-    int rangeHi[kNumRanges] = { 127, 127, 127, 127, 127, 127, 84 };   // hoechster spielbarer Ton
-    int channel[kNumOutputs] = { 1, 2, 3, 4, 5, 6, 7, 8, 9 };    // MIDI-Kanal je Ausgang (1 ... 16), doppelte Belegung erlaubt
+    int rangeHi[kNumRanges] = { 127, 127, 127, 127, 127, 127, 84, 127, 127, 127, 127 };   // hoechster spielbarer Ton
+    int channel[kNumOutputs] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14 };    // MIDI-Kanal je Ausgang (1 ... 16), doppelte Belegung erlaubt
     bool legato = true;         // Gegenstimme: Toene binden (minimale Ueberlappung bis zum naechsten Ton)
     bool follow[3] = { true, true, true };                    // Flaeche, Bass, Arp: false = bleibt auf dem Grundakkord
     int padPattern = PadAuto, bassPattern = BassAuto, arpFigure = ArpAuto, arpRate = RateAuto;
@@ -174,7 +166,7 @@ inline bool melodyAvailable(const Settings& s){return s.melody&&(s.genre==GenreS
 inline bool hasSolo(const Settings& s)
 {
     for(int layer=0;layer<kNumLayers;++layer)
-        if(s.solo[layer]&&(layer!=kMelodie||melodyAvailable(s)))return true;
+        if(s.solo[layer]&&(layer<kNumBaseLayers||(s.colours&&s.colourEnabled[layer-kNumBaseLayers]))&&(layer!=kMelodie||melodyAvailable(s)))return true;
     return false;
 }
 
@@ -194,9 +186,13 @@ inline composition::OutputDescription outputDescription(const Settings& s,int o,
         {PlayingStyle::detached,4,musicaltime::sixteenth*(3),accompaniment},
         {PlayingStyle::detached,1,musicaltime::sixteenth*(2),accompaniment},
         {PlayingStyle::sustained,2,musicaltime::sixteenth*(1<<24),roleBit(MusicalRole::lead)|roleBit(MusicalRole::answer)},
-        {PlayingStyle::sustained,1,musicaltime::sixteenth*(1<<24),roleBit(MusicalRole::lead)} };
+        {PlayingStyle::sustained,1,musicaltime::sixteenth*(1<<24),roleBit(MusicalRole::lead)},
+        {PlayingStyle::detached,10,64*musicaltime::quarter,accompaniment|roleBit(MusicalRole::answer)},
+        {PlayingStyle::sustained,4,64*musicaltime::quarter,accompaniment},
+        {PlayingStyle::detached,3,2*musicaltime::sixteenth,accompaniment},
+        {PlayingStyle::sustained,4,64*musicaltime::quarter,accompaniment} };
     static constexpr const char* uses[kNumOutputs]={"Gehaltene Harmonie","Akkordimpulse und Riss","Bassfundament und Pedal",
-        "Rhythmische Bassfigur","Arpeggio, Figur und Antwort","Farbiger Einwurf","Akzentschlag","Melodielinie, Motiv und Frage","Optionale Vordergrundmelodie"};
+        "Rhythmische Bassfigur","Arpeggio, Figur und Antwort","Farbiger Einwurf","Akzentschlag","Melodielinie, Motiv und Frage","Optionale Vordergrundmelodie","Gemeinsamer zweihändiger Klaviersatz","Gebundener Hornsatz","Kurze Trompetengeste","Tiefer Blechsatz"};
     OutputDescription entry {};
     {
         auto& track=entry.track;
@@ -205,6 +201,7 @@ inline composition::OutputDescription outputDescription(const Settings& s,int o,
         track.style=standard.style;track.roles=standard.roles;
         track.available=(layer!=kMelodie||melodyAvailable(s))
             &&(layer==kMelodie&&popMelodicRoles(s)?(anySolo?s.solo[layer]:!s.mute[layer]):!s.mute[layer]&&(!anySolo||s.solo[layer]));
+        if(o>=kNumBaseOutputs)track.available&=s.colours&&s.colourEnabled[o-kNumBaseOutputs];
         auto& c=track.instrument;c.pitch=PitchBehaviour::pitched;
         c.articulations=1u<<static_cast<unsigned>(standard.style);
         c.polyphony=standard.voices;c.maxDuration=standard.maxDuration;
@@ -383,6 +380,7 @@ public:
     // Ebene nicht stumm (Mute) und nicht durch Solo einer anderen Ebene ausgeschlossen
     static bool muteSoloOk (const Settings& s, int layer)
     {
+        if(layer>=kNumBaseLayers&&(!s.colours||!s.colourEnabled[layer-kNumBaseLayers]))return false;
         if(layer==kMelodie&&(!melodyAvailable(s)))return false;
         const bool anySolo=hasSolo(s);
         return anySolo ? s.solo[layer] : ! s.mute[layer];
@@ -390,12 +388,14 @@ public:
     // Schwelle erreicht (ohne Mute/Solo); levelOff: weit genug darunter, dass die Traegheit loslaesst
     static bool levelOn (const Settings& s, int layer)
     {
+        if(layer>=kNumBaseLayers)return s.colours&&s.colourEnabled[layer-kNumBaseLayers];
         const float y = layerY (s, layer);
         if (layer == kAkzent) return y >= s.policy.texture.start(composition::TexturePart::accents) || s.z >= s.policy.texture.accentUnrest;
         return y >= s.policy.texture.start(static_cast<composition::TexturePart>(layer));
     }
     static bool levelOff (const Settings& s, int layer)
     {
+        if(layer>=kNumBaseLayers)return !s.colours||!s.colourEnabled[layer-kNumBaseLayers];
         const float y = layerY (s, layer);
         if (layer == kAkzent) return y < s.policy.texture.start(composition::TexturePart::accents) - s.policy.texture.activityHysteresis && s.z < s.policy.texture.accentUnrest - s.policy.texture.activityHysteresis;
         return y < s.policy.texture.start(static_cast<composition::TexturePart>(layer)) - s.policy.texture.activityHysteresis;
@@ -423,7 +423,7 @@ public:
         if (total <= 0.0f) return EntryAll;
         composition::MaterialHash context;context.add(static_cast<int>(s.profile));
         context.add(static_cast<int>(std::lround(s.x*127)));context.add(static_cast<int>(std::lround(s.y*127)));context.add(static_cast<int>(std::lround(s.z*127)));
-        for(int layer=0;layer<kNumLayers;++layer)context.add(ok(layer));
+        for(int layer=0;layer<kNumBaseLayers;++layer)context.add(ok(layer));
         const auto choice=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,context.value,0,1301u):hash3(s.seed,s.variation,1301u);
         const float r = (choice % 100000u) / 100000.f * total;
         float acc = 0.0f;
@@ -889,6 +889,8 @@ public:
 private:
     static bool sameSettings(const Settings& a,const Settings& b)
     {
+        if(a.colours!=b.colours)return false;
+        if(a.colours)for(int i=0;i<4;++i)if(a.colourEnabled[i]!=b.colourEnabled[i])return false;
         if(a.customMorphHold!=b.customMorphHold||a.customField!=b.customField||a.favorite.id!=b.favorite.id||a.customMorph!=b.customMorph)return false;
         if(a.policy.ownHarmonyPeriod!=b.policy.ownHarmonyPeriod||a.policy.layers.enabled!=b.policy.layers.enabled||a.policy.layers.figures!=b.policy.layers.figures
             ||a.policy.layers.harmonies!=b.policy.layers.harmonies||a.policy.layers.count!=b.policy.layers.count||a.policy.layers.harmonyCount!=b.policy.layers.harmonyCount
@@ -950,9 +952,9 @@ private:
             ||a.driveCurve!=b.driveCurve
             ||a.stichFixed!=b.stichFixed
             ||a.stichNote!=b.stichNote)return false;
-        for(int i=0;i<kNumLayers;++i)if(a.mute[i]!=b.mute[i]||a.solo[i]!=b.solo[i]||a.layerIntensity[i]!=b.layerIntensity[i]||a.octave[i]!=b.octave[i])return false;
-        for(int i=0;i<kNumRanges;++i)if(a.rangeOn[i]!=b.rangeOn[i]||a.rangeLo[i]!=b.rangeLo[i]||a.rangeHi[i]!=b.rangeHi[i])return false;
-        for(int i=0;i<kNumOutputs;++i)if(a.channel[i]!=b.channel[i])return false;
+        for(int i=0;i<(a.colours?kNumLayers:kNumBaseLayers);++i)if(a.mute[i]!=b.mute[i]||a.solo[i]!=b.solo[i]||a.layerIntensity[i]!=b.layerIntensity[i]||a.octave[i]!=b.octave[i])return false;
+        for(int i=0;i<(a.colours?kNumRanges:7);++i)if(a.rangeOn[i]!=b.rangeOn[i]||a.rangeLo[i]!=b.rangeLo[i]||a.rangeHi[i]!=b.rangeHi[i])return false;
+        for(int i=0;i<(a.colours?kNumOutputs:kNumBaseOutputs);++i)if(a.channel[i]!=b.channel[i])return false;
         for(int i=0;i<3;++i)if(a.follow[i]!=b.follow[i])return false;
         for(int i=0;i<2;++i)for(int j=0;j<16;++j)if(a.ccLo[i][j]!=b.ccLo[i][j]||a.ccHi[i][j]!=b.ccHi[i][j])return false;
         for(int i=0;i<kMaxChords;++i)if(a.customChords[i].rootAbs!=b.customChords[i].rootAbs||a.customChords[i].type!=b.customChords[i].type||a.customChords[i].bars!=b.customChords[i].bars)return false;
@@ -998,7 +1000,7 @@ private:
     struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1; };
     composition::PedalPlan independentPedal;
     void resetLayers(){layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};}
-    std::array<composition::LayerUse,9> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
+    std::array<composition::LayerUse,kNumBaseOutputs> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
 
     // Wo im Takt / in der Phrase / in der Wendung ein Schritt liegt
     struct Pos
@@ -1158,7 +1160,7 @@ private:
     {
         const int row = e == EntryAuto ? EntryPad : e;
         int idx = -1; m = 0;
-        for (int i = 0; i < kNumLayers; ++i)
+        for (int i = 0; i < kNumBaseLayers; ++i)
         {
             const int l = kEntryOrder[row][i];
             if(popMelodicRoles(s)&&l==kMelodie)continue; // keep accompaniment build/end slots unchanged
@@ -1202,7 +1204,7 @@ private:
         sceneEnded = manualFinished || (hasEnd && time >= *sceneEndTime);
 
         // Traegheit: ein nur auf Taktanfaengen, aus erst deutlich unter der Schwelle und nach mindestens zwei Takten
-        for (int l = 0; l < kNumLayers; ++l)
+        for (int l = 0; l < kNumBaseLayers; ++l)
         {
             if (fresh) { hOn[l] = levelOn (s, l); hSince[l] = time; prevOn[l] = false; continue; }
             if (! s.inertia || ! barStart) continue;
@@ -1212,7 +1214,7 @@ private:
 
         int m = 0;
         orderIndex (s, e, kFlaeche, m);
-        for (int l = 0; l < kNumLayers; ++l)
+        for (int l = 0; l < kNumBaseLayers; ++l)
         {
             const bool level = s.inertia ? hOn[l] : levelOn (s, l);
             bool v = muteSoloOk (s, l) && (level || l == first);
@@ -1226,7 +1228,7 @@ private:
 
         // Einsatz: weich eingeblendet oder hart gesetzt; beim Ausklingen leiser werdend
         const bool special = s.scene || s.inertia || hasEnd;
-        for (int l = 0; l < kNumLayers; ++l)
+        for (int l = 0; l < kNumBaseLayers; ++l)
         {
             enterNow[l] = false;
             if (on[l] && ! prevOn[l])
@@ -1279,6 +1281,8 @@ private:
         bassRest = prep && p.pos >= meter.len / 2;
         prepStich = prep && lastGroup > 0 && time==musicaltime::sixteenth*(p.bar*meter.len+lastGroup);
         if (prep && ! fresh && time==musicaltime::sixteenth*(p.bar*meter.len+meter.len/2)) cut (kBass, time, time, offset, out);
+        for(int l=kNumBaseLayers;l<kNumLayers;++l){on[l]=!sceneEnded&&muteSoloOk(s,l)&&levelOn(s,l);gain[l]=1.f;boost[l]=0;}
+
     }
 
     // Toene einer Ebene beenden: sofort (until <= k) oder spaetestens bei until
@@ -1493,7 +1497,7 @@ private:
         const int index=popHookPattern(W().id);
         if(s.genre!=GenrePopRock||!s.policy.popHooks.enabled)return false;
         if(s.custom?!s.policy.popHooks.phrasedCustom:(index<0||!s.policy.popHooks.phrased[static_cast<size_t>(index)]))return false;
-        for(int o=0;o<kNumOutputs;++o)if(o!=OutCounter&&s.channel[o]==s.channel[OutCounter])return false;
+        for(int o=0;o<kNumBaseOutputs;++o)if(o!=OutCounter&&s.channel[o]==s.channel[OutCounter])return false;
         return true;
     }
     composition::RememberedMotif performanceMaterial(int output,const Settings& s)const
@@ -2172,7 +2176,7 @@ private:
     {
         if((s.genre!=GenreScore&&!phrasedHook(s))||s.arpFigure!=ArpAuto)return {};
         // Shared physical notes can alter motif recording/retriggers. Preserve that routing verbatim.
-        for(int o=0;o<kNumOutputs;++o)if(o!=OutArp&&s.channel[o]==s.channel[OutArp])return {};
+        for(int o=0;o<kNumBaseOutputs;++o)if(o!=OutArp&&s.channel[o]==s.channel[OutArp])return {};
         const int primaryOutput=on[kMelodie]&&!popMelodicRoles(s)?OutMelody:OutCounter;
         const auto primary=motifVoiceWindow(p,s,primaryOutput);
         if(primary.contains(p.time))return primary;
@@ -2556,7 +2560,7 @@ private:
     bool melodicBassAllowed(const Settings& s)const
     {
         if(s.genre!=GenrePopRock||!on[kBass]||s.scene||s.sceneBars>0||manualEndTime||!s.policy.bass.enabled||!s.follow[kBass]||s.bassPattern!=BassAuto||bassOverride>=0||(!s.automaticDevelopment&&s.passing)||s.meterNum!=4||s.meterDen!=4)return false;
-        for(int o=0;o<kNumOutputs;++o)if(o!=OutBassShort&&s.channel[o]==s.channel[OutBassShort])return false;
+        for(int o=0;o<kNumBaseOutputs;++o)if(o!=OutBassShort&&s.channel[o]==s.channel[OutBassShort])return false;
         return true;
     }
     int chooseBass(const Settings& s,long long phrase)const
@@ -2589,7 +2593,7 @@ private:
     const composition::barry::RhythmSource* authoredRhythm(const Settings& s)const
     {
         if(!authoredCells(s))return nullptr;
-        for(int o=0;o<kNumOutputs;++o)
+        for(int o=0;o<kNumBaseOutputs;++o)
             if((o!=OutArp&&s.channel[o]==s.channel[OutArp])||(o!=OutBassLong&&s.channel[o]==s.channel[OutBassLong])
                 ||(o!=OutBassShort&&s.channel[o]==s.channel[OutBassShort]))return nullptr;
         const auto& w=W();int stableBars=8;
@@ -2719,7 +2723,7 @@ private:
             ||s.arpRate!=RateAuto||!on[kBass]||!on[kArp]||s.scene||s.sceneBars>0||manualEndTime.has_value()||s.endRequested
            ||bassRest||bassOverride>=0||dens<1.f||s.meterNum!=4||s.meterDen!=4||(!s.automaticDevelopment&&s.passing)
             ||(on[kMelodie]&&!popMelodicRoles(s))||(on[kGegenstimme]&&phrasedHook(s)))return {};
-        for(int o=0;o<kNumOutputs;++o)
+        for(int o=0;o<kNumBaseOutputs;++o)
             if((o!=OutArp&&s.channel[o]==s.channel[OutArp])
                 ||(o!=OutBassShort&&s.channel[o]==s.channel[OutBassShort]))return {};
         const int fig=chooseArp(s,p.phrase);
@@ -3238,7 +3242,7 @@ private:
         lastDisposition={};lastDisposition.notes=original;
         if(s.genre!=GenrePopRock||!s.policy.chords.enabled||s.padPattern!=PadAuto||!on[kFlaeche]||s.scene||s.sceneBars>0
             ||manualEndTime.has_value()||s.endRequested||(s.automaticDevelopment?p.passing:s.passing)||padShy||peak||padGrow||W().id==WendungId::popDrahtseil)return original;
-        for(int o=0;o<kNumOutputs;++o)if(o!=output&&s.channel[o]==s.channel[output])return original;
+        for(int o=0;o<kNumBaseOutputs;++o)if(o!=output&&s.channel[o]==s.channel[output])return original;
         const auto cap=outputDescription(s,output).track.instrument;
         const int oct=12*s.octave[kFlaeche];
         const int lo=s.rangeOn[0]?s.rangeLo[0]-oct:std::max(-oct,padLow(s)-18);
@@ -4630,7 +4634,7 @@ private:
         auto& state=voice(OutCounter);
         if(!state.capture.active){captureRead=out.size;return;}
         bool ambiguous=state.captureChannel!=s.channel[OutCounter];
-        for(int o=0;o<kNumOutputs;++o)if(o!=OutCounter&&s.channel[o]==s.channel[OutCounter])ambiguous=true;
+        for(int o=0;o<kNumBaseOutputs;++o)if(o!=OutCounter&&s.channel[o]==s.channel[OutCounter])ambiguous=true;
         if(ambiguous){state.capture.clear();state.motif.clear();return;}
         for(int i=captureRead;i<out.size;++i)
         {
@@ -4646,7 +4650,7 @@ private:
         auto& state=voice(OutCounter);
         if(state.motif.material(motifCatalog).complete||state.capture.active)return;
         // Shared physical notes do not identify an independent melodic performance.
-        for(int o=0;o<kNumOutputs;++o)if(o!=OutCounter&&s.channel[o]==s.channel[OutCounter])return;
+        for(int o=0;o<kNumBaseOutputs;++o)if(o!=OutCounter&&s.channel[o]==s.channel[OutCounter])return;
         const bool special=popHookPattern(W().id)>=0&&!s.custom;
         const auto cycle=special?2LL*meter.len:8LL*(layerY(s,kGegenstimme)<.45f?4:2);
         if((time-p.phraseStartTime)%(musicaltime::sixteenth*cycle)==musicaltime::Tick{}){state.captureSwing=s.swing;state.captureChannel=s.channel[OutCounter];state.capture.start(state.motif,time,musicaltime::fromGridStep(cycle));}
@@ -4989,7 +4993,7 @@ public:
         }
         Voice* slot = &voices[0];
         for (auto& v : voices) if (! v.on) { slot = &v; break; }
-        static constexpr float outGain[kNumOutputs] = { 0.04f, 0.04f, 0.07f, 0.07f, 0.04f, 0.035f, 0.03f, 0.06f, 0.05f };
+        static constexpr float outGain[kNumOutputs] = { 0.04f, 0.04f, 0.07f, 0.07f, 0.04f, 0.035f, 0.03f, 0.06f, 0.05f, .04f, .04f, .04f, .04f };
         const float freq = 440.0f * std::pow (2.0f, ((float) e.note - 69.0f) / 12.0f);
         *slot = {};
         slot->on = true; slot->channel = e.channel; slot->note = e.note;

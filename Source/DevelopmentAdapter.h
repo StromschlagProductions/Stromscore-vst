@@ -2,8 +2,8 @@
 const composition::MaterialExperience& materialDevelopment()const{return materialExperience;}
 private:
 composition::MaterialExperience materialExperience;
-std::array<composition::MaterialUse,9> experienceUse{};
-std::array<musicaltime::Tick,9> experienceOccurrence{};
+std::array<composition::MaterialUse,kNumOutputs> experienceUse{};
+std::array<musicaltime::Tick,kNumOutputs> experienceOccurrence{};
 composition::MaterialUse experienceHarmony;
 
 static uint64_t developmentHarmonyContent(const Wendung& w,const Settings& s)

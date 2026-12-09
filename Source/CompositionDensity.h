@@ -1,3 +1,4 @@
+#include "OutputLayout.h"
 #pragma once
 #include "MusicalTime.h"
 #include <array>
@@ -17,7 +18,7 @@ struct DensityAdmission {
     float amount=1.f;
 };
 struct DensityMemory {
-    std::array<std::array<DensityAdmission,4>,9> uses{};
+    std::array<std::array<DensityAdmission,4>,kNumOutputs> uses{};
     bool decide(int output,const DensityUnit& unit,float amount,float importance,double draw,bool essential,bool explicitUse,bool preview=false)
     {
         amount=std::isfinite(amount)?std::clamp(amount,0.f,1.f):1.f;

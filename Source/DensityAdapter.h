@@ -17,7 +17,7 @@ DensityUse densityUse(int output,musicaltime::Tick time,const Settings& s,
     const int role=kOutputLayer[output];DensityUse result;result.cacheOutput=output;
     result.unit.begin=p.bar*bar;result.unit.end=result.unit.begin+bar;
     MaterialHash key;key.add(static_cast<int>(W().id));key.add(role);
-    bool solo=false;for(bool value:s.solo)solo|=value;
+    bool solo=hasSolo(s);
     result.explicitUse=solo||s.layerIntensity[role]>0.f
         ||(role==kFlaeche&&(s.padPattern!=PadAuto||!s.follow[kFlaeche]))
         ||(role==kBass&&(s.bassPattern!=BassAuto||!s.follow[kBass]))
@@ -63,7 +63,7 @@ DensityUse densityUse(int output,musicaltime::Tick time,const Settings& s,
             result.unit.group=use.source->complement;result.importance=.28f;
         }
     }
-    if(layerUses[static_cast<size_t>(output)].source){const auto& use=layerUses[static_cast<size_t>(output)];const auto& source=*use.source;
+    if(output<kNumBaseOutputs&&layerUses[static_cast<size_t>(output)].source){const auto& use=layerUses[static_cast<size_t>(output)];const auto& source=*use.source;
         auto period=source.period;
         if(source.group)for(int i=0;i<s.policy.layers.count;++i)if(s.policy.layers.figures[i].group==source.group)
             period=Tick{std::lcm(period.value,s.policy.layers.figures[i].period.value)};
@@ -90,7 +90,7 @@ DensityUse densityUse(int output,musicaltime::Tick time,const Settings& s,
         result.importance=std::max(result.importance,.12f);
         if(material.material.kind==MaterialKind::answer){result.unit.begin=material.origin;result.unit.end=material.origin+2*bar;}
     }
-    if(!sequenceStrategy(s)&&!layerUses[output].source){
+    if(output<kNumBaseOutputs&&!sequenceStrategy(s)&&!layerUses[output].source){
         if((role==kBass||role==kArp)&&authoredRhythmCache.source){const auto& source=*authoredRhythmCache.source;
             cycle(source.staticHarmony?wendungTime:sceneTime,bar*source.bars);result.unit.group=source.id;result.importance=.26f;
         }else if(role==kFlaeche||role==kBass){const auto rhythm=roleRhythm(p,s);

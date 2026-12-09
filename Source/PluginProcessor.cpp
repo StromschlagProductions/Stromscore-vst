@@ -60,9 +60,9 @@ juce::StringArray StromscoreProcessor::keyNames()
     return { "C", u8 ("C♯ / D♭"), "D", u8 ("D♯ / E♭"), "E", "F", u8 ("F♯ / G♭"), "G", u8 ("G♯ / A♭"), "A", u8 ("A♯ / B♭"), "B" };
 }
 juce::StringArray StromscoreProcessor::meterNames()  { return { "Vom Projekt", "4/4", "3/4", "6/8", "5/4", "7/8", "5/8", "12/8" }; }
-juce::StringArray StromscoreProcessor::layerNames()  { return { u8 ("Fläche"), "Bass", "Arp", "Akzent", "Gegenstimme", "Melodie" }; }
-juce::StringArray StromscoreProcessor::outputNames() { return { u8 ("Fläche lang"), u8 ("Fläche kurz"), "Bass lang", "Bass kurz", "Arp", "Akzent Tupfer", "Akzent Stich", "Gegenstimme", "Melodie" }; }
-juce::String StromscoreProcessor::rangeName (int r) { return r == 6 ? juce::String("Melodie") : r == 3 ? juce::String ("Akzent Tupfer") : r == 5 ? juce::String ("Akzent Stich") : layerNames()[juce::jlimit (0, 4, r)]; }
+juce::StringArray StromscoreProcessor::layerNames()  { return { u8 ("Fläche"), "Bass", "Arp", "Akzent", "Gegenstimme", "Melodie", "Piano", "Horns", "Trumpets", "Low Brass" }; }
+juce::StringArray StromscoreProcessor::outputNames() { return { u8 ("Fläche lang"), u8 ("Fläche kurz"), "Bass lang", "Bass kurz", "Arp", "Akzent Tupfer", "Akzent Stich", "Gegenstimme", "Melodie", "Piano", "Horns", "Trumpets", "Low Brass" }; }
+juce::String StromscoreProcessor::rangeName (int r) { return r>=7?layerNames()[r-1]:r == 6 ? juce::String("Melodie") : r == 3 ? juce::String ("Akzent Tupfer") : r == 5 ? juce::String ("Akzent Stich") : layerNames()[juce::jlimit (0, 4, r)]; }
 juce::StringArray StromscoreProcessor::channelNames() { juce::StringArray a; for (int i = 1; i <= 16; ++i) a.add ("Kanal " + juce::String (i)); return a; }
 juce::StringArray StromscoreProcessor::padPatternNames()  { return { "Auto", "Gehalten", u8 ("Schläge"), "Puls", "Staccato", "Gated" }; }
 juce::StringArray StromscoreProcessor::genreNames()       { return { "Score", "80er Pop-Rock" }; }
@@ -132,6 +132,8 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
             NormalisableRange<float> (-1.0f, 1.0f), 0.0f, signedPercent));
     }
     layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "genre", 1 }, "Genre (3.0 Import, ohne Funktion)", genreNames(), 0, juce::AudioParameterChoiceAttributes().withAutomatable(false).withMeta(true)));
+    layout.add(std::make_unique<AudioParameterBool>(ParameterID{"orchestralColours",1},"Orchestral Colours",false));
+    for(int i=0;i<4;++i)layout.add(std::make_unique<AudioParameterBool>(ParameterID{"colourEnabled"+String(i+1),1},layerNames()[i+6]+" aktiv",false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumMute", 1 }, "Drums Mute", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "drumSolo", 1 }, "Drums Solo", false));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "dynamikCc", 1 }, "Dynamik per CC", false));
@@ -180,7 +182,7 @@ juce::AudioProcessorValueTreeState::ParameterLayout StromscoreProcessor::createL
             }
     // MIDI-Kanal je Ausgang; Vorgabe 1 ... 8, mehrere Ausgaenge duerfen sich einen Kanal teilen
     for (int i = 0; i < stromscore::kNumOutputs; ++i)
-        layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "kanal" + String (i + 1), 1 }, outputNames()[i] + " MIDI-Kanal", channelNames(), i));
+        layout.add (std::make_unique<AudioParameterChoice> (ParameterID { "kanal" + String (i + 1), 1 }, outputNames()[i] + " MIDI-Kanal", channelNames(), stromscore::kDefaultChannel[i]-1));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "legato", 1 }, "Gegenstimme Legato", true));
     layout.add (std::make_unique<AudioParameterBool> (ParameterID { "eigeneFolge", 1 }, "Eigene Folge", false));
     // Szene (ab 1.3): Einstieg und Aufbau ab Wiedergabebeginn, Ende, Fahrt von A nach B, Motiv
@@ -242,6 +244,8 @@ StromscoreProcessor::StromscoreProcessor()
     pMeter = apvts.getRawParameterValue ("takt");
     pSwing = apvts.getRawParameterValue ("swing");
     pDensity=apvts.getRawParameterValue("dichte");
+    pColours=apvts.getRawParameterValue("orchestralColours");
+    for(int i=0;i<4;++i)pColourEnabled[i]=apvts.getRawParameterValue("colourEnabled"+juce::String(i+1));
     pCustomUnrest=apvts.getRawParameterValue("customUnruhe");
     pHarmonyLock=apvts.getRawParameterValue("harmonyLock");
     pPreview = apvts.getRawParameterValue ("preview");
@@ -330,7 +334,8 @@ void StromscoreProcessor::reset()
 
 stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64_t* pointIdentity,uint64_t* fieldRevision) const
 {
-    stromscore::Settings s;if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;if(fieldRevision)*fieldRevision=0;
+    stromscore::Settings s; s.colours=pColours->load()>.5f;for(int i=0;i<4;++i)s.colourEnabled[i]=pColourEnabled[i]->load()>.5f;
+    if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;if(fieldRevision)*fieldRevision=0;
     const int requestedProfile=juce::roundToInt(pProfile->load());
     const auto* profile=stromscore::composition::findProfile(static_cast<stromscore::composition::ProfileId>(requestedProfile));
     stromscore::selectStyle(s,profile?profile->id:requestedProfile==stromscore::composition::customStyleIndex?stromscore::composition::ProfileId::xmas:stromscore::composition::ProfileId::neutral);
@@ -489,7 +494,8 @@ void StromscoreProcessor::flushAdditionalVoices (juce::MidiBuffer& midi, juce::M
 void StromscoreProcessor::flushSounding (juce::MidiBuffer& midi, bool forceAllNotesOff)
 {
     uint32_t configured = 0;
-    for (auto* c : pChannel) configured |= 1u << juce::jlimit (0, 15, juce::roundToInt (c->load()));
+    for(int o=0;o<stromscore::kNumOutputs;++o)if(o<stromscore::kNumBaseOutputs||(pColours->load()>=.5f&&pColourEnabled[o-stromscore::kNumBaseOutputs]->load()>=.5f))
+        configured |= 1u << juce::jlimit(0,15,juce::roundToInt(pChannel[o]->load()));
     for (int ch = 0; ch < 16; ++ch)
     {
         bool any = forceAllNotesOff && ((configured >> ch) & 1u) != 0;
@@ -1186,7 +1192,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     for (int ch = 0; ch < 16; ++ch)
     {
         juce::StringArray names;
-        for (int o = 0; o < stromscore::kNumOutputs; ++o)
+        for (int o = 0; o < (settings.colours?stromscore::kNumOutputs:stromscore::kNumBaseOutputs); ++o)
             if (settings.channel[o] == ch + 1 && (o!=stromscore::OutMelody || stromscore::melodyAvailable(settings))) names.add (outputNames()[o]);
         if(drumConfig.enabled&&drumConfig.channel==ch+1)names.add("Drums");
         if (names.isEmpty()) continue;

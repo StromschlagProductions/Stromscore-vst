@@ -107,7 +107,7 @@ public:
     std::atomic<bool> customJam{false}; // UI performance mode; never controls transport.
     std::atomic<uint64_t> customInUse{0},customRevision{0};
     stromscore::composition::CustomIdentity customMaterialInUse()const{stromscore::composition::CustomIdentity f;if(restoreRevision.load(std::memory_order_acquire)!=restoredRevision.load(std::memory_order_acquire))customHeldRestore.read(f);else customPlayedView.read(f);return f;}
-    std::atomic<int> customRoleActivity[9]{};
+    std::atomic<int> customRoleActivity[stromscore::kNumOutputs]{};
     juce::String customError()const {const juce::ScopedLock lock(customErrorLock);return customErrorText;}
     DrumState drums;
     std::atomic<int> drumPlayhead{-1};
@@ -255,6 +255,7 @@ private:
     std::atomic<float>* pDensity=nullptr;
     std::atomic<float>* pCustomUnrest=nullptr;
     std::atomic<float>* pSwing = nullptr; std::atomic<float>* pPreview = nullptr;
+    std::atomic<float>* pColours=nullptr; std::atomic<float>* pColourEnabled[4]{};
     std::atomic<float>* pMute[stromscore::kNumLayers] {}; std::atomic<float>* pSolo[stromscore::kNumLayers] {};
     std::atomic<float>* pLayerIntensity[stromscore::kNumLayers] {}; std::atomic<float>* pHarmonyLock = nullptr; std::atomic<float>* pDynamics = nullptr; std::atomic<float>* pFollow[3] {};
     std::atomic<float>* pPad = nullptr; std::atomic<float>* pBass = nullptr; std::atomic<float>* pArp = nullptr; std::atomic<float>* pRate = nullptr;

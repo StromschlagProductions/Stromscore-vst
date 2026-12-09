@@ -115,12 +115,12 @@ uint64_t customObservationSerial()const{
     h.add(activeFavorite.id);return h.value;
 }
 const composition::CustomIdentity& customMaterialInUse()const{return activeFavorite;}
-std::array<int,9> customRoleClaims()const{std::array<int,9> result{};for(int i=0;i<numActive;++i)++result[active[i].out];return result;}
+std::array<int,kNumOutputs> customRoleClaims()const{std::array<int,kNumOutputs> result{};for(int i=0;i<numActive;++i)++result[active[i].out];return result;}
 uint64_t customIdentityInUse()const{return activeFavorite.id;}
 std::optional<musicaltime::Tick> customTransitionAt()const{return favoriteSwitchAt;}
 Settings customPlanningSettings(Settings s)const{if(activeFavorite.valid())applyCustomMaterialSettings(s,activeFavorite);return s;}
 private:
-std::array<unsigned,9> customEmittedStyles{};musicaltime::Tick customEmittedArpPulse{};
+std::array<unsigned,kNumOutputs> customEmittedStyles{};musicaltime::Tick customEmittedArpPulse{};
 composition::CustomIdentity activeFavorite;
 musicaltime::Tick favoriteEnteredAt{};
 std::optional<musicaltime::Tick> favoriteSwitchAt;

@@ -1,3 +1,4 @@
+#include "OutputLayout.h"
 #pragma once
 #include "HarmonyTypes.h"
 #include "CompositionCore.h"
@@ -62,7 +63,7 @@ struct MusicalIdentity {
     bool hasLayerBinding=false;
     HarmonicLayerBinding layerBinding{};
     int key=0; // Context. Transposition alone is not an alternative idea.
-    std::array<RoleMaterial,9> roles{}; // Musical targets, never MIDI channel numbers.
+    std::array<RoleMaterial,kNumOutputs> roles{}; // Musical targets, never MIDI channel numbers.
 };
 struct IdentityDifference {
     bool style=false,harmony=false,material=false,enrichment=false,context=false;
@@ -114,7 +115,7 @@ struct BassTransitionDescription {
 struct MusicalDevelopment {
     Tick observedAt{},scene{},section{},phraseBegin{},phraseEnd{},chordBegin{},chordEnd{};
     int chord=-1,layerStage=-1;unsigned chordTones=0;
-    std::array<RoleDevelopment,9> roles{};
+    std::array<RoleDevelopment,kNumOutputs> roles{};
     std::array<MotifDevelopment,3> voices{};
     PedalPlan independentPedal;
     BassPhrasePlan bassPhrase;
@@ -158,7 +159,7 @@ struct MusicalExecutionState {
     uint64_t epoch=0;
     bool outputOverflow=false;
     Tick blockEnd{};
-    std::array<RoleExecution,9> roles{}; // Summaries of the existing ownership array only.
+    std::array<RoleExecution,kNumOutputs> roles{}; // Summaries of the existing ownership array only.
     std::array<Claim,claimCapacity> claims{};
     int count=0;
 };
@@ -166,7 +167,7 @@ struct MusicalState {
     MusicalIdentity identity;
     MusicalDevelopment development;
     MusicalExecutionState execution;
-    std::array<RoleRealization,9> realized{};
+    std::array<RoleRealization,kNumOutputs> realized{};
 };
 static_assert(std::is_trivially_copyable<MusicalState>::value,"Bounded value snapshot; no pointers/allocations");
 }

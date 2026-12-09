@@ -13,7 +13,7 @@ struct RoleHandover {
 };
 struct MaterialHandover {
  Tick requested{};
- std::array<RoleHandover,9> roles{};
+ std::array<RoleHandover,kNumOutputs> roles{};
 };
 // Handover intent, not another performer/note owner. The first consumer is Auto
 // bass; source identity, musical phase and physical claims use existing plans.

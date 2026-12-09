@@ -5,7 +5,7 @@ namespace
 {
 juce::String u8 (const char* s) { return juce::String (juce::CharPointer_UTF8 (s)); }
 
-const char* kLayerTitle[stromscore::kNumLayers] = { "FLÄCHE", "BASS", "ARP", "AKZENTE", "GEGENSTIMME", "MELODIE" };
+const char* kLayerTitle[stromscore::kNumLayers] = { "FLÄCHE", "BASS", "ARP", "AKZENTE", "GEGENSTIMME", "MELODIE", "PIANO", "HORNS", "TRUMPETS", "LOW BRASS" };
 const char* kLayerTip[stromscore::kNumLayers] = {
     "Fläche: Akkorde, gehalten oder als kurze Schläge, Puls, Staccato und Gated. Gehaltene Akkorde gehen auf den Kanal für lang, alle kurzen Muster auf den für kurz. Stellst du beide auf denselben Kanal, spielt alles auf einem Instrument.",
     "Bass: Grundton der Akkorde in verschiedenen Mustern. Gehalten, Halbe und Orgelpunkt gehen auf den Kanal für lang, alle anderen Muster auf den für kurz. Stellst du beide auf denselben Kanal, spielt alles auf einem Instrument.",
@@ -1038,7 +1038,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     chordDisplay.onBarEnd = [this] (int axis) { if(barAxisGesture){barAxisGesture->endGesture();barAxisGesture=nullptr;} };
 
     // Ebenen
-    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody };
+    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody, stromscore::OutPiano, stromscore::OutHorns, stromscore::OutTrumpets, stromscore::OutLowBrass };
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
         auto& lv = layers[i];
@@ -1081,7 +1081,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         octaveAttachment[i] = std::make_unique<APVTS::ComboBoxAttachment> (processor.apvts, "oct" + n, lv.octBox);
 
         // Tonumfang: je Ebene, beim Akzent getrennt fuer Tupfer und Stich
-        const int r0 = i==stromscore::kMelodie?6:i;
+        const int r0 = i>=stromscore::kPiano?i+1:i==stromscore::kMelodie?6:i;
         lv.rangeButton.setVisible (true);
         lv.rangeButton.setName ("Umfang" + juce::String (r0 + 1));
         lv.rangeButton.onClick = [this, r0] { showRangePanel (r0); };
@@ -1623,7 +1623,7 @@ void StromscoreEditor::timerCallback()
     // Ebenen
     updateRangeButtons();
     const auto& s = settings;
-    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody };
+    static const int firstOut[stromscore::kNumLayers] = { stromscore::OutPadLong, stromscore::OutBassLong, stromscore::OutArp, stromscore::OutTupfer, stromscore::OutCounter, stromscore::OutMelody, stromscore::OutPiano, stromscore::OutHorns, stromscore::OutTrumpets, stromscore::OutLowBrass };
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
         auto& lv = layers[i];

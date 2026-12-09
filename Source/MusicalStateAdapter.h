@@ -1,7 +1,7 @@
 // Included in Generator. Observation only; no selection or scheduling decisions.
-std::array<composition::RoleRealization,9> realization{};
-std::array<composition::MaterialUse,9> observedStock{};
-std::array<composition::MaterialUse,9> observedRhythm{};
+std::array<composition::RoleRealization,kNumOutputs> realization{};
+std::array<composition::MaterialUse,kNumOutputs> observedStock{};
+std::array<composition::MaterialUse,kNumOutputs> observedRhythm{};
 bool observedOverflow=false;
 bool observationDirty=false;
 uint64_t observationEpoch=0;
@@ -29,7 +29,7 @@ composition::MaterialUse observedPlan(int o)const
 }
 void observePlans()
 {
-    for(int o=0;o<9;++o){auto& r=realization[o];auto& p=r.plan;auto next=observedPlan(o);next.executionEpoch=observationEpoch;
+    for(int o=0;o<kNumOutputs;++o){auto& r=realization[o];auto& p=r.plan;auto next=observedPlan(o);next.executionEpoch=observationEpoch;
         if(!composition::sameUse(p.selected,next)){
             if(p.selected.material.known()){p.lastRetired=p.selected;p.retiredContributed=p.contributed;}
             p.selected=next;p.contributed=false;
