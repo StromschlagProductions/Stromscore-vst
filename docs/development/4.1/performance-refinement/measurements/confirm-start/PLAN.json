@@ -1,0 +1,83 @@
+{
+  "suite": "confirm-start",
+  "phases": [
+    "baseline",
+    "a2-only"
+  ],
+  "repeats": 20,
+  "cases": [
+    {
+      "id": "s2-startup",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 2,
+        "x": 0.17,
+        "y": 0.335,
+        "z": 0.5,
+        "sections": [
+          {
+            "duration": 0.0022222222222222222,
+            "hostQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "s3-startup",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 3,
+        "x": 0.17,
+        "y": 0.335,
+        "z": 0.5,
+        "sections": [
+          {
+            "duration": 0.0022222222222222222,
+            "hostQ": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "s8-startup",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 8,
+        "x": 0.17,
+        "y": 0.335,
+        "z": 0.5,
+        "sections": [
+          {
+            "duration": 0.0022222222222222222,
+            "hostQ": 0
+          }
+        ]
+      }
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "\t: AMD EPYC 9V74 80-Core Processor",
+  "affinity_cpu": 0,
+  "note": "No profiling counters; no internal inspection or CSV/state I/O; same callback clocks and full ordered MIDI/CC hash after callback. Sequential jobs; alternating phase order."
+}

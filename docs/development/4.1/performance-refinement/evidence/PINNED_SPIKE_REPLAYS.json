@@ -1,0 +1,154 @@
+[
+  {
+    "case": "s6-z0.0",
+    "sample": 972672,
+    "runs": [
+      {
+        "phase": "a2-only",
+        "repeat": 0,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 341.457
+      },
+      {
+        "phase": "baseline",
+        "repeat": 0,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 1206.937
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 1,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 220.327
+      },
+      {
+        "phase": "baseline",
+        "repeat": 1,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 274.968
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 2,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 225.935
+      },
+      {
+        "phase": "baseline",
+        "repeat": 2,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 251.374
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 3,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": 12948.964,
+        "otherwise_cpu_upper_bound_us": null
+      },
+      {
+        "phase": "baseline",
+        "repeat": 3,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 225.856
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 4,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 161.109
+      },
+      {
+        "phase": "baseline",
+        "repeat": 4,
+        "ordered_midi_cc_hash": "13929747933504401337",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 234.057
+      }
+    ]
+  },
+  {
+    "case": "s8-z0.0",
+    "sample": 1053888,
+    "runs": [
+      {
+        "phase": "a2-only",
+        "repeat": 0,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": 12019.397,
+        "otherwise_cpu_upper_bound_us": null
+      },
+      {
+        "phase": "baseline",
+        "repeat": 0,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 265.294
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 1,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 172.216
+      },
+      {
+        "phase": "baseline",
+        "repeat": 1,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 204.313
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 2,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 178.114
+      },
+      {
+        "phase": "baseline",
+        "repeat": 2,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 179.056
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 3,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 179.146
+      },
+      {
+        "phase": "baseline",
+        "repeat": 3,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 190.713
+      },
+      {
+        "phase": "a2-only",
+        "repeat": 4,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 238.754
+      },
+      {
+        "phase": "baseline",
+        "repeat": 4,
+        "ordered_midi_cc_hash": "9191272787629690830",
+        "cpu_us": null,
+        "otherwise_cpu_upper_bound_us": 174.78
+      }
+    ]
+  }
+]

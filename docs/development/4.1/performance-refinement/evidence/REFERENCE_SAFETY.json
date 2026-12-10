@@ -1,0 +1,17 @@
+{
+  "protected_41_head": "e23ce2fb2fbfdeb2f418d70660a6fc9db9e5a3d5",
+  "protected_41_worktree_clean": true,
+  "protected_41_source_tree": "c2257e2c934d08856139bbc1c68351aae06efd30",
+  "baseline_zip_sha256": "880dc22a992bceef50f1105f70e377b36f8e82aa6b1a8059a184423a78e2d59a",
+  "gold_reference": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+  "final_runtime_commit": "0f95979abe6eb6558b0875a0112663940c649201",
+  "final_source_tree": "131617351cfc6c826e081bb8569faa39503a1ff4",
+  "only_source_files_changed": [
+    "Source/LayerAdapter.h",
+    "Source/ScoreEngine.h"
+  ],
+  "no_data_tests_workflow_changes": true,
+  "experiment_branch": "experiment/musical-painter-4.1-morphing-refinement",
+  "experiment_commit": "46bf315b4b0040b22f513a36d6b363100b11bbbf",
+  "no_release_or_tag_created": true
+}
