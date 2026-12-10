@@ -222,6 +222,7 @@ jobs:
             build/Testing/Temporary/LastTest.log
             build/revision11-gui
             build/custom13-gui
+            build/painter-gui
           if-no-files-found: warn
           retention-days: 30
 

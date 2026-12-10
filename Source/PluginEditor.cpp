@@ -1370,7 +1370,7 @@ void StromscoreEditor::setSceneExpanded(bool expanded,bool persist)
 {
     sceneExpanded=expanded;if(persist)StromscoreUiPreferences::instance().setSceneExpanded(expanded);
     sceneFoldButton.setButtonText(expanded?u8("▾ SZENE / FAHRT"):u8("▸ SZENE / FAHRT"));
-    for(auto* c:std::initializer_list<juce::Component*>{&sceneLabel,&driveLabel,&entryLabel,&lengthLabel,&endLabel,&startLabel,&durLabel,&curveLabel,&sceneButton,&driveButton,&diceButton,&buildBox,&entryBox,&lengthBox,&endBox,&startBox,&durBox,&curveBox,&hardness})c->setVisible(expanded);
+    for(auto* c:std::initializer_list<juce::Component*>{&sceneLabel,&driveLabel,&entryLabel,&lengthLabel,&endLabel,&startLabel,&durLabel,&curveLabel,&sceneButton,&driveButton,&diceButton,&buildBox,&entryBox,&lengthBox,&startBox,&durBox,&curveBox,&hardness})c->setVisible(expanded);
     resizeForLayout();
 }
 
@@ -1841,7 +1841,7 @@ void StromscoreEditor::paint (juce::Graphics& g)
     g.drawText (subtitle, (int) subX, 15, 320, 22, juce::Justification::centredLeft);
     g.setColour (theme.dim);
     g.setFont (juce::FontOptions (11.0f));
-    g.drawText (juce::String (juce::CharPointer_UTF8 ("STROMSCHLAG AUDIO  \xc2\xb7  v" PLUGIN_VERSION_TEXT "  \xc2\xb7  THE MUSICAL PAINTER")), 80, 36, 530, 16, juce::Justification::centredLeft);
+    g.drawText (juce::String (juce::CharPointer_UTF8 ("STROMSCHLAG AUDIO  \xc2\xb7  v" PLUGIN_VERSION_TEXT)), 80, 36, 300, 16, juce::Justification::centredLeft);
 
     // Symbol: Violinschluessel, Notenlinien, drei Noten mit p und f (kompakt direkt hinter dem Untertitel, folgt dem Look)
     {
@@ -1953,21 +1953,24 @@ void StromscoreEditor::resized()
     // Szene (obere Zeile) und Fahrt (untere Zeile)
     {
         const int y1 = 362, y2 = 390, h = 24;
-        sceneFoldButton.setBounds(22,332,218,24);finishButton.setBounds(1054,332,124,24);
+        sceneFoldButton.setBounds(22,332,218,24);
         sceneLabel.setBounds (22, y1, 58, h);
         sceneButton.setBounds(80,y1,60,h);buildBox.setBounds(144,y1,64,h);
         entryLabel.setBounds(214,y1,44,h);entryBox.setBounds(256,y1,112,h);
         diceButton.setBounds(372,y1,82,h);hardness.setBounds(462,y1,110,h);
         lengthLabel.setBounds(580,y1,36,h);lengthBox.setBounds(616,y1,98,h);
-        endLabel.setBounds(0,0,0,0);endBox.setBounds(858,y1,118,h);
+        finishButton.setBounds(720,sceneExpanded?y1:332,132,h);
+        endLabel.setBounds(0,0,0,0);endBox.setBounds(858,sceneExpanded?y1:332,118,h);
         driveLabel.setBounds(22,y2,54,h);driveButton.setBounds(76,y2,60,h);
         startLabel.setBounds(144,y2,36,h);startBox.setBounds(180,y2,68,h);
         durLabel.setBounds(256,y2,40,h);durBox.setBounds(296,y2,68,h);
         curveLabel.setBounds(372,y2,36,h);curveBox.setBounds(408,y2,116,h);
         // Match title, M, S and the single lamp of the melody box below exactly.
-        sceneStatus.setBounds(252,332,552,h);
-        drumsLabel.setBounds(818,332,88,h);drumMuteButton.setBounds(910,334,22,20);
-        drumSoloButton.setBounds(935,334,22,20);drumLamp.setBounds(963,332,18,h);
+        const int melodyX=12+static_cast<int>(stromscore::kMelodie)*197;
+        const int drumY=sceneExpanded?y2:332;
+        sceneStatus.setBounds(252,332,sceneExpanded?552:462,h);
+        drumsLabel.setBounds(melodyX+12,drumY,88,h);drumMuteButton.setBounds(melodyX+106,drumY+2,22,20);
+        drumSoloButton.setBounds(melodyX+131,drumY+2,22,20);drumLamp.setBounds(melodyX+159,drumY,18,h);
     }
 
     // Ebenen

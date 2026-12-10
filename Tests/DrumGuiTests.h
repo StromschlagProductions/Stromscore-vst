@@ -40,7 +40,8 @@ private:
     CHECK(find("drum-monitor-label").getRight()<=find("drum-global-mute").getX());
     CHECK(find("drum-global-mute").getRight()<find("drum-global-solo").getX());
     CHECK(find("drum-global-solo").getRight()<find("drum-midi-activity").getX());
-    CHECK(find("drum-midi-activity").getRight()<find("scene-finish").getX());
+    CHECK(find("scene-finish").getRight()<find("ende").getX());
+    CHECK(find("ende").getRight()<find("drum-monitor-label").getX());
     CHECK(!processor.drums.outputEnabled()&&!find("drum-editor").isVisible());click("drum-view-button");break;}
    case 2:CHECK(find("drum-editor").isShowing()&&!find("music-body").isShowing());CHECK(!processor.drums.outputEnabled());combo("drum-presets").setSelectedId(5,juce::sendNotificationSync);break;
    case 4:CHECK(processor.drums.document().settings.lanes[2].steps!=0);click("drum-enable");break;

@@ -17,6 +17,15 @@ int musicalPainterGuiTests(const juce::String& directory)
     steps.push_back([this,theme,expanded,width]{CHECK(editor->getWidth()==width);CHECK(editor->getHeight()==juce::roundToInt(width*(expanded?660.f:600.f)/1200));
      CHECK(find("scene-finish")->isShowing()&&find("drum-global-mute")->isShowing()&&find("drum-global-solo")->isShowing());CHECK(button("drum-global-mute").getButtonText()=="M"&&button("drum-global-solo").getButtonText()=="S");
      auto b=boxes();CHECK(b.size()==6);for(auto* x:b){CHECK(x->getHeight()==220&&x->getY()==(expanded?428:368));CHECK(x->soloButton.isShowing()&&x->muteButton.isShowing());}
+     LayerView* melody=nullptr;for(auto* x:b)if(x->index==stromscore::kMelodie)melody=x;CHECK(melody);
+     CHECK(find("drum-monitor-label")->getX()==melody->getX()+12);
+     CHECK(find("drum-global-mute")->getX()==melody->getX()+melody->muteButton.getX());
+     CHECK(find("drum-global-solo")->getX()==melody->getX()+melody->soloButton.getX());
+     CHECK(find("drum-midi-activity")->getX()==melody->getX()+159);
+     CHECK(find("drum-monitor-label")->getY()==(expanded?390:332));
+     CHECK(find("scene-finish")->getBounds()==juce::Rectangle<int>(720,expanded?362:332,132,24));
+     CHECK(find("ende")->isShowing()&&find("ende")->getBounds()==juce::Rectangle<int>(858,expanded?362:332,118,24));
+     CHECK(!find("scene-status")->getBounds().intersects(find("scene-finish")->getBounds()));
      CHECK(processor.apvts.copyState().toXmlString()==before);shot("main-"+juce::String(theme?"light":"dark")+"-"+(expanded?"expanded":"folded")+"-"+juce::String(width));
     });
    }
