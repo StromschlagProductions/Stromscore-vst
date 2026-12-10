@@ -31,3 +31,23 @@ Keine Runtimeübernahme. Originalfiguren werden nicht verkürzt, kein Rollenlimi
 Vollständige Originalabsichten, Eventlisten, Rollenangaben, Alternativen und Einzelfallbegründungen: SOURCE_REVIEW_23.json.
 
 B1 und B2 werden auch untereinander isoliert gebaut: B1 verwendet a2358685 plus diesen Datenoverlay; B2 verwendet ausschließlich den eigenen Codepatch. Der Windows-Performancebuild enthält keinen davon.
+
+## Bereits vorhandene, dauerngültige Parallelquellen
+
+Gleiche Rhythmus-ID bedeutet nicht identische musikalische Funktion. Bassalternativen ersetzen keinen Akkord. Vorhandene LF-Fassungen machen keine Reparatur einer zusätzlichen KF-Fassung erforderlich.
+
+| Konfliktquelle | Bestehende dauerngültige Parallelquelle(n) |
+|---|---|
+| 91011 | 91013 KB |
+| 91031 | 91033 KB |
+| 91041 | 91043 KB |
+| 91081 | 91083 KB |
+| 91121 | 91120 LF, 91122 LB |
+| 91131 | 91130 LF, 91132 LB |
+| 91181 | 91180 LF |
+| 91191 | 91190 LF, 91192 LB |
+| 91201 | Keine dauerngleiche Parallelquelle |
+| 91261 | 91263 KB |
+| 91271 | 91273 KB |
+| 91291 | 91293 KB |
+| 91361 | 91360 LF, 91362 LB |

@@ -1,0 +1,152 @@
+[
+  {
+    "before": {
+      "style": "8",
+      "source": "101111",
+      "group": "0",
+      "bundle": "11",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "960",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "4"
+    },
+    "after": {
+      "style": "8",
+      "source": "101111",
+      "group": "0",
+      "bundle": "11",
+      "output": "0",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "960",
+      "cap_min": "240",
+      "cap_max": "4026531840",
+      "duration_violations": "0"
+    }
+  },
+  {
+    "before": {
+      "style": "8",
+      "source": "101193",
+      "group": "0",
+      "bundle": "19",
+      "output": "3",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "1920",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "2"
+    },
+    "after": {
+      "style": "8",
+      "source": "101193",
+      "group": "0",
+      "bundle": "19",
+      "output": "2",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "1920",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "4026531840",
+      "duration_violations": "0"
+    }
+  },
+  {
+    "before": {
+      "style": "8",
+      "source": "101211",
+      "group": "0",
+      "bundle": "21",
+      "output": "1",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "1440",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    },
+    "after": {
+      "style": "8",
+      "source": "101211",
+      "group": "0",
+      "bundle": "21",
+      "output": "0",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "1440",
+      "cap_min": "240",
+      "cap_max": "4026531840",
+      "duration_violations": "0"
+    }
+  },
+  {
+    "before": {
+      "style": "8",
+      "source": "101261",
+      "group": "0",
+      "bundle": "26",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "240",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    },
+    "after": {
+      "style": "8",
+      "source": "101261",
+      "group": "0",
+      "bundle": "26",
+      "output": "0",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "240",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "4026531840",
+      "duration_violations": "0"
+    }
+  },
+  {
+    "before": {
+      "style": "8",
+      "source": "101283",
+      "group": "0",
+      "bundle": "28",
+      "output": "3",
+      "count": "15",
+      "period": "15360",
+      "min_duration": "480",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "1"
+    },
+    "after": {
+      "style": "8",
+      "source": "101283",
+      "group": "0",
+      "bundle": "28",
+      "output": "2",
+      "count": "15",
+      "period": "15360",
+      "min_duration": "480",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "4026531840",
+      "duration_violations": "0"
+    }
+  }
+]

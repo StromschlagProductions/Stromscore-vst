@@ -1,0 +1,4 @@
+// Read-only enumeration of the actual frozen role and figure contracts.
+#include "ScoreEngine.h"
+#include <iostream>
+int main(){using namespace stromscore;std::cout<<"style,source,group,bundle,output,count,period,min_duration,max_duration,cap_min,cap_max,duration_violations\n";for(int id:{0,1,2,3,4,5,6,7,8,9,11}){Settings s;selectStyle(s,static_cast<composition::ProfileId>(id));for(int i=0;i<s.policy.layers.count;++i){const auto& f=s.policy.layers.figures[i];int output=static_cast<int>(f.part);const auto c=outputDescription(s,output).track.instrument;int64_t lo=INT64_MAX,hi=0;int invalid=0;for(int n=0;n<f.count;++n){const auto d=f.attacks[n].duration;lo=std::min(lo,d.value);hi=std::max(hi,d.value);invalid+=d<c.minDuration||d>c.maxDuration;}std::cout<<id<<','<<f.id<<','<<f.group<<','<<f.bundle<<','<<output<<','<<f.count<<','<<f.period.value<<','<<lo<<','<<hi<<','<<c.minDuration.value<<','<<c.maxDuration.value<<','<<invalid<<'\n';}}}

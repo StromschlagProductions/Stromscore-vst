@@ -56,7 +56,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91011;s.reference=\"JG-R-001\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.65f;s.z=0.44999999999999996f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2880},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91013 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91013,
+        "role": "KB",
+        "minimum_ticks": 950,
+        "maximum_ticks": 1430,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KB, KF, LB. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91031,
@@ -115,7 +125,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91031;s.reference=\"JG-R-003\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.6f;s.z=0.55f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{960},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2400},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91033 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91033,
+        "role": "KB",
+        "minimum_ticks": 950,
+        "maximum_ticks": 1430,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KB, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91041,
@@ -174,7 +194,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91041;s.reference=\"JG-R-004\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.6f;s.z=0.5f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2400},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91043 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91043,
+        "role": "KB",
+        "minimum_ticks": 950,
+        "maximum_ticks": 1430,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KB, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91081,
@@ -229,7 +259,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91081;s.reference=\"JG-R-008\";s.part=FigurePart::harmonyShort;s.period=Tick{2400};s.count=2;s.y=0.6f;s.z=0.7f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91083 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91083,
+        "role": "KB",
+        "minimum_ticks": 950,
+        "maximum_ticks": 1430,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KB, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91121,
@@ -288,7 +328,24 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91121;s.reference=\"JG-R-012\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=3;s.y=0.75f;s.z=0.2f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2870},0,96,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{2880},Tick{2870},0,96,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{5760},Tick{1910},0,96,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91120 LF hat denselben Rhythmus mit passendem Rollenvertrag; 91122 LB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91120,
+        "role": "LF",
+        "minimum_ticks": 1910,
+        "maximum_ticks": 2870,
+        "duration_contract_valid": true
+      },
+      {
+        "source": 91122,
+        "role": "LB",
+        "minimum_ticks": 1910,
+        "maximum_ticks": 2870,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: LB, KF, LF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist kanonisch genannt, eine gültige parallele LF-Quelle besteht bereits."
   },
   {
     "runtime_id": 91131,
@@ -337,7 +394,24 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91131;s.reference=\"JG-R-013\";s.part=FigurePart::harmonyShort;s.period=Tick{2880};s.count=1;s.y=0.55f;s.z=0.35f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2860},0,90,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91130 LF hat denselben Rhythmus mit passendem Rollenvertrag; 91132 LB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91130,
+        "role": "LF",
+        "minimum_ticks": 2860,
+        "maximum_ticks": 2860,
+        "duration_contract_valid": true
+      },
+      {
+        "source": 91132,
+        "role": "LB",
+        "minimum_ticks": 2860,
+        "maximum_ticks": 2860,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: LB, LF, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist kanonisch genannt, eine gültige parallele LF-Quelle besteht bereits."
   },
   {
     "runtime_id": 91181,
@@ -396,7 +470,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91181;s.reference=\"JG-R-018\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.6f;s.z=0.6000000000000001f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1260},0,84,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1280},Tick{1260},0,84,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2560},Tick{1260},0,84,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91180 LF hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91180,
+        "role": "LF",
+        "minimum_ticks": 1260,
+        "maximum_ticks": 1260,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KF, LF, GS. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist kanonisch genannt, eine gültige parallele LF-Quelle besteht bereits."
   },
   {
     "runtime_id": 91191,
@@ -455,7 +539,24 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91191;s.reference=\"JG-R-019\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=3;s.y=0.75f;s.z=0.2f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2540},0,88,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{2560},Tick{2540},0,88,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{5120},Tick{2540},0,88,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91190 LF hat denselben Rhythmus mit passendem Rollenvertrag; 91192 LB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91190,
+        "role": "LF",
+        "minimum_ticks": 2540,
+        "maximum_ticks": 2540,
+        "duration_contract_valid": true
+      },
+      {
+        "source": 91192,
+        "role": "LB",
+        "minimum_ticks": 2540,
+        "maximum_ticks": 2540,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: LB, LF, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist kanonisch genannt, eine gültige parallele LF-Quelle besteht bereits."
   },
   {
     "runtime_id": 91201,
@@ -524,7 +625,9 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91201;s.reference=\"JG-R-020\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=5;s.y=0.65f;s.z=0.25f;s.xLow=0.0f;s.xHigh=0.5f;s.attacks[0]={Tick{0},Tick{900},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{960},Tick{900},0,80,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{1920},Tick{900},0,96,PitchReference::chord,{'A',-1}};s.attacks[3]={Tick{2880},Tick{900},0,78,PitchReference::chord,{'A',-1}};s.attacks[4]={Tick{3840},Tick{900},0,78,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "Keine bestehende dauerngleiche Akkordalternative gefunden. Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [],
+    "role_assessment": "Kanonische Rollen: LB, KF, TU, HM. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91261,
@@ -584,7 +687,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91261;s.reference=\"JG-R-026\";s.part=FigurePart::harmonyShort;s.period=Tick{5760};s.count=3;s.y=0.65f;s.z=0.65f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1400},0,96,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{1880},0,90,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{3360},Tick{2360},0,86,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91263 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91263,
+        "role": "KB",
+        "minimum_ticks": 1400,
+        "maximum_ticks": 2360,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KB, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91271,
@@ -644,7 +757,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91271;s.reference=\"JG-R-027\";s.part=FigurePart::harmonyShort;s.period=Tick{5760};s.count=3;s.y=0.65f;s.z=0.65f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2360},0,96,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{2400},Tick{1880},0,90,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{4320},Tick{1400},0,86,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91273 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91273,
+        "role": "KB",
+        "minimum_ticks": 1400,
+        "maximum_ticks": 2360,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KB, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91291,
@@ -693,7 +816,17 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91291;s.reference=\"JG-R-029\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=1;s.y=0.75f;s.z=0.55f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{3360},Tick{1420},0,104,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91293 KB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91293,
+        "role": "KB",
+        "minimum_ticks": 1420,
+        "maximum_ticks": 1420,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: KF, KB, ST. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist in dieser Vorlage nicht ausdrücklich als Ziel genannt."
   },
   {
     "runtime_id": 91361,
@@ -742,7 +875,24 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
     "runtime_definition": "[]{LayerFigure s;s.id=91361;s.reference=\"JG-R-036\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=1;s.y=0.7f;s.z=0.15f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{3800},0,92,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
-    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+    "alternative": "91360 LF hat denselben Rhythmus mit passendem Rollenvertrag; 91362 LB hat denselben Rhythmus mit passendem Rollenvertrag Kein Austausch der Akkordfigur gegen einen monophonen Bass; vorhandene Parallelstimmen bleiben unverändert.",
+    "existing_same_rhythm_role_alternatives": [
+      {
+        "source": 91360,
+        "role": "LF",
+        "minimum_ticks": 3800,
+        "maximum_ticks": 3800,
+        "duration_contract_valid": true
+      },
+      {
+        "source": 91362,
+        "role": "LB",
+        "minimum_ticks": 3800,
+        "maximum_ticks": 3800,
+        "duration_contract_valid": true
+      }
+    ],
+    "role_assessment": "Kanonische Rollen: LB, LF, KF. Tatsächlich importiert: mehrstimmiger KF-Akkord; dessen Long-Gates passen nicht zum 720-Tick-Kurzinstrument. LF ist kanonisch genannt, eine gültige parallele LF-Quelle besteht bereits."
   },
   {
     "runtime_id": 101093,
@@ -818,7 +968,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101093;s.reference=\"HS-R09\";s.part=FigurePart::bassShort;s.period=Tick{3840};s.count=2;s.y=0.16f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1600},0,70,PitchReference::bass,{'A',-1}};s.attacks[1]={Tick{1920},Tick{1600},0,60,PitchReference::bassFifth,{'A',-1}};s.bundle=9;s.x=0.88f;s.bassDegrees=true;return s;}(),",
     "decision": "Zurückgestellt: vollständiger ternärer Wiegebass ist eher ein gebundener LB-Kandidat; außerhalb der priorisierten fünf zunächst nur dokumentiert.",
-    "alternative": "Vorhandener langsamer Pendelbass HS-R36 besitzt ähnliche Ruhe, aber einen anderen Rhythmus; keine Gleichsetzung."
+    "alternative": "Vorhandener langsamer Pendelbass HS-R36 besitzt ähnliche Ruhe, aber einen anderen Rhythmus; keine Gleichsetzung.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101111,
@@ -891,7 +1042,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101111;s.reference=\"HS-R11\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=4;s.y=0.53f;s.z=.1f;s.attacks[0]={Tick{0},Tick{960},0,62,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{960},Tick{960},0,50,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{1920},Tick{960},0,56,PitchReference::chord,{'A',-1}};s.attacks[3]={Tick{2880},Tick{960},0,50,PitchReference::chord,{'A',-1}};s.bundle=11;s.x=0.7183333333333333f;s.bassDegrees=false;return s;}(),",
     "decision": "Experiment B1: ganze Quelle unverändert als Lange Fläche prüfen. Keine Kürzung oder Ausnahme von der tatsächlichen Instrumentenprüfung.",
-    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen."
+    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101135,
@@ -957,7 +1109,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101135;s.reference=\"HS-R13\";s.part=FigurePart::impulse;s.period=Tick{15360};s.count=1;s.y=0.348f;s.z=.1f;s.attacks[0]={Tick{9600},Tick{1920},-1,56,PitchReference::voicingTone,{'A',-1}};s.bundle=13;s.x=0.524f;s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: ausklingender TU-Einzelton bzw. Harfenfigur, kein Kurzakzent. Ganze AR-Quelle wäre technisch möglich, würde aber Instrumentierung und Vordergrundkoordination ändern.",
-    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz."
+    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101165,
@@ -1024,7 +1177,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101165;s.reference=\"HS-R16\";s.part=FigurePart::impulse;s.period=Tick{7680};s.count=3;s.y=0.126f;s.z=.1f;s.attacks[0]={Tick{1440},Tick{960},-1,52,PitchReference::voicingTone,{'A',-1}};s.attacks[1]={Tick{2400},Tick{480},2,44,PitchReference::voicingTone,{'A',-1}};s.attacks[2]={Tick{6240},Tick{1440},3,48,PitchReference::voicingTone,{'A',-1}};s.bundle=16;s.x=0.404f;s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: ausklingender TU-Einzelton bzw. Harfenfigur, kein Kurzakzent. Ganze AR-Quelle wäre technisch möglich, würde aber Instrumentierung und Vordergrundkoordination ändern.",
-    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz."
+    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101193,
@@ -1100,7 +1254,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101193;s.reference=\"HS-R19\";s.part=FigurePart::bassShort;s.period=Tick{3840};s.count=2;s.y=0.32166666666666666f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1920},0,72,PitchReference::bass,{'A',-1}};s.attacks[1]={Tick{1920},Tick{1920},0,60,PitchReference::bassFifth,{'A',-1}};s.bundle=19;s.x=0.4033333333333333f;s.bassDegrees=true;return s;}(),",
     "decision": "Experiment B1: ganze monophone Bassfigur unverändert als Langer Bass prüfen; Zeiten, Bassfunktionen und Zyklus bleiben gleich.",
-    "alternative": "LB muss die spätere schnellere Phase musikalisch sprechen können; sonst vorhandener nativer KB-Fallback, keine aufgeteilte/verkürzte Originalfigur."
+    "alternative": "LB muss die spätere schnellere Phase musikalisch sprechen können; sonst vorhandener nativer KB-Fallback, keine aufgeteilte/verkürzte Originalfigur.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101211,
@@ -1197,7 +1352,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101211;s.reference=\"HS-R21\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=2;s.y=0.51f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1440},0,64,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1920},Tick{960},0,58,PitchReference::chord,{'A',-1}};s.bundle=21;s.x=0.27749999999999997f;s.bassDegrees=false;return s;}(),",
     "decision": "Experiment B1: ganze Quelle unverändert als Lange Fläche prüfen. Keine Kürzung oder Ausnahme von der tatsächlichen Instrumentenprüfung.",
-    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen."
+    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101261,
@@ -1297,7 +1453,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101261;s.reference=\"HS-R26\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=4;s.y=0.7522222222222221f;s.z=.1f;s.attacks[0]={Tick{0},Tick{720},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{720},Tick{240},0,76,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{960},Tick{960},0,92,PitchReference::chord,{'A',-1}};s.attacks[3]={Tick{1920},Tick{1920},0,86,PitchReference::chord,{'A',-1}};s.bundle=26;s.x=0.7311111111111112f;s.bassDegrees=false;return s;}(),",
     "decision": "Experiment B1: ganze Quelle unverändert als Lange Fläche prüfen. Keine Kürzung oder Ausnahme von der tatsächlichen Instrumentenprüfung.",
-    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen."
+    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101283,
@@ -1595,7 +1752,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101283;s.reference=\"HS-R28\";s.part=FigurePart::bassShort;s.period=Tick{15360};s.count=15;s.y=0.8539999999999999f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1920},0,90,PitchReference::bass,{'A',-1}};s.attacks[1]={Tick{3840},Tick{960},0,92,PitchReference::bass,{'A',-1}};s.attacks[2]={Tick{5760},Tick{960},0,86,PitchReference::bass,{'A',-1}};s.attacks[3]={Tick{7680},Tick{480},0,96,PitchReference::bass,{'A',-1}};s.attacks[4]={Tick{8640},Tick{480},0,84,PitchReference::bass,{'A',-1}};s.attacks[5]={Tick{9600},Tick{480},0,94,PitchReference::bass,{'A',-1}};s.attacks[6]={Tick{10560},Tick{480},0,84,PitchReference::bass,{'A',-1}};s.attacks[7]={Tick{11520},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[8]={Tick{12000},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.attacks[9]={Tick{12480},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[10]={Tick{12960},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.attacks[11]={Tick{13440},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[12]={Tick{13920},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.attacks[13]={Tick{14400},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[14]={Tick{14880},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.bundle=28;s.x=0.48f;s.bassDegrees=false;return s;}(),",
     "decision": "Experiment B1: ganze monophone Bassfigur unverändert als Langer Bass prüfen; Zeiten, Bassfunktionen und Zyklus bleiben gleich.",
-    "alternative": "LB muss die spätere schnellere Phase musikalisch sprechen können; sonst vorhandener nativer KB-Fallback, keine aufgeteilte/verkürzte Originalfigur."
+    "alternative": "LB muss die spätere schnellere Phase musikalisch sprechen können; sonst vorhandener nativer KB-Fallback, keine aufgeteilte/verkürzte Originalfigur.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 101355,
@@ -1662,7 +1820,8 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=101355;s.reference=\"HS-R35\";s.part=FigurePart::impulse;s.period=Tick{11520};s.count=3;s.y=0.35f;s.z=.1f;s.attacks[0]={Tick{0},Tick{960},-1,44,PitchReference::voicingTone,{'A',-1}};s.attacks[1]={Tick{5280},Tick{960},1,40,PitchReference::voicingTone,{'A',-1}};s.attacks[2]={Tick{9120},Tick{1440},2,42,PitchReference::voicingTone,{'A',-1}};s.bundle=35;s.x=0.5f;s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: ausklingender TU-Einzelton bzw. Harfenfigur, kein Kurzakzent. Ganze AR-Quelle wäre technisch möglich, würde aber Instrumentierung und Vordergrundkoordination ändern.",
-    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz."
+    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz.",
+    "existing_same_rhythm_role_alternatives": []
   },
   {
     "runtime_id": 111125,
@@ -1759,6 +1918,7 @@
     "canonical_path": "/workspace/work/stromscore-final/docs/research/xmas/canonical/daten/rhythmische_modelle.json",
     "runtime_definition": "[]{LayerFigure s;s.id=111125;s.reference=\"XM-R12\";s.part=FigurePart::impulse;s.period=Tick{3840};s.count=8;s.y=0.4f;s.z=.1f;s.attacks[0]={Tick{0},Tick{160},-1,64,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[1]={Tick{160},Tick{160},1,50,PitchReference::voicingNeighbor,{'V',-1,2}};s.attacks[2]={Tick{320},Tick{160},-1,54,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[3]={Tick{960},Tick{320},2,52,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[4]={Tick{1920},Tick{160},-1,60,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[5]={Tick{2080},Tick{160},-1,48,PitchReference::voicingNeighbor,{'V',-1,6}};s.attacks[6]={Tick{2240},Tick{160},-1,52,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[7]={Tick{2880},Tick{640},3,46,PitchReference::voicingTone,{'A',-1,-1}};s.bundle=12;s.x=0.5f;s.bassDegrees=false;return s;}(),",
     "decision": "Zurückgestellt: echte160-Tick-Verzierungen; keine Verlängerung und keine pauschale Absenkung des TU-Minimums. AR-Umzug verändert Rollenkoordination/Instrumentierung und ist keine neutrale Reparatur.",
-    "alternative": "Vorhandene passende X-MAS-Tupfer, insbesondere nichttriolische Quellen; kein Ersatz als angeblich identisches R12."
+    "alternative": "Vorhandene passende X-MAS-Tupfer, insbesondere nichttriolische Quellen; kein Ersatz als angeblich identisches R12.",
+    "existing_same_rhythm_role_alternatives": []
   }
 ]

@@ -1,0 +1,3083 @@
+[
+  {
+    "id": "relation-shore_coherent_MF07",
+    "phase": "b1-role",
+    "variants": {
+      "before": {
+        "csv_sha256": "e37e925cbb1b9e9729f2ba5b0b75bb6fc8b4de3e05c52a6cf4b5f3906292ca9d",
+        "midi_sha256": "a62f3ff5697bd87b5226beecb699b9d71f6bb21f35b4fcd4d96d05b2a1c9d29e",
+        "metrics": {
+          "LF": {
+            "note_ons": 37,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 9,
+            "gate_quarters": 30.0,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 10,
+            "gate_quarters": 10.0,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 84,
+            "gate_quarters": 41.0,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 3,
+            "gate_quarters": 1.5,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 6,
+            "gate_quarters": 23.0,
+            "zero_gates": 1
+          },
+          "HM": {
+            "note_ons": 5,
+            "gate_quarters": 5.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.666666666666666,
+            "end": 9.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 42
+          },
+          {
+            "begin": 9.0,
+            "end": 9.5,
+            "role": "AR",
+            "note": 65,
+            "velocity": 62
+          },
+          {
+            "begin": 9.5,
+            "end": 10.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 64
+          },
+          {
+            "begin": 10.0,
+            "end": 10.666666666666666,
+            "role": "AR",
+            "note": 53,
+            "velocity": 50
+          },
+          {
+            "begin": 10.666666666666666,
+            "end": 11.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 42
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "AR",
+            "note": 65,
+            "velocity": 46
+          },
+          {
+            "begin": 12.0,
+            "end": 12.5,
+            "role": "HM",
+            "note": 76,
+            "velocity": 72
+          },
+          {
+            "begin": 12.5,
+            "end": 13.0,
+            "role": "HM",
+            "note": 81,
+            "velocity": 66
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 52,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 64,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LB",
+            "note": 40,
+            "velocity": 52
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "AR",
+            "note": 62,
+            "velocity": 62
+          },
+          {
+            "begin": 13.0,
+            "end": 13.5,
+            "role": "ST",
+            "note": 36,
+            "velocity": 88
+          },
+          {
+            "begin": 13.25,
+            "end": 13.5,
+            "role": "AR",
+            "note": 57,
+            "velocity": 64
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "AR",
+            "note": 53,
+            "velocity": 66
+          },
+          {
+            "begin": 13.0,
+            "end": 14.0,
+            "role": "KB",
+            "note": 38,
+            "velocity": 88
+          },
+          {
+            "begin": 13.75,
+            "end": 14.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 64
+          },
+          {
+            "begin": 14.0,
+            "end": 14.25,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 14.25,
+            "end": 14.5,
+            "role": "AR",
+            "note": 69,
+            "velocity": 68
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 14.75,
+            "end": 15.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 68
+          },
+          {
+            "begin": 15.0,
+            "end": 15.25,
+            "role": "AR",
+            "note": 53,
+            "velocity": 70
+          },
+          {
+            "begin": 15.25,
+            "end": 15.5,
+            "role": "AR",
+            "note": 57,
+            "velocity": 70
+          },
+          {
+            "begin": 15.5,
+            "end": 15.75,
+            "role": "AR",
+            "note": 62,
+            "velocity": 72
+          },
+          {
+            "begin": 15.0,
+            "end": 16.0,
+            "role": "KB",
+            "note": 45,
+            "velocity": 80
+          },
+          {
+            "begin": 15.75,
+            "end": 16.0,
+            "role": "AR",
+            "note": 69,
+            "velocity": 74
+          },
+          {
+            "begin": 16.0,
+            "end": 17.0,
+            "role": "AR",
+            "note": 53,
+            "velocity": 48
+          },
+          {
+            "begin": 13.0,
+            "end": 21.0,
+            "role": "LF",
+            "note": 53,
+            "velocity": 62
+          },
+          {
+            "begin": 13.0,
+            "end": 21.0,
+            "role": "GS",
+            "note": 69,
+            "velocity": 67
+          },
+          {
+            "begin": 13.0,
+            "end": 28.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 62
+          },
+          {
+            "begin": 12.0,
+            "end": 32.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 60
+          }
+        ]
+      },
+      "after": {
+        "csv_sha256": "927fb8904cd9b7ce6e61ea2b1ea876b864fe1a37a02b7028c6eca1a6001d262b",
+        "midi_sha256": "0b8d3d5961f6452965e99f8bfe4aa1833e208683eb111312fb75f7f964b11b13",
+        "metrics": {
+          "LF": {
+            "note_ons": 37,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 16,
+            "gate_quarters": 30.0,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 10,
+            "gate_quarters": 10.0,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 84,
+            "gate_quarters": 41.0,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 3,
+            "gate_quarters": 1.5,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 6,
+            "gate_quarters": 23.0,
+            "zero_gates": 1
+          },
+          "HM": {
+            "note_ons": 5,
+            "gate_quarters": 5.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.666666666666666,
+            "end": 9.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 42
+          },
+          {
+            "begin": 9.0,
+            "end": 9.5,
+            "role": "AR",
+            "note": 65,
+            "velocity": 62
+          },
+          {
+            "begin": 9.5,
+            "end": 10.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 64
+          },
+          {
+            "begin": 10.0,
+            "end": 10.666666666666666,
+            "role": "AR",
+            "note": 53,
+            "velocity": 50
+          },
+          {
+            "begin": 10.666666666666666,
+            "end": 11.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 42
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LB",
+            "note": 48,
+            "velocity": 60
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "AR",
+            "note": 65,
+            "velocity": 46
+          },
+          {
+            "begin": 12.0,
+            "end": 12.5,
+            "role": "HM",
+            "note": 76,
+            "velocity": 72
+          },
+          {
+            "begin": 12.5,
+            "end": 13.0,
+            "role": "HM",
+            "note": 81,
+            "velocity": 66
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 52,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 64,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LB",
+            "note": 33,
+            "velocity": 72
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "AR",
+            "note": 62,
+            "velocity": 62
+          },
+          {
+            "begin": 13.0,
+            "end": 13.5,
+            "role": "ST",
+            "note": 36,
+            "velocity": 88
+          },
+          {
+            "begin": 13.25,
+            "end": 13.5,
+            "role": "AR",
+            "note": 57,
+            "velocity": 64
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "AR",
+            "note": 53,
+            "velocity": 66
+          },
+          {
+            "begin": 13.0,
+            "end": 14.0,
+            "role": "KB",
+            "note": 38,
+            "velocity": 88
+          },
+          {
+            "begin": 13.75,
+            "end": 14.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 64
+          },
+          {
+            "begin": 14.0,
+            "end": 14.25,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 14.25,
+            "end": 14.5,
+            "role": "AR",
+            "note": 69,
+            "velocity": 68
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 14.75,
+            "end": 15.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 68
+          },
+          {
+            "begin": 15.0,
+            "end": 15.25,
+            "role": "AR",
+            "note": 53,
+            "velocity": 70
+          },
+          {
+            "begin": 15.25,
+            "end": 15.5,
+            "role": "AR",
+            "note": 57,
+            "velocity": 70
+          },
+          {
+            "begin": 15.5,
+            "end": 15.75,
+            "role": "AR",
+            "note": 62,
+            "velocity": 72
+          },
+          {
+            "begin": 15.0,
+            "end": 16.0,
+            "role": "KB",
+            "note": 45,
+            "velocity": 80
+          },
+          {
+            "begin": 15.75,
+            "end": 16.0,
+            "role": "AR",
+            "note": 69,
+            "velocity": 74
+          },
+          {
+            "begin": 16.0,
+            "end": 17.0,
+            "role": "AR",
+            "note": 53,
+            "velocity": 48
+          },
+          {
+            "begin": 13.0,
+            "end": 21.0,
+            "role": "LF",
+            "note": 53,
+            "velocity": 62
+          },
+          {
+            "begin": 13.0,
+            "end": 21.0,
+            "role": "GS",
+            "note": 69,
+            "velocity": 67
+          },
+          {
+            "begin": 13.0,
+            "end": 28.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 62
+          },
+          {
+            "begin": 12.0,
+            "end": 32.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 60
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF22",
+    "phase": "b1-role",
+    "variants": {
+      "before": {
+        "csv_sha256": "fdfee6339821924bfd46b326bb7a04aef85b4d605bca88244db11aacd842f798",
+        "midi_sha256": "d16f95a47bf8ab518aad2cd1c8cc808fe67b1497bcc8e769b3ad08b985dc0c46",
+        "metrics": {
+          "LF": {
+            "note_ons": 41,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 68,
+            "gate_quarters": 8.5,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 15,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 18,
+            "gate_quarters": 13.5,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 90,
+            "gate_quarters": 32.0,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 4,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 5,
+            "gate_quarters": 12.0,
+            "zero_gates": 1
+          },
+          "HM": {
+            "note_ons": 6,
+            "gate_quarters": 16.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.666666666666666,
+            "end": 9.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 52
+          },
+          {
+            "begin": 9.0,
+            "end": 9.333333333333334,
+            "role": "AR",
+            "note": 67,
+            "velocity": 56
+          },
+          {
+            "begin": 9.0,
+            "end": 9.5,
+            "role": "KF",
+            "note": 55,
+            "velocity": 58
+          },
+          {
+            "begin": 9.0,
+            "end": 9.5,
+            "role": "KF",
+            "note": 59,
+            "velocity": 58
+          },
+          {
+            "begin": 9.0,
+            "end": 9.5,
+            "role": "KF",
+            "note": 67,
+            "velocity": 58
+          },
+          {
+            "begin": 9.0,
+            "end": 9.5,
+            "role": "KF",
+            "note": 62,
+            "velocity": 58
+          },
+          {
+            "begin": 9.333333333333334,
+            "end": 9.666666666666666,
+            "role": "AR",
+            "note": 62,
+            "velocity": 50
+          },
+          {
+            "begin": 9.666666666666666,
+            "end": 10.0,
+            "role": "AR",
+            "note": 59,
+            "velocity": 48
+          },
+          {
+            "begin": 10.0,
+            "end": 10.333333333333334,
+            "role": "AR",
+            "note": 55,
+            "velocity": 56
+          },
+          {
+            "begin": 10.333333333333334,
+            "end": 10.666666666666666,
+            "role": "AR",
+            "note": 62,
+            "velocity": 48
+          },
+          {
+            "begin": 10.0,
+            "end": 10.75,
+            "role": "KB",
+            "note": 50,
+            "velocity": 72
+          },
+          {
+            "begin": 10.666666666666666,
+            "end": 11.0,
+            "role": "AR",
+            "note": 67,
+            "velocity": 50
+          },
+          {
+            "begin": 11.0,
+            "end": 11.5,
+            "role": "KF",
+            "note": 55,
+            "velocity": 54
+          },
+          {
+            "begin": 11.0,
+            "end": 11.5,
+            "role": "AR",
+            "note": 55,
+            "velocity": 60
+          },
+          {
+            "begin": 11.0,
+            "end": 11.5,
+            "role": "KF",
+            "note": 67,
+            "velocity": 54
+          },
+          {
+            "begin": 11.0,
+            "end": 11.5,
+            "role": "KF",
+            "note": 62,
+            "velocity": 54
+          },
+          {
+            "begin": 11.0,
+            "end": 11.5,
+            "role": "KF",
+            "note": 59,
+            "velocity": 54
+          },
+          {
+            "begin": 11.5,
+            "end": 12.0,
+            "role": "AR",
+            "note": 59,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 12.0,
+            "role": "GS",
+            "note": 69,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 12.25,
+            "role": "AR",
+            "note": 54,
+            "velocity": 62
+          },
+          {
+            "begin": 12.25,
+            "end": 12.5,
+            "role": "AR",
+            "note": 57,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 12.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 82
+          },
+          {
+            "begin": 12.5,
+            "end": 12.75,
+            "role": "AR",
+            "note": 62,
+            "velocity": 62
+          },
+          {
+            "begin": 12.75,
+            "end": 13.0,
+            "role": "AR",
+            "note": 69,
+            "velocity": 64
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 54,
+            "velocity": 58
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "AR",
+            "note": 66,
+            "velocity": 62
+          },
+          {
+            "begin": 13.0,
+            "end": 13.5,
+            "role": "KF",
+            "note": 57,
+            "velocity": 58
+          },
+          {
+            "begin": 13.25,
+            "end": 13.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 64
+          },
+          {
+            "begin": 13.0,
+            "end": 13.5,
+            "role": "KF",
+            "note": 69,
+            "velocity": 58
+          },
+          {
+            "begin": 13.0,
+            "end": 13.5,
+            "role": "KF",
+            "note": 66,
+            "velocity": 58
+          },
+          {
+            "begin": 13.0,
+            "end": 13.5,
+            "role": "KF",
+            "note": 62,
+            "velocity": 58
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 13.75,
+            "end": 14.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 64
+          },
+          {
+            "begin": 13.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 66,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 57,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LB",
+            "note": 38,
+            "velocity": 62
+          },
+          {
+            "begin": 14.0,
+            "end": 14.25,
+            "role": "AR",
+            "note": 64,
+            "velocity": 66
+          },
+          {
+            "begin": 14.25,
+            "end": 14.5,
+            "role": "AR",
+            "note": 67,
+            "velocity": 68
+          },
+          {
+            "begin": 14.0,
+            "end": 14.75,
+            "role": "KB",
+            "note": 43,
+            "velocity": 72
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "AR",
+            "note": 64,
+            "velocity": 66
+          },
+          {
+            "begin": 14.75,
+            "end": 15.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 68
+          },
+          {
+            "begin": 15.0,
+            "end": 15.25,
+            "role": "AR",
+            "note": 55,
+            "velocity": 70
+          },
+          {
+            "begin": 15.25,
+            "end": 15.5,
+            "role": "AR",
+            "note": 60,
+            "velocity": 70
+          },
+          {
+            "begin": 15.5,
+            "end": 15.75,
+            "role": "AR",
+            "note": 64,
+            "velocity": 72
+          },
+          {
+            "begin": 14.0,
+            "end": 16.0,
+            "role": "LB",
+            "note": 36,
+            "velocity": 64
+          },
+          {
+            "begin": 15.75,
+            "end": 16.0,
+            "role": "AR",
+            "note": 67,
+            "velocity": 74
+          },
+          {
+            "begin": 14.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 60,
+            "velocity": 61
+          },
+          {
+            "begin": 14.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 64,
+            "velocity": 61
+          },
+          {
+            "begin": 16.0,
+            "end": 16.5,
+            "role": "ST",
+            "note": 36,
+            "velocity": 89
+          },
+          {
+            "begin": 16.0,
+            "end": 18.0,
+            "role": "LB",
+            "note": 31,
+            "velocity": 66
+          },
+          {
+            "begin": 14.0,
+            "end": 18.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 61
+          },
+          {
+            "begin": 14.0,
+            "end": 18.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 61
+          },
+          {
+            "begin": 16.0,
+            "end": 18.0,
+            "role": "LF",
+            "note": 59,
+            "velocity": 64
+          },
+          {
+            "begin": 16.0,
+            "end": 19.0,
+            "role": "HM",
+            "note": 74,
+            "velocity": 72
+          },
+          {
+            "begin": 16.0,
+            "end": 24.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 64
+          }
+        ]
+      },
+      "after": {
+        "csv_sha256": "195350fe886f7a2450456caf4e149d0b606880517041596d6810b5f382f2eb76",
+        "midi_sha256": "50a7cf500a59706d62d18a4a29430dc4b93e1071da66395952b7e2d5b417408c",
+        "metrics": {
+          "LF": {
+            "note_ons": 97,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 15,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 90,
+            "gate_quarters": 32.0,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 4,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 5,
+            "gate_quarters": 12.0,
+            "zero_gates": 1
+          },
+          "HM": {
+            "note_ons": 6,
+            "gate_quarters": 16.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.666666666666666,
+            "end": 9.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 52
+          },
+          {
+            "begin": 9.0,
+            "end": 9.333333333333334,
+            "role": "AR",
+            "note": 67,
+            "velocity": 56
+          },
+          {
+            "begin": 9.333333333333334,
+            "end": 9.666666666666666,
+            "role": "AR",
+            "note": 62,
+            "velocity": 50
+          },
+          {
+            "begin": 9.666666666666666,
+            "end": 10.0,
+            "role": "AR",
+            "note": 59,
+            "velocity": 48
+          },
+          {
+            "begin": 9.0,
+            "end": 10.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 50
+          },
+          {
+            "begin": 9.0,
+            "end": 10.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 50
+          },
+          {
+            "begin": 9.0,
+            "end": 10.0,
+            "role": "LF",
+            "note": 59,
+            "velocity": 50
+          },
+          {
+            "begin": 10.0,
+            "end": 10.333333333333334,
+            "role": "AR",
+            "note": 55,
+            "velocity": 56
+          },
+          {
+            "begin": 10.333333333333334,
+            "end": 10.666666666666666,
+            "role": "AR",
+            "note": 62,
+            "velocity": 48
+          },
+          {
+            "begin": 10.666666666666666,
+            "end": 11.0,
+            "role": "AR",
+            "note": 67,
+            "velocity": 50
+          },
+          {
+            "begin": 10.0,
+            "end": 11.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 56
+          },
+          {
+            "begin": 10.0,
+            "end": 11.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 56
+          },
+          {
+            "begin": 10.0,
+            "end": 11.0,
+            "role": "LF",
+            "note": 59,
+            "velocity": 56
+          },
+          {
+            "begin": 11.0,
+            "end": 11.5,
+            "role": "AR",
+            "note": 55,
+            "velocity": 60
+          },
+          {
+            "begin": 11.5,
+            "end": 12.0,
+            "role": "AR",
+            "note": 59,
+            "velocity": 60
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 50
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 59,
+            "velocity": 50
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 50
+          },
+          {
+            "begin": 12.0,
+            "end": 12.0,
+            "role": "GS",
+            "note": 69,
+            "velocity": 60
+          },
+          {
+            "begin": 12.0,
+            "end": 12.25,
+            "role": "AR",
+            "note": 54,
+            "velocity": 62
+          },
+          {
+            "begin": 12.25,
+            "end": 12.5,
+            "role": "AR",
+            "note": 57,
+            "velocity": 60
+          },
+          {
+            "begin": 12.5,
+            "end": 12.75,
+            "role": "AR",
+            "note": 62,
+            "velocity": 62
+          },
+          {
+            "begin": 12.0,
+            "end": 12.75,
+            "role": "LF",
+            "note": 54,
+            "velocity": 100
+          },
+          {
+            "begin": 12.75,
+            "end": 13.0,
+            "role": "AR",
+            "note": 69,
+            "velocity": 64
+          },
+          {
+            "begin": 12.75,
+            "end": 13.0,
+            "role": "LF",
+            "note": 54,
+            "velocity": 76
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "AR",
+            "note": 66,
+            "velocity": 62
+          },
+          {
+            "begin": 13.25,
+            "end": 13.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 64
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 13.75,
+            "end": 14.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 64
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 58
+          },
+          {
+            "begin": 13.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 66,
+            "velocity": 92
+          },
+          {
+            "begin": 13.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 92
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LF",
+            "note": 57,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LB",
+            "note": 38,
+            "velocity": 62
+          },
+          {
+            "begin": 14.0,
+            "end": 14.25,
+            "role": "AR",
+            "note": 64,
+            "velocity": 66
+          },
+          {
+            "begin": 14.25,
+            "end": 14.5,
+            "role": "AR",
+            "note": 67,
+            "velocity": 68
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "AR",
+            "note": 64,
+            "velocity": 66
+          },
+          {
+            "begin": 14.75,
+            "end": 15.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 68
+          },
+          {
+            "begin": 15.0,
+            "end": 15.25,
+            "role": "AR",
+            "note": 55,
+            "velocity": 70
+          },
+          {
+            "begin": 15.25,
+            "end": 15.5,
+            "role": "AR",
+            "note": 60,
+            "velocity": 70
+          },
+          {
+            "begin": 15.5,
+            "end": 15.75,
+            "role": "AR",
+            "note": 64,
+            "velocity": 72
+          },
+          {
+            "begin": 14.0,
+            "end": 16.0,
+            "role": "LB",
+            "note": 36,
+            "velocity": 64
+          },
+          {
+            "begin": 15.75,
+            "end": 16.0,
+            "role": "AR",
+            "note": 67,
+            "velocity": 74
+          },
+          {
+            "begin": 14.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 64,
+            "velocity": 86
+          },
+          {
+            "begin": 14.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 60,
+            "velocity": 86
+          },
+          {
+            "begin": 16.0,
+            "end": 16.5,
+            "role": "ST",
+            "note": 36,
+            "velocity": 89
+          },
+          {
+            "begin": 16.0,
+            "end": 16.75,
+            "role": "LF",
+            "note": 59,
+            "velocity": 100
+          },
+          {
+            "begin": 16.0,
+            "end": 18.0,
+            "role": "LB",
+            "note": 31,
+            "velocity": 66
+          },
+          {
+            "begin": 14.0,
+            "end": 18.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 61
+          },
+          {
+            "begin": 14.0,
+            "end": 18.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 61
+          },
+          {
+            "begin": 16.0,
+            "end": 19.0,
+            "role": "HM",
+            "note": 74,
+            "velocity": 72
+          },
+          {
+            "begin": 16.0,
+            "end": 24.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 64
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF26",
+    "phase": "b1-role",
+    "variants": {
+      "before": {
+        "csv_sha256": "74a87e2622c6ea0e9913c2dfb896325c6f7b2c7bcaa013623421513691e39f6e",
+        "midi_sha256": "ea79ce82f58cc6c8c5cec45bbdec6b01782458b67e1aa85ea6fd2c7297b57b60",
+        "metrics": {
+          "LF": {
+            "note_ons": 55,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 10,
+            "gate_quarters": 22.0,
+            "zero_gates": 1
+          },
+          "KB": {
+            "note_ons": 14,
+            "gate_quarters": 14.0,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 77,
+            "gate_quarters": 20.31111111111111,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 5,
+            "gate_quarters": 2.5,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 1,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "HM": {
+            "note_ons": 15,
+            "gate_quarters": 24.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.5,
+            "end": 8.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 66
+          },
+          {
+            "begin": 8.75,
+            "end": 9.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 100
+          },
+          {
+            "begin": 9.0,
+            "end": 9.25,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 9.25,
+            "end": 9.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 9.5,
+            "end": 9.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 100
+          },
+          {
+            "begin": 9.75,
+            "end": 10.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 10.0,
+            "end": 10.25,
+            "role": "AR",
+            "note": 57,
+            "velocity": 100
+          },
+          {
+            "begin": 10.25,
+            "end": 10.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 10.5,
+            "end": 10.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 66
+          },
+          {
+            "begin": 10.0,
+            "end": 11.0,
+            "role": "KB",
+            "note": 45,
+            "velocity": 80
+          },
+          {
+            "begin": 10.75,
+            "end": 11.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 100
+          },
+          {
+            "begin": 11.0,
+            "end": 11.25,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 11.25,
+            "end": 11.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 11.5,
+            "end": 11.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 100
+          },
+          {
+            "begin": 11.75,
+            "end": 12.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 12.0,
+            "end": 12.25,
+            "role": "AR",
+            "note": 55,
+            "velocity": 100
+          },
+          {
+            "begin": 12.25,
+            "end": 12.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 12.5,
+            "end": 12.75,
+            "role": "AR",
+            "note": 71,
+            "velocity": 66
+          },
+          {
+            "begin": 12.75,
+            "end": 13.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 100
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 71,
+            "velocity": 74
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 74,
+            "velocity": 74
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 74
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LB",
+            "note": 43,
+            "velocity": 74
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "AR",
+            "note": 67,
+            "velocity": 62
+          },
+          {
+            "begin": 13.25,
+            "end": 13.5,
+            "role": "AR",
+            "note": 60,
+            "velocity": 64
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "AR",
+            "note": 52,
+            "velocity": 66
+          },
+          {
+            "begin": 13.75,
+            "end": 14.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 64
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "GS",
+            "note": 71,
+            "velocity": 76
+          },
+          {
+            "begin": 14.0,
+            "end": 14.25,
+            "role": "AR",
+            "note": 67,
+            "velocity": 66
+          },
+          {
+            "begin": 14.25,
+            "end": 14.5,
+            "role": "AR",
+            "note": 72,
+            "velocity": 68
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "AR",
+            "note": 67,
+            "velocity": 66
+          },
+          {
+            "begin": 14.75,
+            "end": 15.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 68
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LB",
+            "note": 36,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 60,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 52,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 72,
+            "velocity": 75
+          },
+          {
+            "begin": 16.0,
+            "end": 16.5,
+            "role": "ST",
+            "note": 36,
+            "velocity": 104
+          },
+          {
+            "begin": 16.0,
+            "end": 16.75,
+            "role": "HM",
+            "note": 69,
+            "velocity": 83
+          },
+          {
+            "begin": 16.0,
+            "end": 20.0,
+            "role": "LB",
+            "note": 38,
+            "velocity": 79
+          },
+          {
+            "begin": 16.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 54,
+            "velocity": 80
+          },
+          {
+            "begin": 16.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 80
+          },
+          {
+            "begin": 16.0,
+            "end": 24.0,
+            "role": "LF",
+            "note": 74,
+            "velocity": 80
+          },
+          {
+            "begin": 16.0,
+            "end": 28.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 80
+          }
+        ]
+      },
+      "after": {
+        "csv_sha256": "c5e099e4a9d38333b11a124182c00b28e7d91f8fea6438dfc7c451dc2c5722a0",
+        "midi_sha256": "402c01326d50c345dfd32c0a65605d1b13e061e9d26fff8f283dd545dd87585c",
+        "metrics": {
+          "LF": {
+            "note_ons": 55,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 17,
+            "gate_quarters": 13.0,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 14,
+            "gate_quarters": 14.0,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 79,
+            "gate_quarters": 20.31111111111111,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 5,
+            "gate_quarters": 2.5,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 1,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "HM": {
+            "note_ons": 15,
+            "gate_quarters": 24.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.5,
+            "end": 8.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 66
+          },
+          {
+            "begin": 8.75,
+            "end": 9.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 100
+          },
+          {
+            "begin": 9.0,
+            "end": 9.25,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 9.25,
+            "end": 9.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 9.5,
+            "end": 9.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 100
+          },
+          {
+            "begin": 9.75,
+            "end": 10.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 10.0,
+            "end": 10.25,
+            "role": "AR",
+            "note": 57,
+            "velocity": 100
+          },
+          {
+            "begin": 10.25,
+            "end": 10.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 10.5,
+            "end": 10.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 66
+          },
+          {
+            "begin": 10.0,
+            "end": 11.0,
+            "role": "KB",
+            "note": 45,
+            "velocity": 80
+          },
+          {
+            "begin": 10.75,
+            "end": 11.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 100
+          },
+          {
+            "begin": 11.0,
+            "end": 11.25,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 11.25,
+            "end": 11.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 11.5,
+            "end": 11.75,
+            "role": "AR",
+            "note": 65,
+            "velocity": 100
+          },
+          {
+            "begin": 11.75,
+            "end": 12.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 12.0,
+            "end": 12.25,
+            "role": "AR",
+            "note": 55,
+            "velocity": 100
+          },
+          {
+            "begin": 12.25,
+            "end": 12.5,
+            "role": "AR",
+            "note": 62,
+            "velocity": 66
+          },
+          {
+            "begin": 12.5,
+            "end": 12.75,
+            "role": "AR",
+            "note": 71,
+            "velocity": 66
+          },
+          {
+            "begin": 12.75,
+            "end": 13.0,
+            "role": "AR",
+            "note": 62,
+            "velocity": 100
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 71,
+            "velocity": 74
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 74,
+            "velocity": 74
+          },
+          {
+            "begin": 12.0,
+            "end": 13.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 74
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "AR",
+            "note": 67,
+            "velocity": 62
+          },
+          {
+            "begin": 13.25,
+            "end": 13.5,
+            "role": "AR",
+            "note": 60,
+            "velocity": 64
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "AR",
+            "note": 52,
+            "velocity": 66
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "LB",
+            "note": 43,
+            "velocity": 90
+          },
+          {
+            "begin": 13.75,
+            "end": 14.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 64
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "GS",
+            "note": 71,
+            "velocity": 76
+          },
+          {
+            "begin": 14.0,
+            "end": 14.25,
+            "role": "AR",
+            "note": 67,
+            "velocity": 66
+          },
+          {
+            "begin": 14.25,
+            "end": 14.5,
+            "role": "AR",
+            "note": 72,
+            "velocity": 68
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "AR",
+            "note": 67,
+            "velocity": 66
+          },
+          {
+            "begin": 14.75,
+            "end": 15.0,
+            "role": "AR",
+            "note": 60,
+            "velocity": 68
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 67,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 60,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 52,
+            "velocity": 75
+          },
+          {
+            "begin": 13.0,
+            "end": 16.0,
+            "role": "LF",
+            "note": 72,
+            "velocity": 75
+          },
+          {
+            "begin": 16.0,
+            "end": 16.5,
+            "role": "ST",
+            "note": 36,
+            "velocity": 104
+          },
+          {
+            "begin": 16.0,
+            "end": 16.75,
+            "role": "HM",
+            "note": 69,
+            "velocity": 83
+          },
+          {
+            "begin": 16.0,
+            "end": 17.0,
+            "role": "LB",
+            "note": 38,
+            "velocity": 92
+          },
+          {
+            "begin": 16.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 54,
+            "velocity": 80
+          },
+          {
+            "begin": 16.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 80
+          },
+          {
+            "begin": 16.0,
+            "end": 24.0,
+            "role": "LF",
+            "note": 74,
+            "velocity": 80
+          },
+          {
+            "begin": 16.0,
+            "end": 28.0,
+            "role": "LF",
+            "note": 62,
+            "velocity": 80
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF29",
+    "phase": "b1-role",
+    "variants": {
+      "before": {
+        "csv_sha256": "aa81380777059f3d6c54192724e16891d89d49108e19de8b637f9f4b905a3291",
+        "midi_sha256": "050334f364d661431d0148d27e266b82702df1d2979814c9da673c797c32827d",
+        "metrics": {
+          "LF": {
+            "note_ons": 42,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 7,
+            "gate_quarters": 21.5,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 72,
+            "gate_quarters": 18.0,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 64,
+            "gate_quarters": 35.0,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 2,
+            "gate_quarters": 6.0,
+            "zero_gates": 0
+          },
+          "HM": {
+            "note_ons": 12,
+            "gate_quarters": 12.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.5,
+            "end": 8.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 8.5,
+            "end": 9.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 9.0,
+            "end": 9.25,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 9.0,
+            "end": 9.666666666666666,
+            "role": "AR",
+            "note": 62,
+            "velocity": 48
+          },
+          {
+            "begin": 9.5,
+            "end": 9.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 9.666666666666666,
+            "end": 10.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 40
+          },
+          {
+            "begin": 10.0,
+            "end": 10.666666666666666,
+            "role": "AR",
+            "note": 52,
+            "velocity": 50
+          },
+          {
+            "begin": 10.5,
+            "end": 10.75,
+            "role": "KB",
+            "note": 40,
+            "velocity": 80
+          },
+          {
+            "begin": 10.666666666666666,
+            "end": 11.0,
+            "role": "AR",
+            "note": 55,
+            "velocity": 42
+          },
+          {
+            "begin": 11.0,
+            "end": 11.25,
+            "role": "KB",
+            "note": 40,
+            "velocity": 80
+          },
+          {
+            "begin": 11.5,
+            "end": 11.75,
+            "role": "KB",
+            "note": 40,
+            "velocity": 80
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "AR",
+            "note": 70,
+            "velocity": 46
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 70,
+            "velocity": 59
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 59
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 52,
+            "velocity": 59
+          },
+          {
+            "begin": 12.5,
+            "end": 12.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 13.0,
+            "end": 13.25,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 13.5,
+            "end": 13.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "HM",
+            "note": 69,
+            "velocity": 77
+          },
+          {
+            "begin": 14.5,
+            "end": 14.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 14.0,
+            "end": 15.0,
+            "role": "HM",
+            "note": 74,
+            "velocity": 71
+          },
+          {
+            "begin": 15.0,
+            "end": 15.25,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 15.0,
+            "end": 15.5,
+            "role": "HM",
+            "note": 81,
+            "velocity": 71
+          },
+          {
+            "begin": 15.5,
+            "end": 15.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 15.5,
+            "end": 16.0,
+            "role": "HM",
+            "note": 77,
+            "velocity": 71
+          },
+          {
+            "begin": 16.0,
+            "end": 16.666666666666668,
+            "role": "AR",
+            "note": 53,
+            "velocity": 50
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LB",
+            "note": 38,
+            "velocity": 62
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 53,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 57,
+            "velocity": 58
+          }
+        ]
+      },
+      "after": {
+        "csv_sha256": "f50894da6d98908b8f7d05679ea6fc21da83bc39c26205e8c0935a9f74c12444",
+        "midi_sha256": "1f71d502f3e0a7e045ace852918799e2f124d758af9fb82b6994ae67e2fde89e",
+        "metrics": {
+          "LF": {
+            "note_ons": 43,
+            "gate_quarters": 48.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 8,
+            "gate_quarters": 22.0,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 42,
+            "gate_quarters": 10.5,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 64,
+            "gate_quarters": 35.0,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 2,
+            "gate_quarters": 6.0,
+            "zero_gates": 0
+          },
+          "HM": {
+            "note_ons": 12,
+            "gate_quarters": 12.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 8.5,
+            "end": 8.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 8.5,
+            "end": 9.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 66
+          },
+          {
+            "begin": 9.0,
+            "end": 9.25,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 9.0,
+            "end": 9.666666666666666,
+            "role": "AR",
+            "note": 62,
+            "velocity": 48
+          },
+          {
+            "begin": 9.5,
+            "end": 9.75,
+            "role": "KB",
+            "note": 38,
+            "velocity": 80
+          },
+          {
+            "begin": 9.666666666666666,
+            "end": 10.0,
+            "role": "AR",
+            "note": 57,
+            "velocity": 40
+          },
+          {
+            "begin": 10.0,
+            "end": 10.666666666666666,
+            "role": "AR",
+            "note": 52,
+            "velocity": 50
+          },
+          {
+            "begin": 10.5,
+            "end": 10.75,
+            "role": "KB",
+            "note": 40,
+            "velocity": 80
+          },
+          {
+            "begin": 10.666666666666666,
+            "end": 11.0,
+            "role": "AR",
+            "note": 55,
+            "velocity": 42
+          },
+          {
+            "begin": 11.0,
+            "end": 11.25,
+            "role": "KB",
+            "note": 40,
+            "velocity": 80
+          },
+          {
+            "begin": 11.5,
+            "end": 11.75,
+            "role": "KB",
+            "note": 40,
+            "velocity": 80
+          },
+          {
+            "begin": 11.0,
+            "end": 12.0,
+            "role": "AR",
+            "note": 70,
+            "velocity": 46
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 70,
+            "velocity": 59
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 55,
+            "velocity": 59
+          },
+          {
+            "begin": 10.0,
+            "end": 12.0,
+            "role": "LF",
+            "note": 52,
+            "velocity": 59
+          },
+          {
+            "begin": 12.0,
+            "end": 14.0,
+            "role": "HM",
+            "note": 69,
+            "velocity": 77
+          },
+          {
+            "begin": 14.0,
+            "end": 15.0,
+            "role": "HM",
+            "note": 74,
+            "velocity": 71
+          },
+          {
+            "begin": 15.0,
+            "end": 15.5,
+            "role": "HM",
+            "note": 81,
+            "velocity": 71
+          },
+          {
+            "begin": 15.5,
+            "end": 16.0,
+            "role": "HM",
+            "note": 77,
+            "velocity": 71
+          },
+          {
+            "begin": 16.0,
+            "end": 16.666666666666668,
+            "role": "AR",
+            "note": 53,
+            "velocity": 50
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LB",
+            "note": 38,
+            "velocity": 62
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 53,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 58
+          },
+          {
+            "begin": 12.0,
+            "end": 20.0,
+            "role": "LF",
+            "note": 57,
+            "velocity": 58
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "s1-diagonal",
+    "phase": "b2",
+    "variants": {
+      "before": {
+        "csv_sha256": "8ad723392aaa991a89a9691f7f86bab00e0284d9266283770c437fc253ad5890",
+        "midi_sha256": "08349898c81393f8cc5f1001000e86930165f70633b44a13f5ed337dc27df7eb",
+        "metrics": {
+          "LF": {
+            "note_ons": 39,
+            "gate_quarters": 115.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 52,
+            "gate_quarters": 9.75,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 17,
+            "gate_quarters": 106.25,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 26,
+            "gate_quarters": 9.75,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 70,
+            "gate_quarters": 39.5,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 6,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 6,
+            "gate_quarters": 3.0,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 1,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "HM": {
+            "note_ons": 15,
+            "gate_quarters": 32.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 49.0,
+            "end": 49.5,
+            "role": "AR",
+            "note": 69,
+            "velocity": 75
+          },
+          {
+            "begin": 49.5,
+            "end": 50.0,
+            "role": "AR",
+            "note": 73,
+            "velocity": 66
+          },
+          {
+            "begin": 50.0,
+            "end": 50.5,
+            "role": "AR",
+            "note": 74,
+            "velocity": 76
+          },
+          {
+            "begin": 50.5,
+            "end": 51.0,
+            "role": "AR",
+            "note": 78,
+            "velocity": 72
+          },
+          {
+            "begin": 50.0,
+            "end": 51.0,
+            "role": "LB",
+            "note": 50,
+            "velocity": 74
+          },
+          {
+            "begin": 49.0,
+            "end": 51.0,
+            "role": "LF",
+            "note": 78,
+            "velocity": 57
+          },
+          {
+            "begin": 49.0,
+            "end": 51.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 57
+          },
+          {
+            "begin": 49.0,
+            "end": 51.0,
+            "role": "LF",
+            "note": 61,
+            "velocity": 57
+          },
+          {
+            "begin": 51.0,
+            "end": 51.5,
+            "role": "AR",
+            "note": 81,
+            "velocity": 72
+          },
+          {
+            "begin": 52.0,
+            "end": 53.0,
+            "role": "AR",
+            "note": 81,
+            "velocity": 69
+          },
+          {
+            "begin": 52.0,
+            "end": 53.0,
+            "role": "LB",
+            "note": 58,
+            "velocity": 72
+          },
+          {
+            "begin": 53.0,
+            "end": 54.0,
+            "role": "AR",
+            "note": 77,
+            "velocity": 75
+          },
+          {
+            "begin": 54.0,
+            "end": 55.0,
+            "role": "AR",
+            "note": 74,
+            "velocity": 63
+          },
+          {
+            "begin": 53.0,
+            "end": 55.0,
+            "role": "LB",
+            "note": 58,
+            "velocity": 71
+          },
+          {
+            "begin": 52.0,
+            "end": 55.0,
+            "role": "LF",
+            "note": 58,
+            "velocity": 56
+          },
+          {
+            "begin": 55.0,
+            "end": 56.0,
+            "role": "AR",
+            "note": 65,
+            "velocity": 65
+          },
+          {
+            "begin": 56.0,
+            "end": 57.0,
+            "role": "AR",
+            "note": 69,
+            "velocity": 66
+          },
+          {
+            "begin": 56.0,
+            "end": 57.0,
+            "role": "LB",
+            "note": 50,
+            "velocity": 73
+          },
+          {
+            "begin": 51.0,
+            "end": 57.0,
+            "role": "LF",
+            "note": 81,
+            "velocity": 54
+          },
+          {
+            "begin": 51.0,
+            "end": 57.0,
+            "role": "LF",
+            "note": 74,
+            "velocity": 58
+          },
+          {
+            "begin": 51.0,
+            "end": 57.0,
+            "role": "LF",
+            "note": 65,
+            "velocity": 54
+          }
+        ]
+      },
+      "after": {
+        "csv_sha256": "f03460ec82c00cae5553cb31720c076f2fbd95b50029bdbb005106ca407037cd",
+        "midi_sha256": "38db1e81d17899bb824cc6f540729e871828ecb5ca9e2baef7b87ba794c0c6a9",
+        "metrics": {
+          "LF": {
+            "note_ons": 38,
+            "gate_quarters": 115.0,
+            "zero_gates": 0
+          },
+          "KF": {
+            "note_ons": 52,
+            "gate_quarters": 9.75,
+            "zero_gates": 0
+          },
+          "LB": {
+            "note_ons": 17,
+            "gate_quarters": 107.25,
+            "zero_gates": 0
+          },
+          "KB": {
+            "note_ons": 26,
+            "gate_quarters": 9.75,
+            "zero_gates": 0
+          },
+          "AR": {
+            "note_ons": 70,
+            "gate_quarters": 39.5,
+            "zero_gates": 0
+          },
+          "TU": {
+            "note_ons": 6,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "ST": {
+            "note_ons": 6,
+            "gate_quarters": 3.0,
+            "zero_gates": 0
+          },
+          "GS": {
+            "note_ons": 1,
+            "gate_quarters": 2.0,
+            "zero_gates": 0
+          },
+          "HM": {
+            "note_ons": 15,
+            "gate_quarters": 32.0,
+            "zero_gates": 0
+          },
+          "DRUMS": {
+            "note_ons": 0,
+            "gate_quarters": 0,
+            "zero_gates": 0
+          }
+        },
+        "events_near_focus": [
+          {
+            "begin": 49.0,
+            "end": 49.5,
+            "role": "AR",
+            "note": 69,
+            "velocity": 75
+          },
+          {
+            "begin": 49.5,
+            "end": 50.0,
+            "role": "AR",
+            "note": 73,
+            "velocity": 66
+          },
+          {
+            "begin": 50.0,
+            "end": 50.5,
+            "role": "AR",
+            "note": 74,
+            "velocity": 76
+          },
+          {
+            "begin": 50.5,
+            "end": 51.0,
+            "role": "AR",
+            "note": 78,
+            "velocity": 72
+          },
+          {
+            "begin": 50.0,
+            "end": 51.0,
+            "role": "LB",
+            "note": 50,
+            "velocity": 74
+          },
+          {
+            "begin": 49.0,
+            "end": 51.0,
+            "role": "LF",
+            "note": 78,
+            "velocity": 57
+          },
+          {
+            "begin": 49.0,
+            "end": 51.0,
+            "role": "LF",
+            "note": 69,
+            "velocity": 57
+          },
+          {
+            "begin": 49.0,
+            "end": 51.0,
+            "role": "LF",
+            "note": 61,
+            "velocity": 57
+          },
+          {
+            "begin": 51.0,
+            "end": 51.5,
+            "role": "AR",
+            "note": 81,
+            "velocity": 72
+          },
+          {
+            "begin": 52.0,
+            "end": 53.0,
+            "role": "AR",
+            "note": 77,
+            "velocity": 69
+          },
+          {
+            "begin": 52.0,
+            "end": 53.0,
+            "role": "LB",
+            "note": 50,
+            "velocity": 72
+          },
+          {
+            "begin": 53.0,
+            "end": 54.0,
+            "role": "AR",
+            "note": 81,
+            "velocity": 75
+          },
+          {
+            "begin": 54.0,
+            "end": 55.0,
+            "role": "AR",
+            "note": 77,
+            "velocity": 63
+          },
+          {
+            "begin": 53.0,
+            "end": 56.0,
+            "role": "LB",
+            "note": 50,
+            "velocity": 71
+          },
+          {
+            "begin": 55.0,
+            "end": 56.0,
+            "role": "AR",
+            "note": 69,
+            "velocity": 65
+          },
+          {
+            "begin": 56.0,
+            "end": 57.0,
+            "role": "AR",
+            "note": 65,
+            "velocity": 66
+          },
+          {
+            "begin": 56.0,
+            "end": 57.0,
+            "role": "LB",
+            "note": 50,
+            "velocity": 73
+          },
+          {
+            "begin": 51.0,
+            "end": 57.0,
+            "role": "LF",
+            "note": 81,
+            "velocity": 54
+          },
+          {
+            "begin": 51.0,
+            "end": 57.0,
+            "role": "LF",
+            "note": 74,
+            "velocity": 58
+          },
+          {
+            "begin": 51.0,
+            "end": 57.0,
+            "role": "LF",
+            "note": 65,
+            "velocity": 54
+          }
+        ]
+      }
+    }
+  }
+]
