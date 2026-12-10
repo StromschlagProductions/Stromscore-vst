@@ -9,11 +9,12 @@ Ausgangsbasis: `11425be`, musikalische Vergleichsreferenz `600748d`.
 
 Keine musikalischen Regeln, Parameter, GUI, Caches über Abfragegrenzen oder neuen Vorbereitungs-Threads eingeführt.
 
-## Laufende Nachweise
+## Nachweise / weiterer gezielter Kandidat
 
-- Beide Kandidaten separat gegen die vorhandenen 1.649 Referenzverläufe und 220 Auditverläufe, einschließlich musikalischer Zustände und 36 vorhandener SMF-Dateien. Maßgeblich sind die abschließenden SUMMARY-Dateien, nicht Zwischenzähler.
-- Uninstrumentierte direkte Prozessorvergleiche mit `600748d`, dem späteren 4.1-Stand vor A2 und `11425be` werden vorbereitet.
-- Windows-DEV-Workflow: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48636030773 – noch keine Auslieferungsfreigabe.
+- S1 und S1+S2: jeweils alle 1.869 Referenz-/Auditfälle, musikalische Zustände und alle 36 vorhandenen SMF-Dateien exakt. Direkter Projektlade-/Transportvergleich: 144/144 exakt. Zeitmessungen: 1.008 Matrixläufe und 640 Bestätigungsläufe, alle 800 geordneten MIDI-/CC-Hashpaare unverändert. Rohdaten vollständig und hashgeprüft komprimiert.
+- Direkte historische Messungen abgeschlossen. Kein großer allgemeiner kalter Startkostensprung nach `600748d` nachgewiesen; bereits dort kritische Lasten. Endgültige Auswertung folgt.
+- S3 `a331219d`: unveränderte Rangformel erlaubt eine sichere Ranguntergrenze vor teurer Kandidatenprüfung. Pilot: Shore etwa 1,93 → 1,14 ms. Noch vollständige Abnahme erforderlich; siehe VALIDITY.md.
+- Der vorläufige S1/S2-Windowslauf 48636030773 wurde nach Aufnahme von S3 beendet. Maßgeblich ist jetzt https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493 auf `a331219d`. Keine Auslieferungsfreigabe vor allen endgültigen Nachweisen.
 
 ## Historischer Erstbefund, noch kein kausaler Messnachweis
 

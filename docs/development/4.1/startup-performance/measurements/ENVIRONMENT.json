@@ -1,0 +1,14 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "model name\t: AMD EPYC 9V74 80-Core Processor",
+  "affinity_before": [
+    0,
+    1,
+    2
+  ],
+  "measurement_cpu": 0,
+  "cgroup_cpu_max": "200000 100000",
+  "runner": "StartupRunner.cpp",
+  "repetitions": 5,
+  "measured": "CLOCK_THREAD_CPUTIME_ID and monotonic wall time around real processBlock; no instrumented Source"
+}

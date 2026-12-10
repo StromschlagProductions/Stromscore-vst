@@ -22,6 +22,18 @@ Innerhalb eines tatsächlich benötigten Lookbacks bleiben alle Einsätze bis ei
 
 ## Echtzeit und musikalischer Bestand
 
-Der gesamte Runtime-Diff besteht aus zwei Schleifenwächtern und der engeren vorhandenen Chase-Schleife. Keine zusätzlichen Allokationen, Locks, Dateioperationen, Threads, Vorlaufzeit, späteren Anfangsnoten oder abfrageübergreifenden Caches. Keine Änderung an Harmonik, Profilen, Motivtransformation, Tonbindungen, UNRUHE, Morphing, Transportsemantik oder CC-Regeln. N01/N02 und Goldsmith U01 werden nicht bearbeitet.
+S1/S2 bestehen aus zwei Schleifenwächtern und der engeren vorhandenen Chase-Schleife. Der zusätzlich geprüfte S3-Kandidat ist unten gesondert erläutert. Keine zusätzlichen Allokationen, Locks, Dateioperationen, Threads, Vorlaufzeit, späteren Anfangsnoten oder abfrageübergreifenden Caches. Keine Änderung an Harmonik, Profilen, Motivtransformation, Tonbindungen, UNRUHE, Morphing, Transportsemantik oder CC-Regeln. N01/N02 und Goldsmith U01 werden nicht bearbeitet.
 
 Abnahmeergebnisse stehen in den getrennten `validation/*/SUMMARY.json`, im direkten fokussierten Prozessorvergleich und im abschließenden Bericht. Dieser Gültigkeitsnachweis allein ersetzt nicht die Mess- und Vergleichsergebnisse.
+
+## S3 – bestehende Ranguntergrenze, keine neue Auswahlregel
+
+Kandidat `a331219d`: Die bisherige Rangformel wird unverändert durch eine lokale `rankFor(score)`-Funktion berechnet. Dieselben XYZ-Abstände, Registerkosten, IDs, Seed-/Phrasen-/Rollenwerte, deterministischen Hash-Ziehungen, Exponentialgewichte und Vergleiche bleiben erhalten.
+
+`placeAuthoredMotif()` liefert bei einer gültigen Platzierung ausschließlich nichtnegative Kosten: `abs(base-preferred)`. Der endgültige Score ist unverändert `distance + .0001f * cost`. Seine Untergrenze ist daher `distance`. Bei der linearen Auswahl und bei der vorhandenen positiven exponentiellen Rangfunktion kann ein zusätzlicher nichtnegativer Registeranteil den Rang nicht verbessern. Ist bereits der Rang bei hypothetisch kostenfreier Platzierung **strikt schlechter** als der vorhandene Sieger, kann die Quelle unabhängig von ihrer Harmonieverträglichkeit nicht gewinnen. Ausschließlich dann entfallen ihre teuren verbleibenden Prüfungen.
+
+Ohne bestehenden Sieger erfolgt keine solche Abkürzung. Gleichstände bleiben unverändert in ihrer ursprünglichen Quellreihenfolge. Jede Quelle, die den Sieger noch erreichen oder verbessern könnte, durchläuft weiterhin sämtliche Harmonie-, Auflösungs-, Dauer- und Registerprüfungen. Nicht passende Quellen werden nicht spielbar gemacht.
+
+`MaterialExperience::draw()` und `randomKey()` sind reine, unveränderte Hashfunktionen; der frühere Berechnungszeitpunkt verbraucht keinen Zufallsstrom und verändert weder musikalische Erfahrung noch IDs oder Zustände. Die Harmonieabfragen in dieser konstanteinstellungengebundenen Funktion verändern die Rangabhängigkeiten nicht. Auswirkungen auf die vorhandene Scratch-Befüllung werden wie bei S1/S2 mit den vollständigen geordneten Referenzen abgesichert.
+
+Der Pilot enthält 324 uninstrumentierte reale Prozessorläufe (108 Dreiergruppen: `11425be`, S1+S2, S1+S2+S3), alle elf Profile und CUSTOM, ruhiger/mittlerer/dramatischer Punkt, drei Wiederholungen und identische MIDI-/CC-Hashes. Das ist noch keine vollständige S3-Abnahme; maßgeblich sind dessen getrennte 1.869-Fälle-Prüfung, direkter Wiederanlaufvergleich, Bestätigungsmessungen und nativer Windowslauf.
