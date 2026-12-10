@@ -1,0 +1,26 @@
+{
+  "commands": [
+    [
+      "g++",
+      "-std=c++17",
+      "-O2",
+      "-I/workspace/work/n02-screen/baseline",
+      "/workspace/work/stromscore-4.1-n02/docs/research/musical-painter-restfehler-4.1/tools/HostRateProbe.cpp",
+      "-o",
+      "/workspace/work/n02-screen/baseline/probe"
+    ],
+    [
+      "g++",
+      "-std=c++17",
+      "-O2",
+      "-I/workspace/work/n02-screen/candidate",
+      "/workspace/work/stromscore-4.1-n02/docs/research/musical-painter-restfehler-4.1/tools/HostRateProbe.cpp",
+      "-o",
+      "/workspace/work/n02-screen/candidate/probe"
+    ]
+  ],
+  "binaries": {
+    "baseline": "b31026e4115a2da0f39be9a8832057e907007900f1e700ed5c49b8df744b55f1",
+    "candidate": "7c7d2d621d79face6ab991d475183402e5c98f02af6f3fdc7b3507e556cd8924"
+  }
+}

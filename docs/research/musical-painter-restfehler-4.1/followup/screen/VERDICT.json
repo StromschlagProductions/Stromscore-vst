@@ -1,0 +1,32 @@
+{
+  "verdict": "REJECTED_NO_RECOMMENDATION",
+  "reason": "Later nonzero CC trajectories changed; musical neutrality fails.",
+  "cases": 13,
+  "n02_pairs_removed": 23,
+  "regular_positive_note_streams_unchanged_in_screen": true,
+  "all_other_notes_only_expected_pair_removal": true,
+  "cases_equal_except_expected_pairs": 12,
+  "failing_case": "reference-s1-p8-z0-seed23-b64-j0",
+  "cc_removed": 82,
+  "cc_added": 91,
+  "first_changed_cc": {
+    "baseline": [
+      2995200,
+      184,
+      1,
+      104
+    ],
+    "candidate": [
+      2995200,
+      184,
+      1,
+      89
+    ],
+    "host_quarter": 104.0
+  },
+  "u01_unchanged": true,
+  "full_1649_replay_not_run": "Already rejected by the bounded actual-reference screen; no justification for broader builds or repetitions.",
+  "ordered_reference_note_streams_equal_after_only_n02_pair_exclusion": true,
+  "cases_ordered_equal_except_expected_pairs": 6,
+  "comparison_note": "12 equal-event-multiset contexts are not 12 byte-equal streams: only 6 retain full CC/note ordering after expected pair removal; 6 have same-offset ordering changes, 1 also has changed later CC values."
+}

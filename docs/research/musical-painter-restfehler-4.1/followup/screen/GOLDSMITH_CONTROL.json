@@ -1,0 +1,72 @@
+{
+  "case": "unavailable-s6-z0-p9",
+  "configuration": [
+    "style 6",
+    "path 9",
+    "bars 32",
+    "seed 23",
+    "z 0",
+    "block 256"
+  ],
+  "candidate_full_midi_cc_equal_to_baseline": true,
+  "baseline_ordered_notes_equal_to_actual_processor": true,
+  "full_equal_to_actual_processor": false,
+  "comparison": "Complete run, including q76 and following block; no LF exception or filter.",
+  "actual_processor_difference_is_only_transport_cc123": true,
+  "processor_wrapper_extra_events": [
+    [
+      3686400,
+      176,
+      123,
+      0
+    ],
+    [
+      3686400,
+      177,
+      123,
+      0
+    ],
+    [
+      3686400,
+      178,
+      123,
+      0
+    ],
+    [
+      3686400,
+      179,
+      123,
+      0
+    ],
+    [
+      3686400,
+      180,
+      123,
+      0
+    ],
+    [
+      3686400,
+      181,
+      123,
+      0
+    ],
+    [
+      3686400,
+      182,
+      123,
+      0
+    ],
+    [
+      3686400,
+      183,
+      123,
+      0
+    ],
+    [
+      3686400,
+      184,
+      123,
+      0
+    ]
+  ]
+}

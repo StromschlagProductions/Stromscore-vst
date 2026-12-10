@@ -1,0 +1,45 @@
+diff --git a/Source/MusicalMorphAdapter.h b/Source/MusicalMorphAdapter.h
+index d2a9f968..de5a44ab 100644
+--- a/Source/MusicalMorphAdapter.h
++++ b/Source/MusicalMorphAdapter.h
+@@ -136,6 +136,12 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
+         // Finish a too-short remainder naturally; do not manufacture a new
+         // articulation shorter than this instrument's existing duration limit.
+         if(musicaltime::fromQuarters(performed(a.endTime,a.timing)-currentPerformanceQuarter)<cap.minDuration){++i;continue;}
++        // Experimental N02 only: an ordinary, unbounded performance is about
++        // to retire this role by its unchanged hysteresis decision. Keep the
++        // old-tone cleanup, but do not physically revoice the retiring role.
++        if(a.out!=OutArp&&!s.scene&&s.sceneBars==0&&!manualEndTime
++            &&prevOn[kOutputLayer[a.out]]&&hysteresisReleasesAt(kOutputLayer[a.out],p.time,s))
++        {removeActive(i,offset,out);continue;}
+         int ladder[128],n=0;
+         for(int pitch=std::max(0,cap.range.low);pitch<=std::min(127,cap.range.high);++pitch)if(composition::pitchBit(pitch)&mask)ladder[n++]=pitch;
+         if(!n){++i;continue;} // No invented/clamped foreign key for a narrow patch.
+diff --git a/Source/ScoreEngine.h b/Source/ScoreEngine.h
+index 41ae30fe..eb51a84f 100644
+--- a/Source/ScoreEngine.h
++++ b/Source/ScoreEngine.h
+@@ -1175,6 +1175,14 @@ private:
+         return (m <= 1 || span <= 1 || i <= 0) ? 0 : (long long) std::lround ((double) i * (double) (span - 1) / (double) (m - 1));
+     }
+ 
++    // Existing hysteresis release decision, shared with the bounded N02 probe.
++    bool hysteresisReleasesAt(int layer,musicaltime::Tick time,const Settings& s)const
++    {
++        const auto barDuration=musicaltime::fromGridStep(meter.len);
++        return s.inertia&&time%barDuration==musicaltime::Tick{}&&hOn[layer]
++            &&levelOff(s,layer)&&time-hSince[layer]>=barDuration*s.policy.texture.minimumActiveBars;
++    }
++
+     // Was klingt jetzt: Traegheit, Aufbau, Ausduennen, Ende. Setzt on[], gain[], boost[] und die Sonderfaelle des Einstiegs.
+     void updateScene (musicaltime::Tick time, const Pos& p, const Settings& s, bool fresh, int offset, EventList& out)
+     {
+@@ -1207,7 +1215,7 @@ private:
+             if (fresh) { hOn[l] = levelOn (s, l); hSince[l] = time; prevOn[l] = false; continue; }
+             if (! s.inertia || ! barStart) continue;
+             if (! hOn[l] && levelOn (s, l)) { hOn[l] = true; hSince[l] = time; }
+-            else if (hOn[l] && levelOff (s, l) && time - hSince[l] >= barDuration*s.policy.texture.minimumActiveBars) hOn[l] = false;
++            else if (hysteresisReleasesAt(l,time,s)) hOn[l] = false;
+         }
+ 
+         int m = 0;

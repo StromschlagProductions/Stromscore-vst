@@ -1,0 +1,125 @@
+[
+  {
+    "case": "cc-switch-s9",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "manual-s9-m1",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "reference-s1-p8-z0-seed23-b64-j0",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false,
+    "actual_difference_is_only_processor_all_notes_off_123_at_stop": true,
+    "exact_omitted_wrapper_events": [
+      [
+        7372800,
+        176,
+        123,
+        0
+      ],
+      [
+        7372800,
+        177,
+        123,
+        0
+      ],
+      [
+        7372800,
+        178,
+        123,
+        0
+      ],
+      [
+        7372800,
+        179,
+        123,
+        0
+      ],
+      [
+        7372800,
+        180,
+        123,
+        0
+      ],
+      [
+        7372800,
+        181,
+        123,
+        0
+      ],
+      [
+        7372800,
+        182,
+        123,
+        0
+      ],
+      [
+        7372800,
+        183,
+        123,
+        0
+      ],
+      [
+        7372800,
+        184,
+        123,
+        0
+      ]
+    ],
+    "entire_ordered_musical_notes_and_cc_equal": true
+  },
+  {
+    "case": "reference-s8-p8-z0-seed23-b64-j0",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "reference-s8-p8-z0.5-seed23-b64-j0",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "reference-s8-p8-z1-seed23-b64-j0",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "supp-no-lead-s1",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "supp-no-lead-s11",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "supp-no-lead-s8",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "supp-no-lead-s9",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "transport-s1-z0-continue",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "transport-s8-z0-restart",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  },
+  {
+    "case": "transport-s8-z1-restart",
+    "ordered_notes_equal": true,
+    "full_midi_cc_equal": false
+  }
+]
