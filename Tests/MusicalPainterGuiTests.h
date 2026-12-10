@@ -24,7 +24,7 @@ int musicalPainterGuiTests(const juce::String& directory)
      CHECK(find("drum-midi-activity")->getX()==melody->getX()+159);
      CHECK(find("drum-monitor-label")->getY()==(expanded?390:332));
      CHECK(find("scene-finish")->getBounds()==juce::Rectangle<int>(720,expanded?362:332,132,24));
-     CHECK(find("ende")->isShowing()&&find("ende")->getBounds()==juce::Rectangle<int>(858,expanded?362:332,118,24));
+     CHECK(drumEnding(*editor)&&drumEnding(*editor)->isShowing()&&drumEnding(*editor)->getBounds()==juce::Rectangle<int>(858,expanded?362:332,118,24));
      CHECK(!find("scene-status")->getBounds().intersects(find("scene-finish")->getBounds()));
      CHECK(processor.apvts.copyState().toXmlString()==before);shot("main-"+juce::String(theme?"light":"dark")+"-"+(expanded?"expanded":"folded")+"-"+juce::String(width));
     });

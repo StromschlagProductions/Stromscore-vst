@@ -1,0 +1,530 @@
+{
+  "baseline": "0f95979a",
+  "header_reference": "600748d",
+  "header_render_block_identical_to_reference": true,
+  "unchanged_data": true,
+  "source_files": [
+    {
+      "file": "Source/RoleRhythm.h",
+      "identical": true,
+      "baseline_sha256": "72d9e8ada04aa726dd74323b984a2733a5f4865ccdf0348b53bcdeedd1a7275a",
+      "current_sha256": "72d9e8ada04aa726dd74323b984a2733a5f4865ccdf0348b53bcdeedd1a7275a"
+    },
+    {
+      "file": "Source/XmasDrums.generated.h",
+      "identical": true,
+      "baseline_sha256": "51a96a615e084a5ce60342e749b3b75d763e2caac98ef3759b750ca85b281166",
+      "current_sha256": "51a96a615e084a5ce60342e749b3b75d763e2caac98ef3759b750ca85b281166"
+    },
+    {
+      "file": "Source/ModalContext.h",
+      "identical": true,
+      "baseline_sha256": "1b6d20a80aa501965902685932cfe824706ea80d1899912b4aa0788c55c8ebd0",
+      "current_sha256": "1b6d20a80aa501965902685932cfe824706ea80d1899912b4aa0788c55c8ebd0"
+    },
+    {
+      "file": "Source/CompositionDensity.h",
+      "identical": true,
+      "baseline_sha256": "771723c847930327c034c459538def88e3d7d4a6eb063def98ba8be943805edb",
+      "current_sha256": "771723c847930327c034c459538def88e3d7d4a6eb063def98ba8be943805edb"
+    },
+    {
+      "file": "Source/DensityAdapter.h",
+      "identical": true,
+      "baseline_sha256": "3f63887897597f516e8cd34ed12ebf7acbdf3f8f60aede084f87bf32db004d6f",
+      "current_sha256": "3f63887897597f516e8cd34ed12ebf7acbdf3f8f60aede084f87bf32db004d6f"
+    },
+    {
+      "file": "Source/SequenceAdapter.h",
+      "identical": true,
+      "baseline_sha256": "de5634c8f7d0f44feeaa031a4ef1617b3200d77d6f26bdd7e0ffc8b7dbbc526b",
+      "current_sha256": "de5634c8f7d0f44feeaa031a4ef1617b3200d77d6f26bdd7e0ffc8b7dbbc526b"
+    },
+    {
+      "file": "Source/HarmonyProfilePools.generated.h",
+      "identical": true,
+      "baseline_sha256": "8beaca385b243970cfd7a9dbd62901ed16954eadd3dd224d899f23103da6e16e",
+      "current_sha256": "8beaca385b243970cfd7a9dbd62901ed16954eadd3dd224d899f23103da6e16e"
+    },
+    {
+      "file": "Source/WilliamsVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "c25a6a594e0e737b333834a3c38a880dcb1cee51a88fb97e4767bf1a03f1950f",
+      "current_sha256": "c25a6a594e0e737b333834a3c38a880dcb1cee51a88fb97e4767bf1a03f1950f"
+    },
+    {
+      "file": "Source/FigureEvent.h",
+      "identical": true,
+      "baseline_sha256": "20ef08d4e671a553e1f52a569324f58f1d7b1514becc32b13a57a8a094b22919",
+      "current_sha256": "20ef08d4e671a553e1f52a569324f58f1d7b1514becc32b13a57a8a094b22919"
+    },
+    {
+      "file": "Source/CustomIdentityAdapter.h",
+      "identical": true,
+      "baseline_sha256": "cee5f90f6592b3417d158677269e576dd77c66f556195730380042c65f277145",
+      "current_sha256": "cee5f90f6592b3417d158677269e576dd77c66f556195730380042c65f277145"
+    },
+    {
+      "file": "Source/CompositionPolicy.h",
+      "identical": true,
+      "baseline_sha256": "4928768a41610baedb8d07108f7c3ba166c89e1d15b1caa856d079b7dab09736",
+      "current_sha256": "4928768a41610baedb8d07108f7c3ba166c89e1d15b1caa856d079b7dab09736"
+    },
+    {
+      "file": "Source/LayerAdapter.h",
+      "identical": true,
+      "baseline_sha256": "927841c8ab2985da245564dfce14b80c5193efe136a74dd13abbb5fc60171060",
+      "current_sha256": "927841c8ab2985da245564dfce14b80c5193efe136a74dd13abbb5fc60171060"
+    },
+    {
+      "file": "Source/InterpretationAdapter.h",
+      "identical": true,
+      "baseline_sha256": "b04cf61d92251aad2f7e6e00c1c54ab33826bd03d1524babc13269382bd808d3",
+      "current_sha256": "b04cf61d92251aad2f7e6e00c1c54ab33826bd03d1524babc13269382bd808d3"
+    },
+    {
+      "file": "Source/BassPhrase.h",
+      "identical": true,
+      "baseline_sha256": "7d12aa417a4abcdce8814c76c0e590a2e43a185585b7b543b252340485ab0129",
+      "current_sha256": "7d12aa417a4abcdce8814c76c0e590a2e43a185585b7b543b252340485ab0129"
+    },
+    {
+      "file": "Source/PluginProcessor.h",
+      "identical": true,
+      "baseline_sha256": "70c0add836d4fb1b810eaa3c82ea721b6ef7f1ab23a356c62b9e197d68834a35",
+      "current_sha256": "70c0add836d4fb1b810eaa3c82ea721b6ef7f1ab23a356c62b9e197d68834a35"
+    },
+    {
+      "file": "Source/HarmonicPreferences.h",
+      "identical": true,
+      "baseline_sha256": "225fcd69dc372023950e5bf2fac175fbedaa82b9fadaaf7fa98c5d8f4f429b54",
+      "current_sha256": "225fcd69dc372023950e5bf2fac175fbedaa82b9fadaaf7fa98c5d8f4f429b54"
+    },
+    {
+      "file": "Source/CustomStyleProcessor.inc",
+      "identical": true,
+      "baseline_sha256": "472e235801f383d382992fc91c6dcb80297fb81e6e0d536cffd9e37539442607",
+      "current_sha256": "472e235801f383d382992fc91c6dcb80297fb81e6e0d536cffd9e37539442607"
+    },
+    {
+      "file": "Source/DrumSequencer.h",
+      "identical": true,
+      "baseline_sha256": "f13a8cb2498cc258241f13ed40b8093ea7cf979cbbd5c4aba8e2cbb010784a71",
+      "current_sha256": "f13a8cb2498cc258241f13ed40b8093ea7cf979cbbd5c4aba8e2cbb010784a71"
+    },
+    {
+      "file": "Source/CustomStyleEditor.h",
+      "identical": true,
+      "baseline_sha256": "ef9b8791580a6adf1a6d46b98ab5cdc88fe72122c64dabc42fa7d0672848379f",
+      "current_sha256": "ef9b8791580a6adf1a6d46b98ab5cdc88fe72122c64dabc42fa7d0672848379f"
+    },
+    {
+      "file": "Source/CompositionCore.h",
+      "identical": true,
+      "baseline_sha256": "4eeb15ff970d3e0af6d4252026cc6ecf7d631c27ed53a17fd315a884e1e3584e",
+      "current_sha256": "4eeb15ff970d3e0af6d4252026cc6ecf7d631c27ed53a17fd315a884e1e3584e"
+    },
+    {
+      "file": "Source/MusicalState.h",
+      "identical": true,
+      "baseline_sha256": "0424e6f5a599149938ad56360fffe1869be73a70f8558dfeb7ee18e54caf97dd",
+      "current_sha256": "0424e6f5a599149938ad56360fffe1869be73a70f8558dfeb7ee18e54caf97dd"
+    },
+    {
+      "file": "Source/WendungId.h",
+      "identical": true,
+      "baseline_sha256": "41a1eb95264dda7f91823522d83ff12e317828b365ade7f7fd18f47c12bc2bb5",
+      "current_sha256": "41a1eb95264dda7f91823522d83ff12e317828b365ade7f7fd18f47c12bc2bb5"
+    },
+    {
+      "file": "Source/GoldsmithVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "73f7b5e54c9121a658b1841fbcddf115d00566395ccacc5027423934f5fa9bd1",
+      "current_sha256": "73f7b5e54c9121a658b1841fbcddf115d00566395ccacc5027423934f5fa9bd1"
+    },
+    {
+      "file": "Source/AmericanaDrums.generated.h",
+      "identical": true,
+      "baseline_sha256": "d17f73b9941b1258763ab268e03d4f0d695bcbd9e84f9ad66c31de2f7cbe3a4e",
+      "current_sha256": "d17f73b9941b1258763ab268e03d4f0d695bcbd9e84f9ad66c31de2f7cbe3a4e"
+    },
+    {
+      "file": "Source/RhythmPlan.h",
+      "identical": true,
+      "baseline_sha256": "02624fbcace8ee605e26d3854cd6a33dcf3b9e20b0621108b0f956447303d474",
+      "current_sha256": "02624fbcace8ee605e26d3854cd6a33dcf3b9e20b0621108b0f956447303d474"
+    },
+    {
+      "file": "Source/DrumEditor.cpp",
+      "identical": true,
+      "baseline_sha256": "6b9383e9727f786652499c41ac6ec2940b152ce755c08dca7d5559569acb1447",
+      "current_sha256": "6b9383e9727f786652499c41ac6ec2940b152ce755c08dca7d5559569acb1447"
+    },
+    {
+      "file": "Source/ShoreVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "439b238dce6ca1efcc169ba00d019e3bd37d5dfe228ff5da53c4c21564247c68",
+      "current_sha256": "439b238dce6ca1efcc169ba00d019e3bd37d5dfe228ff5da53c4c21564247c68"
+    },
+    {
+      "file": "Source/HarmonyLock.h",
+      "identical": true,
+      "baseline_sha256": "111b59475acc7bc05f88a590101ca545cd3ed212a467bc82c999775a98a46a9a",
+      "current_sha256": "111b59475acc7bc05f88a590101ca545cd3ed212a467bc82c999775a98a46a9a"
+    },
+    {
+      "file": "Source/CustomMorphPlan.h",
+      "identical": true,
+      "baseline_sha256": "84124c2dbbd2ac37af9a909b1028c5fae33c7021a66153bb1a1d92998f5c3285",
+      "current_sha256": "84124c2dbbd2ac37af9a909b1028c5fae33c7021a66153bb1a1d92998f5c3285"
+    },
+    {
+      "file": "Source/MusicalTransition.h",
+      "identical": true,
+      "baseline_sha256": "d7cc226168e9ef87a99d6a618c15308d257f60083e9d04764c4aaf015967fe66",
+      "current_sha256": "d7cc226168e9ef87a99d6a618c15308d257f60083e9d04764c4aaf015967fe66"
+    },
+    {
+      "file": "Source/DrivePath.h",
+      "identical": true,
+      "baseline_sha256": "243525c53b7f6f0df1026894295698cdd95898f4182d072a456ddb3c587a2be4",
+      "current_sha256": "243525c53b7f6f0df1026894295698cdd95898f4182d072a456ddb3c587a2be4"
+    },
+    {
+      "file": "Source/ScoreEngine.h",
+      "identical": true,
+      "baseline_sha256": "bc20650b32ffdd6047ef80a707f01efc6b61b3ba111dc45c1e11215496992144",
+      "current_sha256": "bc20650b32ffdd6047ef80a707f01efc6b61b3ba111dc45c1e11215496992144"
+    },
+    {
+      "file": "Source/MusicalTransitions.generated.h",
+      "identical": true,
+      "baseline_sha256": "26b428715cbd6b75c947810728e767c5f96b8e2ec874e0bfd01463efde79af4c",
+      "current_sha256": "26b428715cbd6b75c947810728e767c5f96b8e2ec874e0bfd01463efde79af4c"
+    },
+    {
+      "file": "Source/HerrmannVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "b1838f6b3f5104cc15d9665580b4799ca8949066557b80f8dd24f7e28fcce899",
+      "current_sha256": "b1838f6b3f5104cc15d9665580b4799ca8949066557b80f8dd24f7e28fcce899"
+    },
+    {
+      "file": "Source/HarmonyBindingLookup.h",
+      "identical": true,
+      "baseline_sha256": "795271e34d9dc97355adcb88fdcaf4766b5ee193b0d9de39519fa9c7750ca713",
+      "current_sha256": "795271e34d9dc97355adcb88fdcaf4766b5ee193b0d9de39519fa9c7750ca713"
+    },
+    {
+      "file": "Source/WendungInfo.h",
+      "identical": true,
+      "baseline_sha256": "30cb4a45917bf3b7ffeaa4054cbdf09193a6bdb536cbb5d3685afbe8afe139fa",
+      "current_sha256": "30cb4a45917bf3b7ffeaa4054cbdf09193a6bdb536cbb5d3685afbe8afe139fa"
+    },
+    {
+      "file": "Source/ArpeggioPhrase.h",
+      "identical": true,
+      "baseline_sha256": "e3008914a606c3417f3f598e588c1981c610ddd2f73c9e651170da39f998729d",
+      "current_sha256": "e3008914a606c3417f3f598e588c1981c610ddd2f73c9e651170da39f998729d"
+    },
+    {
+      "file": "Source/LiveProcessor.inc",
+      "identical": true,
+      "baseline_sha256": "b0712cff32899cc2c1aa138d706649161537b9473740a6d6dd7efee7f75fd1a8",
+      "current_sha256": "b0712cff32899cc2c1aa138d706649161537b9473740a6d6dd7efee7f75fd1a8"
+    },
+    {
+      "file": "Source/DrumEditor.h",
+      "identical": true,
+      "baseline_sha256": "4ee5e0dad486f97f98a22de95950f795fc25799f7a20375690e7fae7ee88ca96",
+      "current_sha256": "4ee5e0dad486f97f98a22de95950f795fc25799f7a20375690e7fae7ee88ca96"
+    },
+    {
+      "file": "Source/LayerPlan.h",
+      "identical": true,
+      "baseline_sha256": "77f4f32b4d030440dd368a2844397c2bd2a62a821958a8b341a42e174eaebbf7",
+      "current_sha256": "77f4f32b4d030440dd368a2844397c2bd2a62a821958a8b341a42e174eaebbf7"
+    },
+    {
+      "file": "Source/ProfileIdentity.generated.h",
+      "identical": true,
+      "baseline_sha256": "bf78d3f1c68c6e1e3a6261eb54d4476fde582d0dc4dac4608f65c2e9874c9b62",
+      "current_sha256": "bf78d3f1c68c6e1e3a6261eb54d4476fde582d0dc4dac4608f65c2e9874c9b62"
+    },
+    {
+      "file": "Source/UiPreferences.h",
+      "identical": true,
+      "baseline_sha256": "2eb219fe03c21397d6460c2028599b3fd8ef2e077b755017c70f5bcd9bb1b2f0",
+      "current_sha256": "2eb219fe03c21397d6460c2028599b3fd8ef2e077b755017c70f5bcd9bb1b2f0"
+    },
+    {
+      "file": "Source/MusicalStateSnapshot.h",
+      "identical": true,
+      "baseline_sha256": "620e6c95d970aed07fa7fae9c6e22d8f83e4179743b9efdd1693af43fe3f3646",
+      "current_sha256": "620e6c95d970aed07fa7fae9c6e22d8f83e4179743b9efdd1693af43fe3f3646"
+    },
+    {
+      "file": "Source/VoiceLeading.h",
+      "identical": true,
+      "baseline_sha256": "2ce686a65a32482bee0320dd8ec3232991138d1207e69d542103982c4995f69a",
+      "current_sha256": "2ce686a65a32482bee0320dd8ec3232991138d1207e69d542103982c4995f69a"
+    },
+    {
+      "file": "Source/DarkSynthVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "6c3f4d589214cb9708c792e6cd53c594d050d1bbe9a6584f9174a9714c627961",
+      "current_sha256": "6c3f4d589214cb9708c792e6cd53c594d050d1bbe9a6584f9174a9714c627961"
+    },
+    {
+      "file": "Source/HarmonyLockState.h",
+      "identical": true,
+      "baseline_sha256": "59f8b847844d99845ea8e4baaa596aa8d7103d3278edead512a623087fbd96f4",
+      "current_sha256": "59f8b847844d99845ea8e4baaa596aa8d7103d3278edead512a623087fbd96f4"
+    },
+    {
+      "file": "Source/PluginEditor.cpp",
+      "identical": false,
+      "baseline_sha256": "43a0373d3946401bad3c320aef67c0ae0455f3c5d85fcde7b19df3a67f119cb4",
+      "current_sha256": "0a3abbe9ae70c7f3887e95a40775da90819f13ace80f94417136cb7ee75f5474"
+    },
+    {
+      "file": "Source/LiveBridge.h",
+      "identical": true,
+      "baseline_sha256": "eb99c16f83725eb7babdeebcf194eb82a71e16b7dd56b68e7b2898ec01c7e502",
+      "current_sha256": "eb99c16f83725eb7babdeebcf194eb82a71e16b7dd56b68e7b2898ec01c7e502"
+    },
+    {
+      "file": "Source/PluginProcessor.cpp",
+      "identical": true,
+      "baseline_sha256": "2b5481ecbd8017a5c36d98d8ec597a02a779c2eef07466bffa13822e244fdda6",
+      "current_sha256": "2b5481ecbd8017a5c36d98d8ec597a02a779c2eef07466bffa13822e244fdda6"
+    },
+    {
+      "file": "Source/CustomStyleLibrary.h",
+      "identical": true,
+      "baseline_sha256": "e7956de241f198720a8988dfce919a29088d8d26b9557d707660f1697ca1ae97",
+      "current_sha256": "e7956de241f198720a8988dfce919a29088d8d26b9557d707660f1697ca1ae97"
+    },
+    {
+      "file": "Source/InterpretationState.h",
+      "identical": true,
+      "baseline_sha256": "9f7cf43944768a4d3669a0d8c6b0a91693259029c2eacb6948fb0d192cb1faae",
+      "current_sha256": "9f7cf43944768a4d3669a0d8c6b0a91693259029c2eacb6948fb0d192cb1faae"
+    },
+    {
+      "file": "Source/BarryVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "ddc4edf4a97e3cc95785e4d121c8debb350a3832435cb093899d1c4f190eaee0",
+      "current_sha256": "ddc4edf4a97e3cc95785e4d121c8debb350a3832435cb093899d1c4f190eaee0"
+    },
+    {
+      "file": "Source/MidiEvents.h",
+      "identical": true,
+      "baseline_sha256": "dfc0d3e887c6891ad2aa32ea6b701d904c83b84333c2958aa97c30ea9bd81d68",
+      "current_sha256": "dfc0d3e887c6891ad2aa32ea6b701d904c83b84333c2958aa97c30ea9bd81d68"
+    },
+    {
+      "file": "Source/MaterialDevelopment.h",
+      "identical": true,
+      "baseline_sha256": "ddeedbad18752430ca41a2b090f2a9b8a11e2f7f7ff55b7537e8852dc845f967",
+      "current_sha256": "ddeedbad18752430ca41a2b090f2a9b8a11e2f7f7ff55b7537e8852dc845f967"
+    },
+    {
+      "file": "Source/Interpretation.h",
+      "identical": true,
+      "baseline_sha256": "ef776cb2725b42f58846dc68ccf93b7e37d27cdae10dddb96a27626f958673cd",
+      "current_sha256": "ef776cb2725b42f58846dc68ccf93b7e37d27cdae10dddb96a27626f958673cd"
+    },
+    {
+      "file": "Source/HarmonyStrategies.generated.h",
+      "identical": true,
+      "baseline_sha256": "890f336ed1c1d45a3b13dbfd63c22672c57fc89a217af18c5953ddd4bebb30cb",
+      "current_sha256": "890f336ed1c1d45a3b13dbfd63c22672c57fc89a217af18c5953ddd4bebb30cb"
+    },
+    {
+      "file": "Source/HarmonyLimits.generated.h",
+      "identical": true,
+      "baseline_sha256": "ac0b8bffa33a4d36456ab66a0683f3063bd73cc6e7a446812988f4d9d0dffc93",
+      "current_sha256": "ac0b8bffa33a4d36456ab66a0683f3063bd73cc6e7a446812988f4d9d0dffc93"
+    },
+    {
+      "file": "Source/SequencePlan.h",
+      "identical": true,
+      "baseline_sha256": "8ba2ccdc9e77df146377c082b775c3c518f264851b3d171ac9b15bb4b6f6a655",
+      "current_sha256": "8ba2ccdc9e77df146377c082b775c3c518f264851b3d171ac9b15bb4b6f6a655"
+    },
+    {
+      "file": "Source/MusicalExpression.h",
+      "identical": true,
+      "baseline_sha256": "22586e361fa30d84576d436b4a1112b1ac708f7f6a91d7044e6b2e593219a508",
+      "current_sha256": "22586e361fa30d84576d436b4a1112b1ac708f7f6a91d7044e6b2e593219a508"
+    },
+    {
+      "file": "Source/DrumState.h",
+      "identical": true,
+      "baseline_sha256": "48385fd7d81ea38d8f56d5fd25e021a4a78ecb652eb4a3fe406fd1aeff671730",
+      "current_sha256": "48385fd7d81ea38d8f56d5fd25e021a4a78ecb652eb4a3fe406fd1aeff671730"
+    },
+    {
+      "file": "Source/PluginEditor.h",
+      "identical": true,
+      "baseline_sha256": "444bffd8b51a17e808227b935064ba37d0acfe8f1ca9406eb35042e2ca545497",
+      "current_sha256": "444bffd8b51a17e808227b935064ba37d0acfe8f1ca9406eb35042e2ca545497"
+    },
+    {
+      "file": "Source/LiveBridge.cpp",
+      "identical": true,
+      "baseline_sha256": "6a4ff81015d1d41b68c55c365c74ab7c255c6991bed82f823f1727110a49646e",
+      "current_sha256": "6a4ff81015d1d41b68c55c365c74ab7c255c6991bed82f823f1727110a49646e"
+    },
+    {
+      "file": "Source/HarmonyRuntime.h",
+      "identical": true,
+      "baseline_sha256": "32cf0c5934549feaf78e005eb288a203eb5bf5e99d7c81f6bf0c9688e27b2792",
+      "current_sha256": "32cf0c5934549feaf78e005eb288a203eb5bf5e99d7c81f6bf0c9688e27b2792"
+    },
+    {
+      "file": "Source/AlternativeSession.h",
+      "identical": true,
+      "baseline_sha256": "fdd4f0f912b3f859daae86a4f28d8f67de4b0fcddf5654c242b27a0cab9a9f37",
+      "current_sha256": "fdd4f0f912b3f859daae86a4f28d8f67de4b0fcddf5654c242b27a0cab9a9f37"
+    },
+    {
+      "file": "Source/ArrangementTypes.h",
+      "identical": true,
+      "baseline_sha256": "99d9200ef7b1a03d2a2299e3057dfc5d4a0af58071929d9715a0256077c0bac2",
+      "current_sha256": "99d9200ef7b1a03d2a2299e3057dfc5d4a0af58071929d9715a0256077c0bac2"
+    },
+    {
+      "file": "Source/XmasVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "0a5582fa21f83f4861ab525ba1572ea5820cd539a97377a1056d351b61f9689f",
+      "current_sha256": "0a5582fa21f83f4861ab525ba1572ea5820cd539a97377a1056d351b61f9689f"
+    },
+    {
+      "file": "Source/DrumMidiMerge.h",
+      "identical": true,
+      "baseline_sha256": "aa0d6f6d9ebcfc7255604c8a5e921c87eaf9a57e806f6b08299009ddced40852",
+      "current_sha256": "aa0d6f6d9ebcfc7255604c8a5e921c87eaf9a57e806f6b08299009ddced40852"
+    },
+    {
+      "file": "Source/CarpenterVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "b59c1ca04bada3327dccc2dcb1bc496883c66d11c549e95f3cd2c1803b40cf81",
+      "current_sha256": "b59c1ca04bada3327dccc2dcb1bc496883c66d11c549e95f3cd2c1803b40cf81"
+    },
+    {
+      "file": "Source/DevelopmentAdapter.h",
+      "identical": true,
+      "baseline_sha256": "5efb67170151ce7057cc82211073b81c135d3f401a9f54b9f8bbce28be5745bd",
+      "current_sha256": "5efb67170151ce7057cc82211073b81c135d3f401a9f54b9f8bbce28be5745bd"
+    },
+    {
+      "file": "Source/ChordDisposition.h",
+      "identical": true,
+      "baseline_sha256": "9c8150756f7fbbccd97090a021d9be2fa7596e31f2ea3b95f75fcacc7cd7b84d",
+      "current_sha256": "9c8150756f7fbbccd97090a021d9be2fa7596e31f2ea3b95f75fcacc7cd7b84d"
+    },
+    {
+      "file": "Source/MusicalStateAdapter.h",
+      "identical": true,
+      "baseline_sha256": "77f993ca3188371d092bcab1db38c915aed86cc437540066e611b467aaa164ab",
+      "current_sha256": "77f993ca3188371d092bcab1db38c915aed86cc437540066e611b467aaa164ab"
+    },
+    {
+      "file": "Source/HarmonyTypes.h",
+      "identical": true,
+      "baseline_sha256": "e0edfc976706ec477a574f4316941f6aad55a1af2b12c34fa46616c64c3293d9",
+      "current_sha256": "e0edfc976706ec477a574f4316941f6aad55a1af2b12c34fa46616c64c3293d9"
+    },
+    {
+      "file": "Source/PedalPlan.h",
+      "identical": true,
+      "baseline_sha256": "8d536a7526ebfbf4aa973ea7f36c034f1970fd0712838836debe35ffa3202567",
+      "current_sha256": "8d536a7526ebfbf4aa973ea7f36c034f1970fd0712838836debe35ffa3202567"
+    },
+    {
+      "file": "Source/MusicalExecution.h",
+      "identical": true,
+      "baseline_sha256": "efd451133e6cc2fc84917cfab38abc42698b12e837575ec400093b844d73510c",
+      "current_sha256": "efd451133e6cc2fc84917cfab38abc42698b12e837575ec400093b844d73510c"
+    },
+    {
+      "file": "Source/BarryVocabulary.h",
+      "identical": true,
+      "baseline_sha256": "2acf2caf2453784dba801a7db9126662398af6ef124fea045fc13fba0d124e9c",
+      "current_sha256": "2acf2caf2453784dba801a7db9126662398af6ef124fea045fc13fba0d124e9c"
+    },
+    {
+      "file": "Source/AmericanaVocabulary.generated.h",
+      "identical": true,
+      "baseline_sha256": "ae9e45652b372466fd2bd10f5ad3846634eb8841a78c369fb34208c377134362",
+      "current_sha256": "ae9e45652b372466fd2bd10f5ad3846634eb8841a78c369fb34208c377134362"
+    },
+    {
+      "file": "Source/MusicalTime.h",
+      "identical": true,
+      "baseline_sha256": "5164b3e2b3a92d9c85a395d32388872879115309925e9604ef3c44a88395284b",
+      "current_sha256": "5164b3e2b3a92d9c85a395d32388872879115309925e9604ef3c44a88395284b"
+    },
+    {
+      "file": "Source/CustomIdentity.h",
+      "identical": true,
+      "baseline_sha256": "1afd13ca975fa611adb3c838bca8382b9672dd6569c24968b4151054765c144b",
+      "current_sha256": "1afd13ca975fa611adb3c838bca8382b9672dd6569c24968b4151054765c144b"
+    },
+    {
+      "file": "Source/AuthoredMotifSource.h",
+      "identical": true,
+      "baseline_sha256": "74e428a8784108c6089e871ef769ebc95e1564722b15fba31b2e10946ea867e0",
+      "current_sha256": "74e428a8784108c6089e871ef769ebc95e1564722b15fba31b2e10946ea867e0"
+    },
+    {
+      "file": "Source/HarmonyPreferences.generated.h",
+      "identical": true,
+      "baseline_sha256": "6c0ce363da8a214974ceebe3fccb9b805b724ebb17814a6d4988bd2104b394f8",
+      "current_sha256": "6c0ce363da8a214974ceebe3fccb9b805b724ebb17814a6d4988bd2104b394f8"
+    },
+    {
+      "file": "Source/LiveObservation.h",
+      "identical": true,
+      "baseline_sha256": "02a7110cf42c94e70f59293a20639aca6e1102490d08914443e172f570808e6d",
+      "current_sha256": "02a7110cf42c94e70f59293a20639aca6e1102490d08914443e172f570808e6d"
+    },
+    {
+      "file": "Source/AlternativeSearch.h",
+      "identical": true,
+      "baseline_sha256": "fde04f47cee05cf4b101242eea2da81c15954d2171adacc53790d609f5f02e70",
+      "current_sha256": "fde04f47cee05cf4b101242eea2da81c15954d2171adacc53790d609f5f02e70"
+    },
+    {
+      "file": "Source/MusicalMorphAdapter.h",
+      "identical": true,
+      "baseline_sha256": "822df5d46461a36f515f85529907a801e4b629aee8f1eec8de5792d38124d491",
+      "current_sha256": "822df5d46461a36f515f85529907a801e4b629aee8f1eec8de5792d38124d491"
+    },
+    {
+      "file": "Source/HarmonyCatalog.generated.h",
+      "identical": true,
+      "baseline_sha256": "f201078d578d039c43a3d975db162571e21a66b1b510918206b682c12772c2ea",
+      "current_sha256": "f201078d578d039c43a3d975db162571e21a66b1b510918206b682c12772c2ea"
+    },
+    {
+      "file": "Source/ExpressionGestures.generated.h",
+      "identical": true,
+      "baseline_sha256": "9b45fdb0ece23669c5469e6f7307cc886896983d23b2a7929c003f9e08a225c7",
+      "current_sha256": "9b45fdb0ece23669c5469e6f7307cc886896983d23b2a7929c003f9e08a225c7"
+    },
+    {
+      "file": "Source/WilliamsMotifs.generated.h",
+      "identical": true,
+      "baseline_sha256": "f2525eee4d0d32de77269af40cdafe8cdc556e9b425689e75f28214f228e8076",
+      "current_sha256": "f2525eee4d0d32de77269af40cdafe8cdc556e9b425689e75f28214f228e8076"
+    },
+    {
+      "file": "Source/ChordTypes.generated.h",
+      "identical": true,
+      "baseline_sha256": "f4d3b97dccdc5de1f71e66611b00fbfc6d0bf9c1437f28e4323467aef284a135",
+      "current_sha256": "f4d3b97dccdc5de1f71e66611b00fbfc6d0bf9c1437f28e4323467aef284a135"
+    }
+  ]
+}

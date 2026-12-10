@@ -1,0 +1,9 @@
+# Verbindliche GUI-Korrekturen4.1
+
+Basis0f95979a; ausschließlich PluginEditor.cpp verändert. Sämtliche anderen Source-Dateien und der gesamte Datenbestand sind bytegleich. SOURCE_COMPARISON.json enthält die einzelnen SHA256-Vergleiche. Der Kopfzeilen-Zeichenblock ist direkt mit600748d identisch; Versionsangabe bleibt4.1 DEV.
+
+DRUMS verwendet wieder melodyX mit den ursprünglichen horizontalen Abständen für Titel, M/S und Leuchte. Ausgeklappt steht die Gruppe in der Fahrtzeile, eingeklappt in der kompakten Zeile, jeweils rechts über Melodie. Szene beenden und Beendigungsart stehen gemeinsam bei X720/B132 und X858/B118; ausgeklappt in der Szenenzeile, eingeklappt in der Kopfzeile. Der Status wird nur im kompakten Zustand in der Breite begrenzt.
+
+Fenstermaße, sechs Instrumentenkästen, XY-Feld, übrige Komponenten, Parameter und musikalische Runtime bleiben unverändert. Der zusätzliche Workflow-Artefaktpfad dient ausschließlich der Sicherung tatsächlich unter Windows gerenderter Oberflächenbilder.
+
+Visuelle und native Prüfungen werden nach Abschluss hier archiviert. Kein offizielles Release.

@@ -25,7 +25,7 @@ on:
       test_scope:
         description: "Pruefumfang (dev_targeted nur fuer DEV-Testbuilds)"
         type: choice
-        options: [full, dev_targeted]
+        options: [full, dev_targeted, gui_only]
         default: full
 
 concurrency:
@@ -43,7 +43,7 @@ jobs:
     timeout-minutes: 90
     env:
       RELEASE_COMMIT: ${{ github.event.head_commit.message }}
-      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && inputs.test_scope == 'dev_targeted' && !inputs.publish && github.ref != 'refs/heads/main' }}
+      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && (inputs.test_scope == 'dev_targeted' || inputs.test_scope == 'gui_only') && !inputs.publish && github.ref != 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -114,8 +114,12 @@ jobs:
         if: env.TARGETED_DEV != 'true'
         run: cmake --build build --config Release --parallel
 
+      - name: GUI-DEV-Plugin bauen
+        if: inputs.test_scope == 'gui_only'
+        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests
+
       - name: DEV-Plugin und gezielte Funktionstests bauen
-        if: env.TARGETED_DEV == 'true'
+        if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only'
         run: >-
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests MusicalPainterTests AlternativeTests AutonomyTests
@@ -151,11 +155,13 @@ jobs:
         shell: pwsh
         run: |
           $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|MusicalPainterCorrections|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui|MusicalPainterGui))$'
+          if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(ProcessorMusicalPainterGui|ProcessorDrumGui)$" }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          if (($inventory | ConvertFrom-Json).tests.Count -ne 86) { throw "Erwartet: genau 86 gezielte Funktionstests" }
+          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 2 } else { 86 }
+          if (($inventory | ConvertFrom-Json).tests.Count -ne $expected) { throw "Unerwartete GUI-/DEV-Testanzahl" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
           if ($LASTEXITCODE -ne 0) { throw "Produkt und Pruefprogramme muessen dem ausgecheckten DEV-Commit entsprechen" }
@@ -196,14 +202,14 @@ jobs:
           retention-days: 30
 
       - name: Node fuer echten LIVE-Verbindungstest bereitstellen
-        if: env.TARGETED_DEV == 'true'
+        if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: LIVE bidirektional mit zwei echten Plugininstanzen pruefen
         id: dev_live
-        if: env.TARGETED_DEV == 'true'
+        if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only'
         continue-on-error: true
         shell: pwsh
         run: |
@@ -295,7 +301,7 @@ jobs:
           retention-days: 30
 
       - name: Offene DEV-Funktionsbefunde sichtbar halten
-        if: always() && env.TARGETED_DEV == 'true' && (steps.dev_tests.outcome != 'success' || steps.dev_live.outcome != 'success')
+        if: always() && env.TARGETED_DEV == 'true' && (steps.dev_tests.outcome != 'success' || (inputs.test_scope != 'gui_only' && steps.dev_live.outcome != 'success'))
         shell: pwsh
         run: throw "DEV-Artefakt nur mit offenem Funktionsbefund; gezielte CTest- oder LIVE-Pruefung nicht vollstaendig bestanden. Siehe Stromscore-4.0-DEV-Targeted-Checks."
 

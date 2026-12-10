@@ -1,3 +1,4 @@
+static juce::ComboBox* drumEnding(juce::Component& root){auto names=StromscoreProcessor::endingNames();if(auto* b=dynamic_cast<juce::ComboBox*>(&root))if(b->getNumItems()==names.size()&&b->getItemText(0)==names[0]&&b->getItemText(1)==names[1])return b;for(auto* child:root.getChildren())if(auto* b=drumEnding(*child))return b;return nullptr;}
 static juce::Component* drumFind(juce::Component& root,const juce::String& id){if(root.getComponentID()==id)return &root;for(int i=0;i<root.getNumChildComponents();++i)if(auto* c=drumFind(*root.getChildComponent(i),id))return c;return nullptr;}
 class DrumGuiCheck final:private juce::Timer {
  StromscoreProcessor processor;FakeHost host;std::unique_ptr<StromscoreEditor> editor;std::thread audio;
@@ -40,8 +41,9 @@ private:
     CHECK(find("drum-monitor-label").getRight()<=find("drum-global-mute").getX());
     CHECK(find("drum-global-mute").getRight()<find("drum-global-solo").getX());
     CHECK(find("drum-global-solo").getRight()<find("drum-midi-activity").getX());
-    CHECK(find("scene-finish").getRight()<find("ende").getX());
-    CHECK(find("ende").getRight()<find("drum-monitor-label").getX());
+    CHECK(drumEnding(*editor));
+    CHECK(find("scene-finish").getRight()<drumEnding(*editor)->getX());
+    CHECK(drumEnding(*editor)->getRight()<find("drum-monitor-label").getX());
     CHECK(!processor.drums.outputEnabled()&&!find("drum-editor").isVisible());click("drum-view-button");break;}
    case 2:CHECK(find("drum-editor").isShowing()&&!find("music-body").isShowing());CHECK(!processor.drums.outputEnabled());combo("drum-presets").setSelectedId(5,juce::sendNotificationSync);break;
    case 4:CHECK(processor.drums.document().settings.lanes[2].steps!=0);click("drum-enable");break;
