@@ -1,0 +1,4646 @@
+[
+  {
+    "id": "all-s5-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86614,
+        "inclusive_us": 497396,
+        "self_us": 219318
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 43412,
+        "inclusive_us": 8707.77,
+        "self_us": 7034.83
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 10891,
+        "inclusive_us": 1672.94,
+        "self_us": 1672.94
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 718493,
+        "inclusive_us": 276918,
+        "self_us": 176811
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 594288,
+        "inclusive_us": 100107,
+        "self_us": 100107
+      },
+      {
+        "name": "locate",
+        "calls": 1307655,
+        "inclusive_us": 566134,
+        "self_us": 311011
+      },
+      {
+        "name": "sequenceFits",
+        "calls": 363836,
+        "inclusive_us": 879715,
+        "self_us": 341506
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 211366,
+        "inclusive_us": 92941.2,
+        "self_us": 70929
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28873,
+        "inclusive_us": 3952.24,
+        "self_us": 3932.58
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28872,
+        "inclusive_us": 1082380.0,
+        "self_us": 54485.5
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 274.027,
+        "self_us": 23.873
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 779.093,
+        "self_us": 449.82
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28873,
+        "inclusive_us": 21218.3,
+        "self_us": 8324.39
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 25,
+        "inclusive_us": 15.291,
+        "self_us": 14.97
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 152301,
+        "inclusive_us": 39639.9,
+        "self_us": 39639.9
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 146603,
+        "inclusive_us": 22460.6,
+        "self_us": 22460.6
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 146356,
+        "inclusive_us": 22138.8,
+        "self_us": 22138.8
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28873,
+        "inclusive_us": 962497,
+        "self_us": 74357.9
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28873,
+        "inclusive_us": 4725.18,
+        "self_us": 4688.69
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28873,
+        "inclusive_us": 5138.94,
+        "self_us": 4667.23
+      },
+      {
+        "name": "render",
+        "calls": 29070,
+        "inclusive_us": 8616.54,
+        "self_us": 7968.44
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 203,
+        "inclusive_us": 28.609,
+        "self_us": 28.609
+      },
+      {
+        "name": "updateScene",
+        "calls": 28873,
+        "inclusive_us": 11142.2,
+        "self_us": 11142.2
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1033,
+        "inclusive_us": 1146.45,
+        "self_us": 1146.45
+      },
+      {
+        "name": "developmentPick",
+        "calls": 31,
+        "inclusive_us": 509.047,
+        "self_us": 509.047
+      },
+      {
+        "name": "morphSource",
+        "calls": 1172,
+        "inclusive_us": 343.293,
+        "self_us": 343.293
+      },
+      {
+        "name": "sequencePitch",
+        "calls": 898313,
+        "inclusive_us": 126101,
+        "self_us": 126101
+      }
+    ],
+    "authored_calls": 43412,
+    "authored_full": 10891,
+    "passing_calls": 718493,
+    "passing_full": 594288
+  },
+  {
+    "id": "all-s0-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29116,
+        "inclusive_us": 279604,
+        "self_us": 128874
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 29398,
+        "inclusive_us": 5874.37,
+        "self_us": 4857.66
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 7525,
+        "inclusive_us": 1016.72,
+        "self_us": 1016.72
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 564,
+        "inclusive_us": 297.07,
+        "self_us": 147.087
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 564,
+        "inclusive_us": 149.983,
+        "self_us": 149.983
+      },
+      {
+        "name": "locate",
+        "calls": 245478,
+        "inclusive_us": 43004.2,
+        "self_us": 43004.2
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 161198,
+        "inclusive_us": 53225.1,
+        "self_us": 53207.6
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 134,
+        "inclusive_us": 57.264,
+        "self_us": 31.646
+      },
+      {
+        "name": "prepareAt",
+        "calls": 133,
+        "inclusive_us": 1259.48,
+        "self_us": 488.48
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 134.409,
+        "self_us": 17.758
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 8.834,
+        "self_us": 6.321
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 134,
+        "inclusive_us": 59.504,
+        "self_us": 49.065
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 1,
+        "inclusive_us": 0.421,
+        "self_us": 0.421
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 219477,
+        "inclusive_us": 44417.7,
+        "self_us": 44417.7
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 39557,
+        "inclusive_us": 5956.25,
+        "self_us": 5956.25
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 39549,
+        "inclusive_us": 5952.18,
+        "self_us": 5952.18
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 134,
+        "inclusive_us": 36.146,
+        "self_us": 36.146
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 134,
+        "inclusive_us": 27.166,
+        "self_us": 27.166
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 134,
+        "inclusive_us": 18.509,
+        "self_us": 18.509
+      },
+      {
+        "name": "render",
+        "calls": 266,
+        "inclusive_us": 3429.36,
+        "self_us": 2300.59
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 51,
+        "inclusive_us": 6.992,
+        "self_us": 6.992
+      },
+      {
+        "name": "updateScene",
+        "calls": 134,
+        "inclusive_us": 244.38,
+        "self_us": 244.38
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 895.55,
+        "self_us": 895.55
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 25.618,
+        "self_us": 25.618
+      },
+      {
+        "name": "morphSource",
+        "calls": 13,
+        "inclusive_us": 2.974,
+        "self_us": 2.974
+      }
+    ],
+    "authored_calls": 29398,
+    "authored_full": 7525,
+    "passing_calls": 564,
+    "passing_full": 564
+  },
+  {
+    "id": "all-s9-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29211,
+        "inclusive_us": 665769,
+        "self_us": 291328
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 173259,
+        "inclusive_us": 108809,
+        "self_us": 29030.3
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 35542,
+        "inclusive_us": 79817.1,
+        "self_us": 48109.9
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 808,
+        "inclusive_us": 359.436,
+        "self_us": 209.931
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 808,
+        "inclusive_us": 149.505,
+        "self_us": 149.505
+      },
+      {
+        "name": "locate",
+        "calls": 902183,
+        "inclusive_us": 160308,
+        "self_us": 160308
+      },
+      {
+        "name": "layerFits",
+        "calls": 1317,
+        "inclusive_us": 6579.5,
+        "self_us": 3566.54
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 167482,
+        "inclusive_us": 62973.6,
+        "self_us": 62792.7
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 195,
+        "inclusive_us": 65.775,
+        "self_us": 39.265
+      },
+      {
+        "name": "prepareAt",
+        "calls": 194,
+        "inclusive_us": 12429,
+        "self_us": 767.741
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2152.21,
+        "self_us": 24.801
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 16.835,
+        "self_us": 9.843
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 195,
+        "inclusive_us": 62.047,
+        "self_us": 44.452
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 390208,
+        "inclusive_us": 171186,
+        "self_us": 83756.7
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 33735,
+        "inclusive_us": 5149.51,
+        "self_us": 5149.51
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 33719,
+        "inclusive_us": 5531.14,
+        "self_us": 5531.14
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 195,
+        "inclusive_us": 51.864,
+        "self_us": 51.864
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 195,
+        "inclusive_us": 41.94,
+        "self_us": 41.94
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 195,
+        "inclusive_us": 27.219,
+        "self_us": 27.219
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 194,
+        "inclusive_us": 7872.66,
+        "self_us": 1293.16
+      },
+      {
+        "name": "render",
+        "calls": 388,
+        "inclusive_us": 25165,
+        "self_us": 6385.83
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 389,
+        "inclusive_us": 107.067,
+        "self_us": 107.067
+      },
+      {
+        "name": "updateScene",
+        "calls": 195,
+        "inclusive_us": 453.775,
+        "self_us": 453.775
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1083.22,
+        "self_us": 1083.22
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 26.51,
+        "self_us": 26.51
+      },
+      {
+        "name": "morphSource",
+        "calls": 35,
+        "inclusive_us": 7.282,
+        "self_us": 7.282
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 1827,
+        "inclusive_us": 280.212,
+        "self_us": 280.212
+      }
+    ],
+    "authored_calls": 173259,
+    "authored_full": 35542,
+    "passing_calls": 808,
+    "passing_full": 808
+  },
+  {
+    "id": "all-s2-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29118,
+        "inclusive_us": 409568,
+        "self_us": 171047
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 220196,
+        "inclusive_us": 63886.7,
+        "self_us": 35960.6
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 30815,
+        "inclusive_us": 27926.1,
+        "self_us": 18274.1
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 419,
+        "inclusive_us": 242.078,
+        "self_us": 112.94
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 419,
+        "inclusive_us": 129.138,
+        "self_us": 129.138
+      },
+      {
+        "name": "locate",
+        "calls": 372403,
+        "inclusive_us": 65829,
+        "self_us": 65829
+      },
+      {
+        "name": "layerFits",
+        "calls": 1766,
+        "inclusive_us": 19622.2,
+        "self_us": 9435.63
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 172416,
+        "inclusive_us": 57995.3,
+        "self_us": 57964.6
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 140,
+        "inclusive_us": 115.875,
+        "self_us": 29.036
+      },
+      {
+        "name": "prepareAt",
+        "calls": 139,
+        "inclusive_us": 24640.1,
+        "self_us": 659.963
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 1824.34,
+        "self_us": 24.67
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 12.448,
+        "self_us": 7.638
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 140,
+        "inclusive_us": 53.622,
+        "self_us": 39.441
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 1,
+        "inclusive_us": 0.41,
+        "self_us": 0.41
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 291180,
+        "inclusive_us": 111309,
+        "self_us": 68635.6
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 39116,
+        "inclusive_us": 6027,
+        "self_us": 6027
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 39111,
+        "inclusive_us": 8278.15,
+        "self_us": 8278.15
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 140,
+        "inclusive_us": 45.472,
+        "self_us": 45.472
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 140,
+        "inclusive_us": 38.127,
+        "self_us": 38.127
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 140,
+        "inclusive_us": 22.726,
+        "self_us": 22.726
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 139,
+        "inclusive_us": 21127.5,
+        "self_us": 1505.23
+      },
+      {
+        "name": "render",
+        "calls": 278,
+        "inclusive_us": 30890.3,
+        "self_us": 3808.82
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 76,
+        "inclusive_us": 16.616,
+        "self_us": 16.616
+      },
+      {
+        "name": "updateScene",
+        "calls": 140,
+        "inclusive_us": 379.346,
+        "self_us": 379.346
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1034.36,
+        "self_us": 1034.36
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 86.839,
+        "self_us": 86.839
+      },
+      {
+        "name": "morphSource",
+        "calls": 15,
+        "inclusive_us": 5.842,
+        "self_us": 5.842
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 799,
+        "inclusive_us": 154.415,
+        "self_us": 154.415
+      }
+    ],
+    "authored_calls": 220196,
+    "authored_full": 30815,
+    "passing_calls": 419,
+    "passing_full": 419
+  },
+  {
+    "id": "repeat-s3-48000-z1-r0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 43302,
+        "inclusive_us": 556613,
+        "self_us": 157486
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 288564,
+        "inclusive_us": 116342,
+        "self_us": 49249.8
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 34185,
+        "inclusive_us": 67092.6,
+        "self_us": 32380.6
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 265538,
+        "inclusive_us": 69706.4,
+        "self_us": 50983.7
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 97230,
+        "inclusive_us": 18722.7,
+        "self_us": 18722.7
+      },
+      {
+        "name": "locate",
+        "calls": 475215,
+        "inclusive_us": 155722,
+        "self_us": 107996
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 195643,
+        "inclusive_us": 168801,
+        "self_us": 82771.5
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 14447,
+        "inclusive_us": 2233.78,
+        "self_us": 2220.26
+      },
+      {
+        "name": "prepareAt",
+        "calls": 14446,
+        "inclusive_us": 68617.6,
+        "self_us": 24246.9
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 3319.51,
+        "self_us": 26.641
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 32,
+        "inclusive_us": 216.852,
+        "self_us": 119.248
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 14447,
+        "inclusive_us": 11196.5,
+        "self_us": 4236.2
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 6,
+        "inclusive_us": 13.05,
+        "self_us": 10.515
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 201560,
+        "inclusive_us": 163787,
+        "self_us": 69815.2
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 62569,
+        "inclusive_us": 60551.4,
+        "self_us": 39918.1
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 55426,
+        "inclusive_us": 8639.78,
+        "self_us": 8639.78
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 14447,
+        "inclusive_us": 2282.21,
+        "self_us": 2282.21
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 14447,
+        "inclusive_us": 2103.15,
+        "self_us": 2103.15
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 14447,
+        "inclusive_us": 1934.57,
+        "self_us": 1934.57
+      },
+      {
+        "name": "render",
+        "calls": 14549,
+        "inclusive_us": 32396.2,
+        "self_us": 9928.13
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 232,
+        "inclusive_us": 36.693,
+        "self_us": 36.693
+      },
+      {
+        "name": "updateScene",
+        "calls": 14447,
+        "inclusive_us": 6513.61,
+        "self_us": 6513.61
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 513,
+        "inclusive_us": 704.834,
+        "self_us": 704.834
+      },
+      {
+        "name": "developmentPick",
+        "calls": 14,
+        "inclusive_us": 123.215,
+        "self_us": 123.215
+      },
+      {
+        "name": "morphSource",
+        "calls": 388,
+        "inclusive_us": 100.068,
+        "self_us": 100.068
+      }
+    ],
+    "authored_calls": 288564,
+    "authored_full": 34185,
+    "passing_calls": 265538,
+    "passing_full": 97230
+  },
+  {
+    "id": "all-s6-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29078,
+        "inclusive_us": 275726,
+        "self_us": 118737
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 175395,
+        "inclusive_us": 28585.9,
+        "self_us": 25443.3
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 22639,
+        "inclusive_us": 3142.58,
+        "self_us": 3082.88
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 123,
+        "inclusive_us": 102.299,
+        "self_us": 34.807
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 123,
+        "inclusive_us": 67.492,
+        "self_us": 67.492
+      },
+      {
+        "name": "locate",
+        "calls": 263246,
+        "inclusive_us": 42744.4,
+        "self_us": 42744.4
+      },
+      {
+        "name": "layerFits",
+        "calls": 4770,
+        "inclusive_us": 15799.3,
+        "self_us": 8325.03
+      },
+      {
+        "name": "sequenceFits",
+        "calls": 5040,
+        "inclusive_us": 2632.54,
+        "self_us": 1516.05
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 113230,
+        "inclusive_us": 33209.6,
+        "self_us": 33189.6
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 136,
+        "inclusive_us": 72.636,
+        "self_us": 32.015
+      },
+      {
+        "name": "prepareAt",
+        "calls": 135,
+        "inclusive_us": 22353.4,
+        "self_us": 591.738
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 599.761,
+        "self_us": 41.305
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 7.281,
+        "self_us": 3.926
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 136,
+        "inclusive_us": 36.571,
+        "self_us": 29.29
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 215348,
+        "inclusive_us": 72744.4,
+        "self_us": 53557.3
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 39296,
+        "inclusive_us": 5873.53,
+        "self_us": 5873.53
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 39238,
+        "inclusive_us": 7002.97,
+        "self_us": 7002.97
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 136,
+        "inclusive_us": 255.107,
+        "self_us": 217.544
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 136,
+        "inclusive_us": 32.384,
+        "self_us": 32.384
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 136,
+        "inclusive_us": 3383.99,
+        "self_us": 727.349
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 135,
+        "inclusive_us": 17238.7,
+        "self_us": 1439.38
+      },
+      {
+        "name": "render",
+        "calls": 270,
+        "inclusive_us": 20402.9,
+        "self_us": 1994.86
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 54,
+        "inclusive_us": 8.16,
+        "self_us": 8.16
+      },
+      {
+        "name": "updateScene",
+        "calls": 136,
+        "inclusive_us": 244.857,
+        "self_us": 244.857
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 761.332,
+        "self_us": 761.332
+      },
+      {
+        "name": "developmentPick",
+        "calls": 4,
+        "inclusive_us": 67.181,
+        "self_us": 67.181
+      },
+      {
+        "name": "morphSource",
+        "calls": 12,
+        "inclusive_us": 3.355,
+        "self_us": 3.355
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 624,
+        "inclusive_us": 101.116,
+        "self_us": 101.116
+      },
+      {
+        "name": "sequencePitch",
+        "calls": 2458,
+        "inclusive_us": 722.175,
+        "self_us": 535.089
+      }
+    ],
+    "authored_calls": 175395,
+    "authored_full": 22639,
+    "passing_calls": 123,
+    "passing_full": 123
+  },
+  {
+    "id": "all-s8-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29370,
+        "inclusive_us": 423002,
+        "self_us": 213865
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 208844,
+        "inclusive_us": 43571.8,
+        "self_us": 31138.9
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 25241,
+        "inclusive_us": 12479.1,
+        "self_us": 8132.85
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 1420,
+        "inclusive_us": 595.806,
+        "self_us": 360.095
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 1420,
+        "inclusive_us": 235.711,
+        "self_us": 235.711
+      },
+      {
+        "name": "locate",
+        "calls": 323033,
+        "inclusive_us": 58474.2,
+        "self_us": 58474.2
+      },
+      {
+        "name": "layerFits",
+        "calls": 1143,
+        "inclusive_us": 8275.64,
+        "self_us": 4144.22
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 171870,
+        "inclusive_us": 60305.1,
+        "self_us": 60231.7
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 285,
+        "inclusive_us": 99.583,
+        "self_us": 50.912
+      },
+      {
+        "name": "prepareAt",
+        "calls": 284,
+        "inclusive_us": 14505.4,
+        "self_us": 835.791
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 3282.15,
+        "self_us": 27.432
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 16.524,
+        "self_us": 8.975
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 285,
+        "inclusive_us": 67.597,
+        "self_us": 51.073
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 260408,
+        "inclusive_us": 91106.8,
+        "self_us": 64373.3
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 27886,
+        "inclusive_us": 4206.45,
+        "self_us": 4206.45
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 27866,
+        "inclusive_us": 4099.34,
+        "self_us": 4099.34
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 285,
+        "inclusive_us": 63.519,
+        "self_us": 63.519
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 285,
+        "inclusive_us": 50.003,
+        "self_us": 50.003
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 285,
+        "inclusive_us": 44.753,
+        "self_us": 44.753
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 284,
+        "inclusive_us": 9268.08,
+        "self_us": 992.438
+      },
+      {
+        "name": "render",
+        "calls": 568,
+        "inclusive_us": 27319.5,
+        "self_us": 7762
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 214,
+        "inclusive_us": 30.537,
+        "self_us": 30.537
+      },
+      {
+        "name": "updateScene",
+        "calls": 285,
+        "inclusive_us": 392.798,
+        "self_us": 392.798
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1053,
+        "inclusive_us": 1099.2,
+        "self_us": 1099.2
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 48.671,
+        "self_us": 48.671
+      },
+      {
+        "name": "morphSource",
+        "calls": 36,
+        "inclusive_us": 7.549,
+        "self_us": 7.549
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 2732,
+        "inclusive_us": 420.169,
+        "self_us": 420.169
+      }
+    ],
+    "authored_calls": 208844,
+    "authored_full": 25241,
+    "passing_calls": 1420,
+    "passing_full": 1420
+  },
+  {
+    "id": "transport-styles",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 129859,
+        "inclusive_us": 2033830.0,
+        "self_us": 477496
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 933207,
+        "inclusive_us": 1124350.0,
+        "self_us": 149236
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 151229,
+        "inclusive_us": 975117,
+        "self_us": 406356
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 2687454,
+        "inclusive_us": 899585,
+        "self_us": 612973
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 1875856,
+        "inclusive_us": 286612,
+        "self_us": 286612
+      },
+      {
+        "name": "locate",
+        "calls": 5662030,
+        "inclusive_us": 2220420.0,
+        "self_us": 1329920.0
+      },
+      {
+        "name": "layerFits",
+        "calls": 162242,
+        "inclusive_us": 1589430.0,
+        "self_us": 415347
+      },
+      {
+        "name": "sequenceFits",
+        "calls": 138323,
+        "inclusive_us": 192520,
+        "self_us": 79081.8
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 213356,
+        "inclusive_us": 31716.6,
+        "self_us": 31716.6
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 43318,
+        "inclusive_us": 6719.86,
+        "self_us": 6214.78
+      },
+      {
+        "name": "prepareAt",
+        "calls": 43302,
+        "inclusive_us": 2203070.0,
+        "self_us": 64877.8
+      },
+      {
+        "name": "chase",
+        "calls": 5,
+        "inclusive_us": 7897.58,
+        "self_us": 65.54
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 96,
+        "inclusive_us": 1191.19,
+        "self_us": 702.416
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 43307,
+        "inclusive_us": 31866.6,
+        "self_us": 12830.3
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 44,
+        "inclusive_us": 67.55,
+        "self_us": 50.856
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 736686,
+        "inclusive_us": 965052,
+        "self_us": 220783
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 299437,
+        "inclusive_us": 97870,
+        "self_us": 65354.1
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 317090,
+        "inclusive_us": 64774.7,
+        "self_us": 52330.5
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 43307,
+        "inclusive_us": 222203,
+        "self_us": 30726.8
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 43307,
+        "inclusive_us": 6387.56,
+        "self_us": 6387.56
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 43307,
+        "inclusive_us": 10953.2,
+        "self_us": 6831.01
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 18048,
+        "inclusive_us": 1644480.0,
+        "self_us": 55049.2
+      },
+      {
+        "name": "render",
+        "calls": 43571,
+        "inclusive_us": 2035250.0,
+        "self_us": 115423
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 24,
+        "inclusive_us": 16.694,
+        "self_us": 16.694
+      },
+      {
+        "name": "updateScene",
+        "calls": 43307,
+        "inclusive_us": 18603.8,
+        "self_us": 18603.8
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 19127,
+        "inclusive_us": 9331.38,
+        "self_us": 9331.38
+      },
+      {
+        "name": "developmentPick",
+        "calls": 48,
+        "inclusive_us": 1021.82,
+        "self_us": 1021.82
+      },
+      {
+        "name": "morphSource",
+        "calls": 1948,
+        "inclusive_us": 501.434,
+        "self_us": 501.434
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 153587,
+        "inclusive_us": 22498.9,
+        "self_us": 22498.9
+      },
+      {
+        "name": "sequencePitch",
+        "calls": 185453,
+        "inclusive_us": 48330.7,
+        "self_us": 33870
+      }
+    ],
+    "authored_calls": 933207,
+    "authored_full": 151229,
+    "passing_calls": 2687454,
+    "passing_full": 1875856
+  },
+  {
+    "id": "all-s3-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86535,
+        "inclusive_us": 1716210.0,
+        "self_us": 535642
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 611744,
+        "inclusive_us": 288723,
+        "self_us": 97334.2
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 67075,
+        "inclusive_us": 191389,
+        "self_us": 101858
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 456014,
+        "inclusive_us": 114809,
+        "self_us": 83937.5
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 172466,
+        "inclusive_us": 30871.7,
+        "self_us": 30871.7
+      },
+      {
+        "name": "locate",
+        "calls": 1953911,
+        "inclusive_us": 424689,
+        "self_us": 359037
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 497499,
+        "inclusive_us": 647946,
+        "self_us": 332215
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28864,
+        "inclusive_us": 4069.4,
+        "self_us": 4042.64
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28863,
+        "inclusive_us": 134735,
+        "self_us": 47102.8
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 3085.11,
+        "self_us": 27.237
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 624.328,
+        "self_us": 293.371
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28864,
+        "inclusive_us": 23349.2,
+        "self_us": 8940.32
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 15,
+        "inclusive_us": 16.684,
+        "self_us": 14.159
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 545385,
+        "inclusive_us": 422882,
+        "self_us": 169095
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 204555,
+        "inclusive_us": 50148.9,
+        "self_us": 48902.8
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 199074,
+        "inclusive_us": 30149.3,
+        "self_us": 30149.3
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28864,
+        "inclusive_us": 4829.9,
+        "self_us": 4829.9
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28864,
+        "inclusive_us": 3779.47,
+        "self_us": 3779.47
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28864,
+        "inclusive_us": 5760.73,
+        "self_us": 5760.73
+      },
+      {
+        "name": "render",
+        "calls": 29026,
+        "inclusive_us": 40882.2,
+        "self_us": 15254.2
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 122526,
+        "inclusive_us": 19917.5,
+        "self_us": 19917.5
+      },
+      {
+        "name": "updateScene",
+        "calls": 28864,
+        "inclusive_us": 12906.2,
+        "self_us": 12906.2
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1396.82,
+        "self_us": 1396.82
+      },
+      {
+        "name": "developmentPick",
+        "calls": 28,
+        "inclusive_us": 516.721,
+        "self_us": 516.721
+      },
+      {
+        "name": "morphSource",
+        "calls": 778,
+        "inclusive_us": 335.513,
+        "self_us": 335.513
+      }
+    ],
+    "authored_calls": 611744,
+    "authored_full": 67075,
+    "passing_calls": 456014,
+    "passing_full": 172466
+  },
+  {
+    "id": "all-s0-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86544,
+        "inclusive_us": 989905,
+        "self_us": 398601
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 86926,
+        "inclusive_us": 17711,
+        "self_us": 14825.2
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 21966,
+        "inclusive_us": 2885.77,
+        "self_us": 2885.77
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 399325,
+        "inclusive_us": 92453.4,
+        "self_us": 70081.7
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 129361,
+        "inclusive_us": 22371.7,
+        "self_us": 22371.7
+      },
+      {
+        "name": "locate",
+        "calls": 687540,
+        "inclusive_us": 195054,
+        "self_us": 137331
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 499209,
+        "inclusive_us": 329498,
+        "self_us": 249925
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28868,
+        "inclusive_us": 3860.83,
+        "self_us": 3838.38
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28867,
+        "inclusive_us": 110098,
+        "self_us": 41959.7
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 108.481,
+        "self_us": 20.287
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 531.668,
+        "self_us": 351.768
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28868,
+        "inclusive_us": 21496.9,
+        "self_us": 8702.16
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 35,
+        "inclusive_us": 57.476,
+        "self_us": 51.437
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 396579,
+        "inclusive_us": 79943.2,
+        "self_us": 79943.2
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 187690,
+        "inclusive_us": 27925.3,
+        "self_us": 27925.3
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 180166,
+        "inclusive_us": 27445.7,
+        "self_us": 27445.7
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28868,
+        "inclusive_us": 4621.21,
+        "self_us": 4621.21
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28868,
+        "inclusive_us": 3856.2,
+        "self_us": 3856.2
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28868,
+        "inclusive_us": 5220.79,
+        "self_us": 5220.79
+      },
+      {
+        "name": "render",
+        "calls": 29039,
+        "inclusive_us": 15692.9,
+        "self_us": 12991.3
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 74694,
+        "inclusive_us": 10365.3,
+        "self_us": 10365.3
+      },
+      {
+        "name": "updateScene",
+        "calls": 28868,
+        "inclusive_us": 10690.2,
+        "self_us": 10690.2
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1133.45,
+        "self_us": 1133.45
+      },
+      {
+        "name": "developmentPick",
+        "calls": 29,
+        "inclusive_us": 289.998,
+        "self_us": 289.998
+      },
+      {
+        "name": "morphSource",
+        "calls": 794,
+        "inclusive_us": 188.5,
+        "self_us": 188.5
+      }
+    ],
+    "authored_calls": 86926,
+    "authored_full": 21966,
+    "passing_calls": 399325,
+    "passing_full": 129361
+  },
+  {
+    "id": "all-s11-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29190,
+        "inclusive_us": 560276,
+        "self_us": 223325
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 177485,
+        "inclusive_us": 141295,
+        "self_us": 31687.2
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 46001,
+        "inclusive_us": 109608,
+        "self_us": 62961.5
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 1600,
+        "inclusive_us": 658.493,
+        "self_us": 404.035
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 1600,
+        "inclusive_us": 254.458,
+        "self_us": 254.458
+      },
+      {
+        "name": "locate",
+        "calls": 570429,
+        "inclusive_us": 114507,
+        "self_us": 114507
+      },
+      {
+        "name": "layerFits",
+        "calls": 1041,
+        "inclusive_us": 6894.5,
+        "self_us": 3571.96
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 162127,
+        "inclusive_us": 64115.5,
+        "self_us": 64070.6
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 193,
+        "inclusive_us": 74.696,
+        "self_us": 39.884
+      },
+      {
+        "name": "prepareAt",
+        "calls": 192,
+        "inclusive_us": 13094.8,
+        "self_us": 767.468
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2252.89,
+        "self_us": 23.203
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 13.991,
+        "self_us": 6.272
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 193,
+        "inclusive_us": 66.015,
+        "self_us": 52.024
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 361678,
+        "inclusive_us": 191890,
+        "self_us": 76239
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 33942,
+        "inclusive_us": 5213.54,
+        "self_us": 5213.54
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 33926,
+        "inclusive_us": 5152.28,
+        "self_us": 5152.28
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 193,
+        "inclusive_us": 47.075,
+        "self_us": 47.075
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 193,
+        "inclusive_us": 41.773,
+        "self_us": 41.773
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 193,
+        "inclusive_us": 29.534,
+        "self_us": 29.534
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 192,
+        "inclusive_us": 8070.82,
+        "self_us": 1176.33
+      },
+      {
+        "name": "render",
+        "calls": 384,
+        "inclusive_us": 27828.9,
+        "self_us": 7140.6
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 81,
+        "inclusive_us": 26.182,
+        "self_us": 26.182
+      },
+      {
+        "name": "updateScene",
+        "calls": 193,
+        "inclusive_us": 362.203,
+        "self_us": 362.203
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1122.74,
+        "self_us": 1122.74
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 34.812,
+        "self_us": 34.812
+      },
+      {
+        "name": "morphSource",
+        "calls": 36,
+        "inclusive_us": 7.719,
+        "self_us": 7.719
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 2064,
+        "inclusive_us": 313.032,
+        "self_us": 313.032
+      }
+    ],
+    "authored_calls": 177485,
+    "authored_full": 46001,
+    "passing_calls": 1600,
+    "passing_full": 1600
+  },
+  {
+    "id": "all-s1-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86446,
+        "inclusive_us": 2184640.0,
+        "self_us": 695927
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 528823,
+        "inclusive_us": 600645,
+        "self_us": 104855
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 178654,
+        "inclusive_us": 495790,
+        "self_us": 208920
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 1143926,
+        "inclusive_us": 200417,
+        "self_us": 178333
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 131650,
+        "inclusive_us": 22084.1,
+        "self_us": 22084.1
+      },
+      {
+        "name": "locate",
+        "calls": 2816573,
+        "inclusive_us": 759732,
+        "self_us": 591752
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 426097,
+        "inclusive_us": 224358,
+        "self_us": 175517
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28807,
+        "inclusive_us": 4618.4,
+        "self_us": 4590.72
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28806,
+        "inclusive_us": 116649,
+        "self_us": 43936
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2332.38,
+        "self_us": 25.613
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 830.994,
+        "self_us": 439.551
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28807,
+        "inclusive_us": 21698.8,
+        "self_us": 8609.9
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 17,
+        "inclusive_us": 9.495,
+        "self_us": 9.495
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 656444,
+        "inclusive_us": 650774,
+        "self_us": 148492
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 195439,
+        "inclusive_us": 31080.9,
+        "self_us": 31080.9
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 370295,
+        "inclusive_us": 128836,
+        "self_us": 87050.6
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28807,
+        "inclusive_us": 4800.81,
+        "self_us": 4800.81
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28807,
+        "inclusive_us": 4212.16,
+        "self_us": 4212.16
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28807,
+        "inclusive_us": 4366.17,
+        "self_us": 4366.17
+      },
+      {
+        "name": "render",
+        "calls": 28907,
+        "inclusive_us": 20562.2,
+        "self_us": 9980.59
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 11209,
+        "inclusive_us": 1478.85,
+        "self_us": 1478.85
+      },
+      {
+        "name": "updateScene",
+        "calls": 28807,
+        "inclusive_us": 14336.4,
+        "self_us": 14336.4
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1480.73,
+        "self_us": 1480.73
+      },
+      {
+        "name": "developmentPick",
+        "calls": 30,
+        "inclusive_us": 356.732,
+        "self_us": 356.732
+      },
+      {
+        "name": "morphSource",
+        "calls": 1803,
+        "inclusive_us": 394.008,
+        "self_us": 394.008
+      }
+    ],
+    "authored_calls": 528823,
+    "authored_full": 178654,
+    "passing_calls": 1143926,
+    "passing_full": 131650
+  },
+  {
+    "id": "all-s1-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 28930,
+        "inclusive_us": 819239,
+        "self_us": 311198
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 116312,
+        "inclusive_us": 244282,
+        "self_us": 20960.5
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 34759,
+        "inclusive_us": 223321,
+        "self_us": 120683
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 186,
+        "inclusive_us": 107.576,
+        "self_us": 49.329
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 186,
+        "inclusive_us": 58.247,
+        "self_us": 58.247
+      },
+      {
+        "name": "locate",
+        "calls": 1642358,
+        "inclusive_us": 255852,
+        "self_us": 255852
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 132413,
+        "inclusive_us": 43043.9,
+        "self_us": 43028.5
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 65,
+        "inclusive_us": 59.01,
+        "self_us": 15.275
+      },
+      {
+        "name": "prepareAt",
+        "calls": 64,
+        "inclusive_us": 1024.93,
+        "self_us": 374.288
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 1686.83,
+        "self_us": 20.557
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 12.529,
+        "self_us": 7.311
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 65,
+        "inclusive_us": 29.466,
+        "self_us": 16.937
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 217575,
+        "inclusive_us": 216004,
+        "self_us": 42641.7
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 65135,
+        "inclusive_us": 9893.96,
+        "self_us": 9893.96
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 159163,
+        "inclusive_us": 25121,
+        "self_us": 25121
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 65,
+        "inclusive_us": 22.987,
+        "self_us": 22.987
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 65,
+        "inclusive_us": 213.865,
+        "self_us": 213.865
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 65,
+        "inclusive_us": 9.195,
+        "self_us": 9.195
+      },
+      {
+        "name": "render",
+        "calls": 128,
+        "inclusive_us": 5723.44,
+        "self_us": 1578.8
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 50,
+        "inclusive_us": 6.599,
+        "self_us": 6.599
+      },
+      {
+        "name": "updateScene",
+        "calls": 65,
+        "inclusive_us": 182.991,
+        "self_us": 182.991
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1090.97,
+        "self_us": 1090.97
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 43.735,
+        "self_us": 43.735
+      },
+      {
+        "name": "morphSource",
+        "calls": 28,
+        "inclusive_us": 5.218,
+        "self_us": 5.218
+      }
+    ],
+    "authored_calls": 116312,
+    "authored_full": 34759,
+    "passing_calls": 186,
+    "passing_full": 186
+  },
+  {
+    "id": "all-s5-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29083,
+        "inclusive_us": 206669,
+        "self_us": 107885
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 18329,
+        "inclusive_us": 3583.48,
+        "self_us": 3111.21
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 3742,
+        "inclusive_us": 472.269,
+        "self_us": 472.269
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 2,
+        "inclusive_us": 3.526,
+        "self_us": 1.834
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 2,
+        "inclusive_us": 1.692,
+        "self_us": 1.692
+      },
+      {
+        "name": "locate",
+        "calls": 191061,
+        "inclusive_us": 32232.5,
+        "self_us": 32232.5
+      },
+      {
+        "name": "sequenceFits",
+        "calls": 546,
+        "inclusive_us": 661.107,
+        "self_us": 447.124
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 83909,
+        "inclusive_us": 23974.2,
+        "self_us": 23964.9
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 135,
+        "inclusive_us": 97.077,
+        "self_us": 75.395
+      },
+      {
+        "name": "prepareAt",
+        "calls": 134,
+        "inclusive_us": 3033.92,
+        "self_us": 997.64
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 466.693,
+        "self_us": 23.764
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 10.085,
+        "self_us": 5.878
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 135,
+        "inclusive_us": 45.076,
+        "self_us": 34.991
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 171444,
+        "inclusive_us": 32079.9,
+        "self_us": 32079.9
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 39747,
+        "inclusive_us": 6398.67,
+        "self_us": 6398.67
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 39612,
+        "inclusive_us": 6146.32,
+        "self_us": 6146.32
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 135,
+        "inclusive_us": 1355.85,
+        "self_us": 931.546
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 135,
+        "inclusive_us": 79.179,
+        "self_us": 54.69
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 135,
+        "inclusive_us": 324.533,
+        "self_us": 92.237
+      },
+      {
+        "name": "render",
+        "calls": 268,
+        "inclusive_us": 1785.24,
+        "self_us": 1482.09
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 28,
+        "inclusive_us": 3.848,
+        "self_us": 3.848
+      },
+      {
+        "name": "updateScene",
+        "calls": 135,
+        "inclusive_us": 339.931,
+        "self_us": 339.931
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1091.81,
+        "self_us": 1091.81
+      },
+      {
+        "name": "developmentPick",
+        "calls": 1,
+        "inclusive_us": 21.682,
+        "self_us": 21.682
+      },
+      {
+        "name": "morphSource",
+        "calls": 18,
+        "inclusive_us": 4.207,
+        "self_us": 4.207
+      },
+      {
+        "name": "sequencePitch",
+        "calls": 524,
+        "inclusive_us": 77.422,
+        "self_us": 77.422
+      }
+    ],
+    "authored_calls": 18329,
+    "authored_full": 3742,
+    "passing_calls": 2,
+    "passing_full": 2
+  },
+  {
+    "id": "all-s7-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86558,
+        "inclusive_us": 693448,
+        "self_us": 242059
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 58598,
+        "inclusive_us": 10922.4,
+        "self_us": 9456.65
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 11037,
+        "inclusive_us": 1465.76,
+        "self_us": 1465.76
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 290555,
+        "inclusive_us": 71848.2,
+        "self_us": 52885.6
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 113109,
+        "inclusive_us": 18962.6,
+        "self_us": 18962.6
+      },
+      {
+        "name": "locate",
+        "calls": 649275,
+        "inclusive_us": 194352,
+        "self_us": 133843
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 129614,
+        "inclusive_us": 199986,
+        "self_us": 150377
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28873,
+        "inclusive_us": 4132.64,
+        "self_us": 4109.77
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28872,
+        "inclusive_us": 108389,
+        "self_us": 39502.1
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 105.176,
+        "self_us": 13.768
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 411.303,
+        "self_us": 255.561
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28873,
+        "inclusive_us": 20266.6,
+        "self_us": 8202.03
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 17,
+        "inclusive_us": 16.315,
+        "self_us": 13.952
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 416217,
+        "inclusive_us": 81722.6,
+        "self_us": 81722.6
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 137766,
+        "inclusive_us": 21421.9,
+        "self_us": 21421.9
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 127637,
+        "inclusive_us": 19155.3,
+        "self_us": 19155.3
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28873,
+        "inclusive_us": 4532.06,
+        "self_us": 4532.06
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28873,
+        "inclusive_us": 5054.71,
+        "self_us": 5054.71
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28873,
+        "inclusive_us": 3901.57,
+        "self_us": 3901.57
+      },
+      {
+        "name": "render",
+        "calls": 29059,
+        "inclusive_us": 19598.5,
+        "self_us": 16173.8
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 94281,
+        "inclusive_us": 12756.4,
+        "self_us": 12756.4
+      },
+      {
+        "name": "updateScene",
+        "calls": 28873,
+        "inclusive_us": 9640.19,
+        "self_us": 9640.19
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1010.54,
+        "self_us": 1010.54
+      },
+      {
+        "name": "developmentPick",
+        "calls": 35,
+        "inclusive_us": 386.322,
+        "self_us": 386.322
+      },
+      {
+        "name": "morphSource",
+        "calls": 785,
+        "inclusive_us": 161.101,
+        "self_us": 161.101
+      }
+    ],
+    "authored_calls": 58598,
+    "authored_full": 11037,
+    "passing_calls": 290555,
+    "passing_full": 113109
+  },
+  {
+    "id": "all-s7-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29150,
+        "inclusive_us": 275649,
+        "self_us": 88465.8
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 14723,
+        "inclusive_us": 3203.81,
+        "self_us": 2531.42
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 3803,
+        "inclusive_us": 672.394,
+        "self_us": 672.394
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 1017,
+        "inclusive_us": 1238.91,
+        "self_us": 992.166
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 1017,
+        "inclusive_us": 246.748,
+        "self_us": 246.748
+      },
+      {
+        "name": "locate",
+        "calls": 235478,
+        "inclusive_us": 42772.1,
+        "self_us": 42772.1
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 36622,
+        "inclusive_us": 120616,
+        "self_us": 98028.1
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 165,
+        "inclusive_us": 58.336,
+        "self_us": 32.879
+      },
+      {
+        "name": "prepareAt",
+        "calls": 164,
+        "inclusive_us": 1606.1,
+        "self_us": 599.579
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 86.458,
+        "self_us": 27.47
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 5.658,
+        "self_us": 3.223
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 165,
+        "inclusive_us": 44.855,
+        "self_us": 39.197
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 128105,
+        "inclusive_us": 25714.9,
+        "self_us": 25714.9
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 37023,
+        "inclusive_us": 9910.64,
+        "self_us": 9910.64
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 37015,
+        "inclusive_us": 5896.35,
+        "self_us": 5896.35
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 165,
+        "inclusive_us": 43.7,
+        "self_us": 43.7
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 165,
+        "inclusive_us": 32.547,
+        "self_us": 32.547
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 165,
+        "inclusive_us": 23.75,
+        "self_us": 23.75
+      },
+      {
+        "name": "render",
+        "calls": 328,
+        "inclusive_us": 4722.96,
+        "self_us": 2747.56
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 65781,
+        "inclusive_us": 8868.36,
+        "self_us": 8868.36
+      },
+      {
+        "name": "updateScene",
+        "calls": 165,
+        "inclusive_us": 272.096,
+        "self_us": 272.096
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1158.67,
+        "self_us": 1158.67
+      },
+      {
+        "name": "developmentPick",
+        "calls": 2,
+        "inclusive_us": 25.457,
+        "self_us": 25.457
+      },
+      {
+        "name": "morphSource",
+        "calls": 12,
+        "inclusive_us": 2.435,
+        "self_us": 2.435
+      }
+    ],
+    "authored_calls": 14723,
+    "authored_full": 3803,
+    "passing_calls": 1017,
+    "passing_full": 1017
+  },
+  {
+    "id": "all-s6-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86568,
+        "inclusive_us": 996210,
+        "self_us": 379259
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 520936,
+        "inclusive_us": 88550.7,
+        "self_us": 79374.1
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 66158,
+        "inclusive_us": 9176.6,
+        "self_us": 9118.59
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 4991400,
+        "inclusive_us": 2028770.0,
+        "self_us": 1294920.0
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 4742043,
+        "inclusive_us": 733858,
+        "self_us": 733858
+      },
+      {
+        "name": "locate",
+        "calls": 11696461,
+        "inclusive_us": 4738670.0,
+        "self_us": 2736200.0
+      },
+      {
+        "name": "layerFits",
+        "calls": 1010146,
+        "inclusive_us": 6454850.0,
+        "self_us": 1977900.0
+      },
+      {
+        "name": "sequenceFits",
+        "calls": 3113,
+        "inclusive_us": 2832.53,
+        "self_us": 968.955
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 336123,
+        "inclusive_us": 161394,
+        "self_us": 132709
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28863,
+        "inclusive_us": 4571.12,
+        "self_us": 4539.41
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28862,
+        "inclusive_us": 6980810.0,
+        "self_us": 55398
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 571.949,
+        "self_us": 21.051
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 915.718,
+        "self_us": 390.611
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28863,
+        "inclusive_us": 23172.4,
+        "self_us": 9752.27
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 19,
+        "inclusive_us": 38.186,
+        "self_us": 34.398
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 477252,
+        "inclusive_us": 202496,
+        "self_us": 143747
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 208685,
+        "inclusive_us": 32600.5,
+        "self_us": 32600.5
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 208632,
+        "inclusive_us": 32098,
+        "self_us": 32098
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28863,
+        "inclusive_us": 26742.8,
+        "self_us": 15796.5
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28863,
+        "inclusive_us": 4595.33,
+        "self_us": 4595.33
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28863,
+        "inclusive_us": 10350.5,
+        "self_us": 5680.23
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 28862,
+        "inclusive_us": 6700140.0,
+        "self_us": 245286
+      },
+      {
+        "name": "render",
+        "calls": 29031,
+        "inclusive_us": 6832860.0,
+        "self_us": 85831.7
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 757,
+        "inclusive_us": 186.119,
+        "self_us": 186.119
+      },
+      {
+        "name": "updateScene",
+        "calls": 28863,
+        "inclusive_us": 16672.6,
+        "self_us": 16672.6
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 24769,
+        "inclusive_us": 11387.2,
+        "self_us": 11387.2
+      },
+      {
+        "name": "developmentPick",
+        "calls": 35,
+        "inclusive_us": 1062.77,
+        "self_us": 1062.77
+      },
+      {
+        "name": "morphSource",
+        "calls": 779,
+        "inclusive_us": 532.317,
+        "self_us": 532.317
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 122379,
+        "inclusive_us": 20024.1,
+        "self_us": 20024.1
+      },
+      {
+        "name": "sequencePitch",
+        "calls": 1590,
+        "inclusive_us": 1101.52,
+        "self_us": 504.485
+      }
+    ],
+    "authored_calls": 520936,
+    "authored_full": 66158,
+    "passing_calls": 4991400,
+    "passing_full": 4742043
+  },
+  {
+    "id": "all-s4-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86533,
+        "inclusive_us": 1663790.0,
+        "self_us": 671995
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 104838,
+        "inclusive_us": 20692.5,
+        "self_us": 17901.1
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 21246,
+        "inclusive_us": 2791.38,
+        "self_us": 2791.38
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 570138,
+        "inclusive_us": 120842,
+        "self_us": 100042
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 129878,
+        "inclusive_us": 20800.1,
+        "self_us": 20800.1
+      },
+      {
+        "name": "locate",
+        "calls": 1982656,
+        "inclusive_us": 469618,
+        "self_us": 383404
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 474382,
+        "inclusive_us": 375372,
+        "self_us": 291544
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28865,
+        "inclusive_us": 4225.2,
+        "self_us": 4201.48
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28864,
+        "inclusive_us": 117393,
+        "self_us": 46293.3
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 132.747,
+        "self_us": 18.409
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 508.012,
+        "self_us": 237.942
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28865,
+        "inclusive_us": 22236.2,
+        "self_us": 9375.92
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 7,
+        "inclusive_us": 4.157,
+        "self_us": 4.157
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 770520,
+        "inclusive_us": 147348,
+        "self_us": 147348
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 199158,
+        "inclusive_us": 31237.6,
+        "self_us": 31237.6
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 199121,
+        "inclusive_us": 34574.5,
+        "self_us": 34574.5
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28865,
+        "inclusive_us": 5285.45,
+        "self_us": 5285.45
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28865,
+        "inclusive_us": 4262.05,
+        "self_us": 4262.05
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28865,
+        "inclusive_us": 3928.37,
+        "self_us": 3928.37
+      },
+      {
+        "name": "render",
+        "calls": 29027,
+        "inclusive_us": 13041.5,
+        "self_us": 10141.5
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 101814,
+        "inclusive_us": 14397.9,
+        "self_us": 14397.9
+      },
+      {
+        "name": "updateScene",
+        "calls": 28865,
+        "inclusive_us": 12553,
+        "self_us": 12553
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1441.19,
+        "self_us": 1441.19
+      },
+      {
+        "name": "developmentPick",
+        "calls": 27,
+        "inclusive_us": 265.564,
+        "self_us": 265.564
+      },
+      {
+        "name": "morphSource",
+        "calls": 900,
+        "inclusive_us": 273.775,
+        "self_us": 273.775
+      }
+    ],
+    "authored_calls": 104838,
+    "authored_full": 21246,
+    "passing_calls": 570138,
+    "passing_full": 129878
+  },
+  {
+    "id": "all-s10-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29298,
+        "inclusive_us": 723589,
+        "self_us": 126444
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 124873,
+        "inclusive_us": 288464,
+        "self_us": 25110.3
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 41102,
+        "inclusive_us": 263354,
+        "self_us": 85033.7
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 818489,
+        "inclusive_us": 142375,
+        "self_us": 128068
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 105607,
+        "inclusive_us": 14307.5,
+        "self_us": 14307.5
+      },
+      {
+        "name": "locate",
+        "calls": 816773,
+        "inclusive_us": 394180,
+        "self_us": 252452
+      },
+      {
+        "name": "layerFits",
+        "calls": 441,
+        "inclusive_us": 3603.53,
+        "self_us": 888.833
+      },
+      {
+        "name": "sequenceFits",
+        "calls": 274,
+        "inclusive_us": 906.114,
+        "self_us": 471.109
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 86526,
+        "inclusive_us": 14448,
+        "self_us": 14448
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 244,
+        "inclusive_us": 39.651,
+        "self_us": 39.651
+      },
+      {
+        "name": "prepareAt",
+        "calls": 243,
+        "inclusive_us": 10421.6,
+        "self_us": 883.649
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 582.245,
+        "self_us": 21.252
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 244,
+        "inclusive_us": 82.732,
+        "self_us": 82.732
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 329307,
+        "inclusive_us": 394201,
+        "self_us": 106151
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 29344,
+        "inclusive_us": 22103.5,
+        "self_us": 10471
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 28985,
+        "inclusive_us": 32060.9,
+        "self_us": 11540.3
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 244,
+        "inclusive_us": 754.788,
+        "self_us": 666.296
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 244,
+        "inclusive_us": 585.005,
+        "self_us": 111.651
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 244,
+        "inclusive_us": 1640.14,
+        "self_us": 515.663
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 44,
+        "inclusive_us": 4242.1,
+        "self_us": 638.569
+      },
+      {
+        "name": "render",
+        "calls": 486,
+        "inclusive_us": 35634.1,
+        "self_us": 7751.01
+      },
+      {
+        "name": "updateScene",
+        "calls": 244,
+        "inclusive_us": 427.935,
+        "self_us": 427.935
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1171.03,
+        "self_us": 1171.03
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 400,
+        "inclusive_us": 61.775,
+        "self_us": 61.775
+      },
+      {
+        "name": "sequencePitch",
+        "calls": 1109,
+        "inclusive_us": 704.241,
+        "self_us": 318.701
+      }
+    ],
+    "authored_calls": 124873,
+    "authored_full": 41102,
+    "passing_calls": 818489,
+    "passing_full": 105607
+  },
+  {
+    "id": "all-s8-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86553,
+        "inclusive_us": 2097500.0,
+        "self_us": 558277
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 390430,
+        "inclusive_us": 354959,
+        "self_us": 67245.3
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 103299,
+        "inclusive_us": 287714,
+        "self_us": 126034
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 2277950,
+        "inclusive_us": 698948,
+        "self_us": 488117
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 1415257,
+        "inclusive_us": 210831,
+        "self_us": 210831
+      },
+      {
+        "name": "locate",
+        "calls": 5014800,
+        "inclusive_us": 1820730.0,
+        "self_us": 1158170.0
+      },
+      {
+        "name": "layerFits",
+        "calls": 94353,
+        "inclusive_us": 1555950.0,
+        "self_us": 449162
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 546038,
+        "inclusive_us": 721160,
+        "self_us": 521871
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28874,
+        "inclusive_us": 4107.69,
+        "self_us": 4085.17
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28873,
+        "inclusive_us": 1986460.0,
+        "self_us": 44957.4
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2576.59,
+        "self_us": 22.956
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 1569.56,
+        "self_us": 1052.57
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28874,
+        "inclusive_us": 23383.6,
+        "self_us": 9593.5
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 53,
+        "inclusive_us": 32.043,
+        "self_us": 29.96
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 485116,
+        "inclusive_us": 406184,
+        "self_us": 114772
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 189957,
+        "inclusive_us": 29458.5,
+        "self_us": 29458.5
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 189894,
+        "inclusive_us": 29417.6,
+        "self_us": 29417.6
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28874,
+        "inclusive_us": 5170.74,
+        "self_us": 5170.74
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28874,
+        "inclusive_us": 4291.65,
+        "self_us": 4291.65
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28874,
+        "inclusive_us": 4206.55,
+        "self_us": 4206.55
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 28873,
+        "inclusive_us": 1610260.0,
+        "self_us": 54304.6
+      },
+      {
+        "name": "render",
+        "calls": 29060,
+        "inclusive_us": 1891390.0,
+        "self_us": 161561
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 265463,
+        "inclusive_us": 45464.4,
+        "self_us": 45464.4
+      },
+      {
+        "name": "updateScene",
+        "calls": 28874,
+        "inclusive_us": 17319.5,
+        "self_us": 17319.5
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 29361,
+        "inclusive_us": 14323.9,
+        "self_us": 14323.9
+      },
+      {
+        "name": "developmentPick",
+        "calls": 25,
+        "inclusive_us": 328.457,
+        "self_us": 328.457
+      },
+      {
+        "name": "morphSource",
+        "calls": 2344,
+        "inclusive_us": 539.654,
+        "self_us": 539.654
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 257952,
+        "inclusive_us": 40000,
+        "self_us": 40000
+      }
+    ],
+    "authored_calls": 390430,
+    "authored_full": 103299,
+    "passing_calls": 2277950,
+    "passing_full": 1415257
+  },
+  {
+    "id": "all-s3-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29077,
+        "inclusive_us": 346072,
+        "self_us": 141433
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 175896,
+        "inclusive_us": 39780,
+        "self_us": 28054.1
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 23025,
+        "inclusive_us": 11726,
+        "self_us": 7955.13
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 288,
+        "inclusive_us": 206.306,
+        "self_us": 78.569
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 288,
+        "inclusive_us": 127.737,
+        "self_us": 127.737
+      },
+      {
+        "name": "locate",
+        "calls": 254946,
+        "inclusive_us": 43834.3,
+        "self_us": 43834.3
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 168499,
+        "inclusive_us": 66710.2,
+        "self_us": 65393
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 135,
+        "inclusive_us": 54.337,
+        "self_us": 29.74
+      },
+      {
+        "name": "prepareAt",
+        "calls": 134,
+        "inclusive_us": 2170.67,
+        "self_us": 792.464
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2976.63,
+        "self_us": 25.626
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 16.725,
+        "self_us": 9.866
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 135,
+        "inclusive_us": 134.768,
+        "self_us": 52.954
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 1,
+        "inclusive_us": 0.451,
+        "self_us": 0.451
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 204868,
+        "inclusive_us": 80601.9,
+        "self_us": 54758.3
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 39444,
+        "inclusive_us": 13201.6,
+        "self_us": 13201.6
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 39414,
+        "inclusive_us": 6281.08,
+        "self_us": 6281.08
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 135,
+        "inclusive_us": 44.46,
+        "self_us": 44.46
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 135,
+        "inclusive_us": 35.155,
+        "self_us": 35.155
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 135,
+        "inclusive_us": 19.595,
+        "self_us": 19.595
+      },
+      {
+        "name": "render",
+        "calls": 268,
+        "inclusive_us": 9140.32,
+        "self_us": 2303.92
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 198,
+        "inclusive_us": 29.472,
+        "self_us": 29.472
+      },
+      {
+        "name": "updateScene",
+        "calls": 135,
+        "inclusive_us": 356.931,
+        "self_us": 356.931
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1315.3,
+        "self_us": 1315.3
+      },
+      {
+        "name": "developmentPick",
+        "calls": 4,
+        "inclusive_us": 41.291,
+        "self_us": 41.291
+      },
+      {
+        "name": "morphSource",
+        "calls": 13,
+        "inclusive_us": 70.053,
+        "self_us": 70.053
+      }
+    ],
+    "authored_calls": 175896,
+    "authored_full": 23025,
+    "passing_calls": 288,
+    "passing_full": 288
+  },
+  {
+    "id": "all-s10-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29314,
+        "inclusive_us": 476578,
+        "self_us": 158743
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 18645,
+        "inclusive_us": 3505.04,
+        "self_us": 2964.94
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 3989,
+        "inclusive_us": 540.098,
+        "self_us": 540.098
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 471096,
+        "inclusive_us": 91867,
+        "self_us": 77496.1
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 109821,
+        "inclusive_us": 14370.9,
+        "self_us": 14370.9
+      },
+      {
+        "name": "locate",
+        "calls": 347330,
+        "inclusive_us": 170255,
+        "self_us": 102609
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 141070,
+        "inclusive_us": 85258.7,
+        "self_us": 61406.1
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 257,
+        "inclusive_us": 63.522,
+        "self_us": 63.522
+      },
+      {
+        "name": "prepareAt",
+        "calls": 256,
+        "inclusive_us": 1718.05,
+        "self_us": 730.536
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 87.41,
+        "self_us": 17.043
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 257,
+        "inclusive_us": 89.65,
+        "self_us": 89.65
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 425160,
+        "inclusive_us": 76573.6,
+        "self_us": 76573.6
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 27778,
+        "inclusive_us": 4511.67,
+        "self_us": 4511.67
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 22217,
+        "inclusive_us": 3456.16,
+        "self_us": 3456.16
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 257,
+        "inclusive_us": 57.955,
+        "self_us": 57.955
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 257,
+        "inclusive_us": 48.882,
+        "self_us": 48.882
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 257,
+        "inclusive_us": 40.27,
+        "self_us": 40.27
+      },
+      {
+        "name": "render",
+        "calls": 512,
+        "inclusive_us": 10499.7,
+        "self_us": 5548.15
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 230,
+        "inclusive_us": 30.004,
+        "self_us": 30.004
+      },
+      {
+        "name": "updateScene",
+        "calls": 257,
+        "inclusive_us": 370.439,
+        "self_us": 370.439
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 965.144,
+        "self_us": 965.144
+      }
+    ],
+    "authored_calls": 18645,
+    "authored_full": 3989,
+    "passing_calls": 471096,
+    "passing_full": 109821
+  },
+  {
+    "id": "all-s4-b64-p0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 29076,
+        "inclusive_us": 236661,
+        "self_us": 113135
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 29342,
+        "inclusive_us": 5899.89,
+        "self_us": 4778.23
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 7505,
+        "inclusive_us": 1121.67,
+        "self_us": 1121.67
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 616,
+        "inclusive_us": 278.757,
+        "self_us": 160.762
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 616,
+        "inclusive_us": 117.995,
+        "self_us": 117.995
+      },
+      {
+        "name": "locate",
+        "calls": 190115,
+        "inclusive_us": 30418.9,
+        "self_us": 30418.9
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 168482,
+        "inclusive_us": 55200.2,
+        "self_us": 55162.3
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 137,
+        "inclusive_us": 53.646,
+        "self_us": 28.889
+      },
+      {
+        "name": "prepareAt",
+        "calls": 136,
+        "inclusive_us": 1488.83,
+        "self_us": 648.547
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 121.771,
+        "self_us": 21.323
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 1,
+        "inclusive_us": 19.509,
+        "self_us": 16.272
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 137,
+        "inclusive_us": 53.61,
+        "self_us": 34.101
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 131704,
+        "inclusive_us": 26368.9,
+        "self_us": 26368.9
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 39190,
+        "inclusive_us": 5703.64,
+        "self_us": 5703.64
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 39181,
+        "inclusive_us": 5979.78,
+        "self_us": 5979.78
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 137,
+        "inclusive_us": 43.508,
+        "self_us": 43.508
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 137,
+        "inclusive_us": 35.839,
+        "self_us": 35.839
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 137,
+        "inclusive_us": 22.539,
+        "self_us": 22.539
+      },
+      {
+        "name": "render",
+        "calls": 272,
+        "inclusive_us": 4115.76,
+        "self_us": 2827.25
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 81,
+        "inclusive_us": 10.939,
+        "self_us": 10.939
+      },
+      {
+        "name": "updateScene",
+        "calls": 137,
+        "inclusive_us": 334.01,
+        "self_us": 334.01
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 1025,
+        "inclusive_us": 1089.35,
+        "self_us": 1089.35
+      },
+      {
+        "name": "developmentPick",
+        "calls": 3,
+        "inclusive_us": 33.56,
+        "self_us": 33.56
+      },
+      {
+        "name": "morphSource",
+        "calls": 14,
+        "inclusive_us": 3.237,
+        "self_us": 3.237
+      }
+    ],
+    "authored_calls": 29342,
+    "authored_full": 7505,
+    "passing_calls": 616,
+    "passing_full": 616
+  },
+  {
+    "id": "repeat-s7-44100-z0-r0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 39890,
+        "inclusive_us": 189736,
+        "self_us": 80087.1
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 68614,
+        "inclusive_us": 25052.2,
+        "self_us": 15645.1
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 49806,
+        "inclusive_us": 9407.12,
+        "self_us": 9407.12
+      },
+      {
+        "name": "locate",
+        "calls": 189683,
+        "inclusive_us": 66258.1,
+        "self_us": 42162.6
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 17462,
+        "inclusive_us": 36624.3,
+        "self_us": 30460.2
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 13317,
+        "inclusive_us": 2471.97,
+        "self_us": 2451.46
+      },
+      {
+        "name": "prepareAt",
+        "calls": 13316,
+        "inclusive_us": 54757.2,
+        "self_us": 19388.7
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 83.534,
+        "self_us": 15.543
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 32,
+        "inclusive_us": 208.881,
+        "self_us": 134.296
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 13317,
+        "inclusive_us": 11117.9,
+        "self_us": 4504.57
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 8,
+        "inclusive_us": 11.567,
+        "self_us": 9.283
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 69822,
+        "inclusive_us": 15399.6,
+        "self_us": 15399.6
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 73416,
+        "inclusive_us": 10647.7,
+        "self_us": 10647.7
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 68010,
+        "inclusive_us": 10355.7,
+        "self_us": 10355.7
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 13317,
+        "inclusive_us": 2137.84,
+        "self_us": 2137.84
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 13317,
+        "inclusive_us": 1858.23,
+        "self_us": 1858.23
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 13317,
+        "inclusive_us": 1837.87,
+        "self_us": 1837.87
+      },
+      {
+        "name": "render",
+        "calls": 13415,
+        "inclusive_us": 9312.79,
+        "self_us": 8146.16
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 20038,
+        "inclusive_us": 2650.84,
+        "self_us": 2650.84
+      },
+      {
+        "name": "updateScene",
+        "calls": 13317,
+        "inclusive_us": 4812.54,
+        "self_us": 4812.54
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 513,
+        "inclusive_us": 588.662,
+        "self_us": 588.662
+      },
+      {
+        "name": "developmentPick",
+        "calls": 19,
+        "inclusive_us": 187.206,
+        "self_us": 187.206
+      },
+      {
+        "name": "morphSource",
+        "calls": 393,
+        "inclusive_us": 77.162,
+        "self_us": 77.162
+      }
+    ],
+    "authored_calls": 0,
+    "authored_full": 0,
+    "passing_calls": 68614,
+    "passing_full": 49806
+  },
+  {
+    "id": "all-s9-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86560,
+        "inclusive_us": 1143330.0,
+        "self_us": 462646
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 488899,
+        "inclusive_us": 91351.8,
+        "self_us": 75783.8
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 62668,
+        "inclusive_us": 15568,
+        "self_us": 12387.6
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 3045453,
+        "inclusive_us": 1193840.0,
+        "self_us": 768461
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 2752070,
+        "inclusive_us": 425378,
+        "self_us": 425378
+      },
+      {
+        "name": "locate",
+        "calls": 4355641,
+        "inclusive_us": 2311290.0,
+        "self_us": 1151790.0
+      },
+      {
+        "name": "layerFits",
+        "calls": 187595,
+        "inclusive_us": 2632840.0,
+        "self_us": 620670
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 491722,
+        "inclusive_us": 236091,
+        "self_us": 201620
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28878,
+        "inclusive_us": 4229.04,
+        "self_us": 4146.21
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28877,
+        "inclusive_us": 3063310.0,
+        "self_us": 43332.1
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2388.46,
+        "self_us": 27.843
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 1324.36,
+        "self_us": 773.894
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28878,
+        "inclusive_us": 22845,
+        "self_us": 8988.11
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 55,
+        "inclusive_us": 106.544,
+        "self_us": 56.392
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 548144,
+        "inclusive_us": 209201,
+        "self_us": 149376
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 112198,
+        "inclusive_us": 17652.8,
+        "self_us": 17652.8
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 112140,
+        "inclusive_us": 17698.2,
+        "self_us": 17698.2
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28878,
+        "inclusive_us": 4771.78,
+        "self_us": 4771.78
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28878,
+        "inclusive_us": 4249.75,
+        "self_us": 4249.75
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28878,
+        "inclusive_us": 4031.54,
+        "self_us": 4031.54
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 28877,
+        "inclusive_us": 2712910.0,
+        "self_us": 80068.7
+      },
+      {
+        "name": "render",
+        "calls": 29094,
+        "inclusive_us": 2964490.0,
+        "self_us": 151212
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 644,
+        "inclusive_us": 141.061,
+        "self_us": 141.061
+      },
+      {
+        "name": "updateScene",
+        "calls": 28878,
+        "inclusive_us": 14430.3,
+        "self_us": 14430.3
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 28801,
+        "inclusive_us": 11569.6,
+        "self_us": 11569.6
+      },
+      {
+        "name": "developmentPick",
+        "calls": 14,
+        "inclusive_us": 220.345,
+        "self_us": 220.345
+      },
+      {
+        "name": "morphSource",
+        "calls": 2226,
+        "inclusive_us": 564.533,
+        "self_us": 564.533
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 246143,
+        "inclusive_us": 37593.5,
+        "self_us": 37593.5
+      }
+    ],
+    "authored_calls": 488899,
+    "authored_full": 62668,
+    "passing_calls": 3045453,
+    "passing_full": 2752070
+  },
+  {
+    "id": "all-s2-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86564,
+        "inclusive_us": 2228310.0,
+        "self_us": 602599
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 687957,
+        "inclusive_us": 907984,
+        "self_us": 122584
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 129946,
+        "inclusive_us": 785399,
+        "self_us": 368719
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 4272504,
+        "inclusive_us": 1669600.0,
+        "self_us": 1077990.0
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 3458973,
+        "inclusive_us": 591613,
+        "self_us": 591613
+      },
+      {
+        "name": "locate",
+        "calls": 9327692,
+        "inclusive_us": 3738810.0,
+        "self_us": 2153270.0
+      },
+      {
+        "name": "layerFits",
+        "calls": 305639,
+        "inclusive_us": 4175240.0,
+        "self_us": 1242820.0
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 517032,
+        "inclusive_us": 284708,
+        "self_us": 239198
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28865,
+        "inclusive_us": 4408.1,
+        "self_us": 4336.2
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28864,
+        "inclusive_us": 4756070.0,
+        "self_us": 52721.1
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 1720.9,
+        "self_us": 43.142
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 768.677,
+        "self_us": 361.751
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28865,
+        "inclusive_us": 22312.7,
+        "self_us": 9292.47
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 24,
+        "inclusive_us": 24.195,
+        "self_us": 19.699
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 468408,
+        "inclusive_us": 767184,
+        "self_us": 131409
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 204778,
+        "inclusive_us": 32369.7,
+        "self_us": 32369.7
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 204739,
+        "inclusive_us": 32284.5,
+        "self_us": 32284.5
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28865,
+        "inclusive_us": 5114.71,
+        "self_us": 5114.71
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28865,
+        "inclusive_us": 4298.72,
+        "self_us": 4298.72
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28865,
+        "inclusive_us": 4755.87,
+        "self_us": 4755.87
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 28864,
+        "inclusive_us": 4283360.0,
+        "self_us": 108119
+      },
+      {
+        "name": "render",
+        "calls": 29041,
+        "inclusive_us": 4665210.0,
+        "self_us": 223414
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 13777,
+        "inclusive_us": 3832.13,
+        "self_us": 3832.13
+      },
+      {
+        "name": "updateScene",
+        "calls": 28865,
+        "inclusive_us": 17514,
+        "self_us": 17514
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 24993,
+        "inclusive_us": 12140.2,
+        "self_us": 12140.2
+      },
+      {
+        "name": "developmentPick",
+        "calls": 23,
+        "inclusive_us": 570.786,
+        "self_us": 570.786
+      },
+      {
+        "name": "morphSource",
+        "calls": 916,
+        "inclusive_us": 417.974,
+        "self_us": 417.974
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 184931,
+        "inclusive_us": 29117.9,
+        "self_us": 29117.9
+      }
+    ],
+    "authored_calls": 687957,
+    "authored_full": 129946,
+    "passing_calls": 4272504,
+    "passing_full": 3458973
+  },
+  {
+    "id": "all-s11-b64-p5",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 86576,
+        "inclusive_us": 1835950.0,
+        "self_us": 375285
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 473142,
+        "inclusive_us": 685798,
+        "self_us": 89421
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 139990,
+        "inclusive_us": 596377,
+        "self_us": 238699
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 3756488,
+        "inclusive_us": 1251350.0,
+        "self_us": 855433
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 2643168,
+        "inclusive_us": 395922,
+        "self_us": 395922
+      },
+      {
+        "name": "locate",
+        "calls": 5240494,
+        "inclusive_us": 2684950.0,
+        "self_us": 1471010.0
+      },
+      {
+        "name": "layerFits",
+        "calls": 130518,
+        "inclusive_us": 2567340.0,
+        "self_us": 608356
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 561033,
+        "inclusive_us": 460543,
+        "self_us": 355573
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 28888,
+        "inclusive_us": 4363.33,
+        "self_us": 4340.56
+      },
+      {
+        "name": "prepareAt",
+        "calls": 28887,
+        "inclusive_us": 3018220.0,
+        "self_us": 45616.6
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 2671.22,
+        "self_us": 91.304
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 64,
+        "inclusive_us": 1542.28,
+        "self_us": 969.503
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 28888,
+        "inclusive_us": 23491,
+        "self_us": 9108.58
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 47,
+        "inclusive_us": 28.048,
+        "self_us": 26.335
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 491666,
+        "inclusive_us": 694940,
+        "self_us": 112217
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 112395,
+        "inclusive_us": 17167.2,
+        "self_us": 17167.2
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 112340,
+        "inclusive_us": 17469.3,
+        "self_us": 17469.3
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 28888,
+        "inclusive_us": 4761.28,
+        "self_us": 4761.28
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 28888,
+        "inclusive_us": 4372.35,
+        "self_us": 4372.35
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 28888,
+        "inclusive_us": 3969.22,
+        "self_us": 3969.22
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 28887,
+        "inclusive_us": 2639770.0,
+        "self_us": 72430.2
+      },
+      {
+        "name": "render",
+        "calls": 29102,
+        "inclusive_us": 2932030.0,
+        "self_us": 161985
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 65604,
+        "inclusive_us": 20702,
+        "self_us": 20702
+      },
+      {
+        "name": "updateScene",
+        "calls": 28888,
+        "inclusive_us": 14086.8,
+        "self_us": 14086.8
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 28913,
+        "inclusive_us": 13741.7,
+        "self_us": 13741.7
+      },
+      {
+        "name": "developmentPick",
+        "calls": 23,
+        "inclusive_us": 309.018,
+        "self_us": 309.018
+      },
+      {
+        "name": "morphSource",
+        "calls": 2338,
+        "inclusive_us": 584.186,
+        "self_us": 584.186
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 272824,
+        "inclusive_us": 41731,
+        "self_us": 41731
+      }
+    ],
+    "authored_calls": 473142,
+    "authored_full": 139990,
+    "passing_calls": 3756488,
+    "passing_full": 2643168
+  },
+  {
+    "id": "repeat-s2-48000-z1-r0",
+    "functions": [
+      {
+        "name": "nextOnset",
+        "calls": 43300,
+        "inclusive_us": 528588,
+        "self_us": 176210
+      },
+      {
+        "name": "authoredMotif",
+        "calls": 261092,
+        "inclusive_us": 51816.8,
+        "self_us": 42988.7
+      },
+      {
+        "name": "authoredMotifUncached",
+        "calls": 33571,
+        "inclusive_us": 8828.11,
+        "self_us": 7031.33
+      },
+      {
+        "name": "allowsPassingHarmony",
+        "calls": 1675773,
+        "inclusive_us": 679821,
+        "self_us": 429791
+      },
+      {
+        "name": "allowsPassingHarmonyUncached",
+        "calls": 1538945,
+        "inclusive_us": 250031,
+        "self_us": 250031
+      },
+      {
+        "name": "locate",
+        "calls": 3012960,
+        "inclusive_us": 1352490.0,
+        "self_us": 708105
+      },
+      {
+        "name": "layerFits",
+        "calls": 138056,
+        "inclusive_us": 1672370.0,
+        "self_us": 465832
+      },
+      {
+        "name": "motifOccurrence",
+        "calls": 195663,
+        "inclusive_us": 152121,
+        "self_us": 119827
+      },
+      {
+        "name": "ensurePhrase",
+        "calls": 14447,
+        "inclusive_us": 2309.89,
+        "self_us": 2285.74
+      },
+      {
+        "name": "prepareAt",
+        "calls": 14446,
+        "inclusive_us": 1966820.0,
+        "self_us": 22699.2
+      },
+      {
+        "name": "chase",
+        "calls": 1,
+        "inclusive_us": 1790.69,
+        "self_us": 26.659
+      },
+      {
+        "name": "morphCorridor",
+        "calls": 32,
+        "inclusive_us": 311.6,
+        "self_us": 184.383
+      },
+      {
+        "name": "updateMusicalMorph",
+        "calls": 14447,
+        "inclusive_us": 11706.2,
+        "self_us": 4831.34
+      },
+      {
+        "name": "reconcileMorphForeground",
+        "calls": 14,
+        "inclusive_us": 23.286,
+        "self_us": 19.49
+      },
+      {
+        "name": "planMotifNote",
+        "calls": 190208,
+        "inclusive_us": 97886,
+        "self_us": 63775.7
+      },
+      {
+        "name": "roleRhythm",
+        "calls": 70465,
+        "inclusive_us": 10780.8,
+        "self_us": 10780.8
+      },
+      {
+        "name": "authoredRhythmBar",
+        "calls": 70440,
+        "inclusive_us": 11077,
+        "self_us": 11077
+      },
+      {
+        "name": "prepareSequences",
+        "calls": 14447,
+        "inclusive_us": 2652.57,
+        "self_us": 2652.57
+      },
+      {
+        "name": "prepareLeadEvent",
+        "calls": 14447,
+        "inclusive_us": 2397.07,
+        "self_us": 2397.07
+      },
+      {
+        "name": "prepareFigureEvent",
+        "calls": 14447,
+        "inclusive_us": 2264,
+        "self_us": 2264
+      },
+      {
+        "name": "prepareLayers",
+        "calls": 14446,
+        "inclusive_us": 1718700.0,
+        "self_us": 46336.6
+      },
+      {
+        "name": "render",
+        "calls": 14549,
+        "inclusive_us": 1913220.0,
+        "self_us": 115542
+      },
+      {
+        "name": "motifPitchMask",
+        "calls": 54227,
+        "inclusive_us": 8137.6,
+        "self_us": 8137.6
+      },
+      {
+        "name": "updateScene",
+        "calls": 14447,
+        "inclusive_us": 7973.15,
+        "self_us": 7973.15
+      },
+      {
+        "name": "dynamicsCc",
+        "calls": 14737,
+        "inclusive_us": 6354.33,
+        "self_us": 6354.33
+      },
+      {
+        "name": "developmentPick",
+        "calls": 15,
+        "inclusive_us": 203.541,
+        "self_us": 203.541
+      },
+      {
+        "name": "morphSource",
+        "calls": 460,
+        "inclusive_us": 134.146,
+        "self_us": 134.146
+      },
+      {
+        "name": "layerPlayable",
+        "calls": 135162,
+        "inclusive_us": 21471.1,
+        "self_us": 21471.1
+      }
+    ],
+    "authored_calls": 261092,
+    "authored_full": 33571,
+    "passing_calls": 1675773,
+    "passing_full": 1538945
+  }
+]

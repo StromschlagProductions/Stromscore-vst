@@ -6,6 +6,7 @@
 #include <iomanip>
 #include <memory>
 #include <cmath>
+#include <sstream>
 #ifdef AUDIT_INSPECT
 struct AuditAccess {
  static juce::var snapshot(StromscoreProcessor& p){
@@ -57,7 +58,11 @@ int main(int argc,char**argv){juce::ScopedJuceInitialiser_GUI gui;if(argc!=3)ret
    auto us=[](timeval t){return t.tv_sec*1.e6+t.tv_usec;};Peak hit{c,w,h.ppq,x,y,us(r1.ru_utime)-us(r0.ru_utime),us(r1.ru_stime)-us(r0.ru_stime),r1.ru_minflt-r0.ru_minflt,r1.ru_majflt-r0.ru_majflt,r1.ru_nvcsw-r0.ru_nvcsw,r1.ru_nivcsw-r0.ru_nivcsw,elapsed+at,processors[0]->wendung.load(),processors[0]->chordIndex.load()};sumMinor+=hit.minflt;sumMajor+=hit.majflt;sumVol+=hit.nvcsw;sumInvol+=hit.nivcsw;sumUser+=hit.user;sumSys+=hit.sys;
    if(peaks.size()<64||c>threshold){if(peaks.size()==64){auto it=std::min_element(peaks.begin(),peaks.end(),[](auto a,auto b){return a.cpu<b.cpu;});*it=hit;}else peaks.push_back(hit);threshold=std::min_element(peaks.begin(),peaks.end(),[](auto a,auto b){return a.cpu<b.cpu;})->cpu;}
 #ifdef AUDIT_PROFILE
-   audit::write(profile,elapsed+at,h.ppq,c,w);
+   if(bool(cfg.getProperty("profileAll",false))){
+    std::ostringstream sink;audit::write(sink,elapsed+at,h.ppq,c,w);
+    profile<<"{\"sample\":"<<elapsed+at<<",\"q\":"<<h.ppq<<",\"instrumented_cpu_us\":"<<c<<",\"instrumented_wall_us\":"<<w<<",\"counts\":[";bool firstCount=true;
+    for(int k=0;k<audit::N;++k)if(audit::calls[k]){if(!firstCount)profile<<',';firstCount=false;profile<<"{\"name\":\""<<audit::names[k]<<"\",\"calls\":"<<audit::calls[k]<<",\"inclusive_us\":"<<audit::inclusive[k]<<",\"self_us\":"<<audit::self[k]<<'}';}profile<<"]}\n";
+   }else audit::write(profile,elapsed+at,h.ppq,c,w);
 #endif
 #ifdef AUDIT_INSPECT
    auto snapshot=AuditAccess::snapshot(*processors[0]);auto tick=snapshot.getDynamicObject()->getProperty("tick");snapshot.getDynamicObject()->removeProperty("tick");auto key=juce::JSON::toString(snapshot,true);if(key!=last||int(h.ppq)!=lastQuarter){snapshot.getDynamicObject()->setProperty("tick",tick);lastQuarter=int(h.ppq);auto* d=snapshot.getDynamicObject();d->setProperty("sample",juce::int64(elapsed+at));d->setProperty("q",h.ppq);d->setProperty("x",x);d->setProperty("y",y);d->setProperty("z",unrest);state<<juce::JSON::toString(snapshot,true).toStdString()<<'\n';last=key;}

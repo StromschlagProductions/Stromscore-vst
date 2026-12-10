@@ -29,6 +29,15 @@
   using namespace composition;
   if(!layerRoute(output,s)||!layerPolyphony(source,begin,s,output))return false;
   const auto capability=outputDescription(s,output).track.instrument;
+@@ -225,7 +225,7 @@
+  return layerRangeShift(OutArp,low,high,s);
+ }
+ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+-{
++{audit::Hit auditScope(21,"prepareLayers");
+  const auto* binding=layerBinding(s);const int id=binding?binding->harmonyId:0;
+  const auto previous=layerUses;
+  const bool requested=musicalMorph.layerDirty!=0;musicalMorph.layerDirty=0;
 --- a/Source/MusicalMorphAdapter.h
 +++ diagnostic-only/Source/MusicalMorphAdapter.h
 @@ -11,7 +11,7 @@
@@ -132,6 +141,15 @@
          if(!authoredMotifs(s))return {};
          const auto& recorded=voice(output).motif.material(motifCatalog);
          // A free prefix is already real material. A newly compatible template
+@@ -1929,7 +1930,7 @@
+     // The caller supplies the harmony at that note's onset; no memory or MIDI is modified.
+     PlannedMotifNote planMotifNote(int i,const Pos& p,const Settings& s,int output,
+         const composition::RememberedMotif* memory,bool varied,const composition::MotifOccurrence* occurrence=nullptr)const
+-    {
++    {audit::Hit auditScope(15,"planMotifNote");
+         PlannedMotifNote n;
+         if(!memory&&authoredMotifs(s))
+         {
 @@ -2249,7 +2250,7 @@
  
      Pos locate(long long patternOrdinal)const{return locate(musicaltime::fromGridStep(patternOrdinal));}
@@ -175,6 +193,15 @@
          using namespace composition;
          if(p.time<sceneTime||s.genre!=GenreScore||s.profile!=ProfileId::johnWilliams||s.meterNum!=4||s.meterDen!=4||s.custom||manualEndTime||s.endRequested)return {};
          const RoleRhythmSource* selected=nullptr;
+@@ -2690,7 +2691,7 @@
+     }
+ 
+     composition::RhythmPlan authoredRhythmBar(const Pos& p,const Settings& s,bool bass)const
+-    {
++    {audit::Hit auditScope(17,"authoredRhythmBar");
+         if(bass?(s.bassPattern!=BassAuto||bassOverride>=0||bassRest):(s.arpFigure!=ArpAuto||s.arpRate!=RateAuto))return {};
+         if(bass&&morphBassEligible(s))return {};
+         const auto* source=authoredRhythm(s);if(!source)return {};
 @@ -3686,7 +3687,7 @@
      }
  

@@ -76,8 +76,18 @@
   },
   {
     "file": "ScoreEngine.h",
+    "function": "planMotifNote",
+    "index": 15
+  },
+  {
+    "file": "ScoreEngine.h",
     "function": "roleRhythm",
     "index": 16
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "authoredRhythmBar",
+    "index": 17
   },
   {
     "file": "SequenceAdapter.h",
@@ -93,6 +103,11 @@
     "file": "SequenceAdapter.h",
     "function": "prepareFigureEvent",
     "index": 20
+  },
+  {
+    "file": "LayerAdapter.h",
+    "function": "prepareLayers",
+    "index": 21
   },
   {
     "file": "ScoreEngine.h",
