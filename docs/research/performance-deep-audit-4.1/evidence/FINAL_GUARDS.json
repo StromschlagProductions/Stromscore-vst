@@ -1,0 +1,19 @@
+{
+  "refs": {
+    "a2358685": "a2358685bc99749b87483fcc618a48ef18720bfb",
+    "600748d": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+    "develop/musical-painter-4.1": "e23ce2fb2fbfdeb2f418d70660a6fc9db9e5a3d5",
+    "archive/oc-paused-20261209-056b185": "056b1853919251f9bd8bb815b00e1e91d47f57ab"
+  },
+  "product_source_tree": "c2257e2c934d08856139bbc1c68351aae06efd30",
+  "product_worktree_clean": true,
+  "no_Source_Tests_data_CMake_changes_on_either_research_branch": true,
+  "existing_windows_zip_sha256": "880dc22a992bceef50f1105f70e377b36f8e82aa6b1a8059a184423a78e2d59a",
+  "new_plugin_build": false,
+  "checks": {
+    "production_cases": 220,
+    "ordered_byte_equal": 220,
+    "focused_ordered_byte_equal": 16,
+    "installable_artifacts_added": 0
+  }
+}

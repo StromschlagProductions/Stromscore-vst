@@ -1,5 +1,9 @@
 # Performance Deep Audit – unveränderte Runtime a2358685
 
-Separater Research-Branch `research/musical-painter-4.1-performance-deep`. Reine Ursachenanalyse und priorisierte Vorschläge; kein Runtime-Patch, kein Pluginpaket und keine GUI-Änderung. Goldreferenz600748d, Produktbranch e23ce2fb und der geprüfte Windows-Build bleiben unverändert.
+Abgeschlossen auf `research/musical-painter-4.1-performance-deep`.
 
-Die408 vorhandenen gepaarten Renderings und32 Ausreißerwiederholungen werden wiederverwendet. Neue uninstrumentierte Messungen verwenden die tatsächlich eingefrorene4.1-Prozessorimplementierung. Profiler-/Zählerausgaben werden gesondert behandelt und nicht als Deadline-Zeiten ausgegeben. Keine Zeitmessung parallel zu anderen Rechenjobs.
+[Ausführlicher deutschsprachiger Bericht](PERFORMANCE_DEEP_AUDIT.md) mit priorisiertem Maßnahmenplan. Wiederverwendet werden 408 vorhandene gepaarte Renderings und 32 Ausreißerwiederholungen. Neu: 82 uninstrumentierte Läufe mit 3.298.692 Callbacks, 24 Original-Probe-Wiederholungen, 28 getrennte Funktionsprofile und vier vollständige fokussierte Block-Replays.
+
+Alle Ergebnisse und Werkzeuge dauerhaft gesichert. Keine Runtime-/GUI-Änderung, kein installierbares Pluginpaket, keine Übernahme eines Caches oder einer Optimierung. Seltene hohe Linux-Userzeitspitzen bleiben teilweise ungeklärt; reproduzierbare Start- und Prüfketten sind konkret lokalisiert. Produktbranch e23ce2fb, Goldreferenz600748d und geprüfter Windows-Build bleiben unverändert.
+
+Morphing-Ausführung, Daten-/Rollenwidersprüche und MIDI-Hörbelege werden getrennt auf `research/musical-painter-4.1-morphing-deep` dokumentiert.

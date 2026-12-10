@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "all-s2-b64-p5",
+    "target_sample": 404480,
+    "counts": [
+      {
+        "sample": 404480,
+        "q": 14.0444,
+        "instrumented_cpu_us": 328.418,
+        "instrumented_wall_us": 328.646,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 21.531,
+            "self_us": 7.678
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 368,
+            "inclusive_us": 140.29,
+            "self_us": 87.489
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 353,
+            "inclusive_us": 52.801,
+            "self_us": 52.801
+          },
+          {
+            "name": "locate",
+            "calls": 349,
+            "inclusive_us": 231.527,
+            "self_us": 95.614
+          },
+          {
+            "name": "layerFits",
+            "calls": 10,
+            "inclusive_us": 274.258,
+            "self_us": 52.278
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 15,
+            "inclusive_us": 9.636,
+            "self_us": 6.902
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 298.223,
+            "self_us": 2.022
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 1.092,
+            "self_us": 0.39
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 3,
+            "inclusive_us": 0.42,
+            "self_us": 0.42
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 3,
+            "inclusive_us": 0.431,
+            "self_us": 0.431
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.2,
+            "self_us": 0.2
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.141,
+            "self_us": 0.141
+          },
+          {
+            "name": "prepareLayers",
+            "calls": 1,
+            "inclusive_us": 278.804,
+            "self_us": 4.546
+          },
+          {
+            "name": "render",
+            "calls": 1,
+            "inclusive_us": 292.545,
+            "self_us": 8.243
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 1.202,
+            "self_us": 1.202
+          },
+          {
+            "name": "dynamicsCc",
+            "calls": 1,
+            "inclusive_us": 0.371,
+            "self_us": 0.371
+          },
+          {
+            "name": "layerPlayable",
+            "calls": 8,
+            "inclusive_us": 1.131,
+            "self_us": 1.131
+          }
+        ]
+      },
+      {
+        "sample": 404416,
+        "q": 14.0422,
+        "instrumented_cpu_us": 582.775,
+        "instrumented_wall_us": 583.37,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 25.859,
+            "self_us": 10.171
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 368,
+            "inclusive_us": 205.157,
+            "self_us": 143.336
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 353,
+            "inclusive_us": 61.821,
+            "self_us": 61.821
+          },
+          {
+            "name": "locate",
+            "calls": 349,
+            "inclusive_us": 453.204,
+            "self_us": 252.595
+          },
+          {
+            "name": "layerFits",
+            "calls": 10,
+            "inclusive_us": 507.661,
+            "self_us": 64.775
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 15,
+            "inclusive_us": 10.507,
+            "self_us": 7.632
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.141,
+            "self_us": 0.141
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 546.401,
+            "self_us": 2.043
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 1.041,
+            "self_us": 0.36
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 3,
+            "inclusive_us": 0.49,
+            "self_us": 0.49
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 3,
+            "inclusive_us": 0.552,
+            "self_us": 0.552
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.19,
+            "self_us": 0.19
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          },
+          {
+            "name": "prepareLayers",
+            "calls": 1,
+            "inclusive_us": 524.799,
+            "self_us": 17.138
+          },
+          {
+            "name": "render",
+            "calls": 1,
+            "inclusive_us": 541.033,
+            "self_us": 10.635
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 0.982,
+            "self_us": 0.982
+          },
+          {
+            "name": "dynamicsCc",
+            "calls": 1,
+            "inclusive_us": 0.611,
+            "self_us": 0.611
+          },
+          {
+            "name": "layerPlayable",
+            "calls": 8,
+            "inclusive_us": 1.212,
+            "self_us": 1.212
+          }
+        ]
+      },
+      {
+        "sample": 404544,
+        "q": 14.0467,
+        "instrumented_cpu_us": 356.97,
+        "instrumented_wall_us": 357.229,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 21.753,
+            "self_us": 7.674
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 368,
+            "inclusive_us": 153.37,
+            "self_us": 94.909
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 353,
+            "inclusive_us": 58.461,
+            "self_us": 58.461
+          },
+          {
+            "name": "locate",
+            "calls": 349,
+            "inclusive_us": 257.085,
+            "self_us": 108.139
+          },
+          {
+            "name": "layerFits",
+            "calls": 10,
+            "inclusive_us": 305.243,
+            "self_us": 57.693
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 15,
+            "inclusive_us": 9.853,
+            "self_us": 7.07
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 327.907,
+            "self_us": 1.452
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 0.971,
+            "self_us": 0.3
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 3,
+            "inclusive_us": 0.43,
+            "self_us": 0.43
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 3,
+            "inclusive_us": 0.43,
+            "self_us": 0.43
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.15,
+            "self_us": 0.15
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.131,
+            "self_us": 0.131
+          },
+          {
+            "name": "prepareLayers",
+            "calls": 1,
+            "inclusive_us": 309.409,
+            "self_us": 4.166
+          },
+          {
+            "name": "render",
+            "calls": 1,
+            "inclusive_us": 323.671,
+            "self_us": 8.747
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 0.551,
+            "self_us": 0.551
+          },
+          {
+            "name": "dynamicsCc",
+            "calls": 1,
+            "inclusive_us": 0.451,
+            "self_us": 0.451
+          },
+          {
+            "name": "layerPlayable",
+            "calls": 8,
+            "inclusive_us": 1.15,
+            "self_us": 1.15
+          }
+        ]
+      }
+    ],
+    "state": {
+      "profile": 2,
+      "scene": 0,
+      "harmony": 70078,
+      "chord": 0,
+      "morph": false,
+      "corridor": 0,
+      "stock": 0,
+      "bass": 0,
+      "customHarmonic": false,
+      "customRelation": "0",
+      "customIdentity": "0",
+      "voices": [
+        {
+          "output": 7,
+          "identity": "0",
+          "vocabulary": 0,
+          "count": 0,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": 69
+        },
+        {
+          "output": 8,
+          "identity": "10320788814689293120",
+          "vocabulary": 82007,
+          "count": 3,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": 74
+        }
+      ],
+      "sequences": [
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        }
+      ],
+      "root": 0,
+      "type": 19,
+      "nextType": 0,
+      "harmonySlots": [
+        {
+          "root": 0,
+          "type": 19,
+          "bass": 0,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 8,
+          "type": 0,
+          "bass": 8,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 5,
+          "type": 12,
+          "bass": 5,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 0,
+          "type": 5,
+          "bass": 0,
+          "bars": 2,
+          "barDivisor": 1
+        }
+      ],
+      "wendungTime": 12480,
+      "layerGroup": 8,
+      "layers": [
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": true
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 81025,
+          "origin": 0,
+          "placement": 0,
+          "admitted": true
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 80630,
+          "origin": 0,
+          "placement": 0,
+          "admitted": true
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        }
+      ],
+      "claims": [
+        {
+          "output": 7,
+          "pitch": 69,
+          "end": 20400,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 5,
+          "materialId": 0
+        },
+        {
+          "output": 0,
+          "pitch": 62,
+          "end": 20160,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 70078
+        },
+        {
+          "output": 0,
+          "pitch": 65,
+          "end": 20160,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 70078
+        },
+        {
+          "output": 0,
+          "pitch": 69,
+          "end": 20160,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 70078
+        },
+        {
+          "output": 0,
+          "pitch": 76,
+          "end": 20160,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 70078
+        },
+        {
+          "output": 2,
+          "pitch": 38,
+          "end": 15360,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 8,
+          "materialId": 81025
+        },
+        {
+          "output": 4,
+          "pitch": 76,
+          "end": 13680,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 8,
+          "materialId": 80630
+        }
+      ],
+      "tick": 13440,
+      "sample": 403200,
+      "q": 14.0,
+      "x": 0.150130644440651,
+      "y": 0.870322644710541,
+      "z": 0.0
+    },
+    "hash_identical": true
+  },
+  {
+    "id": "all-s3-b64-p5",
+    "target_sample": 611712,
+    "counts": [
+      {
+        "sample": 611712,
+        "q": 21.24,
+        "instrumented_cpu_us": 46.509,
+        "instrumented_wall_us": 46.7,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 39.94,
+            "self_us": 17.723
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 1,
+            "inclusive_us": 0.411,
+            "self_us": 0.25
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 1,
+            "inclusive_us": 0.161,
+            "self_us": 0.161
+          },
+          {
+            "name": "locate",
+            "calls": 40,
+            "inclusive_us": 5.879,
+            "self_us": 5.879
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 15,
+            "inclusive_us": 5.411,
+            "self_us": 5.411
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.12,
+            "self_us": 0.12
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 3.285,
+            "self_us": 1.352
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 0.401,
+            "self_us": 0.251
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 33,
+            "inclusive_us": 7.001,
+            "self_us": 7.001
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 33,
+            "inclusive_us": 4.536,
+            "self_us": 4.536
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.12,
+            "self_us": 0.12
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.121,
+            "self_us": 0.121
+          },
+          {
+            "name": "render",
+            "calls": 1,
+            "inclusive_us": 0.15,
+            "self_us": 0.15
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 0.32,
+            "self_us": 0.32
+          }
+        ]
+      },
+      {
+        "sample": 611648,
+        "q": 21.2378,
+        "instrumented_cpu_us": 46.96,
+        "instrumented_wall_us": 47.161,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 40.129,
+            "self_us": 17.73
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 1,
+            "inclusive_us": 0.421,
+            "self_us": 0.251
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          },
+          {
+            "name": "locate",
+            "calls": 40,
+            "inclusive_us": 6.025,
+            "self_us": 6.025
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 15,
+            "inclusive_us": 5.416,
+            "self_us": 5.416
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.13,
+            "self_us": 0.13
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 3.465,
+            "self_us": 1.402
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 0.431,
+            "self_us": 0.281
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 33,
+            "inclusive_us": 7.01,
+            "self_us": 7.01
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 33,
+            "inclusive_us": 4.548,
+            "self_us": 4.548
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.15,
+            "self_us": 0.15
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.12,
+            "self_us": 0.12
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.12,
+            "self_us": 0.12
+          },
+          {
+            "name": "render",
+            "calls": 1,
+            "inclusive_us": 0.18,
+            "self_us": 0.18
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 0.371,
+            "self_us": 0.371
+          }
+        ]
+      },
+      {
+        "sample": 611776,
+        "q": 21.2422,
+        "instrumented_cpu_us": 46.83,
+        "instrumented_wall_us": 47.021,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 40.25,
+            "self_us": 17.942
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 1,
+            "inclusive_us": 0.401,
+            "self_us": 0.24
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 1,
+            "inclusive_us": 0.161,
+            "self_us": 0.161
+          },
+          {
+            "name": "locate",
+            "calls": 40,
+            "inclusive_us": 5.917,
+            "self_us": 5.917
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 15,
+            "inclusive_us": 5.383,
+            "self_us": 5.383
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.12,
+            "self_us": 0.12
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 3.385,
+            "self_us": 1.371
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 0.411,
+            "self_us": 0.27
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 33,
+            "inclusive_us": 7.011,
+            "self_us": 7.011
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 33,
+            "inclusive_us": 4.578,
+            "self_us": 4.578
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.15,
+            "self_us": 0.15
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.12,
+            "self_us": 0.12
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.131,
+            "self_us": 0.131
+          },
+          {
+            "name": "render",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 0.371,
+            "self_us": 0.371
+          }
+        ]
+      }
+    ],
+    "state": {
+      "profile": 3,
+      "scene": 0,
+      "harmony": 40036,
+      "chord": 0,
+      "morph": false,
+      "corridor": 0,
+      "stock": 0,
+      "bass": 0,
+      "customHarmonic": false,
+      "customRelation": "0",
+      "customIdentity": "0",
+      "voices": [
+        {
+          "output": 7,
+          "identity": "0",
+          "vocabulary": 0,
+          "count": 0,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": 74
+        },
+        {
+          "output": 8,
+          "identity": "5411865727290493304",
+          "vocabulary": 0,
+          "count": 5,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": 78
+        }
+      ],
+      "sequences": [
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        }
+      ],
+      "root": 0,
+      "type": 11,
+      "nextType": 11,
+      "harmonySlots": [
+        {
+          "root": 0,
+          "type": 11,
+          "bass": 0,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 5,
+          "type": 11,
+          "bass": 0,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 9,
+          "type": 3,
+          "bass": 9,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 7,
+          "type": 9,
+          "bass": 7,
+          "bars": 1,
+          "barDivisor": 1
+        },
+        {
+          "root": 0,
+          "type": 11,
+          "bass": 0,
+          "bars": 1,
+          "barDivisor": 1
+        }
+      ],
+      "wendungTime": 19200,
+      "layerGroup": 0,
+      "layers": [
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        }
+      ],
+      "claims": [
+        {
+          "output": 7,
+          "pitch": 74,
+          "end": 27120,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 5,
+          "materialId": 0
+        },
+        {
+          "output": 0,
+          "pitch": 78,
+          "end": 26880,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 1,
+          "materialId": 2
+        },
+        {
+          "output": 0,
+          "pitch": 62,
+          "end": 26880,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 1,
+          "materialId": 2
+        },
+        {
+          "output": 0,
+          "pitch": 69,
+          "end": 26880,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 1,
+          "materialId": 2
+        },
+        {
+          "output": 2,
+          "pitch": 50,
+          "end": 26880,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 2,
+          "materialId": 2
+        },
+        {
+          "output": 0,
+          "pitch": 76,
+          "end": 26880,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 1,
+          "materialId": 2
+        }
+      ],
+      "tick": 20160,
+      "sample": 604800,
+      "q": 21.0,
+      "x": 0.680823862552643,
+      "y": 0.029844976961613,
+      "z": 0.0
+    },
+    "hash_identical": true
+  },
+  {
+    "id": "all-s10-b64-p0",
+    "target_sample": 770368,
+    "counts": [
+      {
+        "sample": 770368,
+        "q": 26.7489,
+        "instrumented_cpu_us": 94.25,
+        "instrumented_wall_us": 94.513,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 3,
+            "inclusive_us": 47.292,
+            "self_us": 15.088
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 76,
+            "inclusive_us": 17.884,
+            "self_us": 13.757
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 34,
+            "inclusive_us": 4.127,
+            "self_us": 4.127
+          },
+          {
+            "name": "locate",
+            "calls": 51,
+            "inclusive_us": 25.385,
+            "self_us": 13.938
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 21,
+            "inclusive_us": 14.031,
+            "self_us": 9.207
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 1,
+            "inclusive_us": 0.161,
+            "self_us": 0.161
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 6.84,
+            "self_us": 3.134
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 1,
+            "inclusive_us": 0.21,
+            "self_us": 0.21
+          },
+          {
+            "name": "planMotifNote",
+            "calls": 55,
+            "inclusive_us": 8.13,
+            "self_us": 8.13
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 4,
+            "inclusive_us": 0.701,
+            "self_us": 0.701
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 3,
+            "inclusive_us": 0.42,
+            "self_us": 0.42
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 1,
+            "inclusive_us": 0.2,
+            "self_us": 0.2
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 1,
+            "inclusive_us": 0.271,
+            "self_us": 0.271
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 1,
+            "inclusive_us": 0.13,
+            "self_us": 0.13
+          },
+          {
+            "name": "render",
+            "calls": 2,
+            "inclusive_us": 30.455,
+            "self_us": 15.644
+          },
+          {
+            "name": "updateScene",
+            "calls": 1,
+            "inclusive_us": 1.322,
+            "self_us": 1.322
+          },
+          {
+            "name": "dynamicsCc",
+            "calls": 1,
+            "inclusive_us": 0.721,
+            "self_us": 0.721
+          }
+        ]
+      },
+      {
+        "sample": 770304,
+        "q": 26.7467,
+        "instrumented_cpu_us": 18.938,
+        "instrumented_wall_us": 19.169,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 1,
+            "inclusive_us": 15.854,
+            "self_us": 5.05
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 18,
+            "inclusive_us": 3.244,
+            "self_us": 2.742
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 4,
+            "inclusive_us": 0.502,
+            "self_us": 0.502
+          },
+          {
+            "name": "locate",
+            "calls": 13,
+            "inclusive_us": 5.958,
+            "self_us": 3.574
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 5,
+            "inclusive_us": 3.024,
+            "self_us": 2.164
+          },
+          {
+            "name": "planMotifNote",
+            "calls": 15,
+            "inclusive_us": 2.203,
+            "self_us": 2.203
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          }
+        ]
+      },
+      {
+        "sample": 770432,
+        "q": 26.7511,
+        "instrumented_cpu_us": 18.818,
+        "instrumented_wall_us": 19.048,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 1,
+            "inclusive_us": 15.694,
+            "self_us": 5.019
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 18,
+            "inclusive_us": 3.244,
+            "self_us": 2.744
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 4,
+            "inclusive_us": 0.5,
+            "self_us": 0.5
+          },
+          {
+            "name": "locate",
+            "calls": 13,
+            "inclusive_us": 5.977,
+            "self_us": 3.604
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 5,
+            "inclusive_us": 3.055,
+            "self_us": 2.184
+          },
+          {
+            "name": "planMotifNote",
+            "calls": 15,
+            "inclusive_us": 2.184,
+            "self_us": 2.184
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          }
+        ]
+      }
+    ],
+    "state": {
+      "profile": 0,
+      "scene": 0,
+      "harmony": 1012,
+      "chord": 3,
+      "morph": false,
+      "corridor": 0,
+      "stock": 0,
+      "bass": 0,
+      "customHarmonic": false,
+      "customRelation": "0",
+      "customIdentity": "16864026665591122428",
+      "voices": [
+        {
+          "output": 7,
+          "identity": "0",
+          "vocabulary": 0,
+          "count": 0,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": 72
+        },
+        {
+          "output": 8,
+          "identity": "13856016912496357687",
+          "vocabulary": 0,
+          "count": 5,
+          "origin": 0,
+          "planBegin": 15360,
+          "planEnd": 23040,
+          "note": 72
+        }
+      ],
+      "sequences": [
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        }
+      ],
+      "root": 9,
+      "type": 0,
+      "nextType": 2,
+      "harmonySlots": [
+        {
+          "root": 0,
+          "type": 2,
+          "bass": -1,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 3,
+          "type": 2,
+          "bass": -1,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 6,
+          "type": 2,
+          "bass": -1,
+          "bars": 2,
+          "barDivisor": 1
+        },
+        {
+          "root": 9,
+          "type": 0,
+          "bass": -1,
+          "bars": 2,
+          "barDivisor": 1
+        }
+      ],
+      "wendungTime": 0,
+      "layerGroup": 0,
+      "layers": [
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        }
+      ],
+      "claims": [
+        {
+          "output": 3,
+          "pitch": 59,
+          "end": 25920,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 2,
+          "materialId": 6
+        },
+        {
+          "output": 4,
+          "pitch": 59,
+          "end": 25920,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 3,
+          "materialId": 2
+        }
+      ],
+      "tick": 25680,
+      "sample": 770368,
+      "q": 26.74888888888889,
+      "x": 0.170000001788139,
+      "y": 0.33500000834465,
+      "z": 0.0
+    },
+    "hash_identical": true
+  },
+  {
+    "id": "all-s8-b64-p0",
+    "target_sample": 0,
+    "counts": [
+      {
+        "sample": 0,
+        "q": 0,
+        "instrumented_cpu_us": 6895.27,
+        "instrumented_wall_us": 6897.54,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 5,
+            "inclusive_us": 832.947,
+            "self_us": 118.163
+          },
+          {
+            "name": "authoredMotif",
+            "calls": 305,
+            "inclusive_us": 6251.89,
+            "self_us": 59.665
+          },
+          {
+            "name": "authoredMotifUncached",
+            "calls": 136,
+            "inclusive_us": 6192.23,
+            "self_us": 3241.11
+          },
+          {
+            "name": "allowsPassingHarmony",
+            "calls": 5,
+            "inclusive_us": 2.391,
+            "self_us": 1.27
+          },
+          {
+            "name": "allowsPassingHarmonyUncached",
+            "calls": 5,
+            "inclusive_us": 1.121,
+            "self_us": 1.121
+          },
+          {
+            "name": "locate",
+            "calls": 17413,
+            "inclusive_us": 3082.6,
+            "self_us": 3082.6
+          },
+          {
+            "name": "layerFits",
+            "calls": 35,
+            "inclusive_us": 209.966,
+            "self_us": 104.731
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 37,
+            "inclusive_us": 6.22,
+            "self_us": 6.22
+          },
+          {
+            "name": "ensurePhrase",
+            "calls": 2,
+            "inclusive_us": 24.586,
+            "self_us": 3.585
+          },
+          {
+            "name": "prepareAt",
+            "calls": 1,
+            "inclusive_us": 1008.76,
+            "self_us": 3.158
+          },
+          {
+            "name": "chase",
+            "calls": 1,
+            "inclusive_us": 2914.8,
+            "self_us": 29.934
+          },
+          {
+            "name": "morphCorridor",
+            "calls": 1,
+            "inclusive_us": 15.423,
+            "self_us": 8.401
+          },
+          {
+            "name": "updateMusicalMorph",
+            "calls": 2,
+            "inclusive_us": 16.334,
+            "self_us": 0.911
+          },
+          {
+            "name": "planMotifNote",
+            "calls": 176,
+            "inclusive_us": 3222.21,
+            "self_us": 67.112
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 8,
+            "inclusive_us": 1.282,
+            "self_us": 1.282
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 7,
+            "inclusive_us": 1.721,
+            "self_us": 1.721
+          },
+          {
+            "name": "prepareSequences",
+            "calls": 2,
+            "inclusive_us": 0.69,
+            "self_us": 0.69
+          },
+          {
+            "name": "prepareLeadEvent",
+            "calls": 2,
+            "inclusive_us": 0.651,
+            "self_us": 0.651
+          },
+          {
+            "name": "prepareFigureEvent",
+            "calls": 2,
+            "inclusive_us": 0.27,
+            "self_us": 0.27
+          },
+          {
+            "name": "prepareLayers",
+            "calls": 1,
+            "inclusive_us": 224.893,
+            "self_us": 14.927
+          },
+          {
+            "name": "render",
+            "calls": 2,
+            "inclusive_us": 3513.75,
+            "self_us": 58.714
+          },
+          {
+            "name": "updateScene",
+            "calls": 2,
+            "inclusive_us": 8.011,
+            "self_us": 8.011
+          },
+          {
+            "name": "dynamicsCc",
+            "calls": 2,
+            "inclusive_us": 3.536,
+            "self_us": 3.536
+          },
+          {
+            "name": "developmentPick",
+            "calls": 1,
+            "inclusive_us": 21.001,
+            "self_us": 21.001
+          },
+          {
+            "name": "morphSource",
+            "calls": 36,
+            "inclusive_us": 7.022,
+            "self_us": 7.022
+          },
+          {
+            "name": "layerPlayable",
+            "calls": 9,
+            "inclusive_us": 1.381,
+            "self_us": 1.381
+          }
+        ]
+      },
+      {
+        "sample": 64,
+        "q": 0.00222222,
+        "instrumented_cpu_us": 26.259,
+        "instrumented_wall_us": 26.48,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 1,
+            "inclusive_us": 18.768,
+            "self_us": 7.192
+          },
+          {
+            "name": "authoredMotif",
+            "calls": 24,
+            "inclusive_us": 3.894,
+            "self_us": 3.464
+          },
+          {
+            "name": "authoredMotifUncached",
+            "calls": 3,
+            "inclusive_us": 0.43,
+            "self_us": 0.43
+          },
+          {
+            "name": "locate",
+            "calls": 11,
+            "inclusive_us": 1.872,
+            "self_us": 1.872
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 3,
+            "inclusive_us": 0.44,
+            "self_us": 0.44
+          },
+          {
+            "name": "planMotifNote",
+            "calls": 16,
+            "inclusive_us": 7.671,
+            "self_us": 5.149
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 1,
+            "inclusive_us": 0.16,
+            "self_us": 0.16
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 1,
+            "inclusive_us": 0.221,
+            "self_us": 0.221
+          }
+        ]
+      },
+      {
+        "sample": 128,
+        "q": 0.00444444,
+        "instrumented_cpu_us": 19.79,
+        "instrumented_wall_us": 19.98,
+        "counts": [
+          {
+            "name": "nextOnset",
+            "calls": 1,
+            "inclusive_us": 17.075,
+            "self_us": 5.881
+          },
+          {
+            "name": "authoredMotif",
+            "calls": 24,
+            "inclusive_us": 3.785,
+            "self_us": 3.404
+          },
+          {
+            "name": "authoredMotifUncached",
+            "calls": 3,
+            "inclusive_us": 0.381,
+            "self_us": 0.381
+          },
+          {
+            "name": "locate",
+            "calls": 11,
+            "inclusive_us": 1.873,
+            "self_us": 1.873
+          },
+          {
+            "name": "motifOccurrence",
+            "calls": 3,
+            "inclusive_us": 0.442,
+            "self_us": 0.442
+          },
+          {
+            "name": "planMotifNote",
+            "calls": 16,
+            "inclusive_us": 7.449,
+            "self_us": 4.955
+          },
+          {
+            "name": "roleRhythm",
+            "calls": 1,
+            "inclusive_us": 0.14,
+            "self_us": 0.14
+          },
+          {
+            "name": "authoredRhythmBar",
+            "calls": 1,
+            "inclusive_us": 0.17,
+            "self_us": 0.17
+          }
+        ]
+      }
+    ],
+    "state": {
+      "profile": 8,
+      "scene": 0,
+      "harmony": 100031,
+      "chord": 0,
+      "morph": false,
+      "corridor": 0,
+      "stock": 0,
+      "bass": 0,
+      "customHarmonic": false,
+      "customRelation": "0",
+      "customIdentity": "0",
+      "voices": [
+        {
+          "output": 7,
+          "identity": "0",
+          "vocabulary": 0,
+          "count": 0,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": -1
+        },
+        {
+          "output": 8,
+          "identity": "0",
+          "vocabulary": 0,
+          "count": 1,
+          "origin": 0,
+          "planBegin": 0,
+          "planEnd": 0,
+          "note": 69
+        }
+      ],
+      "sequences": [
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        },
+        {
+          "source": 0,
+          "origin": 0
+        }
+      ],
+      "root": 0,
+      "type": 1,
+      "nextType": 7,
+      "harmonySlots": [
+        {
+          "root": 0,
+          "type": 1,
+          "bass": 0,
+          "bars": 1,
+          "barDivisor": 1
+        },
+        {
+          "root": 11,
+          "type": 7,
+          "bass": 11,
+          "bars": 1,
+          "barDivisor": 1
+        },
+        {
+          "root": 0,
+          "type": 1,
+          "bass": 0,
+          "bars": 1,
+          "barDivisor": 2
+        },
+        {
+          "root": 2,
+          "type": 8,
+          "bass": 2,
+          "bars": 1,
+          "barDivisor": 2
+        },
+        {
+          "root": 7,
+          "type": 0,
+          "bass": 7,
+          "bars": 1,
+          "barDivisor": 1
+        }
+      ],
+      "wendungTime": 0,
+      "layerGroup": 22,
+      "layers": [
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": true
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": true
+        },
+        {
+          "source": 101223,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 101344,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        },
+        {
+          "source": 0,
+          "origin": 0,
+          "placement": 0,
+          "admitted": false
+        }
+      ],
+      "claims": [
+        {
+          "output": 0,
+          "pitch": 53,
+          "end": 3840,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 100031
+        },
+        {
+          "output": 0,
+          "pitch": 57,
+          "end": 3840,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 100031
+        },
+        {
+          "output": 0,
+          "pitch": 62,
+          "end": 3840,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 100031
+        },
+        {
+          "output": 0,
+          "pitch": 69,
+          "end": 3840,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 100031
+        },
+        {
+          "output": 2,
+          "pitch": 38,
+          "end": 3840,
+          "layer": true,
+          "pedal": false,
+          "materialKind": 13,
+          "materialId": 100031
+        },
+        {
+          "output": 8,
+          "pitch": 69,
+          "end": 1920,
+          "layer": false,
+          "pedal": false,
+          "materialKind": 11,
+          "materialId": 0
+        }
+      ],
+      "tick": 0,
+      "sample": 0,
+      "q": 0.0,
+      "x": 0.170000001788139,
+      "y": 0.33500000834465,
+      "z": 0.0
+    },
+    "hash_identical": true
+  }
+]

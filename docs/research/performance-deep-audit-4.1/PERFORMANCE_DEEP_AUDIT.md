@@ -135,11 +135,32 @@ Die instrumentierten Eigen-/Inklusivzeiten in `evidence/PROFILE_SUMMARY.json` st
 
 Es wäre falsch, jede `motifOccurrence`-Abfrage als vollständige neue Komposition zu zählen. Der bestehende Wiederkehrcache kann sehr früh zurückkehren. Es wäre ebenso falsch, nur die hohe Aufrufzahl von `locate` zur Ursache zu erklären: Der Aufrufer vervielfacht eine überwiegend kleine Positionsberechnung. Vorrang hat das Vermeiden unnötiger vollständiger Verbraucherprüfungen.
 
-### 3.3 Start, Stilwechsel, Seek
+### 3.3 Gezieltes Replay exakt derselben auffälligen Blöcke
+
+Der zusätzliche Fokusläufer protokolliert jeden Callback separat; vollständige Zählerdateien liegen unter `focused/`, Zusammenfassungen unter `evidence/FOCUSED_BLOCKS.json`. Er verwendet denselben eingefrorenen Prozessor mit Diagnosetimern. Alle vier MIDI-/CC-Digests bleiben identisch zur uninstrumentierten Kontrolle.
+
+| Ursprünglicher Peakblock | Tatsächlicher musikalischer Kontext | nextOnset / locate / layerFits | Ergebnis im instrumentierten Replay |
+|---|---|---|---|
+| Herrmann sample 404480, q=14,044444 | HE-H78, ID 70078, Slot 0, Moll-add9, Schichtgruppe 8 | 3 / 349 / 10 | Gleiche Aufrufzahlen in beiden direkten Nachbarblöcken; 328 µs Diagnose-CPU statt der ursprünglichen 14,49-ms-Spitze |
+| Williams sample 611712, q=21,24 | JW-H36, ID 40036, Slot 0, add9 | 3 / 40 / 0 | Nachbarn ebenfalls 3 / 40 / 0; rund 47 µs Diagnose-CPU. Kein an diesem Punkt reproduzierbarer großer Auswahl-/Motivsuchlauf |
+| CUSTOM sample 770368, q=26,748889 | gespeicherter Neutral-Gedanke 1012, Slot 3, Dur | 3 / 51 / 0 | Hier tatsächlich ein musikalischer Dispatch (Nachbarn nur je eine nextOnset-Abfrage); 94 µs Diagnose-CPU. Das erklärt mehr Arbeit als im Nachbarblock, aber nicht die ursprünglichen 3,10 ms vollständig |
+| Shore sample 0 | HS-H31, ID 100031, Slot 0, Moll, Gruppe 22 | 5 / 17.413 / 35 | 136 vollständige Motivprüfungen im Startblock; in den nächsten beiden Blöcken jeweils nur drei. Reproduzierbar größerer musikalischer Vorbereitungsumfang |
+
+Die angegebenen Diagnosezeiten illustrieren ausschließlich das Replay und dürfen weder als Produktionszeiten noch als gemessene Beschleunigung gelesen werden. Die Zustandsaufnahme ist eine nach dem Callback gelesene letzte gültige Projektion; tatsächliche MIDI-Zeitpunkte stehen samplegenau in der Ereignisdatei. Dass zwei hohe Peaks bei identischer Musik nicht mit auffällig vielen Funktionen am selben Punkt wiederkehren, begrenzt die konkrete algorithmische Ursachenzuordnung. Es beweist weder einen Pluginfehler noch eine bestimmte VM-Ursache.
+
+### 3.4 Start, Stilwechsel, Seek
 
 Shore statisch (`diagnostics/all-s8-b64-p0/counts.jsonl.gz`, sample 0): 305 authoredMotif-Abfragen, davon 136 vollständige Prüfungen, 17.413 Positionsabfragen und 176 einzelne Motivnotenberechnungen bereits im ersten Callback. Die Wiederkehr-/Einführungsabfragen treffen auf noch nicht etabliertes Material; außerdem werden erstmals Rollen und hörbarer Einstieg vorbereitet. Diese Zähler erklären einen tatsächlich größeren Startarbeitsumfang.
 
 Stilwechsel/Seek müssen bereits vorhandene harmonische Historie, aktuelle Rollen, sichere Freigaben und musikalische Neueinstiege berücksichtigen. Im kombinierten Lauf werden STOP/PLAY an bekannter Position, Rücksprünge und mehrere Profile ausgeführt. Der Messlauf ist kein Ersatz für die bereits nachgewiesenen semantischen Transportregressionen; er zeigt, dass solche vorbereitenden Pfade echte Lastspitzen haben können. Ein Profilwechsel darf nicht durch Stummschalten oder verzögertes Wirksamwerden billiger gemacht werden.
+
+### 3.5 Zusätzlicher statischer Ansatzpunkt aus dem Morphing-Audit
+
+Die getrennte Quellvertragsprüfung findet 23 von 227 Layerfiguren mit Dauern außerhalb ihres derzeitigen effektiven Rollenvertrags (13 Goldsmith, neun Shore, eine X-MAS). Diese werden bereits von der bestehenden musikalischen Eignungsprüfung verworfen. Bei mehreren Figuren erfolgt vorher dennoch Polyphonie-/Harmoniearbeit.
+
+Ein möglicher rein technischer Kandidat ist eine vorberechnete unveränderliche Min-/Max-Dauermetadatenprüfung **gegen den jeweils aktuellen echten Rollenvertrag** vor der teuren vollständigen Prüfung. Das darf keine neue Mindestdauer, keine verkürzte Figur und keine zusätzlich ausgeschlossene Quelle erzeugen. Dynamische/unbekannte Sources brauchen einen korrekten Fallback; eine spätere Änderung des Rollenvertrags muss sofort berücksichtigt werden. Der Gewinn wurde hier noch nicht uninstrumentiert gemessen.
+
+Dies ist ausdrücklich von der musikalischen Frage zu trennen, ob einzelne gegenwärtige Quellen-/Rollenwidersprüche später korrigiert werden sollen. Eine Performanceoptimierung muss zunächst deren **bisheriges Ablehnungsergebnis** exakt erhalten und darf nicht heimlich Vokabular aktivieren. Quelle und tatsächliche MIDI-Belege: [Morphing-Bericht, C01](https://github.com/StromschlagProductions/Stromscore-vst/blob/research/musical-painter-4.1-morphing-deep/docs/research/musical-morphing-deep-audit-4.1/MUSICAL_MORPHING_DEEP_AUDIT.md).
 
 ## 4. Vorhandene Wiederverwendung und ihre Grenzen
 
@@ -149,7 +170,7 @@ Stilwechsel/Seek müssen bereits vorhandene harmonische Historie, aktuelle Rolle
 | Identischer nextOnset-Cursor | Spart zweite identische Abfrage | Nur dieselbe Dispatcheriteration vor einer dazwischenliegenden musikalischen Zustandsänderung |
 | PlanningQueryMemo | Authored-Ergebnis und Passing-Zulässigkeit innerhalb einer Abfrage | Generatorbesitzer, dasselbe Settings-Objekt, Cursor-/Phrasen-/Rollenschlüssel; Lebensende vor echtem Dispatch/Recording |
 | Motivwiederkehrcache | Verwendet dieselbe geplante Wiederkehr erneut | Identität, Ursprung, Epoche, Fenster, harmonischer Bezug, Beginn-/Suffixzustand und verfügbare Zeit |
-| Harmonie-/Stimmführungsplan | Wiederverwendet den erarbeiteten Satz | Bestehender vollständiger planKey einschließlich Eintritshistorie/Benutzerregister und Harmonie; dessen Aufbau kann dennoch wiederholt Arbeit verursachen |
+| Harmonie-/Stimmführungsplan | Wiederverwendet den erarbeiteten Satz | Bestehender vollständiger planKey einschließlich Eintrittshistorie/Benutzerregister und Harmonie; dessen Aufbau kann dennoch wiederholt Arbeit verursachen |
 | CUSTOM-Vorbereitung | Teure Nachbarschafts-/Farbanalyse außerhalb Audio | Vollständiger Fingerprint des gespeicherten Inhalts und der Positionen; unbekannte/veraltete Ableitung fällt auf regulären Übergang zurück |
 
 Die vorhandene Memoization wirkt: Williams hat 611.744 authoredMotif-Aufrufe, aber nur 67.075 vollständige authoredMotifUncached-Aufrufe. Bei Goldsmith bleiben dagegen von 4.991.400 Passing-Abfragen 4.742.043 vollständige Prüfungen. Diese stammen vor allem aus Verbraucherprüfungen außerhalb des engen nextOnset-Scratchbereichs. Der Unterschied ist ein gezielter Ansatzpunkt, kein Anlass zu einem pauschalen dauerhaften Cache.
@@ -188,4 +209,5 @@ Die günstigste technische Richtung ist daher das gezielte Entfernen bereits bew
 - `original-repeats/RESULTS.json`: direkte alte Werkzeug-/Callback-Kontrollen.
 - `evidence/TIMING_TABLE.csv`, `PROFILE_SUMMARY.json`, `DIAGNOSTIC_PARITY.json`.
 - `diagnostics/*/counts.jsonl.gz`, `states.jsonl.gz`, `profile-total.json`.
+- `focused/` und `evidence/FOCUSED_BLOCKS.json`: gezielte vollständige Block-Replays und tatsächliche harmonische Zustände.
 - `evidence/BUILD_*.json` und `tools/`: eingefrorene Quellen, Instrumentierung und reproduzierbare Compiler-/Ausführungsrezepte.
