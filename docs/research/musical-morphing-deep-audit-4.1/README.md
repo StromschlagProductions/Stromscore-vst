@@ -1,3 +1,9 @@
-# Musical Morphing Deep Audit – unveränderte Runtime a2358685
+# Musical Morphing Deep Audit – Runtime unverändert
 
-Separater Branch `research/musical-painter-4.1-morphing-deep`. Elf Stile und CUSTOM: tatsächliche Verwendung und musikalische Übergänge untersuchen, ohne neue Beziehungen oder neue Musik zu aktivieren. Vorhandene Prozessoraufnahmen und eingefrorene Diagnoseproben verwenden. Kein Eingriff in Produkt, GUI, Kataloge, N01/N02 oder U01. Kein Pluginpaket.
+Abgeschlossen auf `research/musical-painter-4.1-morphing-deep`.
+
+[Ausführlicher deutschsprachiger Bericht](MUSICAL_MORPHING_DEEP_AUDIT.md) mit priorisiertem Maßnahmenplan, 220 echten Produktionsverläufen, vollständigen geordneten MIDI-/CC-Kontrollen und ergänzenden fokussierten Beobachtungen. [16 MIDI-Hörbelege mit Anleitung](MORPHING_DEEP_AUDIT_LISTENING.zip).
+
+Ergebnis: 113 nichtreguläre Beziehungen erreicht; sichere reale Gemeinsamton-/Bassübergänge. Konkrete Quellen-/Rollenwidersprüche und eine gesondert bewertete Barry-Phasenneuverankerung sind dokumentiert. Keine Produktkorrektur durchgeführt, kein Plugin-Build. 4.1, 600748d, U01 und die bewusst zurückgestellten N01/N02 bleiben unangetastet.
+
+Rohdaten, aufbereitete Ereignisse, Tabellen, Instrumentenverträge und Werkzeuge sind Bestandteil dieses Research-Branches. Performanceergebnisse werden getrennt auf `research/musical-painter-4.1-performance-deep` geführt.

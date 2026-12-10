@@ -1,0 +1,2699 @@
+{
+  "31": {
+    "cases": [
+      "relation-neutral_1003_1001",
+      "s0-diagonal",
+      "s0-horizontal",
+      "s0-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 435,
+    "notesNearChange": 26
+  },
+  "32": {
+    "cases": [
+      "relation-neutral_1004_1009",
+      "relation-neutral_1009_1017",
+      "s0-diagonal",
+      "s0-horizontal",
+      "s0-reverse_fast",
+      "s0-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 715,
+    "notesNearChange": 58
+  },
+  "34": {
+    "cases": [
+      "relation-neutral_1033_1047",
+      "relation-neutral_1034_1033",
+      "s0-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 553,
+    "notesNearChange": 22
+  },
+  "36": {
+    "cases": [
+      "relation-neutral_1039_1048",
+      "s0-diagonal",
+      "s0-horizontal",
+      "s0-jumps"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1080,
+    "notesNearChange": 58
+  },
+  "35": {
+    "cases": [
+      "relation-neutral_1033_1047",
+      "s0-diagonal",
+      "s0-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 626,
+    "notesNearChange": 93
+  },
+  "4": {
+    "cases": [
+      "barry-follow-off",
+      "barry-manual",
+      "barry-melody-off",
+      "effective-closing_third",
+      "relation-closing_third",
+      "relation-minor_colour_reference",
+      "relation-regular_entry_control",
+      "relation-tonic_motion_reference",
+      "s1-diagonal",
+      "s1-horizontal",
+      "s1-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 55
+  },
+  "2": {
+    "cases": [
+      "barry-follow-off",
+      "barry-manual",
+      "barry-melody-off",
+      "effective-minor_colour_reference",
+      "effective-tonic_motion_reference",
+      "relation-closing_third",
+      "relation-regular_entry_control",
+      "relation-third_chain_motion",
+      "relation-tonic_motion_reference",
+      "s1-diagonal",
+      "s1-horizontal",
+      "s1-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1130,
+    "notesNearChange": 79
+  },
+  "7": {
+    "cases": [
+      "relation-bright_quint_motion",
+      "s1-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 319,
+    "notesNearChange": 31
+  },
+  "5": {
+    "cases": [
+      "relation-bright_lydian",
+      "relation-bright_ninth_seventh",
+      "relation-bright_pedal_motion",
+      "relation-bright_quint_motion",
+      "s1-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 9
+  },
+  "6": {
+    "cases": [
+      "relation-bright_lydian",
+      "s1-horizontal",
+      "s1-jumps"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 10
+  },
+  "1": {
+    "cases": [
+      "barry-follow-off",
+      "barry-harmony-lock",
+      "barry-manual",
+      "barry-melody-off",
+      "effective-minor_colour_reference",
+      "relation-heavy_pedal_motion",
+      "s1-diagonal",
+      "s1-jumps",
+      "s1-reverse_fast",
+      "s1-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1989,
+    "notesNearChange": 30
+  },
+  "10": {
+    "cases": [
+      "barry-follow-off",
+      "barry-manual",
+      "barry-melody-off",
+      "relation-heavy_pedal_motion",
+      "relation-phrygian_motion",
+      "s1-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 871,
+    "notesNearChange": 118
+  },
+  "12": {
+    "cases": [
+      "barry-follow-off",
+      "barry-manual",
+      "barry-melody-off",
+      "relation-semitone_to_tritone",
+      "s1-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 538,
+    "notesNearChange": 100
+  },
+  "13": {
+    "cases": [
+      "effective-heavy_pedal_motion",
+      "relation-heavy_pedal_motion",
+      "s1-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1024,
+    "notesNearChange": 106
+  },
+  "61": {
+    "cases": [
+      "relation-bernardHerrmann_70010_70038",
+      "relation-bernardHerrmann_70013_70016",
+      "s2-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 37
+  },
+  "57": {
+    "cases": [
+      "relation-bernardHerrmann_70010_70038",
+      "s2-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 106,
+    "stockEvidence": 0,
+    "notesNearChange": 61
+  },
+  "59": {
+    "cases": [
+      "relation-bernardHerrmann_70076_70057",
+      "s2-diagonal",
+      "s2-horizontal",
+      "s2-jumps",
+      "s2-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 563,
+    "stockEvidence": 0,
+    "notesNearChange": 109
+  },
+  "60": {
+    "cases": [
+      "relation-bernardHerrmann_70046_70035",
+      "s2-reverse_fast",
+      "s2-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1505,
+    "stockEvidence": 0,
+    "notesNearChange": 87
+  },
+  "56": {
+    "cases": [
+      "relation-bernardHerrmann_70064_70009",
+      "s2-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 3225,
+    "stockEvidence": 0,
+    "notesNearChange": 61
+  },
+  "42": {
+    "cases": [
+      "relation-johnWilliams_40011_40014",
+      "s3-diagonal",
+      "s3-horizontal",
+      "s3-reverse_fast",
+      "s3-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 713,
+    "notesNearChange": 69
+  },
+  "41": {
+    "cases": [
+      "relation-johnWilliams_40003_40004",
+      "s3-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 419,
+    "notesNearChange": 36
+  },
+  "38": {
+    "cases": [
+      "relation-johnWilliams_40034_40042",
+      "s3-diagonal",
+      "s3-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 518,
+    "notesNearChange": 39
+  },
+  "39": {
+    "cases": [
+      "relation-johnWilliams_40010_40002",
+      "s3-diagonal",
+      "s3-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 555,
+    "notesNearChange": 84
+  },
+  "40": {
+    "cases": [
+      "relation-johnWilliams_40001_40033",
+      "s3-diagonal",
+      "s3-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 738,
+    "notesNearChange": 64
+  },
+  "15": {
+    "cases": [
+      "relation-ennioMorricone_50004_50005",
+      "relation-ennioMorricone_50056_50004",
+      "s4-diagonal",
+      "s4-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 28
+  },
+  "17": {
+    "cases": [
+      "relation-ennioMorricone_50004_50005",
+      "s4-diagonal",
+      "s4-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 381,
+    "notesNearChange": 41
+  },
+  "18": {
+    "cases": [
+      "relation-ennioMorricone_50009_50010",
+      "s4-diagonal",
+      "s4-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 677,
+    "notesNearChange": 47
+  },
+  "27": {
+    "cases": [
+      "relation-johnCarpenter_61034_61028",
+      "s5-diagonal",
+      "s5-horizontal",
+      "s5-reverse_fast",
+      "s5-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 8962,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 67
+  },
+  "29": {
+    "cases": [
+      "relation-johnCarpenter_61032_61036",
+      "s5-diagonal",
+      "s5-horizontal",
+      "s5-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 1116,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 58
+  },
+  "25": {
+    "cases": [
+      "relation-johnCarpenter_60006_60033",
+      "s5-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 108,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 66
+  },
+  "30": {
+    "cases": [
+      "relation-johnCarpenter_60017_61001",
+      "s5-diagonal",
+      "s5-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 2753,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 37
+  },
+  "28": {
+    "cases": [
+      "relation-johnCarpenter_60027_60040",
+      "s5-diagonal",
+      "s5-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 2012,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 59
+  },
+  "22": {
+    "cases": [
+      "relation-johnCarpenter_60001_60003",
+      "s5-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 4043,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 50
+  },
+  "24": {
+    "cases": [
+      "relation-johnCarpenter_60018_60023",
+      "relation-johnCarpenter_60023_60026",
+      "s5-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 1011,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 51
+  },
+  "26": {
+    "cases": [
+      "relation-johnCarpenter_60023_60026",
+      "s5-unrest"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 321,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 51
+  },
+  "53": {
+    "cases": [
+      "relation-jerryGoldsmith_90051_90068",
+      "s6-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 36,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 31
+  },
+  "49": {
+    "cases": [
+      "relation-jerryGoldsmith_90001_90006",
+      "s6-reverse_fast",
+      "s6-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 60,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 63
+  },
+  "50": {
+    "cases": [
+      "relation-jerryGoldsmith_90067_90065",
+      "s6-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 2382,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 85
+  },
+  "51": {
+    "cases": [
+      "relation-jerryGoldsmith_90040_90042",
+      "s6-diagonal",
+      "s6-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 79,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 76
+  },
+  "54": {
+    "cases": [
+      "relation-jerryGoldsmith_90023_90008",
+      "s6-diagonal",
+      "s6-reverse_fast",
+      "s6-static",
+      "s6-unrest"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 694,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 84
+  },
+  "52": {
+    "cases": [
+      "relation-jerryGoldsmith_90021_90018",
+      "s6-diagonal",
+      "s6-jumps",
+      "s6-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 212,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 97
+  },
+  "43": {
+    "cases": [
+      "relation-popRock80s_2024_2025",
+      "s7-diagonal",
+      "s7-horizontal",
+      "s7-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1060,
+    "notesNearChange": 164
+  },
+  "44": {
+    "cases": [
+      "relation-popRock80s_2002_2003",
+      "relation-popRock80s_2003_2010",
+      "s7-diagonal",
+      "s7-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1079,
+    "notesNearChange": 62
+  },
+  "46": {
+    "cases": [
+      "relation-popRock80s_2014_2015",
+      "s7-diagonal",
+      "s7-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 880,
+    "notesNearChange": 138
+  },
+  "48": {
+    "cases": [
+      "relation-popRock80s_2018_2020",
+      "s7-diagonal",
+      "s7-jumps",
+      "s7-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 1300,
+    "notesNearChange": 77
+  },
+  "74": {
+    "cases": [
+      "relation-shore_coherent_MF25",
+      "s8-diagonal",
+      "s8-horizontal",
+      "s8-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 2988,
+    "sequenceEvidence": 0,
+    "groupEvidence": 2988,
+    "stockEvidence": 0,
+    "notesNearChange": 27
+  },
+  "65": {
+    "cases": [
+      "relation-shore_coherent_MF05",
+      "s8-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 16,
+    "sequenceEvidence": 0,
+    "groupEvidence": 16,
+    "stockEvidence": 0,
+    "notesNearChange": 8
+  },
+  "79": {
+    "cases": [
+      "relation-shore_minor_sus_colour",
+      "s8-diagonal",
+      "s8-horizontal",
+      "s8-reverse_fast",
+      "s8-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 40
+  },
+  "68": {
+    "cases": [
+      "relation-shore_coherent_MF12",
+      "s8-diagonal",
+      "s8-horizontal",
+      "s8-jumps",
+      "s8-reverse_fast",
+      "s8-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 9,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1246,
+    "stockEvidence": 0,
+    "notesNearChange": 53
+  },
+  "72": {
+    "cases": [
+      "relation-shore_coherent_MF21",
+      "s8-diagonal",
+      "s8-horizontal",
+      "s8-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 53,
+    "sequenceEvidence": 0,
+    "groupEvidence": 73,
+    "stockEvidence": 0,
+    "notesNearChange": 31
+  },
+  "64": {
+    "cases": [
+      "relation-shore_coherent_MF03",
+      "s8-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 10,
+    "sequenceEvidence": 0,
+    "groupEvidence": 10,
+    "stockEvidence": 0,
+    "notesNearChange": 19
+  },
+  "70": {
+    "cases": [
+      "relation-shore_coherent_MF19",
+      "s8-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 2259,
+    "sequenceEvidence": 0,
+    "groupEvidence": 2259,
+    "stockEvidence": 0,
+    "notesNearChange": 38
+  },
+  "76": {
+    "cases": [
+      "relation-shore_coherent_MF28",
+      "s8-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 6,
+    "sequenceEvidence": 0,
+    "groupEvidence": 6,
+    "stockEvidence": 0,
+    "notesNearChange": 25
+  },
+  "78": {
+    "cases": [
+      "relation-shore_coherent_MF30",
+      "s8-diagonal",
+      "s8-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 80,
+    "sequenceEvidence": 0,
+    "groupEvidence": 80,
+    "stockEvidence": 0,
+    "notesNearChange": 36
+  },
+  "66": {
+    "cases": [
+      "relation-shore_coherent_MF07",
+      "relation-shore_coherent_MF30",
+      "s8-diagonal",
+      "s8-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 47,
+    "sequenceEvidence": 0,
+    "groupEvidence": 80,
+    "stockEvidence": 0,
+    "notesNearChange": 70
+  },
+  "75": {
+    "cases": [
+      "relation-shore_coherent_MF26",
+      "s8-diagonal",
+      "s8-jumps",
+      "s8-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 51,
+    "sequenceEvidence": 0,
+    "groupEvidence": 79,
+    "stockEvidence": 0,
+    "notesNearChange": 67
+  },
+  "77": {
+    "cases": [
+      "relation-shore_coherent_MF29",
+      "s8-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 49,
+    "sequenceEvidence": 0,
+    "groupEvidence": 85,
+    "stockEvidence": 0,
+    "notesNearChange": 13
+  },
+  "62": {
+    "cases": [
+      "relation-shore_coherent_MF01",
+      "relation-shore_coherent_MF02",
+      "relation-shore_coherent_MF14",
+      "relation-shore_coherent_MF20",
+      "s8-jumps"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 1817,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1817,
+    "stockEvidence": 0,
+    "notesNearChange": 13
+  },
+  "80": {
+    "cases": [
+      "relation-xmas_coherent_XF02",
+      "s9-diagonal",
+      "s9-horizontal",
+      "s9-reverse_fast",
+      "s9-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 101,
+    "sequenceEvidence": 0,
+    "groupEvidence": 101,
+    "stockEvidence": 0,
+    "notesNearChange": 83
+  },
+  "94": {
+    "cases": [
+      "relation-xmas_coherent_XF23",
+      "s9-diagonal",
+      "s9-horizontal",
+      "s9-reverse_fast",
+      "s9-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 84,
+    "sequenceEvidence": 0,
+    "groupEvidence": 107,
+    "stockEvidence": 0,
+    "notesNearChange": 61
+  },
+  "88": {
+    "cases": [
+      "relation-xmas_coherent_XF13",
+      "s9-horizontal",
+      "s9-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 108,
+    "sequenceEvidence": 0,
+    "groupEvidence": 98,
+    "stockEvidence": 0,
+    "notesNearChange": 52
+  },
+  "81": {
+    "cases": [
+      "relation-xmas_coherent_XF03",
+      "relation-xmas_coherent_XF20",
+      "s9-diagonal",
+      "s9-horizontal",
+      "s9-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 2858,
+    "sequenceEvidence": 0,
+    "groupEvidence": 2787,
+    "stockEvidence": 0,
+    "notesNearChange": 58
+  },
+  "82": {
+    "cases": [
+      "relation-xmas_coherent_XF04",
+      "s9-horizontal",
+      "s9-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 3417,
+    "sequenceEvidence": 0,
+    "groupEvidence": 3429,
+    "stockEvidence": 0,
+    "notesNearChange": 33
+  },
+  "96": {
+    "cases": [
+      "relation-xmas_coherent_XF26",
+      "s9-diagonal",
+      "s9-horizontal",
+      "s9-jumps",
+      "s9-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 54,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1918,
+    "stockEvidence": 0,
+    "notesNearChange": 58
+  },
+  "84": {
+    "cases": [
+      "relation-xmas_coherent_XF06",
+      "relation-xmas_coherent_XF19",
+      "s9-diagonal",
+      "s9-horizontal",
+      "s9-jumps"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 166,
+    "sequenceEvidence": 0,
+    "groupEvidence": 106,
+    "stockEvidence": 0,
+    "notesNearChange": 58
+  },
+  "85": {
+    "cases": [
+      "relation-xmas_coherent_XF09",
+      "relation-xmas_coherent_XF26",
+      "s9-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 147,
+    "sequenceEvidence": 0,
+    "groupEvidence": 182,
+    "stockEvidence": 0,
+    "notesNearChange": 38
+  },
+  "90": {
+    "cases": [
+      "relation-xmas_coherent_XF18",
+      "s9-jumps",
+      "s9-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 160,
+    "sequenceEvidence": 0,
+    "groupEvidence": 160,
+    "stockEvidence": 0,
+    "notesNearChange": 29
+  },
+  "89": {
+    "cases": [
+      "relation-xmas_coherent_XF14",
+      "s9-diagonal",
+      "s9-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 204,
+    "sequenceEvidence": 0,
+    "groupEvidence": 204,
+    "stockEvidence": 0,
+    "notesNearChange": 64
+  },
+  "92": {
+    "cases": [
+      "relation-xmas_coherent_XF20",
+      "s9-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 80,
+    "sequenceEvidence": 0,
+    "groupEvidence": 61,
+    "stockEvidence": 0,
+    "notesNearChange": 28
+  },
+  "91": {
+    "cases": [
+      "relation-xmas_coherent_XF19",
+      "s9-reverse_fast",
+      "s9-static",
+      "s9-unrest"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 16989,
+    "sequenceEvidence": 0,
+    "groupEvidence": 16989,
+    "stockEvidence": 0,
+    "notesNearChange": 31
+  },
+  "107": {
+    "cases": [
+      "relation-americana_coherent_AF15",
+      "s11-diagonal",
+      "s11-horizontal",
+      "s11-reverse_fast",
+      "s11-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 733,
+    "sequenceEvidence": 0,
+    "groupEvidence": 755,
+    "stockEvidence": 0,
+    "notesNearChange": 37
+  },
+  "100": {
+    "cases": [
+      "relation-americana_coherent_AF05",
+      "relation-americana_coherent_AF08",
+      "s11-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 211,
+    "sequenceEvidence": 0,
+    "groupEvidence": 110,
+    "stockEvidence": 0,
+    "notesNearChange": 40
+  },
+  "99": {
+    "cases": [
+      "relation-americana_coherent_AF03",
+      "s11-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 1865,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1870,
+    "stockEvidence": 0,
+    "notesNearChange": 20
+  },
+  "112": {
+    "cases": [
+      "relation-americana_coherent_AF23",
+      "s11-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 167,
+    "sequenceEvidence": 0,
+    "groupEvidence": 134,
+    "stockEvidence": 0,
+    "notesNearChange": 27
+  },
+  "102": {
+    "cases": [
+      "relation-americana_coherent_AF09",
+      "relation-americana_coherent_AF22",
+      "s11-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 2555,
+    "sequenceEvidence": 0,
+    "groupEvidence": 2539,
+    "stockEvidence": 0,
+    "notesNearChange": 20
+  },
+  "101": {
+    "cases": [
+      "relation-americana_coherent_AF08",
+      "relation-americana_coherent_AF11",
+      "s11-diagonal",
+      "s11-horizontal",
+      "s11-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 133,
+    "sequenceEvidence": 0,
+    "groupEvidence": 103,
+    "stockEvidence": 0,
+    "notesNearChange": 63
+  },
+  "113": {
+    "cases": [
+      "relation-americana_coherent_AF25",
+      "s11-horizontal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 5470,
+    "sequenceEvidence": 0,
+    "groupEvidence": 3459,
+    "stockEvidence": 0,
+    "notesNearChange": 31
+  },
+  "98": {
+    "cases": [
+      "relation-americana_coherent_AF02",
+      "s11-diagonal",
+      "s11-jumps",
+      "s11-reverse_fast",
+      "s11-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 267,
+    "sequenceEvidence": 0,
+    "groupEvidence": 267,
+    "stockEvidence": 0,
+    "notesNearChange": 27
+  },
+  "97": {
+    "cases": [
+      "relation-americana_coherent_AF01",
+      "relation-americana_coherent_AF10",
+      "relation-americana_coherent_AF15",
+      "relation-americana_coherent_AF25",
+      "s11-jumps",
+      "s11-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 7101,
+    "sequenceEvidence": 0,
+    "groupEvidence": 4861,
+    "stockEvidence": 0,
+    "notesNearChange": 21
+  },
+  "109": {
+    "cases": [
+      "relation-americana_coherent_AF18",
+      "relation-americana_coherent_AF19",
+      "s11-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 204,
+    "sequenceEvidence": 0,
+    "groupEvidence": 172,
+    "stockEvidence": 0,
+    "notesNearChange": 42
+  },
+  "106": {
+    "cases": [
+      "relation-americana_coherent_AF13",
+      "relation-americana_coherent_AF30",
+      "s11-jumps",
+      "s11-vertical"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 124,
+    "sequenceEvidence": 0,
+    "groupEvidence": 124,
+    "stockEvidence": 0,
+    "notesNearChange": 34
+  },
+  "108": {
+    "cases": [
+      "relation-americana_coherent_AF17",
+      "s11-diagonal",
+      "s11-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 44,
+    "sequenceEvidence": 0,
+    "groupEvidence": 40,
+    "stockEvidence": 0,
+    "notesNearChange": 47
+  },
+  "114": {
+    "cases": [
+      "relation-americana_coherent_AF30",
+      "s11-diagonal",
+      "s11-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 64,
+    "sequenceEvidence": 0,
+    "groupEvidence": 60,
+    "stockEvidence": 0,
+    "notesNearChange": 75
+  },
+  "104": {
+    "cases": [
+      "relation-americana_coherent_AF11",
+      "s11-diagonal",
+      "s11-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 82,
+    "sequenceEvidence": 0,
+    "groupEvidence": 84,
+    "stockEvidence": 0,
+    "notesNearChange": 57
+  },
+  "110": {
+    "cases": [
+      "relation-americana_coherent_AF19",
+      "s11-diagonal",
+      "s11-jumps",
+      "s11-reverse_fast"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 54,
+    "sequenceEvidence": 0,
+    "groupEvidence": 36,
+    "stockEvidence": 0,
+    "notesNearChange": 49
+  },
+  "105": {
+    "cases": [
+      "relation-americana_coherent_AF12",
+      "relation-americana_coherent_AF17",
+      "s11-reverse_fast",
+      "s11-static",
+      "s11-unrest"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 792,
+    "sequenceEvidence": 0,
+    "groupEvidence": 433,
+    "stockEvidence": 0,
+    "notesNearChange": 31
+  },
+  "8": {
+    "cases": [
+      "relation-bright_pedal_motion"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 308,
+    "notesNearChange": 27
+  },
+  "9": {
+    "cases": [
+      "relation-third_chain_motion"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 429,
+    "notesNearChange": 50
+  },
+  "11": {
+    "cases": [
+      "relation-open_to_chromatic_cell",
+      "relation-semitone_to_tritone"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 761,
+    "notesNearChange": 55
+  },
+  "14": {
+    "cases": [
+      "relation-bright_quint_to_pedal"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 544,
+    "notesNearChange": 60
+  },
+  "16": {
+    "cases": [
+      "relation-ennioMorricone_50009_50010",
+      "relation-ennioMorricone_50009_50051"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 604,
+    "notesNearChange": 22
+  },
+  "19": {
+    "cases": [
+      "relation-ennioMorricone_50016_50019",
+      "relation-ennioMorricone_50016_50022"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 593,
+    "notesNearChange": 19
+  },
+  "20": {
+    "cases": [
+      "relation-ennioMorricone_50016_50022",
+      "relation-ennioMorricone_50023_50057"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 368,
+    "notesNearChange": 22
+  },
+  "21": {
+    "cases": [
+      "relation-ennioMorricone_50023_50057"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 362,
+    "notesNearChange": 23
+  },
+  "23": {
+    "cases": [
+      "relation-johnCarpenter_60017_60018",
+      "relation-johnCarpenter_60017_61001",
+      "relation-johnCarpenter_60018_60023"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 5274,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 31
+  },
+  "33": {
+    "cases": [
+      "relation-neutral_1009_1017"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 378,
+    "notesNearChange": 39
+  },
+  "37": {
+    "cases": [
+      "relation-johnWilliams_40041_40012"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 329,
+    "notesNearChange": 23
+  },
+  "45": {
+    "cases": [
+      "relation-popRock80s_2003_2010"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 359,
+    "notesNearChange": 46
+  },
+  "47": {
+    "cases": [
+      "relation-popRock80s_2016_2026"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 439,
+    "notesNearChange": 39
+  },
+  "55": {
+    "cases": [
+      "relation-bernardHerrmann_70051_70053"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 4195,
+    "stockEvidence": 0,
+    "notesNearChange": 46
+  },
+  "58": {
+    "cases": [
+      "relation-bernardHerrmann_70053_70060"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 920,
+    "stockEvidence": 0,
+    "notesNearChange": 44
+  },
+  "63": {
+    "cases": [
+      "relation-shore_coherent_MF02",
+      "relation-shore_coherent_MF03"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 900,
+    "sequenceEvidence": 0,
+    "groupEvidence": 900,
+    "stockEvidence": 0,
+    "notesNearChange": 9
+  },
+  "67": {
+    "cases": [
+      "relation-shore_coherent_MF11",
+      "relation-shore_coherent_MF19",
+      "relation-shore_coherent_MF22"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 60,
+    "sequenceEvidence": 0,
+    "groupEvidence": 88,
+    "stockEvidence": 0,
+    "notesNearChange": 45
+  },
+  "69": {
+    "cases": [
+      "relation-shore_coherent_MF14"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 684,
+    "sequenceEvidence": 0,
+    "groupEvidence": 684,
+    "stockEvidence": 0,
+    "notesNearChange": 8
+  },
+  "71": {
+    "cases": [
+      "relation-shore_coherent_MF20"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 1350,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1350,
+    "stockEvidence": 0,
+    "notesNearChange": 9
+  },
+  "73": {
+    "cases": [
+      "relation-shore_coherent_MF22"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 0,
+    "sequenceEvidence": 0,
+    "groupEvidence": 0,
+    "stockEvidence": 0,
+    "notesNearChange": 46
+  },
+  "83": {
+    "cases": [
+      "relation-xmas_coherent_XF05"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 1175,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1200,
+    "stockEvidence": 0,
+    "notesNearChange": 13
+  },
+  "86": {
+    "cases": [
+      "relation-xmas_coherent_XF10"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 4324,
+    "sequenceEvidence": 0,
+    "groupEvidence": 4324,
+    "stockEvidence": 0,
+    "notesNearChange": 11
+  },
+  "87": {
+    "cases": [
+      "relation-xmas_coherent_XF11",
+      "relation-xmas_coherent_XF21"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 1626,
+    "sequenceEvidence": 0,
+    "groupEvidence": 1626,
+    "stockEvidence": 0,
+    "notesNearChange": 12
+  },
+  "93": {
+    "cases": [
+      "relation-xmas_coherent_XF21"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 4325,
+    "sequenceEvidence": 0,
+    "groupEvidence": 4325,
+    "stockEvidence": 0,
+    "notesNearChange": 13
+  },
+  "95": {
+    "cases": [
+      "relation-xmas_coherent_XF24"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 66,
+    "sequenceEvidence": 0,
+    "groupEvidence": 66,
+    "stockEvidence": 0,
+    "notesNearChange": 14
+  },
+  "103": {
+    "cases": [
+      "relation-americana_coherent_AF10"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 4392,
+    "sequenceEvidence": 0,
+    "groupEvidence": 2700,
+    "stockEvidence": 0,
+    "notesNearChange": 17
+  },
+  "111": {
+    "cases": [
+      "relation-americana_coherent_AF22"
+    ],
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "layerEvidence": 5239,
+    "sequenceEvidence": 0,
+    "groupEvidence": 5239,
+    "stockEvidence": 0,
+    "notesNearChange": 10
+  }
+}

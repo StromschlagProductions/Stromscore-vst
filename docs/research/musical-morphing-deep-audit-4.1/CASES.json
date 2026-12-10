@@ -1,0 +1,9042 @@
+[
+  {
+    "id": "s0-horizontal",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s0-vertical",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s0-diagonal",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s0-reverse_fast",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s0-jumps",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s0-unrest",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s1-horizontal",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s1-vertical",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s1-diagonal",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s1-reverse_fast",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s1-jumps",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s1-unrest",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s2-horizontal",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s2-vertical",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s2-diagonal",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s2-reverse_fast",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s2-jumps",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s2-unrest",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s3-horizontal",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s3-vertical",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s3-diagonal",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s3-reverse_fast",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s3-jumps",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s3-unrest",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s4-horizontal",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s4-vertical",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s4-diagonal",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s4-reverse_fast",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s4-jumps",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s4-unrest",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s5-horizontal",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s5-vertical",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s5-diagonal",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s5-reverse_fast",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s5-jumps",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s5-unrest",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s6-horizontal",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s6-vertical",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s6-diagonal",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s6-reverse_fast",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s6-jumps",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s6-unrest",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s7-horizontal",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s7-vertical",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s7-diagonal",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s7-reverse_fast",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s7-jumps",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s7-unrest",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s8-horizontal",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s8-vertical",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s8-diagonal",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s8-reverse_fast",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s8-jumps",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s8-unrest",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s9-horizontal",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s9-vertical",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s9-diagonal",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s9-reverse_fast",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s9-jumps",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s9-unrest",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s10-horizontal",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s10-vertical",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s10-diagonal",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s10-reverse_fast",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s10-jumps",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s10-unrest",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s11-horizontal",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          0,
+          0.2
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s11-vertical",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0
+        ],
+        [
+          0.2,
+          1
+        ],
+        [
+          0.2,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s11-diagonal",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "s11-reverse_fast",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.8,
+          0.7
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": false
+    }
+  },
+  {
+    "id": "s11-jumps",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "pointPeriod": 16,
+      "step": true
+    }
+  },
+  {
+    "id": "s11-unrest",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.7,
+          0
+        ],
+        [
+          0.5,
+          0.7,
+          1
+        ],
+        [
+          0.5,
+          0.7,
+          0
+        ]
+      ],
+      "pointPeriod": 32,
+      "step": false
+    }
+  },
+  {
+    "id": "relation-minor_colour_reference",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 1
+    }
+  },
+  {
+    "id": "relation-tonic_motion_reference",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.35,
+          0.45
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 2
+    }
+  },
+  {
+    "id": "relation-regular_entry_control",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.45,
+          0.25
+        ],
+        [
+          0.45,
+          0.25
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.45,
+          0.25
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 3
+    }
+  },
+  {
+    "id": "relation-closing_third",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.4,
+          0.3
+        ],
+        [
+          0.4,
+          0.3
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.4,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 4
+    }
+  },
+  {
+    "id": "relation-bright_ninth_seventh",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.75,
+          0.15
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 5
+    }
+  },
+  {
+    "id": "relation-bright_lydian",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.85,
+          0.2
+        ],
+        [
+          0.85,
+          0.2
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.85,
+          0.2
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 6
+    }
+  },
+  {
+    "id": "relation-bright_quint_motion",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.7,
+          0.35
+        ],
+        [
+          0.7,
+          0.35
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.7,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 7
+    }
+  },
+  {
+    "id": "relation-bright_pedal_motion",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.3
+        ],
+        [
+          0.8,
+          0.3
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 8
+    }
+  },
+  {
+    "id": "relation-third_chain_motion",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.3,
+          0.5
+        ],
+        [
+          0.3,
+          0.5
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.3,
+          0.5
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 9
+    }
+  },
+  {
+    "id": "relation-phrygian_motion",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.15,
+          0.55
+        ],
+        [
+          0.15,
+          0.55
+        ],
+        [
+          0.15,
+          0.75
+        ],
+        [
+          0.15,
+          0.75
+        ],
+        [
+          0.15,
+          0.55
+        ],
+        [
+          0.15,
+          0.55
+        ],
+        [
+          0.15,
+          0.75
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 10
+    }
+  },
+  {
+    "id": "relation-open_to_chromatic_cell",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.25,
+          0.55
+        ],
+        [
+          0.25,
+          0.55
+        ],
+        [
+          0.3,
+          0.6
+        ],
+        [
+          0.3,
+          0.6
+        ],
+        [
+          0.25,
+          0.55
+        ],
+        [
+          0.25,
+          0.55
+        ],
+        [
+          0.3,
+          0.6
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 11
+    }
+  },
+  {
+    "id": "relation-semitone_to_tritone",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.6
+        ],
+        [
+          0.3,
+          0.6
+        ],
+        [
+          0.2,
+          0.65
+        ],
+        [
+          0.2,
+          0.65
+        ],
+        [
+          0.3,
+          0.6
+        ],
+        [
+          0.3,
+          0.6
+        ],
+        [
+          0.2,
+          0.65
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 12
+    }
+  },
+  {
+    "id": "relation-heavy_pedal_motion",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.08,
+          0.1
+        ],
+        [
+          0.08,
+          0.1
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.08,
+          0.1
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 13
+    }
+  },
+  {
+    "id": "relation-bright_quint_to_pedal",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.9,
+          0.65
+        ],
+        [
+          0.9,
+          0.65
+        ],
+        [
+          0.9,
+          0.8
+        ],
+        [
+          0.9,
+          0.8
+        ],
+        [
+          0.9,
+          0.65
+        ],
+        [
+          0.9,
+          0.65
+        ],
+        [
+          0.9,
+          0.8
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 14
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50056_50004",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.4,
+          0.35
+        ],
+        [
+          0.4,
+          0.35
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.4,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 15
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50009_50051",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.45,
+          0.3
+        ],
+        [
+          0.45,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.45,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 16
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50004_50005",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.4,
+          0.35
+        ],
+        [
+          0.4,
+          0.35
+        ],
+        [
+          0.35,
+          0.4
+        ],
+        [
+          0.35,
+          0.4
+        ],
+        [
+          0.4,
+          0.35
+        ],
+        [
+          0.4,
+          0.35
+        ],
+        [
+          0.35,
+          0.4
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 17
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50009_50010",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.55,
+          0.5
+        ],
+        [
+          0.55,
+          0.5
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.55,
+          0.5
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 18
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50016_50019",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.7,
+          0.35
+        ],
+        [
+          0.7,
+          0.35
+        ],
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.7,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 19
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50016_50022",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.7,
+          0.4
+        ],
+        [
+          0.7,
+          0.4
+        ],
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.75,
+          0.3
+        ],
+        [
+          0.7,
+          0.4
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 20
+    }
+  },
+  {
+    "id": "relation-ennioMorricone_50023_50057",
+    "config": {
+      "style": 4,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.6,
+          0.3
+        ],
+        [
+          0.6,
+          0.3
+        ],
+        [
+          0.7,
+          0.4
+        ],
+        [
+          0.7,
+          0.4
+        ],
+        [
+          0.6,
+          0.3
+        ],
+        [
+          0.6,
+          0.3
+        ],
+        [
+          0.7,
+          0.4
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 21
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60001_60003",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.35,
+          0.7
+        ],
+        [
+          0.35,
+          0.7
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.35,
+          0.7
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 22
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60017_60018",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.4,
+          0.5
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 23
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60018_60023",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.4,
+          0.5
+        ],
+        [
+          0.5,
+          0.6
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 24
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60006_60033",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.5
+        ],
+        [
+          0.2,
+          0.5
+        ],
+        [
+          0.2,
+          0.7
+        ],
+        [
+          0.2,
+          0.7
+        ],
+        [
+          0.2,
+          0.5
+        ],
+        [
+          0.2,
+          0.5
+        ],
+        [
+          0.2,
+          0.7
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 25
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60023_60026",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.5,
+          0.7
+        ],
+        [
+          0.5,
+          0.7
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.5,
+          0.6
+        ],
+        [
+          0.5,
+          0.7
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 26
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_61034_61028",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.15,
+          0.2
+        ],
+        [
+          0.15,
+          0.2
+        ],
+        [
+          0.33,
+          0.35
+        ],
+        [
+          0.33,
+          0.35
+        ],
+        [
+          0.15,
+          0.2
+        ],
+        [
+          0.15,
+          0.2
+        ],
+        [
+          0.33,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 27
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60027_60040",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.65,
+          0.6
+        ],
+        [
+          0.65,
+          0.6
+        ],
+        [
+          0.7,
+          0.35
+        ],
+        [
+          0.7,
+          0.35
+        ],
+        [
+          0.65,
+          0.6
+        ],
+        [
+          0.65,
+          0.6
+        ],
+        [
+          0.7,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 28
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_61032_61036",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.7,
+          0.8
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 29
+    }
+  },
+  {
+    "id": "relation-johnCarpenter_60017_61001",
+    "config": {
+      "style": 5,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.57,
+          0.3
+        ],
+        [
+          0.57,
+          0.3
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.3,
+          0.55
+        ],
+        [
+          0.57,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 30
+    }
+  },
+  {
+    "id": "relation-neutral_1003_1001",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.1
+        ],
+        [
+          0.08,
+          0.1
+        ],
+        [
+          0.12,
+          0.3
+        ],
+        [
+          0.12,
+          0.3
+        ],
+        [
+          0.08,
+          0.1
+        ],
+        [
+          0.08,
+          0.1
+        ],
+        [
+          0.12,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 31
+    }
+  },
+  {
+    "id": "relation-neutral_1004_1009",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.28,
+          0.15
+        ],
+        [
+          0.28,
+          0.15
+        ],
+        [
+          0.3,
+          0.45
+        ],
+        [
+          0.3,
+          0.45
+        ],
+        [
+          0.28,
+          0.15
+        ],
+        [
+          0.28,
+          0.15
+        ],
+        [
+          0.3,
+          0.45
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 32
+    }
+  },
+  {
+    "id": "relation-neutral_1009_1017",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.45
+        ],
+        [
+          0.3,
+          0.45
+        ],
+        [
+          0.32,
+          0.75
+        ],
+        [
+          0.32,
+          0.75
+        ],
+        [
+          0.3,
+          0.45
+        ],
+        [
+          0.3,
+          0.45
+        ],
+        [
+          0.32,
+          0.75
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 33
+    }
+  },
+  {
+    "id": "relation-neutral_1034_1033",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.62,
+          0.2
+        ],
+        [
+          0.62,
+          0.2
+        ],
+        [
+          0.6,
+          0.35
+        ],
+        [
+          0.6,
+          0.35
+        ],
+        [
+          0.62,
+          0.2
+        ],
+        [
+          0.62,
+          0.2
+        ],
+        [
+          0.6,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 34
+    }
+  },
+  {
+    "id": "relation-neutral_1033_1047",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.6,
+          0.35
+        ],
+        [
+          0.6,
+          0.35
+        ],
+        [
+          0.8,
+          0.75
+        ],
+        [
+          0.8,
+          0.75
+        ],
+        [
+          0.6,
+          0.35
+        ],
+        [
+          0.6,
+          0.35
+        ],
+        [
+          0.8,
+          0.75
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 35
+    }
+  },
+  {
+    "id": "relation-neutral_1039_1048",
+    "config": {
+      "style": 0,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.85,
+          0.35
+        ],
+        [
+          0.85,
+          0.35
+        ],
+        [
+          0.88,
+          0.92
+        ],
+        [
+          0.88,
+          0.92
+        ],
+        [
+          0.85,
+          0.35
+        ],
+        [
+          0.85,
+          0.35
+        ],
+        [
+          0.88,
+          0.92
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 36
+    }
+  },
+  {
+    "id": "relation-johnWilliams_40041_40012",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.35
+        ],
+        [
+          0.15,
+          0.35
+        ],
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.35
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 37
+    }
+  },
+  {
+    "id": "relation-johnWilliams_40034_40042",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 38
+    }
+  },
+  {
+    "id": "relation-johnWilliams_40010_40002",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.7,
+          0.45
+        ],
+        [
+          0.7,
+          0.45
+        ],
+        [
+          0.75,
+          0.7
+        ],
+        [
+          0.75,
+          0.7
+        ],
+        [
+          0.7,
+          0.45
+        ],
+        [
+          0.7,
+          0.45
+        ],
+        [
+          0.75,
+          0.7
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 39
+    }
+  },
+  {
+    "id": "relation-johnWilliams_40001_40033",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.75
+        ],
+        [
+          0.8,
+          0.75
+        ],
+        [
+          0.8,
+          0.85
+        ],
+        [
+          0.8,
+          0.85
+        ],
+        [
+          0.8,
+          0.75
+        ],
+        [
+          0.8,
+          0.75
+        ],
+        [
+          0.8,
+          0.85
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 40
+    }
+  },
+  {
+    "id": "relation-johnWilliams_40003_40004",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.9,
+          0.65
+        ],
+        [
+          0.9,
+          0.65
+        ],
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.85,
+          0.3
+        ],
+        [
+          0.9,
+          0.65
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 41
+    }
+  },
+  {
+    "id": "relation-johnWilliams_40011_40014",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.4,
+          0.3
+        ],
+        [
+          0.4,
+          0.3
+        ],
+        [
+          0.2,
+          0.45
+        ],
+        [
+          0.2,
+          0.45
+        ],
+        [
+          0.4,
+          0.3
+        ],
+        [
+          0.4,
+          0.3
+        ],
+        [
+          0.2,
+          0.45
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 42
+    }
+  },
+  {
+    "id": "relation-popRock80s_2024_2025",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.4,
+          0.2
+        ],
+        [
+          0.4,
+          0.2
+        ],
+        [
+          0.48,
+          0.62
+        ],
+        [
+          0.48,
+          0.62
+        ],
+        [
+          0.4,
+          0.2
+        ],
+        [
+          0.4,
+          0.2
+        ],
+        [
+          0.48,
+          0.62
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 43
+    }
+  },
+  {
+    "id": "relation-popRock80s_2002_2003",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.35,
+          0.25
+        ],
+        [
+          0.35,
+          0.25
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.35,
+          0.25
+        ],
+        [
+          0.35,
+          0.25
+        ],
+        [
+          0.3,
+          0.4
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 44
+    }
+  },
+  {
+    "id": "relation-popRock80s_2003_2010",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.3,
+          0.8
+        ],
+        [
+          0.3,
+          0.8
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.3,
+          0.4
+        ],
+        [
+          0.3,
+          0.8
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 45
+    }
+  },
+  {
+    "id": "relation-popRock80s_2014_2015",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.6,
+          0.55
+        ],
+        [
+          0.6,
+          0.55
+        ],
+        [
+          0.65,
+          0.65
+        ],
+        [
+          0.65,
+          0.65
+        ],
+        [
+          0.6,
+          0.55
+        ],
+        [
+          0.6,
+          0.55
+        ],
+        [
+          0.65,
+          0.65
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 46
+    }
+  },
+  {
+    "id": "relation-popRock80s_2016_2026",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.7,
+          0.3
+        ],
+        [
+          0.7,
+          0.3
+        ],
+        [
+          0.72,
+          0.45
+        ],
+        [
+          0.72,
+          0.45
+        ],
+        [
+          0.7,
+          0.3
+        ],
+        [
+          0.7,
+          0.3
+        ],
+        [
+          0.72,
+          0.45
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 47
+    }
+  },
+  {
+    "id": "relation-popRock80s_2018_2020",
+    "config": {
+      "style": 7,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.45
+        ],
+        [
+          0.8,
+          0.45
+        ],
+        [
+          0.85,
+          0.9
+        ],
+        [
+          0.85,
+          0.9
+        ],
+        [
+          0.8,
+          0.45
+        ],
+        [
+          0.8,
+          0.45
+        ],
+        [
+          0.85,
+          0.9
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 48
+    }
+  },
+  {
+    "id": "relation-jerryGoldsmith_90001_90006",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.225,
+          0.3
+        ],
+        [
+          0.225,
+          0.3
+        ],
+        [
+          0.2,
+          0.44999999999999996
+        ],
+        [
+          0.2,
+          0.44999999999999996
+        ],
+        [
+          0.225,
+          0.3
+        ],
+        [
+          0.225,
+          0.3
+        ],
+        [
+          0.2,
+          0.44999999999999996
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 49
+    }
+  },
+  {
+    "id": "relation-jerryGoldsmith_90067_90065",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.15,
+          0.4
+        ],
+        [
+          0.15,
+          0.4
+        ],
+        [
+          0.25,
+          0.7
+        ],
+        [
+          0.25,
+          0.7
+        ],
+        [
+          0.15,
+          0.4
+        ],
+        [
+          0.15,
+          0.4
+        ],
+        [
+          0.25,
+          0.7
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 50
+    }
+  },
+  {
+    "id": "relation-jerryGoldsmith_90040_90042",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.4,
+          0.25
+        ],
+        [
+          0.4,
+          0.25
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.3,
+          0.35
+        ],
+        [
+          0.4,
+          0.25
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 51
+    }
+  },
+  {
+    "id": "relation-jerryGoldsmith_90021_90018",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.3
+        ],
+        [
+          0.8,
+          0.3
+        ],
+        [
+          0.65,
+          0.75
+        ],
+        [
+          0.65,
+          0.75
+        ],
+        [
+          0.8,
+          0.3
+        ],
+        [
+          0.8,
+          0.3
+        ],
+        [
+          0.65,
+          0.75
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 52
+    }
+  },
+  {
+    "id": "relation-jerryGoldsmith_90051_90068",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.7,
+          0.25
+        ],
+        [
+          0.7,
+          0.25
+        ],
+        [
+          0.8,
+          0.4
+        ],
+        [
+          0.8,
+          0.4
+        ],
+        [
+          0.7,
+          0.25
+        ],
+        [
+          0.7,
+          0.25
+        ],
+        [
+          0.8,
+          0.4
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 53
+    }
+  },
+  {
+    "id": "relation-jerryGoldsmith_90023_90008",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.4,
+          0.65
+        ],
+        [
+          0.4,
+          0.65
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.5,
+          0.3
+        ],
+        [
+          0.4,
+          0.65
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 54
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70051_70053",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.3
+        ],
+        [
+          0.15,
+          0.3
+        ],
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.25
+        ],
+        [
+          0.15,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 55
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70064_70009",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.3
+        ],
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.25,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 56
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70010_70038",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.55,
+          0.2
+        ],
+        [
+          0.55,
+          0.2
+        ],
+        [
+          0.55,
+          0.3
+        ],
+        [
+          0.55,
+          0.3
+        ],
+        [
+          0.55,
+          0.2
+        ],
+        [
+          0.55,
+          0.2
+        ],
+        [
+          0.55,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 57
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70053_70060",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.15,
+          0.3
+        ],
+        [
+          0.15,
+          0.3
+        ],
+        [
+          0.15,
+          0.55
+        ],
+        [
+          0.15,
+          0.55
+        ],
+        [
+          0.15,
+          0.3
+        ],
+        [
+          0.15,
+          0.3
+        ],
+        [
+          0.15,
+          0.55
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 58
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70076_70057",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.7,
+          0.8
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.7,
+          0.8
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 59
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70046_70035",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.65
+        ],
+        [
+          0.2,
+          0.65
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.65
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 60
+    }
+  },
+  {
+    "id": "relation-bernardHerrmann_70013_70016",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.45,
+          0.2
+        ],
+        [
+          0.45,
+          0.2
+        ],
+        [
+          0.55,
+          0.25
+        ],
+        [
+          0.55,
+          0.25
+        ],
+        [
+          0.45,
+          0.2
+        ],
+        [
+          0.45,
+          0.2
+        ],
+        [
+          0.55,
+          0.25
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 61
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF01",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.76,
+          0.07
+        ],
+        [
+          0.76,
+          0.07
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.76,
+          0.07
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 62
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF02",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.76,
+          0.07
+        ],
+        [
+          0.76,
+          0.07
+        ],
+        [
+          0.66,
+          0.14
+        ],
+        [
+          0.66,
+          0.14
+        ],
+        [
+          0.76,
+          0.07
+        ],
+        [
+          0.76,
+          0.07
+        ],
+        [
+          0.66,
+          0.14
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 63
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF03",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.66,
+          0.14
+        ],
+        [
+          0.66,
+          0.14
+        ],
+        [
+          0.32,
+          0.12
+        ],
+        [
+          0.32,
+          0.12
+        ],
+        [
+          0.66,
+          0.14
+        ],
+        [
+          0.66,
+          0.14
+        ],
+        [
+          0.32,
+          0.12
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 64
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF05",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.14,
+          0.24
+        ],
+        [
+          0.14,
+          0.24
+        ],
+        [
+          0.06,
+          0.78
+        ],
+        [
+          0.06,
+          0.78
+        ],
+        [
+          0.14,
+          0.24
+        ],
+        [
+          0.14,
+          0.24
+        ],
+        [
+          0.06,
+          0.78
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 65
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF07",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.37,
+          0.3
+        ],
+        [
+          0.37,
+          0.3
+        ],
+        [
+          0.66,
+          0.62
+        ],
+        [
+          0.66,
+          0.62
+        ],
+        [
+          0.37,
+          0.3
+        ],
+        [
+          0.37,
+          0.3
+        ],
+        [
+          0.66,
+          0.62
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 66
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF11",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.8,
+          0.41
+        ],
+        [
+          0.8,
+          0.41
+        ],
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.8,
+          0.41
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 67
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF12",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.36,
+          0.05
+        ],
+        [
+          0.36,
+          0.05
+        ],
+        [
+          0.04,
+          0.92
+        ],
+        [
+          0.04,
+          0.92
+        ],
+        [
+          0.36,
+          0.05
+        ],
+        [
+          0.36,
+          0.05
+        ],
+        [
+          0.04,
+          0.92
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 68
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF14",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.48,
+          0.04
+        ],
+        [
+          0.48,
+          0.04
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.48,
+          0.04
+        ],
+        [
+          0.48,
+          0.04
+        ],
+        [
+          0.9,
+          0.05
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 69
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF19",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.41
+        ],
+        [
+          0.8,
+          0.41
+        ],
+        [
+          0.7,
+          0.05
+        ],
+        [
+          0.7,
+          0.05
+        ],
+        [
+          0.8,
+          0.41
+        ],
+        [
+          0.8,
+          0.41
+        ],
+        [
+          0.7,
+          0.05
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 70
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF20",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.58,
+          0.03
+        ],
+        [
+          0.58,
+          0.03
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.58,
+          0.03
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 71
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF21",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.26,
+          0.3
+        ],
+        [
+          0.26,
+          0.3
+        ],
+        [
+          0.48,
+          0.26
+        ],
+        [
+          0.48,
+          0.26
+        ],
+        [
+          0.26,
+          0.3
+        ],
+        [
+          0.26,
+          0.3
+        ],
+        [
+          0.48,
+          0.26
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 72
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF22",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.84,
+          0.54
+        ],
+        [
+          0.84,
+          0.54
+        ],
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.82,
+          0.3
+        ],
+        [
+          0.84,
+          0.54
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 73
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF25",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.04
+        ],
+        [
+          0.08,
+          0.04
+        ],
+        [
+          0.08,
+          0.4
+        ],
+        [
+          0.08,
+          0.4
+        ],
+        [
+          0.08,
+          0.04
+        ],
+        [
+          0.08,
+          0.04
+        ],
+        [
+          0.08,
+          0.4
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 74
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF26",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.46,
+          0.62
+        ],
+        [
+          0.46,
+          0.62
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.9,
+          0.9
+        ],
+        [
+          0.46,
+          0.62
+        ],
+        [
+          0.46,
+          0.62
+        ],
+        [
+          0.9,
+          0.9
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 75
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF28",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.84,
+          0.12
+        ],
+        [
+          0.84,
+          0.12
+        ],
+        [
+          0.86,
+          0.8
+        ],
+        [
+          0.86,
+          0.8
+        ],
+        [
+          0.84,
+          0.12
+        ],
+        [
+          0.84,
+          0.12
+        ],
+        [
+          0.86,
+          0.8
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 76
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF29",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.22,
+          0.44
+        ],
+        [
+          0.22,
+          0.44
+        ],
+        [
+          0.29,
+          0.38
+        ],
+        [
+          0.29,
+          0.38
+        ],
+        [
+          0.22,
+          0.44
+        ],
+        [
+          0.22,
+          0.44
+        ],
+        [
+          0.29,
+          0.38
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 77
+    }
+  },
+  {
+    "id": "relation-shore_coherent_MF30",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.54
+        ],
+        [
+          0.3,
+          0.54
+        ],
+        [
+          0.37,
+          0.3
+        ],
+        [
+          0.37,
+          0.3
+        ],
+        [
+          0.3,
+          0.54
+        ],
+        [
+          0.3,
+          0.54
+        ],
+        [
+          0.37,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 78
+    }
+  },
+  {
+    "id": "relation-shore_minor_sus_colour",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.14,
+          0.13
+        ],
+        [
+          0.14,
+          0.13
+        ],
+        [
+          0.46,
+          0.15
+        ],
+        [
+          0.46,
+          0.15
+        ],
+        [
+          0.14,
+          0.13
+        ],
+        [
+          0.14,
+          0.13
+        ],
+        [
+          0.46,
+          0.15
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 79
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF02",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.12,
+          0.24
+        ],
+        [
+          0.12,
+          0.24
+        ],
+        [
+          0.56,
+          0.44
+        ],
+        [
+          0.56,
+          0.44
+        ],
+        [
+          0.12,
+          0.24
+        ],
+        [
+          0.12,
+          0.24
+        ],
+        [
+          0.56,
+          0.44
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 80
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF03",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.07
+        ],
+        [
+          0.3,
+          0.07
+        ],
+        [
+          0.68,
+          0.66
+        ],
+        [
+          0.68,
+          0.66
+        ],
+        [
+          0.3,
+          0.07
+        ],
+        [
+          0.3,
+          0.07
+        ],
+        [
+          0.68,
+          0.66
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 81
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF04",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.58,
+          0.07
+        ],
+        [
+          0.58,
+          0.07
+        ],
+        [
+          0.72,
+          0.6
+        ],
+        [
+          0.72,
+          0.6
+        ],
+        [
+          0.58,
+          0.07
+        ],
+        [
+          0.58,
+          0.07
+        ],
+        [
+          0.72,
+          0.6
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 82
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF05",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.66,
+          0.04
+        ],
+        [
+          0.66,
+          0.04
+        ],
+        [
+          0.74,
+          0.3
+        ],
+        [
+          0.74,
+          0.3
+        ],
+        [
+          0.66,
+          0.04
+        ],
+        [
+          0.66,
+          0.04
+        ],
+        [
+          0.74,
+          0.3
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 83
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF06",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.92,
+          0.09
+        ],
+        [
+          0.92,
+          0.09
+        ],
+        [
+          0.86,
+          0.92
+        ],
+        [
+          0.86,
+          0.92
+        ],
+        [
+          0.92,
+          0.09
+        ],
+        [
+          0.92,
+          0.09
+        ],
+        [
+          0.86,
+          0.92
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 84
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF09",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.18,
+          0.3
+        ],
+        [
+          0.18,
+          0.3
+        ],
+        [
+          0.26,
+          0.46
+        ],
+        [
+          0.26,
+          0.46
+        ],
+        [
+          0.18,
+          0.3
+        ],
+        [
+          0.18,
+          0.3
+        ],
+        [
+          0.26,
+          0.46
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 85
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF10",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.44,
+          0.05
+        ],
+        [
+          0.44,
+          0.05
+        ],
+        [
+          0.4,
+          0.16
+        ],
+        [
+          0.4,
+          0.16
+        ],
+        [
+          0.44,
+          0.05
+        ],
+        [
+          0.44,
+          0.05
+        ],
+        [
+          0.4,
+          0.16
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 86
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF11",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.84,
+          0.04
+        ],
+        [
+          0.84,
+          0.04
+        ],
+        [
+          0.74,
+          0.07
+        ],
+        [
+          0.74,
+          0.07
+        ],
+        [
+          0.84,
+          0.04
+        ],
+        [
+          0.84,
+          0.04
+        ],
+        [
+          0.74,
+          0.07
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 87
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF13",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.22,
+          0.14
+        ],
+        [
+          0.22,
+          0.14
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.22,
+          0.14
+        ],
+        [
+          0.22,
+          0.14
+        ],
+        [
+          0.8,
+          0.2
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 88
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF14",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.46,
+          0.48
+        ],
+        [
+          0.46,
+          0.48
+        ],
+        [
+          0.7,
+          0.92
+        ],
+        [
+          0.7,
+          0.92
+        ],
+        [
+          0.46,
+          0.48
+        ],
+        [
+          0.46,
+          0.48
+        ],
+        [
+          0.7,
+          0.92
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 89
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF18",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.64,
+          0.86
+        ],
+        [
+          0.64,
+          0.86
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.1,
+          0.8
+        ],
+        [
+          0.64,
+          0.86
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 90
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF19",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.66
+        ],
+        [
+          0.3,
+          0.66
+        ],
+        [
+          0.86,
+          0.92
+        ],
+        [
+          0.86,
+          0.92
+        ],
+        [
+          0.3,
+          0.66
+        ],
+        [
+          0.3,
+          0.66
+        ],
+        [
+          0.86,
+          0.92
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 91
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF20",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.58,
+          0.26
+        ],
+        [
+          0.58,
+          0.26
+        ],
+        [
+          0.68,
+          0.66
+        ],
+        [
+          0.68,
+          0.66
+        ],
+        [
+          0.58,
+          0.26
+        ],
+        [
+          0.58,
+          0.26
+        ],
+        [
+          0.68,
+          0.66
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 92
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF21",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.84,
+          0.04
+        ],
+        [
+          0.84,
+          0.04
+        ],
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.84,
+          0.04
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 93
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF23",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.11,
+          0.09
+        ],
+        [
+          0.11,
+          0.09
+        ],
+        [
+          0.24,
+          0.38
+        ],
+        [
+          0.24,
+          0.38
+        ],
+        [
+          0.11,
+          0.09
+        ],
+        [
+          0.11,
+          0.09
+        ],
+        [
+          0.24,
+          0.38
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 94
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF24",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.9,
+          0.25
+        ],
+        [
+          0.9,
+          0.25
+        ],
+        [
+          0.84,
+          0.48
+        ],
+        [
+          0.84,
+          0.48
+        ],
+        [
+          0.9,
+          0.25
+        ],
+        [
+          0.9,
+          0.25
+        ],
+        [
+          0.84,
+          0.48
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 95
+    }
+  },
+  {
+    "id": "relation-xmas_coherent_XF26",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.78,
+          0.12
+        ],
+        [
+          0.78,
+          0.12
+        ],
+        [
+          0.26,
+          0.46
+        ],
+        [
+          0.26,
+          0.46
+        ],
+        [
+          0.78,
+          0.12
+        ],
+        [
+          0.78,
+          0.12
+        ],
+        [
+          0.26,
+          0.46
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 96
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF01",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.8,
+          0.1
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 97
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF02",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.05,
+          0.03
+        ],
+        [
+          0.05,
+          0.03
+        ],
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.5,
+          0.12
+        ],
+        [
+          0.05,
+          0.03
+        ],
+        [
+          0.05,
+          0.03
+        ],
+        [
+          0.5,
+          0.12
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 98
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF03",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.37,
+          0.03
+        ],
+        [
+          0.37,
+          0.03
+        ],
+        [
+          0.4,
+          0.36
+        ],
+        [
+          0.4,
+          0.36
+        ],
+        [
+          0.37,
+          0.03
+        ],
+        [
+          0.37,
+          0.03
+        ],
+        [
+          0.4,
+          0.36
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 99
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF05",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.26,
+          0.16
+        ],
+        [
+          0.26,
+          0.16
+        ],
+        [
+          0.6,
+          0.08
+        ],
+        [
+          0.6,
+          0.08
+        ],
+        [
+          0.26,
+          0.16
+        ],
+        [
+          0.26,
+          0.16
+        ],
+        [
+          0.6,
+          0.08
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 100
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF08",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.6,
+          0.08
+        ],
+        [
+          0.6,
+          0.08
+        ],
+        [
+          0.84,
+          0.94
+        ],
+        [
+          0.84,
+          0.94
+        ],
+        [
+          0.6,
+          0.08
+        ],
+        [
+          0.6,
+          0.08
+        ],
+        [
+          0.84,
+          0.94
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 101
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF09",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.64,
+          0.04
+        ],
+        [
+          0.64,
+          0.04
+        ],
+        [
+          0.56,
+          0.18
+        ],
+        [
+          0.56,
+          0.18
+        ],
+        [
+          0.64,
+          0.04
+        ],
+        [
+          0.64,
+          0.04
+        ],
+        [
+          0.56,
+          0.18
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 102
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF10",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.32,
+          0.03
+        ],
+        [
+          0.32,
+          0.03
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.32,
+          0.03
+        ],
+        [
+          0.32,
+          0.03
+        ],
+        [
+          0.8,
+          0.1
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 103
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF11",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.56,
+          0.26
+        ],
+        [
+          0.56,
+          0.26
+        ],
+        [
+          0.84,
+          0.94
+        ],
+        [
+          0.84,
+          0.94
+        ],
+        [
+          0.56,
+          0.26
+        ],
+        [
+          0.56,
+          0.26
+        ],
+        [
+          0.84,
+          0.94
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 104
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF12",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.48,
+          0.7
+        ],
+        [
+          0.48,
+          0.7
+        ],
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.48,
+          0.7
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 105
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF13",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.8
+        ],
+        [
+          0.08,
+          0.8
+        ],
+        [
+          0.56,
+          0.9
+        ],
+        [
+          0.56,
+          0.9
+        ],
+        [
+          0.08,
+          0.8
+        ],
+        [
+          0.08,
+          0.8
+        ],
+        [
+          0.56,
+          0.9
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 106
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF15",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.46,
+          0.44
+        ],
+        [
+          0.46,
+          0.44
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.2,
+          0.1
+        ],
+        [
+          0.46,
+          0.44
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 107
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF17",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.3,
+          0.36
+        ],
+        [
+          0.24,
+          0.28
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 108
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF18",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.24,
+          0.64
+        ],
+        [
+          0.24,
+          0.64
+        ],
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.24,
+          0.64
+        ],
+        [
+          0.24,
+          0.64
+        ],
+        [
+          0.42,
+          0.76
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 109
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF19",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.9,
+          0.88
+        ],
+        [
+          0.9,
+          0.88
+        ],
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.42,
+          0.76
+        ],
+        [
+          0.9,
+          0.88
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 110
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF22",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.7,
+          0.09
+        ],
+        [
+          0.7,
+          0.09
+        ],
+        [
+          0.64,
+          0.04
+        ],
+        [
+          0.64,
+          0.04
+        ],
+        [
+          0.7,
+          0.09
+        ],
+        [
+          0.7,
+          0.09
+        ],
+        [
+          0.64,
+          0.04
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 111
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF23",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.42,
+          0.11
+        ],
+        [
+          0.42,
+          0.11
+        ],
+        [
+          0.6,
+          0.48
+        ],
+        [
+          0.6,
+          0.48
+        ],
+        [
+          0.42,
+          0.11
+        ],
+        [
+          0.42,
+          0.11
+        ],
+        [
+          0.6,
+          0.48
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 112
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF25",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.78,
+          0.32
+        ],
+        [
+          0.78,
+          0.32
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.8,
+          0.1
+        ],
+        [
+          0.78,
+          0.32
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 113
+    }
+  },
+  {
+    "id": "relation-americana_coherent_AF30",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 12,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.92,
+          0.44
+        ],
+        [
+          0.92,
+          0.44
+        ],
+        [
+          0.56,
+          0.9
+        ],
+        [
+          0.56,
+          0.9
+        ],
+        [
+          0.92,
+          0.44
+        ],
+        [
+          0.92,
+          0.44
+        ],
+        [
+          0.56,
+          0.9
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 114
+    }
+  },
+  {
+    "id": "effective-minor_colour_reference",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 1,
+      "effective_profile_anchors": true
+    }
+  },
+  {
+    "id": "effective-tonic_motion_reference",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.35,
+          0.45
+        ],
+        [
+          0.24,
+          0.1
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 2,
+      "effective_profile_anchors": true
+    }
+  },
+  {
+    "id": "effective-regular_entry_control",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.24,
+          0.28
+        ],
+        [
+          0.1,
+          0.25
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 3,
+      "effective_profile_anchors": true
+    }
+  },
+  {
+    "id": "effective-closing_third",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.35,
+          0.3
+        ],
+        [
+          0.1,
+          0.25
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 4,
+      "effective_profile_anchors": true
+    }
+  },
+  {
+    "id": "effective-heavy_pedal_motion",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.15,
+          0.85
+        ],
+        [
+          0.15,
+          0.85
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.2,
+          0.8
+        ],
+        [
+          0.15,
+          0.85
+        ],
+        [
+          0.15,
+          0.85
+        ],
+        [
+          0.2,
+          0.8
+        ]
+      ],
+      "pointPeriod": 8,
+      "relation": 13,
+      "effective_profile_anchors": true
+    }
+  },
+  {
+    "id": "CUSTOM-Referenz-field",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 5,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": false
+    }
+  },
+  {
+    "id": "CUSTOM-Referenz-jam",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 5,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": true
+    }
+  },
+  {
+    "id": "CUSTOM-Mix5-field",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 5,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix5.stromscore-field",
+      "jam": false
+    }
+  },
+  {
+    "id": "CUSTOM-Mix5-jam",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 5,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix5.stromscore-field",
+      "jam": true
+    }
+  },
+  {
+    "id": "CUSTOM-Mix8-field",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 5,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "jam": false
+    }
+  },
+  {
+    "id": "CUSTOM-Mix8-jam",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 5,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "jam": true
+    }
+  },
+  {
+    "id": "CUSTOM-Referenz-nodes-field",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 8,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": false,
+      "points": [
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ]
+      ],
+      "pointPeriod": 8
+    }
+  },
+  {
+    "id": "CUSTOM-Referenz-nodes-jam",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 8,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+      "jam": true,
+      "points": [
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ]
+      ],
+      "pointPeriod": 8
+    }
+  },
+  {
+    "id": "CUSTOM-Mix5-nodes-field",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 20,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix5.stromscore-field",
+      "jam": false,
+      "points": [
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.449999988079071,
+          0.8500000238418579
+        ],
+        [
+          0.8999999761581421,
+          0.8999999761581421
+        ],
+        [
+          0.05000000074505806,
+          0.800000011920929
+        ],
+        [
+          0.05000000074505806,
+          0.800000011920929
+        ],
+        [
+          0.8999999761581421,
+          0.8999999761581421
+        ],
+        [
+          0.449999988079071,
+          0.8500000238418579
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ]
+      ],
+      "pointPeriod": 8
+    }
+  },
+  {
+    "id": "CUSTOM-Mix5-nodes-jam",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 20,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix5.stromscore-field",
+      "jam": true,
+      "points": [
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.449999988079071,
+          0.8500000238418579
+        ],
+        [
+          0.8999999761581421,
+          0.8999999761581421
+        ],
+        [
+          0.05000000074505806,
+          0.800000011920929
+        ],
+        [
+          0.05000000074505806,
+          0.800000011920929
+        ],
+        [
+          0.8999999761581421,
+          0.8999999761581421
+        ],
+        [
+          0.449999988079071,
+          0.8500000238418579
+        ],
+        [
+          0.8999999761581421,
+          0.1000000014901161
+        ],
+        [
+          0.1000000014901161,
+          0.1000000014901161
+        ]
+      ],
+      "pointPeriod": 8
+    }
+  },
+  {
+    "id": "CUSTOM-Mix8-nodes-field",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "jam": false,
+      "points": [
+        [
+          0.1000000014901161,
+          0.2000000029802322
+        ],
+        [
+          0.3666666746139526,
+          0.2000000029802322
+        ],
+        [
+          0.6333333849906921,
+          0.2000000029802322
+        ],
+        [
+          0.9000000357627869,
+          0.2000000029802322
+        ],
+        [
+          0.1000000014901161,
+          0.800000011920929
+        ],
+        [
+          0.3666666746139526,
+          0.800000011920929
+        ],
+        [
+          0.6333333849906921,
+          0.800000011920929
+        ],
+        [
+          0.9000000357627869,
+          0.800000011920929
+        ],
+        [
+          0.9000000357627869,
+          0.800000011920929
+        ],
+        [
+          0.6333333849906921,
+          0.800000011920929
+        ],
+        [
+          0.3666666746139526,
+          0.800000011920929
+        ],
+        [
+          0.1000000014901161,
+          0.800000011920929
+        ],
+        [
+          0.9000000357627869,
+          0.2000000029802322
+        ],
+        [
+          0.6333333849906921,
+          0.2000000029802322
+        ],
+        [
+          0.3666666746139526,
+          0.2000000029802322
+        ],
+        [
+          0.1000000014901161,
+          0.2000000029802322
+        ]
+      ],
+      "pointPeriod": 8
+    }
+  },
+  {
+    "id": "CUSTOM-Mix8-nodes-jam",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "jam": true,
+      "points": [
+        [
+          0.1000000014901161,
+          0.2000000029802322
+        ],
+        [
+          0.3666666746139526,
+          0.2000000029802322
+        ],
+        [
+          0.6333333849906921,
+          0.2000000029802322
+        ],
+        [
+          0.9000000357627869,
+          0.2000000029802322
+        ],
+        [
+          0.1000000014901161,
+          0.800000011920929
+        ],
+        [
+          0.3666666746139526,
+          0.800000011920929
+        ],
+        [
+          0.6333333849906921,
+          0.800000011920929
+        ],
+        [
+          0.9000000357627869,
+          0.800000011920929
+        ],
+        [
+          0.9000000357627869,
+          0.800000011920929
+        ],
+        [
+          0.6333333849906921,
+          0.800000011920929
+        ],
+        [
+          0.3666666746139526,
+          0.800000011920929
+        ],
+        [
+          0.1000000014901161,
+          0.800000011920929
+        ],
+        [
+          0.9000000357627869,
+          0.2000000029802322
+        ],
+        [
+          0.6333333849906921,
+          0.2000000029802322
+        ],
+        [
+          0.3666666746139526,
+          0.2000000029802322
+        ],
+        [
+          0.1000000014901161,
+          0.2000000029802322
+        ]
+      ],
+      "pointPeriod": 8
+    }
+  },
+  {
+    "id": "s1-static",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "s2-static",
+    "config": {
+      "style": 2,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "s3-static",
+    "config": {
+      "style": 3,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "s6-static",
+    "config": {
+      "style": 6,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "s8-static",
+    "config": {
+      "style": 8,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "s9-static",
+    "config": {
+      "style": 9,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "s11-static",
+    "config": {
+      "style": 11,
+      "seed": 23,
+      "bars": 64,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0.5,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "x": 0.5,
+      "y": 0.7
+    }
+  },
+  {
+    "id": "barry-meter-3-4",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "num": 3,
+      "den": 4,
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16
+    }
+  },
+  {
+    "id": "barry-meter-3-8",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "num": 3,
+      "den": 8,
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16
+    }
+  },
+  {
+    "id": "barry-meter-5-8",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "num": 5,
+      "den": 8,
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16
+    }
+  },
+  {
+    "id": "barry-meter-7-8",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "num": 7,
+      "den": 8,
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16
+    }
+  },
+  {
+    "id": "barry-manual",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16,
+      "params": {
+        "padPattern": 1,
+        "bassPattern": 1,
+        "arpFigure": 1
+      }
+    }
+  },
+  {
+    "id": "barry-follow-off",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16,
+      "params": {
+        "follow1": 0,
+        "follow2": 0,
+        "follow3": 0
+      }
+    }
+  },
+  {
+    "id": "barry-melody-off",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16,
+      "params": {
+        "melodie": 0
+      }
+    }
+  },
+  {
+    "id": "barry-harmony-lock",
+    "config": {
+      "style": 1,
+      "seed": 23,
+      "bars": 16,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "points": [
+        [
+          0.08,
+          0.03
+        ],
+        [
+          0.24,
+          0.1
+        ],
+        [
+          0.2,
+          0.6
+        ],
+        [
+          0.08,
+          0.03
+        ]
+      ],
+      "pointPeriod": 16,
+      "sections": [
+        {
+          "duration": 16,
+          "hostQ": 0
+        },
+        {
+          "duration": 32,
+          "hostQ": 16,
+          "params": {
+            "harmonyLock": 1
+          }
+        },
+        {
+          "duration": 16,
+          "hostQ": 48,
+          "params": {
+            "harmonyLock": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "CUSTOM-colour-unprepared",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-morphing-deep/docs/research/musical-morphing-deep-audit-4.1/inputs/CUSTOM-colour-unprepared.stromscore-field",
+      "points": [
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.9,
+          0.1
+        ],
+        [
+          0.1,
+          0.1
+        ]
+      ],
+      "pointPeriod": 32
+    }
+  },
+  {
+    "id": "CUSTOM-colour-prepared",
+    "config": {
+      "style": 10,
+      "seed": 23,
+      "bars": 32,
+      "block": 128,
+      "sr": 48000,
+      "bpm": 100,
+      "path": 0,
+      "z": 0,
+      "capture": true,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Referenz.stromscore-field",
+      "points": [
+        [
+          0.1,
+          0.1
+        ],
+        [
+          0.9,
+          0.1
+        ],
+        [
+          0.1,
+          0.1
+        ]
+      ],
+      "pointPeriod": 32
+    }
+  }
+]

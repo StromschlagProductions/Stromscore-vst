@@ -1,0 +1,14 @@
+{
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O0",
+    "-ISource",
+    "docs/research/musical-morphing-deep-audit-4.1/tools/SourceContracts.cpp",
+    "-o",
+    "/workspace/work/deep-audit-lab/source-contracts"
+  ],
+  "binary_sha256": "05c8c917828489d6d0dc897c4ef0e7246bf511c36ab4099add10b63171867596",
+  "source_tree": "c2257e2c934d08856139bbc1c68351aae06efd30",
+  "runtime_changed": false
+}

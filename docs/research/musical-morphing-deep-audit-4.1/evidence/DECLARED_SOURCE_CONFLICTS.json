@@ -1,0 +1,191 @@
+[
+  {
+    "application": "shore_coherent_MF07",
+    "family": "shore_coherent_MF07",
+    "stage": 0,
+    "source": 101193,
+    "output": 3,
+    "contract": {
+      "style": "8",
+      "source": "101193",
+      "group": "0",
+      "bundle": "19",
+      "output": "3",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "1920",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "2"
+    }
+  },
+  {
+    "application": "shore_coherent_MF11",
+    "family": "shore_coherent_MF11",
+    "stage": 0,
+    "source": 101111,
+    "output": 1,
+    "contract": {
+      "style": "8",
+      "source": "101111",
+      "group": "0",
+      "bundle": "11",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "960",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "4"
+    }
+  },
+  {
+    "application": "shore_coherent_MF12",
+    "family": "shore_coherent_MF12",
+    "stage": 1,
+    "source": 101283,
+    "output": 3,
+    "contract": {
+      "style": "8",
+      "source": "101283",
+      "group": "0",
+      "bundle": "28",
+      "output": "3",
+      "count": "15",
+      "period": "15360",
+      "min_duration": "480",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "1"
+    }
+  },
+  {
+    "application": "shore_coherent_MF22",
+    "family": "shore_coherent_MF22",
+    "stage": 0,
+    "source": 101111,
+    "output": 1,
+    "contract": {
+      "style": "8",
+      "source": "101111",
+      "group": "0",
+      "bundle": "11",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "960",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "4"
+    }
+  },
+  {
+    "application": "shore_coherent_MF22",
+    "family": "shore_coherent_MF22",
+    "stage": 1,
+    "source": 101261,
+    "output": 1,
+    "contract": {
+      "style": "8",
+      "source": "101261",
+      "group": "0",
+      "bundle": "26",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "240",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    }
+  },
+  {
+    "application": "shore_coherent_MF26",
+    "family": "shore_coherent_MF26",
+    "stage": 1,
+    "source": 101283,
+    "output": 3,
+    "contract": {
+      "style": "8",
+      "source": "101283",
+      "group": "0",
+      "bundle": "28",
+      "output": "3",
+      "count": "15",
+      "period": "15360",
+      "min_duration": "480",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "1"
+    }
+  },
+  {
+    "application": "shore_coherent_MF28",
+    "family": "shore_coherent_MF28",
+    "stage": 1,
+    "source": 101111,
+    "output": 1,
+    "contract": {
+      "style": "8",
+      "source": "101111",
+      "group": "0",
+      "bundle": "11",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "960",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "4"
+    }
+  },
+  {
+    "application": "shore_coherent_MF29",
+    "family": "shore_coherent_MF29",
+    "stage": 1,
+    "source": 101211,
+    "output": 1,
+    "contract": {
+      "style": "8",
+      "source": "101211",
+      "group": "0",
+      "bundle": "21",
+      "output": "1",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "1440",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    }
+  },
+  {
+    "application": "shore_coherent_MF30",
+    "family": "shore_coherent_MF30",
+    "stage": 1,
+    "source": 101193,
+    "output": 3,
+    "contract": {
+      "style": "8",
+      "source": "101193",
+      "group": "0",
+      "bundle": "19",
+      "output": "3",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "1920",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "2"
+    }
+  }
+]
