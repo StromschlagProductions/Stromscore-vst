@@ -1781,8 +1781,8 @@ private:
             ?std::min(harmonicEnd,begin+composition::authoredContextBoundary(*source,at-begin)):harmonicEnd;
     }
     struct AuthoredMotif {const composition::AuthoredMotifSource* source=nullptr;int base=-1;};
-    // Scratch only for one read-only nextOnset query. It never survives a
-    // dispatch, settings change or real motif recording. Generator copies may
+    // Scratch for one read-only nextOnset query or unchanged layer preparation.
+    // It never survives a dispatch, settings change or real motif recording. Generator copies may
     // not borrow another generator's scratch (preview callers copy the state).
     struct PlanningQueryMemo {
         struct Entry {musicaltime::Tick time,begin,end;long long phrase;int output;AuthoredMotif result;};
