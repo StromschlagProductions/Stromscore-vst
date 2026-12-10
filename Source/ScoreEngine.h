@@ -3851,11 +3851,16 @@ private:
         const auto horizon=std::max(2*musicaltime::sixteenth*meter.len,8*musicaltime::quarter);
         const auto begin=std::max({p.phraseStartTime,sceneTime,wendungTime,source-horizon});
         chasingPatterns=true;
-        for(auto at=nextOnset(begin,s);at<=source;at=nextOnset(at+musicaltime::Tick{1},s))
+        // No lookback onset can sound before PLAY if even the earliest
+        // candidate is at/after the destination. Preserve sub-tick seeks.
+        if(execution::quarters(begin,currentTiming,s.swing)<ppq-1e-9)
+        for(auto cursor=begin;cursor<=source;)
         {
+            const auto at=nextOnset(cursor,s);if(at>source)break;
             const auto position=locate(at);nowTime=at;
             if(execution::quarters(at,currentTiming,s.swing)<ppq-1e-9)
                 render(at,0,position,false,position.phrase,s,out,false,true);
+            if(at==source)break;cursor=at+musicaltime::Tick{1};
         }
         chasingPatterns=false;nowTime=source;
         if(on[kBass]&&!independentPedal.contains(actual)&&bassPhrase.valid)
