@@ -4,5 +4,8 @@
   "events_equal": 1869,
   "states_equal": 1869,
   "export_equal": 1869,
-  "failures": []
+  "failures": [],
+  "export_file_comparisons": 36,
+  "export_files_equal": 36,
+  "export_note": "export_equal is the legacy no-export-failure flag; actual file comparisons are counted separately."
 }

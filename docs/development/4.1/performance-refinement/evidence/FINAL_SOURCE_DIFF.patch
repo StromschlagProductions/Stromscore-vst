@@ -1,0 +1,31 @@
+diff --git a/Source/LayerAdapter.h b/Source/LayerAdapter.h
+index 71c3f073..11e1ec55 100644
+--- a/Source/LayerAdapter.h
++++ b/Source/LayerAdapter.h
+@@ -226,6 +226,11 @@ std::optional<int> layerUpperShift(const composition::HarmonicLayerBinding& b,co
+ }
+ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+ {
++ // Passing eligibility reads only W, locked/harmonyLock, the supplied Settings
++ // and immutable source contracts. None changes in this bounded preparation.
++ // Claim/group updates below are not dependencies; no authored selector is
++ // reached here. Restore the previous scratch before any later dispatch.
++ PlanningQueryScope lookup(*this,s);
+  const auto* binding=layerBinding(s);const int id=binding?binding->harmonyId:0;
+  const auto previous=layerUses;
+  const bool requested=musicalMorph.layerDirty!=0;musicalMorph.layerDirty=0;
+diff --git a/Source/ScoreEngine.h b/Source/ScoreEngine.h
+index 41ae30fe..8f2ca079 100644
+--- a/Source/ScoreEngine.h
++++ b/Source/ScoreEngine.h
+@@ -1781,8 +1781,8 @@ private:
+             ?std::min(harmonicEnd,begin+composition::authoredContextBoundary(*source,at-begin)):harmonicEnd;
+     }
+     struct AuthoredMotif {const composition::AuthoredMotifSource* source=nullptr;int base=-1;};
+-    // Scratch only for one read-only nextOnset query. It never survives a
+-    // dispatch, settings change or real motif recording. Generator copies may
++    // Scratch for one read-only nextOnset query or unchanged layer preparation.
++    // It never survives a dispatch, settings change or real motif recording. Generator copies may
+     // not borrow another generator's scratch (preview callers copy the state).
+     struct PlanningQueryMemo {
+         struct Entry {musicaltime::Tick time,begin,end;long long phrase;int output;AuthoredMotif result;};

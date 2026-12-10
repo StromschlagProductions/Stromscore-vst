@@ -36,7 +36,7 @@ def one(item):
    if i>=0 and any(v.get(k)!=a[i].get(k)for k in keys):state_equal=False;break
  export_equal=True
  if(ref/'export.mid').exists():export_equal=(work/'export.mid').exists()and(work/'export.mid').read_bytes()==(ref/'export.mid').read_bytes()
- result=dict(suite=suite,id=id,source_commit=json.loads((V/'BUILD.json').read_text())['source_commit'],events_equal=same,states_equal=state_equal,export_equal=export_equal,reference_event_sha256=hash(old),candidate_event_sha256=hash(new),reference_state_sha256=hash(state_old),candidate_state_sha256=hash(state_new),event_lines=new.count(b'\n')-1)
+ result=dict(suite=suite,id=id,source_commit=json.loads((V/'BUILD.json').read_text())['source_commit'],events_equal=same,states_equal=state_equal,export_equal=export_equal,export_compared=(ref/'export.mid').exists(),reference_event_sha256=hash(old),candidate_event_sha256=hash(new),reference_state_sha256=hash(state_old),candidate_state_sha256=hash(state_new),event_lines=new.count(b'\n')-1)
  if same and state_equal and export_equal:shutil.rmtree(work)
  else:
   target=O/'differences'/suite/id;target.mkdir(parents=True,exist_ok=True)
@@ -49,4 +49,4 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=2)as pool:
   results[r['suite']+':'+r['id']]=r
   if i%50==0 or i==len(plan):
    ordered=list(results.values());(O/'RESULTS.json').write_text(json.dumps(ordered,indent=2)+'\n');print(phase,i,len(plan),'events',sum(x['events_equal']for x in ordered),'states',sum(x['states_equal']for x in ordered),'export',sum(x['export_equal']for x in ordered),flush=True)
-ordered=list(results.values());summary=dict(phase=phase,cases=len(ordered),events_equal=sum(r['events_equal']for r in ordered),states_equal=sum(r['states_equal']for r in ordered),export_equal=sum(r['export_equal']for r in ordered),failures=[r for r in ordered if not(r['events_equal']and r['states_equal']and r['export_equal'])]);(O/'SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n');assert not summary['failures'],summary
+ordered=list(results.values());summary=dict(phase=phase,cases=len(ordered),events_equal=sum(r['events_equal']for r in ordered),states_equal=sum(r['states_equal']for r in ordered),export_equal=sum(r['export_equal']for r in ordered),export_file_comparisons=sum(r.get('export_compared',False)for r in ordered),export_files_equal=sum(r.get('export_compared',False)and r['export_equal']for r in ordered),failures=[r for r in ordered if not(r['events_equal']and r['states_equal']and r['export_equal'])]);(O/'SUMMARY.json').write_text(json.dumps(summary,indent=2)+'\n');assert not summary['failures'],summary
