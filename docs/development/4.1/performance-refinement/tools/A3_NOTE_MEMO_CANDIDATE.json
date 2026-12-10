@@ -1,0 +1,15 @@
+{
+  "purpose": "A3 private trial only: exact bounded non-memory/non-figure note calculations inside the existing query; no persistent cache.",
+  "replacements": [
+    {
+      "file": "ScoreEngine.h",
+      "old": "        std::array<int8_t,kCatalogChordSlots+1> passing{};",
+      "new": "        std::array<int8_t,kCatalogChordSlots+1> passing{};\n        struct NoteEntry {Pos position;int index,output;PlannedMotifNote result;};\n        std::array<NoteEntry,8> notes;int noteCount=0;"
+    },
+    {
+      "file": "ScoreEngine.h",
+      "old": "    PlannedMotifNote planMotifNote(int i,const Pos& p,const Settings& s,int output,\n        const composition::RememberedMotif* memory,bool varied,const composition::MotifOccurrence* occurrence=nullptr)const\n    {",
+      "new": "    PlannedMotifNote planMotifNote(int i,const Pos& p,const Settings& s,int output,\n        const composition::RememberedMotif* memory,bool varied,const composition::MotifOccurrence* occurrence=nullptr)const\n    {\n        auto* memo=planningQueryMemo;\n        if(!memory&&(!occurrence||!occurrence->figure.count)&&memo&&memo->owner==this&&memo->settings==&s){\n            auto same=[](const Pos& a,const Pos& b){return a.time==b.time&&a.k==b.k&&a.bar==b.bar&&a.phrase==b.phrase\n                &&a.pos==b.pos&&a.barInPhrase==b.barInPhrase&&a.chordIdx==b.chordIdx&&a.chordStartTime==b.chordStartTime\n                &&a.chordEndTime==b.chordEndTime&&a.phraseStartTime==b.phraseStartTime&&a.phraseEndTime==b.phraseEndTime&&a.passing==b.passing;};\n            for(int j=0;j<memo->noteCount;++j){const auto& e=memo->notes[j];if(e.index==i&&e.output==output&&same(e.position,p))return e.result;}\n            const auto result=planMotifNoteUncached(i,p,s,output,memory,varied,occurrence);\n            if(memo->noteCount<int(memo->notes.size()))memo->notes[memo->noteCount++]={p,i,output,result};\n            return result;\n        }\n        return planMotifNoteUncached(i,p,s,output,memory,varied,occurrence);\n    }\n    PlannedMotifNote planMotifNoteUncached(int i,const Pos& p,const Settings& s,int output,\n        const composition::RememberedMotif* memory,bool varied,const composition::MotifOccurrence* occurrence=nullptr)const\n    {"
+    }
+  ]
+}
