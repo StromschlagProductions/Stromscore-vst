@@ -6,4 +6,4 @@ DRUMS verwendet wieder melodyX mit den ursprünglichen horizontalen Abständen f
 
 Fenstermaße, sechs Instrumentenkästen, XY-Feld, übrige Komponenten, Parameter und musikalische Runtime bleiben unverändert. Der zusätzliche Workflow-Artefaktpfad dient ausschließlich der Sicherung tatsächlich unter Windows gerenderter Oberflächenbilder.
 
-Visuelle und native Prüfungen werden nach Abschluss hier archiviert. Kein offizielles Release.
+Vier tatsächliche JUCE-Renderings (beide Themes, eingeklappt/ausgeklappt) wurden visuell kontrolliert und liegen unter screenshots/. Die lokale GUI-Prüfung mit drei Skalierungen und unverändertem Parameterzustand ist bestanden. Kein offizielles Release.
