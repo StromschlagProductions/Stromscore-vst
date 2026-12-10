@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "source_ref": "a235868",
+      "fixture": "/workspace/work/testcare-fixture",
+      "fixture_matches_frozen_headers_except_test_friend": true,
+      "command": [
+        "c++",
+        "-std=c++17",
+        "-O2",
+        "-I/workspace/work/testcare-fixture",
+        "-I/workspace/work/stromscore-4.1-testcare/Tests",
+        "/workspace/work/stromscore-4.1-testcare/Tests/ExecutionTests.cpp",
+        "-o",
+        "/workspace/work/testcare-execution"
+      ],
+      "test_source_sha256": "6d924f34deeaf7cdbd6765a6ae9ea29d2dea732e16b1fe7e2eefe707593eb6e5",
+      "binary_sha256": "13cb939b81f1092fd0b606f754bbcfc60b6890fd05049ea1576a430166802d04",
+      "full_execution_test": "passed"
+    },
+    {
+      "source_ref": "600748d",
+      "fixture": "/workspace/work/execution-baseline600",
+      "fixture_matches_frozen_headers_except_test_friend": true,
+      "command": [
+        "c++",
+        "-std=c++17",
+        "-O2",
+        "-I/workspace/work/execution-baseline600",
+        "-I/workspace/work/stromscore-4.1-testcare/Tests",
+        "/workspace/work/stromscore-4.1-testcare/Tests/ExecutionTests.cpp",
+        "-o",
+        "/workspace/work/testcare-execution-600"
+      ],
+      "test_source_sha256": "6d924f34deeaf7cdbd6765a6ae9ea29d2dea732e16b1fe7e2eefe707593eb6e5",
+      "binary_sha256": "b27009f27fa5cfcccfd2fe64909bdd1709b533d35f6ebed31426c434e9dd193c",
+      "full_execution_test": "passed"
+    }
+  ],
+  "test_changes_only": true,
+  "new_tolerances": false,
+  "windows_build": false,
+  "current_product_branch_changed": false
+}
