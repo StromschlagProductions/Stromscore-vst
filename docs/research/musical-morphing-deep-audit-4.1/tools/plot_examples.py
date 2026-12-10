@@ -22,3 +22,6 @@ for ax,id,title in [(axs[0],'CUSTOM-colour-unprepared','A – regulärer Wechsel
 for num,col in [(1,'#3664a1'),(11,'#31805b')]:
  pairs=cc('CUSTOM-colour-prepared',1,num);axs[2].step([p[0]for p in pairs],[p[1]for p in pairs],where='post',label='CC'+str(num)+' (A und B identisch)',color=col)
 axs[2].set_ylim(55,130);axs[2].set_ylabel('Controllerwert');axs[2].set_xlabel('Viertelnoten seit Start');axs[2].grid(alpha=.22);axs[2].legend();fig.tight_layout();fig.savefig(O/'CUSTOM_COLOUR_AB.svg');fig.savefig(O/'CUSTOM_COLOUR_AB.png',dpi=120);plt.close(fig)
+
+# Normalize generated SVG layout whitespace for clean repository diffs.
+for p in O.glob("*.svg"):p.write_text("\n".join(line.rstrip()for line in p.read_text().splitlines())+"\n")
