@@ -7,3 +7,8 @@ DRUMS verwendet wieder melodyX mit den ursprünglichen horizontalen Abständen f
 Fenstermaße, sechs Instrumentenkästen, XY-Feld, übrige Komponenten, Parameter und musikalische Runtime bleiben unverändert. Der zusätzliche Workflow-Artefaktpfad dient ausschließlich der Sicherung tatsächlich unter Windows gerenderter Oberflächenbilder.
 
 Vier tatsächliche JUCE-Renderings (beide Themes, eingeklappt/ausgeklappt) wurden visuell kontrolliert und liegen unter screenshots/. Die lokale GUI-Prüfung mit drei Skalierungen und unverändertem Parameterzustand ist bestanden. Kein offizielles Release.
+
+Windows-DEV-Build11425be: erfolgreich. Zwei gezielte GUI-Prüfungen sowie pluginval und Paketprüfung bestanden; keine umfassende musikalische Regression ausgeführt. Auch die vier Windows-Renderings wurden visuell geprüft und liegen unter screenshots/.
+
+Paket: windows/Stromscore-v4.1-DEV-11425be-Windows-VST3.zip
+SHA256: e547c10a2b6259395d12830c2061c76e893be3aad45714b8fdda12dd8ed3249b
