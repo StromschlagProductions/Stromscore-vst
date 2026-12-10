@@ -59,7 +59,7 @@ Tatsächliche Note-ons auf q52:
 | LB | 58, Velocity72 | 50, Velocity72 |
 | AR | 81, Velocity69 | 77, Velocity69 |
 
-Auf q53 setzt LB entsprechend mit58 bzw.50 fort. Es handelt sich um einen tatsächlichen anderen harmonischen Verlauf, keine neutrale Fehlerbereinigung. Im Gesamtbeispiel entstehen232 gegenüber231 Note-ons; beide Notenbilanzen sind vollständig. Die bewährten geführten Farbnoten und rhythmischen Eintrittsartikulationen der direkten Barry-Referenzwege müssen geordnet MIDI-/CC-bytegleich bleiben; die vollständige Kontrollmatrix wird unter `RESULTS_b2.json` gesichert.
+Auf q53 setzt LB entsprechend mit58 bzw.50 fort. Es handelt sich um einen tatsächlichen anderen harmonischen Verlauf, keine neutrale Fehlerbereinigung. Im Gesamtbeispiel entstehen232 gegenüber231 Note-ons; beide Notenbilanzen sind vollständig. Die bewährten geführten Farbnoten und rhythmischen Eintrittsartikulationen der direkten Barry-Referenzwege müssen geordnet MIDI-/CC-bytegleich bleiben; **alle 220 Auditverläufe wurden dafür wiederholt: 219 bleiben geordnet MIDI-/CC-bytegleich, ausschließlich `s1-diagonal` ändert sich. Beide abgenommenen direkten Barry-Referenzwege sowie alle anderen Profile und CUSTOM bleiben vollständig bytegleich.** Keine hängenden Noten, verwaisten Note-offs oder physischen Doppelbelegungen. Die vollständige Kontrollmatrix liegt unter `RESULTS_b2.json`.
 
 **Bewertung:** Der Phasenerhalt vermeidet hier einen künstlichen Sprung innerhalb bereits laufenden Materials. Ob dieser konkrete Zusammenhang beim Spielen musikalisch bevorzugt wird, ist anhand des Hörbelegs zu entscheiden. Keine allgemeine Phasen- oder Eintrittsregel und keine Produktübernahme.
 
