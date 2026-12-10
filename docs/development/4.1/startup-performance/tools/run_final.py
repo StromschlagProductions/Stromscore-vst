@@ -9,4 +9,5 @@ subprocess.run(['python3',str(D/'tools/verify_rank_startup.py')],cwd=R,check=Tru
 for script,args in(('measure_final.py',['5']),('confirm_final.py',[])):
  print('starting',script,flush=True);subprocess.run(['python3',str(D/'tools'/script),*args],cwd=R,check=True)
 (D/'evidence/PROCESSES_final_after.txt').write_text(subprocess.check_output(['ps','-eo','pid,ppid,stat,pcpu,comm'],text=True))
+subprocess.run(['python3',str(D/'tools/analyze_final.py')],cwd=R,check=True)
 print('final direct startup measurements complete',flush=True)

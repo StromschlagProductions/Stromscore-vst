@@ -1,23 +1,27 @@
 # Startperformance – gesicherter Arbeitsstand
 
-Ausgangsbasis: `11425be`, musikalische Vergleichsreferenz `600748d`.
+Endgültige Runtime: **a331219d** (S1 + S2 + S3). Keine weiteren Runtime-Änderungen vorgesehen.
 
-## Implementierte, noch in Abnahme befindliche Kandidaten
+## Lokal abgeschlossen
 
-1. `bde48053`: Endgültig ausgeschiedene Motivkandidaten nicht weiter über alle restlichen Noten prüfen. Zulässige Kandidaten durchlaufen unverändert sämtliche Prüfungen.
-2. `dc1f8894`: Chase-Einsatzprognosen nur für den tatsächlich rekonstruierbaren Zeitbereich berechnen; keine Prognose eines ohnehin außerhalb liegenden Folgeereignisses. Subtick-Positionen und Swing werden weiterhin berücksichtigt.
+- Jede der drei Fassungen separat: 1869/1869 geordnete MIDI-/CC- und musikalische Zustandsvergleiche, 36/36 tatsächlich vorhandene SMF-Dateien exakt.
+- Endfassung direkt gegen aus 11425be aufgebauten tatsächlichen Prozessor: 144/144 Projektlade-/Transport-/Swing-/Subtick-Spuren exakt.
+- Direkte historische Messungen mit 600748d, a2358685 vor A2 und 11425be.
+- Alle endgültigen Matrix-, Bestätigungs-, Kontroll- und Peak-Replaymessungen abgeschlossen. Kein musikalischer Hashunterschied.
+- Rohdaten vollständig, verlustfrei und per SHA-256 verifiziert archiviert; keine entfernten Ausreißer.
+- Vollständiger lokaler Bericht: [STARTUP_PERFORMANCE.md](STARTUP_PERFORMANCE.md). Gültigkeit: [VALIDITY.md](VALIDITY.md).
 
-Keine musikalischen Regeln, Parameter, GUI, Caches über Abfragegrenzen oder neuen Vorbereitungs-Threads eingeführt.
+## Noch offen
 
-## Nachweise / weiterer gezielter Kandidat
+Native Windows-DEV-Validierung und Paketarchivierung aus Lauf:
+https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493
 
-- S1 und S1+S2: jeweils alle 1.869 Referenz-/Auditfälle, musikalische Zustände und alle 36 vorhandenen SMF-Dateien exakt. Direkter Projektlade-/Transportvergleich: 144/144 exakt. Zeitmessungen: 1.008 Matrixläufe und 640 Bestätigungsläufe, alle 800 geordneten MIDI-/CC-Hashpaare unverändert. Rohdaten vollständig und hashgeprüft komprimiert.
-- Direkte historische Messungen abgeschlossen. Kein großer allgemeiner kalter Startkostensprung nach `600748d` nachgewiesen; bereits dort kritische Lasten. Endgültige Auswertung folgt.
-- S3 `a331219d`: unveränderte Rangformel erlaubt eine sichere Ranguntergrenze vor teurer Kandidatenprüfung. Pilot: Shore etwa 1,93 → 1,14 ms. Noch vollständige Abnahme erforderlich; siehe VALIDITY.md.
-- Der vorläufige S1/S2-Windowslauf 48636030773 wurde nach Aufnahme von S3 beendet. Maßgeblich ist jetzt https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493 auf `a331219d`. Keine Auslieferungsfreigabe vor allen endgültigen Nachweisen.
+Dieser Lauf baut a331219d mit test_scope=dev_targeted, publish=false, performance_check=false. Erwartet: 86 gezielte Tests, neun LIVE-Gruppen, pluginval Strictness 8, Paketprüfung. Vor Abschluss keine endgültige Auslieferungsfreigabe behaupten.
 
-## Historischer Erstbefund, noch kein kausaler Messnachweis
+Der vorläufige S1/S2-Lauf 48636030773 wurde nach Aufnahme des nachweislich wirksamen S3-Kandidaten abgebrochen. Er zählt nicht als bestandene native Schlussabnahme.
 
-`PluginProcessor.cpp` ist zwischen `600748d` und `11425be` bytegleich. Die nachfolgenden Runtime-Korrekturen betreffen RISS-Ownership, lokale Gate-/Wiedereinstiegsfehler und die bereits abgenommene begrenzte Passing-Prüfwiederverwendung A2. Die zusätzliche bekannte Schichtrekonstruktion aus `1d73f5bd` greift nicht beim kalten ersten Start ohne bekannte Schichtharmonie. Die alten schweren Chase-Prognosen reichen mindestens bis `bd119bc6` zurück. Historische und aktuelle Startlasten müssen gemessen werden; daraus wird keine vorweggenommene Erklärung des Studio-One-Befunds abgeleitet.
+## Verbindliche Grenzen
 
-Referenzbuilds, Hauptbranch, offizielles Release und musikalische Goldreferenz werden nicht verändert.
+Die gemeldete starke Studio-One-Regressionsursache ist keinem späteren Commit eindeutig zugeordnet. Startlasten sind bereits in 600748d vorhanden. Verbesserte Medianwerte bedeuten keine universell eingehaltenen Echtzeitbudgets: besonders Shore bei UNRUHE 0 bleibt kritisch; seltene Linux-CPU-Spitzen bleiben ungeklärt. Bericht und Daten weisen dies ausdrücklich aus.
+
+11425be, a2358685, Goldreferenz 600748d, die unabhängige 5.0-Entwicklung und das offizielle Release 4.0 werden nicht verändert. Keine Tags oder Releases.
