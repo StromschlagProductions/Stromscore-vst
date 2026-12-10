@@ -8,6 +8,8 @@ for name,folder in [('Stromscore-4.1-Testbuild-Windows','testbuild'),('Stromscor
  print('downloaded',name,flush=True)
 for endpoint,file in [(f'repos/{repo}/actions/runs/{run}','WINDOWS_RUN.json'),(f'repos/{repo}/actions/runs/{run}/jobs','WINDOWS_JOBS.json'),(f'repos/{repo}/actions/runs/{run}/artifacts','WINDOWS_ARTIFACTS.json')]:
  (D/'evidence'/file).write_bytes(subprocess.check_output(['gh','api',endpoint]))
-log=subprocess.check_output(['gh','run','view',run,'--repo',repo,'--log']);
+r=subprocess.run(['gh','run','view',run,'--repo',repo,'--log'],capture_output=True)
+if r.returncode:raise SystemExit('CLI log transfer unavailable; use GitHub fetch_workflow_job_logs without exposing redirect URLs.')
+log=r.stdout
 with gzip.open(D/'evidence/WINDOWS_RUN.log.gz','wb')as f:f.write(log)
 print('collected successful native validation',flush=True)

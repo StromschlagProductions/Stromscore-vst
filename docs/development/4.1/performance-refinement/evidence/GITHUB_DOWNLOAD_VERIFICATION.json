@@ -1,0 +1,20 @@
+[
+  {
+    "name": "windows",
+    "commit": "e71e679ecaaa2eebf2f3600679e1dc9ce13b1a46",
+    "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/e71e679ecaaa2eebf2f3600679e1dc9ce13b1a46/docs/development/4.1/performance-refinement/windows/Stromscore-v4.1-DEV-0f95979-Windows-VST3.zip",
+    "http_status": 200,
+    "bytes": 3616957,
+    "sha256": "b42adc7fd1e771e068d13727fb9c7c5a2ee061a2e328cf3b055d4b09031629b2",
+    "local_remote_equal": true
+  },
+  {
+    "name": "midi",
+    "commit": "46bf315b4b0040b22f513a36d6b363100b11bbbf",
+    "url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/46bf315b4b0040b22f513a36d6b363100b11bbbf/docs/research/musical-painter-morphing-refinement/MORPHING_EXPERIMENTE_MIDI.zip",
+    "http_status": 200,
+    "bytes": 26335,
+    "sha256": "b8286149ba601fe3b21e104180ce7d7515de68cca04319de177b96d0093b8aa0",
+    "local_remote_equal": true
+  }
+]

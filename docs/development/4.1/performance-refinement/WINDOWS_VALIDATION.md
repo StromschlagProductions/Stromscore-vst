@@ -16,7 +16,7 @@ SHA256: `b42adc7fd1e771e068d13727fb9c7c5a2ee061a2e328cf3b055d4b09031629b2`
 
 Die Cloud-CLI konnte die temporären Azure-Weiterleitungen nicht abrufen. Deshalb wurden die drei offiziellen Artefakte über den vorhandenen GitHub-Connector geladen und anschließend in den Workspace übernommen. Größen und SHA256-Digests stimmen exakt mit der GitHub-Artefaktmetadaten überein. Kein erneuter Build und keine Veränderung am Plugin zur Umgehung dieses reinen Transferproblems.
 
-Der Build enthält ausschließlich die performanceneutrale musikalische A2-Ausführung, keinen B1-Rollenversuch und keine B2-Phasenänderung. Offizielles Release4.0, installierbare bisherige4.1 und Goldreferenz600748d bleiben unverändert. Kein Tag und keine Veröffentlichung.
+Der Build enthält ausschließlich die musikalisch neutrale A2-Optimierung, keinen B1-Rollenversuch und keine B2-Phasenänderung. Offizielles Release4.0, installierbare bisherige4.1 und Goldreferenz600748d bleiben unverändert. Kein Tag und kein offizielles Release.
 
 ## Kurzer Praxistest
 
