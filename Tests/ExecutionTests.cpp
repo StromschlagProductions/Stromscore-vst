@@ -11,6 +11,9 @@ namespace stromscore
 // Only the copied offline test header grants access; not part of the plugin API.
 struct ExecutionTestAccess
 {
+ static Tick scene(const Generator& g){return g.sceneTime;}
+ static int slotAt(const Generator& g,Tick time){return g.locate(time).chordIdx;}
+ static int rootAt(const Generator& g,Tick time){const auto p=g.locate(time);return g.W().ch[p.chordIdx].root;}
  static void claim(Generator& g,const Settings& s,EventList& out,int output,Tick end,execution::Timing domain,bool first)
  {
   g.cur=&s;g.forceOn=true;g.currentTiming=domain;g.nowTime={};g.currentPerformanceQuarter=0;
@@ -167,9 +170,9 @@ int main(int argc,char** argv)
   CHECK(ExecutionTestAccess::changeAt(g,Tick{},s));
   CHECK(!ExecutionTestAccess::changeAt(g,Tick{37},s));
  }
- // Empty Score motif memory outside its introduction must schedule the already
- // existing local-line fallback. Cold starts on bars and between beats must not
- // wait until the next eight-bar phrase merely because the motif switch is on.
+ // A cold performance starts its own musical origin, even between host beats.
+ // The existing empty-memory fallback must enter there, mapped through swing,
+ // without inheriting an absolute eight-bar phrase or inventing a stored motif.
  for(int output:{OutCounter,OutMelody})for(double start:{12.,16.,16.5,20.,24.,28.})
  for(int block:{64,512,1024})for(float swing:{0.f,.5f})
  {
@@ -183,20 +186,24 @@ int main(int argc,char** argv)
    for(int j=0;j<events.size;++j){const auto e=events.events[j];if(!e.type){auto& n=held[{e.channel,e.note}];if(e.velocity){CHECK(n==0);n=1;if(first<0)first=at+e.offset;}else{CHECK(n==1);n=0;}}}
   }
   CHECK(first>=0);
-  if(!swing){if(first!=static_cast<int64_t>(start==16.5?36000:0))std::cerr<<"fallback output="<<output<<" start="<<start<<" block="<<block<<" actual="<<first<<"\n";CHECK(first==static_cast<int64_t>(start==16.5?36000:0));}
+  const auto origin=execution::floorTime(start);
+  const auto expected=std::llround((execution::quarters(origin,execution::Timing::groove,swing)-start)*24000);
+  CHECK(ExecutionTestAccess::scene(g)==origin);
+  CHECK(first==expected);
   Transport stop;events.clear();g.process(stop,s,512,events);
   for(int j=0;j<events.size;++j){const auto e=events.events[j];if(!e.type&&!e.velocity)--held[{e.channel,e.note}];}
   for(const auto& pair:held)CHECK(pair.second==0);
   CHECK(!g.rememberedMotif(output).complete); // A local fallback must not invent stored motif material.
  }
- // The same fallback period belongs to its chord anchor in eighth-note meters;
- // it is not forced to the next bar/phrase or to an absolute sixteenth callback.
+ // Eighth-note meters preserve the new musical origin on known return seeks.
+ // A reset starts the same input again at that origin; absolute host swing stays
+ // authoritative and is not reset to an artificial local quarter phase.
  for(int num:{3,5,7})for(int output:{OutCounter,OutMelody})for(float swing:{0.f,.5f})
  {
   Settings s;s.custom=true;s.customChords[0]={0,Maj7,8};s.key=0;s.x=.5f;s.y=.7f;s.inertia=true;
   s.motif=true;s.melody=output==OutMelody;s.solo[kOutputLayer[output]]=true;s.meterNum=num;s.meterDen=8;s.swing=swing;
-  const double start=3*num*.5+.125;const auto period=sixteenth*std::max(4,num);
-  const auto expected=execution::atOrAfter(musicaltime::fromQuarters(start),period);
+  const double start=3*num*.5+.125;
+  const auto expected=execution::floorTime(start);
   const auto sample=std::llround((execution::quarters(expected,execution::Timing::groove,swing)-start)*24000);
   for(int block:{64,512,1024})
   {
@@ -206,6 +213,7 @@ int main(int argc,char** argv)
     if(pass==2){events.clear();g.allNotesOff(events,0);g.reset();}int64_t first=-1;
     for(int at=0;at<48000;at+=block){t.ppq=start+at/24000.;events.clear();{NoAllocations guard;g.process(t,s,std::min(block,48000-at),events);}
      for(int j=0;j<events.size;++j){const auto e=events.events[j];if(!e.type&&e.velocity&&first<0)first=at+e.offset;}}
+    CHECK(ExecutionTestAccess::scene(g)==expected);
     CHECK(first==sample);if(pass==0)reference=first;else CHECK(first==reference);
    }
   }
@@ -242,8 +250,8 @@ int main(int argc,char** argv)
    {++attacks;CHECK(6600+e.offset==std::llround(execution::quarters(Tick{240},execution::Timing::groove,s.swing)*24000));}}
   CHECK(attacks==(initiallyMuted?1:0));
  }
- // Cold chase of a continuous Pop hook must reconstruct a note that actually
- // sounds at the destination; a genuine rest must stay silent.
+ // A known Pop performance reconstructs its actual destination, including
+ // legato tails and genuine rests. A cold start is a different performance.
  for(int numerator:{3,5,7,4})for(float swing:{0.f,.5f})for(bool legato:{false,true})
  {
   Settings s;s.genre=GenrePopRock;s.custom=true;s.customChords[0]={0,Maj,8};s.key=0;s.y=.7f;s.swing=swing;s.legato=legato;
@@ -252,9 +260,17 @@ int main(int argc,char** argv)
   const int destination=10250; // inside the first offbeat hook's gate or articulation gap
   for(int at=0;at<destination;){int count=std::min(127,destination-at);t.ppq=at/24000.;events.clear();linear.process(t,s,count,events);
    for(int i=0;i<events.size;++i){auto e=events.events[i];if(e.out==OutCounter&&!e.type)sounding[e.note]=e.velocity>0;}at+=count;}
-  Generator cold;t.ppq=destination/24000.;events.clear();cold.process(t,s,1,events);std::map<int,bool> restored;
+  Generator known;t.ppq=0;events.clear();known.process(t,s,1,events);
+  t.ppq=destination/24000.;events.clear();known.process(t,s,1,events);std::map<int,bool> restored;
+  CHECK(ExecutionTestAccess::scene(known)==Tick{});
+  CHECK(ExecutionTestAccess::scene(linear)==ExecutionTestAccess::scene(known));
   for(int i=0;i<events.size;++i){auto e=events.events[i];if(e.out==OutCounter&&!e.type)restored[e.note]=e.velocity>0;}
   for(int note=0;note<128;++note)CHECK(sounding[note]==restored[note]);
+  Generator cold;events.clear();cold.process(t,s,1,events);
+  const auto origin=execution::floorTime(t.ppq);
+  CHECK(ExecutionTestAccess::scene(cold)==origin);
+  CHECK(ExecutionTestAccess::slotAt(cold,origin)==0);
+  CHECK(ExecutionTestAccess::rootAt(cold,origin)==(s.customChords[0].rootAbs-s.key+12)%12);
  }
  // At an exact hook onset, a chased legato tail of the same physical key must
  // not steal the real attack's accent/velocity through same-time claim coalescing.
@@ -265,12 +281,15 @@ int main(int argc,char** argv)
   Generator live;EventList events;Transport t;t.playing=true;live.process(t,s,12000,events);
   t.ppq=.5;events.clear();live.process(t,s,1,events);std::map<int,int> attacks;
   for(int i=0;i<events.size;++i){auto e=events.events[i];if(e.out==OutCounter&&!e.type&&e.velocity)attacks[e.note]=e.velocity;}
-  CHECK(!attacks.empty());Generator cold;events.clear();cold.process(t,s,1,events);std::map<int,int> restored;
+  CHECK(!attacks.empty());Generator known;t.ppq=0;events.clear();known.process(t,s,1,events);
+  t.ppq=.5;events.clear();known.process(t,s,1,events);std::map<int,int> restored;
+  CHECK(ExecutionTestAccess::scene(known)==ExecutionTestAccess::scene(live));
   for(int i=0;i<events.size;++i){auto e=events.events[i];if(e.out==OutCounter&&!e.type&&e.velocity)restored[e.note]=e.velocity;}
   for(auto attack:attacks)CHECK(restored[attack.first]==attack.second);
  }
- // The same stock producers reconstruct their actual gates across harmonic/bar
- // boundaries; no separate bass/arp/pad chase vocabulary is allowed.
+ // Known stock producers reconstruct their actual gates across harmonic/bar
+ // boundaries. A cold new idea begins its own first chord instead of copying
+ // the absolute phase of an unrelated performance that began at host zero.
  for(int numerator:{3,5,7,4})for(float swing:{0.f,.5f})for(int family=0;family<3;++family)
  for(int pattern=1;pattern<(family==0?static_cast<int>(kNumBassPatterns):family==1?static_cast<int>(kNumArpFigures):static_cast<int>(kNumPadPatterns));++pattern)
  {
@@ -282,11 +301,30 @@ int main(int argc,char** argv)
   Generator linear;EventList events;Transport t;t.playing=true;std::map<std::pair<int,int>,bool> held;
   for(int at=0;at<destination;){int count=std::min(127,destination-at);t.ppq=at/24000.;events.clear();linear.process(t,s,count,events);
    for(int i=0;i<events.size;++i){auto e=events.events[i];if(!e.type)held[{e.channel,e.note}]=e.velocity>0;}at+=count;}
-  Generator cold;t.ppq=destination/24000.;events.clear();cold.process(t,s,1,events);std::map<std::pair<int,int>,bool> restored;
+  Generator known;t.ppq=0;events.clear();known.process(t,s,1,events);
+  t.ppq=destination/24000.;events.clear();known.process(t,s,1,events);std::map<std::pair<int,int>,bool> restored;
+  CHECK(ExecutionTestAccess::scene(known)==ExecutionTestAccess::scene(linear));
   for(int i=0;i<events.size;++i){auto e=events.events[i];if(!e.type)restored[{e.channel,e.note}]=e.velocity>0;}
   for(int channel=1;channel<=16;++channel)for(int note=0;note<128;++note)
    if(held[{channel,note}]!=restored[{channel,note}])
    {std::cerr<<"chase "<<numerator<<" "<<swing<<" "<<family<<" "<<pattern<<" "<<channel<<" "<<note<<"\n";CHECK(false);}
+  Generator cold;events.clear();cold.process(t,s,1,events);const auto origin=execution::floorTime(t.ppq);
+  CHECK(ExecutionTestAccess::scene(cold)==origin);
+  CHECK(ExecutionTestAccess::slotAt(cold,origin)==0);
+  CHECK(ExecutionTestAccess::rootAt(cold,origin)==(s.customChords[0].rootAbs-s.key+12)%12);
+ }
+ // The first chord of a cold new idea need not be the key's tonic.
+ {
+  Settings s;s.custom=true;s.customChords[0]={5,Min,1};s.customChords[1]={0,Maj,1};
+  s.key=0;s.y=.7f;s.bassPattern=BassHeld;s.solo[kBass]=true;
+  Generator cold;EventList events;const double start=12.5;
+  {NoAllocations guard;cold.process({true,start,120,48000},s,64,events);}
+  const auto origin=execution::floorTime(start);
+  CHECK(ExecutionTestAccess::scene(cold)==origin);
+  CHECK(ExecutionTestAccess::slotAt(cold,origin)==0&&ExecutionTestAccess::rootAt(cold,origin)==5);
+  int attacks=0;for(int i=0;i<events.size;++i){const auto& e=events.events[i];
+   if(!e.type&&e.out==OutBassLong&&e.velocity){CHECK(e.note%12==5);++attacks;}}
+  CHECK(attacks>0);events.clear();cold.process({false,start,120,48000},s,64,events);
  }
  // Real held harmony must enter on odd-meter boundaries even when the coincident
  // rhythmic pulse has a delayed performance time.
