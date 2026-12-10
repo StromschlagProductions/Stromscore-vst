@@ -1836,6 +1836,17 @@ private:
             if(source.num!=s.meterNum||source.den!=s.meterDen||(recorded.vocabularyId&&recorded.vocabularyId!=static_cast<uint32_t>(source.id)))continue;
             const auto span=source.unit*source.steps;
             if(p.phraseStartTime+span>p.phraseEndTime||p.phraseStartTime+span>motifAvailableUntil(s,kOutputLayer[output]))continue;
+            const float distance=composition::barry::distance(layerStrategy(s)&&!s.policy.authoredXAffinity?source.x:s.x,s.y,s.z,source.x,source.y,source.z);
+            auto rankFor=[&](float score){
+                if(!williams||recorded.vocabularyId)return score;
+                const auto draw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,composition::musicalContent(source),p.phrase-phraseOf(sceneTime),static_cast<uint32_t>(output)):
+                    composition::randomKey(static_cast<uint32_t>(s.seed),static_cast<uint32_t>(s.variation),
+                    static_cast<uint32_t>(source.id+output*65536),composition::RandomDomain::motif,static_cast<uint32_t>(p.phrase-phraseOf(sceneTime)));
+                return static_cast<float>(-std::log((static_cast<double>(draw)+1.)/4294967297.)*std::exp(score/.025f));
+            };
+            // Placement adds only a nonnegative register cost. A source whose
+            // best possible unchanged rank already loses cannot affect the winner.
+            if(result.source&&rankFor(distance)>best)continue;
             unsigned masks[8]{};bool valid=true;
             for(int i=0;valid&&i<source.count;++i)
             {
@@ -1878,18 +1889,12 @@ private:
             const auto placement=composition::placeAuthoredMotif(source,masks,track.instrument.range.low,track.instrument.range.high,preferred,williams,fixed);
             const int chosen=placement.base,cost=placement.cost;
             if(chosen<0)continue;
-            const float score=composition::barry::distance(layerStrategy(s)&&!s.policy.authoredXAffinity?source.x:s.x,s.y,s.z,source.x,source.y,source.z)+.0001f*cost;
+            const float score=distance+.0001f*cost;
             if(williams&&!layerStrategy(s)&&!recorded.vocabularyId&&score>.25f*.25f)continue;
             // A stable weighted choice among compatible nearby templates. Once a
             // real prefix exists its provenance locks the thought; automation
             // cannot splice another template into it.
-            float rank=score;
-            if(williams&&!recorded.vocabularyId){
-                const auto draw=s.automaticDevelopment?composition::MaterialExperience::draw(s.seed,composition::musicalContent(source),p.phrase-phraseOf(sceneTime),static_cast<uint32_t>(output)):
-                    composition::randomKey(static_cast<uint32_t>(s.seed),static_cast<uint32_t>(s.variation),
-                    static_cast<uint32_t>(source.id+output*65536),composition::RandomDomain::motif,static_cast<uint32_t>(p.phrase-phraseOf(sceneTime)));
-                rank=static_cast<float>(-std::log((static_cast<double>(draw)+1.)/4294967297.)*std::exp(score/.025f));
-            }
+            const float rank=rankFor(score);
             if(rank<best){best=rank;result={&source,chosen};}
         }
         return result;
