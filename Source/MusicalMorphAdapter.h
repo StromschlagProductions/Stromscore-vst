@@ -225,7 +225,14 @@ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,Even
         musicalMorph.bass=family.bassCount>1?state:0;musicalMorph.stock=(family.stockCount||family.sequenceCount||family.layerCount)?state:0;
         current=wendungIndex(s.genre,musicalMorph.harmony.id,s.profile);chordBase=0;
         if(contextual){chordBase=entry.first;wendungTime=time-entry.elapsed;}
-        else if(!old.active&&!family.contextual)wendungTime=phraseBegin(phraseOf(time));
+        else if(!old.active&&!family.contextual){
+            // Experiment B2: a running multi-chord idea entering only its bass
+            // articulation family keeps its harmonic phase. First/new ideas and
+            // all other families retain the accepted existing entrance.
+            const bool runningArticulation=!firstInput&&family.operation==composition::morphing::Operation::articulation
+                &&previous==current&&sameTimeline&&before.n>1;
+            if(!runningArticulation)wendungTime=phraseBegin(phraseOf(time));
+        }
     }else{
         const int chosen=interpretationPick(s,locate(time).k*7+3);
         const auto entry=chosen!=previous?harmonicEntranceOffset(time,locate(time-musicaltime::Tick{1}),wendungAt(s.genre,chosen,s.profile),s):composition::HarmonicEntrance{};
