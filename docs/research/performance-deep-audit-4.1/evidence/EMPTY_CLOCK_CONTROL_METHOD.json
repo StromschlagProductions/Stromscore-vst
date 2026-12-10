@@ -1,0 +1,17 @@
+{
+  "command": [
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-Itools",
+    "docs/research/performance-deep-audit-4.1/tools/EmptyClockControl.cpp",
+    "-o",
+    "/workspace/work/deep-audit-lab/empty-clock-control"
+  ],
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "source_sha256": "27d9839d8fc6e02352780533e9eda3aae403d10549fa1ec07e29a22e942a04ad",
+  "probe_header_sha256": "b10acd90e8162a3623f547d3f6ee9e41944bf8e963dcba243bb46dc7c583bdad",
+  "binary_sha256": "6be3c355101e809254b38f94802c77775301ca09c668c23c931b87fc03af0267",
+  "sequential_no_other_cpu_heavy_local_job": true,
+  "plugin_instantiated": false
+}

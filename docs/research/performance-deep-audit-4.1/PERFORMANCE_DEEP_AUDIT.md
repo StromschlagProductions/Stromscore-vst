@@ -69,7 +69,20 @@ Befund:
 
 Die Peaks speichern `harmony` als veröffentlichten **Katalogindex**, nicht als stabile Wendungs-ID. Stabile IDs und tatsächlich klingende Claims werden separat im instrumentierten Replay protokolliert. Der musikalische Kontext darf nicht aus einer Indexzahl wie 26 als angebliche H26 abgeleitet werden.
 
-### 2.3 Exakte Wiederholungen des bisherigen Messwerkzeugs
+### 2.3 Leerkontrolle der Zeitmessung und Umgebung
+
+Zwei zusätzliche, seriell ausgeführte Kontrollen enthalten jeweils **eine Million leere Intervalle**, ohne überhaupt ein Plugin zu instanziieren. Identische Thread-CPU-/Wanduhren und Ressourcenklammern, reservierter Ergebnisspeicher, keine musikalische Berechnung. Compiler und andere Rechenjobs waren beendet.
+
+| Kontrolle | CPU-Median µs | CPU-p99.9 µs | CPU-Maximum µs | Wand-Maximum µs | CPU/Wand über 64-Sample-Budget |
+|---|---:|---:|---:|---:|---:|
+| 1 | 0,120 | 0,371 | 422,537 | 423,510 | 0 / 0 |
+| 2 | 0,120 | 0,480 | 1.172,841 | 2.956,792 | 0 / 1 |
+
+Der größte CPU-Kontrollpeak enthält etwa 327 µs User- und 847 µs Systemzeit. Ein anderer leerer Kontrollpeak enthält sogar rund 930 µs Userzeit bei null protokollierten Kontextwechseln. Damit ist belegt, dass relevante numerische Ausschläge dieser Uhren-/Umgebungskombination **auch ohne musikalische Arbeit und ohne Plugin** auftreten können. Es wäre fachlich falsch, jeden hohen Thread-CPU-Wert automatisch einer Kompositionsfunktion zuzuschreiben.
+
+Die Leerkontrolle erreicht aber nicht die 8–15-ms-Produktspitzen. Sie erklärt diese nicht vollständig und erlaubt keine nachträgliche pauschale Entlastung des Plugins. **Keine Subtraktion eines Kontrollmaximums von einem anderen Produktpeak.** Die üblichen Messkosten sind sehr klein; die seltenen Ausreißer müssen weiterhin anhand passender nativer Samples und wiederholbarer konkreter Programmkontexte bewertet werden. Rohdaten: `evidence/EMPTY_CLOCK_CONTROL_1.json`, `_2.json`; eigener rein diagnostischer Quelltext `tools/EmptyClockControl.cpp`.
+
+### 2.4 Exakte Wiederholungen des bisherigen Messwerkzeugs
 
 | Fall | Wiederholungen | CPU-Maxima µs | Position des jeweiligen Maximums |
 |---|---:|---|---|
@@ -80,7 +93,7 @@ Die Peaks speichern `harmony` als veröffentlichten **Katalogindex**, nicht als 
 
 In jeder dieser vier Gruppen bleibt der MIDI-/CC-Digest identisch. Bei den Fahrten wandert die maximale Last stark zwischen musikalischen Positionen. Der frühere POP/ROCK-Ausreißer von 16,4 ms bei q≈1,115 wird hier nicht identisch reproduziert. Das erklärt ihn nicht nachträglich weg. Shore besitzt dagegen einen reproduzierbaren Startschwerpunkt bei q=0; bei 128 Samples/44,1 kHz bleibt dieser konkrete Original-Wiederholungstest innerhalb seines 2,902-ms-Budgets. Die zusätzlichen 64-Sample-Starttests überschreiten ihr kleineres Budget teilweise.
 
-### 2.4 Langzeit und mehrere Instanzen
+### 2.5 Langzeit und mehrere Instanzen
 
 | Fall | Takte/Instanzen | Ø µs | p99.9 µs | Maximum µs | CPU > Budget |
 |---|---|---:|---:|---:|---:|
