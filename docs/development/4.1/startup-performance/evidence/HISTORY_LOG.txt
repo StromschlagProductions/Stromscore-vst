@@ -1,0 +1,9 @@
+bdbcfedb39fc6e628886e2dc1b139ab0877c56c3 fix(gui): restore drums alignment, scene ending pair and original header
+0f95979abe6eb6558b0875a0112663940c649201 perf: discard A1 after isolated measurements; retain bounded A2 candidate only
+08331261337014378f05e442c0b38c5e9d07f2fc test: preserve local neutrality checks and isolated A3 evaluation tools
+80354aed3e46adf729ea2aa6d968b3b486d33c06 perf: reuse passing eligibility in one bounded layer preparation (A2 validation candidate)
+02fa855785b526ac1514f5cf0f6b8e26a3b86a36 perf: short-circuit already rejected layer groups (A1 validation candidate)
+1d73f5bd1d113f371269d8c580207ec9a641dc75 fix: apply local original-engine gate corrections and exclude Goldsmith-changing reorder
+c0487113ce1dd16439080974553ffcbb610bdd43 fix: preserve independent RISS gate ownership and uncontaminated chord memory
+92c75d9b618507989822d4365361cedbf23dc535 fix: preserve valid long harmony beneath independent RISS in original 4.x engine
+52374899cbc74cebda291328882f724f7f687d10 gui: restore compact four-part Musical Painter 4.1 with 1649 exact base comparisons

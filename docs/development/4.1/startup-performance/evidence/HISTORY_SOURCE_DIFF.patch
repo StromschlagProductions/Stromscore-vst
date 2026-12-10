@@ -1,0 +1,386 @@
+diff --git a/Source/LayerAdapter.h b/Source/LayerAdapter.h
+index 71c3f073..11e1ec55 100644
+--- a/Source/LayerAdapter.h
++++ b/Source/LayerAdapter.h
+@@ -226,6 +226,11 @@ std::optional<int> layerUpperShift(const composition::HarmonicLayerBinding& b,co
+ }
+ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+ {
++ // Passing eligibility reads only W, locked/harmonyLock, the supplied Settings
++ // and immutable source contracts. None changes in this bounded preparation.
++ // Claim/group updates below are not dependencies; no authored selector is
++ // reached here. Restore the previous scratch before any later dispatch.
++ PlanningQueryScope lookup(*this,s);
+  const auto* binding=layerBinding(s);const int id=binding?binding->harmonyId:0;
+  const auto previous=layerUses;
+  const bool requested=musicalMorph.layerDirty!=0;musicalMorph.layerDirty=0;
+diff --git a/Source/LiveProcessor.inc b/Source/LiveProcessor.inc
+index 46755b8d..306c2af6 100644
+--- a/Source/LiveProcessor.inc
++++ b/Source/LiveProcessor.inc
+@@ -146,7 +146,7 @@ juce::var StromscoreProcessor::liveState(){
+  }
+  const char* statuses[]={"ready","searching","waiting","applied","unavailable","back_unavailable","cancelled","stopped","expired"};
+  const int status=juce::jlimit(0,8,alternativeStatus.load());
+- return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version","4.0 DEV"},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},{"capabilities",liveObject({{"customUnrest",true}})},
++ return liveObject({{"stateRevision",juce::int64(++liveStateRevision)},{"styles",styles},{"version",PLUGIN_VERSION_TEXT},{"enabled",liveEnabled()},{"simulated",false},{"parameters",controls},{"capabilities",liveObject({{"customUnrest",true}})},
+   {"library",liveObject({{"revision",juce::int64(revision)},{"activeIndex",library.active},{"fields",fields}})},
+   {"customField",field},{"performedCustomField",actualField},
+   {"requested",liveObject({{"style",style},{"customIdentity",stromscore::customstyle::hex(requestedIdentity)},{"resolved",observed.requested.valid||(style==stromscore::composition::customStyleIndex&&requestedIdentity!=0)},{"interpretation",liveInterpretation(observed.requested)}})},
+diff --git a/Source/MusicalMorphAdapter.h b/Source/MusicalMorphAdapter.h
+index d0b9fb9f..d2a9f968 100644
+--- a/Source/MusicalMorphAdapter.h
++++ b/Source/MusicalMorphAdapter.h
+@@ -122,10 +122,12 @@ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventLis
+     struct Replacement {int output,pitch,velocity;musicaltime::Tick end;execution::Timing timing;};
+     std::array<Replacement,kMaxActive> replacements{};int count=0;
+     for(int i=0;i<numActive;){const auto a=active[i];
+-        const bool sourceOwned=s.policy.layers.enabled&&(a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event);
++        const bool sourceOwned=(a.material.material.kind==composition::MaterialKind::sequence||a.material.material.kind==composition::MaterialKind::event);
+         // Independent source intentions are revalidated by their own existing
+         // sequence/event consumer, never reduced to the lower component chord.
+         if((a.out!=OutArp&&a.out!=OutCounter&&a.out!=OutMelody)||a.layerOwner||a.pedalOwner||sourceOwned){++i;continue;}
++        // A notated free-line breath already ends this voice at this deadline.
++        if(a.out==OutCounter&&!s.motif){const auto line=freeLinePhrase(p,s);if(line.valid&&p.time>=line.breath){++i;continue;}}
+         const auto chord=chordFor(p,kOutputLayer[a.out],s);unsigned mask=0;
+         if(a.out==OutArp){const auto& shape=kShapes[padType(chord.type,s.z)];for(int n=0;n<shape.n;++n)mask|=composition::pitchBit(s.key+chord.root+shape.iv[n]);}
+         else mask=motifPitchMask(chord,s,a.out);
+diff --git a/Source/PluginEditor.cpp b/Source/PluginEditor.cpp
+index 3228afc5..7455d560 100644
+--- a/Source/PluginEditor.cpp
++++ b/Source/PluginEditor.cpp
+@@ -868,9 +868,10 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
+ {
+     addAndMakeVisible (content);
+     setResizable (true, true);
+-    setResizeLimits (kBaseW / 2, kBaseH / 2, kBaseW * 3, kBaseH * 3);
++    sceneExpanded=StromscoreUiPreferences::instance().sceneExpanded();
++    setResizeLimits (kBaseW / 2, logicalHeight() / 2, kBaseW * 3, logicalHeight() * 3);
+     if (auto* c = getConstrainer())
+-        c->setFixedAspectRatio ((double) kBaseW / (double) kBaseH);
++        c->setFixedAspectRatio ((double) kBaseW / (double) logicalHeight());
+ 
+     logo = juce::ImageCache::getFromMemory (BinaryData::logo_png, BinaryData::logo_pngSize);
+     theme = processor.uiTheme.load() == 1 ? lightTheme() : darkTheme();
+@@ -1327,9 +1328,13 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
+     drumMuteAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumMute",drumMuteButton);
+     drumSoloAttachment=std::make_unique<APVTS::ButtonAttachment>(processor.apvts,"drumSolo",drumSoloButton);
+ 
++    content.addAndMakeVisible(sceneFoldButton);sceneFoldButton.setComponentID("scene-fold");
++    sceneFoldButton.setTooltip(u8("SZENE / FAHRT ein- oder ausklappen. Nur Ansicht; laufende Szene und Fahrt bleiben unverändert. Persönliche Einstellung für alle Instanzen."));
++    sceneFoldButton.onClick=[this]{setSceneExpanded(!sceneExpanded);};
++    finishButton.setComponentID("scene-finish");
+     // Reparent the existing body without changing any control's coordinates.
+     std::vector<juce::Component*> body;
+-    for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton)body.push_back(c);}
++    for(int i=0;i<content.getNumChildComponents();++i){auto* c=content.getChildComponent(i);if(c!=&ccButton&&c!=&themeButton&&c!=&helpButton&&c!=&helpScroll)body.push_back(c);}
+     content.addAndMakeVisible(musicBody);musicBody.setComponentID("music-body");musicBody.toBack();
+     for(auto* c:body){const bool visible=c->isVisible();musicBody.addChildComponent(c);c->setVisible(visible);}
+     content.addChildComponent(drumsView);content.addAndMakeVisible(drumButton);drumButton.setComponentID("drum-view-button");
+@@ -1341,23 +1346,42 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
+     rememberButton.setTooltip(u8("Die zuletzt tatsächlich gehörte Spielart sichern. Frühere Spielarten können im Custom Builder gewählt werden."));
+     rememberButton.onClick=[this]{const bool ok=processor.rememberCurrent();rememberButton.setToggleState(ok,juce::dontSendNotification);rememberFeedback=45;rememberButton.setTooltip(ok?u8("Spielart gemerkt. Im Custom Builder platzieren."):u8("Noch keine gehörte Spielart verfügbar. Wiedergabe oder Vorhören starten."));};
+     content.addChildComponent(customView);customView.onClose=[this]{customView.setVisible(false);setDrumView(false);};
+-    builderButton.onClick=[this]{drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);};
++    builderButton.onClick=[this]{helpScroll.setVisible(false);drumsView.setVisible(false);musicBody.setVisible(false);customView.refresh();customView.setVisible(true);customView.toFront(false);resizeForLayout();};
++    setSceneExpanded(sceneExpanded,false);
+     setDrumView(false);
+     updateInterpretationStatus();
+     applyTheme();
+     const int savedW = processor.uiWidth.load();
+     const int restoredW = juce::jlimit (kBaseW / 2, kBaseW * 3, savedW);
+-    setSize (restoredW, juce::roundToInt ((float) restoredW * (float) kBaseH / (float) kBaseW));
++    setSize (restoredW, juce::roundToInt ((float) restoredW * (float) logicalHeight() / (float) kBaseW));
+     sizeReady = true;
+     startTimerHz (30);
+ }
+ 
++int StromscoreEditor::logicalHeight()const
++{return drumsView.isVisible()||customView.isVisible()?std::max(656,kBaseH+(sceneExpanded?60:0)):kBaseH+(sceneExpanded?60:0);}
++void StromscoreEditor::resizeForLayout()
++{
++    const int height=logicalHeight();setResizeLimits(kBaseW/2,height/2,kBaseW*3,height*3);
++    if(auto* c=getConstrainer())c->setFixedAspectRatio(double(kBaseW)/height);
++    if(sizeReady){setSize(getWidth(),juce::roundToInt(float(getWidth())*height/kBaseW));resized();}
++}
++void StromscoreEditor::setSceneExpanded(bool expanded,bool persist)
++{
++    sceneExpanded=expanded;if(persist)StromscoreUiPreferences::instance().setSceneExpanded(expanded);
++    sceneFoldButton.setButtonText(expanded?u8("▾ SZENE / FAHRT"):u8("▸ SZENE / FAHRT"));
++    for(auto* c:std::initializer_list<juce::Component*>{&sceneLabel,&driveLabel,&entryLabel,&lengthLabel,&endLabel,&startLabel,&durLabel,&curveLabel,&sceneButton,&driveButton,&diceButton,&buildBox,&entryBox,&lengthBox,&startBox,&durBox,&curveBox,&hardness})c->setVisible(expanded);
++    resizeForLayout();
++}
++
+ void StromscoreEditor::setDrumView(bool visible)
+ {
++    if(visible)helpScroll.setVisible(false);
+     customView.setVisible(false);musicBody.setVisible(!visible);drumsView.setVisible(visible);
+     drumButton.setButtonText(visible?u8("DRUM SEQ · EDIT"):"DRUM SEQ");
+     drumButton.setToggleState(processor.drums.outputEnabled(),juce::dontSendNotification);
+     if(visible){drumsView.refresh();drumsView.toFront(false);}
++    resizeForLayout();
+ }
+ 
+ void StromscoreEditor::updateInterpretationStatus()
+@@ -1531,7 +1555,9 @@ void StromscoreEditor::timerCallback()
+     const bool wantsDark = processor.uiTheme.load() != 1;
+     if (theme.dark != wantsDark) { theme = wantsDark ? darkTheme() : lightTheme(); applyTheme(); }
+     const int width = processor.uiWidth.load();
+-    if (getWidth() != width) setSize (width, juce::roundToInt ((float) width * kBaseH / kBaseW));
++    if(sceneExpanded!=StromscoreUiPreferences::instance().sceneExpanded())setSceneExpanded(StromscoreUiPreferences::instance().sceneExpanded(),false);
++    const int wantedHeight=juce::roundToInt(float(width)*logicalHeight()/kBaseW);
++    if(getWidth()!=width||getHeight()!=wantedHeight)setSize(width,wantedHeight);
+ 
+     // Akkord-Anzeige
+     const int w = processor.wendung.load();
+@@ -1762,6 +1788,8 @@ void StromscoreEditor::applyTheme()
+     pad.panel = inner; pad.line = theme.line; pad.accent = theme.accent; pad.text = theme.text; pad.dim = theme.dim;
+     chordDisplay.panel = inner; chordDisplay.line = theme.line; chordDisplay.accent = theme.accent; chordDisplay.text = theme.text; chordDisplay.dim = theme.dim;
+     midiDrag.panel = theme.panel; midiDrag.line = theme.line; midiDrag.accent = theme.accent; midiDrag.text = theme.text; midiDrag.dim = theme.dim;
++    sceneFoldButton.setColour(juce::TextButton::buttonColourId,theme.panel);
++    sceneFoldButton.setColour(juce::TextButton::textColourOffId,theme.text);
+     slots.panel = theme.panel; slots.line = theme.line; slots.accent = theme.accent; slots.text = theme.text; slots.dim = theme.dim;
+     for (auto& l : layers) { l.panel = theme.panel; l.line = theme.line; l.accent = theme.accent; l.text = theme.text; l.dim = theme.dim; }
+     drumsView.setPalette(theme.bg,theme.panel,theme.line,theme.accent,theme.text,theme.dim);
+@@ -1858,25 +1886,26 @@ void StromscoreEditor::paint (juce::Graphics& g)
+ 
+     // Szene und Fahrt
+     g.setColour (theme.panel);
+-    g.fillRoundedRectangle (12.0f, 330.0f, (float) W - 24.0f, 84.0f, 8.0f);
++    g.fillRoundedRectangle (12.0f, 330.0f, (float) W - 24.0f, float(sceneExpanded?88:28), 8.0f);
+     g.setColour (theme.line);
+-    g.drawRoundedRectangle (12.5f, 330.5f, (float) W - 25.0f, 83.0f, 8.0f, 1.0f);
+-    g.fillRect (24.0f, 371.5f, (float) W - 48.0f, 1.0f);
++    g.drawRoundedRectangle (12.5f, 330.5f, (float) W - 25.0f, float(sceneExpanded?87:27), 8.0f, 1.0f);
++    if(sceneExpanded)g.fillRect (24.0f, 358.5f, (float) W - 48.0f, 1.0f);
+ }
+ 
+ void StromscoreEditor::resized()
+ {
+     if (sizeReady)
+         processor.uiWidth.store (getWidth());
+-    uiScale = std::min ((float) getWidth() / kBaseW, (float) getHeight() / kBaseH);
++    const int height=logicalHeight();
++    uiScale = std::min ((float) getWidth() / kBaseW, (float) getHeight() / height);
+     content.setTransform (juce::AffineTransform::scale (uiScale));
+-    content.setBounds (0, 0, kBaseW, kBaseH);
++    content.setBounds (0, 0, kBaseW, height);
+     repaint();
+ 
+     const int w = kBaseW;
+-    musicBody.setBounds(0,0,kBaseW,kBaseH);
+-    drumsView.setBounds(0,64,kBaseW,kBaseH-64);
+-    customView.setBounds(0,64,kBaseW,kBaseH-64);
++    musicBody.setBounds(0,0,kBaseW,height);
++    drumsView.setBounds(0,64,kBaseW,height-64);
++    customView.setBounds(0,64,kBaseW,height-64);
+     rememberButton.setBounds(24,80,94,20);builderButton.setBounds(124,80,108,20);
+     // Kopfzeile: CC-Knopf klein links neben dem Look-Schalter
+     helpButton.setBounds (w - 44, 18, 30, 28);
+@@ -1884,7 +1913,7 @@ void StromscoreEditor::resized()
+     const int ccX = std::max (juce::roundToInt (subtitleEnd() + 12.0f + kSymbolW + 14.0f), w - 150 - 8 - 150);
+     ccButton.setBounds (ccX, 18, w - 150 - 8 - ccX, 28);
+     drumButton.setBounds(ccX-134,18,126,28);
+-    helpScroll.setBounds (12, 76, w - 24, kBaseH - 88);
++    helpScroll.setBounds (12, 76, w - 24, height - 88);
+     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
+ 
+     // Stimmungsfeld, darunter Unruhe
+@@ -1923,27 +1952,30 @@ void StromscoreEditor::resized()
+ 
+     // Szene (obere Zeile) und Fahrt (untere Zeile)
+     {
+-        const int y1 = 340, y2 = 381, h = 24;
++        const int y1 = 362, y2 = 390, h = 24;
++        sceneFoldButton.setBounds(22,332,218,24);
+         sceneLabel.setBounds (22, y1, 58, h);
+         sceneButton.setBounds(80,y1,60,h);buildBox.setBounds(144,y1,64,h);
+         entryLabel.setBounds(214,y1,44,h);entryBox.setBounds(256,y1,112,h);
+         diceButton.setBounds(372,y1,82,h);hardness.setBounds(462,y1,110,h);
+         lengthLabel.setBounds(580,y1,36,h);lengthBox.setBounds(616,y1,98,h);
+-        finishButton.setBounds(720,y1,132,h);endLabel.setBounds(0,0,0,0);endBox.setBounds(858,y1,118,h);
++        finishButton.setBounds(720,sceneExpanded?y1:332,132,h);
++        endLabel.setBounds(0,0,0,0);endBox.setBounds(858,sceneExpanded?y1:332,118,h);
+         driveLabel.setBounds(22,y2,54,h);driveButton.setBounds(76,y2,60,h);
+         startLabel.setBounds(144,y2,36,h);startBox.setBounds(180,y2,68,h);
+         durLabel.setBounds(256,y2,40,h);durBox.setBounds(296,y2,68,h);
+         curveLabel.setBounds(372,y2,36,h);curveBox.setBounds(408,y2,116,h);
+         // Match title, M, S and the single lamp of the melody box below exactly.
+         const int melodyX=12+static_cast<int>(stromscore::kMelodie)*197;
+-        sceneStatus.setBounds(536,y2,melodyX+4-536,h);
+-        drumsLabel.setBounds(melodyX+12,y2,88,h);drumMuteButton.setBounds(melodyX+106,y2+2,22,20);
+-        drumSoloButton.setBounds(melodyX+131,y2+2,22,20);drumLamp.setBounds(melodyX+159,y2,18,h);
++        const int drumY=sceneExpanded?y2:332;
++        sceneStatus.setBounds(252,332,sceneExpanded?552:462,h);
++        drumsLabel.setBounds(melodyX+12,drumY,88,h);drumMuteButton.setBounds(melodyX+106,drumY+2,22,20);
++        drumSoloButton.setBounds(melodyX+131,drumY+2,22,20);drumLamp.setBounds(melodyX+159,drumY,18,h);
+     }
+ 
+     // Ebenen
+     for (int i = 0; i < stromscore::kNumLayers; ++i)
+-        layers[i].setBounds (12 + i * 197, 424, 188, kBaseH - 436);
++        layers[i].setBounds (12 + i * 197, 368+(sceneExpanded?60:0), 188, 220);
+     melodyEnabledButton.setBounds(12,90,164,24);
+     if (slots.isVisible()) slots.toFront (false);
+     helpScroll.toFront (false);
+diff --git a/Source/PluginEditor.h b/Source/PluginEditor.h
+index 8c6dd6c3..8c2224cb 100644
+--- a/Source/PluginEditor.h
++++ b/Source/PluginEditor.h
+@@ -416,6 +416,9 @@ public:
+     void paint (juce::Graphics&) override;
+     void resized() override;
+     void setDrumView(bool visible);
++    void setSceneExpanded(bool expanded,bool persist=true);
++    int logicalHeight()const;
++    void resizeForLayout();
+ 
+ private:
+     using APVTS = juce::AudioProcessorValueTreeState;
+@@ -438,7 +441,7 @@ private:
+     void updateSceneStatus();
+     float subtitleEnd() const;
+ 
+-    static constexpr int kBaseW = StromscoreProcessor::kUiWidth, kBaseH = StromscoreProcessor::kUiHeight;
++    static constexpr int kBaseW = StromscoreProcessor::kUiWidth, kBaseH = 600;
+     static constexpr float kSubtitleX = 244.0f, kSymbolW = 64.0f;
+ 
+     StromscoreProcessor& processor;
+@@ -483,6 +486,8 @@ private:
+     SlotPanel slots;
+     std::unique_ptr<APVTS::ComboBoxAttachment> slotAttachment[3 * stromscore::kMaxChords];
+     ChordDisplay chordDisplay;
++    bool sceneExpanded=false;
++    juce::TextButton sceneFoldButton;
+ 
+     LayerView layers[stromscore::kNumLayers];
+     juce::TextButton melodyEnabledButton;
+diff --git a/Source/ScoreEngine.h b/Source/ScoreEngine.h
+index 557e90c4..8f2ca079 100644
+--- a/Source/ScoreEngine.h
++++ b/Source/ScoreEngine.h
+@@ -995,7 +995,7 @@ private:
+ 
+     static constexpr float kKeepRatio = 0.5f;   // so gut muss die laufende Wendung mindestens passen, sonst wird gewechselt
+ 
+-    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1; };
++    struct Active { uint8_t channel, note, out; musicaltime::Tick endTime;execution::Timing timing=execution::Timing::nominal;uint64_t attack=0;bool pedalOwner=false;int8_t pedalOctave=0;bool layerOwner=false,layerAnchor=false; composition::MaterialUse material;bool transitionCarry=false;uint8_t velocity=1;bool independentAccent=false; };
+     composition::PedalPlan independentPedal;
+     void resetLayers(){layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};}
+     std::array<composition::LayerUse,9> layerUses{};int layerHarmony=0,layerGroup=0,lastLayerStage=-1;musicaltime::Tick layerGroupEnd{};bool layerEmission=false;
+@@ -1781,8 +1781,8 @@ private:
+             ?std::min(harmonicEnd,begin+composition::authoredContextBoundary(*source,at-begin)):harmonicEnd;
+     }
+     struct AuthoredMotif {const composition::AuthoredMotifSource* source=nullptr;int base=-1;};
+-    // Scratch only for one read-only nextOnset query. It never survives a
+-    // dispatch, settings change or real motif recording. Generator copies may
++    // Scratch for one read-only nextOnset query or unchanged layer preparation.
++    // It never survives a dispatch, settings change or real motif recording. Generator copies may
+     // not borrow another generator's scratch (preview callers copy the state).
+     struct PlanningQueryMemo {
+         struct Entry {musicaltime::Tick time,begin,end;long long phrase;int output;AuthoredMotif result;};
+@@ -2897,7 +2897,7 @@ private:
+     // Note anschlagen. Mehrere Ausgaenge duerfen auf demselben Kanal liegen: Trifft ein Ton auf einen schon klingenden
+     // gleichen Ton desselben Kanals, wird er im selben Schritt nur verlaengert, sonst neu angeschlagen. Jeder Ausgang
+     // behaelt seinen eigenen Anspruch; erst das Ende des letzten Anspruchs beendet die physische MIDI-Note.
+-    void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false)
++    void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false,bool independentGesture=false)
+     {
+         if(favoriteSwitchAt&&favoriteHandover.roles[o].retireAt&&nowTime>=*favoriteHandover.roles[o].retireAt)return;
+         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
+@@ -2937,7 +2937,7 @@ private:
+         // A newly playable Auto articulation replaces the old long patch of the
+         // same Barry part. Otherwise a held chord/bass can mask the new rhythm
+         // for the rest of an eight-bar field. Manual and other profiles are untouched.
+-        if(cur&&fieldAccompaniment(*cur)&&((o==OutPadShort&&cur->padPattern==PadAuto)
++        if(!independentGesture&&cur&&fieldAccompaniment(*cur)&&((o==OutPadShort&&cur->padPattern==PadAuto)
+             ||(o==OutBassShort&&cur->bassPattern==BassAuto)))
+         {
+             for(int i=0;i<numActive;)
+@@ -2946,13 +2946,14 @@ private:
+                 else ++i;
+         }
+         const bool expressionWasSounding=outputSounding(o);
++        const bool accentClaim=o==OutPadShort&&independentGesture;
+         int own = -1; bool existing = false, sameStep = false, heldPedal=pedalOwner;
+         for (int i = 0; i < numActive; ++i)
+         {
+             const auto& a = active[(size_t) i];
+             if (a.channel != channel || a.note != note) continue;
+             existing = true; sameStep = sameStep || a.attack == dispatchIdentity;heldPedal|=a.pedalOwner||a.layerAnchor||(a.out==o&&a.transitionCarry)||(o==OutBassLong&&a.out==OutBassLong&&bassHandover.boundLong);
+-            if (a.out == o) own = i;
++            if (a.out == o&&a.independentAccent==accentClaim) own = i;
+         }
+         if (own < 0 && numActive >= kMaxActive) return;
+         if (! existing || (! sameStep && ! extendOnly && !heldPedal))
+@@ -2993,6 +2994,7 @@ private:
+         }
+         else active[(size_t) numActive++] = { (uint8_t) channel, (uint8_t) note, (uint8_t) o, endTime, currentTiming, dispatchIdentity, pedalOwner,static_cast<int8_t>(octaveOf(o)),layerEmission,layerAnchor };
+         active[static_cast<size_t>(receiptOwner)].material=receipt.use;
++        active[static_cast<size_t>(receiptOwner)].independentAccent=accentClaim;
+         int performedVelocity=velocity;
+         if(!receipt.physical)for(int i=0;i<numActive;++i)if(i!=receiptOwner&&active[i].channel==channel&&active[i].note==note){performedVelocity=active[i].velocity;break;}
+         if(receipt.physical)for(int i=0;i<numActive;++i)if(active[i].channel==channel&&active[i].note==note)active[i].velocity=static_cast<uint8_t>(velocity);
+@@ -3292,7 +3294,7 @@ private:
+             {
+                 const auto& a=active[static_cast<size_t>(i)];bool wanted=false;
+                 for(int j=0;j<voiced.n;++j)wanted|=a.note==sounding(o,voiced.notes[j]);
+-                if(a.out==o&&!wanted)removeActive(i,offset,out);else ++i;
++                if(a.out==o&&!a.independentAccent&&!wanted)removeActive(i,offset,out);else ++i;
+             }
+         };
+         // A finite-polyphony instrument must not steal a bound common tone when
+@@ -3333,7 +3335,7 @@ private:
+         if(on[kFlaeche])
+         {
+             voiceleading::ChordVoicing played;
+-            for(int i=0;i<numActive&&played.n<6;++i)if(active[static_cast<size_t>(i)].out==o)
++            for(int i=0;i<numActive&&played.n<6;++i)if(active[static_cast<size_t>(i)].out==o&&!active[static_cast<size_t>(i)].independentAccent)
+                 played.notes[played.n++]=active[static_cast<size_t>(i)].note;
+             if(played.n){voiceleading::sort(played);heardHarmony.pad=played;
+                 heardHarmony.root=(s.key+chord.root)%12;heardHarmony.type=chord.type;}
+@@ -3451,9 +3453,9 @@ private:
+             if(best<0)return;t=best;
+         }
+         const int v = (int) (67 + 38 * r) - (second ? 10 : 0);
+-        noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out);
+-        noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out);
+-        if (r >= 0.75f && (!rissRestricted()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out);
++        noteOn (OutPadShort, t, v, time + musicaltime::sixteenth, offset, out,false,false,true);
++        noteOn (OutPadShort, t + 1, v, time + musicaltime::sixteenth, offset, out,false,false,true);
++        if (r >= 0.75f && (!rissRestricted()||extraCustomUnrest(s)>0.f||authoredPitch(c,t+13,s))) noteOn (OutPadShort, t + 13, v - 8, time + musicaltime::sixteenth, offset, out,false,false,true);
+     }
+ 
+     // Preserve the existing accent vocabulary's quantised middle symbol.
+@@ -3836,6 +3838,8 @@ private:
+         if (sceneEnded) return;
+         preparePedal(actual,structural,s,0,out);
+         prepareSequences(actual,s,0,out);prepareFigureEvent(actual,s,0,out);prepareLeadEvent(actual,s,0,out);
++        // Reconstruct known layer destinations before chasing their old claims.
++        if(layerStrategy(s)&&layerHarmony)prepareLayers(actual,s,0,out);
+         prepareBassPhrase(p,s);
+         if (ppq > musicaltime::toQuarters(structural.chordStartTime) + 1e-9)
+             sustained (structural, s, 0, out, true);
+@@ -4457,7 +4461,8 @@ private:
+                     }
+                     break;
+                 case BassPedal:   // Orgelpunkt: liegt (in sustained), bei viel Intensitaet zusaetzlich ein Puls auf den Schlaegen
+-                    if (yBass > 0.6f && beat && time != p.chordStartTime) noteOn (OutBassShort, root, vel - 12, time + musicaltime::sixteenth, offset, out);
++                    // This is an additional pulse of the held pedal, not a change of carrier.
++                    if (yBass > 0.6f && beat && time != p.chordStartTime) noteOn (OutBassShort, root, vel - 12, time + musicaltime::sixteenth, offset, out,false,false,true);
+                     break;
+                 case BassHiNrg:   // Grundton und Oberoktave im Wechsel, sehr aufgewuehlt in Sechzehnteln
+                 {
+diff --git a/Source/UiPreferences.h b/Source/UiPreferences.h
+index 51331ee1..33e102c4 100644
+--- a/Source/UiPreferences.h
++++ b/Source/UiPreferences.h
+@@ -13,6 +13,8 @@ public:
+         settings.setValue("showTooltips",enabled);settings.saveIfNeeded();
+         listeners.call([](Listener& l){l.tooltipPreferenceChanged();});
+     }
++    bool sceneExpanded()const{return settings.getBoolValue("sceneExpanded",false);}
++    void setSceneExpanded(bool expanded){if(expanded==sceneExpanded())return;settings.setValue("sceneExpanded",expanded);settings.saveIfNeeded();}
+     void addListener(Listener* l){listeners.add(l);}
+     void removeListener(Listener* l){listeners.remove(l);}
+     const juce::File& file()const{return settings.getFile();}
