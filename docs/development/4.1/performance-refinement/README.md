@@ -1,7 +1,14 @@
-# Performance Refinement 4.1 – laufender, getrennter Entwicklungsstand
+# Performance Refinement4.1 – abgeschlossen
 
-Basis Runtime a2358685, Performanceaudit e18b409c, Morphingaudit 2cc6bc4a, Goldreferenz600748d. Der installierbare bisherige4.1-Stand und develop/musical-painter-4.1 bleiben unangetastet.
+Runtime **0f95979a**, ausschließlich A2. A1 und der zusätzliche Motivnoten-Scratch wurden nach getrennter Prüfung verworfen; zusätzliche statische Indizes mangels nachgewiesenem Produktionsnutzen nicht eingebaut. Keine musikalische Änderung im installierbaren Build.
 
-A1/A2/A3 werden intern einzeln geprüft. Nur neutrale, tatsächlich wirksame Kandidaten werden im finalen Windows-DEV-Paket verwendet. Vollständige geordnete MIDI-/CC-Ereignisse und musikalische Zustandsprotokolle aus1649 vorhandenen Verläufen plus220 Auditfällen sind die gemeinsame Referenz. Laufzeitmessungen erfolgen uninstrumentiert und ohne gleichzeitige lokale Rechenlast. Keine N01/N02-/U01-Änderung.
+- [Ausführlicher Ergebnisbericht](PERFORMANCE_REFINEMENT.md)
+- [Windows-Abnahme und kurze Testhinweise](WINDOWS_VALIDATION.md)
+- [Windows-x64-VST3-DEV direkt herunterladen](https://github.com/StromschlagProductions/Stromscore-vst/raw/refs/heads/develop/musical-painter-4.1-performance-refinement/docs/development/4.1/performance-refinement/windows/Stromscore-v4.1-DEV-0f95979-Windows-VST3.zip)
+- [Getrennte Morphing-Versuche](https://github.com/StromschlagProductions/Stromscore-vst/blob/experiment/musical-painter-4.1-morphing-refinement/docs/research/musical-painter-morphing-refinement/ERGEBNISSE.md)
 
-Musikalische Versuche B1/B2 bleiben ausschließlich auf experiment/musical-painter-4.1-morphing-refinement. Keine Vermischung.
+1869/1869 geordnete MIDI-/CC- und Zustandsvergleiche der endgültigen Fassung identisch zur aktuellen4.1;36/36 vorhandene SMF-Dateireferenzen identisch. Windows86/86, LIVE9/9, pluginval Strictness8 und Paketprüfung bestanden.
+
+Wiederholte uninstrumentierte Messungen und feste-CPU-Kontrollen belegen Einsparungen in den belasteten Laufzeitpfaden. Startlast und seltene hohe Linux-Ausreißer bleiben ausdrücklich dokumentierte Grenzen. Keine allgemeine Deadlinegarantie.
+
+Die zuvor installierbare4.1, develop/musical-painter-4.1,600748d und das offizielle Release4.0 bleiben unangetastet. Alle erfolglosen Kandidaten, Rohmessungen, Referenzhashes und Werkzeuge bleiben gesichert. Nach Abschluss keine weitere Entwicklung ohne Auftrag.

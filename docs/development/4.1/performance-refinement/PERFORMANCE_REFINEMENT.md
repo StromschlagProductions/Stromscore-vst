@@ -117,6 +117,10 @@ Branch `experiment/musical-painter-4.1-morphing-refinement`, Abschlussabgleich46
 
 Barry-Phasenerhalt separat:219/220 Auditverläufe bytegleich, nur der dokumentierte diagonale q52-Fall ändert sich. Beide abgenommenen direkten Barry-Referenzen sowie andere Profile/CUSTOM bleiben gleich. **Keiner dieser musikalischen Versuche ist im A2-Windowsbuild enthalten.** Bericht und Hörbelege: `docs/research/musical-painter-morphing-refinement/ERGEBNISSE.md` auf dem experimentellen Branch.
 
+## Erfolgreiche Windows-Abnahme
+
+Der reguläre DEV-Workflow48502840785 für Runtime0f95979a ist erfolgreich:86/86 Windows-Funktionstests,9/9 tatsächliche bidirektionale LIVE-Prüfgruppen, pluginval Strictness8 mit SUCCESS, Versions-/Paketprüfung bestanden. Das heruntergeladene Installations-ZIP wurde erneut geprüft; native Sourcebaum-Metadaten und Artefaktdigests stimmen. Details, SHA256 und Download: [WINDOWS_VALIDATION.md](WINDOWS_VALIDATION.md). Vollständige Protokolle sind dauerhaft archiviert. Kein B1/B2-Code im Paket.
+
 ## Reproduktion und Sicherung
 
 `tools/build_variant.py` erstellt eingefrorene Source-Werkzeuge; `BUILD_*.json` dokumentiert Source-/Binärhashes, Compilerargumente und ausgeschlossene alte Produktobjekte. `tools/verify_variant.py` vergleicht Referenzen ohne Notenfilter oder Toleranzerweiterung. `tools/measure.py` enthält sämtliche unveränderten Eingaben und Wiederholungsreihenfolgen. Erfolgreiche Rohreferenzen werden wiederverwendet; Kandidatenhashes und Vergleichsergebnisse sind vollständig gespeichert. Verworfene Source-Overlays und deren Daten werden nicht als Runtime aktiviert.

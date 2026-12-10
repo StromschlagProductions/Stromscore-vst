@@ -1,0 +1,40 @@
+{
+  "runtime_commit": "0f95979abe6eb6558b0875a0112663940c649201",
+  "source_tree": "131617351cfc6c826e081bb8569faa39503a1ff4",
+  "run_id": 48502840785,
+  "run_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48502840785",
+  "conclusion": "success",
+  "windows_tests": 86,
+  "windows_failures": 0,
+  "live_groups": 9,
+  "pluginval_strictness": 8,
+  "pluginval_success": true,
+  "package_sha256": "b42adc7fd1e771e068d13727fb9c7c5a2ee061a2e328cf3b055d4b09031629b2",
+  "package": "Stromscore-v4.1-DEV-0f95979-Windows-VST3.zip",
+  "artifact_download": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48502840785/artifacts/16384477133",
+  "artifacts": [
+    {
+      "artifact_id": 16384477133,
+      "sha256": "5a341b2a9c858b5219fde609f4aa8745496096cec90466005d4a5cef27787d19",
+      "bytes": 3611291,
+      "github_digest": "sha256:5a341b2a9c858b5219fde609f4aa8745496096cec90466005d4a5cef27787d19",
+      "download_method": "Authenticated GitHub connector, then materialized file reference."
+    },
+    {
+      "artifact_id": 16385467806,
+      "sha256": "bcc7e76a7f046486d8e21d5a2507f2081d8f1c978d67f68247f38d9335c3509e",
+      "bytes": 1458057,
+      "github_digest": "sha256:bcc7e76a7f046486d8e21d5a2507f2081d8f1c978d67f68247f38d9335c3509e",
+      "download_method": "Authenticated GitHub connector, then materialized file reference."
+    },
+    {
+      "artifact_id": 16385321970,
+      "sha256": "9bf4035c323d2fe1b1d463d3557fe3741a3857890747c7ef3dfe722425e9d843",
+      "bytes": 2404,
+      "github_digest": "sha256:9bf4035c323d2fe1b1d463d3557fe3741a3857890747c7ef3dfe722425e9d843",
+      "download_method": "Authenticated GitHub connector, then materialized file reference."
+    }
+  ],
+  "official_release_created": false,
+  "tag_created": false
+}
