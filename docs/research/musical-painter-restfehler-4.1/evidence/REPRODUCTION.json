@@ -15,7 +15,8 @@
       "block 256",
       "target 691200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s0-p8-z1-seed23-b64-j0",
@@ -33,7 +34,8 @@
       "block 256",
       "target 691200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s1-p5-z0-seed23-b64-j0",
@@ -51,7 +53,8 @@
       "block 256",
       "target 1468800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s1-p8-z0-seed23-b64-j0",
@@ -73,7 +76,8 @@
       "target 3571200",
       "target 6336000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s3-p5-z0-seed23-b64-j0",
@@ -91,7 +95,8 @@
       "block 256",
       "target 374400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s3-p6-z0-seed23-b64-j0",
@@ -109,7 +114,8 @@
       "block 256",
       "target 1728000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s3-p6-z0.5-seed23-b64-j0",
@@ -127,7 +133,8 @@
       "block 256",
       "target 1728000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s3-p6-z1-seed23-b64-j0",
@@ -145,7 +152,8 @@
       "block 256",
       "target 1728000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s4-p6-z0-seed23-b64-j0",
@@ -163,7 +171,8 @@
       "block 256",
       "target 1641600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s4-p7-z0.5-seed23-b64-j0",
@@ -181,7 +190,8 @@
       "block 256",
       "target 1180800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s4-p6-z1-seed23-b64-j0",
@@ -199,7 +209,8 @@
       "block 256",
       "target 1641600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s4-p7-z1-seed23-b64-j0",
@@ -217,7 +228,8 @@
       "block 256",
       "target 1180800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s8-p8-z0-seed23-b64-j0",
@@ -235,7 +247,8 @@
       "block 256",
       "target 7257600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s8-p8-z0.5-seed23-b64-j0",
@@ -253,7 +266,8 @@
       "block 256",
       "target 7257600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s8-p8-z1-seed23-b64-j0",
@@ -271,7 +285,8 @@
       "block 256",
       "target 7257600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s9-p6-z0.5-seed23-b64-j0",
@@ -289,7 +304,8 @@
       "block 256",
       "target 1785600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s9-p6-z1-seed23-b64-j0",
@@ -307,7 +323,8 @@
       "block 256",
       "target 1785600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s11-p5-z0.5-seed23-b64-j0",
@@ -325,7 +342,8 @@
       "block 256",
       "target 835200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s11-p5-z1-seed23-b64-j0",
@@ -343,7 +361,8 @@
       "block 256",
       "target 835200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "reference-s11-p6-z1-seed23-b64-j0",
@@ -361,7 +380,8 @@
       "block 256",
       "target 6537600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.1-p9-seed23",
@@ -379,7 +399,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.25-p9-seed23",
@@ -397,7 +418,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.6-p7-seed7",
@@ -415,7 +437,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.6-p7-seed23",
@@ -433,7 +456,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.6-p9-seed7",
@@ -451,7 +475,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.6-p9-seed23",
@@ -469,7 +494,8 @@
       "block 256",
       "target 662400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.79-p7-seed23",
@@ -487,7 +513,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.79-p9-seed7",
@@ -505,7 +532,8 @@
       "block 256",
       "target 662400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.8-p7-seed23",
@@ -523,7 +551,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.8-p9-seed7",
@@ -541,7 +570,8 @@
       "block 256",
       "target 662400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.85-p7-seed23",
@@ -559,7 +589,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.9-p7-seed23",
@@ -577,7 +608,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.9-p9-seed23",
@@ -595,7 +627,8 @@
       "block 256",
       "target 316800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.95-p7-seed23",
@@ -613,7 +646,8 @@
       "block 256",
       "target 1209600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.95-p9-seed7",
@@ -632,7 +666,8 @@
       "target 1094400",
       "target 2275200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s0-z0.95-p9-seed23",
@@ -650,7 +685,8 @@
       "block 256",
       "target 316800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s0-z0-p9",
@@ -668,7 +704,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s0-z0.5-p9",
@@ -686,7 +723,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s0-z1-p9",
@@ -704,7 +742,8 @@
       "block 256",
       "target 316800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "transport-s0-z1-continue",
@@ -725,7 +764,8 @@
       "section 1 32 0 -1 -1",
       "section 32 32 1 -1 -1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "transport-s0-z1-restart",
@@ -747,7 +787,8 @@
       "section 1 0 0 -1 -1",
       "section 32 0 1 -1 -1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "cc-switch-s0",
@@ -770,7 +811,8 @@
       "section 16 16 1 -1 -1",
       "section 16 32 1 -1 1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s1-z0.25-p9-seed23",
@@ -788,7 +830,8 @@
       "block 256",
       "target 1267200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s1-z1-p9",
@@ -806,7 +849,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "transport-s1-z0-continue",
@@ -827,7 +871,8 @@
       "section 1 32 0 -1 -1",
       "section 32 32 1 -1 -1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.1-p9-seed7",
@@ -845,7 +890,8 @@
       "block 256",
       "target 374400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.6-p9-seed7",
@@ -863,7 +909,8 @@
       "block 256",
       "target 604800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.6-p9-seed23",
@@ -882,7 +929,8 @@
       "target 518400",
       "target 604800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.79-p9-seed7",
@@ -900,7 +948,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.8-p9-seed7",
@@ -919,7 +968,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.85-p9-seed7",
@@ -938,7 +988,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.9-p7-seed7",
@@ -956,7 +1007,8 @@
       "block 256",
       "target 2649600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.9-p9-seed7",
@@ -975,7 +1027,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.95-p7-seed7",
@@ -993,7 +1046,8 @@
       "block 256",
       "target 2649600"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s2-z0.95-p9-seed7",
@@ -1012,7 +1066,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s3-z0.6-p9-seed7",
@@ -1030,7 +1085,8 @@
       "block 256",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.1-p7-seed7",
@@ -1048,7 +1104,8 @@
       "block 256",
       "target 1123200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.1-p7-seed23",
@@ -1067,7 +1124,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.1-p9-seed7",
@@ -1085,7 +1143,8 @@
       "block 256",
       "target 403200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.1-p9-seed23",
@@ -1103,7 +1162,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.25-p7-seed7",
@@ -1122,7 +1182,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.25-p9-seed7",
@@ -1140,7 +1201,8 @@
       "block 256",
       "target 403200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.6-p7-seed7",
@@ -1159,7 +1221,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.6-p9-seed7",
@@ -1178,7 +1241,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.6-p9-seed23",
@@ -1197,7 +1261,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.79-p7-seed7",
@@ -1216,7 +1281,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.79-p9-seed7",
@@ -1235,7 +1301,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.79-p9-seed23",
@@ -1253,7 +1320,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.8-p7-seed7",
@@ -1272,7 +1340,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.8-p9-seed7",
@@ -1291,7 +1360,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.8-p9-seed23",
@@ -1309,7 +1379,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.85-p7-seed7",
@@ -1328,7 +1399,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.85-p9-seed7",
@@ -1347,7 +1419,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.85-p9-seed23",
@@ -1365,7 +1438,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.9-p7-seed7",
@@ -1384,7 +1458,8 @@
       "target 1123200",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.9-p9-seed7",
@@ -1403,7 +1478,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.9-p9-seed23",
@@ -1421,7 +1497,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.95-p9-seed7",
@@ -1440,7 +1517,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s8-z0.95-p9-seed23",
@@ -1458,7 +1536,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s8-z0-p9",
@@ -1476,7 +1555,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s8-z0.5-p9",
@@ -1495,7 +1575,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s8-z1-p9",
@@ -1514,7 +1595,8 @@
       "target 432000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "transport-s8-z0-restart",
@@ -1536,7 +1618,8 @@
       "section 1 0 0 -1 -1",
       "section 32 0 1 -1 -1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "transport-s8-z1-restart",
@@ -1558,7 +1641,8 @@
       "section 1 0 0 -1 -1",
       "section 32 0 1 -1 -1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "cc-switch-s8",
@@ -1581,7 +1665,8 @@
       "section 16 16 1 -1 -1",
       "section 16 32 1 -1 1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.1-p7-seed7",
@@ -1600,7 +1685,8 @@
       "target 2678400",
       "target 2966400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.1-p7-seed23",
@@ -1618,7 +1704,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.1-p9-seed7",
@@ -1636,7 +1723,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.25-p7-seed7",
@@ -1654,7 +1742,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.25-p9-seed23",
@@ -1672,7 +1761,8 @@
       "block 256",
       "target 979200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.6-p7-seed7",
@@ -1690,7 +1780,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.6-p9-seed7",
@@ -1708,7 +1799,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.79-p7-seed7",
@@ -1726,7 +1818,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.79-p9-seed7",
@@ -1744,7 +1837,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.8-p7-seed7",
@@ -1762,7 +1856,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.8-p9-seed7",
@@ -1780,7 +1875,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.85-p7-seed7",
@@ -1798,7 +1894,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.85-p9-seed7",
@@ -1816,7 +1913,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.9-p7-seed7",
@@ -1834,7 +1932,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.9-p9-seed7",
@@ -1852,7 +1951,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.95-p7-seed7",
@@ -1870,7 +1970,8 @@
       "block 256",
       "target 2678400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s9-z0.95-p9-seed7",
@@ -1888,7 +1989,8 @@
       "block 256",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s9-z0-p9",
@@ -1906,7 +2008,8 @@
       "block 256",
       "target 1094400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "host-s9-b64-sr44100-key0",
@@ -1928,7 +2031,8 @@
       "sr 44100",
       "bpm 100"
     ],
-    "trace_binary": "probe-host"
+    "trace_binary": "probe-host",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "host-s9-b64-sr48000-key0",
@@ -1948,7 +2052,8 @@
       "param swing 0.27",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "host-s9-b127-sr48000-key0",
@@ -1968,7 +2073,8 @@
       "param swing 0.27",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "manual-s9-m1",
@@ -1991,7 +2097,8 @@
       "param melodie 0",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "cc-switch-s9",
@@ -2015,7 +2122,8 @@
       "section 16 16 1 -1 -1",
       "section 16 32 1 -1 1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.1-p7-seed23",
@@ -2033,7 +2141,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.6-p7-seed7",
@@ -2051,7 +2160,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.6-p7-seed23",
@@ -2069,7 +2179,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.79-p7-seed7",
@@ -2087,7 +2198,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.79-p7-seed23",
@@ -2105,7 +2217,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.8-p7-seed7",
@@ -2123,7 +2236,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.8-p7-seed23",
@@ -2141,7 +2255,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.85-p7-seed7",
@@ -2159,7 +2274,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.85-p7-seed23",
@@ -2177,7 +2293,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.85-p9-seed7",
@@ -2196,7 +2313,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.85-p9-seed23",
@@ -2214,7 +2332,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.9-p7-seed7",
@@ -2232,7 +2351,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.9-p7-seed23",
@@ -2250,7 +2370,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.9-p9-seed7",
@@ -2269,7 +2390,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.9-p9-seed23",
@@ -2287,7 +2409,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.95-p7-seed7",
@@ -2305,7 +2428,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.95-p7-seed23",
@@ -2323,7 +2447,8 @@
       "block 256",
       "target 1296000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.95-p9-seed7",
@@ -2342,7 +2467,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "full-unrest-s11-z0.95-p9-seed23",
@@ -2360,7 +2486,8 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "unavailable-s11-z1-p9",
@@ -2379,7 +2506,8 @@
       "target 864000",
       "target 1670400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "host-s11-b64-sr44100-key0",
@@ -2401,7 +2529,8 @@
       "sr 44100",
       "bpm 100"
     ],
-    "trace_binary": "probe-host"
+    "trace_binary": "probe-host",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "host-s11-b64-sr48000-key0",
@@ -2421,7 +2550,8 @@
       "param swing 0.27",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "host-s11-b127-sr48000-key0",
@@ -2441,7 +2571,8 @@
       "param swing 0.27",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "cc-switch-s11",
@@ -2463,7 +2594,8 @@
       "section 16 16 1 -1 -1",
       "section 16 32 1 -1 1"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-no-lead-s1",
@@ -2483,7 +2615,8 @@
       "param motiv 0",
       "target 1728000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s1-k6",
@@ -2502,7 +2635,8 @@
       "param key 6",
       "target 1382400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s1-k7",
@@ -2521,7 +2655,8 @@
       "param key 7",
       "target 1382400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s1-k8",
@@ -2540,7 +2675,8 @@
       "param key 8",
       "target 1382400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s1-k9",
@@ -2559,7 +2695,8 @@
       "param key 9",
       "target 1382400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s1-k11",
@@ -2578,7 +2715,8 @@
       "param key 11",
       "target 1382400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k0",
@@ -2597,7 +2735,8 @@
       "param key 0",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k1",
@@ -2617,7 +2756,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k2",
@@ -2637,7 +2777,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k3",
@@ -2657,7 +2798,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k4",
@@ -2677,7 +2819,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k5",
@@ -2697,7 +2840,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k6",
@@ -2716,7 +2860,8 @@
       "param key 6",
       "target 288000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k7",
@@ -2736,7 +2881,8 @@
       "target 288000",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k8",
@@ -2755,7 +2901,8 @@
       "param key 8",
       "target 288000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k9",
@@ -2774,7 +2921,8 @@
       "param key 9",
       "target 604800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s2-k11",
@@ -2793,7 +2941,8 @@
       "param key 11",
       "target 604800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s3-k5",
@@ -2812,7 +2961,8 @@
       "param key 5",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s3-k8",
@@ -2831,7 +2981,8 @@
       "param key 8",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s3-k9",
@@ -2850,7 +3001,8 @@
       "param key 9",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s3-k10",
@@ -2869,7 +3021,8 @@
       "param key 10",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s4-k8",
@@ -2888,7 +3041,8 @@
       "param key 8",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-no-lead-s8",
@@ -2910,7 +3064,8 @@
       "target 3110400",
       "target 3456000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-shared-s8",
@@ -2935,7 +3090,8 @@
       "param kanal9 7",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-pattern-s8-1",
@@ -2957,7 +3113,8 @@
       "param arpRate 1",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-pattern-s8-2",
@@ -2979,7 +3136,8 @@
       "param arpRate 2",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-pattern-s8-3",
@@ -3001,7 +3159,8 @@
       "param arpRate 3",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k0",
@@ -3021,7 +3180,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k1",
@@ -3041,7 +3201,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k2",
@@ -3061,7 +3222,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k3",
@@ -3081,7 +3243,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k4",
@@ -3101,7 +3264,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k5",
@@ -3121,7 +3285,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k6",
@@ -3141,7 +3306,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k7",
@@ -3161,7 +3327,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k8",
@@ -3181,7 +3348,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k9",
@@ -3201,7 +3369,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k10",
@@ -3221,7 +3390,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s8-k11",
@@ -3241,7 +3411,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-no-lead-s9",
@@ -3263,7 +3434,8 @@
       "target 2764800",
       "target 3110400"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k0",
@@ -3282,7 +3454,8 @@
       "param key 0",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k1",
@@ -3301,7 +3474,8 @@
       "param key 1",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k2",
@@ -3320,7 +3494,8 @@
       "param key 2",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k4",
@@ -3339,7 +3514,8 @@
       "param key 4",
       "target 892800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k5",
@@ -3358,7 +3534,8 @@
       "param key 5",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k6",
@@ -3377,7 +3554,8 @@
       "param key 6",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k7",
@@ -3396,7 +3574,8 @@
       "param key 7",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k8",
@@ -3415,7 +3594,8 @@
       "param key 8",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k9",
@@ -3435,7 +3615,8 @@
       "target 892800",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k10",
@@ -3454,7 +3635,8 @@
       "param key 10",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s9-k11",
@@ -3473,7 +3655,8 @@
       "param key 11",
       "target 1612800"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-no-lead-s11",
@@ -3495,7 +3678,8 @@
       "target 3110400",
       "target 3456000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-shared-s11",
@@ -3520,7 +3704,8 @@
       "param kanal9 7",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-pattern-s11-1",
@@ -3542,7 +3727,8 @@
       "param arpRate 1",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-pattern-s11-2",
@@ -3564,7 +3750,8 @@
       "param arpRate 2",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-pattern-s11-3",
@@ -3586,7 +3773,8 @@
       "param arpRate 3",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k0",
@@ -3606,7 +3794,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k1",
@@ -3626,7 +3815,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k2",
@@ -3646,7 +3836,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k3",
@@ -3666,7 +3857,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k4",
@@ -3686,7 +3878,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k5",
@@ -3706,7 +3899,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k6",
@@ -3726,7 +3920,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k7",
@@ -3746,7 +3941,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k8",
@@ -3766,7 +3962,8 @@
       "target 403200",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k9",
@@ -3785,7 +3982,8 @@
       "param key 9",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k10",
@@ -3804,7 +4002,8 @@
       "param key 10",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "supp-transpose-s11-k11",
@@ -3823,7 +4022,8 @@
       "param key 11",
       "target 403200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "special-unavailable-drums-s8",
@@ -3841,7 +4041,8 @@
       "block 256",
       "target 115200"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   },
   {
     "id": "special-unavailable-drums-s11",
@@ -3859,6 +4060,7 @@
       "block 256",
       "target 864000"
     ],
-    "trace_binary": "probe"
+    "trace_binary": "probe",
+    "ordered_note_stream_equal": true
   }
 ]

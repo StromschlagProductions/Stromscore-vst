@@ -1,0 +1,72 @@
+{
+  "source": "a2358685",
+  "original": "600748dc9e5523583a2e1b0a39c8902a7665eb14",
+  "cases": 202,
+  "events": 271,
+  "roles": {
+    "GS": 260,
+    "HM": 11
+  },
+  "ordered_actual_note_parity_cases": 202,
+  "all_on_from_morph_reconciliation": true,
+  "all_attempts_forced": true,
+  "all_planned_positive_remainder": true,
+  "types": {
+    "N01_DIALOGUE_RETIREMENT": {
+      "events": 248,
+      "cases": 190,
+      "roles": {
+        "GS": 248
+      },
+      "profiles": {
+        "Neutral": 26,
+        "John Barry": 8,
+        "John Williams": 9,
+        "Ennio Morricone": 5,
+        "X-MAS": 38,
+        "Cinematic Americana": 57,
+        "Bernard Herrmann": 32,
+        "Howard Shore": 73
+      },
+      "planned_remaining_ticks": {
+        "min": 240,
+        "median": 240.0,
+        "max": 11760
+      },
+      "time_to_next_same_channel_on_seconds": {
+        "median": 2.4,
+        "maximum": 38.4,
+        "censored_without_next_on": 15,
+        "warning": "Describes subsequent output, not proof that this whole pause was caused by the zero gate. Shared channels do not identify a role."
+      },
+      "solution_id": "S01"
+    },
+    "N02_ACTIVITY_RETIREMENT": {
+      "events": 23,
+      "cases": 13,
+      "roles": {
+        "HM": 11,
+        "GS": 12
+      },
+      "profiles": {
+        "John Barry": 7,
+        "Howard Shore": 8,
+        "X-MAS": 5,
+        "Cinematic Americana": 3
+      },
+      "planned_remaining_ticks": {
+        "min": 240,
+        "median": 3840,
+        "max": 6000
+      },
+      "time_to_next_same_channel_on_seconds": {
+        "median": 2.4,
+        "maximum": 9.6,
+        "censored_without_next_on": 3,
+        "warning": "Describes subsequent output, not proof that this whole pause was caused by the zero gate. Shared channels do not identify a role."
+      },
+      "solution_id": "S02"
+    }
+  },
+  "implementation": false
+}

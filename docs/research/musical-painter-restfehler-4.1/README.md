@@ -6,4 +6,17 @@ Auftrag: Ursachen und musikalische Auswirkungen der verbliebenen 271 physischen 
 
 Wiederverwendete Grundlage: `docs/development/4.1/musical-painter/REMAINING_NULL_GATES.json`, die 202 betroffenen tatsächlichen Prozessoraufnahmen aus 1.649 Fällen, private Ursachenproben und ursprüngliche Tests. Neue Instrumentierung findet ausschließlich in privaten eingefrorenen Headerkopien eines eigenständigen Offline-Diagnoseprogramms statt. Dessen Noten werden gegen die bereits vorhandenen tatsächlichen Prozessoraufnahmen geprüft. Kein geändertes Plugin wird gebaut.
 
-Branch: `research/musical-painter-4.1-null-gates`. Produkt-/Referenzbranches bleiben unverändert. Untersuchung läuft.
+Branch: `research/musical-painter-4.1-null-gates`. Produkt-/Referenzbranches bleiben unverändert. Untersuchung abgeschlossen. Keine Produktkorrektur implementiert.
+
+
+- [Vollständiger Ergebnisbericht](REPORT.md).
+- [Veraltete Testerwartungen: Begründung und Kontrollfälle](TEST_EXPECTATIONS.md).
+- [Alle271 Ereignisse als CSV](FINDINGS.csv), [vollständige Einzelbefunde](FINDINGS.json), [Zusammenfassung](SUMMARY.json).
+- [Konkrete Lösungsvorschläge mit Nutzen und Risiko](SOLUTION_OPTIONS.json).
+- [Reproduktion, Werkzeuge und Beweisgrenzen](REPRODUCE.md).
+
+**202/202 geordnete Notenströme entsprechen den vorhandenen tatsächlichen Prozessoraufnahmen.** 248 GS-Ersatzartikulationen enden durch die bestehende Dialogentscheidung;23 weitere (12 GS/11 HM) durch abschaltende Rollenaktivierung. Die271 Vorkommen sind vollständig kausal zugeordnet. Eine sichere pauschale Reparatur wird daraus nicht behauptet.
+
+Die fünf untersuchten alten Oracle-Probleme verwechseln neue Aufführung und bekannte absolute Zielposition.272 zusätzliche bekannte Seek-Kontrollen je Referenz stimmen exakt; Beobachtungen von600748d und a235868 sind identisch. Ursprüngliche Tests unverändert, keine künstliche grüne Gesamtsuite.
+
+U01 bleibt Ausschlusskriterium. Produktbranches, Source/Data/GUI/Tests, Version und vorhandener Windows-Build bleiben unangetastet. Kein Plugin-Build, Release oder neues Feature.

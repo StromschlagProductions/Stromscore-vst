@@ -1,0 +1,2022 @@
+[
+  {
+    "case": "reference-s0-p8-z0.5-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3a316e83f672667ca27e83504a7ae911df84cd21041e91024948c069343d0468",
+    "final_gzip_sha256": "178d3d807e4f53129f40ed80c656e7e1a6ed6faacf7a8ee10474bdf5f748dc05",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s0-p8-z0.5-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s0-p8-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "a586941599c8020521bd0f78b486a002c4437d67d521ceffaf942fc1e4698146",
+    "final_gzip_sha256": "d2eb6e8b139800cc2bef4ec4fa767d4dd554fc2468e4e1a0e80f1c013e4b8862",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s0-p8-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s1-p5-z0-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "be352e82dca82315fa925dfc89be6f8a2151250034795776029a08b0ba96e787",
+    "final_gzip_sha256": "f26f9e9a4de689e024df2eda0ae3e5d02ebbb1a03850484a2aeceae48a75f6e0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s1-p5-z0-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s1-p8-z0-seed23-b64-j0",
+    "events": 5,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "831b77a375738f6eacef75805f4240e8ebbe8acbb664beea41bb485d9d2a511c",
+    "final_gzip_sha256": "7251e6ef8c502289083df95a124a437abae1f6cfca50ee80cb2c1c10769335c3",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s1-p8-z0-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s3-p5-z0-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ede24d7b99b21f183f18752ec6749c2f94bb778ebca4dde188c7aaf5c5f5309a",
+    "final_gzip_sha256": "e21556f1cdc4558f9214c9f1880cc1e223d53ecce7a364bf521754526fb51f1c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s3-p5-z0-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s3-p6-z0-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "0a0ce3b7e6ce40dfec8a43fbb42121cc9656330f227366d2c1f2fba3950ddc9a",
+    "final_gzip_sha256": "4275593a477c582e640fc0e82ac50de2d705a07ac1faf0239f01d9edc56ea09b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s3-p6-z0-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s3-p6-z0.5-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "4485e4c37c8e82ebfcde1fb9bd4f2a7c7128f44e18243f4674280f1ccb6e8b5a",
+    "final_gzip_sha256": "0c61e7da739299ed9def3f859599b2b43cc5bdfabfc67f279f716a44cce73837",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s3-p6-z0.5-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s3-p6-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1f2e5a20f798dbb336b3f23b407963cbc4c6519ad793c8fd454f334d0aec9446",
+    "final_gzip_sha256": "bf8774a1ba05a32f0d40dcabcf5fc6bdb76b62375c2df812eb1990a29eeeed7d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s3-p6-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s4-p6-z0-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "cbe3d3971509a268ea21d8a54b12699b74acc04ef7c79b19234608ac291b6b43",
+    "final_gzip_sha256": "f2ef42956e82c7318b3f7b16d3eb3997d499fe8218ef4475ad59c6b488df0dd9",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s4-p6-z0-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s4-p7-z0.5-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ab7e1fa47cdb268f94652b34b2c9758925253c102213ddb07d5be1a3e26692ba",
+    "final_gzip_sha256": "622aecd91ab37f45b22e8ade792ad4206eda319eb38067c3efae1ffea9926842",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s4-p7-z0.5-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s4-p6-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6617bc1d3593ea1c5a139e3f355b97e03adc7915b673ed6608c259208699f42b",
+    "final_gzip_sha256": "c6929173e83c1347d2bf57b17cc3a28c4a511859f6ca4b2488c3efca9d3bb8a7",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s4-p6-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s4-p7-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e398310c4aacffa0f6b5af772c55815bd5f388bb9064b41db757f475a70e37eb",
+    "final_gzip_sha256": "a1ec14b561f9297fb3680087ff5d64de18e4db7946e700c3ec2fd1bd7bda588b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s4-p7-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s8-p8-z0-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "43fed5e5e77bfc726f00d7da121777aecb816fc98b559b1ee5f52d073c3c258e",
+    "final_gzip_sha256": "e04aeab195b1abd8b5204ace589c65cb099bd4146a557a24ba4765cdb8ab5f3c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s8-p8-z0-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s8-p8-z0.5-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "279e886a3f761fa65e1c612a52ed170aa278b291475c38962da1f031df7ebaec",
+    "final_gzip_sha256": "ef615d08865192acac022c4f66ebe4277a00d54730bbbb01d542a82892b27e0c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s8-p8-z0.5-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s8-p8-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "16fa33064871a080a33ca30746967e7744d0e00e0955ae57d06f51310116f680",
+    "final_gzip_sha256": "99578b0dd948c571094333ef81194bfc28adeb8eeb0a0d9b28ddc1ce0efa6107",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s8-p8-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s9-p6-z0.5-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "0c355c224ff5585e1e2cdbb7b88026d042edeec24bc3fb2dbceb6738654b65ad",
+    "final_gzip_sha256": "b181344f49f2faa3a500c5939897bf11aef958c054982c846e81d6d0da2e32b2",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s9-p6-z0.5-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s9-p6-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d9a4debad08e03f40dd5a0b61dbf1e65f0108b9c47e84271e269965d468a3b8e",
+    "final_gzip_sha256": "c11c3b1ac171eb8e5e9c45e92de996209c59363548172c3b66a14138cac65a52",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s9-p6-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s11-p5-z0.5-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "5da6a956ac13bb91f37d4e09d0fa743089df3a1b2003a1393a57dd544c2106a8",
+    "final_gzip_sha256": "5700ad04a6a6652f1dc0f43765c5b4afef8a0b3cca1d937fa9a63a09cfa537a1",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s11-p5-z0.5-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s11-p5-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "7d926925541b630bb24f959d2ba937413b58b3d8c2d29520fbf597c2e172046b",
+    "final_gzip_sha256": "57a25434fc259d83ba0c70d9196599acb3820464cb9a1ddcd08e3f8502f6102f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s11-p5-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "reference-s11-p6-z1-seed23-b64-j0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "838960b914ac8c407d000c93567aaa3d690f60273e43ae7e54c46d751946656a",
+    "final_gzip_sha256": "247b6915d7496228aa49eec549117915f0d72baf5447310913da0b1972973112",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/reference-s11-p6-z1-seed23-b64-j0/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.1-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8fe7fc7f0a8ed0cbec7f00d805134a3fa916f7052b5b963696547b63a90a2423",
+    "final_gzip_sha256": "3a6ecbaeb61dd965ebe00812513de699715604e2a6c97e7f0c7c947953af651d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.1-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.25-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "926c8b769a05e92dcd413b34345eb0bb6b873a10649363897321904b51c332ab",
+    "final_gzip_sha256": "cf90f995f0bf39b70389615324cb99104430fdacd928b42c6edfd20678a16641",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.25-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.6-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "08dafe4d206a2a2e84af521cb0e494f8f3e2190fb9b9f7c97ffb74547a87c2cd",
+    "final_gzip_sha256": "e45215d67c24895e7acdbf7c59bfb7111faff2a3c4b8813e3e16b53277ad56d5",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.6-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.6-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "fe08d9de6394419666f861ee64fc867643edff29ee6acc533d2996940809ea69",
+    "final_gzip_sha256": "02c845890b764c9b3eb3e708594570c04204540d528625ce135beb3c39d63cd0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.6-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.6-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "27d12082a42cb04448a9c18e6a0dd09060c9e3ed53940f1bdd84d4040545c70d",
+    "final_gzip_sha256": "5d3799b8148a2406404284b9860138f462e965bd406470e0050986c9197833bf",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.6-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.6-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "458b01f8c3676daa75f96f3a95ee433bdc102a7c0da068a8590c714f50f3b95c",
+    "final_gzip_sha256": "fd7d1d0554d5cb32e8368c6ab515bc400b474e97f86dd6b7017f3d3d1330dd9b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.6-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.79-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "9d9dfa358e6fb919ff5b53368f49f1cbfb65e789d0c1c7380a55841f935070cb",
+    "final_gzip_sha256": "8a545cfb15808f66ef2a0c8ca30ed3355ac9eecd10cab2268fdcb4ceca604f77",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.79-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.79-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "4f289c826843c505f16bb2ff43e24a43512daa47793dc4ea1589e6c97771df8f",
+    "final_gzip_sha256": "521d631be0fb5436095b53e63e51f041ba3b2be5fd8e78344db6b4c5dd6cff24",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.79-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.8-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e0bec1e6353e2d873482be738f5ccdbd69a4cbe8b8874c78eb6909de6008c123",
+    "final_gzip_sha256": "60e169eaad1e9787f7651ddcf0ea73b0aa27dec4ba135e631563011dea81847c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.8-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.8-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6d62882490ab3583cbe09e56842ec8f791a8a95ee4454c7380bb66ba3b0eba28",
+    "final_gzip_sha256": "5a32bfe45913bc269f3b39f072a4c867ae17c9e32383348d22d4e281855088a6",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.8-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.85-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "74fd650f1827da02c81e1d926362105d9199ff6147c47c2366424e37b16fea23",
+    "final_gzip_sha256": "8b0d30ef2cc27e38485c004913286866f08800fd71ebbdd2e94d10d36c1bb59a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.85-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.9-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d7c9574743aa031dc6f5570419397bbad0815023e8bbe8bc6796e09c484a8965",
+    "final_gzip_sha256": "f5c0ce343a1ce3854127907131a4e831f2fc26e1abce0f4f0066ce346ea0642b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.9-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.9-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e24f092ec2f70869e615697e44cf67ba76b4a195cdc04c75ca915825310d8618",
+    "final_gzip_sha256": "69c3a834362ec0f6b8ecb40d845f54a73b92f9cc971e00b98684faa7dfe1511f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.9-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.95-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c91a17dbe317fd52fb5e27a23a182c3e03e17ad4ef55e6ab7e03661f3b4d3957",
+    "final_gzip_sha256": "d3a919bed019bed6f95e4be9406acf5127061c3ee1f4d3938d96ffe531d11bc5",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.95-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.95-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "33a33432e3885b9e49d1ec7073500744d635f528c6c3969b8f9c2b10096ecd43",
+    "final_gzip_sha256": "d241d34c0b73681e05421de6dcdc2a56d09ba56016f219743c884e84a797b4b7",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.95-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s0-z0.95-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2a43723bc69e3dc90c559910ffe588d82b06f20baff0c23066353baee5fc433b",
+    "final_gzip_sha256": "8a18d2f3a1403f88769a9563d1e65d42f3f2c8ad2d52063a251d817cb131ce82",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s0-z0.95-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s0-z0-p9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1aecd6dc7792c463a295bfad8f8b4f6c9a3a8a514b858a14a1131c8ea9d45fb6",
+    "final_gzip_sha256": "fd5147962a4a67a55b438b509ea8c4e3741e98b658882b9d6dfa2b8961ffc42b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s0-z0-p9/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s0-z0.5-p9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3f70f82bb51f4e1e18e7e4f90105e04462acc6fbfce63734519d61d92bbd8d16",
+    "final_gzip_sha256": "f48033ada314eca783204c20d2ecb43f78f9c8bf4fb8a78ebbf3b4c9399fc1b9",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s0-z0.5-p9/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s0-z1-p9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d639448caf5c232e907e3c0fc06cd6035d881066f4c396c75faba73e21828394",
+    "final_gzip_sha256": "f950fd320d2e89d7925b11965562d37f45b82c0bd759d28feaf3122b1f202578",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s0-z1-p9/events.csv.gz"
+  },
+  {
+    "case": "transport-s0-z1-continue",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ce49c82d68631b5ac991dbe17aa6a21c455cba5ae902dbf00ba53d79a79308bd",
+    "final_gzip_sha256": "253d499177746693af53c83d2df8827d6a0986d5130c9dcc08abd39056fe2311",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/transport-s0-z1-continue/events.csv.gz"
+  },
+  {
+    "case": "transport-s0-z1-restart",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "a0d77f297b4de2bdc8ba9e9d47ae15bf3ed63c06d39a94213a6c870aadb932af",
+    "final_gzip_sha256": "af0090fc9bd1fc6c332f38aaef5a87e8445218f0c496c227a4c8e887145c82bd",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/transport-s0-z1-restart/events.csv.gz"
+  },
+  {
+    "case": "cc-switch-s0",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8e1bd37090640825555002ca4a0ac2ce0d371ee8f9aa13bd053d14d68a41e4b3",
+    "final_gzip_sha256": "b2d5289d293e85e0067d611af6782ea7cee07feaeb2fd9a2c7c0f2951730aa82",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/cc-switch-s0/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s1-z0.25-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3571b320478f10467f75458c3dc853fc2fc1aafbaffceaee769c58557d7d02da",
+    "final_gzip_sha256": "22ffa746305c3ac86b34a7daf8024f4fef283018826940bea7cfff1ef9686974",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s1-z0.25-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s1-z1-p9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8e68a7288d3b5ad320303c472dcb6593ce6d0155e2a78990d0f67e9aeb953496",
+    "final_gzip_sha256": "4d8a947bf4470c189b1330945bcc2513a879cba0dc69251545ac8a46b57c3929",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s1-z1-p9/events.csv.gz"
+  },
+  {
+    "case": "transport-s1-z0-continue",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "dddc43437ac3c9f0dda3f39877d45453600227dc93b52d17f49aefdb8eb79d0b",
+    "final_gzip_sha256": "c9b9023de5461ffaefc74ffed73e5496a7e409e1bfb9cad5965fa5aea5898504",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/transport-s1-z0-continue/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.1-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2168f574800ae2628d790c882468dd077caf7d37af461536714e4495d2ac0d23",
+    "final_gzip_sha256": "c012005659ccb0cff121b34d728d9babba3e2076c3b030f8c0276ec6d90fa9de",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.1-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.6-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8936a37dac4705141b2dbbc89b4410f4d032baa25a6551649baa4668d5326174",
+    "final_gzip_sha256": "6d7a5cf3820483d62fbc20656419fb52d677eef3f3448958adc7833122e65b81",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.6-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.6-p9-seed23",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c798805347a16336d8f0db96ba04a150208bd32ba2f357bd40c0cbc9e6d4e243",
+    "final_gzip_sha256": "b1571d911941925d5fef62af3d8ee6da061927011b7929a9dec59a1a3acdad4b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.6-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.79-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e3dbaf07fda10c89013aa6efc6c5a1dfadb7531e2df74aa10d3420b583fb7d8c",
+    "final_gzip_sha256": "f3c745b4c38e3c89bcaa25a8092d8f499d560b4e6616909f4d085b8ce1a8b33a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.79-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.8-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "62bf31e7267a76f916cff5648e0e510c9673062ffdd5f03dfcfcb02f014997b7",
+    "final_gzip_sha256": "3aa54fa34e2801911c680f858fc5086928979e48e30dc17390a5098e240e36ea",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.8-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.85-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "eb9d20aa0a6ab4a74a80f565eb7ae24fdd5f37d0d4f07e8193a061700aa8f2cc",
+    "final_gzip_sha256": "e531714462adadef33b5c5214d1f2e8f9ca55203029101b92049c22c4269e93b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.85-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.9-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "9ec8cca945528be7190a64ee4bda420ff87b6a251d692a530dd94b8b2a2e9afd",
+    "final_gzip_sha256": "ae45d3dc09dd83a9935aca7d72cadeb09ecb8093fb8a51ba31e7bd83e5ab81d1",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.9-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.9-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "72d459b4529346dd3bb9210710fe58409b75a91b2a2e8d11f067c0f14448212b",
+    "final_gzip_sha256": "0868793119e784f13de64c78ebacd452f0c590664ffd2d637c016e0abda45c5d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.9-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.95-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "7caa952c1a8fb220d01b95c45eca78d50a828b259ce2788d36d0372b3f4b4f69",
+    "final_gzip_sha256": "2717ccbd3dfdf5d2206b29235de4bd35fd4de94c2538095c010506fdf385cbe8",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.95-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s2-z0.95-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "40a4609c86ae044321d2c9201fe1189e992a1aefd5a619852a3b56630e0f0740",
+    "final_gzip_sha256": "ebb071b1566fc4ec5d362ead985fc9dd563d86f5a863d43d0195dfb6f6a7d306",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s2-z0.95-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s3-z0.6-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "80595c60c28ad36afbfc5e34e93676e7291837b6580739d57dea913cd4450900",
+    "final_gzip_sha256": "35c83a93db09646ddce8e80e254970032d84db5ff04082862fb08195ebd604d1",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s3-z0.6-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.1-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8d758dcd380d804440b40dd216625de25ac1950a0b7090017bf225b39a223690",
+    "final_gzip_sha256": "f87e35d561256be1ab78cb3bb18b8fbb729b77076355afe254b105eb412f689e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.1-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.1-p7-seed23",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "f9b7648daf4ea32969072c7801e109baa3bb989698c1b241fe2c44ce70bfa756",
+    "final_gzip_sha256": "6cc07032ffff348f94165af2c51c9db5f76a54eba70788e778f418aff403fdac",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.1-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.1-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "149514ca6fd9b6ab2e3db2afb3d77e3232d6d96398f6290e0dc8c43b714fc091",
+    "final_gzip_sha256": "4af45efb4a82c5a4a757eb9c4cdb355731be0cf9c7b934da085887097d93649e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.1-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.1-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c23e4cf77d0db67dd80c7b858bb2055eb1c45f6ad3ef69be63c448dc848de908",
+    "final_gzip_sha256": "38ff3405d47ab3f37ce14d7184f2b7c6a81f97e9ec83f10fd2b72251877e43d1",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.1-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.25-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1c7eed3fc9b676eae0584dc9056c10c8cfe7ec7ee0aaff20c2ba4a99f35834ad",
+    "final_gzip_sha256": "d018169f4e4c32729cbf0ee6b95d762b0aea7a16c7afcc6936bca539500079f4",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.25-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.25-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "52cd39f47979100afd4b50dddb060425b0a0a05e7f7929433363c1d5016c9c59",
+    "final_gzip_sha256": "ecfa5eb59dde442aa570261bbb9896ae76647bfc3671a6e20076a763b6a2535c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.25-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.6-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e26899d0cb50a4956ec0c447d21a97a43210fb411dc822fa1672312f08c40e7e",
+    "final_gzip_sha256": "ccbfdaf8b5f1aa40bba031296d1c1eed1d27e88b5eb1e423d02091b436342659",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.6-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.6-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e8d6b7ec0058776172fae5f36bb1f520ce447b7427d8e9bbd8f4bfd8faace5a7",
+    "final_gzip_sha256": "28f0b05d9a19b672d431dc467b9365780cb67e7e807d47514ee3efd5654a0ead",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.6-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.6-p9-seed23",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "32197811092f57828c40900ef67758a0884eafac45275d7e20085d2f89f2cd6f",
+    "final_gzip_sha256": "218f1ab828f8008698edadf820cb408df69aadc51864d68480f66ba77951164e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.6-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.79-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "143b9b0fad31236edb935bea05198a3484f261d480ef9eeb231439812baa60b3",
+    "final_gzip_sha256": "d78dcb09da8a64e01726bffa4af6f7641f81d540d7ab729f4323d73fd60ac970",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.79-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.79-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "774a1f108ab348e069661385f8c88cbcd578aa585fce15ac9e25e1d296a0f5d5",
+    "final_gzip_sha256": "23f2ee69b2b680bcb710cf7c1774fc46923ba76eb47dbf4bed138d731f37c7bd",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.79-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.79-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "36a020754d098c5338f4f3ed463108bb0a814910bd711ce6df771dbaa4bf12e0",
+    "final_gzip_sha256": "c84e99b8ad4b75712f099cbc7c87677f3bddb89d9e8f06105c2efd0ba24d8d87",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.79-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.8-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "82ed67ef0f2ded9ee6a75f9b3e64678b211aa6f59eb96473657108cedc2c0f3e",
+    "final_gzip_sha256": "0ffdc3273f9e00460f110c9cc2c76d15f2bd359fbba1356bba88473e6ae4209b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.8-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.8-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1f1cd9795ef944a6300b79a146f77d97908c34c7f515af42c0d0be69524f4780",
+    "final_gzip_sha256": "60d137346dc30f6ec1c14ce4251714447179a92a998366965298405bd6d61db0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.8-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.8-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "b1c74b0fef5142bf21f63dacc304c04d5c578ca16d701cf2e9a7c2f47ab41dd1",
+    "final_gzip_sha256": "a5440b3db49a592f1db30ea2bbefb0f77a23b4813ab1f8218f8a9c379836a995",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.8-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.85-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3847b27f8145cebab194e1eece990b54c259f431b13cc2b308d5895ee2ac7191",
+    "final_gzip_sha256": "dce104dece4109e52018e90fabaa9bf8e9f7a1659ec7a940f506cf3b170d5819",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.85-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.85-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3e6af78eca273a03287f14e28a447a179541228e6a841de46d89a259949cb98d",
+    "final_gzip_sha256": "84a1feda4b052b1d4150fd836be868bff5b2b3427ba8426f20901cedcc2da6cd",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.85-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.85-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "dd7237349f85c4e47cb51fb7ba49bf1045e959b82ece6563f15384805ce3f2e3",
+    "final_gzip_sha256": "3b29a5509c11eec44d40bd979e210a2a6752cc659707e782b30524341ece7496",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.85-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.9-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1d4bd7efe6437c13ae7f3d5dfc5cda672831ac542521718e22979cdeb8baa17a",
+    "final_gzip_sha256": "3a3451c2f1561e75eb699b4f20735795c2caab910ddab48fc2660747c3599af0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.9-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.9-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c1c7e46c73c02e7474a4b90f71c8e41d3777f71083a7c90eed31152dd9818efc",
+    "final_gzip_sha256": "6c3d446c7015d04b00406bda68d09c02befb5f319d508b0b56a5d74e1588167a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.9-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.9-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "59ff8c86f158fe20365ae7fe3d578b3ee5572bb8ac412cf6a517ea1743f41b26",
+    "final_gzip_sha256": "0c5d4ab1195f36dca58baa34bf5ecc4d8040e67a95918d7bd67950b997264fa9",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.9-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.95-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c36810e58b1d906912f190edd370315db1d1cf7f26aed1d63cb30f183d73361d",
+    "final_gzip_sha256": "0ded49e3caed46940254f4f9339efc025ea99b00f38728cd87ac145a5eada1ab",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.95-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s8-z0.95-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2360e195cd6da019112ddd0f03cf72975dc998b5edb2284d573d4e5f20bd6251",
+    "final_gzip_sha256": "b05818ce938e41bf39384fe2aff3a68928850e2beb4dbf00e106309df722eeda",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s8-z0.95-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s8-z0-p9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d332469d9b9c973ff0181026c1e8391dd7dc9db6b4722a270b77ad764a349ecf",
+    "final_gzip_sha256": "9a136adc743ac0e5496cd2c6fe3a13013ef31aa1ec18ffe1c8ac918b662f7a0a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s8-z0-p9/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s8-z0.5-p9",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e90ff7f1ab9bac5140190c5b9f126bfae7d0dfe6b23b5506c4e4b126e8190d54",
+    "final_gzip_sha256": "f672e1b776f14b02f7d188947ab04cf4f280cf4d85fbe06c957a1c11c9c28594",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s8-z0.5-p9/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s8-z1-p9",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "9c9b4eb960b38f0e31bcc874c8451ea44275f9fc2bb78623d6d8b7438371397d",
+    "final_gzip_sha256": "cf69fa35d69b7bf55776ae7604e200a7515f3b76ca92be03c9244ce7103b8c4d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s8-z1-p9/events.csv.gz"
+  },
+  {
+    "case": "transport-s8-z0-restart",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "320baa74a6185a6e4fb1687a8ced63d12d3345d6f92045aa9511b3c67ab8047f",
+    "final_gzip_sha256": "dbe5d80b4b7be5a23bf31b2979907e94da1dd26653c2c54350adb26912a27d8f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/transport-s8-z0-restart/events.csv.gz"
+  },
+  {
+    "case": "transport-s8-z1-restart",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ee37f623c576b08bdd5643f441453d97d24fc2bb929caa5ce5414321bee9347d",
+    "final_gzip_sha256": "fe843bd61fda8ad9376db85855da5c6fb73dd6eacd217c385b7ea4751edc65c7",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/transport-s8-z1-restart/events.csv.gz"
+  },
+  {
+    "case": "cc-switch-s8",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "037c37c7a2dadc26902a4ece729e41524067bd0c76aa0d747096208315b4a20f",
+    "final_gzip_sha256": "e7d44bf9de920e28fc86362ab66b00cf1cb74d44cb7c1507efcd8d3ae9b97520",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/cc-switch-s8/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.1-p7-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "31d33aac110513e9f03ffafffe50eaae425359e369c7940ed332b23b1751ba83",
+    "final_gzip_sha256": "74957b58db9c3e8af8351f3a98e0d27a6a458f0ee5a112d49e120e18120a7dfa",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.1-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.1-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "cf9b1ef1573280f51b8f858a998a8c04f768b80172e9c3beac97fe4796b21cd3",
+    "final_gzip_sha256": "945678c612454701f5e682d3cce7d18df6ac178a793fa47bed0c23215cd0617b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.1-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.1-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "fd8d8b424c4c2c60faff266b2051e74c1a16ea3bd579863d6a4a34cb1694a529",
+    "final_gzip_sha256": "576fbcfda18b2aef5b86610344aa9069aa8c89946efcf0f5e771ceed30689bb0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.1-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.25-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ad3924e54a15f3c95597a285f9c7e209c7e3dece757532f55f8e7a66229d37a6",
+    "final_gzip_sha256": "29bc6421295a39209a7b6a9cfe63554fe902b2ed8fc59b1d63d803c17bd36519",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.25-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.25-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "03d35f042e71e197cb21423d0dd59e8e652e5ded47506cca9117e51439c08c26",
+    "final_gzip_sha256": "5cd844e4f02cc0f076ffb7f5d38f7eff01e2ef04ffd19220d5a1ec63a804af3f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.25-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.6-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "5aee59bbcf91e179bd35af74b7f112bc55dd412e4d03ef85359a1c575b764f85",
+    "final_gzip_sha256": "104dbfae49dd4e44630a2ae65ee64dac1ea38029ce328f42b173026a916abf00",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.6-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.6-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2ca9174a47c417744f3c32869b5298743999eeeaa65cc7e1a575072c287bc7d5",
+    "final_gzip_sha256": "0115a6ace9aadc578b91ecbf01e57a1d6b4b47276d8bb82be018982bd1b275f4",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.6-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.79-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "85d30fb3ce0288177c945eb591d9380e37b35536c7eb2da9f6f67e0e12d48be7",
+    "final_gzip_sha256": "bb0cb2a9559667af19c07f3ac92365d15efc43fc420cb924d4090376c1a4e67d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.79-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.79-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ce98baa084d05fe9a32082de90f7c37a991b831100b89b9dab8f5aa0afdd1e1e",
+    "final_gzip_sha256": "f4d23ced661448a9ca58b01556d22b8737d9375022c6768269fc59eabd3f5c04",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.79-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.8-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "7bdc74b4ad105c2996066e7ccba207988de50f0a80b4133c5933db50c28f794d",
+    "final_gzip_sha256": "ff0b6b413baf759cba9bb674129f76b46906d54d8b609383413e18d9de241d09",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.8-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.8-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "cb91282d67f58bc378826184d909f8a435ad8b722feeed676cf44be089839c44",
+    "final_gzip_sha256": "bcaf89f7b686d722ba35cdc30944f7c29bddab5d267d64367982ac4459b4d30f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.8-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.85-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "5ef67e337119739d7a5ec3adfce2d9c0ee87b1d756de4e7763318ccda4c4aa48",
+    "final_gzip_sha256": "8180e4e9880d12dae1ecfe3daf4c9ba6816f0b8558ee8ab37f8e71fa97bb3723",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.85-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.85-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "74882cfc5d1022241073d6b2607867189e3a1c2599ee0eef6f3214697d34fd56",
+    "final_gzip_sha256": "d92f2a6f17539a3c40767ad29dd7c71806b267ec447715a0af6d62f66c6fe572",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.85-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.9-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3bfec57ad3a6a06471646f964035c2bae2300138b4eeae57d36b12a1d7139ea9",
+    "final_gzip_sha256": "61374fdd653cf742119c30c8d09cf314790714e31186f8713fb419c91ec8b876",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.9-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.9-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ae4c0096b1f5ff8c4cb90d41dffa2ecca41623c384571947007cb000929b388e",
+    "final_gzip_sha256": "695e18d2f8dc26d014f489809b9d538e66c26e3d034b7487196619619484cc69",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.9-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.95-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "a8dd4c04cf3799045e8a6a24bf625a46262462c2a083e4d82d4a65171cf6bd02",
+    "final_gzip_sha256": "3f3997d6acf46f172bde3662d5234ddfdd4111ab8550ff465ce47734abd3cf7a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.95-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s9-z0.95-p9-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "eaf8edbd83b032a6be6a39e4c58cd1ed7b28cea9b19389a879bce2d90bf355ab",
+    "final_gzip_sha256": "eddde6fb42f54dbea5c237fa15229f00dbcaa2d226f63a34cc28af0bc13e49e6",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s9-z0.95-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s9-z0-p9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "544a9f0b64a17246da0d3602e33bf0d680f9dfa78e296c9e07ef9c1bc4b3f8fa",
+    "final_gzip_sha256": "5cc437643f657519eaa16491f121b452f15fa8c26ae8527234a60b57d0d16864",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s9-z0-p9/events.csv.gz"
+  },
+  {
+    "case": "host-s9-b64-sr44100-key0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "9a410722fe2d1f996ec6079ca896c11a2d140f0005e8f385313476b552e17383",
+    "final_gzip_sha256": "cb9400d652579bdd71f9b47ec24501cb65e2ec7c60bb93dbe66faefefe99fe3a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/host-s9-b64-sr44100-key0/events.csv.gz"
+  },
+  {
+    "case": "host-s9-b64-sr48000-key0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "26e10577b3e0a6ae15cdddec8a3ce12bdbee23917ea91871c87654db8474ffd8",
+    "final_gzip_sha256": "7544389fde336ac95c3f5d2a686a85d8741259e3d10f792f4051d1db69b29a2f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/host-s9-b64-sr48000-key0/events.csv.gz"
+  },
+  {
+    "case": "host-s9-b127-sr48000-key0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "eb23233336374289f241fcaa557801ba18993491aa7e19010c49dc0d55afc9d1",
+    "final_gzip_sha256": "3a727291d6613e88bcc44822e4c343f368514f7c5945415cf28757d4bd5f4c3f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/host-s9-b127-sr48000-key0/events.csv.gz"
+  },
+  {
+    "case": "manual-s9-m1",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ede5c60d7d34e77e8a159a026df3779ccf580ea4fbeebf5607eee0834b202293",
+    "final_gzip_sha256": "ff631dd060c1fb27ed74400d73ccddf73ec5bd8481a8707238314fb7d07b008d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/manual-s9-m1/events.csv.gz"
+  },
+  {
+    "case": "cc-switch-s9",
+    "events": 3,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "9c4bff2ffa28a36b97d79f488be8d83bddf98e112e7c2eb5fbff562523e520d0",
+    "final_gzip_sha256": "f694ca2a97115953b4a9f61601f8e154793512fb2728bc4400f0734c392cd9bf",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/cc-switch-s9/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.1-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "b2e2db054a151bde8d7f3a6719642f9c3b190639059cf640cb29489b1ced967b",
+    "final_gzip_sha256": "804962b528600f92924a01e828b4a3ca150a0e5f6d932d695fc8135f9271853d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.1-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.6-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "abb113dbdf00c67684d3989afcf76f8a6481d24b42e74cde6ee06cb77c566a0d",
+    "final_gzip_sha256": "3d692353feab51dbac82ec611d706d67f526a7df410e73e4a685b5aa27b4d161",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.6-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.6-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2b7dd4344c174c629cca6e2cf15861edb9c6eea14a55b3dd661b70ed4229e609",
+    "final_gzip_sha256": "1c2c17aba2be65eaa57eed147beddb375062d845c0c8a97e7aec9c4452487bd2",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.6-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.79-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "9716eb99a3bf1b6fa3653c7c74467b8f766c99078306802b7bc951f0e4237130",
+    "final_gzip_sha256": "779027b49f72d56ac4df7bbe161b286d239f7239b83c720b5a70897f830c4125",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.79-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.79-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "78ee23f8bb0faf32ec503dbbaed339f3fa4e5f645782d17c18b4c4115735c8a2",
+    "final_gzip_sha256": "6c4c0333a3e3d9a40073d4cabb0d1f25e3d0fb58a7d7efd48ea8f3919fc316d7",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.79-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.8-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8da002ac2a8da216c0c78cab46be32797d101bf05541344679249fe81b0750e6",
+    "final_gzip_sha256": "26b4c26ce99ae7e27ab303beaf858989f0f576ae3962e18b37d5c3fb52147349",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.8-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.8-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "cfcadec16d56d02f1ed9b70ae46b95ddd40df5ca8e5c3fc2672cb6746e0e4d91",
+    "final_gzip_sha256": "01fcfbeaecb60fb9425fcad04455de0e4bf382d7c661da759f6970c62d92d523",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.8-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.85-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "88c9ac1113bb95971ef5ee6cbc54245dd9172919e76096f9527bbb525ebf6012",
+    "final_gzip_sha256": "cd6b6d011ebd4deee2fee28941860fa86f34701691f939008b4d804d5244205c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.85-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.85-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "fb07f0844af0f9bdbf219943dc4f009b316ab8e8aae6a5617aa9b7aec0e5c10b",
+    "final_gzip_sha256": "99af5eec977034c27cde8b16fa6abdd26e7393360c2daa2afe2f52c78fdbc240",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.85-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.85-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8edbcf64f267394c57fd9c33f80586fd19830e1a383cbaf377924d4d1f107e75",
+    "final_gzip_sha256": "6860ed05d56aec54f7f447e04ef0b5db6a602d0206314d3f37f8915724931e63",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.85-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.85-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1808b58862c0ab34a32c5efd75dfb06957d30418b3651bc7e86b275c9052e348",
+    "final_gzip_sha256": "61e35fcd774356e8bc0fccee8bd2f853f156a73b653cdc18041a16a186177ece",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.85-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.9-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "641b36753275261fe02e3830994a1b1c9bb7cad7dbf46f8ebe1c81f379d8183c",
+    "final_gzip_sha256": "2bc34d90dbb3fb3875ef1ee0261cd2e641a1c38f906e9f8acb155a88091cf7b8",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.9-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.9-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "87299c3f06dbff61541f9a04a55e7826060c27e74b5387ae6a17fe51b8827a9f",
+    "final_gzip_sha256": "8dd6d5ea95d7c3d2ee48b45eeff16769c4947bb7423a00f8542fddcdec1c307a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.9-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.9-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e0839ea1d52410dd9f164a9ea59ce794e932955ee0be69f95093deff70f7af09",
+    "final_gzip_sha256": "69c1b464d5107d9db0da55badc43f3ba63e9c2ee8d96ed299f6d50e6be122c7a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.9-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.9-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6137092b71733f395cfce6b7710635ec54c0d3378a05e4372af4f767d0ce0eec",
+    "final_gzip_sha256": "8efe41ad132e0ba48b4f8358483f94df381b961f5e9b68c618170e6e2bae3225",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.9-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.95-p7-seed7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "b906bcdf6a3641a2c1bd0307d75670c6cde2da0b7f5944b32ecf4b933093784b",
+    "final_gzip_sha256": "b9aaf163e75b915613d300321541495951faacd7c03a34c20d47d02b8e877192",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.95-p7-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.95-p7-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "40d7451d9aabd19c0ba3948481a6ccd9ac80c428c5e23d7b1e9194851d75c3d9",
+    "final_gzip_sha256": "e023ca286103eb3232fcb94b69b2a799e11393ff87c4b8cc3b3a801734939d0c",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.95-p7-seed23/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.95-p9-seed7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "addb33a8eb6cd724e43a924faaaf486611452a61906554fa2eb0ce4f74af5809",
+    "final_gzip_sha256": "eca4b735188f35a3e8406b8c1ee38a163a73b7a74ef9934db0b7c788ff934efc",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.95-p9-seed7/events.csv.gz"
+  },
+  {
+    "case": "full-unrest-s11-z0.95-p9-seed23",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c7990f96d1aaa5506453f28f476e37efa45992ab9013dcd580ff123fd5b9820f",
+    "final_gzip_sha256": "f38375abdfb0a2392da81d53aea6a9eaafd751c42e09f63652b2b7a2ae472826",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/full-unrest-s11-z0.95-p9-seed23/events.csv.gz"
+  },
+  {
+    "case": "unavailable-s11-z1-p9",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d08cc255539f6472ff2df0111317af56772ea92f31b71c5cd802d7ee15e33114",
+    "final_gzip_sha256": "4ea0a1801b608714ad163f880109a90ee1e2b10c53f2769ba3365d6f9e3b0f94",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/unavailable-s11-z1-p9/events.csv.gz"
+  },
+  {
+    "case": "host-s11-b64-sr44100-key0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "ace16ba7a8023ed1293da00d467d52d4a227fa8f96b1ead020c9dde12257324d",
+    "final_gzip_sha256": "3472229365bbec0fffdfe1c601eeacd00e38c816be80d9aa4efc6434e20ef24e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/host-s11-b64-sr44100-key0/events.csv.gz"
+  },
+  {
+    "case": "host-s11-b64-sr48000-key0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c24e8766e3cb47e3864a583c60e40e05880bc27782b34c53cf196cef6e7d8463",
+    "final_gzip_sha256": "12fb2854156725494cc481b2663e3b226122dc65d5b3ff242418875e3baa7186",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/host-s11-b64-sr48000-key0/events.csv.gz"
+  },
+  {
+    "case": "host-s11-b127-sr48000-key0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8fcb12e881f23fcb04dddd3bf09b2f990ebad0e2ec74e8ca004eee73af693366",
+    "final_gzip_sha256": "571423e2740c9aa2352e883536a564ba2243828e3e40994f2d4b6bcb0e2feece",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/host-s11-b127-sr48000-key0/events.csv.gz"
+  },
+  {
+    "case": "cc-switch-s11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "bbf3bfa05bb9deb44aa20893fa5c8d4045e2c4e278c038fc4b3a4e01630f01cc",
+    "final_gzip_sha256": "a8e311fcdf5f217a0b8d6c3462872eb1229e20bbb7ad7fadf20dc9d46e413c42",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/cc-switch-s11/events.csv.gz"
+  },
+  {
+    "case": "supp-no-lead-s1",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e7125398af445d8e42598083e2102a7c6468a92966a2958da0690d40961fcaad",
+    "final_gzip_sha256": "a3c16e60215cb7c81f4be19f0b5e6a310f57feb3ac88146706db73631b857da4",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-no-lead-s1/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s1-k6",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "3fd3aaec313e0b38a50d826781a51e62fa923607bbfbbe19d6ad1f5534756d14",
+    "final_gzip_sha256": "0d08bfd7026088f584307a41d42fb98fa2244ee830f47fe8617261d1a6ee5ded",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s1-k6/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s1-k7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6b673b5089cf0cae693039ac2bee0d5dac3d418058875e69a3f339719e8face9",
+    "final_gzip_sha256": "67d1e6117493a0045cf5fe20662e80b5d81d400ef69923342ae451fe0bccd6c0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s1-k7/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s1-k8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2bc86a5b2839edd22d78f58c58f4a51127bdf683f7e87d6a5557b01ab0df301c",
+    "final_gzip_sha256": "a63a5eb2c4257aa291c1dd192d957ebc9dfdca7af2bbbff86feded685755e7d6",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s1-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s1-k9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "470273215db904df0574a4c13a8e2f0969c03822b6116baae1befb6b3bdb6e37",
+    "final_gzip_sha256": "ff25e3aed18ad7b48fe2794af84e25ea04993383b99ba5e49ce6ee070ad0baa6",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s1-k9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s1-k11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "896af597f00bcfff6e7d373ecff20b78594aee66acb01ad0e4575dba8827af75",
+    "final_gzip_sha256": "ae6146c143f0343e77a67e22bc92c7c63cbb29dd5a087b44ffdb614e00162bf7",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s1-k11/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "f42aacef12ca44d8dc57ba9a42be4013d31309e9b9cae43b8685f33d8559706d",
+    "final_gzip_sha256": "92fa336f2b858df4a0c3e070454f2200e71dffcef26af6103e543d5f3694cd4b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k0/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k1",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "488d746d8a9e923e59ce003846cf2a6afb379d0a8bf95e2385fb1647c16521bf",
+    "final_gzip_sha256": "1aa817eceb7f2897e7e398bda52566da1e68955e72de9685f635dbb065d003a9",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k1/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k2",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "087d31c2deef5159ad0942bf41598030204b1e030d2fea268d290c0ccbb7dbba",
+    "final_gzip_sha256": "8442f30c533fb721cd96d9ce220b69e752a81fbadc9575961205a217ea363db1",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k2/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k3",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "db4075c374256ba9c694864144ce8eca807bc661a785ce50adfae55289dabc75",
+    "final_gzip_sha256": "6b0b1fdee64aceee7bdaa6df8b405cf50afc4caa0cc55ed2205f84ac4096c6ef",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k3/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k4",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "fba1650ae6274b34cad26f1ebc5276649874ad754820b8455b9f75afc59355d4",
+    "final_gzip_sha256": "046dbfd05b84aec9c1d7bff335be3761b230b16bcfbe30c8cf0f56596cdff795",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k4/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k5",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "a27186360a0aeabf31a5781f4bd7ca622a84b634217200163dfe837c5df24db3",
+    "final_gzip_sha256": "5dd2c313af57b7315dbc4cbacefecdb9c00bb47cc57111db3698d233585e666a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k5/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k6",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c1e5d6b93f9b032eff829445ab9b6875c28446ec2022723f50e4e994a4714465",
+    "final_gzip_sha256": "413e786fc836a4dd52bf48e3b38380a43d795a96c5bb01c61d4f29b87727636f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k6/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2df2383a14853f9b4e20b531a78f97f04f43613cd034d5c5b7ae37b5ceea6d20",
+    "final_gzip_sha256": "28520a674448220c203f73558f4ce45e294005278cedd7918aa3213b69c95cf0",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k7/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "846ff06726da312fbb0952ae74bc78136d89d4ca2b680410810d43ea915809b5",
+    "final_gzip_sha256": "4e1e45e9ae18d6dfb10b994c1c54cc13939da3d2ebbaac28ccb3c4d490d468c9",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "0eeb3a819c0b83432957c2d2eeedb55d15fb599a52d227578665f597d3bb7ce1",
+    "final_gzip_sha256": "7a0352801c204525319bca465842f02b3d664ab1232b67eb1dbb376b3ec5ac54",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s2-k11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "4db3f03d39cc013b357da8c1358e06beacfdb6409181d375863a5d2716957633",
+    "final_gzip_sha256": "3eeb49d9b91aa49097cc31898bb3e3eca3bf46416d45bdde02a84974547d2765",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s2-k11/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s3-k5",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "04718bec04dcba76378626568f741e68f1c81d07cc2ca09bc76440c5642c5049",
+    "final_gzip_sha256": "f18e4fe6efc73bf282cb9622b582523cb0b5f14921f8da14e4d379ec4289acaa",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s3-k5/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s3-k8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "f9766e8e7946cad65e3e68311d23f885a410b5615573ae88e7577bc29a8b2124",
+    "final_gzip_sha256": "6727067c19aee08e0a765cff386111af2d68aac7d3f964750d93676cd213ea9b",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s3-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s3-k9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2d6a64fafb989599f95d76a17e57492f8388fe8797999c3ec9b767f6e3853445",
+    "final_gzip_sha256": "7d9dcd3c5e6d5a3733b0649b7fd418e74e1c3f6b5bb103cdb17fc91aa0f59d0a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s3-k9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s3-k10",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "0ff3c56a3a8251c44084baf86fb0e0256677cccd1411290ba898cfd4d8653c23",
+    "final_gzip_sha256": "6e2bfa5169b8066d37230a3ae064cd1150f5f848fcf6a74a6335e0a8777b564e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s3-k10/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s4-k8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "1dd2fb18a30ae2f6d1151da3c1263a59e652ce49fc631fe82a97f8ea26ae80f6",
+    "final_gzip_sha256": "f9510f0172612e3fb0b4a1db7085304a72d274e5a06c710ed0f498efddaab980",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s4-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-no-lead-s8",
+    "events": 3,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "891c571d033adc71657565cb7e763e133036cea026a70cde24646a9839b2e9bf",
+    "final_gzip_sha256": "660ed6ad9247dd4d610861a3bcf2e75ce4c64f62d5e4fdd300802601d71dc938",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-no-lead-s8/events.csv.gz"
+  },
+  {
+    "case": "supp-shared-s8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "70760333d891a7da37a30549415257950ca94af49ecf609169e59e50bd8c74ed",
+    "final_gzip_sha256": "0784d8025548b16fd2bb6c5703de5c054b6e175ccf003e05582821de7db06c66",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-shared-s8/events.csv.gz"
+  },
+  {
+    "case": "supp-pattern-s8-1",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "35ad7fe0fe182d72c79041388d80e0364868010fc64e7a4c212e422f08d921d5",
+    "final_gzip_sha256": "89d646f7da62adc14e0c6a2f97f2e9f913935af8fc526aba78eeaefca4717185",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-pattern-s8-1/events.csv.gz"
+  },
+  {
+    "case": "supp-pattern-s8-2",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "460a4c1a4e939998527178e913ae4da5bce162a1f9ef051dfbe169417122c457",
+    "final_gzip_sha256": "b9d9d3457c512f4d9930efb34778c1c755b5ed7ecd5b17a9c3b3f37af49fab41",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-pattern-s8-2/events.csv.gz"
+  },
+  {
+    "case": "supp-pattern-s8-3",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "7587ecc9c1c5b5fb52d05f4a4339835fb8bd907339a31f595decc3d064287720",
+    "final_gzip_sha256": "424e6a1fe1e2b3bdebd9e7177d50133fbc47e3246a112e7ec2ccb47bdbed8409",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-pattern-s8-3/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k0",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e94623617455ae79b27f01987277f4b78ddd7966c097a149ea30dfcc35b082d5",
+    "final_gzip_sha256": "0cc9c4de31fa5eb7f5e81f281a19611077b4933f3a8f195613f46bea343dec6e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k0/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k1",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "f5984927520c4838e55dbd4357586f5a4f6a73647d3668b64b4c31e0164e210e",
+    "final_gzip_sha256": "6136d4d3f55ad85c14bd8fbd4113959af31cc1e6f5f828615e8fb5af11e112ce",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k1/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k2",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "585dbd9697270aa4234df8c1a0a39b81691ce72f58774eee95ef93570a95c7b2",
+    "final_gzip_sha256": "eafcea3688f3bee5c370050bd03c75eaa21a9d3e93fc462d760f820893dc4037",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k2/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k3",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "954e9b38e6e68c855be041c121b1bf16dfe6373e433ab7c2305b34d330aef2df",
+    "final_gzip_sha256": "dc3b8888a94b9af30ae6a2fa69ea3d082ee6b5b3e6c110793519262bf413e8b5",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k3/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k4",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "405fb44a53409b96a356acb1c15d7f9a8dffd5495ea0e5f66285b7e850a83393",
+    "final_gzip_sha256": "ce6328bd364e5ec956668eab10b2dbbc8964e820df9d21943bfaf950674d1b4d",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k4/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k5",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "8f003545a7279dcdc3e9186e2223212b2cf17ac3daf847c3077109bedf5f89d4",
+    "final_gzip_sha256": "7ba5eb291b99704ace95d71f0a2e450401b3f5a0db685967b2140e5327622903",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k5/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k6",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "a37cffa757ecbe5a3b94661298c119cf6c6413736e09484b84cb27bea8d3458a",
+    "final_gzip_sha256": "f01a3a100747b8ea6843d7d6dd4c1c8592e3d8a43a502122a4ecd743a6467f0f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k6/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "23910bdfd04ef11f2b5e89d220c3b4313aa1735bbad27ef4ce61f88145aff823",
+    "final_gzip_sha256": "b2b50b6842aed737cedd7627de3595305d1e63bf6ff11fa6802e93887e43f236",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k7/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k8",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "b6df702af55e2dbc8f2236c1a9b22aa859c4cb8deb796cc99612afaf1c3bd177",
+    "final_gzip_sha256": "656c2ab8e585423ba93627d18e0c1d76bf812d6b7d1662764888a946afaab79f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k9",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e9b4276fbc7cbd0d197f48f1a32eedecc8f124f45252962407c8ea2d3c7794ce",
+    "final_gzip_sha256": "6584a834e8e71a38c264587087b19f92b12383f421b182892ea901821dc455de",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k10",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "947a4d13a3a7ff814b851f7d4e8d2286e484f09bfdaa96201e0977b8049498c0",
+    "final_gzip_sha256": "dd653ed3334b6c0e2a6249d969ce28512301794a1e4c38c7312def16b1e5bace",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k10/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s8-k11",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6259fa3d4988a2de4f35e9967732da3f5f2268d62fda3c773c616b726136d8fe",
+    "final_gzip_sha256": "2136faf0b81a78c108067b86ddaaf5fc9f3e3190dc2a13559f95fa2cc7733414",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s8-k11/events.csv.gz"
+  },
+  {
+    "case": "supp-no-lead-s9",
+    "events": 3,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "13fcd72421ff472fbeb09ae9ba02336218ac9fabee47eeff7fda66f7c4e39eec",
+    "final_gzip_sha256": "ee70a4d30206bb89316a4afdc7e45003943a1faed7522e4f447ef35a2cf5449f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-no-lead-s9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k0",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "13500634029a3323e946c560498c49edfbe962df8c24df514bd29bb9b4500e00",
+    "final_gzip_sha256": "b4951b405b7ccaa07675cc297332c3bde244914b573516755cec8ad7aeebb98e",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k0/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k1",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "276397202e382792db31cf3aac62c2c581ea9f39a019155dd7998df119b5a6cc",
+    "final_gzip_sha256": "db6b9343ddbf0ab64bf0b23ccecddbd7ccb169c1c760a68484b82cd95b65d906",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k1/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k2",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "effea67c368b5e61c5637e5ded54bfa8b199f0b356c840c156f3739d2370a932",
+    "final_gzip_sha256": "b1863534fbba43acccf597764c4c62eae54cc68bc50d49cbdb39203149bc26b4",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k2/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k4",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "786cd2cd779f45cfaf460078e91716101fcc8c281c33ff4e2a0b541bf879695d",
+    "final_gzip_sha256": "55848a0c6e108f59949ad4ebaa87ad287fc5f9e6a6178678492639df03d54978",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k4/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k5",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "0741ed51e6b3e4ef377801e2c60c13cded7dca584acf221e6ed018f07932feb0",
+    "final_gzip_sha256": "81950a046017dd3411326736bace5e75e5b17069c0fd45af2cd6bcd9c6575764",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k5/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k6",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "65aae2fcb1210793503d57dfd350fd7209686b858b9f6844076d4499d9ff354e",
+    "final_gzip_sha256": "b163de291ab352d9db5ea9b1addaa96782c22788bf79401d7a4ca42944ae3ee3",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k6/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k7",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6a5fc519dc1559be79a00f4ed11ee1b541eaafb5c09a93ad286e06a82bf71f67",
+    "final_gzip_sha256": "367c7aea7beb7b622a9256b37495e99b2806b112a66d586429c894f4ee4f91d5",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k7/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d99af207ea69c58922a8892f519c2af10e073f83379795ef4594d4e8f4be7513",
+    "final_gzip_sha256": "072afb18382c9a54b9e938f55d2caa5e57be6aabc2e7584674640d6035d7629a",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k9",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "dc12c407291f8ae7fe227f15dd0eba307f4bc270b0eeb8fb7eb14133545727bb",
+    "final_gzip_sha256": "03e83387d7b6c580f2e7c10221f2e9db6742f5b85ac20c4a4028a4350ccf93cc",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k10",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2e4f37d30c246f849b956282d8913f3d8701608290c501b10abf87cc432ea0f2",
+    "final_gzip_sha256": "3a6793ffd4fb3a7ab10755c1402ad2222eaf21508dcdd5cfa410f72a15184f28",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k10/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s9-k11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "29ab3ec37a4e0a863685aad06deda988ff374b143cac7ca9d8de3bb5ba946f99",
+    "final_gzip_sha256": "305df21d4bad0071baff45f87ea93a9585198bd3bbacf45e8386ef37c1bab926",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s9-k11/events.csv.gz"
+  },
+  {
+    "case": "supp-no-lead-s11",
+    "events": 3,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "df39915c6290c41efe4440e430d83cd22a16081b130a95b02ceb4ab826ce9a55",
+    "final_gzip_sha256": "4f1667df477d2272300ac7a0461fdfdcc21bf6d4f702e70168c6a917d05c058f",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-no-lead-s11/events.csv.gz"
+  },
+  {
+    "case": "supp-shared-s11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "4f2e02c1da43c8b855d516bdbacf1144b0ba8b4701fcff20c947213140c62a8f",
+    "final_gzip_sha256": "f5a09781d7ee3abc09371c1978b1085ba9428a60264ae74886db5d141fce9551",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-shared-s11/events.csv.gz"
+  },
+  {
+    "case": "supp-pattern-s11-1",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "085a17116251c914f7ed5d521d556724d5b2d181887398a81ffcc487a867d657",
+    "final_gzip_sha256": "519c078f311292c554cb09989c3b1ff0cb268ed1e166e9c61d70c9e134ef9545",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-pattern-s11-1/events.csv.gz"
+  },
+  {
+    "case": "supp-pattern-s11-2",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d96570444f6b4f4cc1eb68dc5dbb2fa6f82fc830e8c92abf80acf962aa793879",
+    "final_gzip_sha256": "5f4166005aed97c3abf22018502a1e4922a82f0c21815c7a6b8d6a00fbea8a67",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-pattern-s11-2/events.csv.gz"
+  },
+  {
+    "case": "supp-pattern-s11-3",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "4463942faef275e8e8f51ef6bf1c69287513f1464830aaadc7cdc9e3727c14e1",
+    "final_gzip_sha256": "3459abe5fda6e6da8ced1cd44aab7c3f99ba57f6a43faf1b476245c02a96ba60",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-pattern-s11-3/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k0",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e6ba26f80ba7494fae4bd67ea1696ed770ea2a00ee484d8fe7f0f411e9b5744c",
+    "final_gzip_sha256": "b2efe9768806122b228b1774fbda5f3f157e64093a9d35d395dc42f3905683e8",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k0/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k1",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "c51463c9684a33c9cc153c1b81d29d69c90ced197d3ef61fc3b81e80234b2086",
+    "final_gzip_sha256": "15456702cbad1d75b7eb11eb2417bb0c24d84d24ac5c2c142515fa566eae7563",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k1/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k2",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "85b2e1c73b2e255d40ebc209657d14ed43269bdef4812a97b950bb0dcbee4148",
+    "final_gzip_sha256": "6fc2317f75ddac35a683cc22b6c65478aa9cbdf12e5405ac554722e6b4c85687",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k2/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k3",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "db9164e8e92599d39a64427132a1121bf2f0578940ae7c9cab9a7d8955a82666",
+    "final_gzip_sha256": "03bd74d10a350abc398b059978d84abfcd130a8a48d4e7ab6253454185db88b6",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k3/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k4",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "b95458a047b312bef5452f78b0417141a9ff0a0e0db0cab5e42df9e45e4ec32d",
+    "final_gzip_sha256": "da364b21918746466b0d2716efdd354990f7c75a569d0e5ffbd414297f09f5df",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k4/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k5",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "49d6ea95cf98b1ab09d0dfc3addd4205543ddc2d7272ee512e0ea259ae412e28",
+    "final_gzip_sha256": "09f54983631454ce17c7d538f548400896d4ec96eeb608aa2dae20f74a9bf080",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k5/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k6",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "6b5a36b5e09e6e692db7426658ecd90741cb8da1f5956093a75ab56f37f7cb35",
+    "final_gzip_sha256": "0ede2e8a2a12276aad79dc067a44eadd9bb4e506e62c2b4481d56edf7021a435",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k6/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k7",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "5ee2aa57f5ead56d2fb04fd65ea9ab09aeb85f2503d091d64cd927e69603f3d1",
+    "final_gzip_sha256": "5d4bef1c1df44b6b73fe86f054ab8bdc8e24c8821edd59734382ec9c88c30687",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k7/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k8",
+    "events": 2,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "536f13742705ab09b16258c5d3d385e67a8c2842d14a723eb3bdea95865f46b6",
+    "final_gzip_sha256": "ea6bc7490d2193e302a4cda7c58aa69958f7fc1f75e8a858d66d058d950be581",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k8/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k9",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "5bdcfc9f0c3f5b5a66d9011d9e183d4cfe6fc1b4a25f8a2ea522e5f1d3ae3cd1",
+    "final_gzip_sha256": "39adc0e57c004ccc9f48fc07f199b59adabb2c231078811ac6a54033ae7fda38",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k9/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k10",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "560f50c0430184f4a8ae05f98553c595350d07fbdbef64e972d7486057cfadc9",
+    "final_gzip_sha256": "efd27eebdede3c76ab469de081d4f0d1c5884dcc3fe99fa7b99998f2469ad658",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k10/events.csv.gz"
+  },
+  {
+    "case": "supp-transpose-s11-k11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "2c5340accff7cb6a06ae4b9784247c756d41d98df86502ee4b4ba8a24789d508",
+    "final_gzip_sha256": "837623c64cd0f5830c8954ab014835d8efeb10d93f36cef5d472ca4aefd84e64",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/supp-transpose-s11-k11/events.csv.gz"
+  },
+  {
+    "case": "special-unavailable-drums-s8",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "e59bcca7abea2fea27faea8ca9756e9423f347e2dc9abf6a3dc46a394ff4fe5a",
+    "final_gzip_sha256": "b766f38e166383bc83a51736430460314c99127e94d2f5d2d5beda974525b011",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/special-unavailable-drums-s8/events.csv.gz"
+  },
+  {
+    "case": "special-unavailable-drums-s11",
+    "events": 1,
+    "all_already_zero_in_600748d": true,
+    "original_gzip_sha256": "d1b7c7ebc2ccd07eb85b69599adc9b1a6bdefa22df156581956ab22368e49a44",
+    "final_gzip_sha256": "e9fa991ff5dfc64d7db07a0ea871d0f76bc28dd4cfc280dc1a033aa9a02fc5e4",
+    "original_archived_branch": "research/base-orchestra-preservation-5.0",
+    "original_archived_commit": "87fc2b33",
+    "original_path": "docs/research/base-orchestra-preservation/measurements/600748d/special-unavailable-drums-s11/events.csv.gz"
+  }
+]

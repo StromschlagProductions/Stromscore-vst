@@ -34,6 +34,18 @@ for target in targets:
   nextOn=next((r for r in notes if r['index']>off['index']and r['channel']==attack['channel']and r['velocity']>0),None)
   prevOn=next((r for r in reversed(notes)if r['index']<attack['index']and r['channel']==attack['channel']and r['velocity']>0),None)
   item=dict(case=id,profile=target['profile'],**attack,output=on['out'],role='GS'if on['out']==7 else'HM'if on['out']==8 else'OTHER',host_quarter=attack['sample']/(c['sr']*60/c['bpm']),on_stack=onStack,off_stack=offStack,attempt=attempt,claim=claim,retired_originals=originalOffs,previous_channel_on=prevOn,next_channel_on=nextOn,silence_until_next_on_samples=None if nextOn is None else nextOn['sample']-attack['sample'])
+  spq=c['sr']*60/c['bpm'];elapsedQ=attack['sample']/spq;hostQ=elapsedQ;passed=0
+  for part in c.get('sections',[]):
+   duration=part['duration']
+   if elapsedQ<passed+duration-1e-10:
+    hostQ=part['hostQ']+(elapsedQ-passed if part.get('playing',True)else 0);break
+   passed+=duration
+  item['elapsed_quarters']=elapsedQ;item['host_quarter']=hostQ
+  snapshots=[json.loads(line)for line in gzip.open(A/'validation/final/recordings'/id/'states.jsonl.gz','rt')]
+  previous=next((x for x in reversed(snapshots)if x['sample']<=attack['sample']),None)
+  if previous:item['actual_processor_snapshot']=dict(sample=previous['sample'],exact_at_zero_sample=previous['sample']==attack['sample'],host_q=previous['q'],harmony=previous['harmony'])
+  item['type']='N01_DIALOGUE_RETIREMENT' if any('::render('in x['function']for x in offStack)else'N02_ACTIVITY_RETIREMENT'
+  item['planned_remaining_ticks']=claim['end']-claim['now']
   item['on_path']=' > '.join(x['function'].split('(')[0].split('::')[-1]for x in onStack[1:5]);item['off_path']=' > '.join(x['function'].split('(')[0].split('::')[-1]for x in offStack[1:6]);findings.append(item)
 (D/'FINDINGS.json').write_text(json.dumps(findings,indent=2)+'\n');groups=collections.Counter((x['on_path'],x['off_path'])for x in findings);print('all',len(findings),'roles',collections.Counter(x['role']for x in findings));print('groups:');[print(k,v)for k,v in groups.items()]
 (D/'evidence/PATH_COUNTS.json').write_text(json.dumps([dict(on=a,off=b,count=n)for(a,b),n in groups.items()],indent=2)+'\n')

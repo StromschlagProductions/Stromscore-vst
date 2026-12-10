@@ -1,0 +1,47 @@
+{
+  "identical_observations_on_600748d_and_a235868": true,
+  "fallback": {
+    "checked_without_swing": 36,
+    "old_oracle_failures": 6
+  },
+  "eighth": {
+    "cases": 108,
+    "old_oracle_failures": 108,
+    "new_actual_by_meter_swing": {
+      "(3, 0)": [
+        0
+      ],
+      "(3, 0.5)": [
+        1500
+      ],
+      "(5, 0)": [
+        0
+      ],
+      "(5, 0.5)": [
+        1500
+      ],
+      "(7, 0)": [
+        0
+      ],
+      "(7, 0.5)": [
+        1500
+      ]
+    }
+  },
+  "pop_cold": {
+    "cases": 16,
+    "cold_failures": 8,
+    "warm_failures": 0
+  },
+  "pop_accent": {
+    "cases": 16,
+    "cold_failures": 16,
+    "warm_failures": 0
+  },
+  "stock": {
+    "cases": 240,
+    "cold_failing_cases": 224,
+    "warm_failing_cases": 0
+  },
+  "warm_controls_total": 272
+}

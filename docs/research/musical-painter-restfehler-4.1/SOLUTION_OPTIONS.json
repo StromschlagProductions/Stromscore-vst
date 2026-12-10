@@ -1,0 +1,34 @@
+[
+  {
+    "id": "S01",
+    "finding": "N01_DIALOGUE_RETIREMENT",
+    "events": 248,
+    "proposal": "Nur physische Ersatzartikulationen des bestehenden Revoicers an die unveränderte endgültige GS-Fortsetzungsentscheidung desselben Zeitpunkts binden; ursprüngliche Tonbereinigung beibehalten.",
+    "implementation": false,
+    "benefit": "Vermeidung unnötiger Attack-/Release-Impulse und falscher physischer Angriffsmeldungen; keine künstliche Melodieaktivität.",
+    "risk": "Mittel bis hoch: früher Dialogaufruf kann veraltete Zielpläne sehen und vorhandene Planungszustände verändern. Verschiebung von physischem Angriff, Konturanker, Ausdruck und Materialerfahrung kann Folgeentscheidungen verändern.",
+    "smallest_scope": "Ausschließlich Ersatzpfad von reconcileMorphForeground, keine neue Rollenregel und keine globale Änderung von noteOn oder Renderreihenfolge.",
+    "required_evidence": ["Endgültiger Ziel-Dialogkontext ohne neue Auswahlautomatik oder mutierende Vorschau.", "Keine Veränderung nachfolgender positiver GS-/HM-Noten, Motive, Kontur oder CC außerhalb begründeter Phantomfolgen.", "Keine neue Pause, keine Verzögerung gültiger Ersatznoten.", "U01 vollständige LF-/MIDI-/CC-Gleichheit einschließlich q76 und Folgeblock."]
+  },
+  {
+    "id": "S02",
+    "finding": "N02_ACTIVITY_RETIREMENT",
+    "events": 23,
+    "proposal": "Bestehende Rollenaktivitätsentscheidung des Zielzeitpunkts vor dem physischen Ersatzanschlag berücksichtigen, mit unverändertem gemeinsamen Regelpfad; keinen Ersatz für eine gerade beendete Rolle erzeugen.",
+    "implementation": false,
+    "benefit": "12 GS- und11 HM-Phantomanschläge vermeiden; beabsichtigte Hysterese, Pausen und Ausdünnung bleiben erhalten.",
+    "risk": "Mittel: altes on[] ist gerade nicht der Zielzustand; doppelte Nachbildung von updateScene-Regeln oder globale Vorverlegung wäre unsicher.",
+    "smallest_scope": "Nur Zulassung der harmonischen Ersatzartikulation. Keine Änderung von Einsatzschwellen, Hysterese, Mute/Solo, Aufbau oder Szenenende.",
+    "required_evidence": ["Identischer Abschaltzeitpunkt und unveränderte ursprüngliche Note-offs.", "Keine Änderungen anderer Rollen oder globaler Scene-/Renderreihenfolge.", "Gültige fortgeführte Rollen erhalten ihre bisherigen Ersatzartikulationen am gleichen Termin.", "U01 vollständig unverändert, erneute Prüfung aller202 Zielaufnahmen und1.649 Referenzfälle."]
+  },
+  {
+    "id": "T01-T05",
+    "finding": "Documented legacy Execution oracles",
+    "proposal": "Kalte neue Aufführung und bekannten Seek in den ursprünglichen Tests getrennt prüfen; dieselbe musikalische Identität und denselben Ursprung für exakte Linear-/Seek-Vergleiche verwenden.",
+    "implementation": false,
+    "benefit": "Falsche Regressionen vermeiden, reale Gate-/Akzent-/Seek-Prüfungen mit exakten Erwartungen erhalten.",
+    "risk": "Gering bei reiner Testpflege. Nicht überall Sample0 einsetzen und keine Toleranzen erhöhen; Swing und reale Hook-Akzente explizit prüfen.",
+    "smallest_scope": "Fünf vorhandene Testabschnitte, keine Produktänderung.",
+    "required_evidence": ["272 bekannte Seek-Kontrollen weiterhin exakt.", "Separater kalter Start mit eigenem ersten Akkord und korrekter Swing-Abbildung.", "Sicherheits-, Notenbilanz- und Blockgrößenprüfungen beibehalten."]
+  }
+]

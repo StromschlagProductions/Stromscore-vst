@@ -11,11 +11,15 @@ for r in results:
  r['trace_binary']='probe'
  c=cases[r['id']]
  if c['sr']==48000:continue
- assert not r['notes_equal'];cfg=r['configuration']+[f'sr {c["sr"]}',f'bpm {c["bpm"]}'];f=W/(r['id']+'-host.txt');f.write_text('\n'.join(cfg)+'\n')
+ cfg=r['configuration']+[f'sr {c["sr"]}',f'bpm {c["bpm"]}'];f=W/(r['id']+'-host.txt');f.write_text('\n'.join(cfg)+'\n')
  run=subprocess.run([str(W/'probe-host'),str(f)],check=True,capture_output=True)
  for ext,data in [('csv',run.stdout),('log',run.stderr)]:
   with gzip.open(O/(r['id']+'.'+ext+'.gz'),'wb')as g:g.write(data)
  before=notes(A/'validation/final/recordings'/r['id']/'events.csv.gz');trace=notes(O/(r['id']+'.csv.gz'));r.update(notes_equal=before==trace,removed=sum((before-trace).values()),added=sum((trace-before).values()),trace_binary='probe-host',configuration=cfg)
  assert r['notes_equal'],r
  print(r['id'],'exact host notes',sum(trace.values()),flush=True)
+for r in results:
+ def ordered(file):return[tuple(int(x[k])for k in ['sample','status','note','value'])for x in csv.DictReader(gzip.open(file,'rt'))if int(x['status'])&240 in[128,144]and(int(x['status'])&15)!=9]
+ r['ordered_note_stream_equal']=ordered(O/(r['id']+'.csv.gz'))==ordered(A/'validation/final/recordings'/r['id']/'events.csv.gz')
+ assert r['ordered_note_stream_equal'],r['id']
 (D/'evidence/REPRODUCTION.json').write_text(json.dumps(results,indent=2)+'\n');print('exact',sum(r['notes_equal']for r in results),'/',len(results))
