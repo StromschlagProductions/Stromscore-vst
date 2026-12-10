@@ -1,0 +1,18 @@
+{
+  "command": [
+    "g++",
+    "-std=c++17",
+    "-O1",
+    "-g1",
+    "-fno-inline",
+    "-fno-omit-frame-pointer",
+    "-no-pie",
+    "-rdynamic",
+    "-I/workspace/work/null-gates-diagnostics/Source",
+    "/workspace/work/stromscore-null-gates-research/docs/research/musical-painter-restfehler-4.1/tools/HostRateProbe.cpp",
+    "-o",
+    "/workspace/work/null-gates-diagnostics/probe-host"
+  ],
+  "binary_sha256": "ac9025fe0d2ea3e4878f4a22f4165b2d504a2cbb99f240e9afd0f29e330acf3b",
+  "reason": "Two archived cases are 44.1kHz, not 48kHz; the source decisions remain untouched."
+}

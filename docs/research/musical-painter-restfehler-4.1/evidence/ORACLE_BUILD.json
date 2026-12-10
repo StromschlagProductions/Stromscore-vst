@@ -1,0 +1,32 @@
+[
+  {
+    "ref": "600748d",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O1",
+      "-I/workspace/work/null-gates-oracles/600748d",
+      "-I/workspace/work/stromscore-null-gates-research/Tests",
+      "/workspace/work/stromscore-null-gates-research/docs/research/musical-painter-restfehler-4.1/tools/OracleProbe.cpp",
+      "-o",
+      "/workspace/work/null-gates-oracles/600748d/probe"
+    ],
+    "source_change": "Private test friend only; no statement changed.",
+    "binary_sha256": "142bd80192639a0388e971bcb9e0fe908bfb44c8eb9a87b30487b703b31ad081"
+  },
+  {
+    "ref": "a235868",
+    "command": [
+      "g++",
+      "-std=c++17",
+      "-O1",
+      "-I/workspace/work/null-gates-oracles/a235868",
+      "-I/workspace/work/stromscore-null-gates-research/Tests",
+      "/workspace/work/stromscore-null-gates-research/docs/research/musical-painter-restfehler-4.1/tools/OracleProbe.cpp",
+      "-o",
+      "/workspace/work/null-gates-oracles/a235868/probe"
+    ],
+    "source_change": "Private test friend only; no statement changed.",
+    "binary_sha256": "2b2a7f5c93849abb78184edbe2c2d5e47c550e9697bbf40b9b2856bf91431d70"
+  }
+]

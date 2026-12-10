@@ -1,0 +1,2058 @@
+{
+  "probe": {
+    "0x4293e1": {
+      "function": "_start",
+      "location": "??:?"
+    },
+    "0x42b273": {
+      "function": "main",
+      "location": "/workspace/work/stromscore-null-gates-research/docs/research/musical-painter-restfehler-4.1/tools/TraceProbe.cpp:55 (discriminator 4)"
+    },
+    "0x458d03": {
+      "function": "stromscore::EventList::add(int, int, int, int, int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MidiEvents.h:33"
+    },
+    "0x458fbf": {
+      "function": "stromscore::Generator::removeActive(int, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2781"
+    },
+    "0x45b7af": {
+      "function": "stromscore::Generator::cut(int, stromscore::musicaltime::Tick, stromscore::musicaltime::Tick, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:1296"
+    },
+    "0x45be97": {
+      "function": "stromscore::Generator::updateScene(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, bool, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:1237 (discriminator 7)"
+    },
+    "0x45cda3": {
+      "function": "stromscore::Generator::prepareLayers(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:246 (discriminator 10)"
+    },
+    "0x45dedc": {
+      "function": "stromscore::Generator::prepareLayers(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:288 (discriminator 13)"
+    },
+    "0x45e32d": {
+      "function": "stromscore::Generator::prepareLayers(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:305 (discriminator 1)"
+    },
+    "0x45e680": {
+      "function": "stromscore::Generator::finishStockHandover(stromscore::Settings const&, int, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:43"
+    },
+    "0x45e82f": {
+      "function": "stromscore::Generator::padChord(stromscore::Generator::Pos const&, stromscore::Settings const&, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&)::{lambda()#1}::operator()() const",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3299"
+    },
+    "0x45f9ca": {
+      "function": "stromscore::Generator::releaseAt(double, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2797 (discriminator 9)"
+    },
+    "0x4692ad": {
+      "function": "stromscore::Generator::noteOn(int, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&, bool, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2968"
+    },
+    "0x469309": {
+      "function": "stromscore::Generator::noteOn(int, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&, bool, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2947"
+    },
+    "0x469471": {
+      "function": "stromscore::Generator::noteOn(int, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&, bool, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2963 (discriminator 1)"
+    },
+    "0x46a6d1": {
+      "function": "stromscore::Generator::reconcileMorphForeground(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:142 (discriminator 2)"
+    },
+    "0x46a77e": {
+      "function": "stromscore::Generator::reconcileMorphForeground(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:147 (discriminator 2)"
+    },
+    "0x46b973": {
+      "function": "stromscore::Generator::updateMusicalMorph(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:263"
+    },
+    "0x46ba37": {
+      "function": "stromscore::Generator::updateMusicalMorph(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:271"
+    },
+    "0x46bb08": {
+      "function": "stromscore::Generator::updateMusicalMorph(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:261"
+    },
+    "0x46d572": {
+      "function": "stromscore::Generator::layerEmit(int, int, int, stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:342 (discriminator 1)"
+    },
+    "0x46d6ab": {
+      "function": "stromscore::Generator::layerEmit(int, int, int, stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:345 (discriminator 17)"
+    },
+    "0x46dc5e": {
+      "function": "stromscore::Generator::foreignTone(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3414"
+    },
+    "0x46dcee": {
+      "function": "stromscore::Generator::foreignTone(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3415 (discriminator 2)"
+    },
+    "0x46df83": {
+      "function": "stromscore::Generator::stich(stromscore::Generator::Pos const&, stromscore::Settings const&, int, long long, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3425"
+    },
+    "0x46e3b9": {
+      "function": "stromscore::Generator::accents(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3494"
+    },
+    "0x46e410": {
+      "function": "stromscore::Generator::accents(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3502 (discriminator 9)"
+    },
+    "0x46e7be": {
+      "function": "stromscore::Generator::riss(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3459"
+    },
+    "0x46e7f3": {
+      "function": "stromscore::Generator::riss(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3460"
+    },
+    "0x46e862": {
+      "function": "stromscore::Generator::riss(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3460 (discriminator 1)"
+    },
+    "0x4701c3": {
+      "function": "stromscore::Generator::motifStep(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2221 (discriminator 2)"
+    },
+    "0x470d62": {
+      "function": "stromscore::Generator::counterLine(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, bool, stromscore::EventList&, int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4832 (discriminator 6)"
+    },
+    "0x471c90": {
+      "function": "stromscore::Generator::playArpeggio(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, long long, stromscore::Settings const&, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4276 (discriminator 4)"
+    },
+    "0x476633": {
+      "function": "stromscore::Generator::morphBassStep(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:352"
+    },
+    "0x478470": {
+      "function": "stromscore::Generator::padChord(stromscore::Generator::Pos const&, stromscore::Settings const&, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3305"
+    },
+    "0x47868f": {
+      "function": "stromscore::Generator::padChord(stromscore::Generator::Pos const&, stromscore::Settings const&, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3319"
+    },
+    "0x47895e": {
+      "function": "stromscore::Generator::padChord(stromscore::Generator::Pos const&, stromscore::Settings const&, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3329 (discriminator 1)"
+    },
+    "0x478a46": {
+      "function": "stromscore::Generator::padChord(stromscore::Generator::Pos const&, stromscore::Settings const&, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3336 (discriminator 2)"
+    },
+    "0x478d48": {
+      "function": "stromscore::Generator::sustained(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3595 (discriminator 4)"
+    },
+    "0x478f27": {
+      "function": "stromscore::Generator::sustained(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3602 (discriminator 8)"
+    },
+    "0x47a7e1": {
+      "function": "stromscore::Generator::prepareStockHandover(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:72 (discriminator 8)"
+    },
+    "0x47bbe9": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:381 (discriminator 15)"
+    },
+    "0x47bc68": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:382 (discriminator 4)"
+    },
+    "0x47bec4": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:397 (discriminator 5)"
+    },
+    "0x47c07e": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:396 (discriminator 10)"
+    },
+    "0x47c56d": {
+      "function": "stromscore::Generator::renderLayerFigures(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:430 (discriminator 7)"
+    },
+    "0x47c6e8": {
+      "function": "stromscore::Generator::renderLayerFigures(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:431 (discriminator 1)"
+    },
+    "0x47c940": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:450 (discriminator 1)"
+    },
+    "0x47ca10": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:459"
+    },
+    "0x47caa6": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:467 (discriminator 1)"
+    },
+    "0x47cb86": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:444 (discriminator 10)"
+    },
+    "0x47cc61": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:449 (discriminator 17)"
+    },
+    "0x47cca6": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:456 (discriminator 1)"
+    },
+    "0x47cd04": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:459 (discriminator 9)"
+    },
+    "0x47cdbb": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:460 (discriminator 1)"
+    },
+    "0x47cec1": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:462 (discriminator 10)"
+    },
+    "0x47cf70": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:463 (discriminator 1)"
+    },
+    "0x47d055": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:470"
+    },
+    "0x47d50a": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4312 (discriminator 1)"
+    },
+    "0x47d58f": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4320"
+    },
+    "0x47d5cf": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4329 (discriminator 11)"
+    },
+    "0x47d829": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4501"
+    },
+    "0x47d9f7": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4356 (discriminator 2)"
+    },
+    "0x47dfa4": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4404 (discriminator 1)"
+    },
+    "0x47e283": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4413 (discriminator 2)"
+    },
+    "0x47e2f7": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4414 (discriminator 2)"
+    },
+    "0x47e355": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4415 (discriminator 2)"
+    },
+    "0x47e4d4": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4425 (discriminator 1)"
+    },
+    "0x47e5a8": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4436 (discriminator 2)"
+    },
+    "0x47ef5a": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4529"
+    },
+    "0x47efbd": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4533 (discriminator 7)"
+    },
+    "0x47f628": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4351 (discriminator 1)"
+    },
+    "0x47f660": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4337 (discriminator 1)"
+    },
+    "0x47f678": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4337 (discriminator 1)"
+    },
+    "0x480a27": {
+      "function": "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3941"
+    },
+    "0x480ca5": {
+      "function": "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3959"
+    },
+    "0x480f1b": {
+      "function": "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3976"
+    },
+    "0x481015": {
+      "function": "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3985"
+    },
+    "0x48113a": {
+      "function": "stromscore::Generator::renderRhythmAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3823"
+    },
+    "0x4858c0": {
+      "function": "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:844"
+    },
+    "0x48599d": {
+      "function": "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:849 (discriminator 5)"
+    },
+    "0x485b69": {
+      "function": "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:869 (discriminator 1)"
+    },
+    "0x7efe0c957ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7efe0c957d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f02fffccca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f02fffccd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0307f66ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0307f66d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f040c9e4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f040c9e4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f045624cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f045624cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f05a450fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f05a450fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f06daf82ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f06daf82d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f06fe292ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f06fe292d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f07342ccca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f07342ccd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f07f3e6cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f07f3e6cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f087f410ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f087f410d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0942ee3ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0942ee3d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0a192fcca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0a192fcd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0c60d13ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0c60d13d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0d51846ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0d51846d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0d576e9ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0d576e9d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0d79e51ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0d79e51d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0de4da3ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f0de4da3d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f11814f3ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f11814f3d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f124de58ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f124de58d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f153639aca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f153639ad65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f17adaa0ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f17adaa0d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1858dc7ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1858dc7d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f190c759ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f190c759d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f194870fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f194870fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1953fcfca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1953fcfd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1a2b99dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1a2b99dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1e49bebca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1e49bebd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1ff7defca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f1ff7defd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f21be4c9ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f21be4c9d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f23d36edca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f23d36edd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f24a9de9ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f24a9de9d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f271720cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f271720cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f272d5b9ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f272d5b9d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f27e4232ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f27e4232d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2c64899ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2c64899d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2cc8830ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2cc8830d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2e86b13ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2e86b13d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2fcb972ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2fcb972d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f306f94fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f306f94fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3078ddeca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3078dded65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f30976a1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f30976a1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3130835ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3130835d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f31add93ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f31add93d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f31c3cf3ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f31c3cf3d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f329d631ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f329d631d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f32bb627ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f32bb627d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3544825ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3544825d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f361fdb8ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f361fdb8d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f36c3bfbca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f36c3bfbd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f37751e2ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f37751e2d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f39dc3afca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f39dc3afd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3b71f4fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3b71f4fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3b75606ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3b75606d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3cc7832ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3cc7832d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3db195cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3db195cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3e39897ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3e39897d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3ee2dd2ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f3ee2dd2d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4026a02ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4026a02d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f41eba04ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f41eba04d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4527cc8ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4527cc8d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4833b93ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4833b93d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4c7d8dfca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f4c7d8dfd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f50039bdca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f50039bdd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f5185dffca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f5185dffd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f521a08eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f521a08ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f547586fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f547586fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f556bc5fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f556bc5fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f558eb59ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f558eb59d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f55b8546ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f55b8546d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f58a6212ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f58a6212d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f5c4623aca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f5c4623ad65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f5cd14a2ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f5cd14a2d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f609f4f6ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f609f4f6d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f623a033ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f623a033d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f66f2376ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f66f2376d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f699ee0bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f699ee0bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f69eab53ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f69eab53d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f69ffa71ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f69ffa71d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6a1f92bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6a1f92bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6a230deca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6a230ded65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6ac68d9ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6ac68d9d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6c4b606ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6c4b606d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6cdc8deca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6cdc8ded65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6ef296dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f6ef296dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f71395e1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f71395e1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f716c615ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f716c615d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f71733c6ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f71733c6d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f717c455ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f717c455d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7302e13ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7302e13d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f743f0c4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f743f0c4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7442a3fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7442a3fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f74ec369ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f74ec369d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f753618aca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f753618ad65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f75d25bbca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f75d25bbd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f790751bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f790751bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f79fec04ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f79fec04d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7b7bf9fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7b7bf9fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7c59a78ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f7c59a78d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f81fa748ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f81fa748d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8338ea4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8338ea4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f867a6a4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f867a6a4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f877cdd4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f877cdd4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8816d5eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8816d5ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8895d62ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8895d62d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8a9a924ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8a9a924d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8e901b8ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8e901b8d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8f2d3a1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8f2d3a1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8fec8a0ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f8fec8a0d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f906dc45ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f906dc45d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f90be3f4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f90be3f4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9393a5bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9393a5bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f93be80fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f93be80fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f93f6184ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f93f6184d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f944d98dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f944d98dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9547d29ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9547d29d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f95513e0ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f95513e0d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f995c656ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f995c656d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f99d4f7cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f99d4f7cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9aff46cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9aff46cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9c5b742ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9c5b742d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9e6c9f6ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9e6c9f6d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9e77b58ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f9e77b58d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa215793ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa215793d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa648cc4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa648cc4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa6a81baca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa6a81bad65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa75190bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa75190bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa93ad94ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa93ad94d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa94a43dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fa94a43dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fab357a0ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fab357a0d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fac5a99dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fac5a99dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fac8c723ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fac8c723d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fadfb74bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fadfb74bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fafc3886ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fafc3886d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb33195eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb33195ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb3327e4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb3327e4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb4b2aafca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb4b2aafd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb4f06b2ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb4f06b2d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb5bcf56ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb5bcf56d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb6bd59fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb6bd59fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb71681aca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fb71681ad65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fbbc8418ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fbbc8418d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fbee280eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fbee280ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc0fb70eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc0fb70ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc205deaca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc205dead65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc22d070ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc22d070d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc275852ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc275852d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc309f23ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc309f23d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc492fb4ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc492fb4d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc628c4dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc628c4dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc6bf5acca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc6bf5acd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc73265cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc73265cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc753bf7ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fc753bf7d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fca573f2ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fca573f2d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fcbf727fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fcbf727fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fce62520ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fce62520d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fce7d826ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fce7d826d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fce94799ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fce94799d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd3359a8ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd3359a8d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd3606f5ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd3606f5d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd3a2827ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd3a2827d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd42cc93ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd42cc93d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd4f2bfeca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd4f2bfed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd828218ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd828218d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd82dbe1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd82dbe1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd916571ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd916571d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd9497ccca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd9497ccd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd94d11eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd94d11ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fdbd6833ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fdbd6833d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fddbe5f1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fddbe5f1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fdeb743dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fdeb743dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fdebe9a9ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fdebe9a9d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe0384ddca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe0384ddd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe093a9eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe093a9ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe17496aca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe17496ad65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe18b1f2ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe18b1f2d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe1b215cca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe1b215cd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe2dae10ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe2dae10d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe38567fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe38567fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe4cd562ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe4cd562d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe6bc369ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe6bc369d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe6f7576ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe6f7576d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe78e09dca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fe78e09dd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fea65ee1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fea65ee1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7febf9283ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7febf9283d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fed938d1ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fed938d1d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fee4a7a7ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fee4a7a7d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fefe7e49ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fefe7e49d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff254b2eca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff254b2ed65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff2cb316ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff2cb316d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff2f9ed0ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff2f9ed0d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff32c621ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff32c621d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff392e22ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff392e22d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff6754b7ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff6754b7d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff70ee2fca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff70ee2fd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff7a8d5bca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff7a8d5bd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff86a271ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff86a271d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff91f3ebca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff91f3ebd65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff96d615ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ff96d615d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ffbe6c48ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7ffbe6c48d65": {
+      "function": "??",
+      "location": "??:0"
+    }
+  },
+  "probe-host": {
+    "0x4293e1": {
+      "function": "_start",
+      "location": "??:?"
+    },
+    "0x42b2fb": {
+      "function": "main",
+      "location": "/workspace/work/stromscore-null-gates-research/docs/research/musical-painter-restfehler-4.1/tools/HostRateProbe.cpp:56 (discriminator 4)"
+    },
+    "0x458dc3": {
+      "function": "stromscore::EventList::add(int, int, int, int, int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MidiEvents.h:33"
+    },
+    "0x45907f": {
+      "function": "stromscore::Generator::removeActive(int, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2781"
+    },
+    "0x45b86f": {
+      "function": "stromscore::Generator::cut(int, stromscore::musicaltime::Tick, stromscore::musicaltime::Tick, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:1296"
+    },
+    "0x45fa8a": {
+      "function": "stromscore::Generator::releaseAt(double, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2797 (discriminator 9)"
+    },
+    "0x46936d": {
+      "function": "stromscore::Generator::noteOn(int, int, int, stromscore::musicaltime::Tick, int, stromscore::EventList&, bool, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:2968"
+    },
+    "0x46a791": {
+      "function": "stromscore::Generator::reconcileMorphForeground(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:142 (discriminator 2)"
+    },
+    "0x46a83e": {
+      "function": "stromscore::Generator::reconcileMorphForeground(stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:147 (discriminator 2)"
+    },
+    "0x46bbc8": {
+      "function": "stromscore::Generator::updateMusicalMorph(stromscore::musicaltime::Tick, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/MusicalMorphAdapter.h:261"
+    },
+    "0x46d632": {
+      "function": "stromscore::Generator::layerEmit(int, int, int, stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:342 (discriminator 1)"
+    },
+    "0x47bca9": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:381 (discriminator 15)"
+    },
+    "0x47bd28": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:382 (discriminator 4)"
+    },
+    "0x47bf84": {
+      "function": "stromscore::Generator::renderLayerHarmony(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:397 (discriminator 5)"
+    },
+    "0x47c62d": {
+      "function": "stromscore::Generator::renderLayerFigures(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:430 (discriminator 7)"
+    },
+    "0x47c7a8": {
+      "function": "stromscore::Generator::renderLayerFigures(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:431 (discriminator 1)"
+    },
+    "0x47cad0": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:459"
+    },
+    "0x47cc46": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:444 (discriminator 10)"
+    },
+    "0x47d115": {
+      "function": "stromscore::Generator::renderLayers(stromscore::musicaltime::Tick, stromscore::Generator::Pos const&, stromscore::Settings const&, int, stromscore::EventList&, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/LayerAdapter.h:470"
+    },
+    "0x47d5ca": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4312 (discriminator 1)"
+    },
+    "0x47f01a": {
+      "function": "stromscore::Generator::render(stromscore::musicaltime::Tick, int, stromscore::Generator::Pos const&, bool, long long, stromscore::Settings const&, stromscore::EventList&, bool, bool)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:4529"
+    },
+    "0x480ae7": {
+      "function": "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3941"
+    },
+    "0x4810d5": {
+      "function": "stromscore::Generator::prepareAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&, unsigned int)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3985"
+    },
+    "0x4811fa": {
+      "function": "stromscore::Generator::renderRhythmAt(stromscore::musicaltime::Tick, int, stromscore::Settings const&, stromscore::EventList&)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:3823"
+    },
+    "0x485980": {
+      "function": "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:844"
+    },
+    "0x485a5d": {
+      "function": "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:849 (discriminator 5)"
+    },
+    "0x485c29": {
+      "function": "stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double)",
+      "location": "/workspace/work/null-gates-diagnostics/Source/ScoreEngine.h:869 (discriminator 1)"
+    },
+    "0x7f2073787ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7f2073787d65": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd797991ca8": {
+      "function": "??",
+      "location": "??:0"
+    },
+    "0x7fd797991d65": {
+      "function": "??",
+      "location": "??:0"
+    }
+  }
+}

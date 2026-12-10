@@ -1,0 +1,28 @@
+--- a/MidiEvents.h
++++ diagnostic-only/MidiEvents.h
+@@ -29,6 +29,7 @@
+     void add (int offset, int channel, int note, int velocity, int out = 0)
+     {
+         if (size >= kCapacity) { overflow = true; return; }
++        diagnosticEvent(offset,channel,note,velocity,out);
+         events[(size_t) size++] = { offset, (uint8_t) channel, (uint8_t) note, (uint8_t) velocity, 0, (uint8_t) out };
+     }
+     void addCc (int offset, int channel, int controller, int value, int out = 0)
+--- a/ScoreEngine.h
++++ diagnostic-only/ScoreEngine.h
+@@ -2768,6 +2768,7 @@
+     void removeActive (int i, int offset, EventList& out)
+     {
+         const auto a = active[(size_t) i];
++        if(diagnosticHit(offset))fprintf(stderr,"CLAIM sample=%lld out=%d channel=%d note=%d velocity=%d end=%lld now=%lld performance=%.12g dispatch=%llu attack=%llu\n",(long long)(diagnosticBase+offset),a.out,a.channel,a.note,a.velocity,(long long)a.endTime.value,(long long)nowTime.value,currentPerformanceQuarter,(unsigned long long)dispatchIdentity,(unsigned long long)a.attack);
+         active[(size_t) i] = active[(size_t) --numActive];
+         if(a.out==OutPadLong&&!outputSounding(a.out))expressionGestures[a.out].released(dispatchIdentity);
+         if(a.out==OutBassLong&&bassHandover.boundLong){
+@@ -2900,6 +2901,7 @@
+     void noteOn (int o, int note, int velocity, musicaltime::Tick endTime, int offset, EventList& out, bool pedalOwner=false,bool layerAnchor=false,bool independentGesture=false)
+     {
+         if(favoriteSwitchAt&&favoriteHandover.roles[o].retireAt&&nowTime>=*favoriteHandover.roles[o].retireAt)return;
++        if(diagnosticHit(offset)&&o>=OutCounter)fprintf(stderr,"ATTEMPT sample=%lld out=%d pitch=%d end=%lld now=%lld onGS=%d onHM=%d force=%d planGS=%d planGSbegin=%lld planGSend=%lld planHM=%d planHMbegin=%lld planHMend=%lld\n",(long long)(diagnosticBase+offset),o,note,(long long)endTime.value,(long long)nowTime.value,on[kGegenstimme],on[kMelodie],forceOn,voices[0].recurrence.plan.active,(long long)voices[0].recurrence.plan.begin.value,(long long)voices[0].recurrence.plan.end.value,voices[1].recurrence.plan.active,(long long)voices[1].recurrence.plan.begin.value,(long long)voices[1].recurrence.plan.end.value);
+         AdmissionReceipt receipt(*this,o,note,endTime,pedalOwner,layerAnchor);
+         if(cur&&densityEmissionOutput!=o&&!(sceneEnded&&cur->ending==EndHard)&&!densityAdmits(o,nowTime,*cur,receipt.use,pedalOwner,layerAnchor))return;
+         if(cur&&layerOwns(o,*cur)&&!layerEmission
