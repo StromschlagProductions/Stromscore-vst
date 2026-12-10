@@ -1,0 +1,1764 @@
+[
+  {
+    "runtime_id": 91011,
+    "reference": "JG-R-001",
+    "name": "3+3+2 Achtel, gehaltene Gruppen",
+    "purpose": "Nur Gruppenanfänge erklingen, Töne bis zur nächsten Gruppe gehalten: Kraft ohne Hektik.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91011",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "3840",
+      "min_duration": "950",
+      "max_duration": "1430",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-001",
+      "name": "3+3+2 Achtel, gehaltene Gruppen",
+      "cat": [
+        2
+      ],
+      "period": 3840,
+      "ev": [
+        [
+          0,
+          1430,
+          100
+        ],
+        [
+          1440,
+          1430,
+          100
+        ],
+        [
+          2880,
+          950,
+          100
+        ]
+      ],
+      "grouping": "3+3+2 (Achtel)",
+      "roles": "KB, KF, LB",
+      "xyz": [
+        "alle",
+        "0.3–1.0",
+        "0.2–0.7"
+      ],
+      "ev_status": "I/E",
+      "src": "Q-OMNI-R, Q-FAIR",
+      "note": "Nur Gruppenanfänge erklingen, Töne bis zur nächsten Gruppe gehalten: Kraft ohne Hektik."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91011;s.reference=\"JG-R-001\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.65f;s.z=0.44999999999999996f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2880},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91031,
+    "reference": "JG-R-003",
+    "name": "2+3+3 Achtel",
+    "purpose": "2+3+3",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91031",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "3840",
+      "min_duration": "950",
+      "max_duration": "1430",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-003",
+      "name": "2+3+3 Achtel",
+      "cat": [
+        2
+      ],
+      "period": 3840,
+      "ev": [
+        [
+          0,
+          950,
+          100
+        ],
+        [
+          960,
+          1430,
+          100
+        ],
+        [
+          2400,
+          1430,
+          100
+        ]
+      ],
+      "grouping": "2+3+3",
+      "roles": "KB, KF",
+      "xyz": [
+        "alle",
+        "0.3–0.9",
+        "0.3–0.8"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": ""
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91031;s.reference=\"JG-R-003\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.6f;s.z=0.55f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{960},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2400},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91041,
+    "reference": "JG-R-004",
+    "name": "3+2+3 Achtel (symmetrisch-asymmetrisch)",
+    "purpose": "3+2+3",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91041",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "3840",
+      "min_duration": "950",
+      "max_duration": "1430",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-004",
+      "name": "3+2+3 Achtel (symmetrisch-asymmetrisch)",
+      "cat": [
+        2
+      ],
+      "period": 3840,
+      "ev": [
+        [
+          0,
+          1430,
+          100
+        ],
+        [
+          1440,
+          950,
+          100
+        ],
+        [
+          2400,
+          1430,
+          100
+        ]
+      ],
+      "grouping": "3+2+3",
+      "roles": "KB, KF",
+      "xyz": [
+        "alle",
+        "0.3–0.9",
+        "0.3–0.7"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": ""
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91041;s.reference=\"JG-R-004\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.6f;s.z=0.5f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2400},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91081,
+    "reference": "JG-R-008",
+    "name": "5-Achtel-Zyklus 3+2",
+    "purpose": "Zyklus und Takt fallen alle 5 Takte zusammen.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91081",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "2",
+      "period": "2400",
+      "min_duration": "950",
+      "max_duration": "1430",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    },
+    "canonical": {
+      "id": "JG-R-008",
+      "name": "5-Achtel-Zyklus 3+2",
+      "cat": [
+        3,
+        1
+      ],
+      "period": 2400,
+      "ev": [
+        [
+          0,
+          1430,
+          100
+        ],
+        [
+          1440,
+          950,
+          100
+        ]
+      ],
+      "grouping": "3+2 (Periode 5 Achtel)",
+      "roles": "KB, KF",
+      "xyz": [
+        "alle",
+        "0.3–0.9",
+        "0.5–0.9"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": "Zyklus und Takt fallen alle 5 Takte zusammen."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91081;s.reference=\"JG-R-008\";s.part=FigurePart::harmonyShort;s.period=Tick{2400};s.count=2;s.y=0.6f;s.z=0.7f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1430},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{950},0,100,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91121,
+    "reference": "JG-R-012",
+    "name": "Viertel-Gruppierung 3+3+2 über zwei Takte",
+    "purpose": "Langsame Asymmetrie: kraftvoll, aber ruhig.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91121",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "7680",
+      "min_duration": "1910",
+      "max_duration": "2870",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-012",
+      "name": "Viertel-Gruppierung 3+3+2 über zwei Takte",
+      "cat": [
+        2
+      ],
+      "period": 7680,
+      "ev": [
+        [
+          0,
+          2870,
+          96
+        ],
+        [
+          2880,
+          2870,
+          96
+        ],
+        [
+          5760,
+          1910,
+          96
+        ]
+      ],
+      "grouping": "3+3+2 (Viertel)",
+      "roles": "LB, KF, LF",
+      "xyz": [
+        "alle",
+        "0.5–1.0",
+        "0.0–0.4"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": "Langsame Asymmetrie: kraftvoll, aber ruhig."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91121;s.reference=\"JG-R-012\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=3;s.y=0.75f;s.z=0.2f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2870},0,96,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{2880},Tick{2870},0,96,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{5760},Tick{1910},0,96,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91131,
+    "reference": "JG-R-013",
+    "name": "Punktierte Halbe gegen 4/4",
+    "purpose": "Hemiolische Langzeitverschiebung; trifft den Taktanfang alle 3 Takte.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91131",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "1",
+      "period": "2880",
+      "min_duration": "2860",
+      "max_duration": "2860",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "1"
+    },
+    "canonical": {
+      "id": "JG-R-013",
+      "name": "Punktierte Halbe gegen 4/4",
+      "cat": [
+        3
+      ],
+      "period": 2880,
+      "ev": [
+        [
+          0,
+          2860,
+          90
+        ]
+      ],
+      "grouping": "Periode 3 Viertel",
+      "roles": "LB, LF, KF",
+      "xyz": [
+        "alle",
+        "0.2–0.9",
+        "0.2–0.5"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": "Hemiolische Langzeitverschiebung; trifft den Taktanfang alle 3 Takte."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91131;s.reference=\"JG-R-013\";s.part=FigurePart::harmonyShort;s.period=Tick{2880};s.count=1;s.y=0.55f;s.z=0.35f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2860},0,90,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91181,
+    "reference": "JG-R-018",
+    "name": "Halbe-Triolen gegen Viertel (3:2)",
+    "purpose": "3 Schläge pro Takt gegen 4",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91181",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "3840",
+      "min_duration": "1260",
+      "max_duration": "1260",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-018",
+      "name": "Halbe-Triolen gegen Viertel (3:2)",
+      "cat": [
+        5
+      ],
+      "period": 3840,
+      "ev": [
+        [
+          0,
+          1260,
+          84
+        ],
+        [
+          1280,
+          1260,
+          84
+        ],
+        [
+          2560,
+          1260,
+          84
+        ]
+      ],
+      "grouping": "3 Schläge pro Takt gegen 4",
+      "roles": "KF, LF, GS",
+      "xyz": [
+        "alle",
+        "0.3–0.9",
+        "0.4–0.8"
+      ],
+      "ev_status": "E",
+      "src": "Q-HEINE (Polyrhythmik allgemein, sekundär)",
+      "note": ""
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91181;s.reference=\"JG-R-018\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=3;s.y=0.6f;s.z=0.6000000000000001f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1260},0,84,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1280},Tick{1260},0,84,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{2560},Tick{1260},0,84,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91191,
+    "reference": "JG-R-019",
+    "name": "Ganztakt-Triolen (3 über 2 Takte)",
+    "purpose": "Sehr langsame Polyrhythmik: Kraft ohne Hektik.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91191",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "7680",
+      "min_duration": "2540",
+      "max_duration": "2540",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-019",
+      "name": "Ganztakt-Triolen (3 über 2 Takte)",
+      "cat": [
+        5
+      ],
+      "period": 7680,
+      "ev": [
+        [
+          0,
+          2540,
+          88
+        ],
+        [
+          2560,
+          2540,
+          88
+        ],
+        [
+          5120,
+          2540,
+          88
+        ]
+      ],
+      "grouping": "3 Schläge pro 2 Takte",
+      "roles": "LB, LF, KF",
+      "xyz": [
+        "alle",
+        "0.5–1.0",
+        "0.0–0.4"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": "Sehr langsame Polyrhythmik: Kraft ohne Hektik."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91191;s.reference=\"JG-R-019\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=3;s.y=0.75f;s.z=0.2f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2540},0,88,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{2560},Tick{2540},0,88,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{5120},Tick{2540},0,88,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91201,
+    "reference": "JG-R-020",
+    "name": "Ritual 2+3 in Vierteln (fünf Schläge, dann Pause)",
+    "purpose": "Eigene Rhythmisierung; nur das Prinzip 2+3 auf einer Tonhöhe ist belegt.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91201",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "5",
+      "period": "7680",
+      "min_duration": "900",
+      "max_duration": "900",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "5"
+    },
+    "canonical": {
+      "id": "JG-R-020",
+      "name": "Ritual 2+3 in Vierteln (fünf Schläge, dann Pause)",
+      "cat": [
+        2
+      ],
+      "period": 7680,
+      "ev": [
+        [
+          0,
+          900,
+          100
+        ],
+        [
+          960,
+          900,
+          80
+        ],
+        [
+          1920,
+          900,
+          96
+        ],
+        [
+          2880,
+          900,
+          78
+        ],
+        [
+          3840,
+          900,
+          78
+        ]
+      ],
+      "grouping": "2+3 Viertel + 3 Viertel Pause",
+      "roles": "LB, KF, TU, HM",
+      "xyz": [
+        "0.0–0.5",
+        "0.3–1.0",
+        "0.0–0.5"
+      ],
+      "ev_status": "N (Zellbau) / E",
+      "src": "Q-INDR (Ave Satani: Zwei- plus Dreitonfigur)",
+      "note": "Eigene Rhythmisierung; nur das Prinzip 2+3 auf einer Tonhöhe ist belegt."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91201;s.reference=\"JG-R-020\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=5;s.y=0.65f;s.z=0.25f;s.xLow=0.0f;s.xHigh=0.5f;s.attacks[0]={Tick{0},Tick{900},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{960},Tick{900},0,80,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{1920},Tick{900},0,96,PitchReference::chord,{'A',-1}};s.attacks[3]={Tick{2880},Tick{900},0,78,PitchReference::chord,{'A',-1}};s.attacks[4]={Tick{3840},Tick{900},0,78,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91261,
+    "reference": "JG-R-026",
+    "name": "Extension: Gruppe wächst 3 → 4 → 5 Achtel",
+    "purpose": "3+4+5 Achtel (Periode 12 Achtel)",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91261",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "5760",
+      "min_duration": "1400",
+      "max_duration": "2360",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-026",
+      "name": "Extension: Gruppe wächst 3 → 4 → 5 Achtel",
+      "cat": [
+        7,
+        3
+      ],
+      "period": 5760,
+      "ev": [
+        [
+          0,
+          1400,
+          96
+        ],
+        [
+          1440,
+          1880,
+          90
+        ],
+        [
+          3360,
+          2360,
+          86
+        ]
+      ],
+      "grouping": "3+4+5 Achtel (Periode 12 Achtel)",
+      "roles": "KB, KF",
+      "xyz": [
+        "alle",
+        "0.3–1.0",
+        "0.4–0.9"
+      ],
+      "ev_status": "I (Prinzip)",
+      "src": "Q-ASK (Fananalyse „The Hunt“: Ostinato wird erweitert)",
+      "note": ""
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91261;s.reference=\"JG-R-026\";s.part=FigurePart::harmonyShort;s.period=Tick{5760};s.count=3;s.y=0.65f;s.z=0.65f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{1400},0,96,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1440},Tick{1880},0,90,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{3360},Tick{2360},0,86,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91271,
+    "reference": "JG-R-027",
+    "name": "Kontraktion: Gruppe schrumpft 5 → 4 → 3 Achtel",
+    "purpose": "5+4+3 Achtel",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91271",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "3",
+      "period": "5760",
+      "min_duration": "1400",
+      "max_duration": "2360",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "JG-R-027",
+      "name": "Kontraktion: Gruppe schrumpft 5 → 4 → 3 Achtel",
+      "cat": [
+        7,
+        3
+      ],
+      "period": 5760,
+      "ev": [
+        [
+          0,
+          2360,
+          96
+        ],
+        [
+          2400,
+          1880,
+          90
+        ],
+        [
+          4320,
+          1400,
+          86
+        ]
+      ],
+      "grouping": "5+4+3 Achtel",
+      "roles": "KB, KF",
+      "xyz": [
+        "alle",
+        "0.3–1.0",
+        "0.4–0.9"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": ""
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91271;s.reference=\"JG-R-027\";s.part=FigurePart::harmonyShort;s.period=Tick{5760};s.count=3;s.y=0.65f;s.z=0.65f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{2360},0,96,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{2400},Tick{1880},0,90,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{4320},Tick{1400},0,86,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91291,
+    "reference": "JG-R-029",
+    "name": "Antizipierter Stoß (Akzent auf 4+), Periode 2 Takte",
+    "purpose": "ein Stoß auf 4+, gebunden in den nächsten Takt",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91291",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "1",
+      "period": "7680",
+      "min_duration": "1420",
+      "max_duration": "1420",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "1"
+    },
+    "canonical": {
+      "id": "JG-R-029",
+      "name": "Antizipierter Stoß (Akzent auf 4+), Periode 2 Takte",
+      "cat": [
+        4
+      ],
+      "period": 7680,
+      "ev": [
+        [
+          3360,
+          1420,
+          104
+        ]
+      ],
+      "grouping": "ein Stoß auf 4+, gebunden in den nächsten Takt",
+      "roles": "KF, KB, ST",
+      "xyz": [
+        "alle",
+        "0.5–1.0",
+        "0.3–0.8"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": ""
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91291;s.reference=\"JG-R-029\";s.part=FigurePart::harmonyShort;s.period=Tick{7680};s.count=1;s.y=0.75f;s.z=0.55f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{3360},Tick{1420},0,104,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 91361,
+    "reference": "JG-R-036",
+    "name": "Ganztaktiges Gewicht (ein Schlag pro Takt)",
+    "purpose": "Stabile Kraft.",
+    "runtime_contract": {
+      "style": "6",
+      "source": "91361",
+      "group": "0",
+      "bundle": "0",
+      "output": "1",
+      "count": "1",
+      "period": "3840",
+      "min_duration": "3800",
+      "max_duration": "3800",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "1"
+    },
+    "canonical": {
+      "id": "JG-R-036",
+      "name": "Ganztaktiges Gewicht (ein Schlag pro Takt)",
+      "cat": [
+        2
+      ],
+      "period": 3840,
+      "ev": [
+        [
+          0,
+          3800,
+          92
+        ]
+      ],
+      "grouping": "ein Schlag",
+      "roles": "LB, LF, KF",
+      "xyz": [
+        "alle",
+        "0.4–1.0",
+        "0.0–0.3"
+      ],
+      "ev_status": "E",
+      "src": "—",
+      "note": "Stabile Kraft."
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/jerry-goldsmith/JG_Vokabular.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=91361;s.reference=\"JG-R-036\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=1;s.y=0.7f;s.z=0.15f;s.xLow=0.0f;s.xHigh=1.0f;s.attacks[0]={Tick{0},Tick{3800},0,92,PitchReference::chord,{'A',-1}};s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: volle Akkordfigur nicht in monophonen Bass reduzieren. LF ist bei einigen Quellen kanonisch erlaubt, würde aber die geschützte Goldsmith-Fläche ändern; kein Versuch ohne gesonderte Abnahme.",
+    "alternative": "Vorhandene passende native KF-/Bassgruppen bleiben. Keine fremde Kurzfigur als reparierte Originalquelle ausgeben."
+  },
+  {
+    "runtime_id": 101093,
+    "reference": "HS-R09",
+    "name": "Pastorale im 12/8-Gefühl",
+    "purpose": "Wiegende Viertel-Achtel-Bewegung im Triolenraster des 4/4-Takts.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101093",
+      "group": "0",
+      "bundle": "9",
+      "output": "3",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "1600",
+      "max_duration": "1600",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "2"
+    },
+    "canonical": {
+      "id": "R09",
+      "schluessel": "pastorale_128",
+      "name": "Pastorale im 12/8-Gefühl",
+      "raster_pro_takt": 12,
+      "raster_name": "Achteltriolen",
+      "taktbezug": "4/4",
+      "periode_schritte": 12,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 1,
+      "spuren": {
+        "Kurzer Bass": [
+          {
+            "einsatz": 0,
+            "dauer": 5,
+            "velocity": 70,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 6,
+            "dauer": 5,
+            "velocity": 60,
+            "tonfunktion": "Q"
+          }
+        ],
+        "Kurze Fläche": [
+          {
+            "einsatz": 3,
+            "dauer": 2,
+            "velocity": 50,
+            "tonfunktion": "V-"
+          },
+          {
+            "einsatz": 9,
+            "dauer": 2,
+            "velocity": 46,
+            "tonfunktion": "V-"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Kurzer Bass": [],
+        "Kurze Fläche": []
+      },
+      "funktion": "Wiegende Viertel-Achtel-Bewegung im Triolenraster des 4/4-Takts.",
+      "ausdruck": "Wiegen, Landschaft",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q3 (Rohan 6er-Lilt), eigene Ableitung"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101093;s.reference=\"HS-R09\";s.part=FigurePart::bassShort;s.period=Tick{3840};s.count=2;s.y=0.16f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1600},0,70,PitchReference::bass,{'A',-1}};s.attacks[1]={Tick{1920},Tick{1600},0,60,PitchReference::bassFifth,{'A',-1}};s.bundle=9;s.x=0.88f;s.bassDegrees=true;return s;}(),",
+    "decision": "Zurückgestellt: vollständiger ternärer Wiegebass ist eher ein gebundener LB-Kandidat; außerhalb der priorisierten fünf zunächst nur dokumentiert.",
+    "alternative": "Vorhandener langsamer Pendelbass HS-R36 besitzt ähnliche Ruhe, aber einen anderen Rhythmus; keine Gleichsetzung."
+  },
+  {
+    "runtime_id": 101111,
+    "reference": "HS-R11",
+    "name": "Hymnenpuls",
+    "purpose": "Choralartige Viertel ohne Pause (legato).",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101111",
+      "group": "0",
+      "bundle": "11",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "960",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "4"
+    },
+    "canonical": {
+      "id": "R11",
+      "schluessel": "hymnenpuls",
+      "name": "Hymnenpuls",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 16,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 1,
+      "spuren": {
+        "Kurze Fläche": [
+          {
+            "einsatz": 0,
+            "dauer": 4,
+            "velocity": 62,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 4,
+            "dauer": 4,
+            "velocity": 50,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 4,
+            "velocity": 56,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 12,
+            "dauer": 4,
+            "velocity": 50,
+            "tonfunktion": "V"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Kurze Fläche": []
+      },
+      "funktion": "Choralartige Viertel ohne Pause (legato).",
+      "ausdruck": "Feierlichkeit",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q2 (Hymn-Setting)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101111;s.reference=\"HS-R11\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=4;s.y=0.53f;s.z=.1f;s.attacks[0]={Tick{0},Tick{960},0,62,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{960},Tick{960},0,50,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{1920},Tick{960},0,56,PitchReference::chord,{'A',-1}};s.attacks[3]={Tick{2880},Tick{960},0,50,PitchReference::chord,{'A',-1}};s.bundle=11;s.x=0.7183333333333333f;s.bassDegrees=false;return s;}(),",
+    "decision": "Experiment B1: ganze Quelle unverändert als Lange Fläche prüfen. Keine Kürzung oder Ausnahme von der tatsächlichen Instrumentenprüfung.",
+    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen."
+  },
+  {
+    "runtime_id": 101135,
+    "reference": "HS-R13",
+    "name": "Glockenschläge",
+    "purpose": "Ein Stich alle 4 Takte, ein Nachklang-Tupfer in Takt 3.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101135",
+      "group": "0",
+      "bundle": "13",
+      "output": "5",
+      "count": "1",
+      "period": "15360",
+      "min_duration": "1920",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "1"
+    },
+    "canonical": {
+      "id": "R13",
+      "schluessel": "glocken",
+      "name": "Glockenschläge",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 64,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 4,
+      "spuren": {
+        "Stich": [
+          {
+            "einsatz": 0,
+            "dauer": 16,
+            "velocity": 92,
+            "tonfunktion": "B+12"
+          }
+        ],
+        "Tupfer": [
+          {
+            "einsatz": 40,
+            "dauer": 8,
+            "velocity": 56,
+            "tonfunktion": "A*"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Stich": [
+          0
+        ],
+        "Tupfer": []
+      },
+      "funktion": "Ein Stich alle 4 Takte, ein Nachklang-Tupfer in Takt 3.",
+      "ausdruck": "Zeremonie, Zeit",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q2 (Einzelereignisse Glocke/Tamtam)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101135;s.reference=\"HS-R13\";s.part=FigurePart::impulse;s.period=Tick{15360};s.count=1;s.y=0.348f;s.z=.1f;s.attacks[0]={Tick{9600},Tick{1920},-1,56,PitchReference::voicingTone,{'A',-1}};s.bundle=13;s.x=0.524f;s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: ausklingender TU-Einzelton bzw. Harfenfigur, kein Kurzakzent. Ganze AR-Quelle wäre technisch möglich, würde aber Instrumentierung und Vordergrundkoordination ändern.",
+    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz."
+  },
+  {
+    "runtime_id": 101165,
+    "reference": "HS-R16",
+    "name": "Harfen-Tupfer",
+    "purpose": "Wenige gebrochene Einzeltöne pro Doppeltakt.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101165",
+      "group": "0",
+      "bundle": "16",
+      "output": "5",
+      "count": "3",
+      "period": "7680",
+      "min_duration": "480",
+      "max_duration": "1440",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    },
+    "canonical": {
+      "id": "R16",
+      "schluessel": "harfe_sparsam",
+      "name": "Harfen-Tupfer",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 32,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 2,
+      "spuren": {
+        "Tupfer": [
+          {
+            "einsatz": 6,
+            "dauer": 4,
+            "velocity": 52,
+            "tonfunktion": "A*"
+          },
+          {
+            "einsatz": 10,
+            "dauer": 2,
+            "velocity": 44,
+            "tonfunktion": "A3"
+          },
+          {
+            "einsatz": 26,
+            "dauer": 6,
+            "velocity": 48,
+            "tonfunktion": "A4"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Tupfer": []
+      },
+      "funktion": "Wenige gebrochene Einzeltöne pro Doppeltakt.",
+      "ausdruck": "Funkeln, Geheimnis",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q2 (Harfe, Celesta als Glanzfarbe)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101165;s.reference=\"HS-R16\";s.part=FigurePart::impulse;s.period=Tick{7680};s.count=3;s.y=0.126f;s.z=.1f;s.attacks[0]={Tick{1440},Tick{960},-1,52,PitchReference::voicingTone,{'A',-1}};s.attacks[1]={Tick{2400},Tick{480},2,44,PitchReference::voicingTone,{'A',-1}};s.attacks[2]={Tick{6240},Tick{1440},3,48,PitchReference::voicingTone,{'A',-1}};s.bundle=16;s.x=0.404f;s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: ausklingender TU-Einzelton bzw. Harfenfigur, kein Kurzakzent. Ganze AR-Quelle wäre technisch möglich, würde aber Instrumentierung und Vordergrundkoordination ändern.",
+    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz."
+  },
+  {
+    "runtime_id": 101193,
+    "reference": "HS-R19",
+    "name": "Prozession",
+    "purpose": "Halbe-Puls, schwer und gleichmäßig.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101193",
+      "group": "0",
+      "bundle": "19",
+      "output": "3",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "1920",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "2"
+    },
+    "canonical": {
+      "id": "R19",
+      "schluessel": "prozession",
+      "name": "Prozession",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 16,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 1,
+      "spuren": {
+        "Drums": [
+          {
+            "einsatz": 0,
+            "dauer": 2,
+            "velocity": 84,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 2,
+            "velocity": 62,
+            "tonfunktion": "DR:tief"
+          }
+        ],
+        "Kurzer Bass": [
+          {
+            "einsatz": 0,
+            "dauer": 8,
+            "velocity": 72,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 8,
+            "velocity": 60,
+            "tonfunktion": "Q"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Drums": [],
+        "Kurzer Bass": []
+      },
+      "funktion": "Halbe-Puls, schwer und gleichmäßig.",
+      "ausdruck": "Würde, Trauerzug",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q4 (Trauermarsch, ROTK D2/T4)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101193;s.reference=\"HS-R19\";s.part=FigurePart::bassShort;s.period=Tick{3840};s.count=2;s.y=0.32166666666666666f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1920},0,72,PitchReference::bass,{'A',-1}};s.attacks[1]={Tick{1920},Tick{1920},0,60,PitchReference::bassFifth,{'A',-1}};s.bundle=19;s.x=0.4033333333333333f;s.bassDegrees=true;return s;}(),",
+    "decision": "Experiment B1: ganze monophone Bassfigur unverändert als Langer Bass prüfen; Zeiten, Bassfunktionen und Zyklus bleiben gleich.",
+    "alternative": "LB muss die spätere schnellere Phase musikalisch sprechen können; sonst vorhandener nativer KB-Fallback, keine aufgeteilte/verkürzte Originalfigur."
+  },
+  {
+    "runtime_id": 101211,
+    "reference": "HS-R21",
+    "name": "Trauermarsch",
+    "purpose": "Punktierte Marschfigur, langsam.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101211",
+      "group": "0",
+      "bundle": "21",
+      "output": "1",
+      "count": "2",
+      "period": "3840",
+      "min_duration": "960",
+      "max_duration": "1440",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    },
+    "canonical": {
+      "id": "R21",
+      "schluessel": "trauermarsch",
+      "name": "Trauermarsch",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 16,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 1,
+      "spuren": {
+        "Drums": [
+          {
+            "einsatz": 0,
+            "dauer": 1,
+            "velocity": 104,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 6,
+            "dauer": 1,
+            "velocity": 80,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 1,
+            "velocity": 104,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 12,
+            "dauer": 1,
+            "velocity": 80,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 14,
+            "dauer": 1,
+            "velocity": 80,
+            "tonfunktion": "DR:fell"
+          }
+        ],
+        "Kurze Fläche": [
+          {
+            "einsatz": 0,
+            "dauer": 6,
+            "velocity": 64,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 4,
+            "velocity": 58,
+            "tonfunktion": "V"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Drums": [
+          0,
+          8
+        ],
+        "Kurze Fläche": []
+      },
+      "funktion": "Punktierte Marschfigur, langsam.",
+      "ausdruck": "Trauer, Opfer",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q4 (Faramirs Ritt als Trauermarsch)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101211;s.reference=\"HS-R21\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=2;s.y=0.51f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1440},0,64,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{1920},Tick{960},0,58,PitchReference::chord,{'A',-1}};s.bundle=21;s.x=0.27749999999999997f;s.bassDegrees=false;return s;}(),",
+    "decision": "Experiment B1: ganze Quelle unverändert als Lange Fläche prüfen. Keine Kürzung oder Ausnahme von der tatsächlichen Instrumentenprüfung.",
+    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen."
+  },
+  {
+    "runtime_id": 101261,
+    "reference": "HS-R26",
+    "name": "Heldengeste",
+    "purpose": "Punktierte Fanfarenfigur, dann Halteklang.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101261",
+      "group": "0",
+      "bundle": "26",
+      "output": "1",
+      "count": "4",
+      "period": "3840",
+      "min_duration": "240",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "2"
+    },
+    "canonical": {
+      "id": "R26",
+      "schluessel": "heldengeste",
+      "name": "Heldengeste",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 16,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 1,
+      "spuren": {
+        "Kurze Fläche": [
+          {
+            "einsatz": 0,
+            "dauer": 3,
+            "velocity": 100,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 3,
+            "dauer": 1,
+            "velocity": 76,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 4,
+            "dauer": 4,
+            "velocity": 92,
+            "tonfunktion": "V"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 8,
+            "velocity": 86,
+            "tonfunktion": "V"
+          }
+        ],
+        "Drums": [
+          {
+            "einsatz": 0,
+            "dauer": 1,
+            "velocity": 100,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 4,
+            "dauer": 1,
+            "velocity": 84,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 8,
+            "dauer": 1,
+            "velocity": 92,
+            "tonfunktion": "DR:metall"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Kurze Fläche": [
+          0,
+          4
+        ],
+        "Drums": [
+          0,
+          8
+        ]
+      },
+      "funktion": "Punktierte Fanfarenfigur, dann Halteklang.",
+      "ausdruck": "Heroik",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "D",
+      "quellenbezug": "freie Ableitung (Q2: heroische Blechgesten)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101261;s.reference=\"HS-R26\";s.part=FigurePart::harmonyShort;s.period=Tick{3840};s.count=4;s.y=0.7522222222222221f;s.z=.1f;s.attacks[0]={Tick{0},Tick{720},0,100,PitchReference::chord,{'A',-1}};s.attacks[1]={Tick{720},Tick{240},0,76,PitchReference::chord,{'A',-1}};s.attacks[2]={Tick{960},Tick{960},0,92,PitchReference::chord,{'A',-1}};s.attacks[3]={Tick{1920},Tick{1920},0,86,PitchReference::chord,{'A',-1}};s.bundle=26;s.x=0.7311111111111112f;s.bassDegrees=false;return s;}(),",
+    "decision": "Experiment B1: ganze Quelle unverändert als Lange Fläche prüfen. Keine Kürzung oder Ausnahme von der tatsächlichen Instrumentenprüfung.",
+    "alternative": "Bestehende korrekt geeignete native Quellen bleiben Fallback. LF-Patch muss Attacken der Quelle musikalisch tragen; akustisch noch offen."
+  },
+  {
+    "runtime_id": 101283,
+    "reference": "HS-R28",
+    "name": "Kriegsverdichtung",
+    "purpose": "Vier Takte Verdichtung: Ganze → Halbe → Viertel → Sechzehntel (Drums) / Achtel (Bass).",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101283",
+      "group": "0",
+      "bundle": "28",
+      "output": "3",
+      "count": "15",
+      "period": "15360",
+      "min_duration": "480",
+      "max_duration": "1920",
+      "cap_min": "240",
+      "cap_max": "960",
+      "duration_violations": "1"
+    },
+    "canonical": {
+      "id": "R28",
+      "schluessel": "kriegsverdichtung",
+      "name": "Kriegsverdichtung",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 64,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 4,
+      "spuren": {
+        "Drums": [
+          {
+            "einsatz": 0,
+            "dauer": 1,
+            "velocity": 100,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 16,
+            "dauer": 1,
+            "velocity": 100,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 24,
+            "dauer": 1,
+            "velocity": 88,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 32,
+            "dauer": 1,
+            "velocity": 104,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 36,
+            "dauer": 1,
+            "velocity": 78,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 40,
+            "dauer": 1,
+            "velocity": 96,
+            "tonfunktion": "DR:tief"
+          },
+          {
+            "einsatz": 44,
+            "dauer": 1,
+            "velocity": 78,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 48,
+            "dauer": 1,
+            "velocity": 110,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 49,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 50,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 51,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 52,
+            "dauer": 1,
+            "velocity": 110,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 53,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 54,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 55,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 56,
+            "dauer": 1,
+            "velocity": 110,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 57,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 58,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 59,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 60,
+            "dauer": 1,
+            "velocity": 110,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 61,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 62,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          },
+          {
+            "einsatz": 63,
+            "dauer": 1,
+            "velocity": 74,
+            "tonfunktion": "DR:fell"
+          }
+        ],
+        "Kurzer Bass": [
+          {
+            "einsatz": 0,
+            "dauer": 8,
+            "velocity": 90,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 16,
+            "dauer": 4,
+            "velocity": 92,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 24,
+            "dauer": 4,
+            "velocity": 86,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 32,
+            "dauer": 2,
+            "velocity": 96,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 36,
+            "dauer": 2,
+            "velocity": 84,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 40,
+            "dauer": 2,
+            "velocity": 94,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 44,
+            "dauer": 2,
+            "velocity": 84,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 48,
+            "dauer": 2,
+            "velocity": 104,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 50,
+            "dauer": 2,
+            "velocity": 82,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 52,
+            "dauer": 2,
+            "velocity": 104,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 54,
+            "dauer": 2,
+            "velocity": 82,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 56,
+            "dauer": 2,
+            "velocity": 104,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 58,
+            "dauer": 2,
+            "velocity": 82,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 60,
+            "dauer": 2,
+            "velocity": 104,
+            "tonfunktion": "B"
+          },
+          {
+            "einsatz": 62,
+            "dauer": 2,
+            "velocity": 82,
+            "tonfunktion": "B"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Drums": [
+          0,
+          16,
+          32,
+          40,
+          48,
+          52,
+          56,
+          60
+        ],
+        "Kurzer Bass": [
+          0,
+          16,
+          32,
+          40,
+          48,
+          52,
+          56,
+          60
+        ]
+      },
+      "funktion": "Vier Takte Verdichtung: Ganze → Halbe → Viertel → Sechzehntel (Drums) / Achtel (Bass).",
+      "ausdruck": "Krieg, Steigerung",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "A",
+      "quellenbezug": "Q2 (Schichtverdichtung)"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101283;s.reference=\"HS-R28\";s.part=FigurePart::bassShort;s.period=Tick{15360};s.count=15;s.y=0.8539999999999999f;s.z=.1f;s.attacks[0]={Tick{0},Tick{1920},0,90,PitchReference::bass,{'A',-1}};s.attacks[1]={Tick{3840},Tick{960},0,92,PitchReference::bass,{'A',-1}};s.attacks[2]={Tick{5760},Tick{960},0,86,PitchReference::bass,{'A',-1}};s.attacks[3]={Tick{7680},Tick{480},0,96,PitchReference::bass,{'A',-1}};s.attacks[4]={Tick{8640},Tick{480},0,84,PitchReference::bass,{'A',-1}};s.attacks[5]={Tick{9600},Tick{480},0,94,PitchReference::bass,{'A',-1}};s.attacks[6]={Tick{10560},Tick{480},0,84,PitchReference::bass,{'A',-1}};s.attacks[7]={Tick{11520},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[8]={Tick{12000},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.attacks[9]={Tick{12480},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[10]={Tick{12960},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.attacks[11]={Tick{13440},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[12]={Tick{13920},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.attacks[13]={Tick{14400},Tick{480},0,104,PitchReference::bass,{'A',-1}};s.attacks[14]={Tick{14880},Tick{480},0,82,PitchReference::bass,{'A',-1}};s.bundle=28;s.x=0.48f;s.bassDegrees=false;return s;}(),",
+    "decision": "Experiment B1: ganze monophone Bassfigur unverändert als Langer Bass prüfen; Zeiten, Bassfunktionen und Zyklus bleiben gleich.",
+    "alternative": "LB muss die spätere schnellere Phase musikalisch sprechen können; sonst vorhandener nativer KB-Fallback, keine aufgeteilte/verkürzte Originalfigur."
+  },
+  {
+    "runtime_id": 101355,
+    "reference": "HS-R35",
+    "name": "Tropfen",
+    "purpose": "Drei Einzeltöne in drei Takten, unregelmäßig wirkend, aber quantisiert.",
+    "runtime_contract": {
+      "style": "8",
+      "source": "101355",
+      "group": "0",
+      "bundle": "35",
+      "output": "5",
+      "count": "3",
+      "period": "11520",
+      "min_duration": "960",
+      "max_duration": "1440",
+      "cap_min": "240",
+      "cap_max": "720",
+      "duration_violations": "3"
+    },
+    "canonical": {
+      "id": "R35",
+      "schluessel": "tropfen",
+      "name": "Tropfen",
+      "raster_pro_takt": 16,
+      "raster_name": "Sechzehntel",
+      "taktbezug": "4/4",
+      "periode_schritte": 48,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 3,
+      "spuren": {
+        "Tupfer": [
+          {
+            "einsatz": 0,
+            "dauer": 4,
+            "velocity": 44,
+            "tonfunktion": "A*"
+          },
+          {
+            "einsatz": 22,
+            "dauer": 4,
+            "velocity": 40,
+            "tonfunktion": "A2"
+          },
+          {
+            "einsatz": 38,
+            "dauer": 6,
+            "velocity": 42,
+            "tonfunktion": "A3"
+          }
+        ]
+      },
+      "akzente_ge_90": {
+        "Tupfer": []
+      },
+      "funktion": "Drei Einzeltöne in drei Takten, unregelmäßig wirkend, aber quantisiert.",
+      "ausdruck": "Stille, Tau, Einsamkeit",
+      "variation": "",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "D",
+      "quellenbezug": "freie Ableitung"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/howard-shore/canonical-phase2/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=101355;s.reference=\"HS-R35\";s.part=FigurePart::impulse;s.period=Tick{11520};s.count=3;s.y=0.35f;s.z=.1f;s.attacks[0]={Tick{0},Tick{960},-1,44,PitchReference::voicingTone,{'A',-1}};s.attacks[1]={Tick{5280},Tick{960},1,40,PitchReference::voicingTone,{'A',-1}};s.attacks[2]={Tick{9120},Tick{1440},2,42,PitchReference::voicingTone,{'A',-1}};s.bundle=35;s.x=0.5f;s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: ausklingender TU-Einzelton bzw. Harfenfigur, kein Kurzakzent. Ganze AR-Quelle wäre technisch möglich, würde aber Instrumentierung und Vordergrundkoordination ändern.",
+    "alternative": "Vorhandene AR-Wellen HS-R14/R15 oder andere passende TU-Figuren sind eigenständige Alternativen, kein quellentreuer Ersatz."
+  },
+  {
+    "runtime_id": 111125,
+    "reference": "XM-R12",
+    "name": "Celesta-Triolen",
+    "purpose": "Sechzehnteltriolen als Verzierung auf 1 und 3 im binären Takt.",
+    "runtime_contract": {
+      "style": "9",
+      "source": "111125",
+      "group": "0",
+      "bundle": "12",
+      "output": "5",
+      "count": "8",
+      "period": "3840",
+      "min_duration": "160",
+      "max_duration": "640",
+      "cap_min": "240",
+      "cap_max": "1920",
+      "duration_violations": "6"
+    },
+    "canonical": {
+      "id": "R12",
+      "schluessel": "celesta_triolen",
+      "name": "Celesta-Triolen",
+      "profil": "X",
+      "raster_pro_takt": 24,
+      "zeitart": "Triolen",
+      "periode_schritte": 24,
+      "spur_perioden": {},
+      "wiederkehr_nach_takten": 1,
+      "spuren": {
+        "Tupfer": [
+          {
+            "einsatz": 0,
+            "dauer": 1,
+            "velocity": 64,
+            "tonfunktion": "A*"
+          },
+          {
+            "einsatz": 1,
+            "dauer": 1,
+            "velocity": 50,
+            "tonfunktion": "A*+1"
+          },
+          {
+            "einsatz": 2,
+            "dauer": 1,
+            "velocity": 54,
+            "tonfunktion": "A*"
+          },
+          {
+            "einsatz": 6,
+            "dauer": 2,
+            "velocity": 52,
+            "tonfunktion": "A3"
+          },
+          {
+            "einsatz": 12,
+            "dauer": 1,
+            "velocity": 60,
+            "tonfunktion": "A*"
+          },
+          {
+            "einsatz": 13,
+            "dauer": 1,
+            "velocity": 48,
+            "tonfunktion": "A*-1"
+          },
+          {
+            "einsatz": 14,
+            "dauer": 1,
+            "velocity": 52,
+            "tonfunktion": "A*"
+          },
+          {
+            "einsatz": 18,
+            "dauer": 4,
+            "velocity": 46,
+            "tonfunktion": "A4"
+          }
+        ]
+      },
+      "hauptakzente": [
+        0
+      ],
+      "funktion": "Sechzehnteltriolen als Verzierung auf 1 und 3 im binären Takt.",
+      "ausdruck": "Funkeln, Magie",
+      "harmonische_voraussetzung": "beliebiger Akkordwechsel",
+      "umsetzungsstufe": "A",
+      "sicherheit": "D",
+      "quellenbezug": "R3",
+      "hoerprobe_modell": "H14"
+    },
+    "canonical_path": "/workspace/work/stromscore-final/docs/research/xmas/canonical/daten/rhythmische_modelle.json",
+    "runtime_definition": "[]{LayerFigure s;s.id=111125;s.reference=\"XM-R12\";s.part=FigurePart::impulse;s.period=Tick{3840};s.count=8;s.y=0.4f;s.z=.1f;s.attacks[0]={Tick{0},Tick{160},-1,64,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[1]={Tick{160},Tick{160},1,50,PitchReference::voicingNeighbor,{'V',-1,2}};s.attacks[2]={Tick{320},Tick{160},-1,54,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[3]={Tick{960},Tick{320},2,52,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[4]={Tick{1920},Tick{160},-1,60,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[5]={Tick{2080},Tick{160},-1,48,PitchReference::voicingNeighbor,{'V',-1,6}};s.attacks[6]={Tick{2240},Tick{160},-1,52,PitchReference::voicingTone,{'A',-1,-1}};s.attacks[7]={Tick{2880},Tick{640},3,46,PitchReference::voicingTone,{'A',-1,-1}};s.bundle=12;s.x=0.5f;s.bassDegrees=false;return s;}(),",
+    "decision": "Zurückgestellt: echte160-Tick-Verzierungen; keine Verlängerung und keine pauschale Absenkung des TU-Minimums. AR-Umzug verändert Rollenkoordination/Instrumentierung und ist keine neutrale Reparatur.",
+    "alternative": "Vorhandene passende X-MAS-Tupfer, insbesondere nichttriolische Quellen; kein Ersatz als angeblich identisches R12."
+  }
+]
