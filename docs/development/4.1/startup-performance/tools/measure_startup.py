@@ -6,7 +6,7 @@ env=os.environ|{'LD_LIBRARY_PATH':'/workspace/work/sysroot/usr/lib/x86_64-linux-
 field='/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field'
 variants=['current','startup-short','startup-chase','history600','preA2'];count=int(sys.argv[1])if len(sys.argv)>1 else 5
 # Existing musical styles retain their IDs; 10 is CUSTOM.
-names=['Neutral','Barry','Williams','Herrmann','Morricone','Carpenter','DarkSynth','Goldsmith','Shore','XMAS','CUSTOM','Americana']
+names=['Neutral','Barry','Herrmann','Williams','Morricone','DarkSynth','Goldsmith','PopRock','Shore','XMAS','CUSTOM','Americana']
 playing=[0,2,4,6,8,10,12]
 def config(style,block,sr):
  other=(style+1)%12
@@ -29,6 +29,14 @@ for rep in range(count):
     p=subprocess.run([str(W/phase/'AuditRunner'),str(inp),str(out)],env=env,capture_output=True,text=True)
     if p.returncode:raise RuntimeError((phase,case,p.returncode,p.stderr[-500:]))
    timing=json.loads((out/'timing.json').read_text());starts=list(csv.DictReader((out/'startup.csv').open()));section=[]
+   # All stopped sections fit entirely inside their captured windows. Remaining
+   # callbacks are playing callbacks outside the startup windows.
+   remaining=timing['blocks']-len(starts)
+   timing['outside_startup_mean_cpu_us']=(timing['cpu']['mean']*timing['blocks']-sum(float(v['cpu_us'])for v in starts))/remaining
+   startup_samples={int(float(v['sample']))for v in starts}
+   for peak in timing['peaks']:peak['startup_window']=peak['sample']in startup_samples
+   timing['captured_startup_cpu_over_budget']=sum(float(v['cpu_us'])>timing['budget_us']for v in starts)
+   timing['captured_startup_wall_over_budget']=sum(float(v['wall_us'])>timing['budget_us']for v in starts)
    for i in playing:
     rows=[v for v in starts if int(float(v['section']))==i];assert rows,(phase,case,i)
     section.append(dict(index=i,name=cfg['sections'][i]['name'],first_cpu_us=float(rows[0]['cpu_us']),first_wall_us=float(rows[0]['wall_us']),cpu_sum32_us=sum(float(v['cpu_us'])for v in rows),cpu_max_next31_us=max([float(v['cpu_us'])for v in rows[1:]]or[0]),wall_max32_us=max(float(v['wall_us'])for v in rows),cpu_sum4_us=sum(float(v['cpu_us'])for v in rows[:4]),blocks=len(rows)))
