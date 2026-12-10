@@ -17,7 +17,7 @@ Native Schlussabnahme: [48641734493](https://github.com/StromschlagProductions/S
 
 86/86 gezielte Tests, neun LIVE-Gruppen, pluginval Strictness 8, Paket-/Versions-/x64-Prüfung bestanden. Paket und originale Prüfarchive dauerhaft unter `windows/`, Details in `WINDOWS_RESULT.json` und im Bericht. Der vorläufige S1/S2-Lauf wird nicht als bestandene Schlussabnahme gezählt.
 
-Quellcode bleibt eingefroren. Nach Paketarchivierung und geprüftem dauerhaftem Download Entwicklungsstopp.
+Quellcode bleibt eingefroren. Paket dauerhaft archiviert; direkter GitHub-Download mit HTTP 200 und exakter nativer SHA-256 geprüft (DOWNLOAD_VERIFIED.json). Entwicklungsstopp.
 
 ## Verbindliche Grenzen
 
