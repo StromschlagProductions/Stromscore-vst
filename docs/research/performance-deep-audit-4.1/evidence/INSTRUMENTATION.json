@@ -1,0 +1,137 @@
+[
+  {
+    "file": "ScoreEngine.h",
+    "function": "nextOnset",
+    "index": 0
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "authoredMotif",
+    "index": 1
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "authoredMotifUncached",
+    "index": 2
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "allowsPassingHarmony",
+    "index": 3
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "allowsPassingHarmonyUncached",
+    "index": 4
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "locate",
+    "index": 5
+  },
+  {
+    "file": "LayerAdapter.h",
+    "function": "layerFits",
+    "index": 6
+  },
+  {
+    "file": "SequenceAdapter.h",
+    "function": "sequenceFits",
+    "index": 7
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "motifOccurrence",
+    "index": 8
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "ensurePhrase",
+    "index": 9
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "prepareAt",
+    "index": 10
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "chase",
+    "index": 11
+  },
+  {
+    "file": "MusicalMorphAdapter.h",
+    "function": "morphCorridor",
+    "index": 12
+  },
+  {
+    "file": "MusicalMorphAdapter.h",
+    "function": "updateMusicalMorph",
+    "index": 13
+  },
+  {
+    "file": "MusicalMorphAdapter.h",
+    "function": "reconcileMorphForeground",
+    "index": 14
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "roleRhythm",
+    "index": 16
+  },
+  {
+    "file": "SequenceAdapter.h",
+    "function": "prepareSequences",
+    "index": 18
+  },
+  {
+    "file": "SequenceAdapter.h",
+    "function": "prepareLeadEvent",
+    "index": 19
+  },
+  {
+    "file": "SequenceAdapter.h",
+    "function": "prepareFigureEvent",
+    "index": 20
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "render",
+    "index": 22
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "motifPitchMask",
+    "index": 23
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "updateScene",
+    "index": 24
+  },
+  {
+    "file": "ScoreEngine.h",
+    "function": "dynamicsCc",
+    "index": 25
+  },
+  {
+    "file": "DevelopmentAdapter.h",
+    "function": "developmentPick",
+    "index": 26
+  },
+  {
+    "file": "MusicalMorphAdapter.h",
+    "function": "morphSource",
+    "index": 27
+  },
+  {
+    "file": "LayerAdapter.h",
+    "function": "layerPlayable",
+    "index": 29
+  },
+  {
+    "file": "SequenceAdapter.h",
+    "function": "sequencePitch",
+    "index": 30
+  }
+]

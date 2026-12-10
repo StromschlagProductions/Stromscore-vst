@@ -1,0 +1,38 @@
+{
+  "style": 0,
+  "seed": 23,
+  "bars": 16,
+  "block": 64,
+  "sr": 48000,
+  "path": 5,
+  "z": 0.6,
+  "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+  "styleCycle": true,
+  "sections": [
+    {
+      "duration": 32,
+      "hostQ": 0
+    },
+    {
+      "duration": 2,
+      "hostQ": 32,
+      "playing": false
+    },
+    {
+      "duration": 16,
+      "hostQ": 32
+    },
+    {
+      "duration": 16,
+      "hostQ": 8
+    },
+    {
+      "duration": 16,
+      "hostQ": 0
+    },
+    {
+      "duration": 16,
+      "hostQ": 64
+    }
+  ]
+}

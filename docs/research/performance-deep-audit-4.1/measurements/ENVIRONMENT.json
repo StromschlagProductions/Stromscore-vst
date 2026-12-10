@@ -1,0 +1,26 @@
+{
+  "uname": {
+    "system": "Linux",
+    "node": "f4b5cbf95b2c",
+    "release": "6.18.64",
+    "version": "#1 SMP Fri Nov 20 00:21:14 UTC 2026",
+    "machine": "x86_64",
+    "processor": ""
+  },
+  "binary": "/workspace/work/deep-audit-lab/timing/runner",
+  "binary_sha256": "be3b2e309f43ad739eaa0f3a0a8b9762e714e6b752599509a3031c3cbbc78709",
+  "shared_code_sha256": "1fb9b91d92217c19a83ac3967608b6d2cfc1097be114d0006bec27d1967bd0d5",
+  "serial_jobs": true,
+  "instrumentation": false,
+  "environment": {
+    "DISPLAY": ":99",
+    "LD_LIBRARY_PATH": "/workspace/work/sysroot/usr/lib/x86_64-linux-gnu"
+  },
+  "cgroup_before": {
+    "/sys/fs/cgroup/cpu.max": "200000 100000\n",
+    "/sys/fs/cgroup/cpu.stat": "usage_usec 23426085334\nuser_usec 22095829485\nsystem_usec 1330255848\nnice_usec 0\nnr_periods 304823\nnr_throttled 54518\nthrottled_usec 4541703622\nnr_bursts 0\nburst_usec 0\n"
+  },
+  "cgroup_after": {
+    "/sys/fs/cgroup/cpu.stat": "usage_usec 23469934054\nuser_usec 22137051221\nsystem_usec 1332882832\nnice_usec 0\nnr_periods 305268\nnr_throttled 54518\nthrottled_usec 4541703622\nnr_bursts 0\nburst_usec 0\n"
+  }
+}

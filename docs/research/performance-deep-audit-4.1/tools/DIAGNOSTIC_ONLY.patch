@@ -1,0 +1,267 @@
+--- a/Source/DevelopmentAdapter.h
++++ diagnostic-only/Source/DevelopmentAdapter.h
+@@ -83,7 +83,7 @@
+     return cache.selected;
+ }
+ int developmentPick(const Settings& s,long long position)const
+-{
++{audit::Hit auditScope(26,"developmentPick");
+     if(!s.automaticDevelopment)return pick(s,position);
+     std::array<int,kMaxWendungen> nearby{};const int n=candidates(s,nearby.data(),static_cast<int>(nearby.size()));
+     if(!n)return pick(s,position); // Same existing no-eligible-material handling.
+--- a/Source/LayerAdapter.h
++++ diagnostic-only/Source/LayerAdapter.h
+@@ -109,7 +109,7 @@
+  return root+hit.pitch;
+ }
+ bool layerPlayable(int output,int pitch,musicaltime::Tick duration,const Settings& s)const
+-{
++{audit::Hit auditScope(29,"layerPlayable");
+  const auto c=outputDescription(s,output).track.instrument;pitch+=12*octaveOf(output);
+  return pitch>=c.range.low&&pitch<=c.range.high&&pitch>=0&&pitch<=127&&duration>=c.minDuration&&duration<=c.maxDuration&&layerRoute(output,s);
+ }
+@@ -154,7 +154,7 @@
+  return layerRangeShift(OutBassLong,low,high,s);
+ }
+ bool layerFits(const composition::LayerFigure& source,musicaltime::Tick begin,const Settings& s,int output,int* placement=nullptr)const
+-{
++{audit::Hit auditScope(6,"layerFits");
+  using namespace composition;
+  if(!layerRoute(output,s)||!layerPolyphony(source,begin,s,output))return false;
+  const auto capability=outputDescription(s,output).track.instrument;
+--- a/Source/MusicalMorphAdapter.h
++++ diagnostic-only/Source/MusicalMorphAdapter.h
+@@ -11,7 +11,7 @@
+ std::optional<std::array<float,3>> musicalMorphPoint;bool musicalMorphPending=false;
+ 
+ const Wendung* morphSource(WendungId id,const Settings& s)const
+-{
++{audit::Hit auditScope(27,"morphSource");
+     const int index=wendungIndex(s.genre,id,s.profile);
+     return index>=0?&wendungAt(s.genre,index,s.profile):nullptr;
+ }
+@@ -73,7 +73,7 @@
+ }
+ 
+ int morphCorridor(const Settings& s,float& coordinate)const
+-{
++{audit::Hit auditScope(12,"morphCorridor");
+     using namespace composition::morphing;
+     if(!s.musicalMorphing||s.custom||s.customField||activeFavorite.valid())return 0;
+     double distance=1.e30;int found=0;
+@@ -118,7 +118,7 @@
+ // the same remaining gate/velocity, through the existing nearest-tone primitive.
+ // Stored motives, rhythms and recurrence state are not rewritten.
+ void reconcileMorphForeground(const Pos& p,const Settings& s,int offset,EventList& out)
+-{
++{audit::Hit auditScope(14,"reconcileMorphForeground");
+     struct Replacement {int output,pitch,velocity;musicaltime::Tick end;execution::Timing timing;};
+     std::array<Replacement,kMaxActive> replacements{};int count=0;
+     for(int i=0;i<numActive;){const auto a=active[i];
+@@ -150,7 +150,7 @@
+ 
+ // Called only at the existing unswung change deadline (or transport chase).
+ bool updateMusicalMorph(musicaltime::Tick time,const Settings& s,int offset,EventList& out,bool chase=false)
+-{
++{audit::Hit auditScope(13,"updateMusicalMorph");
+     if(s.customField){
+         // HARMONIE HALTEN freezes the actually performed projection, not the
+         // unmodified captured endpoint. The button is still a user override.
+--- a/Source/PluginProcessor.h
++++ diagnostic-only/Source/PluginProcessor.h
+@@ -10,6 +10,7 @@
+ 
+ class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
+ {
++friend struct AuditAccess;
+ public:
+     StromscoreProcessor();
+     ~StromscoreProcessor() override;
+--- a/Source/ScoreEngine.h
++++ diagnostic-only/Source/ScoreEngine.h
+@@ -308,6 +308,7 @@
+ // ------------------------------------------------------------------ Generator
+ class Generator
+ {
++friend struct ::AuditAccess;
+ public:
+     void reset() { musicalMorph={};musicalMorphPoint.reset();musicalMorphPending=false;sourceMovementObserved=sourceHarmonicMove=false;sourceMovementPoint={};expressionDirty=0;expressionGestures={};expressionChannels={};customEmittedStyles={};customEmittedArpPulse={};activeFavorite={};favoriteEnteredAt={};favoriteSwitchAt.reset();favoriteHandover={};favoriteSequenceCarry={};favoritePreviousSequences={};favoritePreviousHarmony={};favoriteChanged=favoriteKeepHarmony=favoriteReconciling=false;densityEmissionOutput=-1;densityUsed=false;densityFullUntil=musicaltime::Tick{INT64_MIN};densityMemory={};locked={};lockedProjection={};materialExperience={};experienceUse={};experienceOccurrence={};experienceHarmony={};interpretation={};pendingInterpretation={};interpretationNeedsEntry=false;interpretationHarmonyUntil={};interpretationTicket=committedInterpretation=0; realization={};observedStock={};observedRhythm={};observedOverflow=false;emissionMaterial={};emissionOutput=-1;bassHandover={};layerUses={};layerHarmony=0;layerGroup=0;lastLayerStage=-1;layerGroupEnd={};layerEmission=false;sequences={};figureEvent={};leadEvent={};figureEventSlot=-1;leadEventSlot=-1;figureHistory={};sequenceLast={{-1,-1,-1}};sequenceFreezeEnd={}; independentPedal={}; previousSettings.reset();preparedTime.reset();dispatchIdentity=0;nowTime={};currentPerformanceQuarter=0;currentTiming=execution::Timing::nominal;bassPhrase={};bassPairStart.reset();harmonicChase=false;continuingChase=false; clearHarmonicEntries(); motifCatalog.clear(); voices={};authoredRhythmCache={};arpPhrase={}; style = -1; restartAt.reset(); lastGenre = -1; resetCc(); resetVoicing(); numActive = 0; running = false; lastPpqEnd = 0.0; phraseIndex = -1; current = -1; wendungTime = musicaltime::fromGridStep(0); chordBase = 0; drivePrev = driveSeen = driveLatched = driveArrivedNow = false; driveTrajectory = false; driveProgressNow = 0; driveGenerationSeen = 0; curRoot = 0; curType = Min; curChord = -1;
+                    sceneTime=musicaltime::fromGridStep(0); manualEndTime.reset(); manualFinished = manualHitSent = false; endWasRequested = false; sceneSeed = 0; autoSeed = -1; sceneBarNow = -1; sceneEnded = false; for (int l = 0; l < kNumLayers; ++l) { on[l] = prevOn[l] = hOn[l] = false; } }
+@@ -1177,7 +1178,7 @@
+ 
+     // Was klingt jetzt: Traegheit, Aufbau, Ausduennen, Ende. Setzt on[], gain[], boost[] und die Sonderfaelle des Einstiegs.
+     void updateScene (musicaltime::Tick time, const Pos& p, const Settings& s, bool fresh, int offset, EventList& out)
+-    {
++    {audit::Hit auditScope(24,"updateScene");
+         const auto barDuration=musicaltime::fromGridStep(meter.len);
+         const long long bs = barsSince (time);
+         const bool barStart = time % musicaltime::fromGridStep(meter.len) == musicaltime::Tick{};
+@@ -1576,7 +1577,7 @@
+             &&s.meterNum==4&&s.meterDen==4&&phraseBars>=4);
+     }
+     composition::MotifOccurrence motifOccurrence(musicaltime::Tick time,const Pos& p,const Settings& s,int output,bool preview=false,bool reservation=false)
+-    {
++    {audit::Hit auditScope(8,"motifOccurrence");
+         const auto bar=musicaltime::fromGridStep(meter.len);
+         auto& state=voice(output);const auto& use=state.motif;auto memory=performanceMaterial(output,s);
+         const auto& policy=s.genre==GenrePopRock&&!(popMelodicRoles(s)&&output==OutMelody)?s.policy.popHooks.recurrence:s.policy.motif;
+@@ -1763,7 +1764,7 @@
+     }
+     unsigned motifPitchMask(const Chord& chord,const Settings& s,int output,
+         const composition::MotifFigure* figure=nullptr,int note=-1,musicaltime::Tick relative=musicaltime::Tick{-1})const
+-    {
++    {audit::Hit auditScope(23,"motifPitchMask");
+         unsigned mask=0;for(int j=0;j<kShapes[chord.type].n;++j)mask|=composition::pitchBit(s.key+chord.root+kShapes[chord.type].iv[j]);
+         if(const auto* source=authoredMaterial(s,output)){
+             if(source->contexts&&figure&&originalAuthoredFigure(*source,*figure))
+@@ -1800,7 +1801,7 @@
+         ~PlanningQueryScope(){generator.planningQueryMemo=previous;}
+     };
+     AuthoredMotif authoredMotif(const Pos& p,const Settings& s,int output)const
+-    {
++    {audit::Hit auditScope(1,"authoredMotif");
+         auto* memo=planningQueryMemo;
+         if(!memo||memo->owner!=this||memo->settings!=&s)return authoredMotifUncached(p,s,output);
+         // Before an authored prefix exists, this selector does not depend on
+@@ -1815,7 +1816,7 @@
+         return result;
+     }
+     AuthoredMotif authoredMotifUncached(const Pos& p,const Settings& s,int output,bool freshThought=false)const
+-    {
++    {audit::Hit auditScope(2,"authoredMotifUncached");
+         if(!authoredMotifs(s))return {};
+         const auto& recorded=voice(output).motif.material(motifCatalog);
+         // A free prefix is already real material. A newly compatible template
+@@ -2249,7 +2250,7 @@
+ 
+     Pos locate(long long patternOrdinal)const{return locate(musicaltime::fromGridStep(patternOrdinal));}
+     Pos locate (musicaltime::Tick time) const
+-    {
++    {audit::Hit auditScope(5,"locate");
+         Pos p;p.time=time;
+         const auto k=floorDiv(time.value,musicaltime::ticksPerGridStep);
+         p.k = k;
+@@ -2290,7 +2291,7 @@
+     }
+ 
+     void ensurePhrase (long long phrase, const Settings& s)
+-    {
++    {audit::Hit auditScope(9,"ensurePhrase");
+         const bool initialise=!hasWendung();
+         if (phrase == phraseIndex && ! initialise) return;
+         const int previous=current;
+@@ -2458,13 +2459,13 @@
+ 
+     bool protectedColoration()const {return W().coloration==ChordColoration::protectedColor;}
+     bool allowsPassingHarmony(const Settings& s,int index=-1)const
+-    {
++    {audit::Hit auditScope(3,"allowsPassingHarmony");
+         auto* memo=planningQueryMemo;
+         if(!memo||memo->owner!=this||memo->settings!=&s||index< -1||index>=kCatalogChordSlots)return allowsPassingHarmonyUncached(s,index);
+         auto& value=memo->passing[index+1];if(value<0)value=allowsPassingHarmonyUncached(s,index)?1:0;return value!=0;
+     }
+     bool allowsPassingHarmonyUncached(const Settings& s,int index)const
+-    {
++    {audit::Hit auditScope(4,"allowsPassingHarmonyUncached");
+         if(locked.valid||s.harmonyLock||protectedColoration()||!contextualEntrance(W(),s))return false;
+         if(!s.automaticDevelopment)return s.passing;
+         if(W().n<2||!s.follow[kFlaeche]||!s.follow[kBass])return false;
+@@ -2613,7 +2614,7 @@
+         return c.source;
+     }
+     composition::RoleRhythmPlan roleRhythm(const Pos& p,const Settings& s)const
+-    {
++    {audit::Hit auditScope(16,"roleRhythm");
+         using namespace composition;
+         if(p.time<sceneTime||s.genre!=GenreScore||s.profile!=ProfileId::johnWilliams||s.meterNum!=4||s.meterDen!=4||s.custom||manualEndTime||s.endRequested)return {};
+         const RoleRhythmSource* selected=nullptr;
+@@ -3686,7 +3687,7 @@
+     }
+ 
+     musicaltime::Tick nextOnset(musicaltime::Tick at,const Settings& s)
+-    {
++    {audit::Hit auditScope(0,"nextOnset");
+         PlanningQueryScope lookup(*this,s);
+         const auto p=locate(at);auto best=p.phraseEndTime;
+         auto consider=[&](musicaltime::Tick time){if(time>=at&&time<best)best=time;};
+@@ -3822,7 +3823,7 @@
+     }
+ 
+     void chase (double ppq, const Settings& s, EventList& out,bool continuing=false)
+-    {
++    {audit::Hit auditScope(11,"chase");
+         if (ppq < 0.0) return;
+         const auto actual=execution::floorTime(ppq);
+         ensurePhrase(phraseOf(actual),s);
+@@ -3924,7 +3925,7 @@
+     }
+ 
+     void prepareAt (musicaltime::Tick time, int offset, const Settings& s, EventList& out, unsigned heldEntry=0)
+-    {
++    {audit::Hit auditScope(10,"prepareAt");
+         observationDirty=true;
+         nowTime=time;const long long phrase = phraseOf (time);
+         // A live request may cross a nominal phrase boundary; a stationary
+@@ -4289,7 +4290,7 @@
+     }
+ 
+     void render (musicaltime::Tick time, int offset, const Pos& p, bool restart, long long phrase, const Settings& s, EventList& out, bool structural=false,bool accompanimentOnly=false)
+-    {
++    {audit::Hit auditScope(22,"render");
+         const auto k=p.k;
+         if(!chasingPatterns)prepareBassPhrase(p,s);
+         const Wendung& w = W();
+@@ -4549,7 +4550,7 @@
+     bool outputSounding (int output) const
+     {for(int i=0;i<numActive;++i)if(active[i].out==output)return true;return false;}
+     void dynamicsCc(musicaltime::Tick time,const Pos&,const Settings& s,int offset,EventList& out,unsigned channels=0xffffu)
+-    {
++    {audit::Hit auditScope(25,"dynamicsCc");
+         expressionDirty&=~channels;
+         if(lastDynamicsId!=s.ccDynamics||lastExpressionId!=s.ccExpression)
+         {resetCc();lastDynamicsId=s.ccDynamics;lastExpressionId=s.ccExpression;channels=0xffffu;expressionDirty=0;}
+--- a/Source/SequenceAdapter.h
++++ diagnostic-only/Source/SequenceAdapter.h
+@@ -1,5 +1,5 @@
+ void prepareLeadEvent(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+-{
++{audit::Hit auditScope(19,"prepareLeadEvent");
+  using namespace composition;
+  if(leadEvent.ready&&(time>=leadEvent.end()||!on[kMelodie]||!s.melodyMotif||!sequenceRoute(OutMelody,s))){releaseSequence(OutMelody,offset,out);leadEvent.ready=false;}
+  if(leadEvent.ready&&leadEvent.figure.contexts&&!sequenceFits(leadEvent.use(),leadEvent.begin,s,OutMelody)){releaseSequence(OutMelody,offset,out);leadEvent.ready=false;}
+@@ -39,7 +39,7 @@
+ // Sparse tonal events share the scene's immutable motif catalog. The role plan
+ // explicitly chooses introduction, material recall or a reply to heard notes.
+ void prepareFigureEvent(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+-{
++{audit::Hit auditScope(20,"prepareFigureEvent");
+  using namespace composition;
+  if(!sequenceStrategy(s)||!s.policy.sequences.events)return;
+  auto& memory=voice(OutTupfer).motif;
+@@ -253,7 +253,7 @@
+ // A is tested against the sounding chord; T against the declared harmonic context.
+ // U/F is permission attached to this exact source and matching reference chord only.
+ bool sequencePitch(const composition::SequenceSource& source,int tone,const Chord& c,const Settings& s,int base,musicaltime::Tick at)const
+-{
++{audit::Hit auditScope(30,"sequencePitch");
+  if(source.contexts){
+   if((base-s.key)%12!=0)return false; // only whole-figure octaves of the source
+   const int slot=locate(at).chordIdx,harmony=static_cast<int>(W().id);
+@@ -287,7 +287,7 @@
+  return (function=='U'||function=='F')&&base%12==(s.key+c.root)%12&&(source.major?c.type==Maj:c.type==Min);
+ }
+ bool sequenceFits(const composition::SequenceUse& use,musicaltime::Tick begin,const Settings& s,int output,musicaltime::Tick untilTime={})const
+-{
++{audit::Hit auditScope(7,"sequenceFits");
+  using namespace composition;const auto& source=*use.source;auto track=outputDescription(s,output).track;
+  if(source.outputs&&!(source.outputs&(1u<<output)))return false;
+  RoleNeed need;need.role=output==OutMelody?MusicalRole::lead:MusicalRole::accompaniment;need.style=track.style;
+@@ -445,7 +445,7 @@
+  return true;
+ }
+ void prepareSequences(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
+-{
++{audit::Hit auditScope(18,"prepareSequences");
+  using namespace composition;
+  const int outputs[]={OutBassShort,OutArp,OutCounter};
+  if(!sequenceStrategy(s)){for(int slot=0;slot<3;++slot)if(sequences[slot].source)releaseSequence(outputs[slot],offset,out);sequences={};cancelBassTransition(offset,out);return;}
