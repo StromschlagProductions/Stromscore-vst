@@ -226,6 +226,11 @@ std::optional<int> layerUpperShift(const composition::HarmonicLayerBinding& b,co
 }
 unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,EventList& out)
 {
+ // Passing eligibility reads only W, locked/harmonyLock, the supplied Settings
+ // and immutable source contracts. None changes in this bounded preparation.
+ // Claim/group updates below are not dependencies; no authored selector is
+ // reached here. Restore the previous scratch before any later dispatch.
+ PlanningQueryScope lookup(*this,s);
  const auto* binding=layerBinding(s);const int id=binding?binding->harmonyId:0;
  const auto previous=layerUses;
  const bool requested=musicalMorph.layerDirty!=0;musicalMorph.layerDirty=0;
