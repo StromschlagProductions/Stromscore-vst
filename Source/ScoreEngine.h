@@ -1837,7 +1837,7 @@ private:
             const auto span=source.unit*source.steps;
             if(p.phraseStartTime+span>p.phraseEndTime||p.phraseStartTime+span>motifAvailableUntil(s,kOutputLayer[output]))continue;
             unsigned masks[8]{};bool valid=true;
-            for(int i=0;i<source.count;++i)
+            for(int i=0;valid&&i<source.count;++i)
             {
                 const auto length=source.unit*source.lengths[i];
                 if(length<track.instrument.minDuration||length>track.instrument.maxDuration){valid=false;break;}
@@ -1855,7 +1855,7 @@ private:
                 }
                 if(at<end||!masks[i])valid=false;
             }
-            if(source.functions[0])for(int i=0;i<source.count;++i)if(source.functions[i]=='V'){
+            if(valid&&source.functions[0])for(int i=0;i<source.count;++i)if(source.functions[i]=='V'){
                 bool resolves=false;for(int j=i+1;j<source.count;++j)if(source.pitches[j]==source.targets[i]){
                     const auto at=p.phraseStartTime+source.unit*source.at[j];const auto h=chordFor(locate(at),kOutputLayer[output],s);
                     const auto mask=layerChordMask(h,s);resolves=(mask&composition::pitchBit(source.targets[i]+s.key))
