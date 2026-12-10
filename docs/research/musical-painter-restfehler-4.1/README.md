@@ -20,3 +20,8 @@ Branch: `research/musical-painter-4.1-null-gates`. Produkt-/Referenzbranches ble
 Die fünf untersuchten alten Oracle-Probleme verwechseln neue Aufführung und bekannte absolute Zielposition.272 zusätzliche bekannte Seek-Kontrollen je Referenz stimmen exakt; Beobachtungen von600748d und a235868 sind identisch. Ursprüngliche Tests unverändert, keine künstliche grüne Gesamtsuite.
 
 U01 bleibt Ausschlusskriterium. Produktbranches, Source/Data/GUI/Tests, Version und vorhandener Windows-Build bleiben unangetastet. Kein Plugin-Build, Release oder neues Feature.
+
+
+## Anschluss: fachliche Testpflege
+
+Die Aussagen zum unveränderten Teststand im ursprünglichen Bericht beziehen sich auf die Analyse a065c6ba. Auf diesem separaten Maintenance-Branch wurden anschließend ausschließlich die fünf veralteten Testannahmen korrigiert. [Umsetzung und vollständige Testresultate](followup/TEST_MAINTENANCE.md). Runtime, Produktdaten und der aktuelle4.1-Produktbranch bleiben unverändert.
