@@ -10,10 +10,12 @@ if suite=='a3-pilot':
  for s in [0,1,2,3,6,7]:
   for path in [0,5]:cases.append((f's{s}-p{path}',common|dict(style=s,path=path,z=.5)))
 else:
+ if suite=='final-a2':phases=['baseline','a2-only']
  for s in range(12):
-  for path in [0,5]:cases.append((f's{s}-64-p{path}',common|dict(style=s,path=path,z=.5)))
+  for path in [0,5]:cases.append((f's{s}-64-p{path}',common|dict(style=s,path=path,z=0.)))
   cases.append((f's{s}-128-fast',common|dict(style=s,path=5,z=1.,block=128)))
   cases.append((f's{s}-startup',common|dict(style=s,x=.17,y=.335,z=.5,sections=[dict(duration=64/(48000*.6),hostQ=0)])))
+ for s in [2,3,6,8]:cases.append((f's{s}-64-extreme',common|dict(style=s,path=5,z=1.)))
  for s in [2,3,6,8,10]:
   cases.append((f's{s}-44100-fast',common|dict(style=s,sr=44100,path=5,z=1.)))
  for s in [2,3,10]:cases.append((f's{s}-long-static',common|dict(style=s,path=0,z=.5,bars=128)))

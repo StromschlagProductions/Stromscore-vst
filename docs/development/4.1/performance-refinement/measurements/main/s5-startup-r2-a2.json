@@ -1,0 +1,54 @@
+{
+  "id": "s5-startup",
+  "repeat": 2,
+  "phase": "a2",
+  "started_utc": 1796890339.6298585,
+  "cpu": {
+    "mean": 338.813,
+    "median": 338.813,
+    "p95": 338.813,
+    "p99": 338.813,
+    "p999": 338.813,
+    "max": 338.813,
+    "over_budget": 0
+  },
+  "wall": {
+    "mean": 340.484008789,
+    "median": 340.484008789,
+    "p95": 340.484008789,
+    "p99": 340.484008789,
+    "p999": 340.484008789,
+    "max": 340.484008789,
+    "over_budget": 0
+  },
+  "blocks": 1,
+  "instances": 1,
+  "budget_us": 1333.33333333,
+  "hash": "14223860436324100611",
+  "rusage": {
+    "user_us": 0,
+    "system_us": 1595,
+    "minor_faults": 22,
+    "major_faults": 0,
+    "voluntary_switches": 0,
+    "involuntary_switches": 0
+  },
+  "peaks": [
+    {
+      "sample": 0,
+      "q": 0,
+      "cpu_us": 338.813,
+      "wall_us": 340.484008789,
+      "x": 0.170000001788,
+      "y": 0.335000008345,
+      "harmony": 28,
+      "chord": 0,
+      "user_us": 0,
+      "system_us": 1595,
+      "minor_faults": 22,
+      "major_faults": 0,
+      "nvcsw": 0,
+      "nivcsw": 0
+    }
+  ]
+}

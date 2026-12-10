@@ -1,0 +1,818 @@
+[
+  {
+    "id": "s0-p0",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 0,
+      "path": 0,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 3.71675315972,
+          "median": 3.42499999999,
+          "p95": 3.86499999999,
+          "p99": 17.486,
+          "p999": 66.709,
+          "max": 399.132,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 3.95682242076,
+          "median": 3.61500549316,
+          "p95": 4.05700683594,
+          "p99": 18.1380004883,
+          "p999": 72.5699920654,
+          "max": 400.192993164,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 1938.447,
+        "worst_wall_us": 1939.31500244,
+        "cpu_over": 3,
+        "wall_over": 3,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 3.81979329861,
+          "median": 3.47600000001,
+          "p95": 3.886,
+          "p99": 15.784,
+          "p999": 72.688,
+          "max": 2044.335,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 4.02602251954,
+          "median": 3.66600036621,
+          "p95": 4.08599853516,
+          "p99": 16.3549957275,
+          "p999": 73.0699920654,
+          "max": 2045.35598755,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 4451.529,
+        "worst_wall_us": 4452.2559967,
+        "cpu_over": 6,
+        "wall_over": 6,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s0-p5",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 0,
+      "path": 5,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 9.72061055556,
+          "median": 8.13200000001,
+          "p95": 17.496,
+          "p99": 36.504,
+          "p999": 116.112,
+          "max": 385.472,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 9.92879649109,
+          "median": 8.32200622559,
+          "p95": 17.716003418,
+          "p99": 37.2769927979,
+          "p999": 116.296005249,
+          "max": 386.533004761,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 3079.031,
+        "worst_wall_us": 3156.9019928,
+        "cpu_over": 3,
+        "wall_over": 5,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 10.2169760417,
+          "median": 8.242,
+          "p95": 15.183,
+          "p99": 36.484,
+          "p999": 152.326,
+          "max": 2087.689,
+          "over_budget": 2
+        },
+        "wall": {
+          "mean": 10.4365988233,
+          "median": 8.43299865723,
+          "p95": 15.4029998779,
+          "p99": 38.0180053711,
+          "p999": 177.568008423,
+          "max": 2088.28999329,
+          "over_budget": 3
+        },
+        "worst_cpu_us": 2892.524,
+        "worst_wall_us": 2893.09298706,
+        "cpu_over": 10,
+        "wall_over": 11,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s1-p0",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 1,
+      "path": 0,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 5.43906010417,
+          "median": 4.79699999999,
+          "p95": 7.371,
+          "p99": 18.307,
+          "p999": 79.368,
+          "max": 752.037,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 5.64376097785,
+          "median": 4.97799682617,
+          "p95": 7.56199645996,
+          "p99": 18.9989929199,
+          "p999": 82.0229949951,
+          "max": 753.516998291,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 4451.929,
+        "worst_wall_us": 4452.977005,
+        "cpu_over": 4,
+        "wall_over": 4,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 5.38386006944,
+          "median": 4.79699999999,
+          "p95": 7.351,
+          "p99": 16.534,
+          "p999": 66.258,
+          "max": 641.782,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 5.5914031034,
+          "median": 4.97799682617,
+          "p95": 7.55101013184,
+          "p99": 17.5059967041,
+          "p999": 66.7409973145,
+          "max": 643.179992676,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 2342.027,
+        "worst_wall_us": 2342.78399658,
+        "cpu_over": 1,
+        "wall_over": 1,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s1-p5",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 1,
+      "path": 5,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 12.8174935764,
+          "median": 9.21400000001,
+          "p95": 34.922,
+          "p99": 86.088,
+          "p999": 157.474,
+          "max": 2213.917,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 13.1075189188,
+          "median": 9.4049987793,
+          "p95": 35.1430053711,
+          "p99": 86.3200073242,
+          "p999": 158.850006104,
+          "max": 2214.55999756,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 33801.291,
+        "worst_wall_us": 37766.8190002,
+        "cpu_over": 7,
+        "wall_over": 8,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 13.7227366667,
+          "median": 9.38400000002,
+          "p95": 35.753,
+          "p99": 89.163,
+          "p999": 209.321,
+          "max": 1610.811,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 13.9438067034,
+          "median": 9.57499694824,
+          "p95": 36.0350036621,
+          "p99": 89.5950012207,
+          "p999": 209.816009521,
+          "max": 1611.81100464,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 4759.577,
+        "worst_wall_us": 4760.91101074,
+        "cpu_over": 10,
+        "wall_over": 11,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s2-p0",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 2,
+      "path": 0,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 4.42107482639,
+          "median": 3.61499999999,
+          "p95": 4.657,
+          "p99": 29.083,
+          "p999": 104.575,
+          "max": 1193.823,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 4.62067640305,
+          "median": 3.80499267578,
+          "p95": 4.85699462891,
+          "p99": 30.254989624,
+          "p999": 104.977996826,
+          "max": 1194.97200012,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 2318.542,
+        "worst_wall_us": 2319.07901001,
+        "cpu_over": 2,
+        "wall_over": 2,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 4.25293329861,
+          "median": 3.61499999999,
+          "p95": 4.717,
+          "p99": 18.548,
+          "p999": 79.829,
+          "max": 1804.109,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 4.45325583882,
+          "median": 3.80599975586,
+          "p95": 4.92700195312,
+          "p99": 19.3990020752,
+          "p999": 81.8430023193,
+          "max": 1805.66400146,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 2073.629,
+        "worst_wall_us": 2074.38900757,
+        "cpu_over": 4,
+        "wall_over": 5,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s2-p5",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 2,
+      "path": 5,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 34.6810555903,
+          "median": 26.269,
+          "p95": 99.418,
+          "p99": 122.733,
+          "p999": 259.345,
+          "max": 1880.732,
+          "over_budget": 2
+        },
+        "wall": {
+          "mean": 35.2534688907,
+          "median": 26.4700012207,
+          "p95": 99.7210083008,
+          "p99": 123.296005249,
+          "p999": 260.082000732,
+          "max": 2309.20300293,
+          "over_budget": 3
+        },
+        "worst_cpu_us": 7081.593,
+        "worst_wall_us": 7082.17201233,
+        "cpu_over": 27,
+        "wall_over": 29,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 35.5774295486,
+          "median": 26.469,
+          "p95": 100.149,
+          "p99": 142.431,
+          "p999": 326.265,
+          "max": 2364.25,
+          "over_budget": 4
+        },
+        "wall": {
+          "mean": 35.8632770263,
+          "median": 26.671005249,
+          "p95": 100.42199707,
+          "p99": 145.048995972,
+          "p999": 329.016998291,
+          "max": 3598.12199402,
+          "over_budget": 5
+        },
+        "worst_cpu_us": 4100.468,
+        "worst_wall_us": 5782.23100281,
+        "cpu_over": 32,
+        "wall_over": 35,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s3-p0",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 3,
+      "path": 0,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 4.87879048611,
+          "median": 4.446,
+          "p95": 5.39799999999,
+          "p99": 19.079,
+          "p999": 70.244,
+          "max": 1179.16,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 5.0876185751,
+          "median": 4.6369934082,
+          "p95": 5.58799743652,
+          "p99": 19.7400054932,
+          "p999": 70.8269958496,
+          "max": 1185.45899963,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 2603.746,
+        "worst_wall_us": 2605.63000488,
+        "cpu_over": 2,
+        "wall_over": 3,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 4.93656909722,
+          "median": 4.476,
+          "p95": 5.41800000001,
+          "p99": 20.491,
+          "p999": 71.887,
+          "max": 1149.016,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 5.13340418763,
+          "median": 4.6669921875,
+          "p95": 5.62901306152,
+          "p99": 20.8719940186,
+          "p999": 72.9309997559,
+          "max": 1150.58499146,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 1756.919,
+        "worst_wall_us": 1758.39299011,
+        "cpu_over": 3,
+        "wall_over": 3,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s3-p5",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 3,
+      "path": 5,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 17.3613707639,
+          "median": 12.419,
+          "p95": 37.917,
+          "p99": 74.701,
+          "p999": 229.491,
+          "max": 2563.536,
+          "over_budget": 2
+        },
+        "wall": {
+          "mean": 17.6030494976,
+          "median": 12.6190032959,
+          "p95": 40.3810119629,
+          "p99": 75.6040039062,
+          "p999": 241.535003662,
+          "max": 2564.45800781,
+          "over_budget": 2
+        },
+        "worst_cpu_us": 4421.763,
+        "worst_wall_us": 5788.37200928,
+        "cpu_over": 11,
+        "wall_over": 12,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 17.0310260417,
+          "median": 12.438,
+          "p95": 38.438,
+          "p99": 80.219,
+          "p999": 276.059,
+          "max": 1620.216,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 17.2606101015,
+          "median": 12.6289978027,
+          "p95": 39.8600006104,
+          "p99": 83.3359985352,
+          "p999": 280.45300293,
+          "max": 1621.61599731,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 2250.14,
+        "worst_wall_us": 3253.7190094,
+        "cpu_over": 7,
+        "wall_over": 9,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s6-p0",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 6,
+      "path": 0,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 4.30834857639,
+          "median": 3.535,
+          "p95": 4.48599999999,
+          "p99": 19.629,
+          "p999": 89.323,
+          "max": 399.563,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 4.50991735458,
+          "median": 3.71600341797,
+          "p95": 4.67700195312,
+          "p99": 20.9619903564,
+          "p999": 98.4589996338,
+          "max": 902.692001343,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 11154.96,
+        "worst_wall_us": 11421.3990021,
+        "cpu_over": 8,
+        "wall_over": 8,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 4.39497809028,
+          "median": 3.58499999999,
+          "p95": 4.647,
+          "p99": 25.988,
+          "p999": 107.419,
+          "max": 498.931,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 4.64401626216,
+          "median": 3.76600646973,
+          "p95": 4.84700012207,
+          "p99": 26.7709960938,
+          "p999": 109.836013794,
+          "max": 500.324996948,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 962.088,
+        "worst_wall_us": 1598.49099731,
+        "cpu_over": 0,
+        "wall_over": 1,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s6-p5",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 6,
+      "path": 5,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 37.0718750694,
+          "median": 35.603,
+          "p95": 64.155,
+          "p99": 133.918,
+          "p999": 346.174,
+          "max": 2342.828,
+          "over_budget": 7
+        },
+        "wall": {
+          "mean": 37.3103081131,
+          "median": 35.8040008545,
+          "p95": 64.4580078125,
+          "p99": 134.98298645,
+          "p999": 346.792999268,
+          "max": 2344.86599731,
+          "over_budget": 7
+        },
+        "worst_cpu_us": 4136.371,
+        "worst_wall_us": 7741.3769989,
+        "cpu_over": 36,
+        "wall_over": 37,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 35.0709689236,
+          "median": 36.484,
+          "p95": 59.559,
+          "p99": 97.414,
+          "p999": 242.55,
+          "max": 2235.499,
+          "over_budget": 4
+        },
+        "wall": {
+          "mean": 35.5636116748,
+          "median": 36.6949920654,
+          "p95": 59.8110046387,
+          "p99": 98.7079925537,
+          "p999": 252.129989624,
+          "max": 2246.30801392,
+          "over_budget": 4
+        },
+        "worst_cpu_us": 4397.168,
+        "worst_wall_us": 6154.46299744,
+        "cpu_over": 26,
+        "wall_over": 27,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s7-p0",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 7,
+      "path": 0,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 3.71241229167,
+          "median": 2.63399999999,
+          "p95": 7.14,
+          "p99": 11.547,
+          "p999": 55.031,
+          "max": 548.244,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 3.95726132446,
+          "median": 2.81401062012,
+          "p95": 7.33099365234,
+          "p99": 12.3690032959,
+          "p999": 55.4329986572,
+          "max": 1060.1289978,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 3139.18,
+        "worst_wall_us": 3144.08200073,
+        "cpu_over": 4,
+        "wall_over": 4,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 3.70473069444,
+          "median": 2.714,
+          "p95": 7.23000000001,
+          "p99": 12.819,
+          "p999": 68.943,
+          "max": 508.725,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean": 3.90722009182,
+          "median": 2.89500427246,
+          "p95": 7.41200256348,
+          "p99": 13.6599884033,
+          "p999": 70.7869873047,
+          "max": 509.289001465,
+          "over_budget": 0
+        },
+        "worst_cpu_us": 1269.565,
+        "worst_wall_us": 1270.76699829,
+        "cpu_over": 0,
+        "wall_over": 0,
+        "blocks": 144000
+      }
+    }
+  },
+  {
+    "id": "s7-p5",
+    "config": {
+      "seed": 23,
+      "bpm": 100,
+      "sr": 48000,
+      "block": 64,
+      "bars": 16,
+      "capture": false,
+      "inspect": false,
+      "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+      "style": 7,
+      "path": 5,
+      "z": 0.5
+    },
+    "phases": {
+      "a2": {
+        "cpu": {
+          "mean": 9.68582111111,
+          "median": 7.86200000002,
+          "p95": 18.378,
+          "p99": 59.829,
+          "p999": 228.679,
+          "max": 1588.378,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 9.9260435613,
+          "median": 8.06199645996,
+          "p95": 18.5890045166,
+          "p99": 60.5919952393,
+          "p999": 230.097000122,
+          "max": 1589.00698853,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 2297.2,
+        "worst_wall_us": 2299.30799866,
+        "cpu_over": 5,
+        "wall_over": 5,
+        "blocks": 144000
+      },
+      "a3-note": {
+        "cpu": {
+          "mean": 9.23082069444,
+          "median": 7.59100000001,
+          "p95": 18.507,
+          "p99": 47.781,
+          "p999": 184.805,
+          "max": 1594.938,
+          "over_budget": 1
+        },
+        "wall": {
+          "mean": 9.44069478565,
+          "median": 7.78201293945,
+          "p95": 18.7089996338,
+          "p99": 49.2040100098,
+          "p999": 185.490005493,
+          "max": 1596.8690033,
+          "over_budget": 1
+        },
+        "worst_cpu_us": 2099.157,
+        "worst_wall_us": 2099.95799255,
+        "cpu_over": 5,
+        "wall_over": 5,
+        "blocks": 144000
+      }
+    }
+  }
+]

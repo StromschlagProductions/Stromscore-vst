@@ -1,0 +1,205 @@
+{
+  "suite": "a3-pilot",
+  "phases": [
+    "a2",
+    "a3-note"
+  ],
+  "repeats": 5,
+  "cases": [
+    {
+      "id": "s0-p0",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 0,
+        "path": 0,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s0-p5",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 0,
+        "path": 5,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s1-p0",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 1,
+        "path": 0,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s1-p5",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 1,
+        "path": 5,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s2-p0",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 2,
+        "path": 0,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s2-p5",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 2,
+        "path": 5,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s3-p0",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 3,
+        "path": 0,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s3-p5",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 3,
+        "path": 5,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s6-p0",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 6,
+        "path": 0,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s6-p5",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 6,
+        "path": 5,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s7-p0",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 7,
+        "path": 0,
+        "z": 0.5
+      }
+    },
+    {
+      "id": "s7-p5",
+      "config": {
+        "seed": 23,
+        "bpm": 100,
+        "sr": 48000,
+        "block": 64,
+        "bars": 16,
+        "capture": false,
+        "inspect": false,
+        "field": "/workspace/work/stromscore-4.1/docs/development/4.1/musical-painter/comparison-inputs/CUSTOM-Mix8.stromscore-field",
+        "style": 7,
+        "path": 5,
+        "z": 0.5
+      }
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "\t: AMD EPYC 9V74 80-Core Processor",
+  "note": "No profiling counters; no internal inspection or CSV/state I/O; same callback clocks and full ordered MIDI/CC hash after callback. Sequential jobs; alternating phase order."
+}

@@ -254,9 +254,7 @@ unsigned prepareLayers(musicaltime::Tick time,const Settings& s,int offset,Event
  if(requested||!layerGroup||time>=layerGroupEnd)for(int i=0;i<s.policy.layers.count;++i){const auto& candidate=s.policy.layers.figures[i];if(s.customField&&s.favorite.idea.group&&layerFigureGroup(candidate,s)!=s.favorite.idea.group)continue;if(!layerFigureGroup(candidate,s)||(i>0&&layerFigureGroup(s.policy.layers.figures[i-1],s)==layerFigureGroup(candidate,s)))continue;
   const float dy=s.y-candidate.y,dz=s.z-candidate.z;float rank=std::exp(-(dy*dy+s.policy.layers.unrestAffinity*dz*dz+layerColourDistance(candidate,s))/.06f);
   bool fits=composition::layerUnrestAllows(candidate,s.z)&&s.x>=candidate.xLow&&s.x<=candidate.xHigh;
-  // Complete member checks are read-only; a failed group cannot become valid
-  // through another member. Do not preflight the rest of an already rejected group.
-  for(int j=0;fits&&j<s.policy.layers.count;++j){const auto& part=s.policy.layers.figures[j];if(layerFigureGroup(part,s)!=layerFigureGroup(candidate,s)||!composition::layerUnrestAllows(part,s.z))continue;
+  for(int j=0;j<s.policy.layers.count;++j){const auto& part=s.policy.layers.figures[j];if(layerFigureGroup(part,s)!=layerFigureGroup(candidate,s)||!composition::layerUnrestAllows(part,s.z))continue;
    const int output=static_cast<int>(part.part);if(!on[kOutputLayer[output]]||!layerOwns(output,s))continue;
    const auto begin=sceneTime+part.period*std::max<int64_t>(0,(time-sceneTime)/part.period);fits&=layerFits(part,begin,s,output);}
   const auto content=s.automaticDevelopment?composition::musicalContent(candidate):0;
