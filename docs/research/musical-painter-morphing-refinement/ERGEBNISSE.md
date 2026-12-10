@@ -37,13 +37,15 @@ Kein neuer Quellinhalt, kein neuer Parallelverbraucher. Es ändern sich ausschli
 | MF26 | 101283 | 177 → 186 |
 | MF28 | 101111 | 124 → 139 |
 | MF29 | 101211 | 199 → 171 |
-| MF30 | Alternative 101193; 101211 auf diesem Weg nicht gehört | 207 → 200 |
+| MF30 | 101193 (vorgesehene Quelle) | 207 → 200 |
 
-Alle fünf Quellen werden in mindestens einem gewöhnlichen Feldweg tatsächlich zugelassen und ausgegeben. Ein gültiger Dauervertrag erzwingt jedoch keine bestimmte Quelle: Harmonie, vollständiges Bündel und natürliche Auswahl bleiben maßgeblich. MF12/MF30 werden ausdrücklich nicht durch eine erzwungene Quellenauswahl „repariert“.
+Alle fünf Quellen werden in mindestens einem gewöhnlichen Feldweg tatsächlich zugelassen und ausgegeben. Ein gültiger Dauervertrag erzwingt jedoch keine bestimmte Quelle: Harmonie, vollständiges Bündel und natürliche Auswahl bleiben maßgeblich. MF12 wird ausdrücklich nicht durch eine erzwungene Quellenauswahl „repariert“. Bei MF30 ist101193 die tatsächlich deklarierte Zielquelle;101211 gehört zu MF29.
+
+**Konkrete Grenze des Rollenversuchs bei MF12:** Auf q12 wird Gruppe28 und Harmonie100062 gewählt,101283 aber nicht als LB-Figur ausgeführt. Diese Harmonie besitzt ausdrücklich `pedal=0`. Der bestehende Verbraucher reserviert LB für dieses unabhängige Pedal und unterdrückt dort alternative LB-Figuren. Der ursprüngliche KB-Verbraucher hätte die bewegte Figur grundsätzlich neben dem Pedal spielen können; die bloße vollständige Verlagerung nach LB ist für diese Nachbarschaft daher musikalisch ungeeignet. Die Schutzregel wird nicht gelockert. Die Figur ist damit nicht „repariert“, obwohl ihr Dauervertrag nun passt. Dagegen wird sie auf MF26 und anderen normalen Feldfahrten tatsächlich ausgegeben. Beleg: `B1_MF12_PEDAL_CONFLICT.json`.
 
 **Konkretes MF22-Beispiel:** Bei q9 erklingt zuvor KF 55/59/62/67 mit Velocity58 bis q9,5 über dem gehaltenen Klang. Im Versuch ist Gruppe11 aktiv: LF 55/59/67 wird auf q9, q10, q11 neu artikuliert, mit Velocity50/56/50 und Vierteldauern. Auf q12 wird Gruppe26/Quelle101261 erreicht: unter anderem LF54 mit Velocity100, erneuter LF54-Anschlag auf q12,75 mit76, anschließend LF62/66 auf q13 mit92. Die komponierten Werte sind unverändert; ihre neue Instrumentenrolle ändert aber die hörbare Balance. Insbesondere die Velocity100 auf LF ist ein Grund für akustische Vorsicht. Mehr Morphing-Zulassung bedeutet hier nicht automatisch bessere Musik.
 
-**Bewertung:** R11/R19 sind die am klarsten begründeten Rollenversuche. R21 ist plausibel, R26/R28 benötigen ausdrücklich eine Prüfung mit den tatsächlich verwendeten Instrumenten. Keine pauschale Übernahme dieses Fünferpakets empfohlen. Die MIDI-A/B-Dateien dienen der späteren musikalischen Entscheidung. Es wurde keine akustische Patchfreigabe behauptet.
+**Bewertung:** R11/R19 sind die am klarsten begründeten Rollenversuche. R21 ist plausibel, R26/R28 benötigen ausdrücklich eine Prüfung mit den tatsächlich verwendeten Instrumenten. Keine pauschale Übernahme dieses Fünferpakets empfohlen. Gespeicherte Shore-Spielarten in CUSTOM könnten bei einer späteren Datenübernahme ebenfalls von der geänderten Rolle betroffen sein; dafür liegt hier keine musikalische Freigabe vor. Die lokalen Rollenversuche sind keine flächendeckende Instrumenten-/Transport-/Zwölftonartenabnahme. Die MIDI-A/B-Dateien dienen der späteren musikalischen Entscheidung. Es wurde keine akustische Patchfreigabe behauptet.
 
 ## B2: Barry-Korridor2 bei q52
 
@@ -68,3 +70,5 @@ Auf q53 setzt LB entsprechend mit58 bzw.50 fort. Es handelt sich um einen tatsä
 `MORPHING_EXPERIMENTE_MIDI.zip`: zehn vollständige SMFs, fünf A/B-Paare (Shore MF07,MF22,MF26,MF29 und Barry q52). Hinweise und Cuepunkte in `listening/README.md`. `LISTENING_AND_EVENTS.json` enthält Hashes, tatsächliche Ereignisfolgen und rollenbezogene Gatezeiten.
 
 B1 baut a2358685 plus `tools/B1_SOURCE_ROLES.json`, B2 baut den eigenen Commit4453621f ohne diesen Overlay. Die vollständigen Eingaben und geordneten Rohereignisse liegen in `recordings/`. Die dabei erfassten Zeiten entstehen teilweise bei parallelen Korrektheitsläufen und sind **keine Performance-Abnahme**. Keine Runtime-Musik aus diesen Versuchen gelangt in den A-Performancebuild.
+
+Klarstellung der Arbeitsnotiz: MF30 referenziert101193, nicht101211. Versuchsoverlay und Messungen hatten bereits die korrekte Zuordnung; korrigiert ist die Benennung im Ergebnistext.
