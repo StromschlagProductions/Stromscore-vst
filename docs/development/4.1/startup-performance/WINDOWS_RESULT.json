@@ -1,0 +1,267 @@
+{
+  "run_id": 48641734493,
+  "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493",
+  "run": {
+    "conclusion": "success",
+    "headSha": "a331219da2edc87629dc36f26f153412991108a3",
+    "jobs": [
+      {
+        "completedAt": "2026-12-10T21:08:47Z",
+        "conclusion": "success",
+        "databaseId": 149492897837,
+        "name": "build",
+        "startedAt": "2026-12-10T20:35:48Z",
+        "status": "completed",
+        "steps": [
+          {
+            "conclusion": "success",
+            "name": "Set up job",
+            "number": 1,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Run actions/checkout@v4",
+            "number": 2,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Version lesen",
+            "number": 3,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Release vorab pruefen",
+            "number": 4,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Screenshot-Version vor Veroeffentlichung pruefen",
+            "number": 5,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Herstelleridentitaet pruefen",
+            "number": 6,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Eingefrorene Performance-Referenz vorbereiten",
+            "number": 7,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Konfigurieren",
+            "number": 8,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Bauen",
+            "number": 9,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "GUI-DEV-Plugin bauen",
+            "number": 10,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "DEV-Plugin und gezielte Funktionstests bauen",
+            "number": 11,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Gebaute VST3-Version pruefen",
+            "number": 12,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Regressionstests",
+            "number": 13,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Gezielte DEV-Funktionspruefung und harmonische Reaktionsfaehigkeit",
+            "number": 14,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Performance-Vergleichsprozessoren bauen",
+            "number": 15,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Gezielte Echtzeitmessung gegen 121671b",
+            "number": 16,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Performance-Messdaten sichern",
+            "number": 17,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Node fuer echten LIVE-Verbindungstest bereitstellen",
+            "number": 18,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "LIVE bidirektional mit zwei echten Plugininstanzen pruefen",
+            "number": 19,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "DEV-Pruefergebnisse sichern",
+            "number": 20,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Stimmfuehrungs-Vergleich sichern",
+            "number": 21,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Plugin bereitstellen",
+            "number": 22,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Stabilitaetstest (pluginval)",
+            "number": 23,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "pluginval-Protokolle sichern",
+            "number": 24,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Release-Pruefer testen",
+            "number": 25,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "ZIP packen",
+            "number": 26,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Installations-ZIP pruefen und Pruefsumme erzeugen",
+            "number": 27,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Geprueften Testbuild bereitstellen",
+            "number": 28,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Offene DEV-Funktionsbefunde sichtbar halten",
+            "number": 29,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Linux-Abnahme desselben Commits abwarten",
+            "number": 30,
+            "status": "completed"
+          },
+          {
+            "conclusion": "skipped",
+            "name": "Release mit ZIP erstellen",
+            "number": 31,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Post Node fuer echten LIVE-Verbindungstest bereitstellen",
+            "number": 61,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Post Run actions/checkout@v4",
+            "number": 62,
+            "status": "completed"
+          },
+          {
+            "conclusion": "success",
+            "name": "Complete job",
+            "number": 63,
+            "status": "completed"
+          }
+        ],
+        "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493/job/149492897837"
+      }
+    ],
+    "status": "completed"
+  },
+  "source_trees": [
+    "a331219da2edc87629dc36f26f153412991108a3",
+    "f96ce3a2d74e21121513c8277f4aa75ed5fbeaa4",
+    "6b82fea28c21f913ef27b4f8913b064efc9e0c93"
+  ],
+  "tests": {
+    "total": 86,
+    "failures": 0,
+    "skipped": 0,
+    "disabled": 0,
+    "seconds": "809"
+  },
+  "live": {
+    "passed": true,
+    "groups": [
+      "actual APVTS XYZ/density/hold, GUI attachments, separate instances and performed role evidence",
+      "atomic rejection, local/DAW parameter changes and physical MIDI-CC feedback",
+      "rapid gestures coalesced without parameter echo commands",
+      "requested parameters versus coherent actual audio snapshot",
+      "exact Custom points/Voronoi polygons, field selection, stale document rejection and held material and honest historical field provenance",
+      "real Alternative worker, adoption and Back history",
+      "message-thread stall: command TTL, no late application",
+      "wrong token/instance rejection, fresh reconnect sessions, no offline queue or replay",
+      "stop/restart/seek, note ownership, fully disabled endpoint and surviving second instance"
+    ],
+    "partner_repository_modified": false
+  },
+  "pluginval": {
+    "strictness": 8,
+    "result": "SUCCESS"
+  },
+  "package": {
+    "file": "Stromscore-v4.1-DEV-a331219-Windows-VST3.zip",
+    "sha256": "9ace9dad64a2b02314498c2f8619941838a88a3d8321121deaf94a2b37f9028c",
+    "bytes": 3616898,
+    "crc": "passed",
+    "pe_machine": "0x8664",
+    "version": "4.1",
+    "dll_sha256": "1e54c55387af443bc0099122296eb6ec0915553a1d33258d865ac7a73c790b44"
+  },
+  "release_published": false
+}

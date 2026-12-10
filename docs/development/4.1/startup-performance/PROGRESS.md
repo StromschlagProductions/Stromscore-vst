@@ -11,14 +11,13 @@ Endgültige Runtime: **a331219d** (S1 + S2 + S3). Keine weiteren Runtime-Änderu
 - Rohdaten vollständig, verlustfrei und per SHA-256 verifiziert archiviert; keine entfernten Ausreißer.
 - Vollständiger lokaler Bericht: [STARTUP_PERFORMANCE.md](STARTUP_PERFORMANCE.md). Gültigkeit: [VALIDITY.md](VALIDITY.md).
 
-## Noch offen
+## Windows abgeschlossen
 
-Native Windows-DEV-Validierung und Paketarchivierung aus Lauf:
-https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493
+Native Schlussabnahme: [48641734493](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493), a331219d, vollständig erfolgreich.
 
-Dieser Lauf baut a331219d mit test_scope=dev_targeted, publish=false, performance_check=false. Erwartet: 86 gezielte Tests, neun LIVE-Gruppen, pluginval Strictness 8, Paketprüfung. Vor Abschluss keine endgültige Auslieferungsfreigabe behaupten.
+86/86 gezielte Tests, neun LIVE-Gruppen, pluginval Strictness 8, Paket-/Versions-/x64-Prüfung bestanden. Paket und originale Prüfarchive dauerhaft unter `windows/`, Details in `WINDOWS_RESULT.json` und im Bericht. Der vorläufige S1/S2-Lauf wird nicht als bestandene Schlussabnahme gezählt.
 
-Der vorläufige S1/S2-Lauf 48636030773 wurde nach Aufnahme des nachweislich wirksamen S3-Kandidaten abgebrochen. Er zählt nicht als bestandene native Schlussabnahme.
+Quellcode bleibt eingefroren. Nach Paketarchivierung und geprüftem dauerhaftem Download Entwicklungsstopp.
 
 ## Verbindliche Grenzen
 

@@ -136,7 +136,11 @@ Die vollständigen Prüfprogramme lesen nach dem Callback zusätzliche Zustände
 
 ### Windows
 
-WINDOWS_PENDING
+[Windowslauf 48641734493](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48641734493) auf **a331219d**: vollständig erfolgreich. **86/86** gezielte Tests, keine übersprungenen Tests; **9/9** echte LIVE-Gruppen mit zwei Instanzen; **pluginval Strictness 8: SUCCESS**; Versions-, x64- und Installations-ZIP-Prüfung bestanden. Native Source-/Data-Bäume stimmen exakt mit dem eingefrorenen Git-Stand überein.
+
+Paket: [Stromscore-v4.1-DEV-a331219-Windows-VST3.zip](windows/Stromscore-v4.1-DEV-a331219-Windows-VST3.zip), SHA-256 `9ace9dad64a2b02314498c2f8619941838a88a3d8321121deaf94a2b37f9028c`. Das Paket enthält den installierbaren VST3-Bundle; unverändert aus dem erfolgreich geprüften CI-Artefakt übernommen. Geprüfte Protokolle und Metadaten liegen neben dem Paket sowie in `WINDOWS_RESULT.json`.
+
+Kein offizielles Release und kein Tag. Der vorläufige Windowslauf für S1/S2 wurde zugunsten der endgültigen Fassung beendet und nicht als bestandene Schlussprüfung gezählt. Quantitative Vorher-/Nachher-Zeiten oben stammen aus dem kontrollierten Linux-Prozessorlabor, nicht aus einer bereits erfolgten Studio-One-Hörabnahme.
 
 ## Reproduktion und Ablage
 

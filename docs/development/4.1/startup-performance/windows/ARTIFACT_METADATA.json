@@ -1,0 +1,59 @@
+[
+  {
+    "id": 16456353100,
+    "name": "Stromscore-pluginval-logs",
+    "size_in_bytes": 2402,
+    "url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/16456353100",
+    "archive_download_url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/16456353100/zip",
+    "expired": false,
+    "created_at": "2026-12-10T21:08:38Z",
+    "expires_at": "2026-12-24T21:08:37Z",
+    "updated_at": "2026-12-10T21:08:38Z",
+    "digest": "sha256:e95c32243845082de576ce3fc6e5c9133e3e41d950f388610975b4af067c78a1",
+    "workflow_run": {
+      "id": 48641734493,
+      "repository_id": 1466301548,
+      "head_repository_id": 1466301548,
+      "head_branch": "develop/musical-painter-4.1-startup-performance",
+      "head_sha": "a331219da2edc87629dc36f26f153412991108a3"
+    }
+  },
+  {
+    "id": 16456283091,
+    "name": "Stromscore-4.1-Testbuild-Windows",
+    "size_in_bytes": 3611494,
+    "url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/16456283091",
+    "archive_download_url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/16456283091/zip",
+    "expired": false,
+    "created_at": "2026-12-10T21:08:43Z",
+    "expires_at": "2027-01-09T21:08:41Z",
+    "updated_at": "2026-12-10T21:08:43Z",
+    "digest": "sha256:5c9135c36daf09b7c893ec476956980495d43901ddb2cf920f65938d1142358e",
+    "workflow_run": {
+      "id": 48641734493,
+      "repository_id": 1466301548,
+      "head_repository_id": 1466301548,
+      "head_branch": "develop/musical-painter-4.1-startup-performance",
+      "head_sha": "a331219da2edc87629dc36f26f153412991108a3"
+    }
+  },
+  {
+    "id": 16455953251,
+    "name": "Stromscore-4.0-DEV-Targeted-Checks",
+    "size_in_bytes": 2611557,
+    "url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/16455953251",
+    "archive_download_url": "https://api.github.com/repos/StromschlagProductions/Stromscore-vst/actions/artifacts/16455953251/zip",
+    "expired": false,
+    "created_at": "2026-12-10T21:08:16Z",
+    "expires_at": "2027-01-09T21:08:15Z",
+    "updated_at": "2026-12-10T21:08:16Z",
+    "digest": "sha256:4c3edf003eef681e8e04c97995fbf1e0e74def4fd76854d1cee4a8e5f7d54b17",
+    "workflow_run": {
+      "id": 48641734493,
+      "repository_id": 1466301548,
+      "head_repository_id": 1466301548,
+      "head_branch": "develop/musical-painter-4.1-startup-performance",
+      "head_sha": "a331219da2edc87629dc36f26f153412991108a3"
+    }
+  }
+]
