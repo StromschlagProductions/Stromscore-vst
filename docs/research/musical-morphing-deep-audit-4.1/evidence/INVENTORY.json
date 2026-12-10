@@ -1,0 +1,36 @@
+{
+  "families": 73,
+  "applications": 114,
+  "by_profile": {
+    "johnBarry": 14,
+    "ennioMorricone": 7,
+    "johnCarpenter": 9,
+    "neutral": 6,
+    "johnWilliams": 6,
+    "popRock80s": 6,
+    "jerryGoldsmith": 6,
+    "bernardHerrmann": 7,
+    "howardShore": 18,
+    "xmas": 17,
+    "americana": 18
+  },
+  "operations": {
+    "colour_voice": 7,
+    "articulation": 1,
+    "regular": 1,
+    "texture": 32,
+    "sequence_texture": 9,
+    "layer_texture": 64
+  },
+  "family_operations": {
+    "colour_voice": 7,
+    "articulation": 1,
+    "regular": 1,
+    "texture": 6,
+    "sequence_texture": 3,
+    "layer_texture": 55
+  },
+  "meters": {
+    "[[4, 4]]": 73
+  }
+}
