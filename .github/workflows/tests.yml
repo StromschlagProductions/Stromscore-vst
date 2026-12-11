@@ -140,7 +140,8 @@ jobs:
           xvfb-run -a -s '-screen 0 3840x2160x24 -noreset' dbus-run-session -- bash -e -c '
             xfwm4 --compositor=off > /tmp/stromscore-window-manager.log 2>&1 &
             wm_pid=$!
-            trap '''kill "$wm_pid" 2>/dev/null || true''' EXIT
+            cleanup() { kill "$wm_pid" 2>/dev/null || true; }
+            trap cleanup EXIT
             sleep 2
             kill -0 "$wm_pid"
             ctest --test-dir build -R "^Processor" --parallel 2 --timeout 1200 --output-on-failure --output-junit processor-results.xml
