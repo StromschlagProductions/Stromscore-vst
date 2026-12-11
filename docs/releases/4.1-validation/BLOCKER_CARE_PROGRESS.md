@@ -31,6 +31,14 @@ Engine, RhythmPlan und VoiceLeading bestehen ebenfalls lokal vollständig. Die g
 
 Ein versuchsweises Ausschalten von Morphing in sämtlichen alten MotifExperiment-Fixtures hat den historischen ChordDefinitionRegression-Fehler nicht beseitigt und wurde verworfen. Keine solche Änderung übernommen.
 
+## Gesicherte, nicht übernommene weitere Versuche
+
+- Ein explizites g.reset() nach STOP im historischen HarmonyImportProbe stellt dort den ursprünglich gemeinten neuen Aufführungsbeginn her und beseitigt die zuvor zuerst auftretende Abweichung im letzten Transportsegment. Anschließend scheitert der unveränderte strenge Vergleich an einem linearen Bassverlauf (alte rhythmische Anschläge gegenüber neuen gehaltenen Noten). Das ist weiterhin fachlich zuzuordnen. Der Probe-Patch wurde nicht übernommen, sondern zusammen mit der neuen Fehlerausgabe separat archiviert. Keine allgemeine Lockerung von assert_chase_delta vorgenommen.
+- Ein Transition-Test mit gleicher vorheriger stummer Aufführung in beiden Harnesses besteht, würde aber seine unabhängige musikalische Referenz zu stark annähern. Trotz grünem Ergebnis nicht übernommen. Patch und Ausgabe bleiben als Experiment gesichert. Ein korrektes unabhängiges Erwartungsmodell für den durch neue Transportsemantik veralteten Kaltvergleich ist noch zu erarbeiten.
+- Beim Barry-Test stehen der historische Schutz unveränderlicher Akkordklassen, heutiges Musical Morphing und bewusst autorisierte UNRUHE-Färbungen in Konflikt. Versuchsweise unterschiedliche Masken sind keine freigeprüfte Lösung. Keine Änderungen an BarryTests übernommen; insbesondere keine pauschale Akzeptanz beliebiger Fremdtöne.
+
+Die bisherige Aussage über bestandene Übergangsprüfungen bezog sich auf den lokalen Versuch, nicht auf eine abgeschlossene oder übernommene Release-Testkorrektur. Die Gesamtfreigabe bleibt ausdrücklich offen. Alle angenommenen Änderungen sind auf dem separaten Release-Pflegebranch gesichert; main wurde in diesem Arbeitsschritt nicht verändert.
+
 ## Noch offen – keine Veröffentlichung freigeprüft
 
 Barry und WendungTransitions sowie die historischen Vergleichsskripte müssen weiterhin einzeln fachlich bewertet werden. Es wurden hierfür keine pauschalen neuen MIDI-Referenzen eingeführt und keine Tests deaktiviert. Die letzten vollständigen roten CI-Läufe bleiben als solche dokumentiert. Erst nach fachlicher Bereinigung und erfolgreicher vollständiger Windows-/Linux-/Sanitizer-/pluginval-Abnahme darf veröffentlicht werden. Homepage und Gesamtbundle bleiben unberührt.

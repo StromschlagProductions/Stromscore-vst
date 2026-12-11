@@ -1,0 +1,13 @@
+diff --git a/Tests/TransitionTests.cpp b/Tests/TransitionTests.cpp
+index a42cb89ac..c4e2d802a 100644
+--- a/Tests/TransitionTests.cpp
++++ b/Tests/TransitionTests.cpp
+@@ -73,7 +73,7 @@ int main()
+         s.mute[kFlaeche]=true;s.mute[kBass]=true;
+         Harness a;a.advance(8*96000,s);CHECK(a.held(OutPadLong).empty());
+         s.mute[kFlaeche]=false;s.mute[kBass]=false;a.advance(8*96000+512,s);
+-        Harness b;b.seek(8*96000,s);CHECK(a.held(OutPadLong)==b.held(OutPadLong));CHECK(a.held(OutBassLong)==b.held(OutBassLong));
++        Harness b;auto muted=s;muted.mute[kFlaeche]=muted.mute[kBass]=true;b.advance(8*96000,muted);b.seek(8*96000,s);CHECK(a.held(OutPadLong)==b.held(OutPadLong));CHECK(a.held(OutBassLong)==b.held(OutBassLong));
+     }
+     // No imagined seed at a cold seek; reset and block sizes are repeatable.
+     {

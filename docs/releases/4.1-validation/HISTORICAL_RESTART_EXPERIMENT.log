@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/work/stromscore-performance-refinement/scripts/compare_chord_definitions.py", line 16, in <module>
+    if t['id']<2000:assert_score_role_delta(old,new,(768000,1536000,2304000) if route else (),layout='import')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/work/stromscore-performance-refinement/scripts/role_regression.py", line 19, in assert_score_role_delta
+    else:assert Counter(a)==Counter(b),('protected melody/accompaniment/CC changed',list((Counter(a)-Counter(b)).elements())[:6],list((Counter(b)-Counter(a)).elements())[:6])
+                ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('protected melody/accompaniment/CC changed', [(0, 2, 3, 48, 74, 0), (42400, 2, 3, 48, 0, 0), (48000, 2, 3, 48, 69, 0), (90400, 2, 3, 48, 0, 0), (96000, 2, 3, 48, 71, 0), (138400, 2, 3, 48, 0, 0)], [(0, 2, 3, 48, 65, 0), (192000, 2, 3, 48, 0, 0), (192000, 2, 3, 56, 65, 0), (384000, 2, 3, 56, 0, 0), (384000, 2, 3, 53, 65, 0), (576000, 2, 3, 53, 0, 0)])

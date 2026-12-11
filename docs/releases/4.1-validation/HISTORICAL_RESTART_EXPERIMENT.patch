@@ -1,0 +1,13 @@
+diff --git a/tools/harmony_import_probe.cpp b/tools/harmony_import_probe.cpp
+index 99069a34b..84b9561dd 100644
+--- a/tools/harmony_import_probe.cpp
++++ b/tools/harmony_import_probe.cpp
+@@ -48,7 +48,7 @@ int main(int argc,char** argv)
+  for(long long at=0;at<end;)
+  {
+   const int part=static_cast<int>(at/segment);const long long local=at%segment;
+-  if(route&&part==3&&local==0){Transport stop;events.clear();g.process(stop,s,1,events);emit(at);}
++  if(route&&part==3&&local==0){Transport stop;events.clear();g.process(stop,s,1,events);emit(at);g.reset();} // Explicit new performance, not transport resume, in this historical fixture.
+   t.ppq=route?(part==0?0.:part==1?128.125:part==2?16.:0.)+local/spq:at/spq;
+   const auto nextBar=static_cast<long long>(std::ceil((std::floor(local/(spq*barQuarters))+1)*spq*barQuarters-1e-7));
+   const int n=static_cast<int>(std::min<long long>({block,end-at,segment-local,std::max(1LL,nextBar-local)}));
