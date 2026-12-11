@@ -1,0 +1,338 @@
+ v1.4                    -> v1.4
+2026-12-11T06:59:09.0172035Z  * [new tag]           v1.5                    -> v1.5
+2026-12-11T06:59:09.0172335Z  * [new tag]           v1.6                    -> v1.6
+2026-12-11T06:59:09.0172630Z  * [new tag]           v1.7                    -> v1.7
+2026-12-11T06:59:09.0172923Z  * [new tag]           v1.8                    -> v1.8
+2026-12-11T06:59:09.0173233Z  * [new tag]           v1.9                    -> v1.9
+2026-12-11T06:59:09.0173640Z  * [new tag]           v2.0                    -> v2.0
+2026-12-11T06:59:09.0173935Z  * [new tag]           v2.1                    -> v2.1
+2026-12-11T06:59:09.0174246Z  * [new tag]           v3.0                    -> v3.0
+2026-12-11T06:59:09.0175514Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-11T06:59:09.0183246Z   origin/main
+2026-12-11T06:59:09.0191580Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-11T06:59:09.0214546Z 55d70172b863e215db9964ba5f5f5c0aab53a4fb
+2026-12-11T06:59:09.0217920Z ##[endgroup]
+2026-12-11T06:59:09.0218354Z ##[group]Determining the checkout info
+2026-12-11T06:59:09.0218786Z ##[endgroup]
+2026-12-11T06:59:09.0222180Z [command]/usr/bin/git sparse-checkout disable
+2026-12-11T06:59:09.0345910Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-11T06:59:09.0371577Z ##[group]Checking out the ref
+2026-12-11T06:59:09.0374139Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-11T06:59:10.1507420Z Updating files:  11% (1884/16047)
+2026-12-11T06:59:10.2226641Z Updating files:  12% (1926/16047)
+2026-12-11T06:59:10.3134123Z Updating files:  13% (2087/16047)
+2026-12-11T06:59:10.3773277Z Updating files:  14% (2247/16047)
+2026-12-11T06:59:10.7980231Z Updating files:  15% (2408/16047)
+2026-12-11T06:59:10.9654768Z Updating files:  16% (2568/16047)
+2026-12-11T06:59:10.9848370Z Updating files:  17% (2728/16047)
+2026-12-11T06:59:11.0355954Z Updating files:  18% (2889/16047)
+2026-12-11T06:59:11.0427464Z Updating files:  19% (3049/16047)
+2026-12-11T06:59:11.0493004Z Updating files:  20% (3210/16047)
+2026-12-11T06:59:11.0575717Z Updating files:  21% (3370/16047)
+2026-12-11T06:59:11.0644289Z Updating files:  22% (3531/16047)
+2026-12-11T06:59:11.0711793Z Updating files:  23% (3691/16047)
+2026-12-11T06:59:11.0778671Z Updating files:  24% (3852/16047)
+2026-12-11T06:59:11.0853356Z Updating files:  25% (4012/16047)
+2026-12-11T06:59:11.0919222Z Updating files:  26% (4173/16047)
+2026-12-11T06:59:11.0998699Z Updating files:  27% (4333/16047)
+2026-12-11T06:59:11.1079683Z Updating files:  28% (4494/16047)
+2026-12-11T06:59:11.1157345Z Updating files:  29% (4654/16047)
+2026-12-11T06:59:11.1227003Z Updating files:  30% (4815/16047)
+2026-12-11T06:59:11.1295581Z Updating files:  31% (4975/16047)
+2026-12-11T06:59:11.1368802Z Updating files:  32% (5136/16047)
+2026-12-11T06:59:11.1448278Z Updating files:  33% (5296/16047)
+2026-12-11T06:59:11.1449778Z Updating files:  33% (5453/16047)
+2026-12-11T06:59:11.1527654Z Updating files:  34% (5456/16047)
+2026-12-11T06:59:11.1596825Z Updating files:  35% (5617/16047)
+2026-12-11T06:59:11.1675052Z Updating files:  36% (5777/16047)
+2026-12-11T06:59:11.1748514Z Updating files:  37% (5938/16047)
+2026-12-11T06:59:11.1808836Z Updating files:  38% (6098/16047)
+2026-12-11T06:59:11.1875487Z Updating files:  39% (6259/16047)
+2026-12-11T06:59:11.1943976Z Updating files:  40% (6419/16047)
+2026-12-11T06:59:11.2019621Z Updating files:  41% (6580/16047)
+2026-12-11T06:59:11.2113231Z Updating files:  42% (6740/16047)
+2026-12-11T06:59:11.2263615Z Updating files:  43% (6901/16047)
+2026-12-11T06:59:11.2273521Z Updating files:  44% (7061/16047)
+2026-12-11T06:59:11.2363683Z Updating files:  45% (7222/16047)
+2026-12-11T06:59:11.2492115Z Updating files:  46% (7382/16047)
+2026-12-11T06:59:11.2573348Z Updating files:  47% (7543/16047)
+2026-12-11T06:59:11.2713023Z Updating files:  48% (7703/16047)
+2026-12-11T06:59:11.2848688Z Updating files:  49% (7864/16047)
+2026-12-11T06:59:11.2934052Z Updating files:  50% (8024/16047)
+2026-12-11T06:59:11.3022164Z Updating files:  51% (8184/16047)
+2026-12-11T06:59:11.3146432Z Updating files:  52% (8345/16047)
+2026-12-11T06:59:11.3216133Z Updating files:  53% (8505/16047)
+2026-12-11T06:59:11.3274463Z Updating files:  54% (8666/16047)
+2026-12-11T06:59:11.3331015Z Updating files:  55% (8826/16047)
+2026-12-11T06:59:11.3389846Z Updating files:  56% (8987/16047)
+2026-12-11T06:59:11.3445913Z Updating files:  57% (9147/16047)
+2026-12-11T06:59:11.3517545Z Updating files:  58% (9308/16047)
+2026-12-11T06:59:11.3577999Z Updating files:  59% (9468/16047)
+2026-12-11T06:59:11.3640007Z Updating files:  60% (9629/16047)
+2026-12-11T06:59:11.3712546Z Updating files:  61% (9789/16047)
+2026-12-11T06:59:11.3801263Z Updating files:  62% (9950/16047)
+2026-12-11T06:59:11.3848909Z Updating files:  63% (10110/16047)
+2026-12-11T06:59:11.3898008Z Updating files:  64% (10271/16047)
+2026-12-11T06:59:11.4301239Z Updating files:  65% (10431/16047)
+2026-12-11T06:59:11.4379621Z Updating files:  66% (10592/16047)
+2026-12-11T06:59:11.4442422Z Updating files:  67% (10752/16047)
+2026-12-11T06:59:11.4504199Z Updating files:  68% (10912/16047)
+2026-12-11T06:59:11.4575056Z Updating files:  69% (11073/16047)
+2026-12-11T06:59:11.4637966Z Updating files:  70% (11233/16047)
+2026-12-11T06:59:11.4697750Z Updating files:  71% (11394/16047)
+2026-12-11T06:59:11.4775526Z Updating files:  72% (11554/16047)
+2026-12-11T06:59:11.4848760Z Updating files:  73% (11715/16047)
+2026-12-11T06:59:11.4931171Z Updating files:  74% (11875/16047)
+2026-12-11T06:59:11.4990031Z Updating files:  75% (12036/16047)
+2026-12-11T06:59:11.5047850Z Updating files:  76% (12196/16047)
+2026-12-11T06:59:11.5190619Z Updating files:  77% (12357/16047)
+2026-12-11T06:59:11.5299709Z Updating files:  78% (12517/16047)
+2026-12-11T06:59:11.5381800Z Updating files:  79% (12678/16047)
+2026-12-11T06:59:11.5484220Z Updating files:  80% (12838/16047)
+2026-12-11T06:59:11.5584434Z Updating files:  81% (12999/16047)
+2026-12-11T06:59:11.5698535Z Updating files:  82% (13159/16047)
+2026-12-11T06:59:11.5808424Z Updating files:  83% (13320/16047)
+2026-12-11T06:59:11.5907712Z Updating files:  84% (13480/16047)
+2026-12-11T06:59:11.6007626Z Updating files:  85% (13640/16047)
+2026-12-11T06:59:11.7363350Z Updating files:  86% (13801/16047)
+2026-12-11T06:59:11.8907155Z Updating files:  87% (13961/16047)
+2026-12-11T06:59:11.9364309Z Updating files:  88% (14122/16047)
+2026-12-11T06:59:11.9489897Z Updating files:  89% (14282/16047)
+2026-12-11T06:59:11.9533282Z Updating files:  90% (14443/16047)
+2026-12-11T06:59:12.0056725Z Updating files:  91% (14603/16047)
+2026-12-11T06:59:12.0286854Z Updating files:  92% (14764/16047)
+2026-12-11T06:59:12.0609789Z Updating files:  93% (14924/16047)
+2026-12-11T06:59:12.0981041Z Updating files:  94% (15085/16047)
+2026-12-11T06:59:12.1277375Z Updating files:  95% (15245/16047)
+2026-12-11T06:59:12.1344650Z Updating files:  96% (15406/16047)
+2026-12-11T06:59:12.1450241Z Updating files:  97% (15566/16047)
+2026-12-11T06:59:12.1459077Z Updating files:  97% (15691/16047)
+2026-12-11T06:59:12.1514960Z Updating files:  98% (15727/16047)
+2026-12-11T06:59:12.1590188Z Updating files:  99% (15887/16047)
+2026-12-11T06:59:12.1590515Z Updating files: 100% (16047/16047)
+2026-12-11T06:59:12.1590747Z Updating files: 100% (16047/16047), done.
+2026-12-11T06:59:12.1881842Z Switched to a new branch 'main'
+2026-12-11T06:59:12.1886188Z branch 'main' set up to track 'origin/main'.
+2026-12-11T06:59:12.2065476Z ##[endgroup]
+2026-12-11T06:59:12.2111548Z [command]/usr/bin/git log -1 --format=%H
+2026-12-11T06:59:12.2136320Z 55d70172b863e215db9964ba5f5f5c0aab53a4fb
+2026-12-11T06:59:12.2359168Z ##[group]Run actions/download-artifact@v4
+2026-12-11T06:59:12.2359408Z with:
+2026-12-11T06:59:12.2359659Z   name: Sanitizer-runtime-55d70172b863e215db9964ba5f5f5c0aab53a4fb
+2026-12-11T06:59:12.2359976Z   merge-multiple: false
+2026-12-11T06:59:12.2360206Z   repository: StromschlagProductions/Stromscore-vst
+2026-12-11T06:59:12.2360456Z   run-id: 48729480510
+2026-12-11T06:59:12.2360627Z env:
+2026-12-11T06:59:12.2360810Z   ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+2026-12-11T06:59:12.2361066Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+2026-12-11T06:59:12.2361295Z ##[endgroup]
+2026-12-11T06:59:12.3630821Z Downloading single artifact
+2026-12-11T06:59:12.3802643Z (node:2193) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T06:59:12.3803517Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T06:59:12.5368008Z Preparing to download the following artifacts:
+2026-12-11T06:59:12.5369441Z - Sanitizer-runtime-55d70172b863e215db9964ba5f5f5c0aab53a4fb (ID: 16496000233, Size: 192695329, Expected Digest: sha256:ecbe484598b314b7c7f510655202e215ee54dcb1e3b98114296d7b8620e6a878)
+2026-12-11T06:59:12.7572171Z Redirecting to blob download url: https://productionresultssa1.blob.core.windows.net/actions-results/6bd6d3d1-cadb-896d-bb5f-588fb0ee7de5/workflow-job-run-da8f2c80-c7d8-5ab1-896b-72f8df939e44/artifacts/862fb79bdcb30a79b325d28d49ca5122aaf5b566ce5d538da78a2557311631be.zip
+2026-12-11T06:59:12.7573901Z Starting download of artifact to: /home/runner/work/Stromscore-vst/Stromscore-vst
+2026-12-11T06:59:12.8316446Z (node:2193) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-11T06:59:14.8705331Z SHA256 digest of downloaded artifact is ecbe484598b314b7c7f510655202e215ee54dcb1e3b98114296d7b8620e6a878
+2026-12-11T06:59:14.8706278Z Artifact download completed successfully.
+2026-12-11T06:59:14.8706709Z Total of 1 artifact(s) downloaded
+2026-12-11T06:59:14.8713129Z Download artifact has finished successfully
+2026-12-11T06:59:14.8884107Z ##[group]Run mkdir build
+2026-12-11T06:59:14.8884400Z [36;1mmkdir build[0m
+2026-12-11T06:59:14.8884690Z [36;1mtar -xzf sanitizer-runtime.tar.gz -C build[0m
+2026-12-11T06:59:14.8885069Z [36;1mctest --test-dir build -I '2,,4' --show-only=json-v1 > shard-tests.json[0m
+2026-12-11T06:59:14.8885859Z [36;1mpython3 - <<'PY'[0m
+2026-12-11T06:59:14.8886064Z [36;1mimport json[0m
+2026-12-11T06:59:14.8886336Z [36;1mall_tests=json.load(open('build/SANITIZER_TESTS.json'))['tests'][0m
+2026-12-11T06:59:14.8886689Z [36;1mactual=json.load(open('shard-tests.json'))['tests'][0m
+2026-12-11T06:59:14.8887001Z [36;1mexpected=[t['name'] for t in all_tests][2-1::4][0m
+2026-12-11T06:59:14.8887333Z [36;1massert [t['name'] for t in actual]==expected, (expected,actual)[0m
+2026-12-11T06:59:14.8887845Z [36;1mprint('Exact disjoint test shard:',expected)[0m
+2026-12-11T06:59:14.8888089Z [36;1mPY[0m
+2026-12-11T06:59:14.8922559Z shell: /usr/bin/bash -e {0}
+2026-12-11T06:59:14.8922806Z env:
+2026-12-11T06:59:14.8923098Z   ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+2026-12-11T06:59:14.8923405Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+2026-12-11T06:59:14.8923652Z ##[endgroup]
+2026-12-11T06:59:18.3778532Z Exact disjoint test shard: ['ChordDefinitionRegression', 'MorriconeTransitions', 'DarkSynthData', 'IndependentSequences', 'HarmonicResponsiveness', 'TransportSemantics', 'MusicalMorphUnrest', 'Alternatives_baseline', 'AutonomousSelection', 'CustomCaptureRecency', 'CustomHarmonicMorph', 'AmericanaProduction', 'ShoreProduction', 'ExpressionReferenceData', 'Development_memory', 'MusicalState', 'Execution', 'Octatonic', 'MotifReprise', 'PopRoles', 'RoleRegressionValidation', 'HarmonyCatalog', 'BassPhrases', 'CompositionCore', 'BarryVocabulary', 'WendungInventory', 'PopMemoryRegression', 'RhythmComparison', 'TransitionComparison', 'PhraseComparison', 'StyleArchitectureRegression']
+2026-12-11T06:59:18.3918136Z ##[group]Run ctest --test-dir build -I '2,,4' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml
+2026-12-11T06:59:18.3918848Z [36;1mctest --test-dir build -I '2,,4' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml[0m
+2026-12-11T06:59:18.3947304Z shell: /usr/bin/bash -e {0}
+2026-12-11T06:59:18.3947509Z env:
+2026-12-11T06:59:18.3947726Z   ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+2026-12-11T06:59:18.3948000Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+2026-12-11T06:59:18.3948246Z ##[endgroup]
+2026-12-11T06:59:18.4029566Z Test project /home/runner/work/Stromscore-vst/Stromscore-vst/build
+2026-12-11T06:59:18.4101610Z       Start   2: ChordDefinitionRegression
+2026-12-11T06:59:18.4109260Z       Start   6: MorriconeTransitions
+2026-12-11T06:59:25.0149932Z  1/31 Test   #6: MorriconeTransitions .............   Passed    6.60 sec
+2026-12-11T06:59:25.0372907Z       Start  10: DarkSynthData
+2026-12-11T06:59:25.3871160Z  2/31 Test  #10: DarkSynthData ....................   Passed    0.35 sec
+2026-12-11T06:59:25.3871704Z       Start  14: IndependentSequences
+2026-12-11T06:59:27.5102096Z  3/31 Test   #2: ChordDefinitionRegression ........***Failed    9.10 sec
+2026-12-11T06:59:27.5102682Z Traceback (most recent call last):
+2026-12-11T06:59:27.5103387Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_definitions.py", line 16, in <module>
+2026-12-11T06:59:27.5104351Z     if t['id']<2000:assert_score_role_delta(old,new,(768000,1536000,2304000) if route else (),layout='import')
+2026-12-11T06:59:27.5105071Z                     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T06:59:27.5106063Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/role_regression.py", line 18, in assert_score_role_delta
+2026-12-11T06:59:27.5107108Z     if cuts:assert_chase_delta(sorted(a),sorted(b),cuts,layout='import',samples_per_quarter=samples_per_quarter)
+2026-12-11T06:59:27.5107854Z             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T06:59:27.5108673Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/transport_regression.py", line 22, in assert_chase_delta
+2026-12-11T06:59:27.5109525Z     assert all(e[5] or e[4] == 0 for e in removed), ('ordinary attack removed', removed)
+2026-12-11T06:59:27.5110032Z            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T06:59:27.5111047Z AssertionError: ('ordinary attack removed', [(2304000, 2, 3, 48, 70, 0), (2496000, 2, 3, 47, 70, 0), (2496000, 2, 3, 48, 0, 0), (2688000, 2, 3, 47, 0, 0), (2688000, 2, 3, 48, 70, 0), (2880000, 2, 3, 48, 0, 0), (2880000, 2, 3, 48, 70, 0), (3072000, 2, 3, 48, 0, 0)])
+2026-12-11T06:59:27.5112007Z 
+2026-12-11T06:59:27.5112161Z       Start  18: HarmonicResponsiveness
+2026-12-11T06:59:30.8773123Z  4/31 Test  #14: IndependentSequences .............   Passed    5.49 sec
+2026-12-11T06:59:30.8773990Z       Start  22: TransportSemantics
+2026-12-11T06:59:33.8124039Z  5/31 Test  #22: TransportSemantics ...............   Passed    2.93 sec
+2026-12-11T06:59:33.8124846Z       Start  26: MusicalMorphUnrest
+2026-12-11T07:00:02.0894307Z  6/31 Test  #26: MusicalMorphUnrest ...............   Passed   28.28 sec
+2026-12-11T07:00:02.0895075Z       Start  30: Alternatives_baseline
+2026-12-11T07:00:06.8247327Z  7/31 Test  #30: Alternatives_baseline ............   Passed    4.73 sec
+2026-12-11T07:00:06.8248106Z       Start  34: AutonomousSelection
+2026-12-11T07:00:10.9516375Z  8/31 Test  #34: AutonomousSelection ..............   Passed    4.13 sec
+2026-12-11T07:00:10.9517145Z       Start  38: CustomCaptureRecency
+2026-12-11T07:00:11.0078431Z  9/31 Test  #38: CustomCaptureRecency .............   Passed    0.05 sec
+2026-12-11T07:00:11.0096562Z       Start  42: CustomHarmonicMorph
+2026-12-11T07:00:28.8764990Z 10/31 Test  #42: CustomHarmonicMorph ..............   Passed   17.87 sec
+2026-12-11T07:00:28.8766300Z       Start  46: AmericanaProduction
+2026-12-11T07:01:12.4506426Z 11/31 Test  #46: AmericanaProduction ..............   Passed   43.57 sec
+2026-12-11T07:01:12.4507280Z       Start  50: ShoreProduction
+2026-12-11T07:01:43.6443854Z 12/31 Test  #50: ShoreProduction ..................   Passed   31.19 sec
+2026-12-11T07:01:43.6444634Z       Start  54: ExpressionReferenceData
+2026-12-11T07:01:43.7266687Z 13/31 Test  #54: ExpressionReferenceData ..........   Passed    0.08 sec
+2026-12-11T07:01:43.7267469Z       Start  58: Development_memory
+2026-12-11T07:01:45.4616120Z 14/31 Test  #58: Development_memory ...............   Passed    1.73 sec
+2026-12-11T07:01:45.4617044Z       Start  62: MusicalState
+2026-12-11T07:01:56.7065521Z 15/31 Test  #18: HarmonicResponsiveness ...........   Passed  149.20 sec
+2026-12-11T07:01:56.7068391Z       Start  66: Execution
+2026-12-11T07:01:58.3639793Z 16/31 Test  #62: MusicalState .....................   Passed   12.90 sec
+2026-12-11T07:01:58.3640518Z       Start  70: Octatonic
+2026-12-11T07:02:01.6816001Z 17/31 Test  #70: Octatonic ........................   Passed    3.32 sec
+2026-12-11T07:02:01.6816674Z       Start  74: MotifReprise
+2026-12-11T07:02:01.7850182Z 18/31 Test  #74: MotifReprise .....................   Passed    0.10 sec
+2026-12-11T07:02:01.7850834Z       Start  78: PopRoles
+2026-12-11T07:02:23.3990021Z 19/31 Test  #78: PopRoles .........................   Passed   21.61 sec
+2026-12-11T07:02:23.3990666Z       Start  82: RoleRegressionValidation
+2026-12-11T07:02:23.4783210Z 20/31 Test  #82: RoleRegressionValidation .........   Passed    0.08 sec
+2026-12-11T07:02:23.4783844Z       Start  86: HarmonyCatalog
+2026-12-11T07:02:23.4878686Z 21/31 Test  #86: HarmonyCatalog ...................***Failed    0.01 sec
+2026-12-11T07:02:23.4879922Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyCatalogTests.cpp:7: harmonyTemplates.size()==504&&kNumWendungen==48&&kNumPopWendungen==39
+2026-12-11T07:02:23.4880884Z 
+2026-12-11T07:02:23.4881212Z       Start  90: BassPhrases
+2026-12-11T07:02:23.5943484Z 22/31 Test  #90: BassPhrases ......................   Passed    0.11 sec
+2026-12-11T07:02:23.5944191Z       Start  94: CompositionCore
+2026-12-11T07:02:23.9042657Z 23/31 Test  #94: CompositionCore ..................   Passed    0.31 sec
+2026-12-11T07:02:23.9043290Z       Start  98: BarryVocabulary
+2026-12-11T07:02:27.0178847Z 24/31 Test  #66: Execution ........................   Passed   30.31 sec
+2026-12-11T07:02:27.0179590Z       Start 102: WendungInventory
+2026-12-11T07:02:27.0917627Z 25/31 Test #102: WendungInventory .................   Passed    0.07 sec
+2026-12-11T07:02:27.0921424Z       Start 106: PopMemoryRegression
+2026-12-11T07:02:30.6123898Z 26/31 Test #106: PopMemoryRegression ..............***Failed    3.52 sec
+2026-12-11T07:02:30.6124496Z Traceback (most recent call last):
+2026-12-11T07:02:30.6125171Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_memory.py", line 14, in <module>
+2026-12-11T07:02:30.6126532Z     assert before==after,(genre,index,profile,'MIDI regression')
+2026-12-11T07:02:30.6126976Z            ^^^^^^^^^^^^^
+2026-12-11T07:02:30.6127297Z AssertionError: (0, 0, 0, 'MIDI regression')
+2026-12-11T07:02:30.6127657Z 
+2026-12-11T07:02:30.6127842Z       Start 110: RhythmComparison
+2026-12-11T07:02:46.9777747Z 27/31 Test  #98: BarryVocabulary ..................   Passed   23.07 sec
+2026-12-11T07:02:46.9778308Z       Start 114: TransitionComparison
+2026-12-11T07:03:00.6221275Z 28/31 Test #110: RhythmComparison .................***Failed   30.01 sec
+2026-12-11T07:03:00.6221765Z Traceback (most recent call last):
+2026-12-11T07:03:00.6222346Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_rhythm.py", line 45, in <module>
+2026-12-11T07:03:00.6222997Z     assert control==br,('disabled regression',name,bpm)
+2026-12-11T07:03:00.6223355Z            ^^^^^^^^^^^
+2026-12-11T07:03:00.6223704Z AssertionError: ('disabled regression', '2006-auto', 90)
+2026-12-11T07:03:00.6223987Z 
+2026-12-11T07:03:00.6228943Z       Start 118: PhraseComparison
+2026-12-11T07:03:00.8309076Z 29/31 Test #114: TransitionComparison .............***Failed   13.85 sec
+2026-12-11T07:03:00.8309647Z Traceback (most recent call last):
+2026-12-11T07:03:00.8310309Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_transitions.py", line 60, in <module>
+2026-12-11T07:03:00.8311015Z     assert t0==t,('selection changed',case,profile)
+2026-12-11T07:03:00.8311395Z            ^^^^^
+2026-12-11T07:03:00.8311694Z AssertionError: ('selection changed', 4, 0)
+2026-12-11T07:03:00.8312008Z 
+2026-12-11T07:03:00.8312208Z       Start 122: StyleArchitectureRegression
+2026-12-11T07:03:02.3981478Z 30/31 Test #118: PhraseComparison .................***Failed    1.78 sec
+2026-12-11T07:03:02.3981986Z Traceback (most recent call last):
+2026-12-11T07:03:02.3982576Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_phrases.py", line 51, in <module>
+2026-12-11T07:03:02.3983623Z     assert sorted(e for e in b if e[5] not in protected)==sorted(e for e in after if e[5] not in protected),(name,'other layer/coordination/density changed')
+2026-12-11T07:03:02.3984441Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:02.3985001Z AssertionError: ('held-low', 'other layer/coordination/density changed')
+2026-12-11T07:03:02.3985541Z 
+2026-12-11T07:03:09.9376509Z 31/31 Test #122: StyleArchitectureRegression ......***Failed    9.11 sec
+2026-12-11T07:03:09.9377102Z Traceback (most recent call last):
+2026-12-11T07:03:09.9377687Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 35, in <module>
+2026-12-11T07:03:09.9378241Z     comparison=compare(old,new,args)
+2026-12-11T07:03:09.9378658Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 24, in compare
+2026-12-11T07:03:09.9379282Z     (out/'before.csv').write_bytes(old);(out/'after.csv').write_bytes(new);raise AssertionError(('MIDI changed',args))
+2026-12-11T07:03:09.9380008Z                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:09.9380496Z AssertionError: ('MIDI changed', [0, 0, 0, 0, 4, 4, 1, 512])
+2026-12-11T07:03:09.9380790Z 
+2026-12-11T07:03:09.9381245Z 
+2026-12-11T07:03:09.9381403Z 77% tests passed, 7 tests failed out of 31
+2026-12-11T07:03:09.9381646Z 
+2026-12-11T07:03:09.9381764Z Total Test time (real) = 231.54 sec
+2026-12-11T07:03:09.9381994Z 
+2026-12-11T07:03:09.9382105Z The following tests FAILED:
+2026-12-11T07:03:09.9382450Z 	  2 - ChordDefinitionRegression (Failed)
+2026-12-11T07:03:09.9382798Z 	 86 - HarmonyCatalog (Failed)
+2026-12-11T07:03:09.9383113Z 	106 - PopMemoryRegression (Failed)
+2026-12-11T07:03:09.9383473Z 	110 - RhythmComparison (Failed)
+2026-12-11T07:03:09.9383821Z 	114 - TransitionComparison (Failed)
+2026-12-11T07:03:09.9384173Z 	118 - PhraseComparison (Failed)
+2026-12-11T07:03:09.9384790Z 	122 - StyleArchitectureRegression (Failed)
+2026-12-11T07:03:09.9391164Z Errors while running CTest
+2026-12-11T07:03:09.9408949Z ##[error]Process completed with exit code 8.
+2026-12-11T07:03:09.9495834Z ##[group]Run actions/upload-artifact@v4
+2026-12-11T07:03:09.9496112Z with:
+2026-12-11T07:03:09.9496372Z   name: Sanitizer-results-2-55d70172b863e215db9964ba5f5f5c0aab53a4fb
+2026-12-11T07:03:09.9496807Z   path: build/sanitizer-results.xml
+shard-tests.json
+build/Testing/Temporary/LastTest.log
+
+2026-12-11T07:03:09.9497157Z   if-no-files-found: warn
+2026-12-11T07:03:09.9497358Z   retention-days: 30
+2026-12-11T07:03:09.9497541Z   compression-level: 6
+2026-12-11T07:03:09.9497724Z   overwrite: false
+2026-12-11T07:03:09.9497902Z   include-hidden-files: false
+2026-12-11T07:03:09.9498093Z env:
+2026-12-11T07:03:09.9498282Z   ASAN_OPTIONS: detect_leaks=1:halt_on_error=1
+2026-12-11T07:03:09.9498545Z   UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
+2026-12-11T07:03:09.9498792Z ##[endgroup]
+2026-12-11T07:03:10.0955370Z (node:2841) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-11T07:03:10.0956163Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-11T07:03:10.1027336Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-11T07:03:10.1030297Z The least common ancestor is /home/runner/work/Stromscore-vst/Stromscore-vst. This will be the root directory of the artifact
+2026-12-11T07:03:10.1031428Z With the provided path, there will be 3 files uploaded
+2026-12-11T07:03:10.1032463Z Artifact name is valid!
+2026-12-11T07:03:10.1032797Z Root directory input is valid!
+2026-12-11T07:03:10.3275831Z Beginning upload of artifact content to blob storage
+2026-12-11T07:03:10.3474382Z (node:2841) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-11T07:03:10.3915646Z Uploaded bytes 10510
+2026-12-11T07:03:10.4105167Z Finished uploading artifact content to blob storage!
+2026-12-11T07:03:10.4105975Z SHA256 digest of uploaded artifact zip is 4b994c2effeca4022b437fb9c39b11a1f667e4f8150fcfbcdb44ce455a79ac70
+2026-12-11T07:03:10.4111579Z Finalizing artifact upload
+2026-12-11T07:03:10.7665369Z Artifact Sanitizer-results-2-55d70172b863e215db9964ba5f5f5c0aab53a4fb.zip successfully finalized. Artifact ID 16495611698
+2026-12-11T07:03:10.7666809Z Artifact Sanitizer-results-2-55d70172b863e215db9964ba5f5f5c0aab53a4fb has been successfully uploaded! Final size is 10510 bytes. Artifact ID is 16495611698
+2026-12-11T07:03:10.7671877Z Artifact download URL: https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48729480510/artifacts/16495611698
+2026-12-11T07:03:10.7860587Z Post job cleanup.
+2026-12-11T07:03:10.8582180Z [command]/usr/bin/git version
+2026-12-11T07:03:10.8615917Z git version 2.56.1
+2026-12-11T07:03:10.8639911Z Temporarily overriding HOME='/home/runner/work/_temp/4d48f5f6-69ea-445e-95b5-ccfbcff26a23' before making global git config changes
+2026-12-11T07:03:10.8640999Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T07:03:10.8644895Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Stromscore-vst/Stromscore-vst
+2026-12-11T07:03:10.8683434Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T07:03:10.8717866Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T07:03:10.9058736Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T07:03:10.9087736Z http.https://github.com/.extraheader
+2026-12-11T07:03:10.9096556Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T07:03:10.9134985Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T07:03:10.9441380Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T07:03:10.9477394Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T07:03:10.9877748Z Cleaning up orphan processes
+2026-12-11T07:03:11.0183765Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/download-artifact@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+

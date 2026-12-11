@@ -1,0 +1,120 @@
+2026-12-11T06:55:36.8300261Z  70/149 Test  #70: WilliamsMotifs ....................***Failed    0.01 sec
+2026-12-11T06:55:36.8300861Z D:\a\Stromscore-vst\Stromscore-vst\Tests\WilliamsMotifTests.cpp:38: ExecutionTestAccess::selected(g,s,OutCounter)==source.id
+2026-12-11T06:55:36.8301140Z 
+2026-12-11T06:55:36.8303441Z         Start  71: WilliamsMotifData
+2026-12-11T06:55:37.7031088Z  71/149 Test  #71: WilliamsMotifData .................   Passed    0.87 sec
+2026-12-11T06:55:37.7034281Z         Start  72: Williams
+2026-12-11T06:55:39.1279744Z  72/149 Test  #72: Williams ..........................   Passed    1.42 sec
+2026-12-11T06:55:39.1283120Z         Start  73: MotifReprise
+2026-12-11T06:55:46.4539658Z  77/149 Test  #77: ChordDefinitions ..................***Failed    0.01 sec
+2026-12-11T06:55:46.4540061Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ChordDefinitionTests.cpp:9: kNumChordTypes==86&&kNumCustomTypes==18
+2026-12-11T06:55:46.4540315Z 
+2026-12-11T06:55:46.4542473Z         Start  78: HarmonyImport
+2026-12-11T06:55:46.4602442Z  78/149 Test  #78: HarmonyImport .....................***Failed    0.01 sec
+2026-12-11T06:55:46.4603073Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyImportTests.cpp:7: harmonyTemplates.size()==504&&kNumPopWendungen==39&&kNumWendungen==48
+2026-12-11T06:55:46.4603602Z 
+2026-12-11T06:55:46.4606410Z         Start  79: HarmonyCatalog
+2026-12-11T06:55:46.4602442Z  78/149 Test  #78: HarmonyImport .....................***Failed    0.01 sec
+2026-12-11T06:55:46.4603073Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyImportTests.cpp:7: harmonyTemplates.size()==504&&kNumPopWendungen==39&&kNumWendungen==48
+2026-12-11T06:55:46.4603602Z 
+2026-12-11T06:55:46.4606410Z         Start  79: HarmonyCatalog
+2026-12-11T06:55:46.4666055Z  79/149 Test  #79: HarmonyCatalog ....................***Failed    0.01 sec
+2026-12-11T06:55:46.4666554Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyCatalogTests.cpp:7: harmonyTemplates.size()==504&&kNumWendungen==48&&kNumPopWendungen==39
+2026-12-11T06:55:46.4666860Z 
+2026-12-11T06:55:46.4668889Z         Start  80: HarmonyDataValidation
+2026-12-11T06:55:46.4666055Z  79/149 Test  #79: HarmonyCatalog ....................***Failed    0.01 sec
+2026-12-11T06:55:46.4666554Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyCatalogTests.cpp:7: harmonyTemplates.size()==504&&kNumWendungen==48&&kNumPopWendungen==39
+2026-12-11T06:55:46.4666860Z 
+2026-12-11T06:55:46.4668889Z         Start  80: HarmonyDataValidation
+2026-12-11T06:55:54.5238571Z  80/149 Test  #80: HarmonyDataValidation .............***Failed    8.06 sec
+2026-12-11T06:55:54.5239083Z ......F...C:\Users\RUNNER~1\AppData\Local\Temp\tmp4ixf7gdz\test.cpp:6: harmonyTemplates.size()==1775
+2026-12-11T06:55:54.5239393Z E.
+2026-12-11T06:55:54.5239555Z ======================================================================
+2026-12-11T06:55:54.5238571Z  80/149 Test  #80: HarmonyDataValidation .............***Failed    8.06 sec
+2026-12-11T06:55:54.5239083Z ......F...C:\Users\RUNNER~1\AppData\Local\Temp\tmp4ixf7gdz\test.cpp:6: harmonyTemplates.size()==1775
+2026-12-11T06:55:54.5239393Z E.
+2026-12-11T06:55:54.5239555Z ======================================================================
+2026-12-11T06:55:54.5239930Z ERROR: test_large_shared_catalog_compiles_and_selects (__main__.HarmonyDataTests.test_large_shared_catalog_compiles_and_selects)
+2026-12-11T06:55:54.5240296Z ----------------------------------------------------------------------
+2026-12-11T06:55:54.5240524Z Traceback (most recent call last):
+2026-12-11T06:55:54.5240860Z   File "D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonyDataTests.py", line 193, in test_large_shared_catalog_compiles_and_selects
+2026-12-11T06:55:54.5247437Z AssertionError: 602 != 575
+2026-12-11T06:55:54.5247615Z 
+2026-12-11T06:55:54.5247763Z ----------------------------------------------------------------------
+2026-12-11T06:55:54.5248105Z Ran 12 tests in 7.979s
+2026-12-11T06:55:54.5248228Z 
+2026-12-11T06:55:54.5248329Z FAILED (failures=1, errors=1)
+2026-12-11T06:55:54.5248425Z 
+2026-12-11T06:55:54.5248526Z         Start  81: ChordDisposition
+2026-12-11T06:55:54.8124726Z  81/149 Test  #81: ChordDisposition ..................***Failed    0.29 sec
+2026-12-11T06:55:54.8125138Z D:\a\Stromscore-vst\Stromscore-vst\Tests\ChordDispositionTests.cpp:54: actual.notes.notes[i]==expected.notes.notes[i]
+2026-12-11T06:55:54.8125412Z 
+2026-12-11T06:55:54.8127815Z         Start  82: RhythmPlan
+2026-12-11T06:55:54.8198414Z  82/149 Test  #82: RhythmPlan ........................***Failed    0.01 sec
+2026-12-11T06:55:54.8198791Z D:\a\Stromscore-vst\Stromscore-vst\Tests\RhythmPlanTests.cpp:31: held
+2026-12-11T06:55:54.8198957Z 
+2026-12-11T06:55:54.8201672Z         Start  83: BassPhrases
+2026-12-11T06:55:54.8198414Z  82/149 Test  #82: RhythmPlan ........................***Failed    0.01 sec
+2026-12-11T06:55:54.8198791Z D:\a\Stromscore-vst\Stromscore-vst\Tests\RhythmPlanTests.cpp:31: held
+2026-12-11T06:55:54.8198957Z 
+2026-12-11T06:55:54.8201672Z         Start  83: BassPhrases
+2026-12-11T06:55:54.8382213Z  83/149 Test  #83: BassPhrases .......................   Passed    0.02 sec
+2026-12-11T06:55:54.8384957Z         Start  84: ModalPassing
+2026-12-11T06:55:54.8559866Z  84/149 Test  #84: ModalPassing ......................   Passed    0.02 sec
+2026-12-11T06:55:54.8562525Z         Start  85: HookDevelopment
+2026-12-11T06:55:56.1080470Z  88/149 Test  #88: Barry .............................***Failed    0.05 sec
+2026-12-11T06:55:56.1080921Z D:\a\Stromscore-vst\Stromscore-vst\Tests\BarryTests.cpp:36: !es.overflow&&g.wendung()==index
+2026-12-11T06:55:56.1081330Z 
+2026-12-11T06:55:56.1083357Z         Start  89: BarryAccompaniment
+2026-12-11T06:55:56.5331609Z  89/149 Test  #89: BarryAccompaniment ................   Passed    0.42 sec
+2026-12-11T06:55:56.5334228Z         Start  90: ProfileSwitch
+2026-12-11T06:56:09.9154323Z  90/149 Test  #90: ProfileSwitch .....................   Passed   13.38 sec
+2026-12-11T06:56:09.9158144Z         Start  91: BarryVocabulary
+2026-12-11T06:56:12.4537962Z  93/149 Test  #93: HarmonicProfiles ..................***Failed    0.01 sec
+2026-12-11T06:56:12.4538389Z D:\a\Stromscore-vst\Stromscore-vst\Tests\HarmonicProfileTests.cpp:9: templatePreferences.size()==504
+2026-12-11T06:56:12.4538653Z 
+2026-12-11T06:56:12.4541136Z         Start  94: WendungIds
+2026-12-11T06:56:12.4603648Z  94/149 Test  #94: WendungIds ........................   Passed    0.01 sec
+2026-12-11T06:56:12.4606243Z         Start  95: WendungInventory
+2026-12-11T06:56:12.5091242Z  95/149 Test  #95: WendungInventory ..................   Passed    0.05 sec
+2026-12-11T06:56:12.5094325Z         Start  96: Policy
+2026-12-11T06:56:13.5397810Z  97/149 Test  #97: Engine ............................***Failed    1.01 sec
+2026-12-11T06:56:13.5398207Z D:\a\Stromscore-vst\Stromscore-vst\Tests\EngineTests.cpp:601: hi - lo >= 4 && lo >= 40 && hi <= 110
+2026-12-11T06:56:13.5398420Z 
+2026-12-11T06:56:13.5401639Z         Start  98: VoiceLeading
+2026-12-11T06:56:15.8428396Z  98/149 Test  #98: VoiceLeading ......................***Failed    2.30 sec
+2026-12-11T06:56:15.8428916Z D:\a\Stromscore-vst\Stromscore-vst\Tests\VoiceLeadingTests.cpp:121: pitches(full,(long long)std::llround(at*24000))==pitches(chased,0)
+2026-12-11T06:56:15.8429208Z 
+2026-12-11T06:56:15.8432090Z         Start  99: WendungTransitions
+2026-12-11T06:56:15.8428396Z  98/149 Test  #98: VoiceLeading ......................***Failed    2.30 sec
+2026-12-11T06:56:15.8428916Z D:\a\Stromscore-vst\Stromscore-vst\Tests\VoiceLeadingTests.cpp:121: pitches(full,(long long)std::llround(at*24000))==pitches(chased,0)
+2026-12-11T06:56:15.8429208Z 
+2026-12-11T06:56:15.8432090Z         Start  99: WendungTransitions
+2026-12-11T06:56:15.9066035Z  99/149 Test  #99: WendungTransitions ................***Failed    0.06 sec
+2026-12-11T06:56:15.9066523Z D:\a\Stromscore-vst\Stromscore-vst\Tests\TransitionTests.cpp:76: a.held(OutPadLong)==b.held(OutPadLong)
+2026-12-11T06:56:15.9066753Z 
+2026-12-11T06:56:15.9069147Z         Start 100: MotifDevelopment
+2026-12-11T06:56:15.9066035Z  99/149 Test  #99: WendungTransitions ................***Failed    0.06 sec
+2026-12-11T06:56:15.9066523Z D:\a\Stromscore-vst\Stromscore-vst\Tests\TransitionTests.cpp:76: a.held(OutPadLong)==b.held(OutPadLong)
+2026-12-11T06:56:15.9066753Z 
+2026-12-11T06:56:15.9069147Z         Start 100: MotifDevelopment
+2026-12-11T06:56:15.9193870Z 100/149 Test #100: MotifDevelopment ..................   Passed    0.01 sec
+2026-12-11T06:56:15.9196460Z         Start 101: MotifDevelopmentComparison
+2026-12-11T06:56:25.2968935Z 101/149 Test #101: MotifDevelopmentComparison ........   Passed    9.38 sec
+2026-12-11T06:56:25.2973831Z         Start 102: ProcessorOwnership
+2026-12-11T07:01:26.2892045Z 92% tests passed, 12 tests failed out of 149
+2026-12-11T07:01:26.2894263Z 
+2026-12-11T07:01:26.2894755Z Total Test time (real) = 745.25 sec
+2026-12-11T07:01:26.2894991Z 
+2026-12-11T07:01:26.2895089Z The following tests FAILED:
+2026-12-11T07:01:26.2895372Z 	 70 - WilliamsMotifs (Failed)
+2026-12-11T07:01:26.2895671Z 	 77 - ChordDefinitions (Failed)
+2026-12-11T07:01:26.2895949Z 	 78 - HarmonyImport (Failed)
+2026-12-11T07:01:26.2895089Z The following tests FAILED:
+2026-12-11T07:01:26.2895372Z 	 70 - WilliamsMotifs (Failed)
+2026-12-11T07:01:26.2895671Z 	 77 - ChordDefinitions (Failed)
+2026-12-11T07:01:26.2895949Z 	 78 - HarmonyImport (Failed)
+2026-12-11T07:01:26.2896209Z 	 79 - HarmonyCatalog (Failed)
+2026-12-11T07:01:26.2896482Z 	 80 - HarmonyDataValidation (Failed)
+2026-12-11T07:01:26.2896772Z 	 81 - ChordDisposition (Failed)
+2026-12-11T07:01:26.2897046Z 	 82 - RhythmPlan (Failed)
