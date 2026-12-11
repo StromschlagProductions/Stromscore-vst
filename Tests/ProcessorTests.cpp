@@ -173,7 +173,11 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
  using namespace stromscore;int cases=0;
  for(unsigned id:herrmann?std::vector<unsigned>{70003u,70023u,70051u,70053u,70057u,70064u,70068u}:carpenter?std::vector<unsigned>{60001u,60017u,60023u,60068u,60084u}:morricone?std::vector<unsigned>{50004u,50016u,50023u,50051u}:pedals?std::vector<unsigned>{40003u,40050u,40061u}:std::vector<unsigned>{40002u,40014u})for(int key:{0,11})for(float swing:{0.f,.3f}){
   const auto* h=findHarmonyTemplate(static_cast<WendungId>(id));CHECK(h);
-  StromscoreProcessor q;FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
+  StromscoreProcessor q;
+  // The pedal contract below fixes one authored source for 64 bars; legacy
+  // diagnostic variation must not be superseded by autonomous material changes.
+  if(pedals)q.automaticMaterial=false;
+  FakeHost host;q.setPlayHead(&host);q.prepareToPlay(48000,512);
   setParam(q,"komponist",herrmann?2.f:carpenter?5.f:morricone?4.f:3.f);setTestGenre(q,0);setParam(q,"key",static_cast<float>(key));setParam(q,"aufbau",0);
   setParam(q,"faerbung",h->x);setParam(q,"intensitaet",h->y);setParam(q,"unruhe",h->z);setParam(q,"abwechslung",0);
   setParam(q,"durchgaenge",1);setParam(q,"melodie",1);setParam(q,"motiv",1);setParam(q,"melodieMotiv",1);setParam(q,"swing",swing);

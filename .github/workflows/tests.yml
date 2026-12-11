@@ -123,7 +123,7 @@ jobs:
       - name: JUCE and display dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y libasound2-dev libfreetype6-dev libfontconfig1-dev libx11-dev libxcomposite-dev libxext-dev libxrandr-dev libxcursor-dev libxinerama-dev libgl1-mesa-dev libxrender-dev xvfb xauth
+          sudo apt-get install -y libasound2-dev libfreetype6-dev libfontconfig1-dev libx11-dev libxcomposite-dev libxext-dev libxrandr-dev libxcursor-dev libxinerama-dev libgl1-mesa-dev libxrender-dev xvfb xauth xfwm4 dbus-x11
       - name: Configure release processor
         if: matrix.mode == 'Release'
         run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
@@ -133,7 +133,19 @@ jobs:
       - name: Build actual processor
         run: cmake --build build --target ProcessorTests --parallel 2
       - name: MIDI, ownership, state, GUI and allocation checks
-        run: xvfb-run -a -s '-screen 0 3840x2160x24' ctest --test-dir build -R '^Processor' --parallel 2 --timeout 1200 --output-on-failure --output-junit processor-results.xml
+        run: |
+          export XDG_CONFIG_HOME="$RUNNER_TEMP/stromscore-gui-config"
+          export XDG_CACHE_HOME="$RUNNER_TEMP/stromscore-gui-cache"
+          mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
+          xvfb-run -a -s '-screen 0 3840x2160x24 -noreset' dbus-run-session -- bash -e -c '
+            xfwm4 --compositor=off > /tmp/stromscore-window-manager.log 2>&1 &
+            wm_pid=$!
+            trap '''kill "$wm_pid" 2>/dev/null || true''' EXIT
+            sleep 2
+            kill -0 "$wm_pid"
+            ctest --test-dir build -R "^Processor" --parallel 2 --timeout 1200 --output-on-failure --output-junit processor-results.xml
+          '
+
       - name: Preserve actual processor evidence
         if: always()
         uses: actions/upload-artifact@v4
