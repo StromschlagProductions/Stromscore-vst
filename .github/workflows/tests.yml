@@ -19,6 +19,7 @@ on:
         default: false
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: linux-tests-${{ github.ref }}
   cancel-in-progress: true
@@ -31,9 +32,54 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      # Release-test maintenance only: all compiled inputs are identical except
+      # the reviewed VoiceLeading test split. Rebuild both affected targets;
+      # still execute the entire suite in eight disjoint shards below.
+      - name: Check exact compiled-input reuse for release test maintenance
+        id: reuse
+        run: |
+          python3 - <<'PYCODE'
+          import hashlib,os,pathlib,subprocess
+          reference='e70194f2e6a033bc744316687425b88c5c0bf24a'
+          unchanged=subprocess.run(['git','diff','--quiet',reference,'HEAD','--','Source','data','tools','Tests','VERSION',':(exclude)Tests/HistoricalForwardOracleTests.py']).returncode==0
+          reviewed_cmake=hashlib.sha256(pathlib.Path('CMakeLists.txt').read_bytes()).hexdigest()=='6f0846f00fb56c59bbe8804f661ff9badb317fb2eefa912c71491d0c3338b869'
+          old=subprocess.check_output(['git','show',reference+':.github/workflows/tests.yml'],text=True)
+          new=pathlib.Path('.github/workflows/tests.yml').read_text()
+          config=lambda s:[l.strip() for l in s.splitlines() if l.strip().startswith('run: cmake -S . -B build -DENGINE_ONLY=ON')]
+          compatible=unchanged and reviewed_cmake and config(old)==config(new)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:f.write('compatible='+str(compatible).lower()+'\n')
+          print('Exact unaffected compiled inputs, reviewed test-only CMake split and unchanged sanitizer flags:',compatible)
+          PYCODE
+      - name: Download the already compiled sanitizer build
+        if: steps.reuse.outputs.compatible == 'true'
+        id: download
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: Sanitizer-runtime-e70194f2e6a033bc744316687425b88c5c0bf24a
+          run-id: 48745742590
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore only with the identical compiler
+        if: steps.download.outcome == 'success'
+        id: restore
+        run: |
+          mkdir archived-build
+          tar -xzf sanitizer-runtime.tar.gz -C archived-build
+          c++ --version > current-compiler.txt
+          if cmp -s archived-build/SANITIZER_COMPILER.txt current-compiler.txt; then
+            mv archived-build build
+            cp build/SANITIZER_COMPILER.txt build/ORIGINAL_BUILD_COMPILER.txt
+            echo 'reused=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'Compiler changed; perform complete new build.'
+          fi
       - name: Configure complete ASan and UBSan suite
         run: cmake -S . -B build -DENGINE_ONLY=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_CXX_FLAGS="-fsanitize=address,undefined -fno-sanitize-recover=undefined -fno-omit-frame-pointer" -DCMAKE_CXX_FLAGS_RELWITHDEBINFO="-O1 -g1 -DNDEBUG"
+      - name: Rebuild both affected test targets
+        if: steps.restore.outputs.reused == 'true'
+        run: cmake --build build --parallel 2 --target VoiceLeadingTests HistoricalVoiceLeadingTests
       - name: Build once
+        if: steps.restore.outputs.reused != 'true'
         run: cmake --build build --parallel 2
       - name: Record complete test inventory and preserve executable permissions
         run: |

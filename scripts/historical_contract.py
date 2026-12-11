@@ -5,7 +5,7 @@ of its feature-side probe also checks the same inputs against frozen a331219d
 and current headers. This file is test infrastructure, never plugin runtime.
 """
 from pathlib import Path
-from forward_comparison import assert_forward_equal
+from forward_comparison import assert_forward_equal,write_git_reference
 import argparse,hashlib,json,os,re,runpy,shutil,subprocess,sys,tempfile
 R=Path(__file__).resolve().parents[1]
 p=argparse.ArgumentParser();p.add_argument('--case',required=True);p.add_argument('command',nargs=argparse.REMAINDER);a=p.parse_args()
@@ -29,7 +29,7 @@ with tempfile.TemporaryDirectory(prefix='stromscore-contract-')as tmp:
  for name in ('scripts','Tests','tools'):
   shutil.copytree(R/name,S/name,ignore=shutil.ignore_patterns('__pycache__','*.zip','*.mid','*.log'))
  (S/'docs').symlink_to(R/'docs',target_is_directory=True)
- (S/'.git').write_bytes((R/'.git').read_bytes())
+ write_git_reference(R,S/'.git')
  (S/'Source').mkdir()
  for n,b in snapshot(epoch).items():(S/'Source'/n).write_bytes(b)
  (S/'data/harmony').mkdir(parents=True)

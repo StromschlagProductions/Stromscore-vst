@@ -42,3 +42,7 @@ Die bisherige Aussage über bestandene Übergangsprüfungen bezog sich auf den l
 ## Noch offen – keine Veröffentlichung freigeprüft
 
 Barry und WendungTransitions sowie die historischen Vergleichsskripte müssen weiterhin einzeln fachlich bewertet werden. Es wurden hierfür keine pauschalen neuen MIDI-Referenzen eingeführt und keine Tests deaktiviert. Die letzten vollständigen roten CI-Läufe bleiben als solche dokumentiert. Erst nach fachlicher Bereinigung und erfolgreicher vollständiger Windows-/Linux-/Sanitizer-/pluginval-Abnahme darf veröffentlicht werden. Homepage und Gesamtbundle bleiben unberührt.
+
+## Fortschreibung nach e70194f2 – ältere offene Angaben oben historisch
+
+Barry (1.104 Katalogrenderings), WendungTransitions und die fachliche Trennung der historischen Verträge sind inzwischen in HISTORICAL_CONTRACTS.md dokumentiert und lokal geprüft. Der CI-Lauf e70194f2 bestand die vollständigen tatsächlichen Prozessorprüfungen in Release und ASan/UBSan jeweils 48/48; Windows bestand 149/150. Der verbleibende v1.9-Stimmführungsvertrag wird vollständig separat gegen seinen Feature-Stand ausgeführt. Die historischen Skripte wurden in CI durch die nachgewiesene .git-Dateiannahme blockiert, nicht durch eine neue musikalische Abweichung. Der portable Verweis-Fix und sein Regressionstest sind vorbereitet. Die abschließende komplette CI-/pluginval-/Paketfreigabe steht noch aus; keine Veröffentlichung wird vor deren Erfolg behauptet.

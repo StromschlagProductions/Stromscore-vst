@@ -660,7 +660,27 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
             RESULT_VARIABLE STROMSCORE_REFERENCE_STATUS ERROR_QUIET)
         if(STROMSCORE_REFERENCE_STATUS EQUAL 0)
             file(WRITE "${CMAKE_CURRENT_BINARY_DIR}/ScoreEngine19.h" "${STROMSCORE_REFERENCE}")
-            target_compile_definitions(VoiceLeadingTests PRIVATE REFERENCE_ENGINE_HEADER="${CMAKE_CURRENT_BINARY_DIR}/ScoreEngine19.h")
+            # v1.9 compared with the feature-introduction engine, not with later
+            # explicitly changed CC, bass, motif and transport behaviour. The
+            # current VoiceLeading target keeps all current invariants below.
+            if(Python3_Interpreter_FOUND)
+                set(VL_HISTORY_DIR "${CMAKE_CURRENT_BINARY_DIR}/voice-leading-history")
+                execute_process(COMMAND ${Python3_EXECUTABLE}
+                    "${CMAKE_CURRENT_SOURCE_DIR}/scripts/prepare_voiceleading_history.py" "${VL_HISTORY_DIR}"
+                    WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
+                    RESULT_VARIABLE VL_HISTORY_STATUS)
+                if(NOT VL_HISTORY_STATUS EQUAL 0)
+                    message(FATAL_ERROR "Unable to prepare exact voice-leading historical contract")
+                endif()
+                add_executable(HistoricalVoiceLeadingTests "${VL_HISTORY_DIR}/VoiceLeadingTests.cpp")
+                target_include_directories(HistoricalVoiceLeadingTests PRIVATE "${VL_HISTORY_DIR}")
+                target_compile_definitions(HistoricalVoiceLeadingTests PRIVATE REFERENCE_ENGINE_HEADER="${CMAKE_CURRENT_BINARY_DIR}/ScoreEngine19.h")
+                if(MSVC)
+                    target_compile_options(HistoricalVoiceLeadingTests PRIVATE /utf-8)
+                endif()
+                file(MAKE_DIRECTORY "${VL_HISTORY_DIR}/results")
+                add_test(NAME HistoricalVoiceLeading COMMAND HistoricalVoiceLeadingTests "${VL_HISTORY_DIR}/results")
+            endif()
         else()
             message(STATUS "Released v1.9 reference unavailable: voice-leading invariants run without A/B comparison")
         endif()
