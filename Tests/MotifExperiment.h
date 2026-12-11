@@ -10,8 +10,13 @@ template<class Settings,class=void>struct HasMotifEstablishment:std::false_type{
 template<class Settings>struct HasMotifEstablishment<Settings,std::void_t<
     decltype(std::declval<Settings>().policy.motif.establishOriginal),
     decltype(std::declval<Settings>().policy.popHooks.recurrence.preserveContour)>>:std::true_type{};
+// Keep these isolated historical feature controls out of later Morphing corridors.
+// Raw current-production Morphing is independently checked by its full suites.
+template<class Settings,class=void>struct HasHistoricalMorphing:std::false_type{};
+template<class Settings>struct HasHistoricalMorphing<Settings,std::void_t<decltype(std::declval<Settings>().musicalMorphing)>>:std::true_type{};
 template<class Settings>inline void pinMotifExperiment(Settings& s)
 {
+    if constexpr(HasHistoricalMorphing<Settings>::value)s.musicalMorphing=false;
     if constexpr(HasMotifEstablishment<Settings>::value)
     {
         s.policy.motif.establishOriginal=false;s.policy.motif.preserveContour=false;

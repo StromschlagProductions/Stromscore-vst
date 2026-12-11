@@ -1,0 +1,92 @@
+{
+  "ChordDefinitionRegression": [
+    "427a06864",
+    "HarmonyImportProbe",
+    "import"
+  ],
+  "HarmonyImportAnalysis": [
+    "9b572b8",
+    "HarmonyImportProbe",
+    "import"
+  ],
+  "MusicalExecutionRegression": [
+    "bd119bc",
+    "HarmonyImportProbe",
+    "import"
+  ],
+  "ScoreRealizationRegression": [
+    "a6affa0",
+    null,
+    "import"
+  ],
+  "ScoreRealizationActivity": [
+    "a6affa0",
+    null,
+    "raw"
+  ],
+  "PopRoleCatalog": [
+    "f04b96d",
+    null,
+    "import"
+  ],
+  "PopRoleActivity": [
+    "f04b96d",
+    null,
+    "raw"
+  ],
+  "MotifWindowRegression": [
+    "8d4086c",
+    null,
+    "raw"
+  ],
+  "PopMemoryRegression": [
+    "256689499",
+    "PopMemoryProbe",
+    "historical"
+  ],
+  "BassPhraseComparison": [
+    "b0170ee1d",
+    "BassPhraseProbe",
+    "historical"
+  ],
+  "RhythmComparison": [
+    "2a7e55d51",
+    "RhythmProbe",
+    "historical"
+  ],
+  "ChordDispositionComparison": [
+    "2322d6be5",
+    "ChordDispositionProbe",
+    "historical"
+  ],
+  "HarmonyDataRegression": [
+    "1a5827397",
+    "HarmonyDataProbe",
+    "historical"
+  ],
+  "TransitionComparison": [
+    "0b9281ad4",
+    "TransitionProbe",
+    "historical"
+  ],
+  "PhraseComparison": [
+    "920d388ea",
+    "PhraseProbe",
+    "historical"
+  ],
+  "DensityComparison": [
+    "0cc30c21d",
+    "DensityProbe",
+    "historical"
+  ],
+  "StyleArchitectureRegression": [
+    "9b53a2ef9",
+    "StyleRegressionProbe",
+    "raw"
+  ],
+  "MusicalStateRegression": [
+    "3c93d0a9c",
+    "StyleRegressionProbe",
+    "raw"
+  ]
+}

@@ -26,17 +26,29 @@ int ons(const std::vector<Row>& r,int out){int n=0;for(auto e:r)n+=std::get<1>(e
 Settings barry(){Settings s;s.profile=composition::ProfileId::johnBarry;s.policy=composition::policyForContext(s.profile,true);s.variety=0;s.key=0;return s;}
 int main()
 {
- // Every canonical entry really renders; protect authored pad/Arp classes for 12 keys and both Follow states.
+ // Isolate canonical harmony from Morphing. Check the current open colouring and exact manual Circle,
+ // including its authored chromatic passing step; production Morphing has its own full tests.
  int checks=0;
  for(int index=0;index<46;++index)for(int key=0;key<12;++key)for(bool follow:{false,true})
  {
-  auto s=barry();auto w=wendungAt(s.genre,index,s.profile);s.x=w.x;s.y=w.y;s.z=w.z;s.key=key;s.follow[0]=s.follow[1]=s.follow[2]=follow;
+  auto s=barry();s.musicalMorphing=false;auto w=wendungAt(s.genre,index,s.profile);s.x=w.x;s.y=w.y;s.z=w.z;s.key=key;s.follow[0]=s.follow[1]=s.follow[2]=follow;
   s.solo[kFlaeche]=s.solo[kArp]=true;s.layerIntensity[kArp]=1;s.padPattern=PadHeld;s.arpFigure=ArpCircle;s.arpRate=RateEighth;
   Generator g;Transport t;t.playing=true;EventList es;int heard=0;
   for(int step=0;step<128;++step){t.ppq=step*.25;es.clear();{NoAllocations guard;g.process(t,s,6000,es);}CHECK(!es.overflow&&g.wendung()==index);
    int slot=0,bar=step/16,end=w.ch[0].bars;while(bar>=end&&slot+1<w.n)end+=w.ch[++slot].bars;
    auto c=w.ch[follow?slot:0];if(!follow)c.root=0;unsigned mask=0;for(int i=0;i<kShapes[c.type].n;++i)mask|=composition::pitchBit(key+c.root+kShapes[c.type].iv[i]);
-   for(int i=0;i<es.size;++i){auto e=es.events[i];if(!e.type&&e.velocity){CHECK(e.out==OutPadLong||e.out==OutArp);CHECK(mask&composition::pitchBit(e.note));++heard;}}
+   for(int i=0;i<es.size;++i){auto e=es.events[i];if(!e.type&&e.velocity){CHECK(e.out==OutPadLong||e.out==OutArp||e.out==OutPadShort);
+    if(e.out==OutPadLong){const int type=coloredChordType(c.type,s.z,w.coloration);unsigned padMask=0;for(int n=0;n<kShapes[type].n;++n)padMask|=composition::pitchBit(key+c.root+kShapes[type].iv[n]);CHECK(padMask&composition::pitchBit(e.note));}
+    else if(e.out==OutArp){
+     const int type=follow?c.type:(kShapes[c.type].minor?Min:Maj);const auto& shape=kShapes[type];
+     int startBar=0;for(int j=0;j<slot;++j)startBar+=w.ch[j].bars;
+     const int anchor=follow?16*startBar:0;
+     const int ordinal=(step-anchor)/2+int(hash3(s.variation,follow?anchor:0,77)%4);
+     const int circle=ordinal%(4*shape.n-2),tone=circle<2*shape.n?circle:4*shape.n-2-circle;
+     int interval=shape.iv[tone%shape.n];if(s.z>=.6f&&ordinal%8==7)--interval;
+     CHECK(composition::pitchBit(e.note)==composition::pitchBit(key+c.root+interval));
+    }else{CHECK(s.z>=.8f);const int relative=(int(e.note)-key-c.root+120)%12;CHECK(relative==0||relative==1||relative==7||relative==8);}
+    ++heard;}}
   }CHECK(heard>0);++checks;
   // Actual authored slash/pedal classes, separately from harmonic voices; Follow OFF retains the tonic.
   s.solo[kFlaeche]=s.solo[kArp]=false;s.solo[kBass]=true;s.bassPattern=BassHeld;

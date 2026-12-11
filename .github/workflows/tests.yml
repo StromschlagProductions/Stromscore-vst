@@ -97,6 +97,7 @@ jobs:
           name: Sanitizer-results-${{ matrix.shard }}-${{ github.sha }}
           path: |
             build/sanitizer-results.xml
+            build/**/CURRENT_FORWARD_COMPARISON.json
             shard-tests.json
             build/Testing/Temporary/LastTest.log
           if-no-files-found: warn

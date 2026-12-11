@@ -95,6 +95,7 @@ add_custom_target(ValidateHarmonyData ALL
     COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/generate_harmony_catalog.py --check
     COMMENT "Checking validated static harmony data")
 if(BUILD_TESTING)
+    add_test(NAME HistoricalForwardOracle COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Tests/HistoricalForwardOracleTests.py)
     file(GLOB HARMONY_FIXTURE_HEADERS CONFIGURE_DEPENDS Source/*.h)
     set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${HARMONY_FIXTURE_HEADERS} Tests/HarmonyColorationFixtures.py)
     execute_process(COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Tests/HarmonyColorationFixtures.py ${CMAKE_CURRENT_BINARY_DIR}/coloration-fixture
@@ -115,7 +116,7 @@ if(BUILD_TESTING)
         message(FATAL_ERROR "Could not prepare harmony import test headers")
     endif()
     if(NOT MSVC)
-    add_test(NAME ChordDefinitionRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_chord_definitions.py
+    add_test(NAME ChordDefinitionRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case ChordDefinitionRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_chord_definitions.py
         --probe $<TARGET_FILE:HarmonyImportProbe> --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/chord-definitions)
     endif()
     add_executable(MusicalTimeTests Tests/MusicalTimeTests.cpp)
@@ -480,22 +481,22 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
     target_include_directories(MotifRepriseTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
     add_test(NAME MotifReprise COMMAND MotifRepriseTests)
     if(NOT MSVC)
-        add_test(NAME MotifWindowRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_motif_windows.py
+        add_test(NAME MotifWindowRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case MotifWindowRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_motif_windows.py
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/motif-window-regression)
     endif()
     if(NOT MSVC)
-        add_test(NAME ScoreRealizationActivity COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_score_realization.py
+        add_test(NAME ScoreRealizationActivity COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case ScoreRealizationActivity -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_score_realization.py
             --quick --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/score-realization-activity)
-        add_test(NAME ScoreRealizationRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_score_realization.py
+        add_test(NAME ScoreRealizationRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case ScoreRealizationRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_score_realization.py
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/score-realization)
     endif()
     add_executable(PopRoleTests Tests/PopRoleTests.cpp)
     target_include_directories(PopRoleTests PRIVATE Source)
     add_test(NAME PopRoles COMMAND PopRoleTests)
     if(NOT MSVC)
-        add_test(NAME PopRoleCatalog COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_pop_roles.py
+        add_test(NAME PopRoleCatalog COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case PopRoleCatalog -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_pop_roles.py
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/pop-role-catalog)
-        add_test(NAME PopRoleActivity COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_pop_roles.py
+        add_test(NAME PopRoleActivity COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case PopRoleActivity -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_pop_roles.py
             --quick --dynamics --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/pop-role-activity)
     endif()
     add_executable(RoleCoordinationTests Tests/RoleCoordinationTests.cpp)
@@ -503,7 +504,7 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
     add_test(NAME RoleCoordination COMMAND RoleCoordinationTests)
     add_test(NAME RoleRegressionValidation COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Tests/RoleRegressionTests.py)
     if(NOT MSVC)
-        add_test(NAME MusicalExecutionRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_execution_time.py --completion
+        add_test(NAME MusicalExecutionRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case MusicalExecutionRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_execution_time.py --completion
             --probe $<TARGET_FILE:HarmonyImportProbe> --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/musical-execution)
     endif()
     add_executable(ChordDefinitionTests Tests/ChordDefinitionTests.cpp)
@@ -679,7 +680,7 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
             WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} RESULT_VARIABLE POP_REFERENCE_STATUS ERROR_QUIET)
         if(POP_REFERENCE_STATUS EQUAL 0)
             add_test(NAME PopMemoryRegression COMMAND ${Python3_EXECUTABLE}
-                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_pop_memory.py --probe $<TARGET_FILE:PopMemoryProbe>
+                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case PopMemoryRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_pop_memory.py --probe $<TARGET_FILE:PopMemoryProbe>
                 --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/pop-memory)
         endif()
     endif()
@@ -695,24 +696,24 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
     endif()
     if(Python3_Interpreter_FOUND AND GIT_FOUND AND NOT MSVC)
         add_test(NAME BassPhraseComparison COMMAND ${Python3_EXECUTABLE}
-            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_bass_phrases.py --probe $<TARGET_FILE:BassPhraseProbe>
+            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case BassPhraseComparison -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_bass_phrases.py --probe $<TARGET_FILE:BassPhraseProbe>
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/bass-phrases)
     endif()
     add_executable(TransitionTests Tests/TransitionTests.cpp)
-    target_include_directories(TransitionTests PRIVATE Source)
+    target_include_directories(TransitionTests PRIVATE ${CMAKE_CURRENT_BINARY_DIR}/execution-fixture)
     if(Python3_Interpreter_FOUND AND GIT_FOUND AND NOT MSVC)
         add_test(NAME RhythmComparison COMMAND ${Python3_EXECUTABLE}
-            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_rhythm.py --probe $<TARGET_FILE:RhythmProbe>
+            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case RhythmComparison -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_rhythm.py --probe $<TARGET_FILE:RhythmProbe>
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/rhythmic-interlock)
     endif()
     if(Python3_Interpreter_FOUND AND GIT_FOUND AND NOT MSVC)
         add_test(NAME ChordDispositionComparison COMMAND ${Python3_EXECUTABLE}
-            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_chord_disposition.py --probe $<TARGET_FILE:ChordDispositionProbe>
+            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case ChordDispositionComparison -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_chord_disposition.py --probe $<TARGET_FILE:ChordDispositionProbe>
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/chord-disposition)
     endif()
     if(Python3_Interpreter_FOUND AND GIT_FOUND AND NOT MSVC)
         add_test(NAME HarmonyDataRegression COMMAND ${Python3_EXECUTABLE}
-            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_harmony_data.py --baseline 1a58273 --with-passing --probe $<TARGET_FILE:HarmonyDataProbe>
+            ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case HarmonyDataRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_harmony_data.py --baseline 1a58273 --with-passing --probe $<TARGET_FILE:HarmonyDataProbe>
             --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/harmony-data-regression)
     endif()
     add_test(NAME WendungTransitions COMMAND TransitionTests)
@@ -730,7 +731,7 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
             WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} RESULT_VARIABLE ENTRY_REFERENCE_STATUS ERROR_QUIET)
         if(ENTRY_REFERENCE_STATUS EQUAL 0)
             add_test(NAME TransitionComparison COMMAND ${Python3_EXECUTABLE}
-                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_transitions.py
+                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case TransitionComparison -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_transitions.py
                 --probe $<TARGET_FILE:TransitionProbe> --compiler ${CMAKE_CXX_COMPILER}
                 --output ${CMAKE_CURRENT_BINARY_DIR}/transition-comparison)
         endif()
@@ -783,7 +784,7 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
             WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} RESULT_VARIABLE PHRASE_REFERENCE_STATUS ERROR_QUIET)
         if(PHRASE_REFERENCE_STATUS EQUAL 0)
             add_test(NAME PhraseComparison COMMAND ${Python3_EXECUTABLE}
-                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_phrases.py
+                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case PhraseComparison -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_phrases.py
                 --probe $<TARGET_FILE:PhraseProbe> --compiler ${CMAKE_CXX_COMPILER}
                 --output ${CMAKE_CURRENT_BINARY_DIR}/phrase-comparison)
         endif()
@@ -800,7 +801,7 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
             WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} RESULT_VARIABLE DENSITY_REFERENCE_STATUS ERROR_QUIET)
         if(DENSITY_REFERENCE_STATUS EQUAL 0)
             add_test(NAME DensityComparison COMMAND ${Python3_EXECUTABLE}
-                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_density.py
+                ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case DensityComparison -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_density.py
                 --probe $<TARGET_FILE:DensityProbe> --compiler ${CMAKE_CXX_COMPILER}
                 --output ${CMAKE_CURRENT_BINARY_DIR}/density-comparison)
         endif()
@@ -838,7 +839,7 @@ add_executable(RissVelocityTests Tests/RissVelocityTests.cpp)
         target_compile_options(ChordDispositionProbe PRIVATE -O2)
     endif()
     if(GIT_FOUND AND NOT MSVC)
-        add_test(NAME HarmonyImportAnalysis COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_harmony_import.py
+        add_test(NAME HarmonyImportAnalysis COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case HarmonyImportAnalysis -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/analyze_harmony_import.py
             --probe $<TARGET_FILE:HarmonyImportProbe> --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/harmony-import-analysis)
     endif()
 endif()
@@ -851,9 +852,9 @@ else()
     target_compile_options(StyleRegressionProbe PRIVATE -O2)
 endif()
 if(GIT_FOUND AND Python3_Interpreter_FOUND AND NOT MSVC)
-    add_test(NAME StyleArchitectureRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_styles_v4.py
+    add_test(NAME StyleArchitectureRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case StyleArchitectureRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_styles_v4.py
         --probe $<TARGET_FILE:StyleRegressionProbe> --compiler ${CMAKE_CXX_COMPILER} --output ${CMAKE_CURRENT_BINARY_DIR}/styles-v4)
-    add_test(NAME MusicalStateRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_styles_v4.py
+    add_test(NAME MusicalStateRegression COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/scripts/historical_contract.py --case MusicalStateRegression -- ${CMAKE_CURRENT_SOURCE_DIR}/scripts/compare_styles_v4.py
         --probe $<TARGET_FILE:StyleRegressionProbe> --compiler ${CMAKE_CXX_COMPILER} --reference 4c63314 --strict --output ${CMAKE_CURRENT_BINARY_DIR}/musical-state-regression)
 endif()
 if(ENGINE_ONLY)

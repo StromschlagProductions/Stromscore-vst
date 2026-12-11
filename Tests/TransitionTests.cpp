@@ -5,6 +5,15 @@
 #include <set>
 #include <tuple>
 #include <vector>
+namespace stromscore {struct ExecutionTestAccess {
+ static bool unheard(const Generator& g){
+  if(g.heardHarmony.pad.n||g.heardHarmony.bass!=-1)return false;
+  for(const auto& e:g.harmonicEntries)if(e.heard.pad.n||e.heard.bass!=-1)return false;
+  return true;
+ }
+ static std::set<int> heardPad(const Generator& g){return {g.heardHarmony.pad.notes,g.heardHarmony.pad.notes+g.heardHarmony.pad.n};}
+ static int heardBass(const Generator& g){return g.heardHarmony.bass;}
+};}
 using namespace stromscore;
 using Row=std::tuple<long long,int,int,int,int,int>;
 struct Harness
@@ -72,8 +81,12 @@ int main()
         Settings s;s.scene=false;s.padPattern=PadHeld;s.bassPattern=BassHeld;s.x=.3f;s.y=.65f;s.z=.2f;s.variety=.8f;s.variation=17;
         s.mute[kFlaeche]=true;s.mute[kBass]=true;
         Harness a;a.advance(8*96000,s);CHECK(a.held(OutPadLong).empty());
+        // Assert the actual no-fiction contract, not equality with a cold new scene.
+        CHECK(ExecutionTestAccess::unheard(a.g));
         s.mute[kFlaeche]=false;s.mute[kBass]=false;a.advance(8*96000+512,s);
-        Harness b;b.seek(8*96000,s);CHECK(a.held(OutPadLong)==b.held(OutPadLong));CHECK(a.held(OutBassLong)==b.held(OutBassLong));
+        CHECK(!a.held(OutPadLong).empty()&&!a.held(OutBassLong).empty());
+        CHECK(ExecutionTestAccess::heardPad(a.g)==a.held(OutPadLong));
+        CHECK(a.held(OutBassLong)==std::set<int>{ExecutionTestAccess::heardBass(a.g)});
     }
     // No imagined seed at a cold seek; reset and block sizes are repeatable.
     {
