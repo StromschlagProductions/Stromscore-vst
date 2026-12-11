@@ -16,14 +16,14 @@ jobs:
           fetch-depth: 0
       - name: Verify published product and downloaded package proof
         run: |
-          git diff --exit-code v3.0 HEAD -- Source data CMakeLists.txt VERSION
+          git diff --exit-code v4.1 HEAD -- Source data CMakeLists.txt VERSION
           python3 - <<'PY'
           import json, subprocess
           from pathlib import Path
-          proof = json.loads(Path('docs/production/3.0/PUBLICATION.json').read_text())
-          tag = subprocess.check_output(['git', 'rev-parse', 'v3.0^{commit}'], text=True).strip()
+          proof = json.loads(Path('docs/releases/4.1-validation/ci-e774/PUBLICATION.json').read_text())
+          tag = subprocess.check_output(['git', 'rev-parse', 'v4.1^{commit}'], text=True).strip()
           assert tag == proof['source_commit']
-          release = json.loads(subprocess.check_output(['gh', 'api', 'repos/{owner}/{repo}/releases/tags/v3.0'], text=True))
+          release = json.loads(subprocess.check_output(['gh', 'api', 'repos/{owner}/{repo}/releases/tags/v4.1'], text=True))
           assert not release['draft'] and not release['prerelease']
           asset = next(a for a in release['assets'] if a['name'] == proof['package_name'])
           assert asset['digest'] == 'sha256:' + proof['package_sha256']
@@ -31,5 +31,5 @@ jobs:
           PY
       - name: Restore publication reports without replacing the plugin
         run: |
-          gh release upload v3.0 docs/PRUEFUNG-3.0.md docs/production/3.0/PUBLICATION.json --clobber
-          gh release edit v3.0 --notes-file docs/releases/3.0.md
+          gh release upload v4.1 docs/PRUEFUNG-4.1.md docs/releases/4.1-validation/ci-e774/PUBLICATION.json --clobber
+          gh release edit v4.1 --notes-file docs/releases/4.1.md
