@@ -1,0 +1,30 @@
+# Release-Blockerpflege – freigegebene lokale Korrekturen
+
+## Runtime
+
+Der einzige Produktunterschied gegenüber a331219d ist die freigegebene Bedingung in CustomIdentityAdapter.h: Follow wird nur für die drei Rollen mit Follow-Schalter verglichen. Alle Quellen-, Kanal-, Tonart-, Oktav- und Registerbedingungen bleiben identisch. Keine anderen Source-Dateien, Produkt-CMake, VERSION oder Daten geändert.
+
+Der öffentliche Reproduktionsfall liegt dauerhaft in Tests/CustomSequenceFollowRegression.h und wird zuerst im vorhandenen MaterialHandovers-Test ausgeführt. Er benutzt Generator::process und captureCustomIdentity ohne privaten Zugriff. Der vollständige vorhandene MaterialHandovers-Test besteht lokal mit Bounds-Sanitizer, einschließlich zwölf Tonarten, Swing, Blockgrößen, Kontrollen und Stop/Seek.
+
+Der unmittelbar betroffene Gegenstimmen-CUSTOM-Pfad hatte zuvor undefiniertes Verhalten. Für diesen Pfad wird keine belastbare alte MIDI-Referenz behauptet: Der Vergleich eines nicht existierenden Follow-Schalters entfällt; alle tatsächlich vorhandenen Zustandsbedingungen entscheiden weiterhin über die Fortsetzung. Außerhalb dieses Pfads wird derselbe Vergleich wie zuvor ausgeführt.
+
+## Neue direkte Neutralitätsprüfung
+
+compare_styles_v4.py unterstützt zusätzlich die explizite Anzahl der Profile; sein bisheriger Acht-Stil-Standard und historische Genreabbildung bleiben erhalten. Aufruf:
+
+```sh
+python3 scripts/compare_styles_v4.py --probe /tmp/41-fixed-style --compiler g++-14 --reference a331219d --strict --profiles 11 --output docs/releases/4.1-validation/a331-neutrality
+```
+
+Ergebnis: 1.012/1.012 vollständige geordnete MIDI-/CC-Verläufe bytegleich, keine zugelassenen musikalischen Differenzen. Elf Stile, sieben Szenarien einschließlich eigener Akkorde, drei Tonarten, vier Taktarten und ergänzende Blockgrößen. Individuelle Vorher-/Nachher-Hashes liegen in a331-neutrality/summary.json. Dies ist kein Ersatz für die noch ausstehende vollständige Release-Abnahme; tatsächliche gespeicherte CUSTOM-Feldübergaben werden zusätzlich im Übergabetest geprüft.
+
+## Nachgewiesene veraltete Testannahmen
+
+- **Katalogzahlen:** 504/575 und 86 Akkordtypen stammen aus älteren Bibliotheksständen. Die bereits vorhandenen, unveränderten Daten enthalten 602 Vorlagen und 95 Typen. CATALOG_EXPECTATION_PROOF.json dokumentiert die 27 zusätzlichen Shore-P2-IDs seit dem 575er-Katalog; die Historie von ChordTypes.generated.h belegt die zusätzlichen Typen. Nur diese exakten Zahlen korrigiert, keine musikalischen Prüfschritte, Toleranzen oder Testfälle entfernt. Der synthetische Erweiterungstest erwartet entsprechend 602+1.200=1.802. Alle zwölf HarmonyData-Tests bestehen; ChordDefinitions, HarmonyImport und HarmonyCatalog bestehen lokal.
+- **Williams-Quellenfixture:** Das Fixture überschreibt nach einer echten Initialisierung lediglich current/custom, ließ aber gegebenenfalls aktive Morphing-Harmonie, Eintrittsphase und veröffentlichte Motivreferenz stehen. Es stellt nun vor der isolierten Quellenprüfung explizit die eigene Nullphase/herausgenommene Morphing-Projektion und einen leeren Motivverweis her. Kein Produktverhalten verändert. Alle 32 Quellen in zwölf Transpositionen, sämtliche bisherigen Pitch-/Dauer-/Identitätsprüfungen, reale Wiederkehr, Schalter und Allokationsprüfungen bestehen mit Bounds-Sanitizer. Reale Morphing-Pfade bleiben durch ihre eigenen Tests und die neue direkte Vergleichsmatrix abgedeckt.
+- **ChordDisposition:** Der alte Test verlangte dieselbe absolute Stimmführung von einer bekannten Aufführung und einer kalten neuen Aufführung ohne Historie. Die freigegebene Transportsemantik unterscheidet diese Fälle bewusst. Der exakte Notenvergleich erfolgt nun nach tatsächlicher Initialisierung beider Aufführungen am selben Ursprung und anschließendem bekannten Positionssprung. Sämtliche Notengleichheiten und die 3.516 offenen/3.300 reduzierten Dispositionsfälle bleiben erhalten und bestehen.
+- **HarmonicProfiles:** Die reine Katalog-Ankerprüfung erhält ausdrücklich den vorhandenen internen Diagnose-Schalter musicalMorphing=false. Dadurch prüft sie wieder ihren ursprünglichen diskreten Auswahlvertrag, statt einen aktiven musikalischen Zwischenzustand mit einer Katalog-ID gleichzusetzen. Keine Produktvoreinstellung geändert. Alle ursprünglichen Assertions bleiben erhalten; die separate vollständige Morphing-Prüfung bleibt verpflichtend.
+
+## Noch offen – keine Veröffentlichung freigeprüft
+
+Barry, RhythmPlan, Engine, VoiceLeading und WendungTransitions sowie die historischen Vergleichsskripte müssen weiterhin einzeln fachlich bewertet werden. Es wurden hierfür keine pauschalen neuen MIDI-Referenzen eingeführt und keine Tests deaktiviert. Die letzten vollständigen roten CI-Läufe bleiben als solche dokumentiert. Erst nach fachlicher Bereinigung und erfolgreicher vollständiger Windows-/Linux-/Sanitizer-/pluginval-Abnahme darf veröffentlicht werden. Homepage und Gesamtbundle bleiben unberührt.

@@ -4,7 +4,7 @@
 using namespace stromscore;
 int main()
 {
- CHECK(harmonyTemplates.size()==504&&kNumWendungen==48&&kNumPopWendungen==39);
+ CHECK(harmonyTemplates.size()==602&&kNumWendungen==48&&kNumPopWendungen==39);
  CHECK(kMaxWendungen==94&&kCustomWendung>=kMaxWendungen);
  CHECK(!findHarmonyTemplate(WendungId::custom)&&!findHarmonyTemplate(WendungId::invalid));
  for(const auto& h:harmonyTemplates)

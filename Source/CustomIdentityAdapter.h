@@ -189,7 +189,7 @@ std::array<bool,3> favoriteSequenceContinuations(const composition::CustomIdenti
         const int layer=kOutputLayer[output],range=kOutputRange[output];
         result[slot]=sequences[slot].source&&desired.idea.sequences[slot]==sequences[slot].source->id
             &&sequenceEligible(output,target)&&old.key==target.key&&old.channel[output]==target.channel[output]
-            &&old.octave[layer]==target.octave[layer]&&(layer>=3||old.follow[layer]==target.follow[layer])
+            &&old.octave[layer]==target.octave[layer]&&(layer>kArp||old.follow[layer]==target.follow[layer])
             &&old.rangeOn[range]==target.rangeOn[range]
             &&(!target.rangeOn[range]||(old.rangeLo[range]==target.rangeLo[range]&&old.rangeHi[range]==target.rangeHi[range]));
     }return result;

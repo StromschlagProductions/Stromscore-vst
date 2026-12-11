@@ -6,7 +6,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static int selected(Generator& g,const Settings& s,int output){g.cur=&s;auto m=g.authoredMotif(g.locate(Tick{}),s,output);g.cur=nullptr;return m.source?m.source->id:0;}
  static auto occurrence(Generator& original,const Settings& s,Tick at,int output){auto g=original;g.cur=&s;return g.motifOccurrence(at,g.locate(at),s,output,true);}
  static void sourceHarmony(Generator& g,const AuthoredMotifSource& source){
-  g.current=kCustomWendung;g.custom={};g.custom.n=2;g.custom.coloration=ChordColoration::protectedColor;
+  g.current=kCustomWendung;g.chordBase=0;g.wendungTime={};g.musicalMorph={};g.custom={};g.custom.n=2;g.custom.coloration=ChordColoration::protectedColor;
   for(int bar=0;bar<2;++bar){bool found=false;
    for(int root=0;root<12&&!found;++root)for(int type=0;type<(int)(sizeof(kShapes)/sizeof(*kShapes))&&!found;++type){unsigned mask=0;
     for(int i=0;i<kShapes[type].n;++i)mask|=pitchBit(root+kShapes[type].iv[i]);
@@ -17,7 +17,7 @@ namespace stromscore {struct ExecutionTestAccess {
  static void freePrefix(Generator& g){g.voice(OutCounter).motif.draft.vocabularyId=0;}
  static void foreignHarmony(Generator& g){for(int i=0;i<2;++i){g.custom.ch[i].root=(g.custom.ch[i].root+1)%12;g.custom.ch[i].bass=(g.custom.ch[i].bass+1)%12;}}
  static void markComplete(Generator& g,const AuthoredMotifSource& source,int key,int shift){auto& m=g.voice(OutCounter).motif.draft;m.clear();m.vocabularyId=source.id;for(int i=0;i<source.count;++i)m.observe(source.pitches[i]+key+shift,sixteenth*source.at[i],sixteenth*source.lengths[i]);m.cycleLength=sixteenth*source.steps;m.finish();}
- static void pin(Generator& g,const AuthoredMotifSource& source,int key,int shift){auto& m=g.voice(OutCounter).motif.draft;m.vocabularyId=source.id;m.count=1;m.origin=source.pitches[0]+key+shift;m.notes[0].at=sixteenth*source.at[0];}
+ static void pin(Generator& g,const AuthoredMotifSource& source,int key,int shift){g.voice(OutCounter).motif.clear();auto& m=g.voice(OutCounter).motif.draft;m.vocabularyId=source.id;m.count=1;m.origin=source.pitches[0]+key+shift;m.notes[0].at=sixteenth*source.at[0];}
  static auto note(Generator& g,const Settings& s,int i,int output){g.cur=&s;auto n=g.planMotifNote(i,g.locate(Tick{}),s,output,nullptr,false);g.cur=nullptr;return n;}
 };}
 int main(){

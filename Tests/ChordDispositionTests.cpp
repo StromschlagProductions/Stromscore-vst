@@ -47,9 +47,10 @@ int main()
   if(!repetition)first=notes;else CHECK(first==notes);
  }
  CHECK(!first.empty());g->reset();t.ppq=0;es.clear();g->process(t,s,6000,es);CHECK(g->inspectChordDisposition().applied);
- // Held output reconstructs the same realized colour set at a cold seek.
+ // Known playback reconstructs its voicing; cold playback has no prior voice-leading history.
  s.y=.2f;s.custom=true;s.customChords[0]={0,MinMaj9,8};s.padPattern=PadAuto;s.bassPattern=BassHeld;
  auto warm=std::make_unique<Generator>(),cold=std::make_unique<Generator>();t.ppq=0;es.clear();warm->process(t,s,6000,es);auto expected=warm->inspectChordDisposition();CHECK(expected.applied);
+ t.ppq=0;es.clear();cold->process(t,s,6000,es);
  t.ppq=1.125;es.clear();cold->process(t,s,1000,es);auto actual=cold->inspectChordDisposition();CHECK(actual.applied&&actual.notes.n==expected.notes.n);
  for(int i=0;i<actual.notes.n;++i)CHECK(actual.notes.notes[i]==expected.notes.notes[i]);
  std::cout<<"Chord disposition tests passed; "<<opens<<" open cases, "<<reductions<<" reductions, "<<expanded<<" wider cases\n";
