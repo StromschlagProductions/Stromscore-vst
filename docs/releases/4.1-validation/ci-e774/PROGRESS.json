@@ -1,0 +1,930 @@
+{
+  "recorded_at_utc": "2026-12-11T09:52:57.305791+00:00",
+  "release_not_yet_approved": true,
+  "runs": [
+    {
+      "conclusion": "",
+      "databaseId": 48752882097,
+      "headSha": "e7748438c309e0aacc75784eeb25a28d46cb9f56",
+      "jobs": [
+        {
+          "completedAt": "2026-12-11T09:20:24Z",
+          "conclusion": "success",
+          "databaseId": 149872813913,
+          "name": "sanitizer-build",
+          "startedAt": "2026-12-11T09:18:49Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Check exact compiled-input reuse for release test maintenance",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Download the already compiled sanitizer build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore only with the identical compiler",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Configure complete ASan and UBSan suite",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Rebuild both affected test targets",
+              "number": 7,
+              "status": "completed"
+            },
+            {
+              "conclusion": "skipped",
+              "name": "Build once",
+              "number": 8,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Record complete test inventory and preserve executable permissions",
+              "number": 9,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/upload-artifact@v4",
+              "number": 10,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 20,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 21,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149872813913"
+        },
+        {
+          "completedAt": "2026-12-11T09:37:12Z",
+          "conclusion": "success",
+          "databaseId": 149872814256,
+          "name": "Processor ASan-UBSan",
+          "startedAt": "2026-12-11T09:18:49Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "JUCE and display dependencies",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "skipped",
+              "name": "Configure release processor",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Configure instrumented processor without release LTO",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Build actual processor",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "MIDI, ownership, state, GUI and allocation checks",
+              "number": 7,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve actual processor evidence",
+              "number": 8,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 16,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 17,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149872814256"
+        },
+        {
+          "completedAt": "2026-12-11T09:28:08Z",
+          "conclusion": "success",
+          "databaseId": 149872814407,
+          "name": "Processor Release",
+          "startedAt": "2026-12-11T09:18:50Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "JUCE and display dependencies",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Configure release processor",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "skipped",
+              "name": "Configure instrumented processor without release LTO",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Build actual processor",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "MIDI, ownership, state, GUI and allocation checks",
+              "number": 7,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve actual processor evidence",
+              "number": 8,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 16,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 17,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149872814407"
+        },
+        {
+          "completedAt": "2026-12-11T09:18:47Z",
+          "conclusion": "skipped",
+          "databaseId": 149872816221,
+          "name": "Complete historical comparison recheck",
+          "startedAt": "2026-12-11T09:18:47Z",
+          "status": "completed",
+          "steps": [],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149872816221"
+        },
+        {
+          "completedAt": "2026-12-11T09:18:47Z",
+          "conclusion": "skipped",
+          "databaseId": 149872816248,
+          "name": "Diagnostic only - not release approval",
+          "startedAt": "2026-12-11T09:18:47Z",
+          "status": "completed",
+          "steps": [],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149872816248"
+        },
+        {
+          "completedAt": "2026-12-11T09:38:42Z",
+          "conclusion": "success",
+          "databaseId": 149873696428,
+          "name": "Sanitizer shard 1 of 8",
+          "startedAt": "2026-12-11T09:20:27Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696428"
+        },
+        {
+          "completedAt": "2026-12-11T09:28:59Z",
+          "conclusion": "success",
+          "databaseId": 149873696518,
+          "name": "Sanitizer shard 7 of 8",
+          "startedAt": "2026-12-11T09:20:27Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696518"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "databaseId": 149873696523,
+          "name": "Sanitizer shard 4 of 8",
+          "startedAt": "2026-12-11T09:20:28Z",
+          "status": "in_progress",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "in_progress"
+            },
+            {
+              "conclusion": "",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "pending"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696523"
+        },
+        {
+          "completedAt": "2026-12-11T09:32:47Z",
+          "conclusion": "success",
+          "databaseId": 149873696536,
+          "name": "Sanitizer shard 8 of 8",
+          "startedAt": "2026-12-11T09:20:27Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696536"
+        },
+        {
+          "completedAt": "2026-12-11T09:45:56Z",
+          "conclusion": "success",
+          "databaseId": 149873696550,
+          "name": "Sanitizer shard 5 of 8",
+          "startedAt": "2026-12-11T09:20:27Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696550"
+        },
+        {
+          "completedAt": "2026-12-11T09:38:57Z",
+          "conclusion": "success",
+          "databaseId": 149873696591,
+          "name": "Sanitizer shard 3 of 8",
+          "startedAt": "2026-12-11T09:20:28Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696591"
+        },
+        {
+          "completedAt": "2026-12-11T09:28:34Z",
+          "conclusion": "success",
+          "databaseId": 149873696640,
+          "name": "Sanitizer shard 6 of 8",
+          "startedAt": "2026-12-11T09:20:27Z",
+          "status": "completed",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696640"
+        },
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "databaseId": 149873696760,
+          "name": "Sanitizer shard 2 of 8",
+          "startedAt": "2026-12-11T09:20:27Z",
+          "status": "in_progress",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/download-artifact@v4",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Restore the single instrumented build",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "",
+              "name": "Test every assigned case without omission",
+              "number": 5,
+              "status": "in_progress"
+            },
+            {
+              "conclusion": "",
+              "name": "Preserve results even on failure",
+              "number": 6,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Post Run actions/checkout@v4",
+              "number": 12,
+              "status": "pending"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696760"
+        }
+      ],
+      "status": "in_progress"
+    },
+    {
+      "conclusion": "",
+      "databaseId": 48753064222,
+      "headSha": "e7748438c309e0aacc75784eeb25a28d46cb9f56",
+      "jobs": [
+        {
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "databaseId": 149873458944,
+          "name": "build",
+          "startedAt": "2026-12-11T09:20:02Z",
+          "status": "in_progress",
+          "steps": [
+            {
+              "conclusion": "success",
+              "name": "Set up job",
+              "number": 1,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Run actions/checkout@v4",
+              "number": 2,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Version lesen",
+              "number": 3,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Release vorab pruefen",
+              "number": 4,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Screenshot-Version vor Veroeffentlichung pruefen",
+              "number": 5,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Herstelleridentitaet pruefen",
+              "number": 6,
+              "status": "completed"
+            },
+            {
+              "conclusion": "skipped",
+              "name": "Eingefrorene Performance-Referenz vorbereiten",
+              "number": 7,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Konfigurieren",
+              "number": 8,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Bauen",
+              "number": 9,
+              "status": "completed"
+            },
+            {
+              "conclusion": "skipped",
+              "name": "GUI-DEV-Plugin bauen",
+              "number": 10,
+              "status": "completed"
+            },
+            {
+              "conclusion": "skipped",
+              "name": "DEV-Plugin und gezielte Funktionstests bauen",
+              "number": 11,
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Gebaute VST3-Version pruefen",
+              "number": 12,
+              "status": "completed"
+            },
+            {
+              "conclusion": "",
+              "name": "Regressionstests",
+              "number": 13,
+              "status": "in_progress"
+            },
+            {
+              "conclusion": "",
+              "name": "Gezielte DEV-Funktionspruefung und harmonische Reaktionsfaehigkeit",
+              "number": 14,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Performance-Vergleichsprozessoren bauen",
+              "number": 15,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Gezielte Echtzeitmessung gegen 121671b",
+              "number": 16,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Performance-Messdaten sichern",
+              "number": 17,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Node fuer echten LIVE-Verbindungstest bereitstellen",
+              "number": 18,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "LIVE bidirektional mit zwei echten Plugininstanzen pruefen",
+              "number": 19,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "DEV-Pruefergebnisse sichern",
+              "number": 20,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Stimmfuehrungs-Vergleich sichern",
+              "number": 21,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Plugin bereitstellen",
+              "number": 22,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Stabilitaetstest (pluginval)",
+              "number": 23,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "pluginval-Protokolle sichern",
+              "number": 24,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Release-Pruefer testen",
+              "number": 25,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "ZIP packen",
+              "number": 26,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Installations-ZIP pruefen und Pruefsumme erzeugen",
+              "number": 27,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Geprueften Testbuild bereitstellen",
+              "number": 28,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Offene DEV-Funktionsbefunde sichtbar halten",
+              "number": 29,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Linux-Abnahme desselben Commits abwarten",
+              "number": 30,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Release mit ZIP erstellen",
+              "number": 31,
+              "status": "pending"
+            },
+            {
+              "conclusion": "",
+              "name": "Post Run actions/checkout@v4",
+              "number": 62,
+              "status": "pending"
+            }
+          ],
+          "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48753064222/job/149873458944"
+        }
+      ],
+      "status": "in_progress"
+    }
+  ]
+}
