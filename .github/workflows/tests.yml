@@ -137,6 +137,7 @@ jobs:
           export XDG_CONFIG_HOME="$RUNNER_TEMP/stromscore-gui-config"
           export XDG_CACHE_HOME="$RUNNER_TEMP/stromscore-gui-cache"
           mkdir -p "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME"
+          # Keep a complete desktop session alive across GUI client lifetimes.
           xvfb-run -a -s '-screen 0 3840x2160x24 -noreset' dbus-run-session -- bash -e -c '
             xfwm4 --compositor=off > /tmp/stromscore-window-manager.log 2>&1 &
             wm_pid=$!
