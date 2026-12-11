@@ -1,0 +1,150 @@
+2026-12-11T07:02:39.9453445Z 20/31 Test  #77: ScoreRealizationRegression .......***Failed   21.07 sec
+2026-12-11T07:02:39.9454286Z 1001 0 0 20 20
+2026-12-11T07:02:39.9454576Z Traceback (most recent call last):
+2026-12-11T07:02:39.9455219Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_score_realization.py", line 33, in <module>
+2026-12-11T07:02:39.9455863Z     before,after=verify(old,new,t['id']<2000)
+2026-12-11T07:02:39.9456185Z                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:39.9456777Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_score_realization.py", line 11, in verify
+2026-12-11T07:02:39.9457627Z     assert protected(b)==protected(n),'accompaniment/CC changed'
+2026-12-11T07:02:39.9457913Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:39.9458132Z AssertionError: accompaniment/CC changed
+2026-12-11T07:02:39.9458294Z 
+2026-12-11T07:02:39.9458376Z       Start  85: HarmonyImport
+2026-12-11T07:02:39.9571425Z 21/31 Test  #85: HarmonyImport ....................***Failed    0.01 sec
+2026-12-11T07:02:39.9572853Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyImportTests.cpp:7: harmonyTemplates.size()==504&&kNumPopWendungen==39&&kNumWendungen==48
+2026-12-11T07:02:39.9573796Z 
+2026-12-11T07:02:39.9458132Z AssertionError: accompaniment/CC changed
+2026-12-11T07:02:39.9458294Z 
+2026-12-11T07:02:39.9458376Z       Start  85: HarmonyImport
+2026-12-11T07:02:39.9571425Z 21/31 Test  #85: HarmonyImport ....................***Failed    0.01 sec
+2026-12-11T07:02:39.9572853Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyImportTests.cpp:7: harmonyTemplates.size()==504&&kNumPopWendungen==39&&kNumWendungen==48
+2026-12-11T07:02:39.9573796Z 
+2026-12-11T07:02:39.9574179Z       Start  89: RhythmPlan
+2026-12-11T07:02:39.9808419Z 22/31 Test  #89: RhythmPlan .......................***Failed    0.02 sec
+2026-12-11T07:02:39.9809325Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/RhythmPlanTests.cpp:31: held
+2026-12-11T07:02:39.9810269Z 
+2026-12-11T07:02:39.9810647Z       Start  93: PopMemory
+2026-12-11T07:02:48.1214146Z 23/31 Test  #93: PopMemory ........................   Passed    8.14 sec
+2026-12-11T07:02:48.1214840Z       Start  97: ProfileSwitch
+2026-12-11T07:03:10.9465025Z 24/31 Test  #81: RoleCoordination .................   Passed   42.10 sec
+2026-12-11T07:03:10.9465716Z       Start 101: WendungIds
+2026-12-11T07:02:39.9571425Z 21/31 Test  #85: HarmonyImport ....................***Failed    0.01 sec
+2026-12-11T07:02:39.9572853Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyImportTests.cpp:7: harmonyTemplates.size()==504&&kNumPopWendungen==39&&kNumWendungen==48
+2026-12-11T07:02:39.9573796Z 
+2026-12-11T07:02:39.9574179Z       Start  89: RhythmPlan
+2026-12-11T07:02:39.9808419Z 22/31 Test  #89: RhythmPlan .......................***Failed    0.02 sec
+2026-12-11T07:02:39.9809325Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/RhythmPlanTests.cpp:31: held
+2026-12-11T07:02:39.9810269Z 
+2026-12-11T07:02:39.9810647Z       Start  93: PopMemory
+2026-12-11T07:02:48.1214146Z 23/31 Test  #93: PopMemory ........................   Passed    8.14 sec
+2026-12-11T07:02:48.1214840Z       Start  97: ProfileSwitch
+2026-12-11T07:03:10.9465025Z 24/31 Test  #81: RoleCoordination .................   Passed   42.10 sec
+2026-12-11T07:03:10.9465716Z       Start 101: WendungIds
+2026-12-11T07:03:10.9621341Z 25/31 Test #101: WendungIds .......................   Passed    0.01 sec
+2026-12-11T07:03:10.9622323Z       Start 105: VoiceLeading
+2026-12-11T07:03:32.9604606Z 26/31 Test #105: VoiceLeading .....................***Failed   22.00 sec
+2026-12-11T07:02:39.9808419Z 22/31 Test  #89: RhythmPlan .......................***Failed    0.02 sec
+2026-12-11T07:02:39.9809325Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/RhythmPlanTests.cpp:31: held
+2026-12-11T07:02:39.9810269Z 
+2026-12-11T07:02:39.9810647Z       Start  93: PopMemory
+2026-12-11T07:02:48.1214146Z 23/31 Test  #93: PopMemory ........................   Passed    8.14 sec
+2026-12-11T07:02:48.1214840Z       Start  97: ProfileSwitch
+2026-12-11T07:03:10.9465025Z 24/31 Test  #81: RoleCoordination .................   Passed   42.10 sec
+2026-12-11T07:03:10.9465716Z       Start 101: WendungIds
+2026-12-11T07:03:10.9621341Z 25/31 Test #101: WendungIds .......................   Passed    0.01 sec
+2026-12-11T07:03:10.9622323Z       Start 105: VoiceLeading
+2026-12-11T07:03:32.9604606Z 26/31 Test #105: VoiceLeading .....................***Failed   22.00 sec
+2026-12-11T07:03:32.9613412Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/VoiceLeadingTests.cpp:121: pitches(full,(long long)std::llround(at*24000))==pitches(chased,0)
+2026-12-11T07:03:32.9614044Z 
+2026-12-11T07:03:32.9614186Z       Start 109: BassPhraseComparison
+2026-12-11T07:03:55.8713204Z 27/31 Test #109: BassPhraseComparison .............***Failed   22.91 sec
+2026-12-11T07:03:32.9604606Z 26/31 Test #105: VoiceLeading .....................***Failed   22.00 sec
+2026-12-11T07:03:32.9613412Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/VoiceLeadingTests.cpp:121: pitches(full,(long long)std::llround(at*24000))==pitches(chased,0)
+2026-12-11T07:03:32.9614044Z 
+2026-12-11T07:03:32.9614186Z       Start 109: BassPhraseComparison
+2026-12-11T07:03:55.8713204Z 27/31 Test #109: BassPhraseComparison .............***Failed   22.91 sec
+2026-12-11T07:03:55.8713979Z Traceback (most recent call last):
+2026-12-11T07:03:55.8714889Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_bass_phrases.py", line 41, in <module>
+2026-12-11T07:03:55.8715704Z     assert cr==br,('baseline changed',name,bpm);oldspans=spans(b);ss=spans(es)
+2026-12-11T07:03:55.8716183Z            ^^^^^^
+2026-12-11T07:03:55.8716669Z AssertionError: ('baseline changed', '2030-auto-follow', 90)
+2026-12-11T07:03:55.8717001Z 
+2026-12-11T07:03:55.8717134Z       Start 113: WendungTransitions
+2026-12-11T07:03:56.4687868Z 28/31 Test #113: WendungTransitions ...............***Failed    0.60 sec
+2026-12-11T07:03:56.4689087Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/TransitionTests.cpp:76: a.held(OutPadLong)==b.held(OutPadLong)
+2026-12-11T07:03:56.4689637Z 
+2026-12-11T07:03:55.8713204Z 27/31 Test #109: BassPhraseComparison .............***Failed   22.91 sec
+2026-12-11T07:03:55.8713979Z Traceback (most recent call last):
+2026-12-11T07:03:55.8714889Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_bass_phrases.py", line 41, in <module>
+2026-12-11T07:03:55.8715704Z     assert cr==br,('baseline changed',name,bpm);oldspans=spans(b);ss=spans(es)
+2026-12-11T07:03:55.8716183Z            ^^^^^^
+2026-12-11T07:03:55.8716669Z AssertionError: ('baseline changed', '2030-auto-follow', 90)
+2026-12-11T07:03:55.8717001Z 
+2026-12-11T07:03:55.8717134Z       Start 113: WendungTransitions
+2026-12-11T07:03:56.4687868Z 28/31 Test #113: WendungTransitions ...............***Failed    0.60 sec
+2026-12-11T07:03:56.4689087Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/TransitionTests.cpp:76: a.held(OutPadLong)==b.held(OutPadLong)
+2026-12-11T07:03:56.4689637Z 
+2026-12-11T07:03:56.4690186Z       Start 117: RecurrenceComparison
+2026-12-11T07:04:47.4153221Z 29/31 Test  #97: ProfileSwitch ....................   Passed  119.29 sec
+2026-12-11T07:04:47.4153970Z       Start 121: HarmonyImportAnalysis
+2026-12-11T07:04:52.9346173Z 30/31 Test #121: HarmonyImportAnalysis ............***Failed    5.52 sec
+2026-12-11T07:03:55.8716669Z AssertionError: ('baseline changed', '2030-auto-follow', 90)
+2026-12-11T07:03:55.8717001Z 
+2026-12-11T07:03:55.8717134Z       Start 113: WendungTransitions
+2026-12-11T07:03:56.4687868Z 28/31 Test #113: WendungTransitions ...............***Failed    0.60 sec
+2026-12-11T07:03:56.4689087Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/TransitionTests.cpp:76: a.held(OutPadLong)==b.held(OutPadLong)
+2026-12-11T07:03:56.4689637Z 
+2026-12-11T07:03:56.4690186Z       Start 117: RecurrenceComparison
+2026-12-11T07:04:47.4153221Z 29/31 Test  #97: ProfileSwitch ....................   Passed  119.29 sec
+2026-12-11T07:04:47.4153970Z       Start 121: HarmonyImportAnalysis
+2026-12-11T07:04:52.9346173Z 30/31 Test #121: HarmonyImportAnalysis ............***Failed    5.52 sec
+2026-12-11T07:04:52.9346560Z Traceback (most recent call last):
+2026-12-11T07:04:52.9347003Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_harmony_import.py", line 81, in <module>
+2026-12-11T07:04:52.9347639Z     if id<2000:assert_score_role_delta(before,after,(768000,1536000,2304000) if route else (),layout='import')
+2026-12-11T07:04:52.9348398Z                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:04:52.9348933Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/role_regression.py", line 18, in assert_score_role_delta
+2026-12-11T07:03:56.4687868Z 28/31 Test #113: WendungTransitions ...............***Failed    0.60 sec
+2026-12-11T07:03:56.4689087Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/TransitionTests.cpp:76: a.held(OutPadLong)==b.held(OutPadLong)
+2026-12-11T07:03:56.4689637Z 
+2026-12-11T07:03:56.4690186Z       Start 117: RecurrenceComparison
+2026-12-11T07:04:47.4153221Z 29/31 Test  #97: ProfileSwitch ....................   Passed  119.29 sec
+2026-12-11T07:04:47.4153970Z       Start 121: HarmonyImportAnalysis
+2026-12-11T07:04:52.9346173Z 30/31 Test #121: HarmonyImportAnalysis ............***Failed    5.52 sec
+2026-12-11T07:04:52.9346560Z Traceback (most recent call last):
+2026-12-11T07:04:52.9347003Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_harmony_import.py", line 81, in <module>
+2026-12-11T07:04:52.9347639Z     if id<2000:assert_score_role_delta(before,after,(768000,1536000,2304000) if route else (),layout='import')
+2026-12-11T07:04:52.9348398Z                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:04:52.9348933Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/role_regression.py", line 18, in assert_score_role_delta
+2026-12-11T07:04:52.9349522Z     if cuts:assert_chase_delta(sorted(a),sorted(b),cuts,layout='import',samples_per_quarter=samples_per_quarter)
+2026-12-11T07:04:52.9350148Z             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:04:52.9350657Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/transport_regression.py", line 22, in assert_chase_delta
+2026-12-11T07:04:52.9346173Z 30/31 Test #121: HarmonyImportAnalysis ............***Failed    5.52 sec
+2026-12-11T07:04:52.9346560Z Traceback (most recent call last):
+2026-12-11T07:04:52.9347003Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/analyze_harmony_import.py", line 81, in <module>
+2026-12-11T07:04:52.9347639Z     if id<2000:assert_score_role_delta(before,after,(768000,1536000,2304000) if route else (),layout='import')
+2026-12-11T07:04:52.9348398Z                ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:04:52.9348933Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/role_regression.py", line 18, in assert_score_role_delta
+2026-12-11T07:04:52.9349522Z     if cuts:assert_chase_delta(sorted(a),sorted(b),cuts,layout='import',samples_per_quarter=samples_per_quarter)
+2026-12-11T07:04:52.9350148Z             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:04:52.9350657Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/transport_regression.py", line 22, in assert_chase_delta
+2026-12-11T07:04:52.9351162Z     assert all(e[5] or e[4] == 0 for e in removed), ('ordinary attack removed', removed)
+2026-12-11T07:04:52.9351473Z            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:04:52.9352074Z AssertionError: ('ordinary attack removed', [(2304000, 2, 3, 48, 70, 0), (2496000, 2, 3, 47, 70, 0), (2496000, 2, 3, 48, 0, 0), (2688000, 2, 3, 47, 0, 0), (2688000, 2, 3, 48, 70, 0), (2880000, 2, 3, 48, 0, 0), (2880000, 2, 3, 48, 70, 0), (3072000, 2, 3, 48, 0, 0)])
+2026-12-11T07:04:52.9352616Z 
+2026-12-11T07:05:54.2511372Z 31/31 Test #117: RecurrenceComparison .............   Passed  117.78 sec
+2026-12-11T07:05:54.2515820Z 
+2026-12-11T07:04:52.9352074Z AssertionError: ('ordinary attack removed', [(2304000, 2, 3, 48, 70, 0), (2496000, 2, 3, 47, 70, 0), (2496000, 2, 3, 48, 0, 0), (2688000, 2, 3, 47, 0, 0), (2688000, 2, 3, 48, 70, 0), (2880000, 2, 3, 48, 0, 0), (2880000, 2, 3, 48, 70, 0), (3072000, 2, 3, 48, 0, 0)])
+2026-12-11T07:04:52.9352616Z 
+2026-12-11T07:05:54.2511372Z 31/31 Test #117: RecurrenceComparison .............   Passed  117.78 sec
+2026-12-11T07:05:54.2515820Z 
+2026-12-11T07:05:54.2516056Z 77% tests passed, 7 tests failed out of 31
+2026-12-11T07:05:54.2517437Z 
+2026-12-11T07:05:54.2517743Z Total Test time (real) = 395.75 sec
+2026-12-11T07:05:54.2517990Z 
+2026-12-11T07:05:54.2518119Z The following tests FAILED:
+2026-12-11T07:05:54.2518454Z 	 77 - ScoreRealizationRegression (Failed)
+2026-12-11T07:05:54.2518786Z 	 85 - HarmonyImport (Failed)
+2026-12-11T07:05:54.2518997Z 	 89 - RhythmPlan (Failed)
+2026-12-11T07:05:54.2519219Z 	105 - VoiceLeading (Failed)
+2026-12-11T07:05:54.2519439Z 	109 - BassPhraseComparison (Failed)
+2026-12-11T07:05:54.2519683Z 	113 - WendungTransitions (Failed)

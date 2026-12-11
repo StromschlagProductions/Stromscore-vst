@@ -1,0 +1,180 @@
+2026-12-11T06:59:22.2398257Z  3/30 Test  #16: MaterialHandovers ................***Failed    0.77 sec
+2026-12-11T06:59:22.2399371Z /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/CustomIdentityAdapter.h:192:72: runtime error: index 4 out of bounds for type 'bool [3]'
+2026-12-11T06:59:22.2407464Z     #0 0x56d1138f2872 in stromscore::Generator::favoriteSequenceContinuations(stromscore::composition::CustomIdentity const&, stromscore::Settings const&) const /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/CustomIdentityAdapter.h:192
+2026-12-11T06:59:22.2409820Z     #1 0x56d11398e0ce in stromscore::Generator::resolveFavoriteInput(stromscore::Settings&, stromscore::Transport const&, stromscore::EventList&) /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/CustomIdentityAdapter.h:276
+2026-12-11T06:59:22.2412014Z     #2 0x56d113a55f4d in stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double) /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/ScoreEngine.h:574
+2026-12-11T06:59:22.2413641Z     #3 0x56d113816ffa in operator() /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/MaterialHandoverTests.cpp:84
+2026-12-11T06:59:22.2414702Z     #4 0x56d11381cde3 in independentPhase /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/MaterialHandoverTests.cpp:90
+2026-12-11T06:59:22.2415731Z     #5 0x56d11381cde3 in main /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/MaterialHandoverTests.cpp:99
+2026-12-11T06:59:22.2416910Z     #6 0x7faaaac2a8c0  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a8c0) (BuildId: 86304dcc94791043688c314c38955023b3ccc64a)
+2026-12-11T06:59:22.2417947Z     #7 0x7faaaac2a9d7 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a9d7) (BuildId: 86304dcc94791043688c314c38955023b3ccc64a)
+2026-12-11T06:59:22.2419231Z     #8 0x56d113812a64 in _start (/home/runner/work/Stromscore-vst/Stromscore-vst/build/MaterialHandoverTests+0x2b8a64) (BuildId: b22455ff7d91079d34b273a7a4593a6f3189b1de)
+2026-12-11T06:59:22.2420325Z 
+2026-12-11T06:59:22.2420330Z 
+2026-12-11T06:59:22.2420505Z       Start  20: TransportHarmonyAnchor
+2026-12-11T06:59:36.1411664Z  4/30 Test  #12: Stich ............................   Passed   14.76 sec
+2026-12-11T06:59:22.2399371Z /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/CustomIdentityAdapter.h:192:72: runtime error: index 4 out of bounds for type 'bool [3]'
+2026-12-11T06:59:22.2407464Z     #0 0x56d1138f2872 in stromscore::Generator::favoriteSequenceContinuations(stromscore::composition::CustomIdentity const&, stromscore::Settings const&) const /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/CustomIdentityAdapter.h:192
+2026-12-11T06:59:22.2409820Z     #1 0x56d11398e0ce in stromscore::Generator::resolveFavoriteInput(stromscore::Settings&, stromscore::Transport const&, stromscore::EventList&) /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/CustomIdentityAdapter.h:276
+2026-12-11T06:59:22.2412014Z     #2 0x56d113a55f4d in stromscore::Generator::process(stromscore::Transport const&, stromscore::Settings const&, int, stromscore::EventList&, int, double, double) /home/runner/work/Stromscore-vst/Stromscore-vst/build/execution-fixture/ScoreEngine.h:574
+2026-12-11T06:59:22.2413641Z     #3 0x56d113816ffa in operator() /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/MaterialHandoverTests.cpp:84
+2026-12-11T06:59:22.2414702Z     #4 0x56d11381cde3 in independentPhase /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/MaterialHandoverTests.cpp:90
+2026-12-11T06:59:22.2415731Z     #5 0x56d11381cde3 in main /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/MaterialHandoverTests.cpp:99
+2026-12-11T06:59:22.2416910Z     #6 0x7faaaac2a8c0  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a8c0) (BuildId: 86304dcc94791043688c314c38955023b3ccc64a)
+2026-12-11T06:59:22.2417947Z     #7 0x7faaaac2a9d7 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a9d7) (BuildId: 86304dcc94791043688c314c38955023b3ccc64a)
+2026-12-11T06:59:22.2419231Z     #8 0x56d113812a64 in _start (/home/runner/work/Stromscore-vst/Stromscore-vst/build/MaterialHandoverTests+0x2b8a64) (BuildId: b22455ff7d91079d34b273a7a4593a6f3189b1de)
+2026-12-11T06:59:22.2420325Z 
+2026-12-11T06:59:22.2420330Z 
+2026-12-11T06:59:22.2420505Z       Start  20: TransportHarmonyAnchor
+2026-12-11T06:59:36.1411664Z  4/30 Test  #12: Stich ............................   Passed   14.76 sec
+2026-12-11T06:59:36.1412511Z       Start  24: BarryRhythmCache
+2026-12-11T07:05:21.6612824Z 18/30 Test  #76: ScoreRealizationActivity .........***Failed   32.43 sec
+2026-12-11T07:05:21.6613217Z c835747 g0-p3-m0 [20, 20] 76.0
+2026-12-11T07:05:21.6613547Z c835747 g0-p3-m4 [0, 20] 76.0
+2026-12-11T07:05:21.6613839Z c835747 g0-p3-m8 [20, 0] 76.0
+2026-12-11T07:05:21.6614055Z c835747 g0-p3-m14 [5, 20] 108.875
+2026-12-11T07:05:21.6614272Z c835747 g0-p4-m0 [8, 20] 169.5
+2026-12-11T07:05:21.6614502Z c835747 g0-p4-m4 [0, 8] 169.5
+2026-12-11T07:05:21.6614725Z c835747 g0-p4-m8 [8, 0] 169.5
+2026-12-11T07:05:21.6614936Z c835747 g0-p4-m14 [5, 20] 236.0
+2026-12-11T07:05:21.6615138Z c835747 g0-p13-m0 [5, 68] 28.0
+2026-12-11T07:05:21.6615339Z c835747 g0-p13-m4 [0, 5] 252.0
+2026-12-11T07:05:21.6615531Z c835747 g0-p13-m8 [5, 0] 252.0
+2026-12-11T07:05:21.6615722Z c835747 g0-p13-m14 [5, 68] 28.0
+2026-12-11T07:05:21.6615918Z c835747 g1-p3-m0 [0, 970] 0.875
+2026-12-11T07:05:21.6617044Z Traceback (most recent call last):
+2026-12-11T07:05:21.6619042Z AssertionError: ('accompaniment', 'g0-p3-m0')
+2026-12-11T07:05:21.6619224Z 
+2026-12-11T07:05:21.6620153Z       Start  80: PopRoleActivity
+2026-12-11T07:05:53.5903635Z 19/30 Test  #80: PopRoleActivity ..................***Failed   31.93 sec
+2026-12-11T07:05:53.5904155Z a6affa0 g1-p0-m0 [0, 976] 0.875
+2026-12-11T07:05:53.5904470Z a6affa0 g1-p0-m4 [0, 976] 0.875
+2026-12-11T07:05:53.5904752Z a6affa0 g1-p0-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5905026Z a6affa0 g1-p3-m0 [0, 970] 0.875
+2026-12-11T07:05:53.5905303Z a6affa0 g1-p3-m4 [0, 970] 0.875
+2026-12-11T07:05:53.5905577Z a6affa0 g1-p3-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5905872Z a6affa0 g1-p4-m0 [0, 908] 2.125
+2026-12-11T07:05:53.5906336Z a6affa0 g1-p4-m4 [0, 908] 2.125
+2026-12-11T07:05:53.5906624Z a6affa0 g1-p4-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5906882Z a6affa0 g1-p14-m0 [0, 256] 28.0
+2026-12-11T07:05:53.5907133Z a6affa0 g1-p14-m4 [0, 256] 28.0
+2026-12-11T07:05:53.5903635Z 19/30 Test  #80: PopRoleActivity ..................***Failed   31.93 sec
+2026-12-11T07:05:53.5904155Z a6affa0 g1-p0-m0 [0, 976] 0.875
+2026-12-11T07:05:53.5904470Z a6affa0 g1-p0-m4 [0, 976] 0.875
+2026-12-11T07:05:53.5904752Z a6affa0 g1-p0-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5905026Z a6affa0 g1-p3-m0 [0, 970] 0.875
+2026-12-11T07:05:53.5905303Z a6affa0 g1-p3-m4 [0, 970] 0.875
+2026-12-11T07:05:53.5905577Z a6affa0 g1-p3-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5905872Z a6affa0 g1-p4-m0 [0, 908] 2.125
+2026-12-11T07:05:53.5906336Z a6affa0 g1-p4-m4 [0, 908] 2.125
+2026-12-11T07:05:53.5906624Z a6affa0 g1-p4-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5906882Z a6affa0 g1-p14-m0 [0, 256] 28.0
+2026-12-11T07:05:53.5907133Z a6affa0 g1-p14-m4 [0, 256] 28.0
+2026-12-11T07:05:53.5907398Z a6affa0 g1-p14-m8 [0, 0] 256.0
+2026-12-11T07:05:53.5907715Z a6affa0 g1-p15-m0 [0, 960] 15.875
+2026-12-11T07:05:53.5908123Z a6affa0 g1-p15-m4 [0, 960] 15.875
+2026-12-11T07:05:53.5911906Z AssertionError: ('accompaniment', 'g1-p0-m0')
+2026-12-11T07:05:53.5912172Z 
+2026-12-11T07:05:53.5912306Z       Start  84: ChordDefinitions
+2026-12-11T07:05:53.6069186Z 20/30 Test  #84: ChordDefinitions .................***Failed    0.02 sec
+2026-12-11T07:05:53.6074912Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/ChordDefinitionTests.cpp:9: kNumChordTypes==86&&kNumCustomTypes==18
+2026-12-11T07:05:53.6075911Z 
+2026-12-11T07:05:53.6076636Z       Start  88: ChordDisposition
+2026-12-11T07:05:55.4673272Z 21/30 Test  #88: ChordDisposition .................***Failed    1.86 sec
+2026-12-11T07:05:55.4673980Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/ChordDispositionTests.cpp:54: actual.notes.notes[i]==expected.notes.notes[i]
+2026-12-11T07:05:55.4674478Z 
+2026-12-11T07:05:55.4674729Z       Start  92: HookDevelopment
+2026-12-11T07:05:55.5878677Z 22/30 Test  #92: HookDevelopment ..................   Passed    0.12 sec
+2026-12-11T07:05:55.5879362Z       Start  96: BarryAccompaniment
+2026-12-11T07:05:58.6032246Z 23/30 Test  #96: BarryAccompaniment ...............   Passed    3.01 sec
+2026-12-11T07:05:58.6033008Z       Start 100: HarmonicProfiles
+2026-12-11T07:05:53.6069186Z 20/30 Test  #84: ChordDefinitions .................***Failed    0.02 sec
+2026-12-11T07:05:53.6074912Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/ChordDefinitionTests.cpp:9: kNumChordTypes==86&&kNumCustomTypes==18
+2026-12-11T07:05:53.6075911Z 
+2026-12-11T07:05:53.6076636Z       Start  88: ChordDisposition
+2026-12-11T07:05:55.4673272Z 21/30 Test  #88: ChordDisposition .................***Failed    1.86 sec
+2026-12-11T07:05:55.4673980Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/ChordDispositionTests.cpp:54: actual.notes.notes[i]==expected.notes.notes[i]
+2026-12-11T07:05:55.4674478Z 
+2026-12-11T07:05:55.4674729Z       Start  92: HookDevelopment
+2026-12-11T07:05:55.5878677Z 22/30 Test  #92: HookDevelopment ..................   Passed    0.12 sec
+2026-12-11T07:05:55.5879362Z       Start  96: BarryAccompaniment
+2026-12-11T07:05:58.6032246Z 23/30 Test  #96: BarryAccompaniment ...............   Passed    3.01 sec
+2026-12-11T07:05:58.6033008Z       Start 100: HarmonicProfiles
+2026-12-11T07:05:58.6139955Z 24/30 Test #100: HarmonicProfiles .................***Failed    0.01 sec
+2026-12-11T07:05:58.6158609Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonicProfileTests.cpp:9: templatePreferences.size()==504
+2026-12-11T07:05:58.6176695Z 
+2026-12-11T07:05:55.4673272Z 21/30 Test  #88: ChordDisposition .................***Failed    1.86 sec
+2026-12-11T07:05:55.4673980Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/ChordDispositionTests.cpp:54: actual.notes.notes[i]==expected.notes.notes[i]
+2026-12-11T07:05:55.4674478Z 
+2026-12-11T07:05:55.4674729Z       Start  92: HookDevelopment
+2026-12-11T07:05:55.5878677Z 22/30 Test  #92: HookDevelopment ..................   Passed    0.12 sec
+2026-12-11T07:05:55.5879362Z       Start  96: BarryAccompaniment
+2026-12-11T07:05:58.6032246Z 23/30 Test  #96: BarryAccompaniment ...............   Passed    3.01 sec
+2026-12-11T07:05:58.6033008Z       Start 100: HarmonicProfiles
+2026-12-11T07:05:58.6139955Z 24/30 Test #100: HarmonicProfiles .................***Failed    0.01 sec
+2026-12-11T07:05:58.6158609Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonicProfileTests.cpp:9: templatePreferences.size()==504
+2026-12-11T07:05:58.6176695Z 
+2026-12-11T07:05:58.6179349Z       Start 104: Engine
+2026-12-11T07:06:06.0462358Z 25/30 Test #104: Engine ...........................***Failed    7.43 sec
+2026-12-11T07:06:06.0463252Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/EngineTests.cpp:601: hi - lo >= 4 && lo >= 40 && hi <= 110
+2026-12-11T07:06:06.0463842Z 
+2026-12-11T07:05:58.6139955Z 24/30 Test #100: HarmonicProfiles .................***Failed    0.01 sec
+2026-12-11T07:05:58.6158609Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonicProfileTests.cpp:9: templatePreferences.size()==504
+2026-12-11T07:05:58.6176695Z 
+2026-12-11T07:05:58.6179349Z       Start 104: Engine
+2026-12-11T07:06:06.0462358Z 25/30 Test #104: Engine ...........................***Failed    7.43 sec
+2026-12-11T07:06:06.0463252Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/EngineTests.cpp:601: hi - lo >= 4 && lo >= 40 && hi <= 110
+2026-12-11T07:06:06.0463842Z 
+2026-12-11T07:06:06.0466771Z       Start 108: ModalComparison
+2026-12-11T07:07:12.7363954Z 26/30 Test #108: ModalComparison ..................   Passed   66.69 sec
+2026-12-11T07:07:12.7364598Z       Start 112: HarmonyDataRegression
+2026-12-11T07:07:17.2686566Z 27/30 Test #112: HarmonyDataRegression ............***Failed    4.53 sec
+2026-12-11T07:07:17.2687097Z Traceback (most recent call last):
+2026-12-11T07:07:17.2687766Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py", line 21, in <module>
+2026-12-11T07:07:17.2688405Z     else:assert before==after,(genre,index,profile,route,passing,'MIDI changed')
+2026-12-11T07:07:17.2688777Z                 ^^^^^^^^^^^^^
+2026-12-11T07:06:06.0462358Z 25/30 Test #104: Engine ...........................***Failed    7.43 sec
+2026-12-11T07:06:06.0463252Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/EngineTests.cpp:601: hi - lo >= 4 && lo >= 40 && hi <= 110
+2026-12-11T07:06:06.0463842Z 
+2026-12-11T07:06:06.0466771Z       Start 108: ModalComparison
+2026-12-11T07:07:12.7363954Z 26/30 Test #108: ModalComparison ..................   Passed   66.69 sec
+2026-12-11T07:07:12.7364598Z       Start 112: HarmonyDataRegression
+2026-12-11T07:07:17.2686566Z 27/30 Test #112: HarmonyDataRegression ............***Failed    4.53 sec
+2026-12-11T07:07:17.2687097Z Traceback (most recent call last):
+2026-12-11T07:07:17.2687766Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py", line 21, in <module>
+2026-12-11T07:07:17.2688405Z     else:assert before==after,(genre,index,profile,route,passing,'MIDI changed')
+2026-12-11T07:07:17.2688777Z                 ^^^^^^^^^^^^^
+2026-12-11T07:07:17.2689297Z AssertionError: (0, 0, 0, 0, 0, 'MIDI changed')
+2026-12-11T07:07:17.2689471Z 
+2026-12-11T07:07:17.2689580Z       Start 116: MotifDevelopmentComparison
+2026-12-11T07:08:22.0204976Z 28/30 Test #116: MotifDevelopmentComparison .......   Passed   64.75 sec
+2026-12-11T07:07:17.2686566Z 27/30 Test #112: HarmonyDataRegression ............***Failed    4.53 sec
+2026-12-11T07:07:17.2687097Z Traceback (most recent call last):
+2026-12-11T07:07:17.2687766Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_harmony_data.py", line 21, in <module>
+2026-12-11T07:07:17.2688405Z     else:assert before==after,(genre,index,profile,route,passing,'MIDI changed')
+2026-12-11T07:07:17.2688777Z                 ^^^^^^^^^^^^^
+2026-12-11T07:07:17.2689297Z AssertionError: (0, 0, 0, 0, 0, 'MIDI changed')
+2026-12-11T07:07:17.2689471Z 
+2026-12-11T07:07:17.2689580Z       Start 116: MotifDevelopmentComparison
+2026-12-11T07:08:22.0204976Z 28/30 Test #116: MotifDevelopmentComparison .......   Passed   64.75 sec
+2026-12-11T07:08:22.0205764Z       Start 120: AccompanimentComparison
+2026-12-11T07:09:04.1235734Z 29/30 Test #120: AccompanimentComparison ..........   Passed   42.10 sec
+2026-12-11T07:19:51.3857338Z 30/30 Test  #36: MusicalMorphM5 ...................   Passed  1098.09 sec
+2026-12-11T07:19:51.3862160Z 
+2026-12-11T07:19:51.3862346Z 73% tests passed, 8 tests failed out of 30
+2026-12-11T07:19:51.3862703Z 
+2026-12-11T07:07:17.2689297Z AssertionError: (0, 0, 0, 0, 0, 'MIDI changed')
+2026-12-11T07:07:17.2689471Z 
+2026-12-11T07:07:17.2689580Z       Start 116: MotifDevelopmentComparison
+2026-12-11T07:08:22.0204976Z 28/30 Test #116: MotifDevelopmentComparison .......   Passed   64.75 sec
+2026-12-11T07:08:22.0205764Z       Start 120: AccompanimentComparison
+2026-12-11T07:09:04.1235734Z 29/30 Test #120: AccompanimentComparison ..........   Passed   42.10 sec
+2026-12-11T07:19:51.3857338Z 30/30 Test  #36: MusicalMorphM5 ...................   Passed  1098.09 sec
+2026-12-11T07:19:51.3862160Z 
+2026-12-11T07:19:51.3862346Z 73% tests passed, 8 tests failed out of 30
+2026-12-11T07:19:51.3862703Z 
+2026-12-11T07:19:51.3862896Z Total Test time (real) = 1230.47 sec
+2026-12-11T07:19:51.3863101Z 
+2026-12-11T07:19:51.3863295Z The following tests FAILED:
+2026-12-11T07:19:51.3863691Z 	 16 - MaterialHandovers (Failed)
+2026-12-11T07:19:51.3864090Z 	 76 - ScoreRealizationActivity (Failed)

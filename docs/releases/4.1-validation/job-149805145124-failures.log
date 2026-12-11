@@ -1,0 +1,240 @@
+2026-12-11T07:02:11.4968799Z 17/31 Test  #71: WilliamsMotifs ...................***Failed    0.05 sec
+2026-12-11T07:02:11.4975294Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/WilliamsMotifTests.cpp:38: ExecutionTestAccess::selected(g,s,OutCounter)==source.id
+2026-12-11T07:02:11.4975935Z 
+2026-12-11T07:02:11.4978158Z       Start  75: MotifWindowRegression
+2026-12-11T07:02:28.0403876Z 18/31 Test  #75: MotifWindowRegression ............***Failed   16.54 sec
+2026-12-11T07:02:28.0404284Z g0-p0-xyz0-v1 Arp - 64 + 0 protected 2458
+2026-12-11T07:02:28.0404551Z g0-p0-xyz1-v1 Arp - 288 + 0 protected 8598
+2026-12-11T07:02:28.0405189Z Traceback (most recent call last):
+2026-12-11T07:02:28.0405614Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_motif_windows.py", line 47, in <module>
+2026-12-11T07:02:28.0406408Z     assert protect(old)==protect(new),('pad/bass/accents/CC changed',name,list((protect(old)-protect(new)).elements())[:4],list((protect(new)-protect(old)).elements())[:4])
+2026-12-11T07:02:28.0406998Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:28.0407544Z AssertionError: ('pad/bass/accents/CC changed', 'g0-p0-xyz3-v1', [(0, 1, 2, 74, 82, 0), (0, 1, 2, 81, 88, 0), (21600, 1, 2, 74, 0, 0), (21600, 1, 2, 81, 0, 0)], [(0, 1, 2, 69, 88, 0), (0, 1, 2, 86, 82, 0), (21600, 1, 2, 69, 0, 0), (21600, 1, 2, 86, 0, 0)])
+2026-12-11T07:02:28.0407912Z 
+2026-12-11T07:02:28.0408177Z       Start  79: PopRoleCatalog
+2026-12-11T07:02:31.0730674Z 19/31 Test  #27: MusicalMorphM3 ...................   Passed  156.09 sec
+2026-12-11T07:02:28.0403876Z 18/31 Test  #75: MotifWindowRegression ............***Failed   16.54 sec
+2026-12-11T07:02:28.0404284Z g0-p0-xyz0-v1 Arp - 64 + 0 protected 2458
+2026-12-11T07:02:28.0404551Z g0-p0-xyz1-v1 Arp - 288 + 0 protected 8598
+2026-12-11T07:02:28.0405189Z Traceback (most recent call last):
+2026-12-11T07:02:28.0405614Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_motif_windows.py", line 47, in <module>
+2026-12-11T07:02:28.0406408Z     assert protect(old)==protect(new),('pad/bass/accents/CC changed',name,list((protect(old)-protect(new)).elements())[:4],list((protect(new)-protect(old)).elements())[:4])
+2026-12-11T07:02:28.0406998Z            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:28.0407544Z AssertionError: ('pad/bass/accents/CC changed', 'g0-p0-xyz3-v1', [(0, 1, 2, 74, 82, 0), (0, 1, 2, 81, 88, 0), (21600, 1, 2, 74, 0, 0), (21600, 1, 2, 81, 0, 0)], [(0, 1, 2, 69, 88, 0), (0, 1, 2, 86, 82, 0), (21600, 1, 2, 69, 0, 0), (21600, 1, 2, 86, 0, 0)])
+2026-12-11T07:02:28.0407912Z 
+2026-12-11T07:02:28.0408177Z       Start  79: PopRoleCatalog
+2026-12-11T07:02:31.0730674Z 19/31 Test  #27: MusicalMorphM3 ...................   Passed  156.09 sec
+2026-12-11T07:02:31.0731282Z       Start  83: MusicalExecutionRegression
+2026-12-11T07:02:42.9710679Z 20/31 Test  #79: PopRoleCatalog ...................***Failed   14.93 sec
+2026-12-11T07:02:42.9710943Z Traceback (most recent call last):
+2026-12-11T07:02:42.9711431Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_roles.py", line 33, in <module>
+2026-12-11T07:02:28.0407544Z AssertionError: ('pad/bass/accents/CC changed', 'g0-p0-xyz3-v1', [(0, 1, 2, 74, 82, 0), (0, 1, 2, 81, 88, 0), (21600, 1, 2, 74, 0, 0), (21600, 1, 2, 81, 0, 0)], [(0, 1, 2, 69, 88, 0), (0, 1, 2, 86, 82, 0), (21600, 1, 2, 69, 0, 0), (21600, 1, 2, 86, 0, 0)])
+2026-12-11T07:02:28.0407912Z 
+2026-12-11T07:02:28.0408177Z       Start  79: PopRoleCatalog
+2026-12-11T07:02:31.0730674Z 19/31 Test  #27: MusicalMorphM3 ...................   Passed  156.09 sec
+2026-12-11T07:02:31.0731282Z       Start  83: MusicalExecutionRegression
+2026-12-11T07:02:42.9710679Z 20/31 Test  #79: PopRoleCatalog ...................***Failed   14.93 sec
+2026-12-11T07:02:42.9710943Z Traceback (most recent call last):
+2026-12-11T07:02:42.9711431Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_roles.py", line 33, in <module>
+2026-12-11T07:02:42.9711821Z     before,after=verify(old,new,t['id']<2000)
+2026-12-11T07:02:42.9712112Z                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:42.9712710Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_roles.py", line 12, in verify
+2026-12-11T07:02:42.9713077Z     if score:assert before==after,'Score MIDI changed'
+2026-12-11T07:02:42.9713378Z                     ^^^^^^^^^^^^^
+2026-12-11T07:02:42.9713629Z AssertionError: Score MIDI changed
+2026-12-11T07:02:42.9713878Z 
+2026-12-11T07:02:42.9710679Z 20/31 Test  #79: PopRoleCatalog ...................***Failed   14.93 sec
+2026-12-11T07:02:42.9710943Z Traceback (most recent call last):
+2026-12-11T07:02:42.9711431Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_roles.py", line 33, in <module>
+2026-12-11T07:02:42.9711821Z     before,after=verify(old,new,t['id']<2000)
+2026-12-11T07:02:42.9712112Z                  ~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:42.9712710Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_pop_roles.py", line 12, in verify
+2026-12-11T07:02:42.9713077Z     if score:assert before==after,'Score MIDI changed'
+2026-12-11T07:02:42.9713378Z                     ^^^^^^^^^^^^^
+2026-12-11T07:02:42.9713629Z AssertionError: Score MIDI changed
+2026-12-11T07:02:42.9713878Z 
+2026-12-11T07:02:42.9715425Z       Start  87: HarmonyDataValidation
+2026-12-11T07:02:45.8658166Z 21/31 Test  #87: HarmonyDataValidation ............***Failed    2.89 sec
+2026-12-11T07:02:45.8658655Z ......F.../tmp/tmpzhzivfxd/test.cpp:6: harmonyTemplates.size()==1775
+2026-12-11T07:02:45.8658967Z E.
+2026-12-11T07:02:45.8659168Z ======================================================================
+2026-12-11T07:02:42.9713629Z AssertionError: Score MIDI changed
+2026-12-11T07:02:42.9713878Z 
+2026-12-11T07:02:42.9715425Z       Start  87: HarmonyDataValidation
+2026-12-11T07:02:45.8658166Z 21/31 Test  #87: HarmonyDataValidation ............***Failed    2.89 sec
+2026-12-11T07:02:45.8658655Z ......F.../tmp/tmpzhzivfxd/test.cpp:6: harmonyTemplates.size()==1775
+2026-12-11T07:02:45.8658967Z E.
+2026-12-11T07:02:45.8659168Z ======================================================================
+2026-12-11T07:02:45.8659684Z ERROR: test_large_shared_catalog_compiles_and_selects (__main__.HarmonyDataTests.test_large_shared_catalog_compiles_and_selects)
+2026-12-11T07:02:45.8660199Z ----------------------------------------------------------------------
+2026-12-11T07:02:45.8660523Z Traceback (most recent call last):
+2026-12-11T07:02:45.8661094Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyDataTests.py", line 193, in test_large_shared_catalog_compiles_and_selects
+2026-12-11T07:02:45.8662646Z     exe=p/'test';flags=['-g','-fsanitize=address,undefined','-fno-omit-frame-pointer'] if os.environ.get('HARMONY_TEST_SANITIZE') else [];build=subprocess.run([compiler,'-std=c++17','-O1']+flags+['-I',str(source),'-I',str(root/'Tests'),str(code),'-o',str(exe)],capture_output=True);self.assertEqual(build.returncode,0,build.stderr.decode());subprocess.run([str(exe)],check=True)
+2026-12-11T07:02:45.8664125Z                                                                                                                                                                                                                                                                                                                                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:45.8664969Z   File "/usr/lib/python3.14/subprocess.py", line 578, in run
+2026-12-11T07:02:45.8665289Z     raise CalledProcessError(retcode, process.args,
+2026-12-11T07:02:45.8658166Z 21/31 Test  #87: HarmonyDataValidation ............***Failed    2.89 sec
+2026-12-11T07:02:45.8658655Z ......F.../tmp/tmpzhzivfxd/test.cpp:6: harmonyTemplates.size()==1775
+2026-12-11T07:02:45.8658967Z E.
+2026-12-11T07:02:45.8659168Z ======================================================================
+2026-12-11T07:02:45.8659684Z ERROR: test_large_shared_catalog_compiles_and_selects (__main__.HarmonyDataTests.test_large_shared_catalog_compiles_and_selects)
+2026-12-11T07:02:45.8660199Z ----------------------------------------------------------------------
+2026-12-11T07:02:45.8660523Z Traceback (most recent call last):
+2026-12-11T07:02:45.8661094Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/Tests/HarmonyDataTests.py", line 193, in test_large_shared_catalog_compiles_and_selects
+2026-12-11T07:02:45.8662646Z     exe=p/'test';flags=['-g','-fsanitize=address,undefined','-fno-omit-frame-pointer'] if os.environ.get('HARMONY_TEST_SANITIZE') else [];build=subprocess.run([compiler,'-std=c++17','-O1']+flags+['-I',str(source),'-I',str(root/'Tests'),str(code),'-o',str(exe)],capture_output=True);self.assertEqual(build.returncode,0,build.stderr.decode());subprocess.run([str(exe)],check=True)
+2026-12-11T07:02:45.8664125Z                                                                                                                                                                                                                                                                                                                                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:02:45.8664969Z   File "/usr/lib/python3.14/subprocess.py", line 578, in run
+2026-12-11T07:02:45.8665289Z     raise CalledProcessError(retcode, process.args,
+2026-12-11T07:02:45.8665576Z                              output=stdout, stderr=stderr)
+2026-12-11T07:02:45.8666003Z subprocess.CalledProcessError: Command '['/tmp/tmpzhzivfxd/test']' returned non-zero exit status 1.
+2026-12-11T07:02:45.8666332Z 
+2026-12-11T07:02:45.8669771Z AssertionError: 602 != 575
+2026-12-11T07:02:45.8669907Z 
+2026-12-11T07:02:45.8670031Z ----------------------------------------------------------------------
+2026-12-11T07:02:45.8670314Z Ran 12 tests in 2.840s
+2026-12-11T07:02:45.8670445Z 
+2026-12-11T07:02:45.8670540Z FAILED (failures=1, errors=1)
+2026-12-11T07:02:45.8670674Z 
+2026-12-11T07:02:45.8670779Z       Start  91: ModalPassing
+2026-12-11T07:02:45.9494110Z 22/31 Test  #91: ModalPassing .....................   Passed    0.08 sec
+2026-12-11T07:02:45.9494605Z       Start  95: Barry
+2026-12-11T07:02:46.1931580Z 23/31 Test  #95: Barry ............................***Failed    0.24 sec
+2026-12-11T07:02:46.1932155Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/BarryTests.cpp:36: !es.overflow&&g.wendung()==index
+2026-12-11T07:02:46.1932666Z 
+2026-12-11T07:02:46.1932891Z       Start  99: BarryVocabularyData
+2026-12-11T07:02:46.2273386Z 24/31 Test  #99: BarryVocabularyData ..............   Passed    0.03 sec
+2026-12-11T07:02:46.1931580Z 23/31 Test  #95: Barry ............................***Failed    0.24 sec
+2026-12-11T07:02:46.1932155Z /home/runner/work/Stromscore-vst/Stromscore-vst/Tests/BarryTests.cpp:36: !es.overflow&&g.wendung()==index
+2026-12-11T07:02:46.1932666Z 
+2026-12-11T07:02:46.1932891Z       Start  99: BarryVocabularyData
+2026-12-11T07:02:46.2273386Z 24/31 Test  #99: BarryVocabularyData ..............   Passed    0.03 sec
+2026-12-11T07:02:46.2273940Z       Start 103: Policy
+2026-12-11T07:02:46.3347294Z 25/31 Test #103: Policy ...........................   Passed    0.11 sec
+2026-12-11T07:02:46.3347780Z       Start 107: HookDevelopmentComparison
+2026-12-11T07:03:16.1182197Z 26/31 Test  #83: MusicalExecutionRegression .......***Failed   45.04 sec
+2026-12-11T07:03:16.1182934Z 1217 comparisons; 1119 byte-identical; 98 documented swing/chase corrections; 1985 block comparisons
+2026-12-11T07:03:16.1183383Z Traceback (most recent call last):
+2026-12-11T07:03:16.1183855Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_execution_time.py", line 88, in <module>
+2026-12-11T07:03:16.1184667Z     before=subprocess.check_output([str(exe)]+args);after=subprocess.check_output([a.probe]+args);delta=comparison(before,after,meter,swing,route)
+2026-12-11T07:03:16.1185410Z                                                                                                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:16.1185987Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_execution_time.py", line 60, in comparison
+2026-12-11T07:03:16.1182197Z 26/31 Test  #83: MusicalExecutionRegression .......***Failed   45.04 sec
+2026-12-11T07:03:16.1182934Z 1217 comparisons; 1119 byte-identical; 98 documented swing/chase corrections; 1985 block comparisons
+2026-12-11T07:03:16.1183383Z Traceback (most recent call last):
+2026-12-11T07:03:16.1183855Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_execution_time.py", line 88, in <module>
+2026-12-11T07:03:16.1184667Z     before=subprocess.check_output([str(exe)]+args);after=subprocess.check_output([a.probe]+args);delta=comparison(before,after,meter,swing,route)
+2026-12-11T07:03:16.1185410Z                                                                                                         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:16.1185987Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_execution_time.py", line 60, in comparison
+2026-12-11T07:03:16.1186833Z     if role_case:assert_score_role_delta(before,after,(segment,2*segment,3*segment) if route else (),layout='import',samples_per_quarter=48000*60/float(args[11]))
+2026-12-11T07:03:16.1187547Z                  ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:16.1188182Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/role_regression.py", line 18, in assert_score_role_delta
+2026-12-11T07:03:16.1189292Z     if cuts:assert_chase_delta(sorted(a),sorted(b),cuts,layout='import',samples_per_quarter=samples_per_quarter)
+2026-12-11T07:03:16.1189813Z             ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:16.1190381Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/transport_regression.py", line 22, in assert_chase_delta
+2026-12-11T07:03:16.1190973Z     assert all(e[5] or e[4] == 0 for e in removed), ('ordinary attack removed', removed)
+2026-12-11T07:03:16.1191336Z            ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:16.1192202Z AssertionError: ('ordinary attack removed', [(2304000, 2, 3, 48, 70, 0), (2496000, 2, 3, 47, 70, 0), (2496000, 2, 3, 48, 0, 0), (2688000, 2, 3, 47, 0, 0), (2688000, 2, 3, 48, 70, 0), (2880000, 2, 3, 48, 0, 0), (2880000, 2, 3, 48, 70, 0), (3072000, 2, 3, 48, 0, 0)])
+2026-12-11T07:03:16.1192997Z 
+2026-12-11T07:03:16.1193114Z       Start 111: ChordDispositionComparison
+2026-12-11T07:03:30.3512659Z 27/31 Test #107: HookDevelopmentComparison ........   Passed   44.02 sec
+2026-12-11T07:03:30.3513154Z       Start 115: MotifDevelopment
+2026-12-11T07:03:30.4141445Z 28/31 Test #115: MotifDevelopment .................   Passed    0.06 sec
+2026-12-11T07:03:30.4142256Z       Start 119: DensityComparison
+2026-12-11T07:03:38.1199532Z 29/31 Test #119: DensityComparison ................***Failed    7.71 sec
+2026-12-11T07:03:38.1202224Z Traceback (most recent call last):
+2026-12-11T07:03:38.1203097Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_density.py", line 67, in <module>
+2026-12-11T07:03:38.1203925Z     else:assert [e for e in b if e[0]<16*48000]==[e for e in after if e[0]<16*48000],(name,'undiluted introduction changed')
+2026-12-11T07:03:38.1204549Z                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:38.1205165Z AssertionError: ('high-steady', 'undiluted introduction changed')
+2026-12-11T07:03:38.1205545Z 
+2026-12-11T07:03:38.1205806Z       Start 123: MusicalStateRegression
+2026-12-11T07:03:38.1199532Z 29/31 Test #119: DensityComparison ................***Failed    7.71 sec
+2026-12-11T07:03:38.1202224Z Traceback (most recent call last):
+2026-12-11T07:03:38.1203097Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_density.py", line 67, in <module>
+2026-12-11T07:03:38.1203925Z     else:assert [e for e in b if e[0]<16*48000]==[e for e in after if e[0]<16*48000],(name,'undiluted introduction changed')
+2026-12-11T07:03:38.1204549Z                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:38.1205165Z AssertionError: ('high-steady', 'undiluted introduction changed')
+2026-12-11T07:03:38.1205545Z 
+2026-12-11T07:03:38.1205806Z       Start 123: MusicalStateRegression
+2026-12-11T07:03:39.3004150Z 30/31 Test #111: ChordDispositionComparison .......***Failed   23.18 sec
+2026-12-11T07:03:39.3004595Z Traceback (most recent call last):
+2026-12-11T07:03:39.3005082Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_disposition.py", line 57, in <module>
+2026-12-11T07:03:39.3005646Z     assert control==br,('disabled regression',name,bpm);spans(b);spans(es)
+2026-12-11T07:03:39.3005996Z            ^^^^^^^^^^^
+2026-12-11T07:03:39.3006250Z AssertionError: ('disabled regression', '2006-auto', 90)
+2026-12-11T07:03:39.3006458Z 
+2026-12-11T07:03:38.1205165Z AssertionError: ('high-steady', 'undiluted introduction changed')
+2026-12-11T07:03:38.1205545Z 
+2026-12-11T07:03:38.1205806Z       Start 123: MusicalStateRegression
+2026-12-11T07:03:39.3004150Z 30/31 Test #111: ChordDispositionComparison .......***Failed   23.18 sec
+2026-12-11T07:03:39.3004595Z Traceback (most recent call last):
+2026-12-11T07:03:39.3005082Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_disposition.py", line 57, in <module>
+2026-12-11T07:03:39.3005646Z     assert control==br,('disabled regression',name,bpm);spans(b);spans(es)
+2026-12-11T07:03:39.3005996Z            ^^^^^^^^^^^
+2026-12-11T07:03:39.3006250Z AssertionError: ('disabled regression', '2006-auto', 90)
+2026-12-11T07:03:39.3006458Z 
+2026-12-11T07:03:45.1654671Z 31/31 Test #123: MusicalStateRegression ...........***Failed    7.05 sec
+2026-12-11T07:03:45.1655012Z Traceback (most recent call last):
+2026-12-11T07:03:45.1655302Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 35, in <module>
+2026-12-11T07:03:45.1655589Z     comparison=compare(old,new,args)
+2026-12-11T07:03:45.1655848Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 24, in compare
+2026-12-11T07:03:39.3004150Z 30/31 Test #111: ChordDispositionComparison .......***Failed   23.18 sec
+2026-12-11T07:03:39.3004595Z Traceback (most recent call last):
+2026-12-11T07:03:39.3005082Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_chord_disposition.py", line 57, in <module>
+2026-12-11T07:03:39.3005646Z     assert control==br,('disabled regression',name,bpm);spans(b);spans(es)
+2026-12-11T07:03:39.3005996Z            ^^^^^^^^^^^
+2026-12-11T07:03:39.3006250Z AssertionError: ('disabled regression', '2006-auto', 90)
+2026-12-11T07:03:39.3006458Z 
+2026-12-11T07:03:45.1654671Z 31/31 Test #123: MusicalStateRegression ...........***Failed    7.05 sec
+2026-12-11T07:03:45.1655012Z Traceback (most recent call last):
+2026-12-11T07:03:45.1655302Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 35, in <module>
+2026-12-11T07:03:45.1655589Z     comparison=compare(old,new,args)
+2026-12-11T07:03:45.1655848Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 24, in compare
+2026-12-11T07:03:45.1656218Z     (out/'before.csv').write_bytes(old);(out/'after.csv').write_bytes(new);raise AssertionError(('MIDI changed',args))
+2026-12-11T07:03:45.1656518Z                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:45.1656743Z AssertionError: ('MIDI changed', [0, 0, 0, 0, 4, 4, 1, 512])
+2026-12-11T07:03:39.3006250Z AssertionError: ('disabled regression', '2006-auto', 90)
+2026-12-11T07:03:39.3006458Z 
+2026-12-11T07:03:45.1654671Z 31/31 Test #123: MusicalStateRegression ...........***Failed    7.05 sec
+2026-12-11T07:03:45.1655012Z Traceback (most recent call last):
+2026-12-11T07:03:45.1655302Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 35, in <module>
+2026-12-11T07:03:45.1655589Z     comparison=compare(old,new,args)
+2026-12-11T07:03:45.1655848Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 24, in compare
+2026-12-11T07:03:45.1656218Z     (out/'before.csv').write_bytes(old);(out/'after.csv').write_bytes(new);raise AssertionError(('MIDI changed',args))
+2026-12-11T07:03:45.1656518Z                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:45.1656743Z AssertionError: ('MIDI changed', [0, 0, 0, 0, 4, 4, 1, 512])
+2026-12-11T07:03:45.1656879Z 
+2026-12-11T07:03:45.1658634Z 
+2026-12-11T07:03:45.1658759Z 71% tests passed, 9 tests failed out of 31
+2026-12-11T07:03:45.1658909Z 
+2026-12-11T07:03:45.1659000Z Total Test time (real) = 266.91 sec
+2026-12-11T07:03:45.1654671Z 31/31 Test #123: MusicalStateRegression ...........***Failed    7.05 sec
+2026-12-11T07:03:45.1655012Z Traceback (most recent call last):
+2026-12-11T07:03:45.1655302Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 35, in <module>
+2026-12-11T07:03:45.1655589Z     comparison=compare(old,new,args)
+2026-12-11T07:03:45.1655848Z   File "/home/runner/work/Stromscore-vst/Stromscore-vst/scripts/compare_styles_v4.py", line 24, in compare
+2026-12-11T07:03:45.1656218Z     (out/'before.csv').write_bytes(old);(out/'after.csv').write_bytes(new);raise AssertionError(('MIDI changed',args))
+2026-12-11T07:03:45.1656518Z                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-12-11T07:03:45.1656743Z AssertionError: ('MIDI changed', [0, 0, 0, 0, 4, 4, 1, 512])
+2026-12-11T07:03:45.1656879Z 
+2026-12-11T07:03:45.1658634Z 
+2026-12-11T07:03:45.1658759Z 71% tests passed, 9 tests failed out of 31
+2026-12-11T07:03:45.1658909Z 
+2026-12-11T07:03:45.1659000Z Total Test time (real) = 266.91 sec
+2026-12-11T07:03:45.1659146Z 
+2026-12-11T07:03:45.1659227Z The following tests FAILED:
+2026-12-11T07:03:45.1656743Z AssertionError: ('MIDI changed', [0, 0, 0, 0, 4, 4, 1, 512])
+2026-12-11T07:03:45.1656879Z 
+2026-12-11T07:03:45.1658634Z 
+2026-12-11T07:03:45.1658759Z 71% tests passed, 9 tests failed out of 31
+2026-12-11T07:03:45.1658909Z 
+2026-12-11T07:03:45.1659000Z Total Test time (real) = 266.91 sec
+2026-12-11T07:03:45.1659146Z 
+2026-12-11T07:03:45.1659227Z The following tests FAILED:
+2026-12-11T07:03:45.1659440Z 	 71 - WilliamsMotifs (Failed)
+2026-12-11T07:03:45.1659665Z 	 75 - MotifWindowRegression (Failed)
+2026-12-11T07:03:45.1660162Z 	 79 - PopRoleCatalog (Failed)
+2026-12-11T07:03:45.1660394Z 	 83 - MusicalExecutionRegression (Failed)
+2026-12-11T07:03:45.1660633Z 	 87 - HarmonyDataValidation (Failed)
+2026-12-11T07:03:45.1660867Z 	 95 - Barry (Failed)
+2026-12-11T07:03:45.1661066Z 	111 - ChordDispositionComparison (Failed)
