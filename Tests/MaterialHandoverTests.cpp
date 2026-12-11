@@ -1,5 +1,6 @@
 #include "ScoreEngine.h"
 #include "TestSupport.h"
+#include "CustomSequenceFollowRegression.h"
 #include <memory>
 #include <vector>
 #include <tuple>
@@ -96,6 +97,7 @@ static void independentPhase(){
  for(auto [key,n]:ledger)CHECK(n==0);
 }
 int main(){
+ customSequenceFollowRegression();
  independentPhase();
  Settings metric;metric.change=ChangeBeat;CHECK(ExecutionTestAccess::deadline(Tick{16800},metric)==18*quarter);
  metric.change=Change4Bars;CHECK(ExecutionTestAccess::deadline(Tick{16800},metric)==32*quarter);
