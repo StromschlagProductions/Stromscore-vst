@@ -305,7 +305,11 @@ MIDI-Export beginnt weiterhin eine neue Szene mit dem aktuellen Wurf und den akt
 
 Keine Homepage-Karte und keine Aufnahme ins Gesamtbundle. Download ausschließlich über die GitHub-Release-Seite.
 
-## Optionale Melodie (3.0)
+## Historische Funktionsbeschreibung ab 3.0
+
+Die folgenden Abschnitte dokumentieren den damaligen Stand. In 4.1 erfolgt die Auswahl über elf Stilprofile und CUSTOM; frühere getrennte SCORE-/POP-ROCK-Bedienschalter sind entfallen. Aktueller Umfang und bekannte Grenzen: [4.1](docs/releases/4.1.md).
+
+### Optionale Melodie (3.0)
 
 Die Gruppe **MELODIE** ist standardmäßig aus. **Aktiv** schaltet in SCORE und POP/ROCK eine
 monophone Vordergrundstimme auf dem neunten Standardziel (Kanal 9) zu. Tonumfang, Oktave,
@@ -333,13 +337,13 @@ bleibt sie aus. Die Melodie führt währenddessen nicht. Zum gezielten Ausprobie
 eigene Folge aus zweimal vier Takten Cmaj7, Intensität etwa 70 %, beide Motivschalter an,
 Melodie aktiv, Aufbau aus. Bei 120 BPM beginnt die erste mögliche Antwort nach 18 Sekunden.
 
-## Stil (3.0)
+### Stil (3.0)
 
 Über **STIL** oberhalb von TONART wählst du **Neutral**, **John Williams**, **John Barry**, **Jerry Goldsmith**, **Bernard Herrmann**, **Ennio Morricone** oder **Dark Synth**. Die Profile verwenden einen gemeinsamen Kompositionskern mit eigenem Vokabular und aufeinander abgestimmten Rollen. Ein Profilwechsel beginnt eine neue musikalische Planung. Die Wahl wird mit dem Projekt gespeichert; vorhandene Automationen bleiben zugeordnet.
 
 Die Stilprofile wirken im Genre **Score**. **Pop-Rock** behält sein eigenes Mischvokabular. Eigene Akkorde und manuell gewählte Spielweisen bleiben erhalten; die automatische Begleitung richtet sich nach dem gewählten Stil. Instrumente und MIDI-Ziele sind frei wählbar.
 
-## Optionaler Drum-Sequencer (3.0)
+### Optionaler Drum-Sequencer (3.0)
 
 **DRUM SEQ** oben öffnet den Drum-Editor; **DRUMS EIN/AUS** darin aktiviert die Ausgabe. Das Modul startet ausgeschaltet mit leerem Pattern und MIDI-Kanal 10. Ansicht und Aktivierung sind getrennt: Der orange Titelknopf zeigt eingeschaltete Drum-Ausgabe an.
 
