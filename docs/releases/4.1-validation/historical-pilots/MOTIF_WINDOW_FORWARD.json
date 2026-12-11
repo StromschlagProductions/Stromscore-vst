@@ -1,0 +1,540 @@
+{
+  "contract": "MotifWindowRegression",
+  "feature_after": "8d4086c",
+  "original_comparison_sha256": "95712067809049446ac470de42cb0b6941254e313eb8127bdb61f5ed5553b607",
+  "current_source_tree": "5927ebe57aa1f33a315c1ea27cb61698b1692944",
+  "current_reference": "a331219d",
+  "current_revision": "a4496d63941b0d77ccdd93d6ec13e49651e3358b",
+  "comparisons": 22,
+  "all_ordered_bytes_equal": true,
+  "results": [
+    {
+      "args": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz0-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz0-v1-after.csv": "a14c8642ce5045a0cb9bce0f9bfbe0d03fc9838348575f7e9ab1fbf62d2f7272"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz1-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz1-v1-after.csv": "f1f9b5cd6ab9e5573e84fea7fdb2e5cd04868cb89bf931b91451781fc1c9dee0"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "3",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz3-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz3-v1-after.csv": "0174de3c642a59a89ef1ac71f9ce086a30f13dad7d5ef3a7e2ddc3020255de87"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "6",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz6-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz6-v1-after.csv": "d384df3ea6079aff1c824ef8bec5e4a58e365c553a71875b57eb15bf189cb0b7"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "7",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz7-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz7-v1-after.csv": "e26bbafbfa3534635513e8629c5f30d8cd8fdc049abdb673de522b43af290ab9"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "0",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz0-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz0-v1-after.csv": "b560555cff3e2d19005aac76fe5d5751059b71f079f8fa8282259a95b56baefe"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz1-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz1-v1-after.csv": "494541f0181a1162a9740bc07f91f80aead0a6327894faa931cf2d5cff3afbf0"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "3",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz3-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz3-v1-after.csv": "3e1819dfb7f119896f40daaa8ae56919fe8125e3c833956b2783859529a7e23d"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "6",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz6-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz6-v1-after.csv": "dc15aeebb0bcf41fc7c4c49ad47c2ce5238ab8c429a4da404f7bb769594c4b9a"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "7",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz7-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz7-v1-after.csv": "9c98c3bf537a94ccda16f8b4b323b158a47bfb3df928519c32d9740aba71895a"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "0",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz0-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz0-v1-after.csv": "43083bbc07d1f0eef376d31503220685372e8f77dd83c315e36d21507e7d3568"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz1-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz1-v1-after.csv": "9e1ad1c870acb3886226f2da11f6fbc15314421809bdff7831d6c60cb4a3b313"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "3",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz3-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz3-v1-after.csv": "e11de5cc82d6f2b38143914b375517c75dcca24ce8bd130aa2c1893e414fd1b5"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "6",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz6-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz6-v1-after.csv": "f30a1444eff15e904ee778fc1a17d6a305e7bca6b4ab5c7c251cb0ea48595ee2"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "7",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz7-v1-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz7-v1-after.csv": "2d33c84fb8fe1282e7e3518849b07bda06495705409b7d034ad10e0c7199a27e"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "3",
+        "3",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz3-v3-after",
+        "2",
+        "0"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz3-v3-after.csv": "aa2fb1b1963501039303a66e2932d51d0a560a15d140ee23d86677a32822f95d"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "1",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz1-v1-manualArp-after",
+        "2",
+        "1"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz1-v1-manualArp-after.csv": "5e5fe1829cd2bf18cdd4f23085616802bef9d1f8b2f5d7ecc35c72bc217e7d08"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "0",
+        "6",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p0-xyz6-v1-manualArp-after",
+        "2",
+        "1"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p0-xyz6-v1-manualArp-after.csv": "bb372e0b5305744d35c6d2baf50617dba71e2777547bf413abcd6cf58016c753"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "1",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz1-v1-manualArp-after",
+        "2",
+        "1"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz1-v1-manualArp-after.csv": "5466c6cf23ba0826382185e523ca18d18479a54a77ed964a4ecc099536962882"
+      }
+    },
+    {
+      "args": [
+        "0",
+        "1",
+        "6",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g0-p1-xyz6-v1-manualArp-after",
+        "2",
+        "1"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g0-p1-xyz6-v1-manualArp-after.csv": "5e2f49005907d1b0051994832d5820db3ad985cd1e40f91dc3b078770845fddd"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "1",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz1-v1-manualArp-after",
+        "2",
+        "1"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz1-v1-manualArp-after.csv": "136029f43dbfe4e4285191fa492701c12338b574a78335aae4c08c07f06fc2e7"
+      }
+    },
+    {
+      "args": [
+        "1",
+        "0",
+        "6",
+        "1",
+        "0",
+        "3",
+        "0",
+        "0",
+        "0",
+        "128",
+        "512",
+        "0",
+        "/tmp/41-contract-motif-window2/g1-p0-xyz6-v1-manualArp-after",
+        "2",
+        "1"
+      ],
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "files": {
+        "g1-p0-xyz6-v1-manualArp-after.csv": "8f51d54f2c823f627f14b407d8806f5de7562c7c6e5f1b0ea264eac8fba748de"
+      }
+    }
+  ]
+}

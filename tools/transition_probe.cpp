@@ -22,17 +22,17 @@ int main(int argc,char** argv)
     if(scenario==12){s.drive=true;s.driveX=.9f;s.driveY=.8f;s.driveFrom=0;s.driveBars=64;}
 #if defined(ENTRY_DIAGNOSTICS) && !defined(VARIATION_DIAGNOSTICS)
     // Pin the pre-development rhythm-only policy for this historical regression fixture.
-    for(size_t i=0;i<s.policy.motif.variations.size();++i)s.policy.motif.variations[i]=i%2?composition::MotifVariation::rhythm:composition::MotifVariation::original;
+    pinHistoricalRhythmVariants(s);
 #endif
 
 #ifdef POP_HOOK_REGRESSION
- s.policy.popHooks.enabled=false;
+ disableHistorical_popHooks(s);
 #endif
 
 #ifdef BASS_REGRESSION_CONTROL
- s.policy.bass.enabled=false;
- s.policy.rhythm.enabled=false;
- s.policy.chords.enabled=false;
+ disableHistorical_bass(s);
+ disableHistorical_rhythm(s);
+ disableHistorical_chords(s);
 #endif
  Generator g;EventList events;constexpr long long bar=96000,total=128*bar;
     int last=-1000,previousRoot=0,previousType=0;long long lastTick=-1;

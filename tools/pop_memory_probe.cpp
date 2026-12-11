@@ -9,13 +9,13 @@ int main(int argc,char** argv)
  s.x=w.x;s.y=w.y;s.z=w.z;s.variety=0;s.profile=static_cast<composition::ProfileId>(std::atoi(argv[3]));s.motif=true;s.melody=true;s.melodyMotif=true;s.swing=.3f;
 
 #ifdef POP_HOOK_REGRESSION
- s.policy.popHooks.enabled=false;
+ disableHistorical_popHooks(s);
 #endif
 
 #ifdef BASS_REGRESSION_CONTROL
- s.policy.bass.enabled=false;
- s.policy.rhythm.enabled=false;
- s.policy.chords.enabled=false;
+ disableHistorical_bass(s);
+ disableHistorical_rhythm(s);
+ disableHistorical_chords(s);
 #endif
  Generator g;EventList es;const int block=std::atoi(argv[4]);constexpr int total=16*96000;
  auto emit=[&](int at){for(int i=0;i<es.size;++i){auto e=es.events[i];std::cout<<at+e.offset<<','<<int(e.channel)<<','<<int(e.note)<<','<<int(e.velocity)<<','<<int(e.type)<<','<<int(e.out)<<'\n';}};

@@ -27,13 +27,13 @@ int main(int argc,char** argv)
     if(scenario==15)s.hardness=0;
 
 #ifdef POP_HOOK_REGRESSION
- s.policy.popHooks.enabled=false;
+ disableHistorical_popHooks(s);
 #endif
 
 #ifdef BASS_REGRESSION_CONTROL
- s.policy.bass.enabled=false;
- s.policy.rhythm.enabled=false;
- s.policy.chords.enabled=false;
+ disableHistorical_bass(s);
+ disableHistorical_rhythm(s);
+ disableHistorical_chords(s);
 #endif
  Generator g;EventList events;constexpr long long sr=48000,total=48*sr,bar=96000;
     auto emit=[&](long long at){for(int i=0;i<events.size;++i){auto e=events.events[static_cast<size_t>(i)];

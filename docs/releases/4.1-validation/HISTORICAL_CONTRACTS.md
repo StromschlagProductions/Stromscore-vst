@@ -44,3 +44,9 @@ WendungTransitions prüft den eigentlichen No-Fiction-Vertrag direkt über den b
 ## Release-Grenze
 
 Der einzige Produktunterschied zu a331219d bleibt die freigegebene Follow-Bounds-Bedingung. Die Änderungen an CMake betreffen ausschließlich BUILD_TESTING. Produktziele, Versionsnummer, Oberfläche und Daten bleiben unverändert. Die vollständige reguläre Windows-/Linux-/ASan-/UBSan-/pluginval-Abnahme muss erfolgreich sein, bevor v4.1 veröffentlicht wird. Homepage und Gesamtbundle bleiben unberührt.
+
+## Kompatibilität der Prüfwerkzeuge
+
+Bei Feature-Ständen vor Einführung der Datenpipeline existiert noch kein data/harmony-Verzeichnis; der Studienbaum verwendet dann wie das Original die damaligen statischen Source-Tabellen. Es wird kein heutiger Katalog untergeschoben. Später hinzugefügte Probe-Kontrollen für Bass-, Rhythmus-, Akkord- und Hook-Policies werden über testexklusive SFINAE-Helfer nur gesetzt, wenn die betreffende Policy im jeweiligen historischen Stand tatsächlich existiert. Für aktuelle Stände führen diese Helfer exakt dieselben bisherigen Zuweisungen aus. Damit bleiben auch die vor der Datenpipeline liegenden Dichte- und Übergangsverträge ausführbar, ohne Produktcode oder Assertions zu ändern.
+
+Lokal erfolgreich: Akkorddefinitionen 522 aktuelle Eingaben, Score-Realisierung 522, Motivfenster 22, Dichte 252 und Übergänge 117, zusätzlich zu den unveränderten vollständigen historischen Prüfungen. Die Eingaben und Hashes liegen unter historical-pilots/.

@@ -28,13 +28,13 @@ int main(int argc,char** argv)
     if(argc==5){s.seed=std::atoi(argv[4]);s.variation=1+s.seed%16;}
 
 #ifdef POP_HOOK_REGRESSION
- s.policy.popHooks.enabled=false;
+ disableHistorical_popHooks(s);
 #endif
 
 #ifdef BASS_REGRESSION_CONTROL
- s.policy.bass.enabled=false;
- s.policy.rhythm.enabled=false;
- s.policy.chords.enabled=false;
+ disableHistorical_bass(s);
+ disableHistorical_rhythm(s);
+ disableHistorical_chords(s);
 #endif
  Generator g;EventList events;
     constexpr long long sr=48000,total=96*sr;

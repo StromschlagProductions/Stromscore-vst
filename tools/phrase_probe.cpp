@@ -40,13 +40,13 @@ int main(int argc,char** argv)
     if(scenario==28){s.customChords[0].bars=1;s.customChords[1]={5,Min7,2};s.customChords[2]={0,Maj7,5};}
 
 #ifdef POP_HOOK_REGRESSION
- s.policy.popHooks.enabled=false;
+ disableHistorical_popHooks(s);
 #endif
 
 #ifdef BASS_REGRESSION_CONTROL
- s.policy.bass.enabled=false;
- s.policy.rhythm.enabled=false;
- s.policy.chords.enabled=false;
+ disableHistorical_bass(s);
+ disableHistorical_rhythm(s);
+ disableHistorical_chords(s);
 #endif
  Generator g;EventList events;constexpr long long total=48*48000,bar=96000;
     long long previousBegin=-1,previousEnd=-1;

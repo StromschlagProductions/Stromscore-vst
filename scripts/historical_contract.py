@@ -33,15 +33,19 @@ with tempfile.TemporaryDirectory(prefix='stromscore-contract-')as tmp:
  (S/'Source').mkdir()
  for n,b in snapshot(epoch).items():(S/'Source'/n).write_bytes(b)
  (S/'data/harmony').mkdir(parents=True)
- for n in git('ls-tree','--name-only',epoch+':data/harmony').decode().splitlines():
-  if n.endswith('.json'):(S/'data/harmony'/n).write_bytes(git('show',epoch+':data/harmony/'+n))
+ has_data=subprocess.run(['git','cat-file','-e',epoch+':data/harmony'],cwd=R,capture_output=True).returncode==0
+ if has_data:
+  for n in git('ls-tree','--name-only',epoch+':data/harmony').decode().splitlines():
+   if n.endswith('.json'):(S/'data/harmony'/n).write_bytes(git('show',epoch+':data/harmony/'+n))
  sys.path[:0]=[str(S/'scripts'),str(S/'Tests')]
  # An already-imported module from another test must not leak its root.
  for n in ('reference_headers','HarmonyImportFixtures'):sys.modules.pop(n,None)
  import HarmonyImportFixtures as fixtures
  original_prepare=fixtures.prepare
  def prepare(dest,revision=None,**kw):
-  original_prepare(dest,revision=revision,**kw)
+  effective=dict(kw)
+  if effective.get('historical') and 'HarmonyStrategies.generated.h'not in (snapshot(revision)if revision else {p.name:None for p in (S/'Source').glob('*.h')}):effective.pop('historical')
+  original_prepare(dest,revision=revision,**effective)
   if revision is None:after_dirs[str(Path(dest).resolve())]=kw
  fixtures.prepare=prepare
  after_dirs[str(S/'Source')]=None
