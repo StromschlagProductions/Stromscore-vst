@@ -1,5 +1,5 @@
 {
-  "recorded_at_utc": "2026-12-11T09:52:57.305791+00:00",
+  "recorded_at_utc": "2026-12-11T10:18:30.256039+00:00",
   "release_not_yet_approved": true,
   "runs": [
     {
@@ -660,12 +660,12 @@
           "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696640"
         },
         {
-          "completedAt": "0001-01-01T00:00:00Z",
-          "conclusion": "",
+          "completedAt": "2026-12-11T09:59:04Z",
+          "conclusion": "success",
           "databaseId": 149873696760,
           "name": "Sanitizer shard 2 of 8",
           "startedAt": "2026-12-11T09:20:27Z",
-          "status": "in_progress",
+          "status": "completed",
           "steps": [
             {
               "conclusion": "success",
@@ -692,22 +692,28 @@
               "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Test every assigned case without omission",
               "number": 5,
-              "status": "in_progress"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Preserve results even on failure",
               "number": 6,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Post Run actions/checkout@v4",
               "number": 12,
-              "status": "pending"
+              "status": "completed"
+            },
+            {
+              "conclusion": "success",
+              "name": "Complete job",
+              "number": 13,
+              "status": "completed"
             }
           ],
           "url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48752882097/job/149873696760"
@@ -801,112 +807,112 @@
               "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Regressionstests",
               "number": 13,
-              "status": "in_progress"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "Gezielte DEV-Funktionspruefung und harmonische Reaktionsfaehigkeit",
               "number": 14,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "Performance-Vergleichsprozessoren bauen",
               "number": 15,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "Gezielte Echtzeitmessung gegen 121671b",
               "number": 16,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "Performance-Messdaten sichern",
               "number": 17,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "Node fuer echten LIVE-Verbindungstest bereitstellen",
               "number": 18,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "LIVE bidirektional mit zwei echten Plugininstanzen pruefen",
               "number": 19,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "DEV-Pruefergebnisse sichern",
               "number": 20,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Stimmfuehrungs-Vergleich sichern",
               "number": 21,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Plugin bereitstellen",
               "number": 22,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Stabilitaetstest (pluginval)",
               "number": 23,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "pluginval-Protokolle sichern",
               "number": 24,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Release-Pruefer testen",
               "number": 25,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "ZIP packen",
               "number": 26,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Installations-ZIP pruefen und Pruefsumme erzeugen",
               "number": 27,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "success",
               "name": "Geprueften Testbuild bereitstellen",
               "number": 28,
-              "status": "pending"
+              "status": "completed"
             },
             {
-              "conclusion": "",
+              "conclusion": "skipped",
               "name": "Offene DEV-Funktionsbefunde sichtbar halten",
               "number": 29,
-              "status": "pending"
+              "status": "completed"
             },
             {
               "conclusion": "",
               "name": "Linux-Abnahme desselben Commits abwarten",
               "number": 30,
-              "status": "pending"
+              "status": "in_progress"
             },
             {
               "conclusion": "",
