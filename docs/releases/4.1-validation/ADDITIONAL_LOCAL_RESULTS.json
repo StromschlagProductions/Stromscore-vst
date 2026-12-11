@@ -1,0 +1,40 @@
+{
+  "compiler": "g++-14",
+  "flags": [
+    "-std=c++17",
+    "-O1"
+  ],
+  "runtime": "a331219d plus the single approved CUSTOM Follow bounds condition",
+  "tests": {
+    "Engine": {
+      "exit_code": 0,
+      "stdout_empty": true,
+      "fixes": [
+        "explicitly configure existing 40..110 CC limits instead of assuming historical implicit mapping",
+        "isolate catalog-size fixture from later morphing",
+        "initialize known origin before testing post-introduction reconstruction"
+      ]
+    },
+    "RhythmPlan": {
+      "exit_code": 0,
+      "fixes": [
+        "known origin before seek after reset",
+        "known origin before swung-onset reconstruction"
+      ]
+    },
+    "VoiceLeading": {
+      "exit_code": 0,
+      "fixes": [
+        "retain the actually performed history before exact destination pitch comparison"
+      ]
+    }
+  },
+  "rejected": [
+    {
+      "candidate": "disable morphing in all old MotifExperiment fixtures",
+      "result": "ChordDefinitionRegression still fails with ordinary attack removed",
+      "adopted": false
+    }
+  ],
+  "full_release_approval": false
+}

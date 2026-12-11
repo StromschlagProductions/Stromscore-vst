@@ -596,6 +596,7 @@ int main()
         int n, lo, hi;
         collect (s, n, lo, hi); CHECK (n == 0);
         s.dynamics = true;
+        s.ccRange=true;for(int kind=0;kind<2;++kind)for(int ch=0;ch<16;++ch){s.ccLo[kind][ch]=40;s.ccHi[kind][ch]=110;}
         collect (s, n, lo, hi);
         CHECK (n > 40 && n < 2000);
         CHECK (hi - lo >= 4 && lo >= 40 && hi <= 110);
@@ -1285,7 +1286,7 @@ int main()
         for (int index = 0; index < wendungCount(genre); ++index)
         {
             const auto& w = wendungAt(genre,index);
-            Settings s; s.genre=genre; s.x=w.x; s.y=w.y; s.z=w.z; s.variety=0;
+            Settings s; s.genre=genre; s.x=w.x; s.y=w.y; s.z=w.z; s.variety=0;s.musicalMorphing=false;
             s.padPattern=PadHeld; s.bassPattern=BassHeld;
             Generator g; Transport t; t.playing=true; EventList e;
             { NoAllocations guard; g.process(t,s,512,e); }
@@ -1643,7 +1644,7 @@ int main()
         }
         // A fresh seek after the final introduction onset reserves no invented past notes.
         Settings s;s.policy.motif.normalSteps={2,2,2};s.policy.motif.sparseSteps={2,2,2};s.melody=true;s.motif=true;s.seed=3;s.y=.7f;s.custom=true;s.customChords[0]={0,Maj7,8};
-        Generator g;EventList events;Transport t;t.playing=true;t.ppq=7.75;
+        Generator g;EventList events;Transport t;t.playing=true;t.ppq=0;g.process(t,s,1,events);events.clear();t.ppq=7.75;
         g.process(t,s,6000,events);bool arp=false;
         for(int i=0;i<events.size;++i){const auto& e=events.events[static_cast<size_t>(i)];arp|=e.out==OutArp&&e.velocity>0;}
         CHECK(arp);

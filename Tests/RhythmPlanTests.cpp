@@ -27,14 +27,16 @@ int main()
  CHECK(observed.active&&observed.at(T(23%16))&&pitch>=0);
  for(int pass=0;pass<3;++pass)
  {
-  if(pass==2)g.reset();t.ppq=23.25*.25;es.clear();g.process(t,s,1000,es);bool held=false;
+  if(pass==2){g.reset();t.ppq=0;es.clear();g.process(t,s,1,es);}t.ppq=23.25*.25;es.clear();g.process(t,s,1000,es);bool held=false;
   for(int i=0;i<es.size;++i)held|=es.events[i].out==OutArp&&es.events[i].note==pitch&&es.events[i].velocity==velocity;CHECK(held);
   Transport stop;es.clear();g.process(stop,s,1000,es);
  }
- auto cold=std::make_unique<Generator>();t.ppq=23.25*.25;es.clear();cold->process(t,s,1000,es);bool held=false;
+ auto cold=std::make_unique<Generator>();t.ppq=0;es.clear();cold->process(t,s,1,es);t.ppq=23.25*.25;es.clear();cold->process(t,s,1000,es);bool held=false;
  for(int i=0;i<es.size;++i)held|=es.events[i].out==OutArp&&es.events[i].note==pitch&&es.events[i].velocity==velocity;CHECK(held);
- // A cold seek before a swung onset must wait for its real onset, not pre-trigger it.
+ // A known seek before a swung onset must wait for its real onset, not pre-trigger it.
+ // A genuinely cold start owns a new origin (ExecutionTests covers that separate contract).
  auto swung=s;swung.swing=.3f;auto swingGenerator=std::make_unique<Generator>();
+ t.ppq=0;es.clear();swingGenerator->process(t,swung,1,es);
  t.ppq=23.05*.25;es.clear();swingGenerator->process(t,swung,1000,es);bool delayed=false;
  for(int i=0;i<es.size;++i)if(es.events[i].out==OutArp&&es.events[i].velocity)
      {CHECK(es.events[i].offset>0);delayed=true;}

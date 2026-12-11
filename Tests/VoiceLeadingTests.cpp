@@ -117,7 +117,9 @@ int main(int argc,char**argv)
         auto full=current(s,512,1800000);
         for(double at:{1.3,10.3,31.3,40.3,65.3})
         {
-            auto chased=current(s,512,512,at);
+            stromscore::Generator known;stromscore::EventList events;stromscore::Transport transport;transport.playing=true;
+            for(int sample=0;sample<1800000;sample+=512){transport.ppq=sample/24000.;events.clear();known.process(transport,s,std::min(512,1800000-sample),events);}
+            transport.ppq=at;events.clear();known.process(transport,s,512,events);Events chased;for(int i=0;i<events.size;++i){auto e=events.events[i];chased.push_back({e.offset,e.channel,e.note,e.velocity,e.type});}
             CHECK(pitches(full,(long long)std::llround(at*24000))==pitches(chased,0));
             CHECK(pitches(full,(long long)std::llround(at*24000),3)==pitches(chased,0,3));
         }
@@ -175,7 +177,9 @@ int main(int argc,char**argv)
         auto full=current(s,512,1800000);
         for(double at:{1.3,7.3,10.3,31.3,40.3,65.3})
         {
-            auto chased=current(s,512,512,at);
+            stromscore::Generator known;stromscore::EventList events;stromscore::Transport transport;transport.playing=true;
+            for(int sample=0;sample<1800000;sample+=512){transport.ppq=sample/24000.;events.clear();known.process(transport,s,std::min(512,1800000-sample),events);}
+            transport.ppq=at;events.clear();known.process(transport,s,512,events);Events chased;for(int i=0;i<events.size;++i){auto e=events.events[i];chased.push_back({e.offset,e.channel,e.note,e.velocity,e.type});}
             CHECK(pitches(full,(long long)std::llround(at*24000))==pitches(chased,0));
             CHECK(pitches(full,(long long)std::llround(at*24000),3)==pitches(chased,0,3));
         }
