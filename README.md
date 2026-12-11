@@ -1,8 +1,6 @@
 # STROMSCORE – Audio Drama Underscore Inspirator
 
-**Dieser Entwicklungsbranch: 4.0 DEV.** Einheitliche Auswahl von acht Stilen; SCORE/POP-ROCK-Schalter entfallen. [Masterplan](docs/development/4.0/MASTERPLAN.md) · [Umsetzung und Migration](docs/development/4.0/IMPLEMENTATION_01.md).
-
-**Unveränderte Referenz Version 3.0:** Abgeschlossene Produktionsversion mit gemeinsamem Kompositionskern, Stilprofilen und optionalem Drum-Sequencer. [Release-Hinweise und Installation](docs/releases/3.0.md).
+**Version 4.1.** Elf Stilprofile und CUSTOM mit dem bewährten Basisorchester, Musical Morphing und optimierter Startplanung. [Release-Hinweise und Installation](docs/releases/4.1.md) · [Prüfung und Grenzen](docs/PRUEFUNG-4.1.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dunkel.png">
@@ -27,7 +25,7 @@ klassischer Hörspiele. Daraus ist ein Vorrat an Wendungen entstanden: Akkordfol
 Melodien bekannter Stücke werden nicht nachgebaut. Das Ziel: Szenen so zu untermalen, wie ich es selbst tun würde, und das einfacher
 zu machen.
 
-**Stand:** Entwicklung abgeschlossen. Der musikalische Funktionsumfang ist abgenommen.
+**Stand:** Veröffentlichung 4.1 auf Basis des geprüften Startup-Performance-Stands a331219d. Bekannte Echtzeitgrenzen sind im Prüfbericht dokumentiert.
 
 **⬇ Download (Windows · VST3):** https://github.com/StromschlagProductions/Stromscore-vst/releases/latest
 
