@@ -86,6 +86,8 @@ with tempfile.TemporaryDirectory(prefix='stromscore-contract-')as tmp:
    if r.returncode:raise RuntimeError(('current comparison compilation',r.stderr.decode()[-4000:]))
    executables.append(str(exe))
   builds[key]=executables;return executables
+ def write_progress(complete):
+  (out/'CURRENT_FORWARD_COMPARISON.json').write_text(json.dumps({'contract':a.case,'feature_after':epoch,'original_comparison_sha256':hashlib.sha256((R/'scripts'/Path(cmd[0]).name).read_bytes()).hexdigest(),'current_source_tree':git('rev-parse','HEAD:Source').decode().strip(),'current_reference':'a331219d','current_revision':git('rev-parse','HEAD').decode().strip(),'comparisons':len(rows),'complete':complete,'all_ordered_bytes_equal':True,'results':rows},indent=2)+'\n')
  def check_forward(exe,args):
   left,right=active[exe];results=[]
   for binary in (left,right):
@@ -99,6 +101,7 @@ with tempfile.TemporaryDirectory(prefix='stromscore-contract-')as tmp:
    (out/'forward-failure.json').write_text(json.dumps({'contract':a.case,'args':args},indent=2)+'\n')
   assert_forward_equal(x,y,(a.case,args))
   rows.append({'args':args,'stdout_sha256':hashlib.sha256(x[0]).hexdigest(),'stderr_sha256':hashlib.sha256(x[1]).hexdigest(),'files':{n:hashlib.sha256(b).hexdigest()for n,b in x[2].items()}})
+  if len(rows)%100==0:write_progress(False)
  def registered(command):
   if '-o'not in command or not any(str(x).endswith('.cpp')for x in command):return
   c=list(map(str,command));headers=[]
@@ -145,6 +148,6 @@ with tempfile.TemporaryDirectory(prefix='stromscore-contract-')as tmp:
   sys.argv=[str(script),*cmd[1:]]
   runpy.run_path(str(script),run_name='__main__')
   assert rows,('no current comparison cases were executed',a.case)
-  (out/'CURRENT_FORWARD_COMPARISON.json').write_text(json.dumps({'contract':a.case,'feature_after':epoch,'original_comparison_sha256':hashlib.sha256((R/'scripts'/Path(cmd[0]).name).read_bytes()).hexdigest(),'current_source_tree':git('rev-parse','HEAD:Source').decode().strip(),'current_reference':'a331219d','current_revision':git('rev-parse','HEAD').decode().strip(),'comparisons':len(rows),'all_ordered_bytes_equal':True,'results':rows},indent=2)+'\n')
+  write_progress(True)
   print('Historical contract AND',len(rows),'exact current forward comparisons passed',a.case,flush=True)
  finally:subprocess.Popen=orig_popen

@@ -47,7 +47,11 @@ int main()
      const int circle=ordinal%(4*shape.n-2),tone=circle<2*shape.n?circle:4*shape.n-2-circle;
      int interval=shape.iv[tone%shape.n];if(s.z>=.6f&&ordinal%8==7)--interval;
      CHECK(composition::pitchBit(e.note)==composition::pitchBit(key+c.root+interval));
-    }else{CHECK(s.z>=.8f);const int relative=(int(e.note)-key-c.root+120)%12;CHECK(relative==0||relative==1||relative==7||relative==8);}
+    }else{CHECK(s.z>=.8f);const int relative=(int(e.note)-key-c.root+120)%12;CHECK(relative==0||relative==1||relative==7||relative==8);
+     auto companion=[&](int note){for(int j=0;j<es.size;++j){const auto& other=es.events[j];if(!other.type&&other.velocity&&other.out==OutPadShort&&other.offset==e.offset&&other.note==note)return true;}return false;};
+     if(relative==0||relative==7)CHECK(companion(int(e.note)+1));
+     else CHECK(companion(int(e.note)-1)||(companion(int(e.note)-13)&&companion(int(e.note)-12)));
+    }
     ++heard;}}
   }CHECK(heard>0);++checks;
   // Actual authored slash/pedal classes, separately from harmonic voices; Follow OFF retains the tonic.

@@ -15,12 +15,12 @@ Keine alten Hashes oder Vorher-Werte wurden durch die heutige Ausgabe ersetzt. D
 | PopRoleCatalog/Activity | f04b96d | Pop-Melodie und koordinierte Gegenstimme |
 | MotifWindowRegression | 8d4086c | Freigegebene Reprise und daraus abgeleitete Arpeggio-Pausen |
 | MusicalExecutionRegression | bd119bc | Abschluss Scheduler-Entkopplung, einschließlich vollständiger ursprünglicher 2a-Matrix und ihrer 98 Korrekturen |
-| HarmonyImportAnalysis | 9b572b8 | Damaliger Import und tatsächliche Auswahl; spätere Profile besitzen eigene Bibliotheken |
+| HarmonyImportAnalysis | e4cb8819d | Damaliger Import und tatsächliche Auswahl; spätere Profile besitzen eigene Bibliotheken |
 | PopMemoryRegression | 256689499 | Einführung des unveränderlichen Pop-Motivgedächtnisses |
 | BassPhraseComparison | b0170ee1d | Damalige Bassphrasierung über Akkordregionen |
 | RhythmComparison | 2a7e55d51 | Koordinierter Bass-/Arpeggio-Einsatzplan |
 | ChordDispositionComparison | 2322d6be5 | Unabhängige Akkordpopulation und offene Lagen |
-| HarmonyDataRegression | 1a5827397 | Gemeinsame statische Datenpipeline |
+| HarmonyDataRegression | e1b1de48f | Validierte Akkordfärbung auf der Datenpipeline; vorhandene flexible Vorlagen einschließlich Passing bleiben gleich |
 | TransitionComparison | 0b9281ad4 | Damalige Stimmführung aus tatsächlich gehörter Harmonie |
 | PhraseComparison | 920d388ea | Zielgerichtete freie Gegenphrasen |
 | DensityComparison | 0cc30c21d | Trennung von Ereignisausdünnung und Energie |
@@ -50,3 +50,7 @@ Der einzige Produktunterschied zu a331219d bleibt die freigegebene Follow-Bounds
 Bei Feature-Ständen vor Einführung der Datenpipeline existiert noch kein data/harmony-Verzeichnis; der Studienbaum verwendet dann wie das Original die damaligen statischen Source-Tabellen. Es wird kein heutiger Katalog untergeschoben. Später hinzugefügte Probe-Kontrollen für Bass-, Rhythmus-, Akkord- und Hook-Policies werden über testexklusive SFINAE-Helfer nur gesetzt, wenn die betreffende Policy im jeweiligen historischen Stand tatsächlich existiert. Für aktuelle Stände führen diese Helfer exakt dieselben bisherigen Zuweisungen aus. Damit bleiben auch die vor der Datenpipeline liegenden Dichte- und Übergangsverträge ausführbar, ohne Produktcode oder Assertions zu ändern.
 
 Lokal erfolgreich: Akkorddefinitionen 522 aktuelle Eingaben, Score-Realisierung 522, Motivfenster 22, Dichte 252 und Übergänge 117, zusätzlich zu den unveränderten vollständigen historischen Prüfungen. Die Eingaben und Hashes liegen unter historical-pilots/.
+
+Die HarmonyImportAnalysis-Zuordnung verweist auf e4cb8819d (tatsächlicher Import der drei Vorlagen), nicht auf die spätere Barry-Implementierung. Lokal bestehen dabei alle 504 alten Vergleichsrenderings, 1.296 neue Vorlagenrenderings und die unveränderten Stimmen-/Transportprüfungen, ergänzt um 2.033 exakte aktuelle Vorwärtsvergleiche. Der Daten-/Färbungsvertrag verwendet als Feature-Seite e1b1de48f, die Einführung validierter Färbung: seine CMake-Vorher-Basis 1a58273 bleibt unverändert. Damit wird kein Vergleich gegen sich selbst erzeugt.
+
+Die tatsächliche vollständige Sanitizer-Inventarliste wird einmal erzeugt und auf acht disjunkte Jobs verteilt. Vereinigung und Reihenfolge werden gegen das Gesamtinventar geprüft; keine Fälle entfallen. Aktuelle Vorwärtsvergleiche sichern nach jeweils 100 Eingaben einen ausdrücklich unvollständigen Zwischenstand. Erst nach erfolgreichem Ende des unveränderten historischen Vergleichs wird complete=true geschrieben. Ein Zwischenstand gilt nie als Release-Abnahme. Die Barry-RISS-Prüfung verlangt zusätzlich die tatsächlich zusammengehörigen Halbtonpaare beziehungsweise den vorgesehenen zusätzlichen Oktav-Reibungston zur gleichen MIDI-Zeit.
