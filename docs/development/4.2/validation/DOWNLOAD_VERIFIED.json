@@ -1,0 +1,13 @@
+{
+  "verified_at_utc": "2026-12-12T08:31:52.254200+00:00",
+  "download_url": "https://raw.githubusercontent.com/StromschlagProductions/Stromscore-vst/028c40bdfbd3ce75093527e99b0bda1be61c2917/docs/development/4.2/download/Stromscore-v4.2-DEV-e9d236f-Windows-VST3.zip",
+  "http_status": 200,
+  "bytes": 3638517,
+  "sha256": "547df406fc8ad6e7274c724fbd545d6c852d185c58e362a0e829524ff2ed5393",
+  "remote_checksum_equal": true,
+  "zip_crc": "passed",
+  "immutable_delivery_commit": "028c40bdfbd3ce75093527e99b0bda1be61c2917",
+  "product_commit": "e9d236f526ee3361cc3127721561c53cee98397f",
+  "product_matches_tested_commit": true,
+  "main_and_v41_unchanged": "c2cd175ef01b194a4fe118bc6073aa64fea495aa\trefs/heads/main\ne7748438c309e0aacc75784eeb25a28d46cb9f56\trefs/tags/v4.1\n"
+}
