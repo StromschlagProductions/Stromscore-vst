@@ -10,7 +10,7 @@ Praktisch vom Anwender abgenommen: Produktcode **38851cb**. Die Veröffentlichun
 
 ## Vollständige Release-Abnahme
 
-Die regulären Windows-Regressionen, Linux-Prozessortests in Release und ASan/UBSan sowie alle Kern-/Regressionstests in acht disjunkten Sanitizer-Shards werden ohne Auslassungen ausgeführt. Die Prüfläufe und Ergebnisse werden vor Veröffentlichung verifiziert und anschließend dauerhaft dokumentiert. Keine Abschwächung oder Deaktivierung von Tests.
+Die regulären Windows-Regressionen, Linux-Prozessortests in Release und ASan/UBSan sowie alle Kern-/Regressionstests in acht disjunkten Sanitizer-Shards werden ohne Auslassungen ausgeführt. Die Prüfläufe [Windows49025869412](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49025869412) und [Linux49025869414](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49025869414) prüfen511255b8f mit exakt identischem Produktcode zu38851cb. Die Ergebnisse werden vor Veröffentlichung verifiziert und anschließend dauerhaft dokumentiert. Keine Abschwächung oder Deaktivierung von Tests.
 
 ## Bekannte Grenzen
 
