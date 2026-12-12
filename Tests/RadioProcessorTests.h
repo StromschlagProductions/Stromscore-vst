@@ -11,7 +11,7 @@ int radioProcessorTests(const juce::String& outdir){
  CHECK(p->startRadio(error));p->beginManualPosition();CHECK(!p->radio.active);
  CHECK(p->startRadio(error));setParam(*p,"faerbung",.123f);CHECK(!p->radio.active);
  CHECK(p->startRadio(error));setParam(*p,"komponist",9);CHECK(!p->radio.active);
- p->radio.configure({.41f,.72f,.67f,.18f,true});CHECK(p->startRadio(error));juce::MemoryBlock state;p->getStateInformation(state);p->setStateInformation(state.getData(),int(state.getSize()));CHECK(!p->radio.active);const auto cfg=p->radio.config();CHECK(cfg.speed==.41f&&cfg.dwell==.72f&&cfg.maxY==.67f&&cfg.maxZ==.18f&&cfg.rotate);
+ p->radio.configure({.41f,.72f,.67f,.18f,true,.83f});CHECK(p->startRadio(error));juce::MemoryBlock state;p->getStateInformation(state);p->setStateInformation(state.getData(),int(state.getSize()));CHECK(!p->radio.active);const auto cfg=p->radio.config();CHECK(cfg.speed==.41f&&cfg.dwell==.72f&&cfg.maxY==.67f&&cfg.maxZ==.18f&&cfg.rotate&&cfg.styleFrequency==.83f);
  // Host tempo/seek changes do not become RADIO travel-distance jumps.
  CHECK(p->startRadio(error));host.playing=true;host.bpm=90;host.ppq=999;const double before=p->radio.quarters.load();midi.clear();p->processBlock(audio,midi);p->serviceRadio();CHECK(p->radio.active);CHECK(std::abs(p->radio.quarters.load()-before-64.*90/(48000*60))<1.e-9);
  host.ppq=0;midi.clear();p->processBlock(audio,midi);p->serviceRadio();CHECK(p->radio.active);p->radio.stop();

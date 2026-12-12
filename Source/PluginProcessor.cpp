@@ -1027,7 +1027,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
 void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
-    const auto rc=radio.config();juce::ValueTree rt("RADIO");rt.setProperty("speed",rc.speed,nullptr);rt.setProperty("dwell",rc.dwell,nullptr);rt.setProperty("maxY",rc.maxY,nullptr);rt.setProperty("maxZ",rc.maxZ,nullptr);rt.setProperty("rotate",rc.rotate,nullptr);auto oldRadio=state.getChildWithName("RADIO");if(oldRadio.isValid())state.removeChild(oldRadio,nullptr);state.addChild(rt,-1,nullptr);
+    const auto rc=radio.config();juce::ValueTree rt("RADIO");rt.setProperty("speed",rc.speed,nullptr);rt.setProperty("dwell",rc.dwell,nullptr);rt.setProperty("maxY",rc.maxY,nullptr);rt.setProperty("maxZ",rc.maxZ,nullptr);rt.setProperty("rotate",rc.rotate,nullptr);rt.setProperty("styleFrequency",rc.styleFrequency,nullptr);auto oldRadio=state.getChildWithName("RADIO");if(oldRadio.isValid())state.removeChild(oldRadio,nullptr);state.addChild(rt,-1,nullptr);
     state.setProperty("styleSchema",6,nullptr);
     state.setProperty("customJam",customJam.load(),nullptr);
     auto oldCustom=state.getChildWithName("CUSTOM_LIBRARY");if(oldCustom.isValid())state.removeChild(oldCustom,nullptr);
@@ -1073,7 +1073,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
-            const auto rt=state.getChildWithName("RADIO");radio.configure({float(rt.getProperty("speed",.3f)),float(rt.getProperty("dwell",.65f)),float(rt.getProperty("maxY",.8f)),float(rt.getProperty("maxZ",.25f)),bool(rt.getProperty("rotate",false))});
+            const auto rt=state.getChildWithName("RADIO");radio.configure({float(rt.getProperty("speed",.3f)),float(rt.getProperty("dwell",.65f)),float(rt.getProperty("maxY",.8f)),float(rt.getProperty("maxZ",.25f)),bool(rt.getProperty("rotate",false)),float(rt.getProperty("styleFrequency",.5f))});
             const auto customTree=state.getChildWithName("CUSTOM_LIBRARY");
             stromscore::customstyle::Library library;juce::String customError;
             if(customTree.isValid()&&!stromscore::customstyle::libraryFromState(customTree,library,customError)){

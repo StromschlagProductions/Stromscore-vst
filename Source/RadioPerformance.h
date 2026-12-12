@@ -7,32 +7,33 @@
 #include <cstdint>
 
 namespace stromscore::radio {
-struct Configuration {float speed=.30f,dwell=.65f,maxY=.80f,maxZ=.25f;bool rotate=false;};
+struct Configuration {float speed=.30f,dwell=.65f,maxY=.80f,maxZ=.25f;bool rotate=false;float styleFrequency=.50f;};
 struct Point {float x=0,y=0,z=0;};
 struct Anchor {float x=0,y=0;int material=-1,connection=-1;};
 // Message-thread performer only. No generator, harmony mutation or audio access.
 class Performance {
 public:
  std::atomic<bool> active{false};
- std::atomic<float> speed{.30f},dwell{.65f},maxY{.80f},maxZ{.25f};std::atomic<bool> rotate{false};
+ std::atomic<float> speed{.30f},dwell{.65f},maxY{.80f},maxZ{.25f};std::atomic<bool> rotate{false};std::atomic<float> styleFrequency{.50f};
  std::atomic<double> quarters{0};
- Configuration config()const{return {speed.load(),dwell.load(),maxY.load(),maxZ.load(),rotate.load()};}
- void configure(Configuration c){auto unit=[](float v,float fallback){return std::isfinite(v)?std::clamp(v,0.f,1.f):fallback;};speed=unit(c.speed,.3f);dwell=unit(c.dwell,.65f);maxY=unit(c.maxY,.8f);maxZ=unit(c.maxZ,.25f);rotate=c.rotate;}
- void start(Point p,int style,uint64_t seed){rng=seed?seed:1;position=origin=target=p;controlX=p.x;controlY=p.y;elapsed=zElapsed=0;duration=2;target.y=std::min(p.y,maxY.load());controlY=(p.y+target.y)*.5f;zDuration=2;zHolding=false;zFrom=p.z;zTarget=std::min(p.z,maxZ.load());lastQuarter=quarters.load();styleTime=0;time=0;currentStyle=style;historyCount=0;visits={};lastVisits={};heard={};styleVisits={};styleVisits[size_t(style)]=1;lastMaterial=-1;lastMaxY=maxY;lastMaxZ=maxZ;active=true;}
+ Configuration config()const{return {speed.load(),dwell.load(),maxY.load(),maxZ.load(),rotate.load(),styleFrequency.load()};}
+ void configure(Configuration c){auto unit=[](float v,float fallback){return std::isfinite(v)?std::clamp(v,0.f,1.f):fallback;};speed=unit(c.speed,.3f);dwell=unit(c.dwell,.65f);maxY=unit(c.maxY,.8f);maxZ=unit(c.maxZ,.25f);rotate=c.rotate;styleFrequency=unit(c.styleFrequency,.5f);}
+ void start(Point p,int style,uint64_t seed){rng=seed?seed:1;position=origin=target=p;controlX=p.x;controlY=p.y;elapsed=zElapsed=0;duration=2;target.y=std::min(p.y,maxY.load());controlY=(p.y+target.y)*.5f;zDuration=2;zHolding=false;zFrom=p.z;zTarget=std::min(p.z,maxZ.load());lastQuarter=quarters.load();styleTime=0;rotationUnit=double((seed*2685821657736338717ULL)>>11)*(1.0/9007199254740992.0);lastFrequency=styleFrequency.load();rotationAfter=styleInterval(lastFrequency);time=0;currentStyle=style;historyCount=0;visits={};lastVisits={};heard={};styleVisits={};styleVisits[size_t(style)]=1;lastMaterial=-1;lastMaxY=maxY;lastMaxZ=maxZ;active=true;}
  void stop(){active=false;}
  void setAnchors(std::vector<Anchor> values){anchors=std::move(values);}
  Point point()const{return position;}
  int style()const{return currentStyle;}
  int observedMaterials()const{int n=0;for(auto& s:heard)for(bool b:s)n+=b;return n;}
  int regions(int s)const{int n=0;for(double v:visits[size_t(s)])n+=v>0;return n;}
+ static double minimumStyleBars(float frequency){return 128.*std::exp2(-4.*frequency);}
  int mode=0; // 0 dwell, 1 nearby, 2 connection, 3 journey, 4 return
  bool advance(double bars,int observedMaterial,bool phraseBoundary){
   if(!active.load()||!std::isfinite(bars)||bars<=0)return false;bars=std::min(bars,64.);time+=bars;styleTime+=bars;
-  const auto c=config();auto& grid=visits[size_t(currentStyle)];grid[bin(position.x,position.y,c.maxY)]+=bars;lastVisits[size_t(currentStyle)][bin(position.x,position.y,c.maxY)]=time;
+  const auto c=config();if(c.styleFrequency!=lastFrequency){lastFrequency=c.styleFrequency;rotationAfter=styleInterval(lastFrequency);}auto& grid=visits[size_t(currentStyle)];grid[bin(position.x,position.y,c.maxY)]+=bars;lastVisits[size_t(currentStyle)][bin(position.x,position.y,c.maxY)]=time;
   if(observedMaterial>=0&&observedMaterial<2048){heard[size_t(currentStyle)][size_t(observedMaterial)]=true;lastMaterial=observedMaterial;}
   if(c.rotate&&styleTime>=rotationAfter&&phraseBoundary){
    int best=-1;double weight=-1;for(int s=0;s<12;++s)if(s!=10&&s!=currentStyle){const double w=(.6+random())/(1+styleVisits[size_t(s)]);if(w>weight){weight=w;best=s;}}
-   if(best>=0){currentStyle=best;++styleVisits[size_t(best)];styleTime=0;rotationAfter=48+random()*80;elapsed=duration=0;return true;}
+   if(best>=0){currentStyle=best;++styleVisits[size_t(best)];styleTime=0;rotationUnit=random();rotationAfter=styleInterval(c.styleFrequency);elapsed=duration=0;return true;}
   }
   if(c.maxY!=lastMaxY){origin=position;target=position;target.y=std::min(target.y,c.maxY);elapsed=0;duration=2;controlX=origin.x;controlY=(origin.y+target.y)*.5f;lastMaxY=c.maxY;}
   if(c.maxZ!=lastMaxZ){zFrom=position.z;zTarget=std::min(position.z,c.maxZ);zElapsed=0;zDuration=2;zHolding=false;lastMaxZ=c.maxZ;}
@@ -55,7 +56,10 @@ private:
  std::array<Point,32> history{};int historyCount=0,currentStyle=0,lastMaterial=-1;
  bool zHolding=false;
  uint64_t rng=1;Point position,origin,target;float controlX=0,controlY=0,zFrom=0,zTarget=0,lastMaxY=.8f,lastMaxZ=.25f;
- double time=0,elapsed=0,duration=0,zElapsed=0,zDuration=1,styleTime=0,rotationAfter=64;
+ double time=0,elapsed=0,duration=0,zElapsed=0,zDuration=1,styleTime=0,rotationAfter=64,rotationUnit=.5;float lastFrequency=.5f;
+ // Prefer the existing eight-bar phrase grid without collapsing 8–16 bars
+ // to always sixteen. Retain the same sampled fraction on live edits.
+ double styleInterval(float f)const{const double low=minimumStyleBars(f);return std::clamp(std::round(low*(1+rotationUnit)/8.)*8.,std::ceil(low/8.)*8.,std::floor(low*2/8.)*8.);}
  double random(){rng^=rng>>12;rng^=rng<<25;rng^=rng>>27;return ((rng*2685821657736338717ULL)>>11)*(1.0/9007199254740992.0);}
  static size_t bin(float x,float y,float max){const int a=std::clamp(int(x*5),0,4),b=std::clamp(int(y/std::max(.01f,max)*5),0,4);return size_t(b*5+a);}
  void choose(Configuration c){

@@ -6,7 +6,7 @@ RADIO spielt das vorhandene STROMSCORE wie ein virtueller Musiker: Es bewegt Fä
 
 1. Gewünschte Instrumente, Stil und Wechselraster einstellen. FAHRT ausschalten, falls sie aktiviert ist; ihre Einstellungen bleiben erhalten.
 2. Oben links neben DRUM SEQ auf RADIO klicken. Der eingebettete Dialog enthält Geschwindigkeit, Verweildauer, maximale Intensität und maximale UNRUHE sowie die optionale Checkbox „Automatische Stilwechsel erlauben“.
-3. RADIO STARTEN drücken und die DAW-Wiedergabe starten. Der Dialog schließt sich, RADIO wird grün. Standard: Geschwindigkeit 30 %, Verweildauer 65 %, Intensitätsgrenze 80 %, UNRUHE-Grenze 25 %, keine Stilwechsel.
+3. RADIO STARTEN drücken und die DAW-Wiedergabe starten. Der Dialog schließt sich, RADIO wird grün. Standard: Geschwindigkeit 30 %, Verweildauer 65 %, Intensitätsgrenze 80 %, UNRUHE-Grenze 25 %, keine Stilwechsel, Stilwechselhäufigkeit 50 %.
 4. RADIO erneut öffnen, um Einstellungen anzupassen oder RADIO STOPPEN zu drücken. Das beendet nur die Steuerung; Position und laufende Musik werden nicht zurückgesetzt.
 
 XY selbst greifen, UNRUHE ändern oder diese Parameter über MIDI, Automation oder LIVE steuern: RADIO beendet sich unmittelbar. Auch ein bewusster Stilwechsel übergibt die Kontrolle. Danach an der erreichten Position weiterspielen. RADIO startet nicht selbst den Host.
@@ -24,6 +24,22 @@ Ohne Rotationshäkchen bleibt der gewählte Stil erhalten, auch X-MAS oder Morri
 **CUSTOM-Besonderheit:** Die bestehende zusätzliche CUSTOM-UNRUHE ist ein relativer Zusatz zum gespeicherten Material, keine Neufärbung dessen eigener Grundspannung. RADIO begrenzt diesen vorhandenen Stellwert. Die bestehende CUSTOM-Anzeige skaliert ihn als 80–100 %; z.B. 25 % des Zusatzreglers entsprechen 85 % dieser Anzeige. Die im gemerkten Material bereits enthaltene Spannung wird nicht nachträglich verändert. Bei normalen Stilfeldern sind die RADIO-Grenzen direkte 0–100 %-Grenzen der entsprechenden Parameter.
 
 RADIO beobachtet ausgeführte Wendungen getrennt von angefahrenen Ankern. Es kann weder jedes Material garantieren noch Mute/Solo, Instrumentengrenzen oder das musikalische Wechselraster umgehen. Die endgültige Auswahl und alle musikalischen Übergänge bleiben Sache der vorhandenen Engine.
+
+## Stilwechselhäufigkeit
+
+Direkt unter „Automatische Stilwechsel erlauben“ liegt die Stilwechselhäufigkeit. Ohne Häkchen ist sie ausgegraut. „Selten“ bis „Häufig“, 0–100 %, Standard 50 %:
+
+| Wert | Musikalischer Zielbereich |
+|---|---|
+| 0 % | 128–256 Takte |
+| 25 % | 64–128 Takte |
+| 50 % | 32–64 Takte |
+| 75 % | 16–32 Takte |
+| 100 % | 8–16 Takte |
+
+Zwischenwerte werden kontinuierlich exponentiell interpoliert. Die Zeitpunkte variieren und orientieren sich am vorhandenen Acht-Takt-Phrasenraster. Beginnt RADIO mitten in einer Phrase oder ist die passende Grenze noch nicht erreicht, erfolgt der Wechsel an der nächsten geeigneten Phrasengrenze; deshalb sind die Bereiche musikalische Zielzeiten, keine harten Transportfristen. Auch bei 100 % werden unterschiedliche Wartezeiten gewählt.
+
+Änderungen während RADIO wirken auf die bereits laufende Wartezeit. Ist sie nach einer Erhöhung der Häufigkeit bereits abgelaufen, wechselt der Stil an der nächsten geeigneten Grenze. Erkundungsgedächtnis, XY-/UNRUHE-Entwicklung und laufende Musik werden nicht zurückgesetzt. Geschwindigkeit und Verweildauer bleiben unabhängig. CUSTOM bleibt von der Rotation ausgeschlossen.
 
 ## Mitschneiden
 
