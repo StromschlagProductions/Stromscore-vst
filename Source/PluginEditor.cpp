@@ -54,6 +54,7 @@ public:
   rotate.setButtonText(juce::String::fromUTF8("Zufällige Spielartwechsel erlauben"));rotate.setToggleState(cfg.rotate,juce::dontSendNotification);rotate.onClick=[this]{processor.radio.rotate=rotate.getToggleState();processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));};addAndMakeVisible(rotate);
   action.setButtonText(p.radio.active.load()?"RADIO STOPPEN":"RADIO STARTEN");action.setComponentID("radio-action");action.onClick=[this]{if(processor.radio.active.load())processor.radio.stop();else{juce::String error;if(!processor.startRadio(error)){juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::InfoIcon,"RADIO",error);return;}}if(done)done();};addAndMakeVisible(action);setSize(330,310);
  }
+ void paint(juce::Graphics& g)override{g.fillAll(getLookAndFeel().findColour(juce::PopupMenu::backgroundColourId));}
  void resized()override{for(int i=0;i<4;++i){labels[i].setBounds(10,8+i*55,310,22);controls[i].setBounds(10,30+i*55,310,26);}rotate.setBounds(10,232,310,26);action.setBounds(55,271,220,28);}
 };
 }
@@ -1006,7 +1007,8 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     captureDrag.label="REC";capturePlay.setButtonText(u8("▶"));
     captureDrag.onClick=[this]{
         if(processor.capturePlayback.engaged.load())return;
-        auto begin=[safe=juce::Component::SafePointer<StromscoreEditor>(this)]{if(safe&&!safe->processor.midiCapture.toggle())juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI REC",u8("Der Aufnahmespeicher konnte nicht vorbereitet werden. Der bisherige Take bleibt erhalten."));};
+        const juce::Component::SafePointer<StromscoreEditor> safe(this);
+        auto begin=[safe]{if(safe&&!safe->processor.midiCapture.toggle())juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI REC",u8("Der Aufnahmespeicher konnte nicht vorbereitet werden. Der bisherige Take bleibt erhalten."));};
         const auto mode=processor.midiCapture.mode.load();if(mode!=MidiCaptureSession::armed&&mode!=MidiCaptureSession::recording&&processor.midiCapture.take()){
             juce::AlertWindow::showAsync(juce::MessageBoxOptions{}.withIconType(juce::MessageBoxIconType::QuestionIcon).withTitle("MIDI REC").withMessage(u8("Eine neue Aufnahme vorbereiten? Der vorhandene Mitschnitt bleibt bis zum tatsächlichen Aufnahmebeginn erhalten.")).withButton("Neue Aufnahme").withButton("Abbrechen"),[begin](int result){if(result==1)begin();});
         }else begin();
