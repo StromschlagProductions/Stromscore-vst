@@ -1,0 +1,93 @@
+{
+  "run": {
+    "id": 49037191792,
+    "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792",
+    "head_sha": "afef77ccd21ae537d2552ee79de70a8bebae0bb6",
+    "status": "completed",
+    "conclusion": "success",
+    "run_attempt": 1
+  },
+  "required_jobs": [
+    {
+      "id": 150834750467,
+      "name": "sanitizer-build",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150834750467"
+    },
+    {
+      "id": 150834750725,
+      "name": "Processor ASan-UBSan",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150834750725"
+    },
+    {
+      "id": 150834750814,
+      "name": "Processor Release",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150834750814"
+    },
+    {
+      "id": 150835160676,
+      "name": "Sanitizer shard 4 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160676"
+    },
+    {
+      "id": 150835160707,
+      "name": "Sanitizer shard 2 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160707"
+    },
+    {
+      "id": 150835160721,
+      "name": "Sanitizer shard 7 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160721"
+    },
+    {
+      "id": 150835160738,
+      "name": "Sanitizer shard 1 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160738"
+    },
+    {
+      "id": 150835160748,
+      "name": "Sanitizer shard 6 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160748"
+    },
+    {
+      "id": 150835160759,
+      "name": "Sanitizer shard 3 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160759"
+    },
+    {
+      "id": 150835160761,
+      "name": "Sanitizer shard 5 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160761"
+    },
+    {
+      "id": 150835160928,
+      "name": "Sanitizer shard 8 of 8",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49037191792/job/150835160928"
+    }
+  ],
+  "core_case_count": 127,
+  "processor_release": 55,
+  "processor_asan_ubsan": 55,
+  "core_proof_reused_only_for_identical_inputs": true
+}
