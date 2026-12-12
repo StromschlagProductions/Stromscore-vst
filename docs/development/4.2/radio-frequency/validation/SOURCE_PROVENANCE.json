@@ -1,0 +1,12 @@
+{
+  "reference": "e942935",
+  "runtime_build_commit": "38851cb9112dbabba938da537ba055aa805f4e1a",
+  "unchanged_score_engine": true,
+  "unchanged_musical_data": true,
+  "source_changes": [
+    "Source/PluginEditor.cpp",
+    "Source/PluginProcessor.cpp",
+    "Source/RadioPerformance.h"
+  ],
+  "processor_changes": "Only RADIO state serialization/deserialization: styleFrequency property with fallback 0.5. Audio callback and serviceRadio unchanged."
+}

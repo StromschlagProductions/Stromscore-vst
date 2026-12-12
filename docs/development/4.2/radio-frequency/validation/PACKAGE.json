@@ -1,0 +1,19 @@
+{
+  "build_commit": "38851cb9112dbabba938da537ba055aa805f4e1a",
+  "run": 49023601265,
+  "tests": {
+    "name": "Win32-MSBuild",
+    "tests": "6",
+    "failures": "0",
+    "disabled": "0",
+    "skipped": "0",
+    "hostname": "runnervm97w80",
+    "time": "20",
+    "timestamp": "2026-12-12T20:47:09"
+  },
+  "sha256": "d1ca1a5791f0445c3dc38b2a8cb0a81fd8b99e63f28418e57c37bf91e8ae1063",
+  "native_sha256": "b3b4bcb7a1ba9c4f82b6c4dbb9835a450c62c83cf6cb3b978e0fd4a196d0c06b",
+  "packaged_native_matches_pluginval_input": true,
+  "guide_present": true,
+  "zip": "Stromscore-v4.2-DEV-38851cb-Windows-VST3.zip"
+}
