@@ -180,13 +180,13 @@ jobs:
         shell: pwsh
         run: |
           $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|MusicalPainterCorrections|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|RadioPerformance|PerformanceCapture|Processor(Radio|RadioGui|Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui|MusicalPainterGui))$'
-          if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(ProcessorMusicalPainterGui|ProcessorDrumGui|ProcessorCapture42Gui)$" }
+          if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(ProcessorMusicalPainterGui|ProcessorDrumGui|ProcessorCapture42Gui|ProcessorRadioGui|ProcessorRadio)$" }
           if ("${{ inputs.test_scope }}" -eq "capture42_targeted") { $filter = "^(RadioPerformance|PerformanceCapture|Processor(Radio|RadioGui|Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|Transport|CcOutput|Ownership|State|StylesV4))$" }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 3 } else { 95 }
+          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 5 } else { 95 }
           if ("${{ inputs.test_scope }}" -eq "capture42_targeted") { $expected = 15 }
           if (($inventory | ConvertFrom-Json).tests.Count -ne $expected) { throw "Unerwartete GUI-/DEV-Testanzahl" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
@@ -322,7 +322,15 @@ jobs:
 
       - name: ZIP packen
         shell: pwsh
-        run: Compress-Archive -Path "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3" -DestinationPath "$env:ZIP_NAME"
+        run: |
+          $bundle = "build/Stromscore_artefacts/Release/VST3/Stromscore.vst3"
+          if (Test-Path "docs/development/4.2/radio/BEDIENUNG.md") {
+            $help = "$bundle/Contents/Resources/RADIO"
+            New-Item -ItemType Directory -Force $help | Out-Null
+            Copy-Item "docs/development/4.2/radio/BEDIENUNG.md" "$help/"
+            if (Test-Path "dev-validation/radio-gui") { Copy-Item "dev-validation/radio-gui" "$help/screenshots" -Recurse }
+          }
+          Compress-Archive -Path $bundle -DestinationPath "$env:ZIP_NAME"
 
       - name: Installations-ZIP pruefen und Pruefsumme erzeugen
         run: python scripts/validate_release.py "${{ env.ZIP_NAME }}" "${{ env.STROMSCORE_VERSION }}"

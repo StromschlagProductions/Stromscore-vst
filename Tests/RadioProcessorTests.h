@@ -21,7 +21,7 @@ int radioProcessorTests(const juce::String& outdir){
   struct Row{long long sample;std::vector<uint8_t> bytes;};std::vector<Row> rows;
   for(int i=0;i<1500;++i){h.ppq=i*64/24000.;midi.clear();{NoCHeap c;NoAllocations guard;q->processBlock(audio,midi);}for(const auto event:midi)rows.push_back({i*64+event.samplePosition,{event.data,event.data+event.numBytes}});if(i%38==0)q->serviceRadio();CHECK(q->radio.active&&q->radio.style()==10);}
   h.playing=false;midi.clear();q->processBlock(audio,midi);for(const auto event:midi)rows.push_back({1500*64+event.samplePosition,{event.data,event.data+event.numBytes}});auto take=q->midiCapture.take();CHECK(take&&take->finished&&take->capturedEventsEnd-take->initialEvents==rows.size());for(size_t n=0;n<rows.size();++n){const auto& event=take->event(n+take->initialEvents);CHECK(std::llround(event.seconds*48000)==rows[n].sample);CHECK(rows[n].bytes==std::vector<uint8_t>(event.bytes.data(),event.bytes.data()+event.size));}
-  q->capturePlayback.toggle(take);h.playing=true;midi.clear();q->processBlock(audio,midi);const auto stopped=q->radio.point();q->serviceRadio();CHECK(q->radio.active&&q->radio.point().x==stopped.x);setParam(*q,"customUnruhe",.13f);CHECK(!q->radio.active);
+  q->capturePlayback.toggle(take);h.playing=false;midi.clear();q->processBlock(audio,midi);CHECK(q->capturePlayback.engaged.load());const auto stopped=q->radio.point();q->serviceRadio();CHECK(q->radio.active&&q->radio.point().x==stopped.x);setParam(*q,"customUnruhe",.13f);CHECK(!q->radio.active);
  }
  if(outdir.isEmpty())return 0;
  // Real sample-rate callback timings with active RADIO, outside-callback

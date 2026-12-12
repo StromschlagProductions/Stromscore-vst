@@ -4,11 +4,11 @@ int radioGuiTests(const juce::String& directory){
   StromscoreProcessor processor;std::unique_ptr<juce::AudioProcessorEditor> editor;std::vector<std::function<void()>> steps;size_t index=0;juce::String directory;std::shared_ptr<const stromscore::capture::Buffer> oldTake;
   juce::Component* find(const char* id){return drumFind(*editor,id);}
   juce::TextButton& button(const char* id){auto* b=dynamic_cast<juce::TextButton*>(find(id));CHECK(b);return *b;}
-  void shot(const juce::String& name){if(directory.isEmpty())return;juce::File folder(directory);CHECK(folder.createDirectory());auto out=folder.getChildFile(name+".png").createOutputStream();CHECK(out&&out->setPosition(0)&&out->truncate().wasOk());CHECK(juce::PNGImageFormat().writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*out));}
+  void shot(const juce::String& name){auto rendered=editor->createComponentSnapshot(editor->getLocalBounds());if(directory.isEmpty())return;juce::File folder(directory);CHECK(folder.createDirectory());auto out=folder.getChildFile(name+".png").createOutputStream();CHECK(out&&out->setPosition(0)&&out->truncate().wasOk());CHECK(juce::PNGImageFormat().writeImageToStream(rendered,*out));}
   Check(juce::String path):directory(path){processor.prepareToPlay(48000,128);editor.reset(processor.createEditor());editor->setVisible(true);
    for(int theme=0;theme<2;++theme){
     steps.push_back([this,theme]{processor.uiTheme=theme;button("radio-button").triggerClick();});steps.push_back([]{});
-    steps.push_back([this,theme]{CHECK(find("radio-control-0")&&find("radio-control-3"));shot("settings-"+juce::String(theme));button("radio-action").triggerClick();});steps.push_back([]{});
+    steps.push_back([this,theme]{CHECK(find("radio-control-0")&&find("radio-control-3"));shot("settings-"+juce::String(theme));auto* toggle=dynamic_cast<juce::ToggleButton*>(find("radio-rotate"));CHECK(toggle&&toggle->findColour(juce::ToggleButton::textColourId)==toggle->getLookAndFeel().findColour(juce::PopupMenu::textColourId));button("radio-action").triggerClick();});steps.push_back([]{});
     steps.push_back([this,theme]{CHECK(processor.radio.active&&button("radio-button").getToggleState());CHECK(!find("radio-action"));shot("active-"+juce::String(theme));button("radio-button").triggerClick();});steps.push_back([]{});
     steps.push_back([this]{CHECK(button("radio-action").getButtonText()=="RADIO STOPPEN");button("radio-action").triggerClick();});steps.push_back([]{});
     steps.push_back([this]{CHECK(!processor.radio.active&&!find("radio-action"));});
