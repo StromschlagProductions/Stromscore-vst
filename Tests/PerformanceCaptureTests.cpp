@@ -16,4 +16,5 @@ int main(){
  CHECK(!b.append(on,3,0,0,120));CHECK(!b.advance(1,48000,0));CHECK(!b.begin(0,4,4));
  Buffer contexts(1,1);CHECK(contexts.begin(120,4,4));CHECK(!contexts.context(80,4,4));CHECK(contexts.overflow);
  Buffer ending(4);CHECK(ending.begin(120,4,4));const uint8_t pedal[]={0xb2,64,127};CHECK(ending.append(on,3,0,48000,120));CHECK(ending.append(pedal,3,0,48000,120));CHECK(ending.advance(128,48000,120));{NoAllocations guard;ending.finish();}CHECK(ending.count==4&&ending.capturedEventsEnd==2);CHECK(ending.event(2).bytes[0]==0x82&&ending.event(3).bytes[1]==64&&ending.event(3).bytes[2]==0);ending.finish();CHECK(ending.count==4);CHECK(!ending.advance(1,48000,120)&&!ending.context(90,4,4));
+ for(uint8_t pedal:{uint8_t(64),uint8_t(66),uint8_t(69)}){Buffer heldPedal(4);CHECK(heldPedal.begin(120,4,4));const uint8_t control[]={0xb2,pedal,127};CHECK(heldPedal.append(on,3,0,48000,120));CHECK(heldPedal.append(control,3,0,48000,120));CHECK(heldPedal.append(off,3,0,48000,120));heldPedal.finish();CHECK(heldPedal.count==4&&heldPedal.event(3).bytes[1]==pedal&&heldPedal.event(3).bytes[2]==0);}
 }

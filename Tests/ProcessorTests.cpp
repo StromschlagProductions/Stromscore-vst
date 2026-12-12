@@ -258,6 +258,8 @@ int main(int argc,char** argv)
 
         // Early stop closes physical notes and sustain; a later run starts clean.
         player.toggle(take);out.clear();player.render(out,128,48000);player.toggle(take);out.clear();{NoAllocations guard;player.render(out,128,48000);}CHECK(!player.engaged);bool off=false;for(auto e:out)off|=e.getMessage().isNoteOff();CHECK(off);
+        // All three MIDI hold pedals must be released by an early playback stop.
+        for(int pedal:{64,66,69}){auto sustained=std::make_shared<stromscore::capture::Buffer>(4);CHECK(sustained->begin(120,4,4));const uint8_t held[]={0xb0,uint8_t(pedal),127};sustained->append(on,3,0,48000,120);sustained->append(held,3,0,48000,120);sustained->advance(48000,48000,120);sustained->finish();player.toggle(sustained);out.clear();player.render(out,128,48000);player.toggle(sustained);out.clear();player.render(out,128,48000);bool release=false;for(auto e:out){const auto m=e.getMessage();release|=m.isController()&&m.getControllerNumber()==pedal&&m.getControllerValue()==0;}CHECK(release);}
         // MIDI's 4-byte VLQ limit must also survive very long silent intervals.
         stromscore::capture::Buffer gap(4);CHECK(gap.begin(120,4,4));CHECK(gap.advance(2000000000,48000,120));CHECK(gap.append(on,3,0,48000,120));gap.finish();auto longFile=stromscore::capture::write(gap);auto longInput=longFile.createInputStream();juce::MidiFile longMidi;CHECK(longInput&&longMidi.readFrom(*longInput));CHECK(longMidi.getLastTimestamp()==std::llround(gap.quarter*30720));longInput.reset();longFile.deleteFile();
         return 0;

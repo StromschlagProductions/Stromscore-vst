@@ -19,13 +19,13 @@ class Buffer {
 public:
     static constexpr size_t defaultEvents=2*1024*1024;
     explicit Buffer(size_t events=defaultEvents,size_t contexts=65536)
-      : capacity(events), contextCapacity(contexts), events_(new Event[events+2064]), contexts_(new Context[contexts]) {}
+      : capacity(events), contextCapacity(contexts), events_(new Event[events+2096]), contexts_(new Context[contexts]) {}
     // These functions have one owner. Publication of a completed Buffer must
     // use release/acquire outside this class; no concurrent read while writing.
     bool begin(double bpm,int num,int den) noexcept {
         if(!std::isfinite(bpm)||bpm<=0||num<=0||den<=0)return false;
         count=contextsCount=initialEvents=capturedEventsEnd=0;quarter=seconds=0;overflow=finished=false;
-        for(auto& channel:held)channel.fill(false);sustain.fill(false);
+        for(auto& channel:held)channel.fill(false);for(auto& channel:pedals)channel.fill(false);
         return context(bpm,num,den);
     }
     bool context(double bpm,int num,int den) noexcept {
@@ -44,7 +44,7 @@ public:
         if(size==3){const int ch=data[0]&15,n=data[1]&127;
             if((data[0]&0xf0)==0x90)held[ch][n]=data[2]!=0;
             else if((data[0]&0xf0)==0x80)held[ch][n]=false;
-            else if((data[0]&0xf0)==0xb0){if(n==120||n==123)held[ch].fill(false);if(n==64)sustain[ch]=data[2]>=64;}}
+            else if((data[0]&0xf0)==0xb0){if(n==120||n==123)held[ch].fill(false);for(int p=0;p<3;++p)if(n==pedalCc[p])pedals[ch][p]=data[2]>=64;}}
         return true;
     }
     void finish() noexcept {
@@ -52,7 +52,7 @@ public:
         for(int ch=0;ch<16;++ch)for(int n=0;n<128;++n)if(held[ch][n]){
             auto& e=events_[count++];e.quarter=quarter;e.seconds=seconds;e.bytes={uint8_t(0x80+ch),uint8_t(n),0};e.size=3;held[ch][n]=false;
         }
-        for(int ch=0;ch<16;++ch)if(sustain[ch]){auto& e=events_[count++];e.quarter=quarter;e.seconds=seconds;e.bytes={uint8_t(0xb0+ch),64,0};e.size=3;sustain[ch]=false;}
+        for(int ch=0;ch<16;++ch)for(int p=0;p<3;++p)if(pedals[ch][p]){auto& e=events_[count++];e.quarter=quarter;e.seconds=seconds;e.bytes={uint8_t(0xb0+ch),pedalCc[p],0};e.size=3;pedals[ch][p]=false;}
     }
     bool advance(int samples,double sampleRate,double bpm) noexcept {
         if(finished||samples<0||!std::isfinite(sampleRate)||sampleRate<=0||!std::isfinite(bpm)||bpm<=0)return false;
@@ -66,7 +66,8 @@ public:
     const size_t capacity,contextCapacity;
 private:
     std::array<std::array<bool,128>,16> held{};
-    std::array<bool,16> sustain{};
+    static constexpr uint8_t pedalCc[3]={64,66,69};
+    std::array<std::array<bool,3>,16> pedals{};
     std::unique_ptr<Event[]> events_;
     std::unique_ptr<Context[]> contexts_;
 };

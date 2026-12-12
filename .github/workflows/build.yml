@@ -29,12 +29,12 @@ on:
       test_scope:
         description: "Pruefumfang (dev_targeted nur fuer DEV-Testbuilds)"
         type: choice
-        options: [full, dev_targeted, gui_only]
+        options: [full, dev_targeted, gui_only, capture42_targeted]
         default: full
 
 concurrency:
   group: >-
-    windows-vst3-${{ github.ref }}-${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || startsWith(github.event.head_commit.message, 'release: Stromscore ') }}
+    windows-vst3-${{ github.ref }}-${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || startsWith(github.event.head_commit.message, 'release: Stromscore ') }}-${{ inputs.capture42_check && inputs.test_scope || '' }}
   cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
 
 permissions:
@@ -47,7 +47,7 @@ jobs:
     timeout-minutes: 90
     env:
       RELEASE_COMMIT: ${{ github.event.head_commit.message }}
-      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && (inputs.test_scope == 'dev_targeted' || inputs.test_scope == 'gui_only') && !inputs.publish && github.ref != 'refs/heads/main' }}
+      TARGETED_DEV: ${{ github.event_name == 'workflow_dispatch' && (inputs.test_scope == 'dev_targeted' || inputs.test_scope == 'gui_only' || inputs.test_scope == 'capture42_targeted') && !inputs.publish && github.ref != 'refs/heads/main' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -129,12 +129,16 @@ jobs:
         run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests
 
       - name: DEV-Plugin und gezielte Funktionstests bauen
-        if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only'
+        if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only' && inputs.test_scope != 'capture42_targeted'
         run: >-
           cmake --build build --config Release --parallel 2 --target
           Stromscore_VST3 ProcessorTests PerformanceCaptureTests MusicalPainterTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
           MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests AmericanaTests QualityRevisionTests HarmonicSpanTests DrumTests
+
+      - name: Capture 4.2 DEV gezielt bauen
+        if: inputs.test_scope == 'capture42_targeted'
+        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests PerformanceCaptureTests
 
       - name: Gebaute VST3-Version pruefen
         shell: pwsh
@@ -166,11 +170,13 @@ jobs:
         run: |
           $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|MusicalPainterCorrections|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|PerformanceCapture|Processor(Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui|MusicalPainterGui))$'
           if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(ProcessorMusicalPainterGui|ProcessorDrumGui)$" }
+          if ("${{ inputs.test_scope }}" -eq "capture42_targeted") { $filter = "^(PerformanceCapture|Processor(Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|Transport|CcOutput|Ownership|State|StylesV4))$" }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
           $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 2 } else { 92 }
+          if ("${{ inputs.test_scope }}" -eq "capture42_targeted") { $expected = 12 }
           if (($inventory | ConvertFrom-Json).tests.Count -ne $expected) { throw "Unerwartete GUI-/DEV-Testanzahl" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
