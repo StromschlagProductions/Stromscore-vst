@@ -1,6 +1,6 @@
 # STROMSCORE – Audio Drama Underscore Inspirator
 
-**Version 4.1.** Elf Stilprofile und CUSTOM mit dem bewährten Basisorchester, Musical Morphing und optimierter Startplanung. [Release-Hinweise und Installation](docs/releases/4.1.md) · [Prüfung und Grenzen](docs/PRUEFUNG-4.1.md).
+**Version 4.2.** Elf Stilprofile und CUSTOM mit dem bewährten Basisorchester, Musical Morphing, erweitertem MIDI-Export, Performance-Mitschnitt und **STROMSCORE RADIO**. [Release-Hinweise und Installation](docs/releases/4.2.md) · [Prüfung und Grenzen](docs/PRUEFUNG-4.2.md).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dunkel.png">
@@ -25,7 +25,7 @@ klassischer Hörspiele. Daraus ist ein Vorrat an Wendungen entstanden: Akkordfol
 Melodien bekannter Stücke werden nicht nachgebaut. Das Ziel: Szenen so zu untermalen, wie ich es selbst tun würde, und das einfacher
 zu machen.
 
-**Stand:** Veröffentlichung 4.1 auf Basis des geprüften Startup-Performance-Stands a331219d. Bekannte Echtzeitgrenzen sind im Prüfbericht dokumentiert.
+**Stand:** Version 4.2 auf Basis des praktisch abgenommenen Produktstands 38851cb. Die musikalische Engine bleibt gegenüber dem abgenommenen 4.1-Stand erhalten; RADIO bedient vorhandene Parameter. Bekannte Echtzeitgrenzen sind im Prüfbericht dokumentiert.
 
 **⬇ Download (Windows · VST3):** https://github.com/StromschlagProductions/Stromscore-vst/releases/latest
 
@@ -34,6 +34,12 @@ schreiben und zu hören, wie Harmonie, Rhythmus und Dichte zusammenwirken. Ich b
 bin, auch wenn er manchmal umständlich war. STROMSCORE soll nur die technische Umsetzung im Alltag einfacher machen.*
 
 – Lars Eickstädt, Stromschlag Audio
+
+## MIDI und RADIO
+
+MIDI-Export für 1–4096 Takte wird im Hintergrund vorbereitet und per Drag-and-drop übernommen. **REC** zeichnet die tatsächliche endgültige MIDI-/CC-Ausgabe auf; fertige Takes lassen sich exportieren oder ohne Neuberechnung über die MIDI-Ausgänge abspielen. Die Aufnahme verändert weder Oktaven noch Instrumenteneinstellungen.
+
+**RADIO** erkundet das vorhandene Instrument selbstständig über XYZ und optional über automatische Stilwechsel. Geschwindigkeit, Verweildauer, maximale Intensität, maximale UNRUHE und Stilwechselhäufigkeit sind getrennt einstellbar. Manuelles Eingreifen übernimmt sofort. Die Einstellungen werden im Projekt gespeichert, RADIO startet nach dem Laden nicht automatisch. [RADIO-Anleitung](docs/development/4.2/radio/BEDIENUNG.md).
 
 ## Oberfläche
 
