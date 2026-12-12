@@ -1,0 +1,17 @@
+{
+  "reference": "68df0d9",
+  "build_commit": "e9429355985ef352301ecbf95bb551be10962b4c",
+  "source_tree": "1f9e3b6bd2cee7ca4b63a61dc26167a4c1d0b499",
+  "tests_tree": "1c277a051d4121951a849de770e1df7db0eebd16",
+  "data_tree": "6b82fea28c21f913ef27b4f8913b064efc9e0c93",
+  "reference_data_tree": "6b82fea28c21f913ef27b4f8913b064efc9e0c93",
+  "unchanged_score_engine": true,
+  "unchanged_processor_from_paired_windows_run": true,
+  "changed_source_files_against_reference": [
+    "Source/PluginEditor.cpp",
+    "Source/PluginEditor.h",
+    "Source/PluginProcessor.cpp",
+    "Source/PluginProcessor.h",
+    "Source/RadioPerformance.h"
+  ]
+}

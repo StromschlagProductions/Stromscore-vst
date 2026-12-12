@@ -42,6 +42,20 @@ Seltene Start-/Scheduling-Spitzen werden nicht verschwiegen: höchste gemessene 
 
 Die zusätzlichen 48 aktiven Windows-Startfenster des84e-Laufs (elf Stile und CUSTOM, 44,1/48 kHz, 64/128 Samples) haben keine Budgetüberschreitung; höchster erster Block und Gesamtmaximum 1135,9 µs. Einsekündige Startfenster sind ausdrücklich keine erschöpfende Langzeitmessung. Laufende Parameterbewegungen werden zusätzlich durch vorhandene dynamische Vergleichsfälle und die tatsächlichen langen RADIO-Läufe geprüft. Lokale Debug/O0-Zahlen mit zusätzlichen Ausreißern sind diagnostisch und werden nicht als Release-Leistung ausgegeben.
 
+## Endgültiger Windows-Build
+
+[Windows-Lauf 49015666311](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49015666311), Build-Commit **e9429355985ef352301ecbf95bb551be10962b4c**, vollständig erfolgreich. **6/6** abschließende gezielte Tests, erneute tatsächliche RADIO-Langläufe, pluginval **Strictness 8**, Release-Prüfer und Installationspaketprüfung bestanden. Die endgültigen Windows-Langläufe liefern dieselben Material-/Note-on-Zahlen wie die oben genannten abschließenden lokalen Läufe.
+
+Die abschließenden 48 aktiven Startfenster zeigen zwei Budgetüberschreitungen, ausschließlich im ersten kalten Herrmann-Block: 1539,9 µs bei 64/44,1 kHz und 1446,5 µs bei 64/48 kHz. Die Mittelwerte dieser Fälle liegen bei 5,90 beziehungsweise 5,58 µs; p99 bei 22,7 beziehungsweise 19,7 µs. Damit wird ausdrücklich keine Garantie ausreißerfreier Kaltstarts behauptet. Das bekannte musikalische Startlastthema bleibt erhalten; es wird im RADIO-Auftrag weder durch verzögerte Anfangsnoten verdeckt noch durch Änderungen der musikalischen Engine behandelt. Im übrigen aktiven Startfenster keine Budgetüberschreitungen. Die frühere 84e-Messung mit null Überschreitungen ist getrennt dokumentiert und wird nicht als Ergebnis des endgültigen Builds ausgegeben.
+
+Installations-ZIP: `download/Stromscore-v4.2-DEV-e942935-Windows-VST3.zip`.
+
+SHA256: `e35d526960ecf92877894fbf7445db427b61cdc5a9a6c54bc2fd57af702f7790`.
+
+Das heruntergeladene GitHub-Artefakt wurde gegen seinen API-Digest und CRC geprüft, anschließend das enthaltene Installations-ZIP gegen seine mitgelieferte SHA256, Windows-AMD64-PE-Kennung, VST3-Version 4.2 und sichere Archivstruktur. Die native Binärdatei im finalen Paket ist byteidentisch mit dem in diesem Lauf von pluginval geprüften VST3. Native SHA256: `5b6a04ae5fd11486d1768c02ba31991f2557c363d60458133605f0eb743196fb`. Deutsche RADIO-Anleitung mit korrigierter Stil-Begrifflichkeit und sieben tatsächliche Windows-GUI-Screenshots liegen zusätzlich im Paket unter `Stromscore.vst3/Contents/Resources/RADIO/`.
+
+Prüfprotokolle: validation/windows-final-e942935.zip, windows-pluginval-e942935.zip, windows-e942935.log.gz, FINAL_WINDOWS_SUMMARY.json. Die Dateien werden auf dem Entwicklungsbranch dauerhaft gesichert; der direkte Download wird nach Push nochmals anonym verifiziert.
+
 ## Grenzen und Hörabnahme
 
 RADIO gewichtet die Erkundung, erzwingt jedoch keine bestimmte Wendung und garantiert keine Vollständigkeit des Katalogs. Instrumentenverfügbarkeit, Mute/Solo, eigene Einstellungen und das Wechselraster gelten weiterhin. CUSTOM verwendet seine bestehende zusätzliche relative UNRUHE-Steuerung; eine RADIO-Grenze verändert nicht die im gemerkten Material bereits enthaltene Spannung. Erläuterung in BEDIENUNG.md.
