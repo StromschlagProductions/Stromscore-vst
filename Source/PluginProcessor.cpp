@@ -6,6 +6,7 @@
 namespace
 {
 thread_local const StromscoreProcessor* publishingMidiAxes = nullptr;
+thread_local const StromscoreProcessor* publishingRadio = nullptr;
 juce::String u8 (const char* s) { return juce::String (juce::CharPointer_UTF8 (s)); }
 
 void mergeDrumEvents(stromscore::drums::MidiMerge& owners,const juce::MidiBuffer& music,
@@ -226,6 +227,7 @@ StromscoreProcessor::StromscoreProcessor()
     : AudioProcessor (BusesProperties().withOutput ("Output", juce::AudioChannelSet::stereo(), true)),
       apvts (*this, nullptr, "STROMSCORE", createLayout())
 {
+    apvts.addParameterListener("komponist",this);apvts.addParameterListener("customUnruhe",this);
     apvts.addParameterListener ("fahrt", this);
     apvts.addParameterListener ("fahrtX", this); apvts.addParameterListener ("fahrtY", this);
     for (int kind = 0; kind < 2; ++kind)
@@ -332,7 +334,8 @@ void StromscoreProcessor::reset()
 stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64_t* pointIdentity,uint64_t* fieldRevision) const
 {
     stromscore::Settings s;if(fieldIndex)*fieldIndex=-1;if(pointIdentity)*pointIdentity=0;if(fieldRevision)*fieldRevision=0;
-    const int requestedProfile=juce::roundToInt(pProfile->load());
+    const float overrideProfile=radioOverrides[4].load();
+    const int requestedProfile=juce::roundToInt(overrideProfile>=0?overrideProfile:pProfile->load());
     const auto* profile=stromscore::composition::findProfile(static_cast<stromscore::composition::ProfileId>(requestedProfile));
     stromscore::selectStyle(s,profile?profile->id:requestedProfile==stromscore::composition::customStyleIndex?stromscore::composition::ProfileId::xmas:stromscore::composition::ProfileId::neutral);
     s.customField=requestedProfile==stromscore::composition::customStyleIndex;
@@ -353,7 +356,7 @@ stromscore::Settings StromscoreProcessor::currentSettings(int* fieldIndex,uint64
     if (s.meterDen != 1 && s.meterDen != 2 && s.meterDen != 4 && s.meterDen != 8 && s.meterDen != 16) s.meterDen = 4;
     s.swing = pSwing->load();
     s.density=pDensity->load();
-    s.customUnrest=pCustomUnrest->load();
+    const float overrideUnrest=radioOverrides[3].load();s.customUnrest=overrideUnrest>=0?overrideUnrest:pCustomUnrest->load();
     s.automaticDevelopment=automaticMaterial.load(std::memory_order_relaxed);
     for (int i = 0; i < stromscore::kNumLayers; ++i)
     {
@@ -466,6 +469,7 @@ void StromscoreProcessor::handleControllers (const juce::MidiBuffer& incoming)
     for (int a = 0; a < 3; ++a)
         if (last[a] >= 0.0f)
         {
+            if(radio.active.load(std::memory_order_relaxed))radio.stop();
             axisLive[a].store (last[a]);
             pendingMidiAxis[a].store (last[a]); // GUI/host publication is deferred; no listener locks in audio processing.
         }
@@ -572,6 +576,7 @@ void StromscoreProcessor::processBlock (juce::AudioBuffer<float>& audio, juce::M
             if (auto bpm = pos->getBpm()) { t.bpm = *bpm; hostBpm = *bpm; }
             if (auto sig = pos->getTimeSignature()) { hostMeter.store (((unsigned) juce::jlimit (1, 16, sig->numerator) << 16) | (unsigned) sig->denominator); }
         }
+    if(radio.active.load(std::memory_order_relaxed)&&t.playing)radio.quarters.store(radio.quarters.load(std::memory_order_relaxed)+audio.getNumSamples()*t.bpm/(60.*t.sampleRate),std::memory_order_release);
     replayRelease.clear();
     if(capturePlayback.active()){
         if(t.playing){capturePlayback.stop(replayRelease);restorePlaybackControllers(replayRelease,0);}
@@ -870,6 +875,7 @@ void StromscoreProcessor::passThrough (const juce::MidiBuffer& incoming, juce::M
 StromscoreProcessor::~StromscoreProcessor()
 {
     stopTimer();setLiveEnabled(false);
+    apvts.removeParameterListener("komponist",this);apvts.removeParameterListener("customUnruhe",this);
     apvts.removeParameterListener ("fahrt", this);
     apvts.removeParameterListener ("fahrtX", this); apvts.removeParameterListener ("fahrtY", this);
     for (auto* id : kAxisIds) apvts.removeParameterListener (id, this);
@@ -878,6 +884,13 @@ StromscoreProcessor::~StromscoreProcessor()
 // Fahrt aus (Knopf oder Automation) waehrend die Musik faehrt: die Position des klingenden Punkts wird zu A
 void StromscoreProcessor::parameterChanged (const juce::String& id, float value)
 {
+    const bool own=publishingRadio==this;
+    if(own&&!radio.active.load(std::memory_order_acquire))return;
+    if(!own&&(radio.active.load(std::memory_order_relaxed)||radioPublishing.load())){
+        const char* ids[]={"faerbung","intensitaet","unruhe","customUnruhe","komponist"};for(int i=0;i<5;++i)if(id==ids[i])radioOverrides[i].store(value,std::memory_order_release);
+        radio.stop();
+    }
+    if(id=="komponist"||id=="customUnruhe")return;
     for (int a = 0; a < 3; ++a)
         if (id == kAxisIds[a])
         {
@@ -900,6 +913,9 @@ void StromscoreProcessor::parameterChanged (const juce::String& id, float value)
 
 void StromscoreProcessor::serviceDrive()
 {
+    const char* radioIds[]={"faerbung","intensitaet","unruhe","customUnruhe","komponist"};
+    for(int i=0;i<5;++i){const float v=radioOverrides[i].load(std::memory_order_acquire);if(v<0)continue;const auto* old=publishingRadio;publishingRadio=this;auto* p=apvts.getParameter(radioIds[i]);p->setValueNotifyingHost(p->convertTo0to1(v));publishingRadio=old;float expected=v;radioOverrides[i].compare_exchange_strong(expected,-1.f);}
+
     for (int a = 0; a < 3; ++a)
     {
         const float value = pendingMidiAxis[a].exchange (-1.0f);
@@ -925,6 +941,7 @@ void StromscoreProcessor::markTargetSet (bool visible)
 
 void StromscoreProcessor::beginManualPosition()
 {
+    radio.stop();
     inHandOver.store (true);
     if (pDrive->load() >= 0.5f)
     {
@@ -1010,6 +1027,7 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
 void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 {
     auto state = apvts.copyState();
+    const auto rc=radio.config();juce::ValueTree rt("RADIO");rt.setProperty("speed",rc.speed,nullptr);rt.setProperty("dwell",rc.dwell,nullptr);rt.setProperty("maxY",rc.maxY,nullptr);rt.setProperty("maxZ",rc.maxZ,nullptr);rt.setProperty("rotate",rc.rotate,nullptr);auto oldRadio=state.getChildWithName("RADIO");if(oldRadio.isValid())state.removeChild(oldRadio,nullptr);state.addChild(rt,-1,nullptr);
     state.setProperty("styleSchema",6,nullptr);
     state.setProperty("customJam",customJam.load(),nullptr);
     auto oldCustom=state.getChildWithName("CUSTOM_LIBRARY");if(oldCustom.isValid())state.removeChild(oldCustom,nullptr);
@@ -1049,11 +1067,13 @@ void StromscoreProcessor::getStateInformation (juce::MemoryBlock& destData)
 
 void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes)
 {
+    radio.stop();for(auto& value:radioOverrides)value.store(-1.f);
     if (auto xml = getXmlFromBinary (data, sizeInBytes))
     {
         auto state = juce::ValueTree::fromXml (*xml);
         if (state.isValid() && state.hasType (apvts.state.getType()))
         {
+            const auto rt=state.getChildWithName("RADIO");radio.configure({float(rt.getProperty("speed",.3f)),float(rt.getProperty("dwell",.65f)),float(rt.getProperty("maxY",.8f)),float(rt.getProperty("maxZ",.25f)),bool(rt.getProperty("rotate",false))});
             const auto customTree=state.getChildWithName("CUSTOM_LIBRARY");
             stromscore::customstyle::Library library;juce::String customError;
             if(customTree.isValid()&&!stromscore::customstyle::libraryFromState(customTree,library,customError)){
@@ -1269,3 +1289,35 @@ juce::File StromscoreProcessor::renderMidiSnapshot(const MidiExportSnapshot& sna
 #include "CustomStyleProcessor.inc"
 
 #include "LiveProcessor.inc"
+
+// RADIO only operates existing controls on the message thread. No musical planner.
+bool StromscoreProcessor::startRadio(juce::String& error){
+ serviceDrive();
+ if(pDrive->load()>=.5f){error=u8("RADIO und FAHRT können das Feld nicht gleichzeitig steuern. Bitte FAHRT selbst ausschalten; ihre Einstellungen bleiben erhalten.");return false;}
+ if(capturePlayback.engaged.load()){error=u8("Bitte zuerst die Mitschnitt-Wiedergabe beenden.");return false;}
+ const auto s=currentSettings();radio.start({s.x,s.y,s.customField?s.customUnrest:s.z},juce::roundToInt(pProfile->load()),uint64_t(juce::Random::getSystemRandom().nextInt64()));radioAnchorStyle=-1;prepareRadioAnchors();return true;
+}
+void StromscoreProcessor::prepareRadioAnchors(){
+ const auto s=currentSettings();std::vector<stromscore::radio::Anchor> points;
+ if(s.customField){const auto lib=customLibrary();for(const auto& p:lib.fields[size_t(lib.active)].points)points.push_back({p.x,p.y,-1,-1});}
+ else {for(int i=0;i<stromscore::wendungCount(s.genre,s.profile);++i){const auto& w=stromscore::wendungAt(s.genre,i,s.profile);points.push_back({w.x,w.y,i,-1});}
+  int connection=0;for(const auto& a:stromscore::composition::morphing::applications){if(a.profile!=s.profile)continue;const auto from=stromscore::wendungIndex(s.genre,a.from,s.profile),to=stromscore::wendungIndex(s.genre,a.to,s.profile);if(from<0||to<0)continue;const auto& x=stromscore::wendungAt(s.genre,from,s.profile);const auto& y=stromscore::wendungAt(s.genre,to,s.profile);for(float t:{0.f,.25f,.5f,.75f,1.f})points.push_back({x.x+(y.x-x.x)*t,x.y+(y.y-x.y)*t,-1,connection});++connection;}
+ }
+ for(float x:{0.f,.5f,1.f})for(float y:{0.f,.5f,1.f})points.push_back({x,y,-1,-1});
+ radio.setAnchors(std::move(points));radioAnchorStyle=juce::roundToInt(pProfile->load());radioFieldRevision=customRevision.load();
+}
+void StromscoreProcessor::serviceRadio(){
+ if(!radio.active.load())return;
+ if(pDrive->load()>=.5f){radio.stop();return;}
+ if(capturePlayback.engaged.load()||!hostPlaying.load()){radio.lastQuarter=radio.quarters.load();return;}
+ const double q=radio.quarters.load(std::memory_order_acquire),delta=q-radio.lastQuarter;radio.lastQuarter=q;if(delta<=0)return;
+ if(radioAnchorStyle!=juce::roundToInt(pProfile->load())||radioFieldRevision!=customRevision.load())prepareRadioAnchors();
+ const auto s=currentSettings();const double bar=std::max(.25,s.meterNum*4./s.meterDen);
+ const bool boundary=(sceneBar.load()>=0&&sceneBar.load()%8==0&&chordProgress.load()<.15f);
+ const auto* previous=publishingRadio;publishingRadio=this;radioPublishing=true;
+ if(radio.advance(delta/bar,profileInUse.load()==static_cast<int>(s.profile)?wendung.load():-1,boundary)&&radio.active.load()){auto* p=apvts.getParameter("komponist");p->setValueNotifyingHost(p->convertTo0to1(float(radio.style())));prepareRadioAnchors();}
+ const auto point=radio.point();const bool custom=juce::roundToInt(pProfile->load())==stromscore::composition::customStyleIndex;
+ const char* ids[]={"faerbung","intensitaet",custom?"customUnruhe":"unruhe"};const float values[]={point.x,point.y,point.z};
+ for(int i=0;i<3&&radio.active.load();++i){auto* p=apvts.getParameter(ids[i]);const auto v=p->convertTo0to1(values[i]);if(std::abs(v-p->getValue())>1.e-5f)p->setValueNotifyingHost(v);}
+ radioPublishing=false;publishingRadio=previous;
+}

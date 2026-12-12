@@ -1,7 +1,7 @@
 """Paired actual-processor checks. No filtering, sorting or MIDI tolerance."""
 import argparse,subprocess,os,json,hashlib,time
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('baseline');p.add_argument('current');p.add_argument('output');p.add_argument('--field',required=True);p.add_argument('--repeats',type=int,default=3);p.add_argument('--start-style',type=int,default=0);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('baseline');p.add_argument('current');p.add_argument('output');p.add_argument('--field',required=True);p.add_argument('--repeats',type=int,default=3);p.add_argument('--reference',default='e7748438c');p.add_argument('--start-style',type=int,default=0);a=p.parse_args()
 out=Path(a.output).resolve();out.mkdir(parents=True,exist_ok=True)
 rows=json.loads((out/'RESULTS.json').read_text())['comparisons'] if a.start_style else [];exports=[]
 def case(style,path,block,sr,bars,repeat):
@@ -29,7 +29,7 @@ for style in range(a.start_style,12):
         for block in (64,128):
             for repeat in range(a.repeats):case(style,0,block,sr,1,repeat)
 case(4,6,128,48000,75,0)
-(out/'RESULTS.json').write_text(json.dumps({'complete':True,'reference':'e7748438c','all_ordered_bytes_equal':True,'comparisons':rows},indent=2)+'\n')
+(out/'RESULTS.json').write_text(json.dumps({'complete':True,'reference':a.reference,'all_ordered_bytes_equal':True,'comparisons':rows},indent=2)+'\n')
 
 for style in range(12):
     for variant in range(3):

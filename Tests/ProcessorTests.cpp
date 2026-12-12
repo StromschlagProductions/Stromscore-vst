@@ -243,10 +243,14 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "TransportProcessorTests.h"
 #include "TooltipPreferenceTests.h"
 #include "Capture42GuiTests.h"
+#include "RadioProcessorTests.h"
+#include "RadioGuiTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--radio-gui")return radioGuiTests(argc>2?argv[2]:juce::String(juce::SystemStats::getEnvironmentVariable("STROMSCORE_RADIO_GUI","")));
+    if(argc>=2&&std::string(argv[1])=="--radio")return radioProcessorTests(argc>2?argv[2]:"");
     if(argc>=2&&std::string(argv[1])=="--capture42-gui")return capture42GuiTests(argc>2?argv[2]:"");
     if(argc==2&&std::string(argv[1])=="--capture42-file"){
         auto take=std::make_shared<stromscore::capture::Buffer>(32);CHECK(take->begin(120,4,4));

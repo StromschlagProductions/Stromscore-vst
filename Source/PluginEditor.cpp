@@ -44,6 +44,20 @@ struct StromscoreEditor::MidiExportJob : juce::Thread,private juce::Timer {
     }
 };
 
+namespace {
+class RadioPanel final:public juce::Component {
+ StromscoreProcessor& processor;juce::Slider controls[4];juce::Label labels[4];juce::ToggleButton rotate;juce::TextButton action;std::function<void()> done;
+public:
+ RadioPanel(StromscoreProcessor& p,std::function<void()> close):processor(p),done(std::move(close)){
+  const auto cfg=p.radio.config();const float values[]={cfg.speed,cfg.dwell,cfg.maxY,cfg.maxZ};const char* names[]={"Geschwindigkeit","Verweildauer","Maximale Intensität","Maximale UNRUHE"};
+  for(int n=0;n<4;++n){labels[n].setText(juce::String::fromUTF8(names[n]),juce::dontSendNotification);addAndMakeVisible(labels[n]);auto& c=controls[n];c.setRange(0,100,1);c.setSliderStyle(juce::Slider::LinearHorizontal);c.setTextBoxStyle(juce::Slider::TextBoxRight,false,60,24);c.setTextValueSuffix(" %");c.setValue(values[n]*100,juce::dontSendNotification);c.setComponentID("radio-control-"+juce::String(n));addAndMakeVisible(c);c.onValueChange=[this]{auto cfg=processor.radio.config();cfg.speed=float(controls[0].getValue()/100);cfg.dwell=float(controls[1].getValue()/100);cfg.maxY=float(controls[2].getValue()/100);cfg.maxZ=float(controls[3].getValue()/100);processor.radio.configure(cfg);processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));};}
+  rotate.setButtonText(juce::String::fromUTF8("Zufällige Spielartwechsel erlauben"));rotate.setToggleState(cfg.rotate,juce::dontSendNotification);rotate.onClick=[this]{processor.radio.rotate=rotate.getToggleState();processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));};addAndMakeVisible(rotate);
+  action.setButtonText(p.radio.active.load()?"RADIO STOPPEN":"RADIO STARTEN");action.setComponentID("radio-action");action.onClick=[this]{if(processor.radio.active.load())processor.radio.stop();else{juce::String error;if(!processor.startRadio(error)){juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::InfoIcon,"RADIO",error);return;}}if(done)done();};addAndMakeVisible(action);setSize(330,310);
+ }
+ void resized()override{for(int i=0;i<4;++i){labels[i].setBounds(10,8+i*55,310,22);controls[i].setBounds(10,30+i*55,310,26);}rotate.setBounds(10,232,310,26);action.setBounds(55,271,220,28);}
+};
+}
+
 namespace
 {
 juce::String u8 (const char* s) { return juce::String (juce::CharPointer_UTF8 (s)); }
@@ -968,6 +982,9 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
         pad.repaint();
     };
 
+    content.addAndMakeVisible(radioButton);radioButton.setComponentID("radio-button");radioButton.setColour(juce::TextButton::buttonOnColourId,juce::Colours::forestgreen);
+    radioButton.setTooltip(u8("RADIO: vorhandenes Instrument automatisch erkunden. XY oder UNRUHE manuell bewegen: sofort übernehmen. Einstellungen öffnen/Start/Stop."));
+    radioButton.onClick=[this]{juce::Component::SafePointer<StromscoreEditor> safe(this);showOwnedCallout(std::make_unique<RadioPanel>(processor,[safe]{juce::MessageManager::callAsync([safe]{if(safe)safe->closeOwnedCallout();});}),radioButton.getBounds());};
     // MIDI herausziehen
     midiDrag.setComponentID("midi-export");
     midiDrag.startRender=[this]{
@@ -987,7 +1004,13 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     };
     captureDrag.setComponentID("capture-rec");capturePlay.setComponentID("capture-play");
     captureDrag.label="REC";capturePlay.setButtonText(u8("▶"));
-    captureDrag.onClick=[this]{if(!processor.capturePlayback.engaged.load()&&!processor.midiCapture.toggle())juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI REC",u8("Der Aufnahmespeicher konnte nicht vorbereitet werden. Der bisherige Take bleibt erhalten."));};
+    captureDrag.onClick=[this]{
+        if(processor.capturePlayback.engaged.load())return;
+        auto begin=[safe=juce::Component::SafePointer<StromscoreEditor>(this)]{if(safe&&!safe->processor.midiCapture.toggle())juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI REC",u8("Der Aufnahmespeicher konnte nicht vorbereitet werden. Der bisherige Take bleibt erhalten."));};
+        const auto mode=processor.midiCapture.mode.load();if(mode!=MidiCaptureSession::armed&&mode!=MidiCaptureSession::recording&&processor.midiCapture.take()){
+            juce::AlertWindow::showAsync(juce::MessageBoxOptions{}.withIconType(juce::MessageBoxIconType::QuestionIcon).withTitle("MIDI REC").withMessage(u8("Eine neue Aufnahme vorbereiten? Der vorhandene Mitschnitt bleibt bis zum tatsächlichen Aufnahmebeginn erhalten.")).withButton("Neue Aufnahme").withButton("Abbrechen"),[begin](int result){if(result==1)begin();});
+        }else begin();
+    };
     captureDrag.startRender=[this]{
         if(midiExportJob&&midiExportJob->isThreadRunning())return;
         auto take=processor.midiCapture.take();if(!take)return;
@@ -1602,11 +1625,12 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    radioButton.setToggleState(processor.radio.active.load(),juce::dontSendNotification);
     if(displayedExportBars!=processor.exportBars.load()){++midiDrag.generation;midiDrag.readyFile=juce::File{};updateMidiLabel();}
     const auto captureMode=processor.midiCapture.mode.load(std::memory_order_acquire);
     auto take=processor.midiCapture.take();
     if(lastCapture!=take.get()){lastCapture=take.get();captureDrag.readyFile=juce::File{};++captureDrag.generation;}
-    captureDrag.accent=captureMode==MidiCaptureSession::armed||captureMode==MidiCaptureSession::recording?juce::Colours::orangered:theme.accent;
+    captureDrag.accent=captureMode==MidiCaptureSession::armed||captureMode==MidiCaptureSession::recording?theme.accent:take?juce::Colours::forestgreen:theme.accent;
     if(captureMode==MidiCaptureSession::armed)captureDrag.label=u8("● REC");
     else if(captureMode==MidiCaptureSession::recording)captureDrag.label=u8("■ REC");
     else if(take){const int seconds=int(take->seconds);captureDrag.label=(captureMode==MidiCaptureSession::full?"!":"")+juce::String(seconds/60)+":"+juce::String(seconds%60).paddedLeft('0',2);}
@@ -2001,6 +2025,7 @@ void StromscoreEditor::resized()
     const int ccX = std::max (juce::roundToInt (subtitleEnd() + 12.0f + kSymbolW + 14.0f), w - 150 - 8 - 150);
     ccButton.setBounds (ccX, 18, w - 150 - 8 - ccX, 28);
     drumButton.setBounds(ccX-134,18,126,28);
+    radioButton.setBounds(ccX-232,18,90,28);
     helpScroll.setBounds (12, 76, w - 24, height - 88);
     helpText.setWidth (helpScroll.getMaximumVisibleWidth());
 

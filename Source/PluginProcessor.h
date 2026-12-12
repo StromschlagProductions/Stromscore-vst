@@ -8,6 +8,7 @@
 #include "CapturePlayback.h"
 #include "CustomStyleLibrary.h"
 #include "LiveBridge.h"
+#include "RadioPerformance.h"
 #include <bitset>
 
 class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProcessorValueTreeState::Listener, private juce::Timer
@@ -15,6 +16,9 @@ class StromscoreProcessor : public juce::AudioProcessor, private juce::AudioProc
 public:
     StromscoreProcessor();
     ~StromscoreProcessor() override;
+    stromscore::radio::Performance radio;
+    bool startRadio(juce::String& error);
+    void serviceRadio();
     void serviceDrive();   // Fahrt: Ankunft bei B oder Abbruch -> der klingende Punkt wird zu A (laeuft im Timer, im Test von Hand)
 
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
@@ -190,7 +194,7 @@ private:
     mutable juce::CriticalSection customErrorLock;juce::String customErrorText;
     void observeCustom(const stromscore::Generator&,const stromscore::Settings&);
     void parameterChanged (const juce::String& id, float value) override;
-    void timerCallback() override { serviceDrive();serviceLive(); }
+    void timerCallback() override { serviceDrive();serviceLive();serviceRadio(); }
     std::unique_ptr<stromscore::live::Bridge> liveBridge;
     std::atomic<bool> liveCapture{false};
     std::atomic<uint64_t> liveGeneration{0};
@@ -253,6 +257,10 @@ private:
     stromscore::Preview preview;
     stromscore::EventList events;
     bool wasBypassed = false;
+    std::atomic<bool> radioPublishing{false};
+    std::atomic<float> radioOverrides[5]{{-1},{-1},{-1},{-1},{-1}};
+    int radioAnchorStyle=-1;uint64_t radioFieldRevision=0;
+    void prepareRadioAnchors();
     double currentRate = 48000.0;
     std::atomic<unsigned> hostMeter { (4u << 16) | 4u };
     // Was gerade klingt (unabhaengig von der Engine): damit nach Stopp, Reset oder Bypass nie eine Note haengen bleibt
