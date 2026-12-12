@@ -969,6 +969,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     };
 
     // MIDI herausziehen
+    midiDrag.setComponentID("midi-export");
     midiDrag.startRender=[this]{
         if(midiExportJob&&midiExportJob->isThreadRunning())return;
         midiExportJob=std::make_unique<MidiExportJob>(processor.midiExportSnapshot(),processor.exportBars.load(),midiDrag);
@@ -1517,7 +1518,7 @@ void StromscoreEditor::updateRangeButtons()
 
 void StromscoreEditor::updateMidiLabel()
 {
-    const int bars = processor.exportBars.load();
+    const int bars = processor.exportBars.load();displayedExportBars=bars;
     midiDrag.label = "MIDI " + juce::String (bars)+(midiDrag.readyFile.existsAsFile()?u8(" ✓"):juce::String{});
     midiDrag.setTooltip (u8 ("Auf die DAW ziehen: neue Szene ab Takt 1, ") + juce::String (bars) + u8 (" Takte als MIDI-Datei mit den aktuellen Einstellungen, ohne frühere oder zukünftige Host-Automation. Eine Spur je Kanal; stumme Ebenen bleiben leer. Klick: 1 bis 4096 Takte eingeben und mit Enter bestätigen. Ziehen: Export im Hintergrund vorbereiten; nach dem Häkchen erneut in die DAW ziehen. Der vorbereitete Export bleibt ein Snapshot seiner damaligen Einstellungen. Ein neuer Klick bereitet einen neuen Export vor."));
     midiDrag.repaint();
@@ -1601,6 +1602,7 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    if(displayedExportBars!=processor.exportBars.load()){++midiDrag.generation;midiDrag.readyFile=juce::File{};updateMidiLabel();}
     const auto captureMode=processor.midiCapture.mode.load(std::memory_order_acquire);
     auto take=processor.midiCapture.take();
     if(lastCapture!=take.get()){lastCapture=take.get();captureDrag.readyFile=juce::File{};++captureDrag.generation;}

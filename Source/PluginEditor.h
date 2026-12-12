@@ -502,6 +502,7 @@ private:
     std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;
     juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, harmonyLockButton;
     MidiDragBox midiDrag,captureDrag;
+    int displayedExportBars=-1;
     CapturePlayButton capturePlay;
     const stromscore::capture::Buffer* lastCapture=nullptr;
     const stromscore::capture::Buffer* warnedFullCapture=nullptr;
