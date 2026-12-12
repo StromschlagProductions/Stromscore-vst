@@ -1,0 +1,42 @@
+{
+  "complete": false,
+  "groups": [
+    {
+      "archive": "Sanitizer-results-1-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 16,
+      "failures": 0
+    },
+    {
+      "archive": "Sanitizer-results-2-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 16,
+      "failures": 0
+    },
+    {
+      "archive": "Sanitizer-results-3-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 16,
+      "failures": 0
+    },
+    {
+      "archive": "Sanitizer-results-5-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 16,
+      "failures": 0
+    },
+    {
+      "archive": "Sanitizer-results-6-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 16,
+      "failures": 0
+    },
+    {
+      "archive": "Sanitizer-results-7-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 16,
+      "failures": 0
+    },
+    {
+      "archive": "Sanitizer-results-8-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+      "tests": 15,
+      "failures": 0
+    }
+  ],
+  "passed": 111,
+  "expected": 127
+}
