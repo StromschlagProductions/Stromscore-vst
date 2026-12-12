@@ -37,7 +37,7 @@ Direkt unter „Automatische Stilwechsel erlauben“ liegt die Stilwechselhäufi
 | 75 % | 16–32 Takte |
 | 100 % | 8–16 Takte |
 
-Zwischenwerte werden kontinuierlich exponentiell interpoliert. Die Zeitpunkte variieren und orientieren sich am vorhandenen Acht-Takt-Phrasenraster. Beginnt RADIO mitten in einer Phrase oder ist die passende Grenze noch nicht erreicht, erfolgt der Wechsel an der nächsten geeigneten Phrasengrenze; deshalb sind die Bereiche musikalische Zielzeiten, keine harten Transportfristen. Auch bei 100 % werden unterschiedliche Wartezeiten gewählt.
+Zwischenwerte werden kontinuierlich exponentiell interpoliert. Die Zeitpunkte variieren und orientieren sich am vorhandenen Acht-Takt-Phrasenraster. Bei Zwischenwerten wird die gewählte Zielzeit auf die nächste Phrasendauer gerundet (höchstens vier Takte Unterschied), damit etwa 99 % nicht starr auf einen einzigen Abstand zusammenfallen. Beginnt RADIO mitten in einer Phrase oder ist die passende Grenze noch nicht erreicht, erfolgt der Wechsel an der nächsten geeigneten Phrasengrenze; deshalb sind die Bereiche musikalische Zielzeiten, keine harten Transportfristen. Auch bei 100 % werden unterschiedliche Wartezeiten gewählt.
 
 Änderungen während RADIO wirken auf die bereits laufende Wartezeit. Ist sie nach einer Erhöhung der Häufigkeit bereits abgelaufen, wechselt der Stil an der nächsten geeigneten Grenze. Erkundungsgedächtnis, XY-/UNRUHE-Entwicklung und laufende Musik werden nicht zurückgesetzt. Geschwindigkeit und Verweildauer bleiben unabhängig. CUSTOM bleibt von der Rotation ausgeschlossen.
 

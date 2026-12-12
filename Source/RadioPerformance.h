@@ -59,7 +59,7 @@ private:
  double time=0,elapsed=0,duration=0,zElapsed=0,zDuration=1,styleTime=0,rotationAfter=64,rotationUnit=.5;float lastFrequency=.5f;
  // Prefer the existing eight-bar phrase grid without collapsing 8–16 bars
  // to always sixteen. Retain the same sampled fraction on live edits.
- double styleInterval(float f)const{const double low=minimumStyleBars(f);return std::clamp(std::round(low*(1+rotationUnit)/8.)*8.,std::ceil(low/8.)*8.,std::floor(low*2/8.)*8.);}
+ double styleInterval(float f)const{const double low=minimumStyleBars(f);return std::round(low*(1+rotationUnit)/8.)*8.;}
  double random(){rng^=rng>>12;rng^=rng<<25;rng^=rng>>27;return ((rng*2685821657736338717ULL)>>11)*(1.0/9007199254740992.0);}
  static size_t bin(float x,float y,float max){const int a=std::clamp(int(x*5),0,4),b=std::clamp(int(y/std::max(.01f,max)*5),0,4);return size_t(b*5+a);}
  void choose(Configuration c){

@@ -1,6 +1,3 @@
 frequency 0: 52 changes in 10000 bars, all 11 styles
 frequency 0.25: 103 changes in 10000 bars, all 11 styles
-frequency 0.5: 209 changes in 10000 bars, all 11 styles
-frequency 0.75: 407 changes in 10000 bars, all 11 styles
-frequency 1: 843 changes in 10000 bars, all 11 styles
-RADIO: eight-hour coverage, exact dwell, bounds, all 11 styles, no CUSTOM rotation, smooth initial limits passed
+Tests/RadioPerformanceTests.cpp:17: Performance::minimumStyleBars(f)==low
