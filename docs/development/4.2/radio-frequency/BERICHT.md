@@ -24,7 +24,7 @@ Datei: `download/Stromscore-v4.2-DEV-38851cb-Windows-VST3.zip`.
 
 SHA256: `d1ca1a5791f0445c3dc38b2a8cb0a81fd8b99e63f28418e57c37bf91e8ae1063`.
 
-Vollständige Nachweise unter validation/: Windows-JUnit und Rohtraces, Paketmanifest, pluginval-Protokolle, komprimiertes Jobprotokoll sowie lokale ASan/UBSan- und Gleichheitsbelege. Der permanente direkte Download wird nach Push anonym geprüft und separat protokolliert.
+Vollständige Nachweise unter validation/: Windows-JUnit und Rohtraces, Paketmanifest, pluginval-Protokolle, komprimiertes Jobprotokoll sowie lokale ASan/UBSan- und Gleichheitsbelege. Der permanente direkte Download wurde nach Push anonym mit HTTP 200, identischer SHA256 und gültigem ZIP-CRC geprüft; Nachweis in validation/DOWNLOAD_VERIFICATION.json.
 
  Die bisherigen unveränderten musikalischen Referenznachweise werden weiterverwendet; kein erneuter allgemeiner Audit.
 
