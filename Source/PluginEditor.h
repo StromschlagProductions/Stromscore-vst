@@ -261,12 +261,30 @@ private:
 };
 
 // Feld zum Herausziehen der naechsten Takte als MIDI-Datei; Klick wechselt die Laenge
+class CapturePlayButton : public juce::TextButton {
+public:
+    juce::Colour panel,accent,text;
+    bool waiting=false;
+    void paintButton(juce::Graphics& g,bool over,bool)override {
+        auto r=getLocalBounds().toFloat().reduced(.5f);auto c=isEnabled()?accent:text.withAlpha(.4f);
+        g.setColour(over&&isEnabled()?accent.withAlpha(.18f):panel);g.fillRoundedRectangle(r,4);
+        g.setColour(c);g.drawRoundedRectangle(r,4,1.2f);
+        const float x=getWidth()*.5f,y=getHeight()*.5f;
+        if(waiting){for(int i=-1;i<=1;++i)g.fillEllipse(x+i*4-1,y-1,2,2);}
+        else if(getButtonText().containsChar(0x25a0))g.fillRect(x-3.5f,y-3.5f,7.f,7.f);
+        else{juce::Path p;p.startNewSubPath(x-3,y-4);p.lineTo(x+4,y);p.lineTo(x-3,y+4);p.closeSubPath();g.fillPath(p);}
+    }
+};
+
 class MidiDragBox : public juce::Component, public juce::SettableTooltipClient
 {
 public:
     juce::Colour panel, line, accent, text, dim;
     juce::String label;
+    juce::File readyFile;
+    uint64_t generation=0;
     std::function<juce::File()> render;
+    std::function<void()> startRender;
     std::function<void()> onClick;
     void paint (juce::Graphics& g) override
     {
@@ -283,8 +301,10 @@ public:
     void mouseDown (const juce::MouseEvent&) override { started = false; }
     void mouseDrag (const juce::MouseEvent& e) override
     {
-        if (started || e.getDistanceFromDragStart() < 6 || ! render) return;
+        if (started || e.getDistanceFromDragStart() < 6 || (!render&&!startRender)) return;
         started = true;
+        if(readyFile.existsAsFile()){juce::DragAndDropContainer::performExternalDragDropOfFiles({readyFile.getFullPathName()},false,this);return;}
+        if(startRender){startRender();return;}
         const auto file = render();
         if (file.existsAsFile()) juce::DragAndDropContainer::performExternalDragDropOfFiles ({ file.getFullPathName() }, false, this);
     }
@@ -481,7 +501,12 @@ private:
     std::unique_ptr<juce::ParameterAttachment> profileAttachment;
     std::unique_ptr<APVTS::ComboBoxAttachment> keyAttachment, meterAttachment, changeAttachment;
     juce::TextButton infoButton, ccButton, previewButton, customButton, editButton, harmonyLockButton;
-    MidiDragBox midiDrag;
+    MidiDragBox midiDrag,captureDrag;
+    CapturePlayButton capturePlay;
+    const stromscore::capture::Buffer* lastCapture=nullptr;
+    const stromscore::capture::Buffer* warnedFullCapture=nullptr;
+    struct MidiExportJob;
+    std::unique_ptr<MidiExportJob> midiExportJob;
     std::unique_ptr<APVTS::ButtonAttachment> previewAttachment, customAttachment, harmonyLockAttachment;
     SlotPanel slots;
     std::unique_ptr<APVTS::ComboBoxAttachment> slotAttachment[3 * stromscore::kMaxChords];

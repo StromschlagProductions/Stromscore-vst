@@ -18,6 +18,10 @@ on:
         description: "Release mit ZIP veroeffentlichen (nur auf main)"
         type: boolean
         default: false
+      capture42_check:
+        description: "4.2 MIDI capture neutrality and startup measurements against v4.1"
+        type: boolean
+        default: false
       performance_check:
         description: "Gezielte M6.2-Echtzeitregression gegen die abgenommene Referenz 121671b"
         type: boolean
@@ -101,6 +105,11 @@ jobs:
         shell: pwsh
         run: python docs/development/4.0/realtime-regression/export_source.py 121671b rt-baseline
 
+      - name: Capture 4.2 frozen production reference
+        if: inputs.capture42_check
+        shell: pwsh
+        run: python docs/development/4.0/realtime-regression/export_source.py e7748438c rt42-baseline
+
       - name: Konfigurieren
         shell: pwsh
         env:
@@ -108,6 +117,7 @@ jobs:
         run: |
           $extra = @()
           if ("${{ inputs.performance_check }}" -eq "true") { $extra += "-DSTROMSCORE_RT_BASELINE_DIR=$pwd/rt-baseline/Source" }
+          if ("${{ inputs.capture42_check }}" -eq "true") { $extra += "-DSTROMSCORE_RT_BASELINE_DIR=$pwd/rt42-baseline/Source" }
           cmake -B build -A x64 "-DSTROMSCORE_DEVELOPMENT_LABEL=$env:STROMSCORE_BUILD_LABEL" @extra
 
       - name: Bauen
@@ -122,7 +132,7 @@ jobs:
         if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only'
         run: >-
           cmake --build build --config Release --parallel 2 --target
-          Stromscore_VST3 ProcessorTests MusicalPainterTests AlternativeTests AutonomyTests
+          Stromscore_VST3 ProcessorTests PerformanceCaptureTests MusicalPainterTests AlternativeTests AutonomyTests
           HarmonyLockTests DensityTests CustomIdentityTests DevelopmentTests
           MusicalStateTests BassTransitionTests MaterialHandoverTests RoleReentryTests HarmonicResponsivenessTests MusicalOpeningTests TransportRestartTests TransportSemanticsTests BarryLowerFieldTests BarryRhythmCacheTests BarryMorphTests MusicalMorphUnrestTests MusicalMorphM3Tests MusicalMorphM4Tests MorriconeTests DarkSynthTests SequenceTests ExpressionTests ExecutionTests CarrierHandoverTests MusicalMorphM5Tests GoldsmithTests LayerTests CustomCaptureRecencyTests MusicalMorphM6Tests CustomHarmonicMorphTests RissVelocityTests PlanningQueryTests ShoreTests XmasTests AmericanaTests QualityRevisionTests HarmonicSpanTests DrumTests
 
@@ -154,13 +164,13 @@ jobs:
         continue-on-error: true
         shell: pwsh
         run: |
-          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|MusicalPainterCorrections|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|Processor(Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui|MusicalPainterGui))$'
+          $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|MusicalPainterCorrections|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|PerformanceCapture|Processor(Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui|MusicalPainterGui))$'
           if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(ProcessorMusicalPainterGui|ProcessorDrumGui)$" }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 2 } else { 86 }
+          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 2 } else { 92 }
           if (($inventory | ConvertFrom-Json).tests.Count -ne $expected) { throw "Unerwartete GUI-/DEV-Testanzahl" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt
           git diff --exit-code HEAD -- Source data Tests tools CMakeLists.txt VERSION
@@ -184,8 +194,13 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Gezielte DEV-Tests fehlgeschlagen; Befund bleibt im abschliessenden Gate sichtbar" }
 
       - name: Performance-Vergleichsprozessoren bauen
-        if: inputs.performance_check
+        if: inputs.performance_check || inputs.capture42_check
         run: cmake --build build --config Release --parallel 2 --target RealtimeRegressionProbe RealtimeRegressionBaseline
+
+      - name: Capture 4.2 ordered MIDI and performance check
+        if: inputs.capture42_check
+        shell: pwsh
+        run: python scripts/validate_capture42.py build/RealtimeRegressionBaseline_artefacts/Release/RealtimeRegressionBaseline.exe build/RealtimeRegressionProbe_artefacts/Release/RealtimeRegressionProbe.exe dev-validation/capture42 --field docs/development/4.0/morph-m62/listening/M62-vorbereitet.stromscore-field
 
       - name: Gezielte Echtzeitmessung gegen 121671b
         if: inputs.performance_check

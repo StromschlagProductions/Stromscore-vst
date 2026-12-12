@@ -1,5 +1,48 @@
 #include "PluginEditor.h"
 #include <BinaryData.h>
+#include "CaptureMidiFile.h"
+
+struct StromscoreEditor::MidiExportJob : juce::Thread,private juce::Timer {
+    struct Window : juce::DialogWindow {
+        std::function<void()> cancel;
+        Window():DialogWindow("MIDI-Export",juce::Colours::darkgrey,true){setUsingNativeTitleBar(true);}
+        void closeButtonPressed()override{if(cancel)cancel();}
+    };
+    struct Panel : juce::Component {
+        juce::ProgressBar bar;juce::TextButton cancel{"Abbrechen"};
+        Panel(double& value):bar(value){addAndMakeVisible(bar);addAndMakeVisible(cancel);setSize(320,80);}
+        void resized()override{bar.setBounds(12,10,getWidth()-24,24);cancel.setBounds(100,43,120,26);}
+    };
+    StromscoreProcessor::MidiExportSnapshot snapshot;
+    int bars;
+    uint64_t generation=0;
+    std::shared_ptr<const stromscore::capture::Buffer> take;
+    juce::Component::SafePointer<MidiDragBox> destination;
+    juce::File file;
+    std::atomic<double> progress{0};double displayProgress=0;
+    std::unique_ptr<Window> window;
+    MidiExportJob(StromscoreProcessor::MidiExportSnapshot s,int n,MidiDragBox& d)
+      :Thread("MIDI-Export"),snapshot(std::move(s)),bars(n),generation(d.generation),destination(&d){}
+    MidiExportJob(std::shared_ptr<const stromscore::capture::Buffer> t,MidiDragBox& d)
+      :Thread("MIDI-Mitschnitt"),bars(0),generation(d.generation),take(std::move(t)),destination(&d){}
+    ~MidiExportJob()override{signalThreadShouldExit();stopThread(-1);stopTimer();}
+    void launchThread(){
+        window=std::make_unique<Window>();if(destination)window->setLookAndFeel(&destination->getLookAndFeel());auto panel=std::make_unique<Panel>(displayProgress);
+        panel->cancel.onClick=[this]{signalThreadShouldExit();};window->cancel=[this]{signalThreadShouldExit();};
+        window->setContentOwned(panel.release(),true);window->centreAroundComponent(destination.getComponent(),320,110);window->setVisible(true);
+        startThread(juce::Thread::Priority::low);startTimerHz(20);
+    }
+    void run() override {
+        auto status=[this](double p){progress.store(p);return !threadShouldExit();};
+        try{file=take?stromscore::capture::write(*take,status):StromscoreProcessor::renderMidiSnapshot(snapshot,bars,status);}catch(const std::exception&){file=juce::File{};}
+    }
+    void timerCallback()override{
+        displayProgress=progress.load();if(isThreadRunning())return;stopTimer();window.reset();
+        if(threadShouldExit()){file.deleteFile();return;}
+        if(!file.existsAsFile()){juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI-Export",juce::String::fromUTF8("Die MIDI-Datei konnte nicht erstellt werden. Bitte freien Speicher und Schreibrechte prüfen. Der Mitschnitt bleibt erhalten."));return;}
+        if(destination&&destination->generation==generation&&file.existsAsFile()){destination->readyFile=file;destination->label+=juce::String::fromUTF8(" ✓");destination->repaint();}
+    }
+};
 
 namespace
 {
@@ -817,7 +860,7 @@ static juce::AttributedString buildHelp (juce::Colour text, juce::Colour accent,
     body ("Rechts oben in der Akkord-Anzeige steht der nächste Akkord, darunter läuft eine dünne Leiste bis zum Wechsel. Fährst du mit der Maus über das Stimmungsfeld, ohne zu klicken, erscheinen klein die Wendungen, die dort am nächsten liegen.");
 
     head ("MIDI herausziehen");
-    body ("Das Feld MIDI neben VORHÖREN ziehst du auf deine DAW: Es entsteht eine MIDI-Datei mit den nächsten Takten, eine Spur je eingestelltem MIDI-Kanal, benannt nach den Ebenen darauf, mit allen aktuellen Einstellungen. Stumme Ebenen bleiben leer, mit Solo ziehst du also auch einzelne Ebenen heraus. Ein Klick auf das Feld wechselt die Länge zwischen 8, 16 und 32 Takten. Ist die Dynamik eingeschaltet, sind die Dynamikkurven mit in der Datei.");
+    body ("Das Feld MIDI ziehst du auf deine DAW: Es entsteht eine MIDI-Datei mit den nächsten Takten, eine Spur je eingestelltem MIDI-Kanal, benannt nach den Ebenen darauf, mit allen aktuellen Einstellungen. Stumme Ebenen bleiben leer, mit Solo ziehst du also auch einzelne Ebenen heraus. Ein Klick öffnet die Taktzahl von 1 bis 4096. Der Export wird mit Fortschritt und Abbruch im Hintergrund vorbereitet; nach dem Häkchen das Feld erneut in die DAW ziehen. REC zeichnet dagegen die tatsächlich gespielte Ausgabe auf: vor PLAY scharfstellen oder während PLAY beginnen, mit REC oder DAW-STOP beenden. Den fertigen Take genauso vorbereiten und ziehen. ▶ spielt den Take ohne Neuberechnung über die MIDI-Ausgänge, soweit der Host im Stillstand Audio/MIDI verarbeitet. Der interne Testklang ist im MIDI-/CC-Menü erreichbar. Ist die Dynamik eingeschaltet, sind die Dynamikkurven mit in der Datei.");
 
     head ("Dynamik per CC");
     body ("Im Menü des CC-Knopfs schaltest du unter „Ausgabe an die Spuren“ die Dynamik ein. Dann bekommt jeder benutzte Kanal CC 1 (Dynamik) und CC 11 (Ausdruck), wie es Orchester-Libraries erwarten; beide Nummern lassen sich dort ändern oder abschalten. Der Grundwert folgt der Intensität, darauf liegen atmende Bögen von einem bis vier Vierteln, im Score weiter und bei Unruhe mit einem Akzent beim Akkordwechsel, im Stil 80s Pop-Rock fast flach. Das ist getrennt von den Controllern am Eingang: Dein Controller bewegt das Stimmungsfeld, die Ausgabe geht an deine Instrumente. Für Synth-Klänge lässt du die Dynamik besser aus, weil CC 1 dort oft ein Vibrato steuert.");
@@ -926,14 +969,33 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     };
 
     // MIDI herausziehen
-    midiDrag.render = [this] { return processor.renderMidiFile (processor.exportBars.load()); };
-    midiDrag.onClick = [this]
-    {
-        const int now = processor.exportBars.load();
-        processor.exportBars.store (now == 8 ? 16 : now == 16 ? 32 : 8);
-        processor.updateHostDisplay (juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged (true));
-        updateMidiLabel();
+    midiDrag.startRender=[this]{
+        if(midiExportJob&&midiExportJob->isThreadRunning())return;
+        midiExportJob=std::make_unique<MidiExportJob>(processor.midiExportSnapshot(),processor.exportBars.load(),midiDrag);
+        midiExportJob->launchThread();
     };
+    midiDrag.onClick=[this]{
+        ++midiDrag.generation;midiDrag.readyFile=juce::File{};updateMidiLabel();
+        auto value=std::make_unique<juce::TextEditor>();
+        value->setInputRestrictions(4,"0123456789");
+        value->setText(juce::String(processor.exportBars.load()));value->setSize(100,30);
+        auto* field=value.get();
+        field->onReturnKey=[this,field]{const int n=field->getText().getIntValue();if(n<1||n>4096)return;
+            midiDrag.readyFile=juce::File{};processor.exportBars.store(n);processor.updateHostDisplay(juce::AudioProcessorListener::ChangeDetails{}.withNonParameterStateChanged(true));updateMidiLabel();juce::Component::SafePointer<StromscoreEditor> safe(this);juce::MessageManager::callAsync([safe]{if(safe)safe->closeOwnedCallout();});};
+        showOwnedCallout(std::move(value),midiDrag.getBounds());field->grabKeyboardFocus();field->selectAll();
+    };
+    captureDrag.setComponentID("capture-rec");capturePlay.setComponentID("capture-play");
+    captureDrag.label="REC";capturePlay.setButtonText(u8("▶"));
+    captureDrag.onClick=[this]{if(!processor.capturePlayback.engaged.load()&&!processor.midiCapture.toggle())juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI REC",u8("Der Aufnahmespeicher konnte nicht vorbereitet werden. Der bisherige Take bleibt erhalten."));};
+    captureDrag.startRender=[this]{
+        if(midiExportJob&&midiExportJob->isThreadRunning())return;
+        auto take=processor.midiCapture.take();if(!take)return;
+        midiExportJob=std::make_unique<MidiExportJob>(std::move(take),captureDrag);midiExportJob->launchThread();
+    };
+    capturePlay.onClick=[this]{if(!processor.hostPlaying.load())processor.capturePlayback.toggle(processor.midiCapture.take());};
+    captureDrag.setTooltip(u8("Klick: REC vorbereiten/starten oder Aufnahme beenden. Im Stillstand beginnt die Aufnahme beim nächsten PLAY. Fertiger Take: ziehen zum Vorbereiten, nach dem Häkchen erneut in die DAW ziehen. Ein neuer Take ersetzt den alten erst bei tatsächlichem Beginn."));
+    capturePlay.setTooltip(u8("Mitschnitt über die MIDI-Ausgänge anhören/stoppen, ohne Neuberechnung. DAW vorher stoppen. Benötigt laufende Audioverarbeitung und aktive nachgeschaltete Instrumentenspuren; manche Hosts geben im Stillstand kein MIDI weiter."));
+    content.addAndMakeVisible(captureDrag);content.addAndMakeVisible(capturePlay);
     content.addAndMakeVisible (midiDrag);
     updateMidiLabel();
     for (auto& a : axisAttachment) a->sendInitialUpdate();
@@ -1032,6 +1094,7 @@ StromscoreEditor::StromscoreEditor (StromscoreProcessor& p) : AudioProcessorEdit
     previewButton.setClickingTogglesState (true);
     content.addAndMakeVisible (previewButton);
     previewAttachment = std::make_unique<APVTS::ButtonAttachment> (processor.apvts, "preview", previewButton);
+    previewButton.setVisible(false);
     content.addAndMakeVisible (chordDisplay);
     // Balken in der Akkord-Anzeige: ziehen wie im Stimmungsfeld
     chordDisplay.onBarStart = [this] (int axis) { if (axis < 2) processor.beginManualPosition(); barAxisGesture=expressionAxis(axis);barAxisGesture->beginGesture(); };
@@ -1395,7 +1458,7 @@ void StromscoreEditor::updateInterpretationStatus()
     backButton.setEnabled(processor.alternativeHistory.load()>0);
 }
 
-StromscoreEditor::~StromscoreEditor() { stopTimer(); closeOwnedCallout(); setLookAndFeel (nullptr); }
+StromscoreEditor::~StromscoreEditor() { if(midiExportJob)midiExportJob->stopThread(-1);midiExportJob.reset(); stopTimer(); closeOwnedCallout(); setLookAndFeel (nullptr); }
 
 void StromscoreEditor::closeOwnedCallout()
 {
@@ -1455,8 +1518,8 @@ void StromscoreEditor::updateRangeButtons()
 void StromscoreEditor::updateMidiLabel()
 {
     const int bars = processor.exportBars.load();
-    midiDrag.label = "MIDI " + juce::String (bars);
-    midiDrag.setTooltip (u8 ("Auf die DAW ziehen: neue Szene ab Takt 1, ") + juce::String (bars) + u8 (" Takte als MIDI-Datei mit den aktuellen Einstellungen, ohne frühere oder zukünftige Host-Automation. Eine Spur je Kanal; stumme Ebenen bleiben leer. Klick wechselt die Länge: 8, 16 oder 32 Takte."));
+    midiDrag.label = "MIDI " + juce::String (bars)+(midiDrag.readyFile.existsAsFile()?u8(" ✓"):juce::String{});
+    midiDrag.setTooltip (u8 ("Auf die DAW ziehen: neue Szene ab Takt 1, ") + juce::String (bars) + u8 (" Takte als MIDI-Datei mit den aktuellen Einstellungen, ohne frühere oder zukünftige Host-Automation. Eine Spur je Kanal; stumme Ebenen bleiben leer. Klick: 1 bis 4096 Takte eingeben und mit Enter bestätigen. Ziehen: Export im Hintergrund vorbereiten; nach dem Häkchen erneut in die DAW ziehen. Der vorbereitete Export bleibt ein Snapshot seiner damaligen Einstellungen. Ein neuer Klick bereitet einen neuen Export vor."));
     midiDrag.repaint();
 }
 
@@ -1511,6 +1574,7 @@ void StromscoreEditor::showCcMenu()
         menu.addSubMenu (u8 (outName[o]) + " (" + (now > 0 ? "CC " + juce::String (now) : juce::String ("aus")) + ")", sub, dyn);
     }
     menu.addSeparator();
+    menu.addItem(8200,u8("Vorhören · interner Testklang"),true,processor.apvts.getRawParameterValue("preview")->load()>=.5f);
     menu.addItem(8100,u8("STROMSCHLAG LIVE zulassen"),true,processor.liveEnabled());
     menu.addItem(8101,u8("LIVE-Verbindungsdaten …"));
     menu.showMenuAsync (juce::PopupMenu::Options().withTargetComponent (&ccButton), [safe = juce::Component::SafePointer<StromscoreEditor> (this)] (int r)
@@ -1518,6 +1582,7 @@ void StromscoreEditor::showCcMenu()
         if (safe == nullptr) return;
         auto& processor = safe->processor;
         if (r == 0) return;
+        if(r==8200){auto* p=processor.apvts.getParameter("preview");p->setValueNotifyingHost(p->getValue()>=.5f?0.f:1.f);return;}
         if (r == 9999) { processor.ccNumber[0].store (11); processor.ccNumber[1].store (1); processor.ccNumber[2].store (74); }
         else if(r==8100){processor.setLiveEnabled(!processor.liveEnabled());return;}
         else if(r==8101){juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::InfoIcon,"STROMSCHLAG LIVE",processor.liveConnectionInfo());return;}
@@ -1536,6 +1601,25 @@ void StromscoreEditor::showCcMenu()
 
 void StromscoreEditor::timerCallback()
 {
+    const auto captureMode=processor.midiCapture.mode.load(std::memory_order_acquire);
+    auto take=processor.midiCapture.take();
+    if(lastCapture!=take.get()){lastCapture=take.get();captureDrag.readyFile=juce::File{};++captureDrag.generation;}
+    captureDrag.accent=captureMode==MidiCaptureSession::armed||captureMode==MidiCaptureSession::recording?juce::Colours::orangered:theme.accent;
+    if(captureMode==MidiCaptureSession::armed)captureDrag.label=u8("● REC");
+    else if(captureMode==MidiCaptureSession::recording)captureDrag.label=u8("■ REC");
+    else if(take){const int seconds=int(take->seconds);captureDrag.label=(captureMode==MidiCaptureSession::full?"!":"")+juce::String(seconds/60)+":"+juce::String(seconds%60).paddedLeft('0',2);}
+    else captureDrag.label="REC";
+    if(take)captureDrag.setTooltip(u8("Mitschnitt: ")+juce::String(take->seconds,3)+u8(" Sekunden. Ziehen: MIDI vorbereiten; nach dem Häkchen erneut in die DAW ziehen. Klick: neue Aufnahme vorbereiten."));
+    if(captureMode==MidiCaptureSession::full&&take&&warnedFullCapture!=take.get()){
+        warnedFullCapture=take.get();juce::AlertWindow::showMessageBoxAsync(juce::MessageBoxIconType::WarningIcon,"MIDI REC",u8("Die begrenzte Aufnahmekapazität ist erreicht. Der bis hierhin vollständige Mitschnitt wurde mit sicheren Notenenden abgeschlossen und kann exportiert werden. Die Live-Musik läuft unverändert weiter."));
+    }
+    if(captureDrag.readyFile.existsAsFile())captureDrag.label+=u8(" ✓");
+    captureDrag.repaint();
+    capturePlay.waiting=processor.capturePlayback.engaged.load()&&!processor.capturePlayback.rendering.load();
+    capturePlay.repaint();
+    capturePlay.setButtonText(processor.capturePlayback.engaged.load()?u8("■"):u8("▶"));
+    capturePlay.setEnabled(!processor.hostPlaying.load()&&(processor.capturePlayback.engaged.load()||(take&&captureMode!=MidiCaptureSession::armed&&captureMode!=MidiCaptureSession::recording)));
+
     helpText.tooltips.setToggleState(StromscoreUiPreferences::instance().tooltipsEnabled(),juce::dontSendNotification);
     if(rememberFeedback>0&&--rememberFeedback==0)rememberButton.setToggleState(false,juce::dontSendNotification);
     const bool isCustom=juce::roundToInt(processor.apvts.getRawParameterValue("komponist")->load())==stromscore::composition::customStyleIndex;
@@ -1787,6 +1871,8 @@ void StromscoreEditor::applyTheme()
     const auto inner = theme.dark ? theme.bg : theme.bg.brighter (0.05f);
     pad.panel = inner; pad.line = theme.line; pad.accent = theme.accent; pad.text = theme.text; pad.dim = theme.dim;
     chordDisplay.panel = inner; chordDisplay.line = theme.line; chordDisplay.accent = theme.accent; chordDisplay.text = theme.text; chordDisplay.dim = theme.dim;
+    capturePlay.panel=theme.panel;capturePlay.accent=theme.accent;capturePlay.text=theme.text;
+    captureDrag.panel=theme.panel;captureDrag.line=theme.line;captureDrag.accent=theme.accent;captureDrag.text=theme.text;captureDrag.dim=theme.dim;
     midiDrag.panel = theme.panel; midiDrag.line = theme.line; midiDrag.accent = theme.accent; midiDrag.text = theme.text; midiDrag.dim = theme.dim;
     sceneFoldButton.setColour(juce::TextButton::buttonColourId,theme.panel);
     sceneFoldButton.setColour(juce::TextButton::textColourOffId,theme.text);
@@ -1941,8 +2027,8 @@ void StromscoreEditor::resized()
     harmonyLockButton.setBounds (422, 188, 152, 26);
     densityLabel.setBounds(422,222,150,18);
     density.setBounds(418,240,160,24);
-    previewButton.setBounds (422, 280, 94, 26);
-    midiDrag.setBounds (520, 280, 54, 26);
+    midiDrag.setBounds(422,280,66,26);
+    captureDrag.setBounds(490,280,56,26);capturePlay.setBounds(548,280,26,26);
 
     // Akkord-Anzeige
     chordLabel.setBounds (598, 82, 200, 18);

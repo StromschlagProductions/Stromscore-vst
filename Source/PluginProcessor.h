@@ -4,6 +4,8 @@
 #include "AlternativeSession.h"
 #include "DrumState.h"
 #include "DrumMidiMerge.h"
+#include "MidiCaptureSession.h"
+#include "CapturePlayback.h"
 #include "CustomStyleLibrary.h"
 #include "LiveBridge.h"
 #include <bitset>
@@ -16,7 +18,7 @@ public:
     void serviceDrive();   // Fahrt: Ankunft bei B oder Abbruch -> der klingende Punkt wird zu A (laeuft im Timer, im Test von Hand)
 
     void prepareToPlay (double sampleRate, int samplesPerBlock) override;
-    void releaseResources() override { flushPending = true; }
+    void releaseResources() override { midiCapture.suspended();flushPending = true; }
     bool isBusesLayoutSupported (const BusesLayout& layouts) const override;
     void processBlock (juce::AudioBuffer<float>&, juce::MidiBuffer&) override;
     void processBlockBypassed (juce::AudioBuffer<float>&, juce::MidiBuffer&) override;
@@ -131,8 +133,21 @@ public:
     std::atomic<float> chordProgress { 0.0f };
     std::atomic<int> ccOut[2] { { 1 }, { 11 } };   // Dynamik, Ausdruck (0 = nicht senden)
     std::atomic<int> exportBars { 8 };
+    MidiCaptureSession midiCapture;
+    CapturePlayback capturePlayback;
     static juce::StringArray genreNames();
     // Die naechsten Takte als MIDI-Datei (eine Spur je benutztem MIDI-Kanal) fuer Drag & Drop; laeuft auf dem Nachrichten-Thread
+    struct MidiExportSnapshot {
+        stromscore::Settings settings;
+        stromscore::customstyle::Library customDocument;
+        stromscore::composition::Interpretation idea;
+        stromscore::drums::Settings drumConfig;
+        double bpm=120;
+        bool drumAudition=false,hasIdea=false;
+    };
+    MidiExportSnapshot midiExportSnapshot() const;
+    static juce::File renderMidiSnapshot(const MidiExportSnapshot&,int bars,
+        const std::function<bool(double)>& progress={});
     juce::File renderMidiFile (int bars) const;
     std::atomic<int> wendung { -1 }, chordIndex { -1 }, chordRoot { 0 }, chordType { 0 };
     std::atomic<int> meterNum { 4 }, meterDen { 4 };
@@ -241,6 +256,11 @@ private:
     double currentRate = 48000.0;
     std::atomic<unsigned> hostMeter { (4u << 16) | 4u };
     // Was gerade klingt (unabhaengig von der Engine): damit nach Stopp, Reset oder Bypass nie eine Note haengen bleibt
+    void restorePlaybackControllers(juce::MidiBuffer&,int);
+    uint8_t lastVelocity[16][128]{};
+    uint8_t lastOutputCc[16][128]{};
+    std::bitset<128> knownOutputCc[16];
+    juce::MidiBuffer replayRelease;
     std::bitset<128> sounding[16];   // je MIDI-Kanal
     std::atomic<bool> flushPending { false };
     bool wasPlaying = false;

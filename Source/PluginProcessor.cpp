@@ -313,6 +313,7 @@ bool StromscoreProcessor::isBusesLayoutSupported (const BusesLayout& layouts) co
 void StromscoreProcessor::prepareToPlay (double sampleRate, int)
 {
     currentRate = sampleRate;customInUse.store(0,std::memory_order_release);
+    replayRelease.ensureSize(262144);
     inputBuffer.ensureSize (65536); sliceBuffer.ensureSize (65536); thruBuffer.ensureSize (65536);
     drumMerged.ensureSize (131072);
     auditionBuffer.ensureSize(65536);additionalMerged.ensureSize(131072);
@@ -516,7 +517,7 @@ void StromscoreProcessor::emit (const stromscore::EventList& list, juce::MidiBuf
         const auto& e = list.events[(size_t) i];
         if (e.type == 1)   // Dynamik-Controller: nur an die Spuren, nicht in den Testklang
         {
-            if (toMidi) midi.addEvent (juce::MidiMessage::controllerEvent (e.channel, e.note, e.velocity), e.offset);
+            if (toMidi) {midi.addEvent (juce::MidiMessage::controllerEvent (e.channel, e.note, e.velocity), e.offset);lastOutputCc[e.channel-1][e.note]=uint8_t(e.velocity);knownOutputCc[e.channel-1].set(size_t(e.note));}
             continue;
         }
         if (! toMidi)
@@ -526,6 +527,7 @@ void StromscoreProcessor::emit (const stromscore::EventList& list, juce::MidiBuf
         else if (e.velocity > 0)
         {
             midi.addEvent (juce::MidiMessage::noteOn (e.channel, e.note, (juce::uint8) e.velocity), e.offset);
+            lastVelocity[(e.channel-1)&15][e.note]=uint8_t(e.velocity);
             sounding[(e.channel - 1) & 15].set ((size_t) e.note);
             activity[e.out % stromscore::kNumOutputs].store (1.0f);
         }
@@ -547,6 +549,15 @@ void StromscoreProcessor::emit (const stromscore::EventList& list, juce::MidiBuf
         preview.render (l + rendered, r + rendered, n - rendered);
 }
 
+void StromscoreProcessor::restorePlaybackControllers(juce::MidiBuffer& midi,int offset)
+{
+    for(int ch=0;ch<16;++ch){auto& changed=capturePlayback.changedControllers[ch];
+        for(int cc=0;cc<128;++cc)if(changed.test(size_t(cc))&&knownOutputCc[ch].test(size_t(cc)))
+            midi.addEvent(juce::MidiMessage::controllerEvent(ch+1,cc,lastOutputCc[ch][cc]),offset);
+        changed.reset();
+    }
+}
+
 void StromscoreProcessor::processBlock (juce::AudioBuffer<float>& audio, juce::MidiBuffer& midi)
 {
     juce::ScopedNoDenormals noDenormals;
@@ -561,6 +572,20 @@ void StromscoreProcessor::processBlock (juce::AudioBuffer<float>& audio, juce::M
             if (auto bpm = pos->getBpm()) { t.bpm = *bpm; hostBpm = *bpm; }
             if (auto sig = pos->getTimeSignature()) { hostMeter.store (((unsigned) juce::jlimit (1, 16, sig->numerator) << 16) | (unsigned) sig->denominator); }
         }
+    replayRelease.clear();
+    if(capturePlayback.active()){
+        if(t.playing){capturePlayback.stop(replayRelease);restorePlaybackControllers(replayRelease,0);}
+        else{audio.clear();midi.clear();capturePlayback.render(midi,audio.getNumSamples(),t.sampleRate);if(!capturePlayback.engaged.load())restorePlaybackControllers(midi,capturePlayback.endOffset);return;}
+    }
+    if(t.playing&&capturePlayback.pending())capturePlayback.stop(replayRelease);
+    midiCapture.before(t.playing,t.bpm,meterNum.load(),meterDen.load(),[&](auto emit){
+        for(int ch=0;ch<16;++ch){
+            for(int cc=0;cc<128;++cc)if(knownOutputCc[ch].test(size_t(cc))){uint8_t d[]={uint8_t(0xb0+ch),uint8_t(cc),lastOutputCc[ch][cc]};emit(d,3);}
+            auto held=sounding[ch]|thruSounding[ch];if(drumMixActive)held|=drumMixer.held(ch);
+            if(auditionNote>=0&&((auditionMask>>ch)&1))held.set(size_t(auditionNote));
+            for(int n=0;n<128;++n)if(held.test(size_t(n))){const int v=drumMixActive?drumMixer.velocity(ch,n):0;uint8_t d[]={uint8_t(0x90+ch),uint8_t(n),uint8_t(v?v:lastVelocity[ch][n]?lastVelocity[ch][n]:100)};emit(d,3);}
+        }
+    });
     inputBuffer.clear();
     for (const auto meta : midi) if (meta.numBytes <= 3) inputBuffer.addEvent (meta.data, meta.numBytes, meta.samplePosition);
     midi.clear();
@@ -586,6 +611,14 @@ void StromscoreProcessor::processBlock (juce::AudioBuffer<float>& audio, juce::M
         midi.addEvents (sliceBuffer, 0, finish - start, start);
         start = finish;
     }
+    midiCapture.output(midi,t.playing,total,t.sampleRate,t.bpm,meterNum.load(),meterDen.load());
+    if(!replayRelease.isEmpty()){replayRelease.addEvents(midi,0,-1,0);midi.swapWith(replayRelease);}
+    if(!t.playing&&capturePlayback.pending()){
+        audio.clear();flushSounding(midi,false);thruBuffer.clear();auditionBuffer.clear();flushAdditionalVoices(thruBuffer,auditionBuffer);additionalMixActive=false;
+        midi.addEvents(thruBuffer,0,-1,0);midi.addEvents(auditionBuffer,0,-1,0);
+        capturePlayback.render(midi,total,t.sampleRate);if(!capturePlayback.engaged.load())restorePlaybackControllers(midi,capturePlayback.endOffset);
+    }
+
 }
 
 void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::MidiBuffer& midi, const stromscore::Transport& t)
@@ -643,8 +676,10 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         // changed earlier in the session. Ranges never restrict this neutral reset.
         for(int channel=1;channel<=16;++channel){
             auto& owned=expressionControllers[channel-1];
-            for(int controller=1;controller<120;++controller)if(owned.test(controller))
+            for(int controller=1;controller<120;++controller)if(owned.test(controller)){
                 midi.addEvent(juce::MidiMessage::controllerEvent(channel,controller,127),0);
+                lastOutputCc[channel-1][controller]=127;knownOutputCc[channel-1].set(size_t(controller));
+            }
             owned.reset();
         }
     }
@@ -654,7 +689,7 @@ void StromscoreProcessor::processSlice (juce::AudioBuffer<float>& audio, juce::M
         if(settings.ccExpression>0)expressionControllers[channel-1].set(settings.ccExpression);
     }
     meterNum.store (settings.meterNum); meterDen.store (settings.meterDen);
-    const bool withPreview = pPreview->load() >= 0.5f;
+    const bool withPreview = pPreview->load() >= 0.5f && !capturePlayback.engaged.load(std::memory_order_relaxed);
     if(previewRunning&&(t.playing||!withPreview)){InterpretationView view;
         if(interpretationView.read(view)&&view.automatic==settings.automaticDevelopment){
             auto idea=view.idea;if(!idea.valid&&previewGenerator.wendung()>=0&&previewGenerator.profileInUse()==settings.profile)idea=previewGenerator.captureInterpretation(settings);
@@ -797,6 +832,7 @@ void StromscoreProcessor::passThrough (const juce::MidiBuffer& incoming, juce::M
                 {
                     if (thruSounding[ch].test ((size_t) n)) out.addEvent (juce::MidiMessage::noteOff (ch + 1, n), meta.samplePosition);
                     out.addEvent (juce::MidiMessage::noteOn (ch + 1, n, msg.getVelocity()), meta.samplePosition);
+                    lastVelocity[ch][n]=msg.getVelocity();
                     thruSounding[ch].set ((size_t) n);
                 }
                 else if (thruSounding[ch].test ((size_t) n))
@@ -965,6 +1001,9 @@ void StromscoreProcessor::processBlockBypassed (juce::AudioBuffer<float>& audio,
         finishDrumSlice(stopped,audio.getNumSamples(),output,true);
         if (&output != &midi) midi.addEvents(output,0,-1,0);
     }
+    replayRelease.clear();capturePlayback.stop(replayRelease);restorePlaybackControllers(replayRelease,0);midi.addEvents(replayRelease,0,-1,0);
+    midiCapture.output(midi,false,0,currentRate>0?currentRate:48000,hostBpm.load()>1?hostBpm.load():120,meterNum.load(),meterDen.load());
+
     if(liveCapture.load(std::memory_order_relaxed)){auto stopped=liveAudio;stopped.playing=stopped.preview=false;stopped.bypassed=true;stopped.sequence=++liveSequence;for(auto& r:stopped.roles)r.claims=0;liveView.publish(stopped);}
 }
 
@@ -1075,7 +1114,7 @@ void StromscoreProcessor::setStateInformation (const void* data, int sizeInBytes
             ccNumber[2].store (juce::jlimit (0, 127, (int) state.getProperty ("ccUnruhe", 74)));
             ccOut[0].store (juce::jlimit (0, 127, (int) state.getProperty ("ccDynamik", 1)));
             ccOut[1].store (juce::jlimit (0, 127, (int) state.getProperty ("ccAusdruck", 11)));
-            exportBars.store (juce::jlimit (1, 64, (int) state.getProperty ("exportTakte", 8)));
+            exportBars.store (juce::jlimit (1, 4096, (int) state.getProperty ("exportTakte", 8)));
             const auto lockTree=state.getChildWithName("HARMONY_LOCK");
             const auto restoredLock=harmonyLockFromState(lockTree);
             if(lockTree.isValid()&&!restoredLock.valid){auto parameter=state.getChildWithProperty("id","harmonyLock");if(parameter.isValid())parameter.setProperty("value",0.f,nullptr);}
@@ -1106,18 +1145,34 @@ juce::AudioProcessorEditor* StromscoreProcessor::createEditor() { return new Str
 juce::AudioProcessor* JUCE_CALLTYPE createPluginFilter() { return new StromscoreProcessor(); }
 
 // ---------------------------------------------------------------- MIDI-Datei zum Herausziehen
-juce::File StromscoreProcessor::renderMidiFile (int bars) const
+StromscoreProcessor::MidiExportSnapshot StromscoreProcessor::midiExportSnapshot() const
 {
-    auto settings = currentSettings();
+    MidiExportSnapshot snapshot;
+    auto& settings=snapshot.settings;settings=currentSettings();
     if(settings.customField&&(hostPlaying.load()||pPreview->load()>=.5f)){const auto heard=customMaterialInUse();if(heard.valid()){settings.favorite=heard;stromscore::selectStyle(settings,heard.idea.profile);}}
-    const auto customDocument=settings.customField?customLibrary():stromscore::customstyle::Library{};
+    snapshot.customDocument=settings.customField?customLibrary():stromscore::customstyle::Library{};
+    const auto& customDocument=snapshot.customDocument;
     if(settings.customField&&settings.drive&&!settings.harmonyLock){const auto& field=customDocument.fields[customDocument.active];const int point=stromscore::customstyle::nearest(field,settings.x,settings.y);if(point>=0){settings.favorite=field.points[point].material;if(!settings.custom&&settings.meterNum==4&&settings.meterDen==4)settings.customMorph=stromscore::composition::queryCustomMorph(field.points,field.morph,point,settings.x,settings.y);}}
     settings.endRequested=false; // Export starts a fresh scene, not the latched end of live playback.
-    const double bpm = hostBpm.load() > 1.0 ? hostBpm.load() : 120.0;
+    snapshot.bpm=hostBpm.load()>1.0?hostBpm.load():120.0;
+    snapshot.hasIdea=currentInterpretation(snapshot.idea);
+    snapshot.drumConfig=drums.document().settings;snapshot.drumAudition=drumOutputAudible();
+    return snapshot;
+}
+
+juce::File StromscoreProcessor::renderMidiFile(int bars)const
+{return renderMidiSnapshot(midiExportSnapshot(),bars);}
+
+juce::File StromscoreProcessor::renderMidiSnapshot(const MidiExportSnapshot& snapshot,int bars,const std::function<bool(double)>& progress)
+{
+    auto settings=snapshot.settings;
+    const auto& customDocument=snapshot.customDocument;
+    const double bpm=snapshot.bpm;
+    bars=juce::jlimit(1,4096,bars);
     const double sr = 48000.0;
     const int block = 480;
     const auto meter = stromscore::Meter::from (settings.meterNum, settings.meterDen);
-    const double requestedQuarters = (double) juce::jlimit (1, 64, bars) * meter.len * stromscore::kStep;
+    const double requestedQuarters = (double) juce::jlimit (1, 4096, bars) * meter.len * stromscore::kStep;
     const bool finalHitIncluded = settings.sceneBars > 0 && settings.ending == stromscore::EndHard
         && settings.sceneBars <= bars;
     const double quarters = requestedQuarters + (finalHitIncluded ? stromscore::kStep * 4.0 : 0.0);
@@ -1126,11 +1181,10 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
 
     stromscore::Generator gen;
     gen.reset();
-    stromscore::composition::Interpretation exportIdea;
-    if(currentInterpretation(exportIdea)&&gen.interpretationAllowed(exportIdea,settings))gen.useInterpretationAtStart(exportIdea);
+    if(snapshot.hasIdea&&gen.interpretationAllowed(snapshot.idea,settings))gen.useInterpretationAtStart(snapshot.idea);
     auto events = std::make_unique<stromscore::EventList>();
-    const auto drumConfig=drums.document().settings;
-    const bool drumAudition=drumOutputAudible();
+    const auto& drumConfig=snapshot.drumConfig;
+    const bool drumAudition=snapshot.drumAudition;
     stromscore::drums::Sequencer drumGen;stromscore::drums::MidiMerge owners;
     stromscore::EventList drumFileEvents;juce::MidiBuffer musicFileEvents,mergedFileEvents;
     owners.prime([](int){return std::bitset<128>{};});
@@ -1164,6 +1218,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     const auto totalSamples = static_cast<int64_t>(std::ceil(quarters * samplesPerQuarter));
     for (int64_t at = 0; at < totalSamples; at += block)
     {
+        if(progress&&!progress(.95*static_cast<double>(at)/static_cast<double>(totalSamples)))return {};
         t.ppq = static_cast<double>(at) / samplesPerQuarter;
         const int n = static_cast<int>(std::min<int64_t>(block,totalSamples-at));
         events->clear();
@@ -1181,6 +1236,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     juce::MidiMessageSequence conductor;
     conductor.addEvent (juce::MidiMessage::tempoMetaEvent (juce::roundToInt (60000000.0 / bpm)));
     conductor.addEvent (juce::MidiMessage::timeSignatureMetaEvent (juce::jlimit (1, 16, settings.meterNum), juce::jlimit (1, 16, settings.meterDen)));
+    conductor.addEvent(juce::MidiMessage::endOfTrack(),quarters*tpq);
     file.addTrack (conductor);
     // Eine Spur je eingestelltem Kanal, benannt nach den Ausgaengen darauf (z. B. "Fläche lang + Fläche kurz")
     for (int ch = 0; ch < 16; ++ch)
@@ -1189,7 +1245,8 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
         for (int o = 0; o < stromscore::kNumOutputs; ++o)
             if (settings.channel[o] == ch + 1 && (o!=stromscore::OutMelody || stromscore::melodyAvailable(settings))) names.add (outputNames()[o]);
         if(drumConfig.enabled&&drumConfig.channel==ch+1)names.add("Drums");
-        if (names.isEmpty()) continue;
+        if (names.isEmpty()&&tracks[ch].getNumEvents()==0) continue;
+        if(names.isEmpty())names.add("MIDI");
         juce::MidiMessageSequence seq;
         seq.addEvent (juce::MidiMessage::textMetaEvent (3, names.joinIntoString (" + ") + " (Kanal " + juce::String (ch + 1) + ")"));
         seq.addSequence (tracks[ch], 0.0);
@@ -1203,7 +1260,7 @@ juce::File StromscoreProcessor::renderMidiFile (int bars) const
     out.deleteFile();
     if (auto stream = out.createOutputStream())
     {
-        if (file.writeTo (*stream)) { stream->flush(); if (stream->getStatus().wasOk()) return out; }
+        if (file.writeTo (*stream)) { stream->flush(); if (stream->getStatus().wasOk()) { stream.reset();if(progress&&!progress(1.0)){out.deleteFile();return {};}return out; } }
     }
     out.deleteFile(); return {};
 }

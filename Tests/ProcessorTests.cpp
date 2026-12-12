@@ -1,6 +1,8 @@
 #include "PluginProcessor.h"
 #include "PluginEditor.h"
 #include "TestSupport.h"
+#include "MidiCaptureSession.h"
+#include "CaptureMidiFile.h"
 #include <map>
 #include <set>
 #include <memory>
@@ -240,10 +242,83 @@ static int testWilliamsMotifsExport(bool pedals=false,bool morricone=false,bool 
 #include "RoleReentryProcessorTests.h"
 #include "TransportProcessorTests.h"
 #include "TooltipPreferenceTests.h"
+#include "Capture42GuiTests.h"
 
 int main(int argc,char** argv)
 {
     juce::ScopedJuceInitialiser_GUI init;
+    if(argc>=2&&std::string(argv[1])=="--capture42-gui")return capture42GuiTests(argc>2?argv[2]:"");
+    if(argc==2&&std::string(argv[1])=="--capture42-file"){
+        auto take=std::make_shared<stromscore::capture::Buffer>(32);CHECK(take->begin(120,4,4));
+        const uint8_t on[]={0x90,60,90},later[]={0x9f,36,77};CHECK(take->append(on,3,7,48000,120));CHECK(take->advance(96000,48000,120));CHECK(take->context(90,5,8));CHECK(take->append(later,3,13,48000,90));CHECK(take->advance(96000,48000,90));take->finish();
+        auto file=stromscore::capture::write(*take);CHECK(file.existsAsFile());auto input=file.createInputStream();juce::MidiFile midi;CHECK(input&&midi.readFrom(*input));CHECK(midi.getTimeFormat()==30720&&midi.getNumTracks()==3);input.reset();file.deleteFile();
+        CapturePlayback player;player.toggle(take);juce::MidiBuffer out;out.ensureSize(65536);std::vector<std::tuple<long long,int,int,int>> actual;
+        for(int at=0;at<240000;at+=128){out.clear();{NoAllocations guard;player.render(out,128,48000);}for(const auto e:out)actual.emplace_back(at+e.samplePosition,e.data[0],e.data[1],e.data[2]);}
+        CHECK(actual.size()==take->count);for(size_t n=0;n<actual.size();++n){const auto& e=take->event(n);CHECK(actual[n]==std::make_tuple(std::llround(e.seconds*48000),int(e.bytes[0]),int(e.bytes[1]),int(e.bytes[2])));}CHECK(!player.engaged);
+
+        // Early stop closes physical notes and sustain; a later run starts clean.
+        player.toggle(take);out.clear();player.render(out,128,48000);player.toggle(take);out.clear();{NoAllocations guard;player.render(out,128,48000);}CHECK(!player.engaged);bool off=false;for(auto e:out)off|=e.getMessage().isNoteOff();CHECK(off);
+        // MIDI's 4-byte VLQ limit must also survive very long silent intervals.
+        stromscore::capture::Buffer gap(4);CHECK(gap.begin(120,4,4));CHECK(gap.advance(2000000000,48000,120));CHECK(gap.append(on,3,0,48000,120));gap.finish();auto longFile=stromscore::capture::write(gap);auto longInput=longFile.createInputStream();juce::MidiFile longMidi;CHECK(longInput&&longMidi.readFrom(*longInput));CHECK(longMidi.getLastTimestamp()==std::llround(gap.quarter*30720));longInput.reset();longFile.deleteFile();
+        return 0;
+    }
+    if(argc==2&&std::string(argv[1])=="--capture42-host"){
+        struct Row {long long sample;std::vector<uint8_t> data;};
+        auto render=[](bool recording,int style,int block,double sr){
+            auto p=std::make_unique<StromscoreProcessor>();setParam(*p,"intensitaet",.7f);setParam(*p,"aufbau",0);
+            setParam(*p,"komponist",float(style));setParam(*p,"dynamikCc",1);setParam(*p,"melodie",1);setParam(*p,"oct2",0);setParam(*p,"oct5",0);
+            setParam(*p,"umfang2",1);setParam(*p,"tief2",24);setParam(*p,"hoch2",60);setParam(*p,"umfang5",1);setParam(*p,"tief5",36);setParam(*p,"hoch5",84);
+            p->prepareToPlay(sr,block);FakeHost host;p->setPlayHead(&host);
+            if(recording)p->midiCapture.toggle();
+            juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(65536);std::vector<Row> rows;
+            const int length=int(sr)*2;
+            for(int at=0;at<length;at+=block){host.ppq=at/(sr*.5);midi.clear();{NoAllocations guard;p->processBlock(audio,midi);}for(const auto e:midi)rows.push_back({at+e.samplePosition,std::vector<uint8_t>(e.data,e.data+e.numBytes)});}
+            const int end=((length+block-1)/block)*block;host.playing=false;host.ppq=end/(sr*.5);midi.clear();p->processBlock(audio,midi);for(const auto e:midi)rows.push_back({end+e.samplePosition,std::vector<uint8_t>(e.data,e.data+e.numBytes)});
+            if(recording){auto take=p->midiCapture.take();CHECK(take&&take->finished);CHECK(take->capturedEventsEnd-take->initialEvents==rows.size());
+                for(size_t n=0;n<rows.size();++n){const auto& e=take->event(n+take->initialEvents);CHECK(std::llround(e.seconds*sr)==rows[n].sample);CHECK(rows[n].data==std::vector<uint8_t>(e.bytes.data(),e.bytes.data()+e.size));}
+            }
+            return rows;
+        };
+        for(int style=0;style<11;++style)for(auto sr:{44100.,48000.})for(int block:{64,128}){auto a=render(false,style,block,sr),b=render(true,style,block,sr);CHECK(a.size()==b.size());CHECK(!a.empty());int ons=0;for(auto& r:a)ons+=((r.data[0]&0xf0)==0x90&&r.data.size()==3&&r.data[2]>0);std::cout<<"capture host style "<<style<<" rate "<<sr<<" block "<<block<<" notes "<<ons<<" events "<<a.size()<<"\n";for(size_t n=0;n<a.size();++n){CHECK(a[n].sample==b[n].sample);CHECK(a[n].data==b[n].data);}}
+        // Start midway, with a sounding pad and active controllers. The snapshot
+        // is private to the take; stopping REC never changes the live output.
+        auto p=std::make_unique<StromscoreProcessor>();setParam(*p,"intensitaet",.7f);setParam(*p,"aufbau",0);setParam(*p,"padPattern",1);setParam(*p,"dynamikCc",1);p->prepareToPlay(48000,128);FakeHost host;p->setPlayHead(&host);juce::AudioBuffer<float> audio(2,128);juce::MidiBuffer midi;midi.ensureSize(262144);
+        for(int i=0;i<20;++i){host.ppq=i*128/24000.;midi.clear();p->processBlock(audio,midi);}CHECK(p->midiCapture.toggle());
+        for(int i=20;i<100;++i){host.ppq=(i<50?i:i-40)*128/24000.;if(i==70){host.bpm=90;host.numerator=5;host.denominator=8;}midi.clear();{NoAllocations guard;p->processBlock(audio,midi);}}
+        p->midiCapture.toggle();midi.clear();p->processBlock(audio,midi);auto take=p->midiCapture.take();CHECK(take&&take->initialEvents>0&&take->contextsCount>=2);CHECK(take->seconds>0);CHECK(take->timing(take->contextsCount-1).denominator==8);
+        // Stopped-host playback goes through the actual processor, never gen.
+        host.playing=false;midi.clear();p->processBlock(audio,midi);p->capturePlayback.toggle(take);Counts played;
+        for(int i=0;i<100;++i){midi.clear();{NoAllocations guard;p->processBlock(audio,midi);}collect(midi,played);}CHECK(!p->capturePlayback.engaged);CHECK(played.ons>0);for(auto n:played.open)CHECK(n.second==0);
+        p->capturePlayback.toggle(take);midi.clear();p->processBlock(audio,midi);host.playing=true;midi.clear();{NoAllocations guard;p->processBlock(audio,midi);}CHECK(!p->capturePlayback.engaged);
+        p->midiCapture.toggle();midi.clear();p->processBlock(audio,midi);p->releaseResources();CHECK(p->midiCapture.mode==MidiCaptureSession::complete);
+        return 0;
+    }
+    if(argc==2&&std::string(argv[1])=="--capture42"){
+        MidiCaptureSession s(32);s.toggle();auto none=[](auto){};
+        s.before(false,120,4,4,none);CHECK(s.mode==MidiCaptureSession::armed&&!s.take());
+        auto snapshot=[](auto emit){const uint8_t c[]={0xb0,1,80},n[]={0x90,48,90};emit(c,3);emit(n,3);};
+        juce::MidiBuffer midi;midi.addEvent(juce::MidiMessage::noteOn(4,36,juce::uint8(99)),10);
+        {NoAllocations guard;s.before(true,120,4,4,snapshot);s.output(midi,true,512,48000,120,4,4);}
+        CHECK(s.mode==MidiCaptureSession::recording);s.toggle();
+        {NoAllocations guard;s.before(true,120,4,4,none);}
+        auto take=s.take();CHECK(take&&take->count==5);CHECK(take->event(2).bytes[0]==0x93&&take->event(2).bytes[2]==99);CHECK(take->event(2).seconds==10./48000);CHECK(take->seconds==512./48000);
+        s.toggle();CHECK(s.take()==take);s.before(false,120,4,4,none);CHECK(s.take()==take);s.toggle();s.before(false,120,4,4,none);CHECK(s.take()==take);
+        MidiCaptureSession limited(2);limited.toggle();limited.before(true,120,4,4,snapshot);limited.output(midi,true,512,48000,120,4,4);CHECK(limited.mode==MidiCaptureSession::full);auto truncated=limited.take();CHECK(truncated&&truncated->count==3&&truncated->seconds==10./48000);
+        return 0;
+    }
+    if(argc==2&&std::string(argv[1])=="--export42"){
+        auto p=std::make_unique<StromscoreProcessor>();p->exportBars=4096;
+        juce::MemoryBlock state;p->getStateInformation(state);
+        auto restored=std::make_unique<StromscoreProcessor>();restored->setStateInformation(state.getData(),int(state.getSize()));CHECK(restored->exportBars==4096);
+        auto snapshot=p->midiExportSnapshot();snapshot.settings.sceneBars=0;snapshot.settings.scene=false;snapshot.settings.y=.6f;snapshot.settings.x=.5f;snapshot.settings.custom=true;snapshot.settings.customChords[0]={0,stromscore::Min,1};
+        auto cancelled=StromscoreProcessor::renderMidiSnapshot(snapshot,4096,[](double){return false;});CHECK(!cancelled.existsAsFile());
+        for(int bars:{1,65,4096}){
+            auto file=StromscoreProcessor::renderMidiSnapshot(snapshot,bars);CHECK(file.existsAsFile());
+            juce::MidiFile midi;auto input=file.createInputStream();CHECK(input&&midi.readFrom(*input));
+            CHECK(midi.getTimeFormat()==960);CHECK(midi.getLastTimestamp()==double(bars)*3840);int notes=0;for(int t=0;t<midi.getNumTracks();++t)for(int e=0;e<midi.getTrack(t)->getNumEvents();++e)notes+=midi.getTrack(t)->getEventPointer(e)->message.isNoteOn();CHECK(notes>0);input.reset();file.deleteFile();
+        }
+        return 0;
+    }
     if(argc==2&&std::string(argv[1])=="--transport")return testTransportProcessor();
     if(argc==2&&std::string(argv[1])=="--tooltips-gui")return testTooltipPreferenceGui();
     if(argc==3&&std::string(argv[1])=="--tooltip-pref")return testTooltipPreferenceRead(std::string(argv[2])=="1");
