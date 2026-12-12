@@ -294,7 +294,7 @@ public:
         g.setColour (accent);
         g.drawRoundedRectangle (r, 4.0f, 1.2f);
         g.setFont (juce::FontOptions (12.0f, juce::Font::bold));
-        g.drawText (label, getLocalBounds(), juce::Justification::centred);
+        g.drawFittedText (label, getLocalBounds().reduced(3,0), juce::Justification::centred,1,.65f);
     }
     void mouseEnter (const juce::MouseEvent&) override { over = true; repaint(); }
     void mouseExit (const juce::MouseEvent&) override { over = false; repaint(); }

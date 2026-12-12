@@ -268,18 +268,20 @@ int main(int argc,char** argv)
             auto p=std::make_unique<StromscoreProcessor>();setParam(*p,"intensitaet",.7f);setParam(*p,"aufbau",0);
             setParam(*p,"komponist",float(style));setParam(*p,"dynamikCc",1);setParam(*p,"melodie",1);setParam(*p,"oct2",0);setParam(*p,"oct5",0);
             setParam(*p,"umfang2",1);setParam(*p,"tief2",24);setParam(*p,"hoch2",60);setParam(*p,"umfang5",1);setParam(*p,"tief5",36);setParam(*p,"hoch5",84);
+            if(style==stromscore::composition::customStyleIndex){juce::String error;CHECK(p->loadCustomField(juce::File(__FILE__).getParentDirectory().getParentDirectory().getChildFile("docs/development/4.0/morph-m62/listening/M62-vorbereitet.stromscore-field"),error));}
+            p->drums.edit([](auto& d){d.settings.enabled=true;d.settings.channel=16;stromscore::drums::startingPattern(d.settings,5);});
             p->prepareToPlay(sr,block);FakeHost host;p->setPlayHead(&host);
             if(recording)p->midiCapture.toggle();
             juce::AudioBuffer<float> audio(2,block);juce::MidiBuffer midi;midi.ensureSize(65536);std::vector<Row> rows;
             const int length=int(sr)*2;
-            for(int at=0;at<length;at+=block){host.ppq=at/(sr*.5);midi.clear();{NoAllocations guard;p->processBlock(audio,midi);}for(const auto e:midi)rows.push_back({at+e.samplePosition,std::vector<uint8_t>(e.data,e.data+e.numBytes)});}
+            bool lateChannel=false;for(int at=0;at<length;at+=block){if(!lateChannel&&at>=length/2){lateChannel=true;p->drums.edit([](auto& d){d.settings.channel=15;});}host.ppq=at/(sr*.5);midi.clear();{NoCHeap c;NoAllocations guard;p->processBlock(audio,midi);}for(const auto e:midi)rows.push_back({at+e.samplePosition,std::vector<uint8_t>(e.data,e.data+e.numBytes)});}
             const int end=((length+block-1)/block)*block;host.playing=false;host.ppq=end/(sr*.5);midi.clear();p->processBlock(audio,midi);for(const auto e:midi)rows.push_back({end+e.samplePosition,std::vector<uint8_t>(e.data,e.data+e.numBytes)});
             if(recording){auto take=p->midiCapture.take();CHECK(take&&take->finished);CHECK(take->capturedEventsEnd-take->initialEvents==rows.size());
                 for(size_t n=0;n<rows.size();++n){const auto& e=take->event(n+take->initialEvents);CHECK(std::llround(e.seconds*sr)==rows[n].sample);CHECK(rows[n].data==std::vector<uint8_t>(e.bytes.data(),e.bytes.data()+e.size));}
             }
             return rows;
         };
-        for(int style=0;style<11;++style)for(auto sr:{44100.,48000.})for(int block:{64,128}){auto a=render(false,style,block,sr),b=render(true,style,block,sr);CHECK(a.size()==b.size());CHECK(!a.empty());int ons=0;for(auto& r:a)ons+=((r.data[0]&0xf0)==0x90&&r.data.size()==3&&r.data[2]>0);std::cout<<"capture host style "<<style<<" rate "<<sr<<" block "<<block<<" notes "<<ons<<" events "<<a.size()<<"\n";for(size_t n=0;n<a.size();++n){CHECK(a[n].sample==b[n].sample);CHECK(a[n].data==b[n].data);}}
+        for(int style=0;style<12;++style)for(auto sr:{44100.,48000.})for(int block:{64,128}){auto a=render(false,style,block,sr),b=render(true,style,block,sr);CHECK(a.size()==b.size());CHECK(!a.empty());int ons=0;for(auto& r:a)ons+=((r.data[0]&0xf0)==0x90&&r.data.size()==3&&r.data[2]>0);std::cout<<"capture host style "<<style<<" rate "<<sr<<" block "<<block<<" notes "<<ons<<" events "<<a.size()<<"\n";for(size_t n=0;n<a.size();++n){CHECK(a[n].sample==b[n].sample);CHECK(a[n].data==b[n].data);}}
         // Start midway, with a sounding pad and active controllers. The snapshot
         // is private to the take; stopping REC never changes the live output.
         auto p=std::make_unique<StromscoreProcessor>();setParam(*p,"intensitaet",.7f);setParam(*p,"aufbau",0);setParam(*p,"padPattern",1);setParam(*p,"dynamikCc",1);p->prepareToPlay(48000,128);FakeHost host;p->setPlayHead(&host);juce::AudioBuffer<float> audio(2,128);juce::MidiBuffer midi;midi.ensureSize(262144);
