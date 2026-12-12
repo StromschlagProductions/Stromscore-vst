@@ -136,7 +136,7 @@ jobs:
 
       - name: GUI-DEV-Plugin bauen
         if: inputs.test_scope == 'gui_only'
-        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests
+        run: cmake --build build --config Release --parallel 2 --target Stromscore_VST3 ProcessorTests RadioPerformanceTests
 
       - name: DEV-Plugin und gezielte Funktionstests bauen
         if: env.TARGETED_DEV == 'true' && inputs.test_scope != 'gui_only' && inputs.test_scope != 'capture42_targeted'
@@ -180,13 +180,13 @@ jobs:
         shell: pwsh
         run: |
           $filter = '^(Alternatives_(baseline|decisions|constraints|lifecycle)|Development_(memory|determinism|constraints|lifecycle)|AutonomousSelection|HarmonyLock|CustomIdentity|CompositionDensity|CompositionDensityMaximum|MusicalState|BassTransitions|MaterialHandovers|RoleReentry|HarmonicResponsiveness|MusicalOpening|TransportHarmonyAnchor|TransportChaseContext|TransportSemantics|BarryLowerField|BarryRhythmCache|BarryMorph|MusicalMorphUnrest|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM5WarmSeek|CustomCaptureRecency|PlanningQueryNeutrality|MusicalMorphM6|CustomHarmonicMorph|RissVelocity|MusicalPainterCorrections|ShoreProduction|XmasProduction|XmasData|AmericanaProduction|AmericanaData|MusicalQualityRevision|MusicalQualityRevisionData|HarmonicSpans|Drums|CarrierHandovers|Goldsmith|HarmonicLayers|MorriconeTransitions|DarkSynth|IndependentSequences|MusicalTransitionData|MusicalExpression|ExecutionReleaseBoundary|ExpressionReferenceData|RadioPerformance|PerformanceCapture|Processor(Radio|RadioGui|Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|DrumGui|Americana|Xmas|Shore|Transport|TooltipsGui|StylesV4|CustomStyle|CustomJam|CustomJamGui|Density|HarmonyLock|Alternatives|AlternativesGui|State|Ownership|BassTransitions|RoleReentry|HarmonicResponsiveness|BarryMorph|MusicalMorphM3|MusicalMorphM4|MusicalMorphM5|MusicalMorphM6|MusicalOpening|Expression|CcOutput|Live|Revision11Gui|MusicalPainterGui))$'
-          if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(ProcessorMusicalPainterGui|ProcessorDrumGui|ProcessorCapture42Gui|ProcessorRadioGui|ProcessorRadio)$" }
+          if ("${{ inputs.test_scope }}" -eq "gui_only") { $filter = "^(RadioPerformance|ProcessorMusicalPainterGui|ProcessorDrumGui|ProcessorCapture42Gui|ProcessorRadioGui|ProcessorRadio)$" }
           if ("${{ inputs.test_scope }}" -eq "capture42_targeted") { $filter = "^(RadioPerformance|PerformanceCapture|Processor(Radio|RadioGui|Export42|Capture42Session|Capture42Host|Capture42File|Capture42Gui|Drums|Transport|CcOutput|Ownership|State|StylesV4))$" }
           New-Item -ItemType Directory -Force dev-validation | Out-Null
           $inventory = ctest --test-dir build -C Release -R $filter --show-only=json-v1
           if ($LASTEXITCODE -ne 0) { throw "CTest-Inventar fehlgeschlagen" }
           $inventory | Set-Content dev-validation/tests.json
-          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 5 } else { 95 }
+          $expected = if ("${{ inputs.test_scope }}" -eq "gui_only") { 6 } else { 95 }
           if ("${{ inputs.test_scope }}" -eq "capture42_targeted") { $expected = 15 }
           if (($inventory | ConvertFrom-Json).tests.Count -ne $expected) { throw "Unerwartete GUI-/DEV-Testanzahl" }
           git rev-parse HEAD HEAD:Source HEAD:data | Set-Content dev-validation/source-trees.txt

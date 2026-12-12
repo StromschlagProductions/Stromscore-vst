@@ -18,7 +18,7 @@ public:
  std::atomic<double> quarters{0};
  Configuration config()const{return {speed.load(),dwell.load(),maxY.load(),maxZ.load(),rotate.load()};}
  void configure(Configuration c){auto unit=[](float v,float fallback){return std::isfinite(v)?std::clamp(v,0.f,1.f):fallback;};speed=unit(c.speed,.3f);dwell=unit(c.dwell,.65f);maxY=unit(c.maxY,.8f);maxZ=unit(c.maxZ,.25f);rotate=c.rotate;}
- void start(Point p,int style,uint64_t seed){rng=seed?seed:1;position=origin=target=p;controlX=p.x;controlY=p.y;elapsed=zElapsed=0;duration=2;target.y=std::min(p.y,maxY.load());controlY=(p.y+target.y)*.5f;zDuration=2;zFrom=p.z;zTarget=std::min(p.z,maxZ.load());lastQuarter=quarters.load();styleTime=0;time=0;currentStyle=style;historyCount=0;visits={};lastVisits={};heard={};styleVisits={};styleVisits[size_t(style)]=1;lastMaterial=-1;lastMaxY=maxY;lastMaxZ=maxZ;active=true;}
+ void start(Point p,int style,uint64_t seed){rng=seed?seed:1;position=origin=target=p;controlX=p.x;controlY=p.y;elapsed=zElapsed=0;duration=2;target.y=std::min(p.y,maxY.load());controlY=(p.y+target.y)*.5f;zDuration=2;zHolding=false;zFrom=p.z;zTarget=std::min(p.z,maxZ.load());lastQuarter=quarters.load();styleTime=0;time=0;currentStyle=style;historyCount=0;visits={};lastVisits={};heard={};styleVisits={};styleVisits[size_t(style)]=1;lastMaterial=-1;lastMaxY=maxY;lastMaxZ=maxZ;active=true;}
  void stop(){active=false;}
  void setAnchors(std::vector<Anchor> values){anchors=std::move(values);}
  Point point()const{return position;}
@@ -35,14 +35,15 @@ public:
    if(best>=0){currentStyle=best;++styleVisits[size_t(best)];styleTime=0;rotationAfter=48+random()*80;elapsed=duration=0;return true;}
   }
   if(c.maxY!=lastMaxY){origin=position;target=position;target.y=std::min(target.y,c.maxY);elapsed=0;duration=2;controlX=origin.x;controlY=(origin.y+target.y)*.5f;lastMaxY=c.maxY;}
-  if(c.maxZ!=lastMaxZ){zFrom=position.z;zTarget=std::min(position.z,c.maxZ);zElapsed=0;zDuration=2;lastMaxZ=c.maxZ;}
+  if(c.maxZ!=lastMaxZ){zFrom=position.z;zTarget=std::min(position.z,c.maxZ);zElapsed=0;zDuration=2;zHolding=false;lastMaxZ=c.maxZ;}
   if(duration==0||elapsed>=duration){choose(c);}
   elapsed=std::min(duration,elapsed+bars);const float t=float(elapsed/duration),u=t*t*(3-2*t);
   position.x=std::clamp((1-u)*(1-u)*origin.x+2*(1-u)*u*controlX+u*u*target.x,0.f,1.f);
   position.y=std::clamp((1-u)*(1-u)*origin.y+2*(1-u)*u*controlY+u*u*target.y,0.f,std::max(origin.y,c.maxY));
   if(mode==0&&origin.x==target.x&&origin.y==target.y){position.x=origin.x;position.y=origin.y;}
-  zElapsed+=bars;if(zElapsed>=zDuration){zFrom=position.z;zTarget=random()<.3?0.f:float(random()*c.maxZ);zElapsed=0;zDuration=8+random()*48;}
-  const float zt=float(std::min(1.,zElapsed/zDuration)),zu=zt*zt*(3-2*zt);position.z=std::clamp(zFrom+(zTarget-zFrom)*zu,0.f,std::max(zFrom,c.maxZ));
+  zElapsed=std::min(zDuration,zElapsed+bars);
+  const float zt=float(zElapsed/zDuration),zu=zt*zt*(3-2*zt);position.z=std::clamp(zFrom+(zTarget-zFrom)*zu,0.f,std::max(zFrom,c.maxZ));
+  if(zElapsed>=zDuration){position.z=zTarget;zFrom=position.z;zElapsed=0;if(!zHolding){zHolding=true;zDuration=4+random()*24;}else{zHolding=false;zTarget=random()<.3?0.f:float(random()*c.maxZ);zDuration=8+random()*48;}}
   return false;
  }
  double lastQuarter=0;
@@ -52,6 +53,7 @@ private:
  std::array<std::array<bool,2048>,12> heard{};
  std::array<unsigned,12> styleVisits{};
  std::array<Point,32> history{};int historyCount=0,currentStyle=0,lastMaterial=-1;
+ bool zHolding=false;
  uint64_t rng=1;Point position,origin,target;float controlX=0,controlY=0,zFrom=0,zTarget=0,lastMaxY=.8f,lastMaxZ=.25f;
  double time=0,elapsed=0,duration=0,zElapsed=0,zDuration=1,styleTime=0,rotationAfter=64;
  double random(){rng^=rng>>12;rng^=rng<<25;rng^=rng>>27;return ((rng*2685821657736338717ULL)>>11)*(1.0/9007199254740992.0);}
