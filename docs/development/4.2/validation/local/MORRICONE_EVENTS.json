@@ -1,0 +1,632 @@
+{
+  "duration_seconds": 180,
+  "events": 6701,
+  "note_ons": 1412,
+  "controllers": 3877,
+  "performed_pad_bass_changes": [
+    {
+      "seconds": 0.0,
+      "quarter": 0.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 0.6,
+      "quarter": 1.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 1.2,
+      "quarter": 2.0,
+      "long_pad": [
+        58,
+        62,
+        69,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 6.0,
+      "quarter": 10.0,
+      "long_pad": [
+        55,
+        62,
+        72,
+        76
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 10.8,
+      "quarter": 18.0,
+      "long_pad": [
+        57,
+        65,
+        74,
+        76
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 19.2,
+      "quarter": 32.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 19.8,
+      "quarter": 33.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 20.4,
+      "quarter": 34.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 25.2,
+      "quarter": 42.0,
+      "long_pad": [
+        60,
+        65,
+        74,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 30.0,
+      "quarter": 50.0,
+      "long_pad": [
+        60,
+        65,
+        69,
+        79
+      ],
+      "long_bass": [
+        41
+      ]
+    },
+    {
+      "seconds": 34.8,
+      "quarter": 58.0,
+      "long_pad": [
+        60,
+        62,
+        67,
+        79
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 38.4,
+      "quarter": 64.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 39.0,
+      "quarter": 65.0,
+      "long_pad": [
+        58,
+        62,
+        69,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 43.8,
+      "quarter": 73.0,
+      "long_pad": [
+        55,
+        62,
+        72,
+        76
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 48.6,
+      "quarter": 81.0,
+      "long_pad": [
+        57,
+        65,
+        74,
+        76
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 57.6,
+      "quarter": 96.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 58.2,
+      "quarter": 97.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 60.0,
+      "quarter": 100.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 61.2,
+      "quarter": 102.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 61.8,
+      "quarter": 103.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 66.6,
+      "quarter": 111.0,
+      "long_pad": [
+        60,
+        65,
+        74,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 71.4,
+      "quarter": 119.0,
+      "long_pad": [
+        60,
+        65,
+        69,
+        79
+      ],
+      "long_bass": [
+        41
+      ]
+    },
+    {
+      "seconds": 76.2,
+      "quarter": 127.0,
+      "long_pad": [
+        60,
+        62,
+        67,
+        79
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 76.8,
+      "quarter": 128.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 77.4,
+      "quarter": 129.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 82.8,
+      "quarter": 138.0,
+      "long_pad": [
+        60,
+        65,
+        74,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 87.6,
+      "quarter": 146.0,
+      "long_pad": [
+        60,
+        65,
+        69,
+        79
+      ],
+      "long_bass": [
+        41
+      ]
+    },
+    {
+      "seconds": 92.4,
+      "quarter": 154.0,
+      "long_pad": [
+        60,
+        62,
+        67,
+        79
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 96.0,
+      "quarter": 160.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 100.8,
+      "quarter": 168.0,
+      "long_pad": [
+        60,
+        65,
+        74,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 105.6,
+      "quarter": 176.0,
+      "long_pad": [
+        60,
+        65,
+        69,
+        79
+      ],
+      "long_bass": [
+        41
+      ]
+    },
+    {
+      "seconds": 110.4,
+      "quarter": 184.0,
+      "long_pad": [
+        60,
+        62,
+        67,
+        79
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 115.2,
+      "quarter": 192.0,
+      "long_pad": [
+        58,
+        62,
+        69,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 120.0,
+      "quarter": 200.0,
+      "long_pad": [
+        55,
+        62,
+        72,
+        76
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 124.8,
+      "quarter": 208.0,
+      "long_pad": [
+        57,
+        65,
+        74,
+        76
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 134.4,
+      "quarter": 224.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 135.0,
+      "quarter": 225.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 136.2,
+      "quarter": 227.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        77
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 141.0,
+      "quarter": 235.0,
+      "long_pad": [
+        60,
+        65,
+        74,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 145.8,
+      "quarter": 243.0,
+      "long_pad": [
+        60,
+        65,
+        69,
+        79
+      ],
+      "long_bass": [
+        41
+      ]
+    },
+    {
+      "seconds": 150.6,
+      "quarter": 251.0,
+      "long_pad": [
+        60,
+        62,
+        67,
+        79
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 153.6,
+      "quarter": 256.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 154.2,
+      "quarter": 257.0,
+      "long_pad": [
+        58,
+        62,
+        69,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 159.0,
+      "quarter": 265.0,
+      "long_pad": [
+        55,
+        62,
+        72,
+        76
+      ],
+      "long_bass": [
+        48
+      ]
+    },
+    {
+      "seconds": 163.8,
+      "quarter": 273.0,
+      "long_pad": [
+        57,
+        65,
+        74,
+        76
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 172.8,
+      "quarter": 288.0,
+      "long_pad": [
+        57,
+        64,
+        74,
+        78
+      ],
+      "long_bass": [
+        50
+      ]
+    },
+    {
+      "seconds": 173.4,
+      "quarter": 289.0,
+      "long_pad": [
+        58,
+        62,
+        69,
+        77
+      ],
+      "long_bass": [
+        46
+      ]
+    },
+    {
+      "seconds": 178.2,
+      "quarter": 297.0,
+      "long_pad": [
+        55,
+        62,
+        72,
+        76
+      ],
+      "long_bass": [
+        48
+      ]
+    }
+  ]
+}

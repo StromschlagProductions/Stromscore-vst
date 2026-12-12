@@ -1,0 +1,222 @@
+{
+  "complete": true,
+  "all_ordered_bytes_equal": true,
+  "cases": [
+    {
+      "style": 0,
+      "variant": 0,
+      "ordered_sha256": "2fff845938bbb8cd001ff2ca919feb3349571b9bd48b53fa8de3d08c7f45dc83",
+      "events": 188
+    },
+    {
+      "style": 0,
+      "variant": 1,
+      "ordered_sha256": "059b72ed936631d9275c4698c4db9c556dc365fec6a719b75a67100259cacbe1",
+      "events": 278
+    },
+    {
+      "style": 0,
+      "variant": 2,
+      "ordered_sha256": "afa9ad36cebf7d13633c91a98f5c641599a80fb9e21b4e2f547d8d46cc06bbbc",
+      "events": 34
+    },
+    {
+      "style": 1,
+      "variant": 0,
+      "ordered_sha256": "04e0da5850b5d9bd7e9aa0be0f3b1df9b049ef6f49426680f51a9d041e149575",
+      "events": 124
+    },
+    {
+      "style": 1,
+      "variant": 1,
+      "ordered_sha256": "2544761e4949442f77b9f4b41164ce7546523ba35f315a0d6af5987b6e812660",
+      "events": 178
+    },
+    {
+      "style": 1,
+      "variant": 2,
+      "ordered_sha256": "b383c9dc904ea95c2d556dceafa8fcb8901970b40a6ff850cb213cc235b63361",
+      "events": 18
+    },
+    {
+      "style": 2,
+      "variant": 0,
+      "ordered_sha256": "a218bbe43325ccd8a61a92c5099873970b38a29d621a7bbdff1730b3a925d45e",
+      "events": 152
+    },
+    {
+      "style": 2,
+      "variant": 1,
+      "ordered_sha256": "748ec08f3452c483b088b38f120cdb6654d5ecb44a79f06435410d44b3b867cc",
+      "events": 250
+    },
+    {
+      "style": 2,
+      "variant": 2,
+      "ordered_sha256": "65f452d738db07074acf995ee3e6ecf608d72909e922286aafad241b004f51c9",
+      "events": 16
+    },
+    {
+      "style": 3,
+      "variant": 0,
+      "ordered_sha256": "504640f232c943ff31d6dac0abcad2053dd53671d153b6bfaf218c35e9b65eca",
+      "events": 211
+    },
+    {
+      "style": 3,
+      "variant": 1,
+      "ordered_sha256": "4064ea5fb546fa38541766147cd6c68fdb92a485007aee8ac83c6a606ef114b7",
+      "events": 269
+    },
+    {
+      "style": 3,
+      "variant": 2,
+      "ordered_sha256": "b4c43c3a65c8f506c25e46e866161a847d1cde6d1e381af1b6d29580c47f370b",
+      "events": 26
+    },
+    {
+      "style": 4,
+      "variant": 0,
+      "ordered_sha256": "4e4ef7ae60b7dc65d3b7d67f9f322e063f7752036524b21e07a54c04e357ebe5",
+      "events": 180
+    },
+    {
+      "style": 4,
+      "variant": 1,
+      "ordered_sha256": "c9b419cd8be5c94c9940be6f42523d5a9f8ef2df84771e3549e66896252b97d2",
+      "events": 249
+    },
+    {
+      "style": 4,
+      "variant": 2,
+      "ordered_sha256": "2103c6e31fc3856713320c6720dd1859e3a3f172e0582aee5a7e5c726a99980d",
+      "events": 60
+    },
+    {
+      "style": 5,
+      "variant": 0,
+      "ordered_sha256": "addfd10a91f1b5d5f952090da80a124363605c871689c64d089c63a28ed062d9",
+      "events": 341
+    },
+    {
+      "style": 5,
+      "variant": 1,
+      "ordered_sha256": "7a43c788ee6fb707199450d9708f47f5e99ceaa1887572e3c551b074043b955f",
+      "events": 337
+    },
+    {
+      "style": 5,
+      "variant": 2,
+      "ordered_sha256": "d1125bbd6a533acfbb33c7f4800bab826c291ed2e86bd37316281523db64ef3f",
+      "events": 66
+    },
+    {
+      "style": 6,
+      "variant": 0,
+      "ordered_sha256": "645d3f9a13887af15ffbf345bc604554748a9f6d1b8ae65bcefb53e77715ec7e",
+      "events": 309
+    },
+    {
+      "style": 6,
+      "variant": 1,
+      "ordered_sha256": "3f6062080d7b7b36e9b6bf51e2b91b8911ebde1b7daa0bb2bb2cf83c5b0711c3",
+      "events": 268
+    },
+    {
+      "style": 6,
+      "variant": 2,
+      "ordered_sha256": "ae8b800a047027d140f23c875e4b010f5b9cf60592f41b4639b6ab41be12ca60",
+      "events": 75
+    },
+    {
+      "style": 7,
+      "variant": 0,
+      "ordered_sha256": "70559dca7072d3b49927c51f14bf7caf46ee1e975f701c99c2a59163cce3d832",
+      "events": 435
+    },
+    {
+      "style": 7,
+      "variant": 1,
+      "ordered_sha256": "d061a16f5beb461c2b34a67470cadb2d4b1a1af30ded20d12f0dfe7b555eec4c",
+      "events": 381
+    },
+    {
+      "style": 7,
+      "variant": 2,
+      "ordered_sha256": "aeca329c2912e4a26ef1e4ed314d23b499049eefd5fe3847b14f87d9d7e8e60d",
+      "events": 54
+    },
+    {
+      "style": 8,
+      "variant": 0,
+      "ordered_sha256": "5f13ed92b7d59bf40cd2af4e9f979b5f9556c42e1dd8bd5f108c4fbd73a07d0e",
+      "events": 212
+    },
+    {
+      "style": 8,
+      "variant": 1,
+      "ordered_sha256": "cf69e6439568b735c706962e785b0c87e4df2367dd05d043e24907c11a6c686e",
+      "events": 260
+    },
+    {
+      "style": 8,
+      "variant": 2,
+      "ordered_sha256": "a48c00664611fc305188be2645c200217cf143c09a1c59099e5219304ab3f1ff",
+      "events": 68
+    },
+    {
+      "style": 9,
+      "variant": 0,
+      "ordered_sha256": "c5d4ba52e37bb0cdd9129b525917fb8444b5e31fd3be8614332a8895d171867e",
+      "events": 251
+    },
+    {
+      "style": 9,
+      "variant": 1,
+      "ordered_sha256": "5b5c345c390e2db3a153fa10d3a3f51077fb074d29f9d546aeb3160e98848ced",
+      "events": 255
+    },
+    {
+      "style": 9,
+      "variant": 2,
+      "ordered_sha256": "b5554dc1bc379c7301fe75b6aeb7b35e06efbeed3de0094ef7cfe8b11a0a3cf8",
+      "events": 76
+    },
+    {
+      "style": 10,
+      "variant": 0,
+      "ordered_sha256": "1c8c08f2cbf512ca3eb86379be47f0817e3099dc8f3fa3571b71fbc34a893034",
+      "events": 76
+    },
+    {
+      "style": 10,
+      "variant": 1,
+      "ordered_sha256": "3e87d3ad4bdd5625510576b88f8502b835e33c555171356fad1cb4305bbe671c",
+      "events": 84
+    },
+    {
+      "style": 10,
+      "variant": 2,
+      "ordered_sha256": "9104de3ec74548951c2e3ddc0434453ee1a9f93f7211c47f26eb565d9759fc11",
+      "events": 50
+    },
+    {
+      "style": 11,
+      "variant": 0,
+      "ordered_sha256": "ea5619de3e67b0209c52e93ee23cab1378e375ba3cbecd3d06f3646f0de1e21b",
+      "events": 227
+    },
+    {
+      "style": 11,
+      "variant": 1,
+      "ordered_sha256": "59504f9db0899fb3ed49415a1b24958b160ed20daab428606af97359d96f2b61",
+      "events": 227
+    },
+    {
+      "style": 11,
+      "variant": 2,
+      "ordered_sha256": "a2ff173289667f7e38abcfeabd714f1cb7b2a82f6f24692a646a0c909f80b8fd",
+      "events": 14
+    }
+  ]
+}
