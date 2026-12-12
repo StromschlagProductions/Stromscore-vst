@@ -38,7 +38,7 @@ on:
 
 concurrency:
   group: >-
-    windows-vst3-${{ github.ref }}-${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || startsWith(github.event.head_commit.message, 'release: Stromscore ') }}-${{ inputs.capture42_check && inputs.test_scope || '' }}
+    windows-vst3-${{ github.ref }}-${{ github.sha }}-${{ (github.event_name == 'workflow_dispatch' && inputs.publish) || startsWith(github.event.head_commit.message, 'release: Stromscore ') }}-${{ inputs.capture42_check && inputs.test_scope || '' }}
   cancel-in-progress: ${{ github.event_name != 'workflow_dispatch' }}
 
 permissions:

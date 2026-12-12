@@ -22,8 +22,12 @@ static int testTooltipPreferenceGui(){
      dialog=std::make_unique<RangePanel>(*p,0,juce::Colours::black,juce::Colours::orange,juce::Colours::white,juce::Colours::grey);editor->addAndMakeVisible(*dialog);dialog->setBounds(50,90,600,400);
      int texts=0;std::function<void(juce::Component&)> scan=[&](juce::Component& c){if(auto* t=dynamic_cast<juce::TooltipClient*>(&c);t&&t->getTooltip().isNotEmpty()){++texts;CHECK(tip->getTipFor(c).isEmpty());}for(auto* child:c.getChildren())scan(*child);};scan(*dialog);CHECK(texts>0);
     });
-    steps.push_back([this]{auto* otherBox=dynamic_cast<juce::ToggleButton*>(drumFind(*second,"show-tooltips"));CHECK(otherBox&&!otherBox->getToggleState());dialog.reset();box->setToggleState(true,juce::sendNotificationSync);CHECK(StromscoreUiPreferences::instance().tooltipsEnabled());CHECK(pad->getTooltip()==padText);});
-    steps.push_back([this]{CHECK(tip->getTipFor(*pad).isNotEmpty());tip.reset();otherTip.reset();editor.reset();second.reset();p.reset();q.reset();pad=nullptr;});
+    steps.push_back([this]{auto* otherBox=dynamic_cast<juce::ToggleButton*>(drumFind(*second,"show-tooltips"));CHECK(otherBox&&!otherBox->getToggleState());dialog.reset();box->setToggleState(true,juce::sendNotificationSync);CHECK(StromscoreUiPreferences::instance().tooltipsEnabled());CHECK(pad->getTooltip()==padText);
+     // TooltipWindow legitimately suppresses tips outside the foreground app.
+     // Re-establish the desktop precondition after the persistence child exits.
+     std::cout<<"Tooltip desktop before focus: foreground="<<juce::Process::isForegroundProcess()<<" mouse="<<juce::ModifierKeys::currentModifiers.isAnyMouseButtonDown()<<" modal="<<pad->isCurrentlyBlockedByAnotherModalComponent()<<"\n";
+     editor->toFront(true);editor->getPeer()->grabFocus();});
+    steps.push_back([this]{CHECK(juce::Process::isForegroundProcess());CHECK(!juce::ModifierKeys::currentModifiers.isAnyMouseButtonDown());CHECK(!pad->isCurrentlyBlockedByAnotherModalComponent());CHECK(StromscoreUiPreferences::instance().tooltipsEnabled());CHECK(pad->getTooltip()==padText);CHECK(tip->getTipFor(*pad).isNotEmpty());tip.reset();otherTip.reset();editor.reset();second.reset();p.reset();q.reset();pad=nullptr;});
    }
    steps.push_back([this]{StromscoreUiPreferences::instance().setTooltipsEnabled(original);});startTimer(200);
   }
