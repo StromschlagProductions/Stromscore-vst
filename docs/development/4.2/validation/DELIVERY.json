@@ -1,6 +1,6 @@
 {
-  "product_commit": "e9d236f526ee3361cc3127721561c53cee98397f",
-  "workflow": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48951052927",
+  "product_commit": "68df0d9d92c238f553618a7919e4f5b44fbdcc55",
+  "workflow": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48953008690",
   "windows_targeted_tests": 12,
   "previous_wide_tests": 92,
   "previous_wide_run": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48949076230",
@@ -19,6 +19,18 @@
     "download/Stromscore-v4.2-DEV-e9d236f-Windows-VST3.zip": {
       "bytes": 3638517,
       "sha256": "547df406fc8ad6e7274c724fbd545d6c852d185c58e362a0e829524ff2ed5393"
+    },
+    "download/Stromscore-v4.2-DEV-68df0d9-Windows-VST3.zip.sha256": {
+      "bytes": 111,
+      "sha256": "94b10090186ef29f520134497bb340b294ee3b2ae7a52ed0c93a9392c469dfe3"
+    },
+    "download/Stromscore-v4.2-DEV-68df0d9-Windows-VST3.zip": {
+      "bytes": 3638418,
+      "sha256": "19d0ced0c7e210bdb1b02b2980062641df8974bbe0fb08d987e37d1a1c7191e5"
     }
-  }
+  },
+  "audio_midi_commit": "e9d236f526ee3361cc3127721561c53cee98397f",
+  "audio_validation_workflow": "https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48951052927",
+  "windows_final_gui_tests": 3,
+  "audio_midi_unchanged_after_full_validation": true
 }

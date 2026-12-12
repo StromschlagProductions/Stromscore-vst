@@ -2,11 +2,11 @@
 
 ## Ausgelieferter Stand
 
-Produkt-/Buildcommit **e9d236f526ee3361cc3127721561c53cee98397f**, Branch **develop/stromscore-4.2**. Nachfolgende Commits sichern ausschließlich Dokumentation, Prüfbelege und Download. Finaler erfolgreicher Windows-Lauf: [48951052927](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48951052927).
+Produkt-/Buildcommit **68df0d9d92c238f553618a7919e4f5b44fbdcc55**, Branch **develop/stromscore-4.2**. Nachfolgende Commits sichern ausschließlich Dokumentation, Prüfbelege und Download. Finaler erfolgreicher Windows-Lauf: [48953008690](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/48953008690). Der Audio-/MIDI-Code ist unverändert zum vollständig geprüften Sicherheitsstand e9d236f52 / Windows-Lauf48951052927.
 
-Paket: **Stromscore-v4.2-DEV-e9d236f-Windows-VST3.zip**. SHA-256:
+Paket: [Stromscore-v4.2-DEV-68df0d9-Windows-VST3.zip](download/Stromscore-v4.2-DEV-68df0d9-Windows-VST3.zip). SHA-256:
 
-`547df406fc8ad6e7274c724fbd545d6c852d185c58e362a0e829524ff2ed5393`
+`19d0ced0c7e210bdb1b02b2980062641df8974bbe0fb08d987e37d1a1c7191e5`
 
 Das ZIP enthält unmittelbar den installierbaren Ordner Stromscore.vst3. Keine offizielle Veröffentlichung und kein Tag. main bleibt c2cd175ef01b194a4fe118bc6073aa64fea495aa; v4.1 bleibt e7748438c309e0aacc75784eeb25a28d46cb9f56. Homepage und Gesamtbundle wurden nicht bearbeitet.
 
@@ -33,6 +33,12 @@ Lokal bestanden zusätzlich 61 entsprechende Referenzfälle, 36 Exportpaare, Exp
 
 Tatsächlich gerenderte Oberfläche: dunkel/hell bei 600/960/1200 Pixeln sowie Aufnahmebereitschaft, Aufnahme und fertiger Take. Bilder unter gui/. Vorhandene JUCE-Debug-String-/Shutdown-Assertions der lokalen GUI-Werkzeuge stehen unverändert in den Logs; sie wurden weder als erfolgreiche Windows-Stabilitätsabnahme ausgegeben noch durch Produktänderungen kaschiert.
 
+### Abschließende GUI-Zustandskorrektur
+
+68df0d9d9 korrigiert ausschließlich die Aktualisierung der Taktbeschriftung und Dateigeneration nach einer Projekt-/Presetladung bei bereits geöffnetem Editor. Der gespeicherte Wert war zuvor korrekt übernommen, die Beschriftung jedoch veraltet. Ein alter vorbereiteter Export kann nun nicht einer inzwischen wiederhergestellten anderen Taktzahl zugeordnet werden. Neue Regression mit tatsächlichem XML-Restore8→4096, beide Themes und drei Skalierungen mit4096 tatsächlich gerendert.
+
+Abschließender Windows-Lauf48953008690: **3/3 GUI-Tests**, erneut **pluginval Strictness8: SUCCESS**, Version, Paket und Prüfsumme erfolgreich. Audio-Prozessor, Aufnahme, Takewiedergabe, Exportbackend, LIVE, Engine und Daten gegenüber dem vollständig geprüften e9d236f52 **direkt unverändert**; die vorliegenden MIDI-/CC-, Performance- und Funktionsnachweise wurden deshalb wiederverwendet. Keine erneute allgemeine Engine-Abnahme und keine neuen musikalischen Funktionen. Originale JUnit- und pluginval-Artefakte sowie Joblog sind unter validation/ gesichert. Das vorher ebenfalls geprüfte e9-Paket bleibt als Vorversion erhalten; ausgeliefert wird68df0d9d9.
+
 ## Gemessene Echtzeitkosten
 
 Uninstrumentierte Windows-Release-Prozessoraufrufe; je statischem Kontext drei Wiederholungen, 48 Kombinationen aus Stil, Samplerate und Blockgröße. Die folgenden typischen Werte sind Mediane der kontextweisen Wiederholungsmediane, Maxima bleiben ungemittelt. Vollständige Messreihen und Perzentile: validation/Windows-e9d236f-Capture-Checks.zip und validation/windows-performance/.
@@ -46,7 +52,7 @@ Uninstrumentierte Windows-Release-Prozessoraufrufe; je statischem Kontext drei W
 | Höchster statischer Einzelblock | 1.701,90 | 2.308,50 | 1.648,70 |
 | Statische Blockbudgetüberschreitungen insgesamt | 12 | 13 | 12 |
 
-Die laufende typische Mehrzeit mit Aufnahme beträgt hier rund 0,03µs. Die Startwerte sind nicht vollständig kostenfrei: REC liegt im Gesamtmedian etwa 16,3µs über 4.1. Die größte kontextweise mediane Startdifferenz beträgt etwa **327,8µs** bei Williams/44,1kHz/64Samples (666,2 → 994,0µs), ebenfalls im Rohdatensatz ausgewiesen. Die unmittelbar zuvor außerhalb des Audiothreads vorbereiteten rund 49,55MiB können Kaltstart-/Speichereffekte beeinflussen; die genaue Ursache dieser Einzelkontextdifferenz wurde nicht isoliert bewiesen. Sie wird nicht durch einen Gesamtmittelwert verborgen.
+Die laufende typische Mehrzeit mit Aufnahme beträgt hier rund 0,03µs. Die Startwerte sind nicht vollständig kostenfrei: REC liegt im Gesamtmedian etwa 16,3µs über 4.1. Die größte kontextweise mediane Startdifferenz beträgt etwa **327,8µs** bei Herrmann/44,1kHz/64Samples (666,2 → 994,0µs), ebenfalls im Rohdatensatz ausgewiesen. Die unmittelbar zuvor außerhalb des Audiothreads vorbereiteten rund 49,55MiB können Kaltstart-/Speichereffekte beeinflussen; die genaue Ursache dieser Einzelkontextdifferenz wurde nicht isoliert bewiesen. Sie wird nicht durch einen Gesamtmittelwert verborgen.
 
 Vereinzelte Budgetüberschreitungen bestehen bereits in 4.1 und bleiben als Grenze bestehen. Der höchste Einzelwert ohne REC (2.308,5µs) ist ein kalter X-MAS-Start; es gibt keinen hinreichenden Nachweis, ihn ausschließlich dem Betriebssystem zuzuschreiben. Über alle 157 Fälle liegen die höchsten Wallclock-Werte bei 1.754,3 / 2.308,5 / 1.684,7µs. Keine Behauptung vollständiger Ausreißerfreiheit. Windows-GetThreadTimes quantisiert kurze CPU-Zeiten teilweise auf null; deshalb wurden Threadzyklen und Wallclock getrennt ausgewertet. Null ist dort kein Nachweis kostenloser Verarbeitung.
 

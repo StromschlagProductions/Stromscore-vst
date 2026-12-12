@@ -1,0 +1,5 @@
+git diff --name-only e9d236f52 68df0d9d9 -- Source data
+Source/PluginEditor.cpp
+Source/PluginEditor.h
+
+Nur Editor. Audio-/MIDI-Prozessor, Recorder, Wiedergabe, Exportbackend, Engine und Daten unverändert.
