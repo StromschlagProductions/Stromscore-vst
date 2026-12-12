@@ -1,0 +1,655 @@
+[
+  {
+    "id": 478009620,
+    "tag": "v4.1",
+    "assets": [
+      {
+        "id": 864863720,
+        "name": "oberflaeche-akkordfolge.png",
+        "digest": "sha256:5c218b498b694f7c574911160f591404e93ce2554553d5754b977674726587bf"
+      },
+      {
+        "id": 864863722,
+        "name": "oberflaeche-ccbereich.png",
+        "digest": "sha256:eb86fab88bbc4b1cea186dc3d860989cb7d47ea2330768e5e7c179a5e1a057d4"
+      },
+      {
+        "id": 864863721,
+        "name": "oberflaeche-dunkel.png",
+        "digest": "sha256:92e1702a2871dfc5fe871442ef2eaff585dd827bbcc2b644ca52775453435d45"
+      },
+      {
+        "id": 864863718,
+        "name": "oberflaeche-hell.png",
+        "digest": "sha256:1927528450a653009afbade1b91ac0c71f954addab928d9d698195b22453784f"
+      },
+      {
+        "id": 864863738,
+        "name": "oberflaeche-stich.png",
+        "digest": "sha256:de4e33c1939d03efd2863dfa0ebfcdb58a17ca83633df3c6281a961c77c1d6f9"
+      },
+      {
+        "id": 864863717,
+        "name": "oberflaeche-tonumfang.png",
+        "digest": "sha256:086cefd30c3b0aac6725736712a8d309baff22eee8c20fac8a2797d37b59fc8f"
+      },
+      {
+        "id": 864863742,
+        "name": "oberflaeche-wendungsinfo.png",
+        "digest": "sha256:4d0ea99fa9e8167018dada448d4ebed0f03b1a5bd2abd9f30b4a71c69140e1e3"
+      },
+      {
+        "id": 864863710,
+        "name": "ORCHESTRIERUNG.md",
+        "digest": "sha256:5c2333fb2acd43e92c263a00ca875bd6a3bc50e5eb462230ec8bfcca0d871cd3"
+      },
+      {
+        "id": 864882395,
+        "name": "PRUEFUNG-4.1.md",
+        "digest": "sha256:397098c0212be9a3ab34d571949a697afcb7ea8c0052a6dbe508d16aeb79146e"
+      },
+      {
+        "id": 864882426,
+        "name": "PUBLICATION.json",
+        "digest": "sha256:75cbdbe54ccbf19f93db5b653392fd960bd78a5ca8e8abe264d82a7516229028"
+      },
+      {
+        "id": 864863713,
+        "name": "screenshots.json",
+        "digest": "sha256:ec3440dfa99839e74d196ac2b1598aace7ba6a28ecd2b7f612cd20321eb155cb"
+      },
+      {
+        "id": 864863715,
+        "name": "Stromscore-v4.1-Windows-VST3.zip",
+        "digest": "sha256:1838596c76e3642e4a6f822ec3e1f5070a5a655d7de5ee9bd154d216df2ba384"
+      },
+      {
+        "id": 864863727,
+        "name": "Stromscore-v4.1-Windows-VST3.zip.sha256",
+        "digest": "sha256:81df801bf0af46ced6ac80a030c7bb0b6f085939011e6827cf8bd64c626cc234"
+      },
+      {
+        "id": 864863726,
+        "name": "WENDUNGEN.md",
+        "digest": "sha256:becaafd1810b83d84c611908b4c36a102419fd6072b53b055deea9a400335e38"
+      }
+    ]
+  },
+  {
+    "id": 462641907,
+    "tag": "v3.0",
+    "assets": [
+      {
+        "id": 809763831,
+        "name": "oberflaeche-akkordfolge.png",
+        "digest": "sha256:e9b543ee3155adb184117b802bbe73cbe223541969d3930d73802119c50a8fa1"
+      },
+      {
+        "id": 809763828,
+        "name": "oberflaeche-ccbereich.png",
+        "digest": "sha256:eda36b26ba42651a3c5970bdfc3c516ba6c9cc38dfba45b38136345d9b70c3b5"
+      },
+      {
+        "id": 809763834,
+        "name": "oberflaeche-dunkel.png",
+        "digest": "sha256:111ec6d9b82c79535e51c95f8812a51b3241a40dc22d0f1a66af615c1a695d98"
+      },
+      {
+        "id": 809763829,
+        "name": "oberflaeche-hell.png",
+        "digest": "sha256:5396dc09410aadad062c7038662fc2dd9cadc9f74fb45476a692c5bf0e1dc2a4"
+      },
+      {
+        "id": 809763827,
+        "name": "oberflaeche-stich.png",
+        "digest": "sha256:5e83dd4b09c481a88c5bb37a0e976bf89f6e2095d8b625fdb6c3d4cec3635fe8"
+      },
+      {
+        "id": 809763837,
+        "name": "oberflaeche-tonumfang.png",
+        "digest": "sha256:875bc038c013200dd97bd177815c6bdf5b7395454c0e50d77cf9ed694891d6d5"
+      },
+      {
+        "id": 809763833,
+        "name": "oberflaeche-wendungsinfo.png",
+        "digest": "sha256:8a224327b12dc96a17afc5d5110d5964ec570b70252d74b6817b88f205084b5a"
+      },
+      {
+        "id": 809763818,
+        "name": "ORCHESTRIERUNG.md",
+        "digest": "sha256:5c2333fb2acd43e92c263a00ca875bd6a3bc50e5eb462230ec8bfcca0d871cd3"
+      },
+      {
+        "id": 809785093,
+        "name": "PRUEFUNG-3.0.md",
+        "digest": "sha256:ec44449ab18225cf7aa65489e807ff5c1fa0a48e5943975f64e2779f288274fb"
+      },
+      {
+        "id": 809785090,
+        "name": "PUBLICATION.json",
+        "digest": "sha256:c6eaf402af4138c92c6fd3b9f481c066437e4f8687295598563e61343ad07f93"
+      },
+      {
+        "id": 809763825,
+        "name": "screenshots.json",
+        "digest": "sha256:d44cb39c60c4882e6dfa21e605cf2a962e8033c4189daf831ed9231fddf7017f"
+      },
+      {
+        "id": 809763842,
+        "name": "Stromscore-v3.0-Windows-VST3.zip",
+        "digest": "sha256:2e40b308f19fabc18cf05fe935aa88bcc88b47b9ba430ac310074b87295fb368"
+      },
+      {
+        "id": 809763819,
+        "name": "Stromscore-v3.0-Windows-VST3.zip.sha256",
+        "digest": "sha256:861b2249b24cac21fb02c07b492550ee2eb6b415eff681ce910100537c7456b1"
+      },
+      {
+        "id": 809763830,
+        "name": "WENDUNGEN.md",
+        "digest": "sha256:becaafd1810b83d84c611908b4c36a102419fd6072b53b055deea9a400335e38"
+      }
+    ]
+  },
+  {
+    "id": 454728723,
+    "tag": "v2.1",
+    "assets": [
+      {
+        "id": 780362814,
+        "name": "oberflaeche-akkordfolge.png",
+        "digest": "sha256:286d59392f769afa19d069422162f3caf3f12bf5a88568943eafe9de5bb00fad"
+      },
+      {
+        "id": 780362821,
+        "name": "oberflaeche-ccbereich.png",
+        "digest": "sha256:110f604fb0a75e75a2b2f1bd751913b32e0929659fc590ac9ed17466f8dabdaa"
+      },
+      {
+        "id": 780362815,
+        "name": "oberflaeche-dunkel.png",
+        "digest": "sha256:c9e9a6ccb0358f3523a2214aac82b5bec8d635bfd72ce9553263205c49915a2f"
+      },
+      {
+        "id": 780362828,
+        "name": "oberflaeche-hell.png",
+        "digest": "sha256:7a35794a82c1f7e2e914c40f4d66aed359e47443608a9f620b8e84cdfb0a82ca"
+      },
+      {
+        "id": 780362822,
+        "name": "oberflaeche-stich.png",
+        "digest": "sha256:4bf6994239e297c2091928750b93e2b013a970c1a28ba19a3a59dec4e5385690"
+      },
+      {
+        "id": 780362817,
+        "name": "oberflaeche-tonumfang.png",
+        "digest": "sha256:4104ac4b2259ea8a361a44646a38eb27f4b40020e688b78b98950b52a13260c0"
+      },
+      {
+        "id": 780362818,
+        "name": "oberflaeche-wendungsinfo.png",
+        "digest": "sha256:73206d5f47d2c99b423fe79476b4cae93434b35b661ecd4a86a7434240f999a9"
+      },
+      {
+        "id": 780362823,
+        "name": "ORCHESTRIERUNG.md",
+        "digest": "sha256:5c2333fb2acd43e92c263a00ca875bd6a3bc50e5eb462230ec8bfcca0d871cd3"
+      },
+      {
+        "id": 780362819,
+        "name": "PRUEFUNG-2.1.md",
+        "digest": "sha256:0011b46fe06e80912578b7f55e15d02010cc2a2c2c3dcf1ca53051137947063d"
+      },
+      {
+        "id": 780362810,
+        "name": "screenshots.json",
+        "digest": "sha256:e0696ea82a04b160466239a2a2cc6a90645348c225637fb0d25b17bb23e9720a"
+      },
+      {
+        "id": 780362826,
+        "name": "Stromscore-v2.1-Windows-VST3.zip",
+        "digest": "sha256:7929cad24471b24af555248d8a9432379199d20d1045f193a19391c388a8b350"
+      },
+      {
+        "id": 780362820,
+        "name": "Stromscore-v2.1-Windows-VST3.zip.sha256",
+        "digest": "sha256:695183f85a6066fb167c8063b939b1deac7443b296e5bb41801b5a16d409464f"
+      },
+      {
+        "id": 780362816,
+        "name": "WENDUNGEN.md",
+        "digest": "sha256:becaafd1810b83d84c611908b4c36a102419fd6072b53b055deea9a400335e38"
+      }
+    ]
+  },
+  {
+    "id": 454656058,
+    "tag": "v2.0",
+    "assets": [
+      {
+        "id": 780161447,
+        "name": "oberflaeche-akkordfolge.png",
+        "digest": "sha256:1b427352a4239aed31bbeedd1ea334ad210f04066f8bbe336341d980b342696b"
+      },
+      {
+        "id": 780161428,
+        "name": "oberflaeche-ccbereich.png",
+        "digest": "sha256:abd8dec6b81c01cbc4d6ef2664863a183c21ac70cab8a93af270aafa30442951"
+      },
+      {
+        "id": 780161459,
+        "name": "oberflaeche-dunkel.png",
+        "digest": "sha256:169e9d3751163bb8adb083d2e1299fa9131588ad0aaa888f0830838694c94724"
+      },
+      {
+        "id": 780161453,
+        "name": "oberflaeche-hell.png",
+        "digest": "sha256:4d604e83418ec1783bd7af04e8e54991cec900405bec92607489521f1a60e942"
+      },
+      {
+        "id": 780161455,
+        "name": "oberflaeche-stich.png",
+        "digest": "sha256:16c1198f2d9cd776063eb7ee9b4744977953a7cf87249cc45ff9a6e6482d6636"
+      },
+      {
+        "id": 780161461,
+        "name": "oberflaeche-tonumfang.png",
+        "digest": "sha256:254fb6454058a2118418979e8c34f3e3248fd45af8884809f1ecedb98cb5310b"
+      },
+      {
+        "id": 780161460,
+        "name": "oberflaeche-wendungsinfo.png",
+        "digest": "sha256:991687807bf2a1d19747835f9ea3985ec7f0bebda8fda1be7f7ddc98f720aadb"
+      },
+      {
+        "id": 780161423,
+        "name": "ORCHESTRIERUNG.md",
+        "digest": "sha256:5c2333fb2acd43e92c263a00ca875bd6a3bc50e5eb462230ec8bfcca0d871cd3"
+      },
+      {
+        "id": 780161444,
+        "name": "PRUEFUNG-2.0.md",
+        "digest": "sha256:2fc34a11e344f164a18a655c6558abff331b27a3c39e952cc0d126818aeffd00"
+      },
+      {
+        "id": 780161427,
+        "name": "screenshots.json",
+        "digest": "sha256:2db14314f6e11029d17e4458a6805aecba4ae9bd3223c5435cb31a0a128cd09f"
+      },
+      {
+        "id": 780161430,
+        "name": "Stromscore-v2.0-Windows-VST3.zip",
+        "digest": "sha256:84c2c45c0839f59a98e8278bbe18f620f29211bfe342c62bac722da536226e5c"
+      },
+      {
+        "id": 780161472,
+        "name": "Stromscore-v2.0-Windows-VST3.zip.sha256",
+        "digest": "sha256:6a18086f24647e18a8c0165b068fe1e9862a51f11cf9f75145687cbaed51994a"
+      },
+      {
+        "id": 780161457,
+        "name": "WENDUNGEN.md",
+        "digest": "sha256:becaafd1810b83d84c611908b4c36a102419fd6072b53b055deea9a400335e38"
+      }
+    ]
+  },
+  {
+    "id": 454529028,
+    "tag": "v1.9",
+    "assets": [
+      {
+        "id": 779434101,
+        "name": "oberflaeche-akkordfolge.png",
+        "digest": "sha256:104f198d1d18dc8409fd3398640c76bc5ee97e542f15ad1fa5b40874711d75b8"
+      },
+      {
+        "id": 779434109,
+        "name": "oberflaeche-ccbereich.png",
+        "digest": "sha256:fb54f236b3828bdb7424644b0a4d3eaee4e0dbf3c6e84b6e6894546b5d02c5e2"
+      },
+      {
+        "id": 779434107,
+        "name": "oberflaeche-dunkel.png",
+        "digest": "sha256:a24bc744917f89502481c73faa862e004db4deae8a55451f3f66f92c272d38f8"
+      },
+      {
+        "id": 779434108,
+        "name": "oberflaeche-hell.png",
+        "digest": "sha256:6fbe96c564909175cd3852e5f78aed1d365ea229e5a57ba28d31e23150a685fd"
+      },
+      {
+        "id": 779434110,
+        "name": "oberflaeche-stich.png",
+        "digest": "sha256:77378a7793a336b2eb6e31c651938800dcab19ee7156ba846e3d297e9e9fc5c5"
+      },
+      {
+        "id": 779434104,
+        "name": "oberflaeche-tonumfang.png",
+        "digest": "sha256:78041975819fc672e9a66ee0eb546f33649631915f3568cb37b1ff221c2bc316"
+      },
+      {
+        "id": 779434113,
+        "name": "oberflaeche-wendungsinfo.png",
+        "digest": "sha256:91d7b65ea59425a35e5588a804bab9ff7e00dfc6a7b103f3f6781a84e4bca530"
+      },
+      {
+        "id": 779434099,
+        "name": "ORCHESTRIERUNG.md",
+        "digest": "sha256:5c2333fb2acd43e92c263a00ca875bd6a3bc50e5eb462230ec8bfcca0d871cd3"
+      },
+      {
+        "id": 779434111,
+        "name": "PRUEFUNG-1.9.md",
+        "digest": "sha256:9f910aaaf968f8ba5b836eba5e0ff12245e8bed288219c42bf1b1df7b6177ae2"
+      },
+      {
+        "id": 779434102,
+        "name": "screenshots.json",
+        "digest": "sha256:d0a3ee630baa3ff05f3ef30388992e4468a06835411606a1d8cde44703f61ce2"
+      },
+      {
+        "id": 779434105,
+        "name": "Stromscore-v1.9-Windows-VST3.zip",
+        "digest": "sha256:7479828d5ef3faaac20dac287d1f8c807760df63bf916e01067a9d8ad50fc9a2"
+      },
+      {
+        "id": 779434106,
+        "name": "Stromscore-v1.9-Windows-VST3.zip.sha256",
+        "digest": "sha256:f92cafdd2ac59223acc0fc0f5bd77298e588befc3802cc848041aba45aa4e153"
+      },
+      {
+        "id": 779434116,
+        "name": "WENDUNGEN.md",
+        "digest": "sha256:becaafd1810b83d84c611908b4c36a102419fd6072b53b055deea9a400335e38"
+      }
+    ]
+  },
+  {
+    "id": 454406251,
+    "tag": "v1.8",
+    "assets": [
+      {
+        "id": 778871651,
+        "name": "screenshots.json",
+        "digest": "sha256:821251ffa2d42ae277a548d86bdc026402daa1d7d3652d667a33b6c425e0b5b1"
+      },
+      {
+        "id": 778871652,
+        "name": "Stromscore-v1.8-Windows-VST3.zip",
+        "digest": "sha256:ecd53e066f19e527e243b8947019e975b9d948058e387da9d6665cb65d7304ad"
+      }
+    ]
+  },
+  {
+    "id": 454372944,
+    "tag": "v1.7",
+    "assets": [
+      {
+        "id": 778716828,
+        "name": "screenshots.json",
+        "digest": "sha256:3db82c09d1ff03d616f11ac73b230852ae2cc522d266decbbcd00659baf11296"
+      },
+      {
+        "id": 778716831,
+        "name": "Stromscore-v1.7-Windows-VST3.zip",
+        "digest": "sha256:8049e836685917dc9c8ccfbf4ea38600822107d11b6f4c5df82e49148e8ac610"
+      }
+    ]
+  },
+  {
+    "id": 454328833,
+    "tag": "v1.6",
+    "assets": [
+      {
+        "id": 778506989,
+        "name": "screenshots.json",
+        "digest": "sha256:288c3cab4d5ad62c1ac29a941c6a4fc682d7ae1031958256e2386ada25640e42"
+      },
+      {
+        "id": 778506992,
+        "name": "Stromscore-v1.6-Windows-VST3.zip",
+        "digest": "sha256:273459f6af5c9612cd64434edb689ea37239616fb59f938a274e62ff75856ad5"
+      }
+    ]
+  },
+  {
+    "id": 454307209,
+    "tag": "v1.5",
+    "assets": [
+      {
+        "id": 778407993,
+        "name": "screenshots.json",
+        "digest": "sha256:27ea6eadf8b7c85e65a06583305b8a5054085261e27b96eddb7c64c101d151e7"
+      },
+      {
+        "id": 778407996,
+        "name": "Stromscore-v1.5-Windows-VST3.zip",
+        "digest": "sha256:9bf702d0e525f8c72cb6c2cb4a51157608f6aacff76446ac19cd70be8c52c320"
+      }
+    ]
+  },
+  {
+    "id": 454282007,
+    "tag": "v1.4",
+    "assets": [
+      {
+        "id": 778286713,
+        "name": "screenshots.json",
+        "digest": "sha256:3e4adbc9a2df9a36d848b0facc3671f13c04986ba84fc40c0af1b2e8eeedf8e9"
+      },
+      {
+        "id": 778286714,
+        "name": "Stromscore-v1.4-Windows-VST3.zip",
+        "digest": "sha256:5adb1c4cc7f039e6f6f032362e845926b6b5e76985718f56b161e78f0cb44b29"
+      }
+    ]
+  },
+  {
+    "id": 454063745,
+    "tag": "v1.3",
+    "assets": [
+      {
+        "id": 777229711,
+        "name": "screenshots.json",
+        "digest": "sha256:f4ea4d891d49a86dd3975495c50a45ba744670687ae479077140970d5be2454f"
+      },
+      {
+        "id": 777229714,
+        "name": "Stromscore-v1.3-Windows-VST3.zip",
+        "digest": "sha256:e45f19d1492f67f475c6a9eeeae3debdcea883ba76f8ba8b986f9b5db87b0236"
+      }
+    ]
+  },
+  {
+    "id": 454018993,
+    "tag": "v1.2",
+    "assets": [
+      {
+        "id": 777022679,
+        "name": "screenshots.json",
+        "digest": "sha256:b89c13342b7bb3b920a46acf6aba48005149f36a7e87da1414d2b795e42ad386"
+      },
+      {
+        "id": 777022677,
+        "name": "Stromscore-v1.2-Windows-VST3.zip",
+        "digest": "sha256:f087d4f08bc95a808ab985141b0da6a79cea1b0d4d7228b71737dee9fee5c58e"
+      }
+    ]
+  },
+  {
+    "id": 453985161,
+    "tag": "v1.1",
+    "assets": [
+      {
+        "id": 776873968,
+        "name": "screenshots.json",
+        "digest": "sha256:0da0453a2d080cd1cf4a95c93bf62ba1cba597f235d3a196abfaf7660ff6f647"
+      },
+      {
+        "id": 776873970,
+        "name": "Stromscore-v1.1-Windows-VST3.zip",
+        "digest": "sha256:f721771511c16c23424a9571a2607a29b4569a30f566f67433712661158b020a"
+      }
+    ]
+  },
+  {
+    "id": 453918787,
+    "tag": "v1.0",
+    "assets": [
+      {
+        "id": 776584835,
+        "name": "screenshots.json",
+        "digest": "sha256:c7c11b4fc221faf5e968a5d80aeab01359e9e1897fe6b8eda4f694529306043f"
+      },
+      {
+        "id": 776584838,
+        "name": "Stromscore-v1.0-Windows-VST3.zip",
+        "digest": "sha256:e22a22515a6e785e6a7f70a6006621633f08371b01a03db1e75b0976205bb049"
+      }
+    ]
+  },
+  {
+    "id": 453870010,
+    "tag": "v0.9",
+    "assets": [
+      {
+        "id": 776374532,
+        "name": "screenshots.json",
+        "digest": "sha256:b3e257a8a130b8f4155266246b1dbfa333cd81493ee67868a0f3a21b3c9891fb"
+      },
+      {
+        "id": 776374541,
+        "name": "Stromscore-v0.9-Windows-VST3.zip",
+        "digest": "sha256:e312d256fade2a53bbab670ef46b4664053846f2590e63a68fa7d263b3f9dece"
+      }
+    ]
+  },
+  {
+    "id": 453854877,
+    "tag": "v0.8",
+    "assets": [
+      {
+        "id": 776302587,
+        "name": "screenshots.json",
+        "digest": "sha256:bdf84334887568a63ee54e258f77e17a45bdb09aa5474f31877fbff10d8089f2"
+      },
+      {
+        "id": 776302588,
+        "name": "Stromscore-v0.8-Windows-VST3.zip",
+        "digest": "sha256:5d6f08f93659cfa91c9ddcfd9c00ff5cd5a0df119d8a3eb02b4d8616f7901c76"
+      }
+    ]
+  },
+  {
+    "id": 453747126,
+    "tag": "v0.7",
+    "assets": [
+      {
+        "id": 775828660,
+        "name": "screenshots.json",
+        "digest": "sha256:52ce9c65fbec4b687488db66e3c219806eeb6e072726f84c05dac3a3ccf66fcd"
+      },
+      {
+        "id": 775828663,
+        "name": "Stromscore-v0.7-Windows-VST3.zip",
+        "digest": "sha256:365ce5006c90f4e1395b8b3ba256a952714e5f74c6bf2c15897c833649b535f2"
+      }
+    ]
+  },
+  {
+    "id": 453712704,
+    "tag": "v0.6",
+    "assets": [
+      {
+        "id": 775676827,
+        "name": "screenshots.json",
+        "digest": "sha256:2527bde21fb56cb02dde2224c4ffd249c8e75e3129725885b6d0113bbde994e5"
+      },
+      {
+        "id": 775676826,
+        "name": "Stromscore-v0.6-Windows-VST3.zip",
+        "digest": "sha256:a8fefda1ce3c9cd5abbcee3510cce3346382a79d7f8b403c9571767508b07974"
+      }
+    ]
+  },
+  {
+    "id": 453682674,
+    "tag": "v0.5",
+    "assets": [
+      {
+        "id": 775544925,
+        "name": "screenshots.json",
+        "digest": "sha256:8c23d4146bbd2426a1ec9fbb55981fee37d54cf7f8ac3128adae12e26bccbe9c"
+      },
+      {
+        "id": 775544929,
+        "name": "Stromscore-v0.5-Windows-VST3.zip",
+        "digest": "sha256:9e0189f742829ed080b6f5a24bc2694477e2e589d530156fe0cad62abd57b08a"
+      }
+    ]
+  },
+  {
+    "id": 453627810,
+    "tag": "v0.4",
+    "assets": [
+      {
+        "id": 775287422,
+        "name": "screenshots.json",
+        "digest": "sha256:f96e224ef385b45115d3a7983df43d7f8529cda41618db96ef9196bbe15d2756"
+      },
+      {
+        "id": 775287425,
+        "name": "Stromscore-v0.4-Windows-VST3.zip",
+        "digest": "sha256:8b2a41f2c585bee088907ee7ba48e5492b3f2bb9f3ebd66d50b7e8455df462bc"
+      }
+    ]
+  },
+  {
+    "id": 453583152,
+    "tag": "v0.3",
+    "assets": [
+      {
+        "id": 775081794,
+        "name": "screenshots.json",
+        "digest": "sha256:a7d96324d5d3e0858f1b7fb1f39b7e9a1d61809b3d3f41d3300abe777c94887a"
+      },
+      {
+        "id": 775081790,
+        "name": "Stromscore-v0.3-Windows-VST3.zip",
+        "digest": "sha256:df7daa733f33e167cb751089564127493b1dfc2183362061ec44e74a886553a1"
+      }
+    ]
+  },
+  {
+    "id": 453558571,
+    "tag": "v0.2",
+    "assets": [
+      {
+        "id": 774978774,
+        "name": "screenshots.json",
+        "digest": "sha256:d867dd198a59edeaa3c594ef611a97bb114907c70a53935173e4deeae95d56ce"
+      },
+      {
+        "id": 774978776,
+        "name": "Stromscore-v0.2-Windows-VST3.zip",
+        "digest": "sha256:f20be98acd801bfd04223116e1b4d83766cd43d09e0cf31867afe0e38cc10104"
+      }
+    ]
+  },
+  {
+    "id": 453552805,
+    "tag": "v0.1",
+    "assets": [
+      {
+        "id": 774951852,
+        "name": "screenshots.json",
+        "digest": "sha256:158c38d42528141b5001d4bf61e6e07ff19ffd160f4bb8c95fe70770ab9ad50b"
+      },
+      {
+        "id": 774951854,
+        "name": "Stromscore-v0.1-Windows-VST3.zip",
+        "digest": "sha256:a73aea7a752362d2aed0fe4d82c2cc85874e1bbdd1a13b963261c50fe8e36792"
+      }
+    ]
+  }
+]

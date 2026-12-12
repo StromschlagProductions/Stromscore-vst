@@ -1,0 +1,9 @@
+PASS complete same commit
+PASS documentation-only release
+PASS reject Source/ScoreEngine.h
+PASS reject Tests/RadioPerformanceTests.cpp
+PASS reject CMakeLists.txt
+PASS reject .github/workflows/tests.yml
+PASS reject docs/logo-hell.png
+PASS reject missing sanitizer shard
+PASS reject failed current commit

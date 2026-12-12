@@ -4,9 +4,9 @@ Praktisch vom Anwender abgenommen: Produktcode **38851cb**. Die Veröffentlichun
 
 ## Wiederverwendete gültige Nachweise
 
-- 157 geordnete tatsächliche Prozessor-MIDI-/CC-Vergleiche zu68df0d9 sowie36Exportvergleiche bytegleich,15gezielte Windows-Tests und echter LIVE-Test; [RADIO-Bericht](development/4.2/radio/ABSCHLUSS.md).
-- Abschließender RADIO-Build mit48-Minuten-Läufen für X-MAS/Morricone/Rotation, allen elf Stilen, Paketprüfung und pluginval Strictness8.
-- [Stilwechselhäufigkeit](development/4.2/radio-frequency/BERICHT.md): sieben Frequenzen über je10000Takte, ASan/UBSan, drei achtstündige exakte XYZ-Vergleiche ohne Rotation, Projektzustand, GUI und6/6gezielte Windows-Tests. Windows-Lauf49023601265, Produktstand38851cb, erfolgreich.
+- 157 geordnete tatsächliche Prozessor-MIDI-/CC-Vergleiche zu 68df0d9 sowie 36 Exportvergleiche bytegleich, 15 gezielte Windows-Tests und echter LIVE-Test; [RADIO-Bericht](development/4.2/radio/ABSCHLUSS.md).
+- Abschließender RADIO-Build mit 48-Minuten-Läufen für X-MAS/Morricone/Rotation, allen elf Stilen, Paketprüfung und pluginval Strictness 8.
+- [Stilwechselhäufigkeit](development/4.2/radio-frequency/BERICHT.md): sieben Frequenzen über je 10000 Takte, ASan/UBSan, drei achtstündige exakte XYZ-Vergleiche ohne Rotation, Projektzustand, GUI und 6/6 gezielte Windows-Tests. Windows-Lauf 49023601265, Produktstand 38851cb, erfolgreich.
 
 ## Vollständige Release-Abnahme
 

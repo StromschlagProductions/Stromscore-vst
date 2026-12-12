@@ -357,6 +357,25 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
+            const { execFileSync } = require('child_process');
+            // A documentation-only release commit may reuse a complete main
+            // qualification. Never accept changed product, tests or CI inputs.
+            const fullJobs = ['sanitizer-build', 'Processor Release', 'Processor ASan-UBSan',
+              ...Array.from({ length: 8 }, (_, i) => `Sanitizer shard ${i + 1} of 8`)];
+            const onlyReleaseDocuments = sha => {
+              try {
+                execFileSync('git', ['merge-base', '--is-ancestor', sha, context.sha]);
+                const paths = execFileSync('git', ['diff', '--name-only', sha, context.sha], { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
+                return paths.every(p => /^docs\/releases\/4\.2(?:\.md|-validation\/)/.test(p)
+                  || p === 'docs/PRUEFUNG-4.2.md' || p === 'docs/screenshots.json'
+                  || /^docs\/oberflaeche-[^/]+\.png$/.test(p));
+              } catch { return false; }
+            };
+            const fullyPassed = async run => {
+              const jobs = await github.paginate(github.rest.actions.listJobsForWorkflowRun,
+                { owner: context.repo.owner, repo: context.repo.repo, run_id: run.id, per_page: 100 });
+              return fullJobs.every(name => jobs.some(j => j.name === name && j.conclusion === 'success'));
+            };
             const deadline = Date.now() + 60 * 60 * 1000;
             while (Date.now() < deadline) {
               const { data } = await github.rest.actions.listWorkflowRuns({
@@ -367,14 +386,24 @@ jobs:
                 .filter(r => r.head_sha === context.sha && r.event !== 'pull_request')
                 .sort((a, b) => b.id - a.id)[0];
               if (run?.status === 'completed') {
-                if (run.conclusion !== 'success') {
+                if (run.conclusion !== 'success' || !await fullyPassed(run)) {
                   core.setFailed(`Linux-Abnahme fehlgeschlagen: ${run.html_url} (${run.conclusion})`);
                 } else {
                   core.info(`Linux-Abnahme bestanden: ${run.html_url}`);
                 }
                 return;
               }
-              core.info('Linux-Abnahme fuer denselben Commit noch nicht abgeschlossen.');
+              if (!run) {
+                for (const candidate of data.workflow_runs) {
+                  if (candidate.event === 'pull_request' || candidate.status !== 'completed'
+                    || candidate.conclusion !== 'success' || !onlyReleaseDocuments(candidate.head_sha)) continue;
+                  if (await fullyPassed(candidate)) {
+                    core.info(`Vollstaendige Linux-Abnahme ${candidate.html_url} wiederverwendet: ausschliesslich Release-Dokumente geaendert; Produkt, Tests und CI unveraendert.`);
+                    return;
+                  }
+                }
+              }
+              core.info('Vollstaendige Linux-Abnahme noch nicht abgeschlossen.');
               await new Promise(resolve => setTimeout(resolve, 20000));
             }
             core.setFailed('Keine erfolgreiche Linux-Abnahme innerhalb des Zeitlimits.');
