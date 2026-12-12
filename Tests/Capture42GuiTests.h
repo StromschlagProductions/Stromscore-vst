@@ -5,7 +5,7 @@ int capture42GuiTests(const juce::String& directory){
   juce::Component* find(const char* id){return drumFind(*editor,id);}
   void shot(const juce::String& name){if(directory.isEmpty())return;juce::File folder(directory);CHECK(folder.createDirectory());auto out=folder.getChildFile(name+".png").createOutputStream();CHECK(out&&out->setPosition(0)&&out->truncate().wasOk());CHECK(juce::PNGImageFormat().writeImageToStream(editor->createComponentSnapshot(editor->getLocalBounds()),*out));}
   Check(juce::String dir):directory(std::move(dir)){
-   processor.prepareToPlay(48000,128);editor.reset(processor.createEditor());editor->addToDesktop(0);editor->setVisible(true);
+   processor.prepareToPlay(48000,128);editor.reset(processor.createEditor());editor->setVisible(true);
    for(int theme=0;theme<2;++theme)for(int width:{1200,960,600}){
     steps.push_back([this,theme,width]{processor.uiTheme=theme;processor.uiWidth=width;});steps.push_back([]{});
     steps.push_back([this,theme,width]{CHECK(find("capture-rec")->getBounds()==juce::Rectangle<int>(490,280,56,26));CHECK(find("capture-play")->getBounds()==juce::Rectangle<int>(548,280,26,26));CHECK(!find("capture-play")->isEnabled());shot("idle-"+juce::String(theme)+"-"+juce::String(width));});
