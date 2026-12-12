@@ -1,0 +1,42 @@
+{
+  "contexts": 48,
+  "modes": {
+    "4.1": {
+      "start_wall_median": 542.6999999499999,
+      "start_cycles_median": 1394312.0,
+      "first16_cpu_median": 0.0,
+      "mean_wall_median": 5.926707308,
+      "p99_wall_median": 15.149999915,
+      "p999_wall_median": 41.600000025,
+      "mean_cycles_median": 15983.75721,
+      "max_wall_worst": 1701.9,
+      "over_wall_sum": 12,
+      "over_cpu_sum": 3
+    },
+    "4.2-off": {
+      "start_wall_median": 534.09999995,
+      "start_cycles_median": 1383408.0,
+      "first16_cpu_median": 0.0,
+      "mean_wall_median": 5.5782762315,
+      "p99_wall_median": 16.250000059999998,
+      "p999_wall_median": 39.899999975,
+      "mean_cycles_median": 15118.811430000002,
+      "max_wall_worst": 2308.5,
+      "over_wall_sum": 13,
+      "over_cpu_sum": 4
+    },
+    "4.2-rec": {
+      "start_wall_median": 559.0,
+      "start_cycles_median": 1448957.5,
+      "first16_cpu_median": 0.0,
+      "mean_wall_median": 5.951940243999999,
+      "p99_wall_median": 15.94999999,
+      "p999_wall_median": 39.750000060000005,
+      "mean_cycles_median": 16052.39815,
+      "max_wall_worst": 1648.7,
+      "over_wall_sum": 12,
+      "over_cpu_sum": 2
+    }
+  },
+  "method": "Median across repeated runs per context; then median across contexts. Maxima never averaged. q0 startup from recorded peak only if present. Windows GetThreadTimes may be quantised; cycles and wall reported separately."
+}
