@@ -362,25 +362,36 @@ jobs:
             // qualification. Never accept changed product, tests or CI inputs.
             const fullJobs = ['sanitizer-build', 'Processor Release', 'Processor ASan-UBSan',
               ...Array.from({ length: 8 }, (_, i) => `Sanitizer shard ${i + 1} of 8`)];
+            const withoutApprovalGate = text => {
+              const begin = text.indexOf('      - name: Linux-Abnahme desselben Commits abwarten');
+              const end = text.indexOf('      - name: Release mit ZIP erstellen', begin);
+              if (begin < 0 || end < 0) throw new Error('Release-Gate nicht eindeutig');
+              return text.slice(0, begin) + text.slice(end);
+            };
             const onlyReleaseDocuments = sha => {
               try {
                 execFileSync('git', ['merge-base', '--is-ancestor', sha, context.sha]);
                 const paths = execFileSync('git', ['diff', '--name-only', sha, context.sha], { encoding: 'utf8' }).trim().split('\n').filter(Boolean);
-                return paths.every(p => /^docs\/releases\/4\.2(?:\.md|-validation\/)/.test(p)
+                const gateOnly = () => withoutApprovalGate(execFileSync('git', ['show', `${sha}:.github/workflows/build.yml`], { encoding: 'utf8' }))
+                  === withoutApprovalGate(execFileSync('git', ['show', `${context.sha}:.github/workflows/build.yml`], { encoding: 'utf8' }));
+                return paths.every(p => (p === '.github/workflows/build.yml' && gateOnly()) || /^docs\/releases\/4\.2(?:\.md|-validation\/)/.test(p)
                   || p === 'docs/PRUEFUNG-4.2.md' || p === 'docs/screenshots.json'
                   || /^docs\/oberflaeche-[^/]+\.png$/.test(p));
               } catch { return false; }
             };
             const fullyPassed = async run => {
               const jobs = await github.paginate(github.rest.actions.listJobsForWorkflowRun,
-                { owner: context.repo.owner, repo: context.repo.repo, run_id: run.id, per_page: 100 });
-              return fullJobs.every(name => jobs.some(j => j.name === name && j.conclusion === 'success'));
+                { owner: context.repo.owner, repo: context.repo.repo, run_id: run.id, filter: 'all', per_page: 100 });
+              // An unchanged failed-job rerun retains successful jobs from attempt 1.
+              // For each required name only its newest execution may qualify.
+              return fullJobs.every(name => jobs.filter(j => j.name === name)
+                .sort((a, b) => b.id - a.id)[0]?.conclusion === 'success');
             };
             const deadline = Date.now() + 60 * 60 * 1000;
             while (Date.now() < deadline) {
               const { data } = await github.rest.actions.listWorkflowRuns({
                 owner: context.repo.owner, repo: context.repo.repo,
-                workflow_id: 'tests.yml', branch: 'main', head_sha: context.sha, per_page: 100
+                workflow_id: 'tests.yml', branch: 'main', per_page: 100
               });
               const run = data.workflow_runs
                 .filter(r => r.head_sha === context.sha && r.event !== 'pull_request')

@@ -26,7 +26,27 @@ static int testTooltipPreferenceGui(){
      // TooltipWindow legitimately suppresses tips outside the foreground app.
      // Re-establish the desktop precondition after the persistence child exits.
      std::cout<<"Tooltip desktop before focus: foreground="<<juce::Process::isForegroundProcess()<<" mouse="<<juce::ModifierKeys::currentModifiers.isAnyMouseButtonDown()<<" modal="<<pad->isCurrentlyBlockedByAnotherModalComponent()<<"\n";
-     editor->toFront(true);editor->getPeer()->grabFocus();});
+     editor->toFront(true);editor->getPeer()->grabFocus();
+#if JUCE_LINUX
+     // JUCE's grabFocus uses _NET_WM_USER_TIME. After a child process has
+     // owned focus that timestamp can predate the server's last focus change,
+     // so X11 correctly ignores it. The robot explicitly focuses its own
+     // native test window with CurrentTime; the following step still checks
+     // real JUCE foreground state and the original tooltip result.
+     juce::DynamicLibrary x{"libX11.so.6"};
+     auto open=reinterpret_cast<void*(*)(const char*)>(x.getFunction("XOpenDisplay"));
+     auto focus=reinterpret_cast<int(*)(void*,unsigned long,int,unsigned long)>(x.getFunction("XSetInputFocus"));
+     auto get=reinterpret_cast<int(*)(void*,unsigned long*,int*)>(x.getFunction("XGetInputFocus"));
+     auto sync=reinterpret_cast<int(*)(void*,int)>(x.getFunction("XSync"));
+     auto close=reinterpret_cast<int(*)(void*)>(x.getFunction("XCloseDisplay"));
+     CHECK(open&&focus&&get&&sync&&close);auto* display=open(nullptr);CHECK(display);
+     const auto window=static_cast<unsigned long>(reinterpret_cast<uintptr_t>(editor->getPeer()->getNativeHandle()));
+     unsigned long before=0,after=0;int revert=0;get(display,&before,&revert);
+     focus(display,window,2,0);sync(display,0);get(display,&after,&revert);
+     std::cout<<"Tooltip native focus: before="<<before<<" target="<<window<<" after="<<after<<"\n";
+     CHECK(after==window);close(display);
+#endif
+    });
     steps.push_back([this]{CHECK(juce::Process::isForegroundProcess());CHECK(!juce::ModifierKeys::currentModifiers.isAnyMouseButtonDown());CHECK(!pad->isCurrentlyBlockedByAnotherModalComponent());CHECK(StromscoreUiPreferences::instance().tooltipsEnabled());CHECK(pad->getTooltip()==padText);CHECK(tip->getTipFor(*pad).isNotEmpty());tip.reset();otherTip.reset();editor.reset();second.reset();p.reset();q.reset();pad=nullptr;});
    }
    steps.push_back([this]{StromscoreUiPreferences::instance().setTooltipsEnabled(original);});startTimer(200);

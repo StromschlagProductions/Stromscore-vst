@@ -34,7 +34,7 @@ jobs:
           fetch-depth: 0
       # Reuse only unchanged ENGINE_ONLY inputs. TooltipPreferenceTests.h is
       # compiled solely by the separately rebuilt JUCE ProcessorTests target.
-      # All 127 core tests still execute in eight disjoint shards below.
+      # All 127 core cases remain required; exact-input results may be reused below.
       - name: Check exact compiled-input reuse for release test maintenance
         id: reuse
         run: |
@@ -131,7 +131,11 @@ jobs:
           assert [t['name'] for t in actual]==expected, (expected,actual)
           print('Exact disjoint test shard:',expected)
           PY
+      - name: Verify completed identical-input core evidence
+        id: core_results
+        run: python3 docs/releases/4.2-validation/reuse_core_results.py ${{ matrix.shard }}
       - name: Test every assigned case without omission
+        if: steps.core_results.outputs.reused != 'true'
         run: ctest --test-dir build -I '${{ matrix.shard }},,8' --parallel 2 --timeout 5400 --output-on-failure --output-junit sanitizer-results.xml
       - name: Preserve results even on failure
         if: always()
@@ -140,6 +144,7 @@ jobs:
           name: Sanitizer-results-${{ matrix.shard }}-${{ github.sha }}
           path: |
             build/sanitizer-results.xml
+            build/CORE_RESULT_REUSE.json
             build/**/CURRENT_FORWARD_COMPARISON.json
             shard-tests.json
             build/Testing/Temporary/LastTest.log

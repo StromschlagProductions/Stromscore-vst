@@ -6,4 +6,8 @@ PASS reject CMakeLists.txt
 PASS reject .github/workflows/tests.yml
 PASS reject docs/logo-hell.png
 PASS reject missing sanitizer shard
+PASS approval gate only bookkeeping
+PASS reject build outside approval gate
+PASS reject newest failed job
+PASS unchanged job retry plus original successes
 PASS reject failed current commit
