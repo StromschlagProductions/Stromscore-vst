@@ -1,0 +1,18 @@
+#include "TestSupport.h"
+#include "PerformanceCapture.h"
+int main(){
+ using namespace stromscore::capture;
+ Buffer b(3,3);CHECK(b.begin(120,4,4));
+ const uint8_t cc[]={0xb2,1,80},on[]={0x92,36,95},off[]={0x82,36,0};
+ {NoAllocations guard;
+ CHECK(b.append(cc,3,0,48000,120));CHECK(b.append(on,3,0,48000,120));
+ CHECK(b.advance(48000,48000,120));CHECK(b.context(60,3,8));
+ CHECK(b.append(off,3,24000,48000,60));CHECK(b.advance(48000,48000,60));
+ CHECK(!b.append(on,3,0,48000,60));}
+ CHECK(b.overflow&&b.count==3);CHECK(b.event(0).bytes[0]==0xb2);CHECK(b.event(1).bytes[0]==0x92);
+ CHECK(b.event(2).quarter==2.5&&b.quarter==3);CHECK(b.timing(1).quarter==2);
+ CHECK(b.begin(120,4,4));CHECK(b.count==0&&!b.overflow);
+ const uint8_t sysex[]={0xf0,1,2};CHECK(b.append(sysex,3,0,48000,120));CHECK(b.count==0);
+ CHECK(!b.append(on,3,0,0,120));CHECK(!b.advance(1,48000,0));CHECK(!b.begin(0,4,4));
+ Buffer contexts(1,1);CHECK(contexts.begin(120,4,4));CHECK(!contexts.context(80,4,4));CHECK(contexts.overflow);
+}
