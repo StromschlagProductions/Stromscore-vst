@@ -1,0 +1,56 @@
+{
+  "9": {
+    "sampled_bars": 1200,
+    "x_range": [
+      0.000776224,
+      0.999934
+    ],
+    "y_range": [
+      3.41974e-05,
+      0.8
+    ],
+    "z_range": [
+      0.0,
+      0.249582
+    ],
+    "dwell_sections": 15,
+    "longest_sampled_dwell_bars": 34,
+    "observed_performed_style_material_pairs": 46
+  },
+  "4": {
+    "sampled_bars": 1200,
+    "x_range": [
+      0.0,
+      1.0
+    ],
+    "y_range": [
+      0.0,
+      0.8
+    ],
+    "z_range": [
+      0.0,
+      0.243878
+    ],
+    "dwell_sections": 18,
+    "longest_sampled_dwell_bars": 73,
+    "observed_performed_style_material_pairs": 14
+  },
+  "0": {
+    "sampled_bars": 1200,
+    "x_range": [
+      0.0510474,
+      0.959834
+    ],
+    "y_range": [
+      0.0300711,
+      0.8
+    ],
+    "z_range": [
+      0.0,
+      0.234238
+    ],
+    "dwell_sections": 15,
+    "longest_sampled_dwell_bars": 53,
+    "observed_performed_style_material_pairs": 209
+  }
+}

@@ -1,12 +1,12 @@
 # STROMSCORE RADIO – 4.2 DEV
 
-RADIO spielt das vorhandene STROMSCORE wie ein virtueller Musiker: Es bewegt Färbung, Intensität und UNRUHE und kann auf Wunsch die Spielart wechseln. Es ersetzt keine Kompositionsengine und übernimmt nicht den DAW-Transport.
+RADIO spielt das vorhandene STROMSCORE wie ein virtueller Musiker: Es bewegt Färbung, Intensität und UNRUHE und kann auf Wunsch den Stil wechseln. Es ersetzt keine Kompositionsengine und übernimmt nicht den DAW-Transport.
 
 ## Starten und übernehmen
 
-1. Gewünschte Instrumente, Spielart und Wechselraster einstellen. FAHRT ausschalten, falls sie aktiviert ist; ihre Einstellungen bleiben erhalten.
-2. Oben links neben DRUM SEQ auf RADIO klicken. Der eingebettete Dialog enthält Geschwindigkeit, Verweildauer, maximale Intensität und maximale UNRUHE sowie die optionale Spielartrotation.
-3. RADIO STARTEN drücken und die DAW-Wiedergabe starten. Der Dialog schließt sich, RADIO wird grün. Standard: Geschwindigkeit 30 %, Verweildauer 65 %, Intensitätsgrenze 80 %, UNRUHE-Grenze 25 %, keine Spielartwechsel.
+1. Gewünschte Instrumente, Stil und Wechselraster einstellen. FAHRT ausschalten, falls sie aktiviert ist; ihre Einstellungen bleiben erhalten.
+2. Oben links neben DRUM SEQ auf RADIO klicken. Der eingebettete Dialog enthält Geschwindigkeit, Verweildauer, maximale Intensität und maximale UNRUHE sowie die optionale Checkbox „Automatische Stilwechsel erlauben“.
+3. RADIO STARTEN drücken und die DAW-Wiedergabe starten. Der Dialog schließt sich, RADIO wird grün. Standard: Geschwindigkeit 30 %, Verweildauer 65 %, Intensitätsgrenze 80 %, UNRUHE-Grenze 25 %, keine Stilwechsel.
 4. RADIO erneut öffnen, um Einstellungen anzupassen oder RADIO STOPPEN zu drücken. Das beendet nur die Steuerung; Position und laufende Musik werden nicht zurückgesetzt.
 
 XY selbst greifen, UNRUHE ändern oder diese Parameter über MIDI, Automation oder LIVE steuern: RADIO beendet sich unmittelbar. Auch ein bewusster Stilwechsel übergibt die Kontrolle. Danach an der erreichten Position weiterspielen. RADIO startet nicht selbst den Host.
@@ -17,7 +17,9 @@ STOP pausiert die Reise. PLAY setzt sie fort. Ein Seek oder Loop setzt die Reise
 
 Geschwindigkeit bestimmt die Dauer einer Fahrt, Verweildauer die Aufenthalte. RADIO kann exakt stehen bleiben, lokal erkunden, Morphing-Verbindungen besuchen, große gekrümmte Reisen unternehmen und zurückkehren. UNRUHE entwickelt sich unabhängig von XY. Kleine Grenzen schließen einen großen Teil des Feldes bewusst aus. Beim Start außerhalb einer Grenze erfolgt eine sanfte Annäherung statt eines Sprungs.
 
-Ohne Rotationshäkchen bleibt die gewählte Spielart erhalten, auch X-MAS oder Morricone über längere Zeit. Mit Rotation werden noch wenig besuchte integrierte Spielarten bevorzugt; Wechsel erfolgen nach mehreren Phrasen, nicht alle paar Sekunden. CUSTOM wird nie zufällig gewählt. Bewusst gewähltes CUSTOM lässt sich ohne Rotation spielen; seine tatsächlich gespeicherten Punkte dienen als Ziele.
+Die automatischen musikalischen Spielartvariationen innerhalb des gewählten Stils bleiben unabhängig von dieser Checkbox erhalten.
+
+Ohne Rotationshäkchen bleibt der gewählte Stil erhalten, auch X-MAS oder Morricone über längere Zeit. Mit Rotation werden noch wenig besuchte integrierte Stile bevorzugt; Wechsel erfolgen nach mehreren Phrasen, nicht alle paar Sekunden. CUSTOM wird nie zufällig gewählt. Bewusst gewähltes CUSTOM lässt sich ohne Rotation spielen; seine tatsächlich gespeicherten Punkte dienen als Ziele.
 
 **CUSTOM-Besonderheit:** Die bestehende zusätzliche CUSTOM-UNRUHE ist ein relativer Zusatz zum gespeicherten Material, keine Neufärbung dessen eigener Grundspannung. RADIO begrenzt diesen vorhandenen Stellwert. Die bestehende CUSTOM-Anzeige skaliert ihn als 80–100 %; z.B. 25 % des Zusatzreglers entsprechen 85 % dieser Anzeige. Die im gemerkten Material bereits enthaltene Spannung wird nicht nachträglich verändert. Bei normalen Stilfeldern sind die RADIO-Grenzen direkte 0–100 %-Grenzen der entsprechenden Parameter.
 
