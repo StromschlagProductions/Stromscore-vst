@@ -19,3 +19,9 @@ Bestehende seltene Kaltstartspitzen sind nicht beseitigt oder verdeckt worden. R
 Mitschnitt im RAM, begrenzte Kapazität; rechtzeitig exportieren. Keine Audioaufnahme. MIDI-Dateien bilden Samplezeit über Ticks/Tempo ab. Take-Wiedergabe im Stillstand bleibt hinsichtlich der MIDI-Weitergabe hostabhängig.
 
 Keine Homepage-/Bundle-Arbeit. Vorherige Releases bleiben erhalten.
+
+## Testpflege während der Freigabe
+
+Der erste ASan/UBSan-Prozessorlauf hatte54/55Erfolge und eine fehlgeschlagene Tooltip-Rückkehrprüfung. Produktcode unverändert; die Testvoraussetzung Vordergrund/Fokus nach dem Persistenz-Hilfsprozess wird nun ausdrücklich hergestellt und zusätzlich geprüft. Originale Funktionsbedingungen und Zeitgrenzen bleiben erhalten. [Details](releases/4.2-validation/TOOLTIP_TEST.md).
+
+Die abschließenden vollständigen Läufe sind [Linux49028910566](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49028910566) und [Windows49028910569](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49028910569), Stand8fa85a51f mit identischem Produktcode zu38851cb. Der erste Windows-Vollumfang160/160und pluginval Strictness8 ist bereits erfolgreich. Die erneute gesamte Freigabe bleibt bis zum Abschluss aller erforderlichen Gruppen offen.
