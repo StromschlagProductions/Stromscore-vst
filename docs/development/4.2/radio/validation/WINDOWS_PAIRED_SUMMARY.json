@@ -1,0 +1,27 @@
+{
+  "4.1": {
+    "cases": 157,
+    "worst_wall_us": 1790,
+    "wall_over_budget": 12,
+    "median_case_mean_wall_us": 6.083555017,
+    "median_case_mean_cycles": 16349.93349,
+    "worst_p999_wall_us": 317.2
+  },
+  "4.2-off": {
+    "cases": 157,
+    "worst_wall_us": 2812.9,
+    "wall_over_budget": 13,
+    "median_case_mean_wall_us": 6.209854899,
+    "median_case_mean_cycles": 16649.87167,
+    "worst_p999_wall_us": 300
+  },
+  "4.2-rec": {
+    "cases": 157,
+    "worst_wall_us": 2050.9,
+    "wall_over_budget": 12,
+    "median_case_mean_wall_us": 6.067593715,
+    "median_case_mean_cycles": 16366.42261,
+    "worst_p999_wall_us": 305.8
+  },
+  "off_to_reference_median_paired_mean_cycles_ratio": 1.0032537505571923
+}
