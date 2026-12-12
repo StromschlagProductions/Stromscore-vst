@@ -54,7 +54,7 @@ SHA256: `e35d526960ecf92877894fbf7445db427b61cdc5a9a6c54bc2fd57af702f7790`.
 
 Das heruntergeladene GitHub-Artefakt wurde gegen seinen API-Digest und CRC geprüft, anschließend das enthaltene Installations-ZIP gegen seine mitgelieferte SHA256, Windows-AMD64-PE-Kennung, VST3-Version 4.2 und sichere Archivstruktur. Die native Binärdatei im finalen Paket ist byteidentisch mit dem in diesem Lauf von pluginval geprüften VST3. Native SHA256: `5b6a04ae5fd11486d1768c02ba31991f2557c363d60458133605f0eb743196fb`. Deutsche RADIO-Anleitung mit korrigierter Stil-Begrifflichkeit und sieben tatsächliche Windows-GUI-Screenshots liegen zusätzlich im Paket unter `Stromscore.vst3/Contents/Resources/RADIO/`.
 
-Prüfprotokolle: validation/windows-final-e942935.zip, windows-pluginval-e942935.zip, windows-e942935.log.gz, FINAL_WINDOWS_SUMMARY.json. Die Dateien werden auf dem Entwicklungsbranch dauerhaft gesichert; der direkte Download wird nach Push nochmals anonym verifiziert.
+Prüfprotokolle: validation/windows-final-e942935.zip, windows-pluginval-e942935.zip, windows-e942935.log.gz, FINAL_WINDOWS_SUMMARY.json. Die Dateien sind auf dem Entwicklungsbranch dauerhaft gesichert. Der direkte unveränderliche Download wurde nach Push anonym mit HTTP 200, identischer SHA256 und gültigem ZIP-CRC bestätigt: siehe validation/DOWNLOAD_VERIFICATION.json.
 
 ## Grenzen und Hörabnahme
 
