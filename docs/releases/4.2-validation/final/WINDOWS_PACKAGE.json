@@ -1,0 +1,12 @@
+{
+  "workflow": 49037191971,
+  "job": 150834751286,
+  "qualification": "afef77ccd21ae537d2552ee79de70a8bebae0bb6",
+  "artifact_id": 16644873879,
+  "artifact_sha256": "c432e68e5fc6e6dc279bb6a7fc3ae4bee686becb78e283a21fa0b612be9dfc1e",
+  "package_sha256": "9af48ace9f3a3f0e6dfa5ad3f75ad2cc7813214c0b8a41a120a0005c96c6a170",
+  "size": 3662622,
+  "tests_passed": 160,
+  "pluginval_strictness": 8,
+  "package_checks": "CRC, safe structure, Windows AMD64, VST3 version 4.2, checksum"
+}

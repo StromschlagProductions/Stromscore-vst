@@ -32,6 +32,8 @@ def checked_archive(path,shard,assigned):
 def main(shard):
  reused=False
  try:
+  # This is a one-time qualification proof, not a future general result cache.
+  assert subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()=='afef77ccd21ae537d2552ee79de70a8bebae0bb6', 'One-time reviewed release qualification only'
   assert subprocess.run(['git','diff','--quiet',REFERENCE,'HEAD','--','Source','data','tools','Tests','scripts','CMakeLists.txt','VERSION',':(exclude)Tests/TooltipPreferenceTests.h']).returncode==0, 'Changed compiled inputs'
   # The build job restores these only after matching the compiler and exact flags.
   assert pathlib.Path('build/ORIGINAL_BUILD_COMPILER.txt').read_bytes()==pathlib.Path('build/SANITIZER_COMPILER.txt').read_bytes(), 'Changed compiler'

@@ -1,35 +1,34 @@
 {
   "product_reference": "38851cb9112dbabba938da537ba055aa805f4e1a",
-  "qualification": "8fa85a51fa3372832c34f10fd344eb2167fd6eae",
+  "qualification": "afef77ccd21ae537d2552ee79de70a8bebae0bb6",
   "trees": {
     "Source": {
       "reference": "1c064cb922b77c7b624246eca72dbe62a7a0c74c",
       "qualification": "1c064cb922b77c7b624246eca72dbe62a7a0c74c",
-      "head": "1c064cb922b77c7b624246eca72dbe62a7a0c74c"
+      "preparation": "1c064cb922b77c7b624246eca72dbe62a7a0c74c"
     },
     "data": {
       "reference": "6b82fea28c21f913ef27b4f8913b064efc9e0c93",
       "qualification": "6b82fea28c21f913ef27b4f8913b064efc9e0c93",
-      "head": "6b82fea28c21f913ef27b4f8913b064efc9e0c93"
+      "preparation": "6b82fea28c21f913ef27b4f8913b064efc9e0c93"
     },
     "tools": {
       "reference": "d1497b05d05daf6fce89816026934b14025a09d7",
       "qualification": "d1497b05d05daf6fce89816026934b14025a09d7",
-      "head": "d1497b05d05daf6fce89816026934b14025a09d7"
+      "preparation": "d1497b05d05daf6fce89816026934b14025a09d7"
     }
   },
   "files": {
     "CMakeLists.txt": {
       "reference": "f63b779cdc23661c27baf658331dc44bf870ac42",
       "qualification": "f63b779cdc23661c27baf658331dc44bf870ac42",
-      "head": "f63b779cdc23661c27baf658331dc44bf870ac42"
+      "preparation": "f63b779cdc23661c27baf658331dc44bf870ac42"
     },
     "VERSION": {
       "reference": "bf77d549685a9e09678fbbda05a071b312cf2de3",
       "qualification": "bf77d549685a9e09678fbbda05a071b312cf2de3",
-      "head": "bf77d549685a9e09678fbbda05a071b312cf2de3"
+      "preparation": "bf77d549685a9e09678fbbda05a071b312cf2de3"
     }
   },
-  "test_change": "Tests/TooltipPreferenceTests.h",
-  "checks": "all product object IDs equal; single test fixture foreground correction"
+  "test_change": "Tests/TooltipPreferenceTests.h"
 }

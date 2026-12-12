@@ -1,5 +1,10 @@
 [
   {
+    "path": "core-result-reuse-final.log.gz",
+    "bytes": 7871,
+    "sha256": "60335605902ae06760f500dda4d359ce6fa82d6cb9a51f7304ba87a157619e95"
+  },
+  {
     "path": "current/FAILED-attempt1-Processor-results-ASan-UBSan-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
     "bytes": 2276015,
     "sha256": "b7341f1c90ce192e8d451cdd346c82b302262507cf978972b5639f777257e143",
@@ -14,6 +19,24 @@
         "hostname": "runnervm5g69j",
         "time": "648",
         "timestamp": "2026-12-12T21:37:16"
+      }
+    ]
+  },
+  {
+    "path": "current/FAILED-attempt2-Processor-results-ASan-UBSan.zip",
+    "bytes": 2381724,
+    "sha256": "fdef2aa0ed8916ae561e48b42d50c45398dc51449b13b1a7f811008047e40b7b",
+    "junit": [
+      {
+        "path": "processor-results.xml",
+        "name": "Linux-c++",
+        "tests": "55",
+        "failures": "1",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "runnervm5g69j",
+        "time": "812",
+        "timestamp": "2026-12-12T22:38:50"
       }
     ]
   },
@@ -108,6 +131,24 @@
     ]
   },
   {
+    "path": "current/Sanitizer-results-4-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
+    "bytes": 110136,
+    "sha256": "a214c97f2b01edd61d83e07f1a88835e5be11e9596db5656df1ed724a46e493d",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "3506",
+        "timestamp": "2026-12-12T21:34:14"
+      }
+    ]
+  },
+  {
     "path": "current/Sanitizer-results-5-8fa85a51fa3372832c34f10fd344eb2167fd6eae.zip",
     "bytes": 77410,
     "sha256": "b71ee86554bfb84d1e9976cee64a569d9fee7475b39302a2db39dc21b2ed36a5",
@@ -178,6 +219,197 @@
         "timestamp": "2026-12-12T21:34:10"
       }
     ]
+  },
+  {
+    "path": "final/Processor-results-ASan-UBSan.zip",
+    "bytes": 2372599,
+    "sha256": "afeba1a23afaf8772ceac3eb83ad5110a26c41a17d006e9958b2068c5419b7db",
+    "junit": [
+      {
+        "path": "processor-results.xml",
+        "name": "Linux-c++",
+        "tests": "55",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "runnervm5g69j",
+        "time": "942",
+        "timestamp": "2026-12-12T23:02:38"
+      }
+    ]
+  },
+  {
+    "path": "final/Processor-results-Release.zip",
+    "bytes": 2383264,
+    "sha256": "f678c11ecb58f2ab7425d526ad7fdc9ab2d5182cf68973d67777c1e256e2196c",
+    "junit": [
+      {
+        "path": "processor-results.xml",
+        "name": "Linux-c++",
+        "tests": "55",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "runnervm5g69j",
+        "time": "260",
+        "timestamp": "2026-12-12T23:00:59"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-1-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 20289,
+    "sha256": "378b248cd055b4428165082cde0995f9552241858855357cc019e4cbefa551fc",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "446",
+        "timestamp": "2026-12-12T21:34:10"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-2-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 24587,
+    "sha256": "b6f02cf645c80acbeebed7a0c98f27834e839f8d7c6027aaf18b9aee2205d1f5",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "718",
+        "timestamp": "2026-12-12T21:34:11"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-3-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 50314,
+    "sha256": "de50fc59b10f7a4057bdb88bfe18c4bd9f73c7c3d1b6748c02ce2c25906dabca",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "1399",
+        "timestamp": "2026-12-12T21:34:11"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-4-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 110670,
+    "sha256": "5d2ea13abef53721d669373faaa3cf89754b63cd7cd06125eaa8fe6879aa7f96",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "3506",
+        "timestamp": "2026-12-12T21:34:14"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-5-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 77938,
+    "sha256": "01bf6ebc929fbba3eb72044757265a77106b9b1fc68fbb2fc376ccb76f5b88bf",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "1239",
+        "timestamp": "2026-12-12T21:34:24"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-6-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 59119,
+    "sha256": "6ffb5c366842e20ca6c6865b293a98db1e08923b44a3019b5598577f2f541d4c",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "781",
+        "timestamp": "2026-12-12T21:34:13"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-7-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 37732,
+    "sha256": "dad11c411e051c0ec919bb9e07e91d770bbe1a25752e46078296981cc23e0ff1",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "16",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "405",
+        "timestamp": "2026-12-12T21:34:13"
+      }
+    ]
+  },
+  {
+    "path": "final/Sanitizer-results-8-afef77ccd21ae537d2552ee79de70a8bebae0bb6.zip",
+    "bytes": 19899,
+    "sha256": "bfa57ace42e08dea139b9ede2ecef356494cd312921b30a609303b97f3d4a891",
+    "junit": [
+      {
+        "path": "build/sanitizer-results.xml",
+        "name": "Linux-c++",
+        "tests": "15",
+        "failures": "0",
+        "disabled": "0",
+        "skipped": "0",
+        "hostname": "ip-10-0-129-81",
+        "time": "412",
+        "timestamp": "2026-12-12T21:34:10"
+      }
+    ]
+  },
+  {
+    "path": "final/pluginval.zip",
+    "bytes": 2405,
+    "sha256": "0c3903217f79056803c7c16150a8835f3c1b0ee719484c80cb97ae4cf663a603",
+    "junit": []
+  },
+  {
+    "path": "final/windows-full.log.gz",
+    "bytes": 32962,
+    "sha256": "b8ff9ce9eacdd76c1502608b5122ced09e01dacd00bda63e520fdad6b282ec6c"
   },
   {
     "path": "linux-processor-asan.zip",
