@@ -14,7 +14,7 @@ int main(){using namespace stromscore::radio;
  // Continuous exponential range, phase-boundary scheduling and in-flight edits.
  for(float f:{0.f,.25f,.37f,.5f,.75f,.99f,1.f}){
   Performance q;Configuration c;c.rotate=true;c.styleFrequency=f;q.configure(c);q.setAnchors(anchors);q.start({.2f,.2f,0},0,23);double since=0;int changes=0;std::set<int> seen;std::set<double> intervals;
-  const double low=128*std::exp2(-4*f);CHECK(Performance::minimumStyleBars(f)==low);
+  const double low=128.*std::exp2(-4.*double(f));CHECK(Performance::minimumStyleBars(f)==low);
   for(int n=1;n<=40000;++n){since+=.25;if(q.advance(.25,n%25,n%32==0)){const bool exactAnchor=std::fmod(f*4,1.f)==0;CHECK(since>=low-(exactAnchor?0:4.)&&since<low*2+(exactAnchor?8.:12.));CHECK(n%32==0);intervals.insert(since);since=0;++changes;}CHECK(q.style()!=10);seen.insert(q.style());}
   CHECK(changes>20&&seen.size()==11&&intervals.size()>1);std::cout<<"frequency "<<f<<": "<<changes<<" changes in 10000 bars, all 11 styles\n";
  }
