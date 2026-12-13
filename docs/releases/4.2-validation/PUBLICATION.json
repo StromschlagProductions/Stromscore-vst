@@ -1,0 +1,154 @@
+{
+  "verified_at_utc": "2026-12-13T00:14:37.481529+00:00",
+  "release_id": 479952498,
+  "release_url": "https://github.com/StromschlagProductions/Stromscore-vst/releases/tag/v4.2",
+  "tag": "v4.2",
+  "release_commit": "528dda4742e65e35566fd03a854530fd886af286",
+  "product_reference": "38851cb9112dbabba938da537ba055aa805f4e1a",
+  "product_code_unchanged": true,
+  "draft": false,
+  "prerelease": false,
+  "latest": true,
+  "published_at": "2026-12-13T00:13:40Z",
+  "official_workflow": 49041810462,
+  "qualification_windows": 49037191971,
+  "qualification_linux": 49037191792,
+  "public_downloads": [
+    {
+      "url": "https://github.com/StromschlagProductions/Stromscore-vst/releases/download/v4.2/Stromscore-v4.2-Windows-VST3.zip",
+      "http_status": 200,
+      "anonymous": true,
+      "bytes": 3662624,
+      "sha256": "3bddf81ee4ee7bde1069045431dfefd9555c5c4112eb82dfaa5510bc757622fb",
+      "asset_id": 872324667
+    },
+    {
+      "url": "https://github.com/StromschlagProductions/Stromscore-vst/releases/download/v4.2/Stromscore-v4.2-Windows-VST3.zip.sha256",
+      "http_status": 200,
+      "anonymous": true,
+      "bytes": 100,
+      "sha256": "957cb0537be56ebc95e417d17b2b78bf4119908562320691d3f96026b64c8d5c",
+      "asset_id": 872324663
+    }
+  ],
+  "package_validation": "ZIP safe structure, CRC, Windows AMD64, VST3 4.2, published checksum equality",
+  "previous_releases_preserved": [
+    {
+      "id": 478009620,
+      "tag": "v4.1",
+      "unchanged_assets": 14
+    },
+    {
+      "id": 462641907,
+      "tag": "v3.0",
+      "unchanged_assets": 14
+    },
+    {
+      "id": 454728723,
+      "tag": "v2.1",
+      "unchanged_assets": 13
+    },
+    {
+      "id": 454656058,
+      "tag": "v2.0",
+      "unchanged_assets": 13
+    },
+    {
+      "id": 454529028,
+      "tag": "v1.9",
+      "unchanged_assets": 13
+    },
+    {
+      "id": 454406251,
+      "tag": "v1.8",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 454372944,
+      "tag": "v1.7",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 454328833,
+      "tag": "v1.6",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 454307209,
+      "tag": "v1.5",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 454282007,
+      "tag": "v1.4",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 454063745,
+      "tag": "v1.3",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 454018993,
+      "tag": "v1.2",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453985161,
+      "tag": "v1.1",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453918787,
+      "tag": "v1.0",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453870010,
+      "tag": "v0.9",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453854877,
+      "tag": "v0.8",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453747126,
+      "tag": "v0.7",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453712704,
+      "tag": "v0.6",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453682674,
+      "tag": "v0.5",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453627810,
+      "tag": "v0.4",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453583152,
+      "tag": "v0.3",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453558571,
+      "tag": "v0.2",
+      "unchanged_assets": 2
+    },
+    {
+      "id": 453552805,
+      "tag": "v0.1",
+      "unchanged_assets": 2
+    }
+  ],
+  "homepage_changed": false,
+  "overall_bundle_changed": false
+}

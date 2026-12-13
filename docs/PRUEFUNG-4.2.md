@@ -31,6 +31,16 @@ Sieben tatsächliche Windows-Oberflächenbilder wurden mit Version 4.2 neu erzeu
 - RADIO: 48-Minuten-Läufe für X-MAS/Morricone/Rotation, alle elf Stile, Paketprüfung und pluginval Strictness 8.
 - [Stilwechselhäufigkeit](development/4.2/radio-frequency/BERICHT.md): sieben Frequenzen über je 10000 Takte, ASan/UBSan, drei achtstündige exakte XYZ-Vergleiche ohne Rotation, Projektzustand, GUI, 6/6 gezielte Windows-Tests. Windows 49023601265, Produktstand 38851cb, erfolgreich.
 
+## Öffentliche Veröffentlichung geprüft
+
+Der offizielle [Veröffentlichungslauf 49041810462](https://github.com/StromschlagProductions/Stromscore-vst/actions/runs/49041810462) hat das Paket aus denselben Produktquellen erneut erstellt und vollständig geprüft: 160/160 Windows-Tests, pluginval Strictness 8, Version, ZIP und Prüfsumme bestanden. Die erfolgreiche vollständige Linux-Freigabe wurde korrekt wiederverwendet. Release-Commit: **528dda4742e65e35566fd03a854530fd886af286**.
+
+v4.2 ist öffentlich, stabil und als neuestes Release veröffentlicht. ZIP und Prüfsumme wurden anschließend ohne Anmeldung über ihre öffentlichen Downloadadressen geladen (je HTTP 200). Tatsächliche SHA256, API-Digests, sichere ZIP-Struktur/CRC, Windows AMD64 und VST3-Version 4.2 stimmen. Endgültige veröffentlichte ZIP-SHA256:
+
+`3bddf81ee4ee7bde1069045431dfefd9555c5c4112eb82dfaa5510bc757622fb`
+
+Alle 23 vorherigen Releases samt vorhandenen Asset-IDs und Digests bleiben erhalten. [Öffentlicher Abschlussnachweis](releases/4.2-validation/PUBLICATION.json), [vollständiges Veröffentlichungsprotokoll](releases/4.2-validation/final/official-publish.log.gz). Der frühere Paketnachweis in der Tabelle dokumentiert den Qualifikationsbau; maßgeblich für den veröffentlichten Download ist die oben genannte abschließend geprüfte Prüfsumme.
+
 ## Bekannte Grenzen
 
 Bestehende seltene Kaltstartspitzen wurden nicht beseitigt oder verdeckt. RADIO plant außerhalb des Audiothreads und benötigt Host-Verarbeitung sowie einen arbeitenden Nachrichten-Thread. Kein allgemeiner Hardware-Echtzeitnachweis. [Messwerte und Grenzen](development/4.2/radio/ABSCHLUSS.md).
